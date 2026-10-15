@@ -1,0 +1,2 @@
+# LychrelF
+Finding Lychrel Numbers
