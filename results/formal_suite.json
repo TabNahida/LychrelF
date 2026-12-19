@@ -1,0 +1,328 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "nanoda.json": "081f3b5e7e310b7483e07ffa6db59ef2aadebff7862b0d0ed04f51a8f09ebc29",
+    "ordinary.ndjson": "fa4c6537f14f55e58b128f0fd5ea4b9ae0216327957cf30191ad1250b4e28e9f",
+    "statements.txt": "94b964c4aac73a32344de8f711f8cb915681dcc4b55858e86a6e7bd5e1c0937e"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "checker_sha256": "f0ba0e83f17a4cb5dcf5ab45a09e644a183b363548df6e4febd527fe920f42c0",
+  "damaged_proofs_rejected_by_both": [
+    "Coded.different_shells",
+    "EndpointGrowth.all_positive",
+    "DyadicGrowth.all_positive",
+    "Ordinary.growth",
+    "OrbitCounts.six_exponential",
+    "RunCertificate.prior",
+    "PowerBases.exact_width",
+    "PowerAncestors.minimum",
+    "PowerCount.exact_count",
+    "EvenEntrance.decimal",
+    "EntranceTensor.independent",
+    "Mersenne.exact_count",
+    "SixDigits.independent",
+    "VanLandingham.decimal_first",
+    "Repdigits.not_strict",
+    "VanLandingham.strict_quaternary_bounds",
+    "SixSteps.two_steps",
+    "ShortSteps.survival",
+    "FiveDelay.unbounded",
+    "EntranceBound.lower_family",
+    "FiveChains.parent_unique",
+    "FiveCode.predecessor",
+    "FiveDepth.depth_iff",
+    "FiveRoots.complete"
+  ],
+  "declarations_checked": 6915,
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_permission_rejected_by": [
+    "nanoda_bin"
+  ],
+  "modules": {
+    "CodedLychrel": [
+      "Coded.Ternary.shorter",
+      "Coded.Ternary.disjoint",
+      "Coded.Ternary.returns",
+      "Coded.Ternary.every_code",
+      "Coded.Ternary.arbitrarily_large",
+      "Coded.Ternary.seed",
+      "Coded.A.disjoint",
+      "Coded.A.returns",
+      "Coded.A.every_code",
+      "Coded.A.arbitrarily_large",
+      "Coded.A.seed",
+      "Coded.B.disjoint",
+      "Coded.B.returns",
+      "Coded.B.every_code",
+      "Coded.B.arbitrarily_large",
+      "Coded.B.seed",
+      "Coded.different_shells"
+    ],
+    "DyadicGrowth": [
+      "DyadicGrowth.reset",
+      "DyadicGrowth.finite_walk",
+      "DyadicGrowth.length_growth",
+      "DyadicGrowth.prior_band",
+      "DyadicGrowth.half_step",
+      "DyadicGrowth.all_positive"
+    ],
+    "EndpointGrowth": [
+      "EndpointGrowth.reset",
+      "EndpointGrowth.finite_walk",
+      "EndpointGrowth.length_growth",
+      "EndpointGrowth.band_example",
+      "EndpointGrowth.all_positive"
+    ],
+    "EntranceBound": [
+      "EntranceBound.grow",
+      "EntranceBound.six_by",
+      "EntranceBound.horizon",
+      "EntranceBound.first_bound",
+      "EntranceBound.survival",
+      "EntranceBound.lower_family"
+    ],
+    "EntranceTensor": [
+      "EntranceTensor.membership",
+      "EntranceTensor.paired_factor",
+      "EntranceTensor.paired_minor",
+      "EntranceTensor.level_count",
+      "EntranceTensor.natural_cut",
+      "EntranceTensor.half_block",
+      "EntranceTensor.full_axis",
+      "EntranceTensor.independent"
+    ],
+    "EvenEntrance": [
+      "EvenEntrance.witness",
+      "EvenEntrance.only_mirror",
+      "EvenEntrance.no_mirror_iff",
+      "EvenEntrance.all_safe_iff",
+      "EvenEntrance.survival",
+      "EvenEntrance.decimal_first",
+      "EvenEntrance.decimal"
+    ],
+    "FirstMinimum": [
+      "VanLandingham.sharp",
+      "VanLandingham.binary_minimum",
+      "VanLandingham.quaternary",
+      "VanLandingham.quaternary_minimum",
+      "VanLandingham.strict_quaternary_bounds"
+    ],
+    "FiveChains": [
+      "FiveChains.up",
+      "FiveChains.stay",
+      "FiveChains.all_odd",
+      "FiveChains.no_fork",
+      "FiveChains.parent_unique"
+    ],
+    "FiveCode": [
+      "FiveCode.recover",
+      "FiveCode.balanced_carries",
+      "FiveCode.double",
+      "FiveCode.realize",
+      "FiveCode.law",
+      "FiveCode.predecessor"
+    ],
+    "FiveDelay": [
+      "FiveDelay.stretch",
+      "FiveDelay.exit_chain",
+      "FiveDelay.timing",
+      "FiveDelay.two_hits",
+      "FiveDelay.all_times",
+      "FiveDelay.unbounded"
+    ],
+    "FiveDepth": [
+      "FiveDepth.no_gap",
+      "FiveDepth.half",
+      "FiveDepth.iterate_iff",
+      "FiveDepth.depth_iff"
+    ],
+    "FiveRoots": [
+      "FiveRoots.backward",
+      "FiveRoots.forward",
+      "FiveRoots.root_valid",
+      "FiveRoots.arrives",
+      "FiveRoots.membership",
+      "FiveRoots.layer_nonempty",
+      "FiveRoots.interval",
+      "FiveRoots.unique_scale",
+      "FiveRoots.complete"
+    ],
+    "Mersenne": [
+      "Mersenne.covers",
+      "Mersenne.chain_hit",
+      "Mersenne.short_times",
+      "Mersenne.short_iff",
+      "Mersenne.least",
+      "Mersenne.existence",
+      "Mersenne.early",
+      "Mersenne.sizes",
+      "Mersenne.exact_count"
+    ],
+    "OrbitCounts": [
+      "OrbitCounts.count_zero",
+      "OrbitCounts.count_step",
+      "OrbitCounts.ternary_count",
+      "OrbitCounts.six_count",
+      "OrbitCounts.ternary_exponential",
+      "OrbitCounts.six_exponential"
+    ],
+    "Ordinary": [
+      "Ordinary.width_eq",
+      "Ordinary.reversal",
+      "Ordinary.orbit_eq",
+      "Ordinary.palindrome",
+      "Ordinary.equivalence",
+      "Ordinary.ternary",
+      "Ordinary.six_a",
+      "Ordinary.six_b",
+      "Ordinary.increasing",
+      "Ordinary.growth"
+    ],
+    "PositiveSteps": [
+      "VanLandingham.strict_iff",
+      "VanLandingham.of_strict",
+      "VanLandingham.next_iff",
+      "VanLandingham.survival_iff",
+      "VanLandingham.odd_obstruction",
+      "VanLandingham.all_iff",
+      "VanLandingham.first_after",
+      "VanLandingham.decimal_first"
+    ],
+    "PowerAncestors": [
+      "PowerAncestors.even_ancestors",
+      "PowerAncestors.ancestors",
+      "PowerAncestors.safe",
+      "PowerAncestors.depth",
+      "PowerAncestors.minimum"
+    ],
+    "PowerBases": [
+      "PowerBases.period",
+      "PowerBases.family",
+      "PowerBases.five_family",
+      "PowerBases.five_seed",
+      "PowerBases.entrance",
+      "PowerBases.power_avoidance",
+      "PowerBases.visits",
+      "PowerBases.sampled_width",
+      "PowerBases.exact_width"
+    ],
+    "PowerCount": [
+      "PowerCount.five_length",
+      "PowerCount.six_length",
+      "PowerCount.first_length",
+      "PowerCount.all_unique",
+      "PowerCount.all_mem",
+      "PowerCount.all_length",
+      "PowerCount.even_count",
+      "PowerCount.exact_count"
+    ],
+    "Repdigits": [
+      "Repdigits.drain",
+      "Repdigits.merge",
+      "Repdigits.long",
+      "Repdigits.binary",
+      "Repdigits.single_digit",
+      "Repdigits.two_digits",
+      "Repdigits.three_digits",
+      "Repdigits.classification",
+      "Repdigits.not_strict"
+    ],
+    "RunCertificate": [
+      "RunCertificate.split_correct",
+      "RunCertificate.fixed_correct",
+      "RunCertificate.meaning",
+      "RunCertificate.traverse",
+      "RunCertificate.checked",
+      "RunCertificate.prior"
+    ],
+    "ShortSteps": [
+      "ShortSteps.three_low",
+      "ShortSteps.three_high",
+      "ShortSteps.four_low",
+      "ShortSteps.four_mid",
+      "ShortSteps.four_high",
+      "ShortSteps.one_step",
+      "ShortSteps.survival"
+    ],
+    "SixDigits": [
+      "SixDigits.backward",
+      "SixDigits.forward",
+      "SixDigits.odd_rows",
+      "SixDigits.even_rows",
+      "SixDigits.membership",
+      "SixDigits.signal",
+      "SixDigits.tag_bound",
+      "SixDigits.paired_factor",
+      "SixDigits.paired_minor",
+      "SixDigits.natural_cut",
+      "SixDigits.full_axis",
+      "SixDigits.independent"
+    ],
+    "SixSteps": [
+      "SixSteps.continue_iff",
+      "SixSteps.quiet_of_first",
+      "SixSteps.decision",
+      "SixSteps.clear_iff",
+      "SixSteps.survival",
+      "SixSteps.two_steps"
+    ]
+  },
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "EntranceBound.lean": "a248afe5f159dd000fef7b890316b11cc1443da98be0483257e483a5904a284c",
+    "EntranceTensor.lean": "2c4d6b9a5c0933983e1980a0f09f3e7bf71609d386d17fb17899a70a1d6c00d5",
+    "EvenEntrance.lean": "aa96f872336cc5483c9d09b83108904baa3ffcfc44070d9b929b6579c1d9dde1",
+    "FirstMinimum.lean": "3297a385cb975b5106024de53209c53752c781b301341dee50a1494c963b13e0",
+    "FiveChains.lean": "4405e4b175b24a17adfa8150796efd112a5d89eab0bc9ba7e2466903241a87ca",
+    "FiveCode.lean": "9dbf1bacad39ef8d0d8d26e5a31a23722b7cf96afbece156752d305c957532ac",
+    "FiveDelay.lean": "1d90956e1435933bf393b33412d935e703655f0694080c3e5e1b7920b78c3998",
+    "FiveDepth.lean": "aeb982903009b7dde24dabfb5a0c03fa80f8fefd633baf5fa7816a42341a04ff",
+    "FiveRoots.lean": "d4e155b766c50efd568e2cbbd575818d6f7eac3958981b13ad20c9116b6d57ce",
+    "Mersenne.lean": "e3b733c88b27ce51d79a45573361ee537683e1d1d8c61e0ae9dff9bed02e6cbc",
+    "OrbitCounts.lean": "ed5b73e65f898d9ae42ef0a74b432621979ed41dc9c59e6b7bac70eb9c0fe5f3",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "PositiveSteps.lean": "a65f4c4832958bd0ea4cd15e8d7f59299a321b54d2ab5cf2c2aebc5af3021d84",
+    "PowerAncestors.lean": "4548fe9c8af61d8487b5765164784f5e95e3523955c0d01be2e199191518a89f",
+    "PowerBases.lean": "f8481e25a29fa02399975a1c9884d3cfc0a763a0a64dd933216676e4edbbbe4c",
+    "PowerCount.lean": "0236713ada4fb28ba5572e31140c1adb8ca118b1f36a717b37668539067cacb8",
+    "Repdigits.lean": "5efd28c2efe627201d1273230104369c0bfcef00dfba00b735bad04742d02834",
+    "RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "ShortSteps.lean": "8c87d604388b5d644622cb11a0905ca6347bc8840759982acc6653f66b6cb6a8",
+    "SixDigits.lean": "684802480c8639d99ac4cc4c6275f44ba372932223c27349cfe31cb5e93ecc08",
+    "SixSteps.lean": "eff972f36f9e923733b67480b3407aba0840600f5f19ca03189ff4d9e1b4e907"
+  },
+  "targets": 179,
+  "targets_without_choice": [
+    "EntranceTensor.half_block",
+    "EntranceTensor.paired_factor",
+    "OrbitCounts.count_step",
+    "OrbitCounts.count_zero",
+    "Ordinary.width_eq",
+    "PowerCount.five_length",
+    "SixDigits.tag_bound",
+    "VanLandingham.sharp"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0"
+}

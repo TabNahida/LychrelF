@@ -1,0 +1,679 @@
+{
+  "rows": [
+    {
+      "base": 2,
+      "depth": 24,
+      "layers": [
+        {
+          "candidate_edges": 4,
+          "candidates": 2,
+          "edges": 4,
+          "vertices": 2
+        },
+        {
+          "candidate_edges": 12,
+          "candidates": 6,
+          "edges": 12,
+          "vertices": 6
+        },
+        {
+          "candidate_edges": 36,
+          "candidates": 18,
+          "edges": 32,
+          "vertices": 16
+        },
+        {
+          "candidate_edges": 96,
+          "candidates": 48,
+          "edges": 82,
+          "vertices": 42
+        },
+        {
+          "candidate_edges": 246,
+          "candidates": 126,
+          "edges": 188,
+          "vertices": 96
+        },
+        {
+          "candidate_edges": 564,
+          "candidates": 288,
+          "edges": 388,
+          "vertices": 197
+        },
+        {
+          "candidate_edges": 1164,
+          "candidates": 591,
+          "edges": 828,
+          "vertices": 414
+        },
+        {
+          "candidate_edges": 2484,
+          "candidates": 1242,
+          "edges": 1588,
+          "vertices": 794
+        },
+        {
+          "candidate_edges": 4764,
+          "candidates": 2382,
+          "edges": 3196,
+          "vertices": 1598
+        },
+        {
+          "candidate_edges": 9588,
+          "candidates": 4794,
+          "edges": 6112,
+          "vertices": 3056
+        },
+        {
+          "candidate_edges": 18336,
+          "candidates": 9168,
+          "edges": 10432,
+          "vertices": 5216
+        },
+        {
+          "candidate_edges": 31296,
+          "candidates": 15648,
+          "edges": 11316,
+          "vertices": 5973
+        },
+        {
+          "candidate_edges": 33948,
+          "candidates": 17919,
+          "edges": 10455,
+          "vertices": 5444
+        },
+        {
+          "candidate_edges": 31365,
+          "candidates": 16332,
+          "edges": 16555,
+          "vertices": 8508
+        },
+        {
+          "candidate_edges": 49665,
+          "candidates": 25524,
+          "edges": 28541,
+          "vertices": 14568
+        },
+        {
+          "candidate_edges": 85623,
+          "candidates": 43704,
+          "edges": 44988,
+          "vertices": 22854
+        },
+        {
+          "candidate_edges": 134964,
+          "candidates": 68562,
+          "edges": 75605,
+          "vertices": 38209
+        },
+        {
+          "candidate_edges": 226815,
+          "candidates": 114627,
+          "edges": 130019,
+          "vertices": 65466
+        },
+        {
+          "candidate_edges": 390057,
+          "candidates": 196398,
+          "edges": 227388,
+          "vertices": 114146
+        },
+        {
+          "candidate_edges": 682164,
+          "candidates": 342438,
+          "edges": 398865,
+          "vertices": 199621
+        },
+        {
+          "candidate_edges": 1196595,
+          "candidates": 598863,
+          "edges": 705068,
+          "vertices": 352570
+        },
+        {
+          "candidate_edges": 2115204,
+          "candidates": 1057710,
+          "edges": 1230481,
+          "vertices": 615247
+        },
+        {
+          "candidate_edges": 3691443,
+          "candidates": 1845741,
+          "edges": 2161323,
+          "vertices": 1080671
+        },
+        {
+          "candidate_edges": 6483969,
+          "candidates": 3242013,
+          "edges": 3784497,
+          "vertices": 1892258
+        }
+      ],
+      "lower": {
+        "carries": "10",
+        "length": 2,
+        "mean": "1/2",
+        "overflow": "01",
+        "potential_span": 1,
+        "start_blocks": [
+          16777213,
+          12582911
+        ]
+      },
+      "upper": {
+        "carries": "100000110001000101010010010110000001100100000001000010010000",
+        "length": 60,
+        "mean": "7/10",
+        "overflow": "101110111011111010101011101110111110101010111011101111101010",
+        "potential_span": 29,
+        "start_blocks": [
+          17080320,
+          25167135
+        ]
+      }
+    },
+    {
+      "base": 3,
+      "depth": 4,
+      "layers": [
+        {
+          "candidate_edges": 8,
+          "candidates": 4,
+          "edges": 8,
+          "vertices": 4
+        },
+        {
+          "candidate_edges": 40,
+          "candidates": 20,
+          "edges": 32,
+          "vertices": 16
+        },
+        {
+          "candidate_edges": 160,
+          "candidates": 80,
+          "edges": 116,
+          "vertices": 58
+        },
+        {
+          "candidate_edges": 580,
+          "candidates": 290,
+          "edges": 394,
+          "vertices": 197
+        }
+      ],
+      "lower": {
+        "carries": "100010010",
+        "length": 9,
+        "mean": "5/9",
+        "overflow": "010111010",
+        "potential_span": 12,
+        "start_blocks": [
+          41,
+          67
+        ]
+      },
+      "upper": {
+        "carries": "00010010",
+        "length": 8,
+        "mean": "5/8",
+        "overflow": "00111011",
+        "potential_span": 11,
+        "start_blocks": [
+          73,
+          35
+        ]
+      }
+    },
+    {
+      "base": 4,
+      "depth": 2,
+      "layers": [
+        {
+          "candidate_edges": 12,
+          "candidates": 6,
+          "edges": 12,
+          "vertices": 6
+        },
+        {
+          "candidate_edges": 84,
+          "candidates": 42,
+          "edges": 78,
+          "vertices": 39
+        }
+      ],
+      "lower": {
+        "carries": "110",
+        "length": 3,
+        "mean": "1/3",
+        "overflow": "001",
+        "potential_span": 2,
+        "start_blocks": [
+          1,
+          4
+        ]
+      },
+      "upper": {
+        "carries": "00001",
+        "length": 5,
+        "mean": "3/5",
+        "overflow": "01110",
+        "potential_span": 7,
+        "start_blocks": [
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "base": 5,
+      "depth": 6,
+      "layers": [
+        {
+          "candidate_edges": 16,
+          "candidates": 8,
+          "edges": 16,
+          "vertices": 8
+        },
+        {
+          "candidate_edges": 144,
+          "candidates": 72,
+          "edges": 101,
+          "vertices": 51
+        },
+        {
+          "candidate_edges": 909,
+          "candidates": 459,
+          "edges": 585,
+          "vertices": 294
+        },
+        {
+          "candidate_edges": 5265,
+          "candidates": 2646,
+          "edges": 3210,
+          "vertices": 1612
+        },
+        {
+          "candidate_edges": 28890,
+          "candidates": 14508,
+          "edges": 16805,
+          "vertices": 8414
+        },
+        {
+          "candidate_edges": 151245,
+          "candidates": 75726,
+          "edges": 82352,
+          "vertices": 41181
+        }
+      ],
+      "lower": {
+        "carries": "00000011",
+        "length": 8,
+        "mean": "3/8",
+        "overflow": "10010100",
+        "potential_span": 10,
+        "start_blocks": [
+          16215,
+          21099
+        ]
+      },
+      "upper": {
+        "carries": "110011100001001000",
+        "length": 18,
+        "mean": "1/2",
+        "overflow": "001100011100110011",
+        "potential_span": 3,
+        "start_blocks": [
+          10531,
+          4007
+        ]
+      }
+    },
+    {
+      "base": 6,
+      "depth": 7,
+      "layers": [
+        {
+          "candidate_edges": 20,
+          "candidates": 10,
+          "edges": 20,
+          "vertices": 10
+        },
+        {
+          "candidate_edges": 220,
+          "candidates": 110,
+          "edges": 196,
+          "vertices": 98
+        },
+        {
+          "candidate_edges": 2156,
+          "candidates": 1078,
+          "edges": 1536,
+          "vertices": 768
+        },
+        {
+          "candidate_edges": 16896,
+          "candidates": 8448,
+          "edges": 11070,
+          "vertices": 5535
+        },
+        {
+          "candidate_edges": 121770,
+          "candidates": 60885,
+          "edges": 72304,
+          "vertices": 36153
+        },
+        {
+          "candidate_edges": 795344,
+          "candidates": 397683,
+          "edges": 456863,
+          "vertices": 228433
+        },
+        {
+          "candidate_edges": 5025493,
+          "candidates": 2512763,
+          "edges": 2788866,
+          "vertices": 1394438
+        }
+      ],
+      "lower": {
+        "carries": "11010100",
+        "length": 8,
+        "mean": "3/8",
+        "overflow": "00101001",
+        "potential_span": 17,
+        "start_blocks": [
+          189188,
+          108933
+        ]
+      },
+      "upper": {
+        "carries": "000111",
+        "length": 6,
+        "mean": "1/2",
+        "overflow": "011100",
+        "potential_span": 3,
+        "start_blocks": [
+          55955,
+          250380
+        ]
+      }
+    },
+    {
+      "base": 9,
+      "depth": 6,
+      "layers": [
+        {
+          "candidate_edges": 32,
+          "candidates": 16,
+          "edges": 32,
+          "vertices": 16
+        },
+        {
+          "candidate_edges": 544,
+          "candidates": 272,
+          "edges": 422,
+          "vertices": 212
+        },
+        {
+          "candidate_edges": 7174,
+          "candidates": 3604,
+          "edges": 4852,
+          "vertices": 2427
+        },
+        {
+          "candidate_edges": 82484,
+          "candidates": 41259,
+          "edges": 49642,
+          "vertices": 24821
+        },
+        {
+          "candidate_edges": 843914,
+          "candidates": 421957,
+          "edges": 464225,
+          "vertices": 232116
+        },
+        {
+          "candidate_edges": 7891825,
+          "candidates": 3945972,
+          "edges": 4021495,
+          "vertices": 2010751
+        }
+      ],
+      "lower": {
+        "carries": "0110",
+        "length": 4,
+        "mean": "1/4",
+        "overflow": "0001",
+        "potential_span": 4,
+        "start_blocks": [
+          470791,
+          77839
+        ]
+      },
+      "upper": {
+        "carries": "01001010100100",
+        "length": 14,
+        "mean": "3/7",
+        "overflow": "00010101001011",
+        "potential_span": 15,
+        "start_blocks": [
+          622315,
+          123075
+        ]
+      }
+    },
+    {
+      "base": 10,
+      "depth": 4,
+      "layers": [
+        {
+          "candidate_edges": 36,
+          "candidates": 18,
+          "edges": 36,
+          "vertices": 18
+        },
+        {
+          "candidate_edges": 684,
+          "candidates": 342,
+          "edges": 625,
+          "vertices": 314
+        },
+        {
+          "candidate_edges": 11875,
+          "candidates": 5966,
+          "edges": 8388,
+          "vertices": 4194
+        },
+        {
+          "candidate_edges": 159372,
+          "candidates": 79686,
+          "edges": 95960,
+          "vertices": 47980
+        }
+      ],
+      "lower": {
+        "carries": "0000",
+        "length": 4,
+        "mean": "1/4",
+        "overflow": "0001",
+        "potential_span": 4,
+        "start_blocks": [
+          11051,
+          1610
+        ]
+      },
+      "upper": {
+        "carries": "1010101000001010",
+        "length": 16,
+        "mean": "1/2",
+        "overflow": "0101010101010101",
+        "potential_span": 3,
+        "start_blocks": [
+          4638,
+          9354
+        ]
+      }
+    },
+    {
+      "base": 11,
+      "depth": 5,
+      "layers": [
+        {
+          "candidate_edges": 40,
+          "candidates": 20,
+          "edges": 40,
+          "vertices": 20
+        },
+        {
+          "candidate_edges": 840,
+          "candidates": 420,
+          "edges": 718,
+          "vertices": 359
+        },
+        {
+          "candidate_edges": 15078,
+          "candidates": 7539,
+          "edges": 10854,
+          "vertices": 5427
+        },
+        {
+          "candidate_edges": 227934,
+          "candidates": 113967,
+          "edges": 147280,
+          "vertices": 73640
+        },
+        {
+          "candidate_edges": 3092880,
+          "candidates": 1546440,
+          "edges": 1815798,
+          "vertices": 907899
+        }
+      ],
+      "lower": {
+        "carries": "00100001110100001100000",
+        "length": 23,
+        "mean": "7/23",
+        "overflow": "00001010001010100010001",
+        "potential_span": 49,
+        "start_blocks": [
+          185373,
+          16413
+        ]
+      },
+      "upper": {
+        "carries": "000000101010001000000000",
+        "length": 24,
+        "mean": "1/2",
+        "overflow": "010101010101010101010101",
+        "potential_span": 3,
+        "start_blocks": [
+          155043,
+          151083
+        ]
+      }
+    },
+    {
+      "base": 12,
+      "depth": 3,
+      "layers": [
+        {
+          "candidate_edges": 44,
+          "candidates": 22,
+          "edges": 44,
+          "vertices": 22
+        },
+        {
+          "candidate_edges": 1012,
+          "candidates": 506,
+          "edges": 934,
+          "vertices": 467
+        },
+        {
+          "candidate_edges": 21482,
+          "candidates": 10741,
+          "edges": 15824,
+          "vertices": 7912
+        }
+      ],
+      "lower": {
+        "carries": "1000000",
+        "length": 7,
+        "mean": "2/7",
+        "overflow": "0001010",
+        "potential_span": 9,
+        "start_blocks": [
+          1490,
+          346
+        ]
+      },
+      "upper": {
+        "carries": "0000001010",
+        "length": 10,
+        "mean": "1/2",
+        "overflow": "0101010101",
+        "potential_span": 3,
+        "start_blocks": [
+          754,
+          1612
+        ]
+      }
+    },
+    {
+      "base": 14,
+      "depth": 4,
+      "layers": [
+        {
+          "candidate_edges": 52,
+          "candidates": 26,
+          "edges": 52,
+          "vertices": 26
+        },
+        {
+          "candidate_edges": 1404,
+          "candidates": 702,
+          "edges": 1292,
+          "vertices": 646
+        },
+        {
+          "candidate_edges": 34884,
+          "candidates": 17442,
+          "edges": 25212,
+          "vertices": 12606
+        },
+        {
+          "candidate_edges": 680724,
+          "candidates": 340362,
+          "edges": 425938,
+          "vertices": 212969
+        }
+      ],
+      "lower": {
+        "carries": "00010011011110",
+        "length": 14,
+        "mean": "2/7",
+        "overflow": "01000100100001",
+        "potential_span": 12,
+        "start_blocks": [
+          38605,
+          21965
+        ]
+      },
+      "upper": {
+        "carries": "00101000000000",
+        "length": 14,
+        "mean": "1/2",
+        "overflow": "01010101010101",
+        "potential_span": 3,
+        "start_blocks": [
+          16980,
+          37455
+        ]
+      }
+    }
+  ],
+  "scope": "Bounds on all asymptotic length growth, sharp on the indicated local graphs",
+  "sources": {
+    "growth_means.cpp": "cd4bc60c6ea7d8ff65626c51048638dca96954e76895f4a1dba73e71f9d08274",
+    "verify_growth_means.py": "c80cef38539dd84fec57926c639a5576cdbb37b658a98e5fc1e904bce868f81e"
+  }
+}

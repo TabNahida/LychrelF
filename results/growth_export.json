@@ -1,0 +1,50 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations_checked": 3451,
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "export_sha256": "9197db1833993cf294cf8ede26b2f43dee1f4db28ac5c5f0250294c10acef6a9",
+  "missing_permission_rejected_by": [
+    "nanoda_bin"
+  ],
+  "module_replay": [
+    "CodedLychrel",
+    "EndpointGrowth"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd"
+  },
+  "targets": [
+    "EndpointGrowth.reset",
+    "EndpointGrowth.finite_walk",
+    "EndpointGrowth.length_growth",
+    "EndpointGrowth.band_example",
+    "EndpointGrowth.all_positive"
+  ],
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "wrong_proof_rejected_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ]
+}

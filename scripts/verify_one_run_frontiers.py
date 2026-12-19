@@ -75,13 +75,16 @@ def compile_audit(target, wide=False):
                              ENGINE, "-o", target], check=True)
 
 
-def run(threads):
+def run(threads, bin_dir=None):
     cases = list(primary())
     lines = {}
     with tempfile.TemporaryDirectory() as tmp:
         for wide in (False, True):
-            target = Path(tmp) / "audit"
-            compile_audit(target, wide)
+            if bin_dir is None:
+                target = Path(tmp) / "audit"
+                compile_audit(target, wide)
+            else:
+                target = bin_dir / (ENGINE.stem + ("_wide" if wide else ""))
             group = [(b,p,g) for b,p,g in cases if (2*p+g*(2 if b==6 else 3)>128)==wide]
             data = "".join(f"{b} {p} {g}\n" for b,p,g in group)
             output = subprocess.check_output([target], input=data, text=True,
@@ -98,7 +101,8 @@ def save(report):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--bin-dir", type=Path)
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("positive thread count required")
-    save(run(args.threads))
+    save(run(args.threads, args.bin_dir))

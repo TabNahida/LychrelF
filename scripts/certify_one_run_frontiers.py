@@ -67,12 +67,15 @@ def summary(rows):
                 verdict="no terminal cuts", rows=rows)
 
 
-def run(threads):
+def run(threads, bin_dir=None):
     env = dict(os.environ, OMP_NUM_THREADS=str(threads))
     with tempfile.TemporaryDirectory() as tmp:
-        engines = [Path(tmp) / name for name in ("frontiers", "wide")]
-        for i, exe in enumerate(engines):
-            compile_engine(SOURCE, exe, i)
+        if bin_dir is None:
+            engines = [Path(tmp) / name for name in ("frontiers", "wide")]
+            for i, exe in enumerate(engines):
+                compile_engine(SOURCE, exe, i)
+        else:
+            engines = [bin_dir / (SOURCE.stem + suffix) for suffix in ("", "_wide")]
         rows = []
         for b, p, g, digits in cases():
             print(b, p, g, flush=True)
@@ -86,9 +89,10 @@ def run(threads):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--threads", type=int, default=4)
+    parser.add_argument("--bin-dir", type=Path)
     args = parser.parse_args()
     if args.threads < 1:
         parser.error("positive thread count required")
-    report = run(args.threads)
+    report = run(args.threads, args.bin_dir)
     REPORT.write_text(json.dumps(report, indent=2)+"\n")
     print(len(report["rows"]), "complete period and growth cases")

@@ -1,0 +1,121 @@
+{
+  "inputs": {
+    "results/orbit_tensor.json": "590e2c2701e19670b858cef86167eff9e76b865e3eded781391d6943ccc9adca",
+    "scripts/orbit_entropy.cpp": "1625d5e148b54848b87b54f345d1525cc179aee18a2dd60b2ca1670210ef5952",
+    "scripts/verify_orbit_entropy.py": "be08fb314d89bad308e863f252a7379631adc66d499a7f7a81d46a5e14d6490e"
+  },
+  "entropy_unit": "microbit",
+  "certified_numerical_intervals": false,
+  "rows": [
+    {
+      "base": 2,
+      "strip_period": 4,
+      "exact_rank": 42,
+      "components": 24,
+      "rectangles": 12,
+      "common_microbits": 3450783,
+      "mutual_microbits": 3708874,
+      "spectral_microbits": 3951547,
+      "partition_microbits": 4281950
+    },
+    {
+      "base": 4,
+      "strip_period": 6,
+      "exact_rank": 32,
+      "components": 22,
+      "rectangles": 14,
+      "common_microbits": 3293327,
+      "mutual_microbits": 3381061,
+      "spectral_microbits": 3551553,
+      "partition_microbits": 3897785
+    },
+    {
+      "base": 3,
+      "strip_period": 10,
+      "exact_rank": 50,
+      "components": 42,
+      "rectangles": 36,
+      "common_microbits": 4739952,
+      "mutual_microbits": 4761337,
+      "spectral_microbits": 4821477,
+      "partition_microbits": 5079164
+    },
+    {
+      "base": 3,
+      "strip_period": 20,
+      "exact_rank": 1020,
+      "components": 910,
+      "rectangles": 872,
+      "common_microbits": 4746567,
+      "mutual_microbits": 4768153,
+      "spectral_microbits": 4828726,
+      "partition_microbits": 5314904
+    },
+    {
+      "base": 6,
+      "strip_period": 4,
+      "exact_rank": 6,
+      "components": 5,
+      "rectangles": 4,
+      "common_microbits": 1823357,
+      "mutual_microbits": 1857316,
+      "spectral_microbits": 1947767,
+      "partition_microbits": 2219308
+    },
+    {
+      "base": 6,
+      "strip_period": 8,
+      "exact_rank": 60,
+      "components": 38,
+      "rectangles": 28,
+      "common_microbits": 3730251,
+      "mutual_microbits": 3788951,
+      "spectral_microbits": 3945989,
+      "partition_microbits": 4460274
+    },
+    {
+      "base": 9,
+      "strip_period": 5,
+      "exact_rank": 378,
+      "components": 378,
+      "rectangles": 378,
+      "common_microbits": 5194509,
+      "mutual_microbits": 5194509,
+      "spectral_microbits": 5194509,
+      "partition_microbits": 5194509
+    },
+    {
+      "base": 9,
+      "strip_period": 10,
+      "exact_rank": 32006,
+      "components": 17986,
+      "rectangles": 14814,
+      "common_microbits": 9813957,
+      "mutual_microbits": 11577225,
+      "spectral_microbits": 11943820,
+      "partition_microbits": 12515274
+    },
+    {
+      "base": 11,
+      "strip_period": 6,
+      "exact_rank": 162,
+      "components": 162,
+      "rectangles": 162,
+      "common_microbits": 6405631,
+      "mutual_microbits": 6405631,
+      "spectral_microbits": 6405631,
+      "partition_microbits": 6405631
+    },
+    {
+      "base": 11,
+      "strip_period": 12,
+      "exact_rank": 38576,
+      "components": 38262,
+      "rectangles": 37960,
+      "common_microbits": 4489822,
+      "mutual_microbits": 4489893,
+      "spectral_microbits": 4490001,
+      "partition_microbits": 4490098
+    }
+  ]
+}

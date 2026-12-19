@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "scripts/native_scan.cpp": "f49815c4b4bc529acf5ea95ddb2dacf8ebfb83d5994bcc8aa0f5dda77fc086ec",
+    "scripts/native_scan.py": "c1c26449cfb6121a04e12dda4b0f0e4f82b999d3dc692f6d050b4d2ba198de96",
+    "scripts/native.py": "a0ef4e46a981620eb0b3caf1625c9ba2408dadabb473be3966768d638c6cba29",
+    "scripts/verify_native_scan.py": "dce3e5ca4040b486088d425eefe3a3d6416f3f0bfca17610c53d0983543ea819",
+    "lychrelf/cli.py": "69a9ada33a3fbb1d771425251906fa1f44461a9e869a41c7df1635cbac4eaec9",
+    "lychrelf/patterns.py": "1ebef804220ec26fb03e754cecdd2cb95b20e39faa8112958b74643ffd3f4881",
+    "lychrelf/block_patterns.py": "6a0cb90ebb3fd27eaeedce9f5c6cb9973a59538784c97e2cadf567aacb93c24b",
+    "lychrelf/proofs.py": "21b56059a88ab7a08356c0c87dfe4254f8f24604b240cd1cd455f027f9f81e35"
+  },
+  "original_files_reproduced": {
+    "results/multibase_1_1024_steps300.json": "61ee165dc3cb84c2ce19f2c54fa69e9033db7938841a1611f4767f956d702182",
+    "results/known_examples.json": "8251b7033ad0b2289366183abd32bd2a94047a5b31d8de68c14222e034b05b5b",
+    "results/block_followup.json": "b4a6dc2765e87bc7c4e5d5c6db6f8488a6d41b6c224054508805490b4ed4e9a9",
+    "results/block_followup_all.json": "aa07d1d5054cc4b7c1acbbfb434ad6245acfb9512a788b5e42c0a32f96c84e9d"
+  },
+  "individual_controls": {
+    "single_jobs": 313,
+    "empirical_matches": 15,
+    "largest_base": 18446744073709551615
+  },
+  "study_counts": {
+    "palindrome_found": 14826,
+    "proved_by_symbolic_family": 375,
+    "unresolved_within_limit": 159
+  }
+}

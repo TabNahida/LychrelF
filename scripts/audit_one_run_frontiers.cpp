@@ -287,4 +287,5 @@ int main() {
         std::cout<<b<<" "<<period<<" "<<growth<<" "<<roots->groups.size()
                  <<" "<<calls<<std::endl;
     }
+    return 0;
 }

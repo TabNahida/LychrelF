@@ -6,15 +6,146 @@ in other bases, understand why they persist, and use decimal as a comparison.
 
 For a canonical base-`b` representation, define
 `T_b(n) = n + reverse_b(n)`. Reversed leading zeros have no numerical value.
-A Lychrel number never reaches a palindrome under repeated application.
-The search counts an initially palindromic seed as success at step zero.
+The [two conventions](docs/positive-steps.md) differ only on palindromic
+inputs. VanLandingham tests after the first addition, allowing an
+initial palindrome. The original strict search includes time zero.
+The native scanner accepts `--from-step 1` for the first convention
+and defaults to `--from-step 0` for compatibility.
 
 **Repository documentation, derivations, code comments, and experiment
 records are written in English.** Important intermediate arguments,
 assumptions, unsuccessful searches, and proof limitations belong in `docs/`.
 Finite experiments are never promoted to infinite claims without a proof.
 
-## Ordinary Lychrel families in 200 bases
+## Ordinary Lychrel numbers
+
+The decimal question for **196 remains open**. Here are direct positive
+results in other bases. Every strict example also satisfies
+the positive-time convention.
+
+* The [least positive-time examples](docs/positive-steps.md) in bases
+  two and four are 22 and 255 respectively, written in decimal.
+  In base four $255=[3,3,3,3]_4$ is itself palindromic.
+  The strict minimum there is **290 or 318**. The first 100,000
+  additions from 290 give no palindrome and no infinite proof.
+  For $b=2^m$, $m\ge1$, the maximal repdigit $b^\ell-1$,
+  $\ell\ge1$, avoids positive-time palindromes exactly when
+  $m\ge2$ and $\ell\ge4$. See the [Lean classification](formal/Repdigits.lean).
+
+* In **base three**, the 63-trit integer `381698223879930462812214215217`
+  (written here in decimal) reaches $W(5)$ after 55 additions. The
+  [elementary proof](docs/ternary-lychrel.md) verifies
+  $T_3^{20}W(k)=W(k+6)$ and a fixed mismatch at every phase.
+  The [reverse search](docs/ordinary-ancestry.md) proves minimality
+  among ancestors of this particular word, leaving global minimality open.
+* In **bases three and six**, finite words over three symbols describe
+  infinitely many mutually disjoint forward trajectories. The
+  [base-six constructions](docs/base6-orbits.md) each return in
+  twelve steps. The [Lean proof](formal/CodedLychrel.lean) treats
+  ordinary integers, including the short ternary seed and separation
+  of the two base-six families. At exact widths $86+2n$ and $112+2n$
+  respectively, [certified list sizes](docs/formal-suite.md) give at least
+  $1.136405^n/15$ and $1.618033^n$ disjoint trajectories.
+  See [prior work and scope](docs/release-evidence.md).
+* For **every $b=2^m$, $m\ge1$**, the [five-digit seed](docs/power-entrance.md)
+  $s=b^4+b^3-2$ avoids palindromes forever. Its width at time $2+t$
+  is exactly $7+\lfloor t/(m+1)\rfloor$. Its second iterate has
+  $(3b^3-2b^2-3b+5)/3$ positive ancestors including itself. The least
+  of these is $s$. The [Lean count](formal/PowerCount.lean) includes
+  a duplicate-free enumeration and a membership equivalence. In fact,
+  [the seven-digit target has no palindromic ancestor](docs/even-entrance.md)
+  **if and only if** the base is a power of two. In decimal, the
+  target 1,098,900 has exactly 921 positive ancestors including itself.
+  All reach a palindrome within 13 additions.
+* The [finite catalogue](results/ordinary_catalog.json) checks 231
+  witnesses and selects one in each of **209 bases, 72 odd**. It combines
+  200 one-run examples, six additional bases from the paired search
+  (3, 6, 8, 9, 11, 16) and earlier examples in bases 2, 17 and 26.
+  It also rechecks the earlier examples in 4 and 11. The
+  [formal catalogue](docs/catalogue-lean.md) proves avoidance for
+  every selected seed with both Lean and Nanoda replay. No discovery
+  priority or global seed minimality is implied.
+
+## The full inverse orbit of a seven-digit target
+
+For $A_b=[1,0,b-1,b-2,b-1,0,0]_b$, continue iteration through
+palindromes and include $A_b$ itself. [`FiveRoots.complete`](formal/FiveRoots.lean)
+classifies every positive integer that reaches it, in every base
+$b\ge2$. The description uses digit sums and integer equations.
+
+* [Three- and four-digit inputs](docs/mersenne-ancestors.md)
+  occur exactly for $b=2^k-1$, $k\ge2$. No shorter input occurs.
+* [Five-digit classes](docs/five-chains.md) are disjoint chains.
+  For $[u,v,w,p,q]_b$ the coordinate $(2b^2-1)(u+q)+b(v+p)+w$
+  doubles on every five-to-five step on such a path. The
+  [six-digit table](docs/six-ancestors.md) gives every larger
+  strict predecessor. [Exact counts](docs/ancestor-counts.md)
+  include closed forms on both sides of powers of two. An
+  [independent audit](results/inverse_interval.json) compares
+  23,066,610 classes in every base through 1,048,576.
+* The [first positive palindrome](docs/entrance-times.md) on these
+  paths, when present, occurs by step $\lceil\log_2 b\rceil+3$.
+  Delays grow without bound over bases. In decimal the first
+  positive time is exactly ten steps after arrival. The input
+  27972 has first times 0 and 13 under the two conventions.
+* All members avoid palindromes forever under the strict test
+  exactly in power-of-two bases. For the positive-time test
+  the necessary and sufficient condition is that $b$ is even
+  and $A_b$ itself avoids palindromes forever.
+
+~~~sh
+python3 -B scripts/verify_ternary.py
+python3 -B scripts/ordinary_catalog.py --base 3
+python3 -B scripts/ordinary_catalog.py
+~~~
+
+The second command prints the exact seed as a list of digits, most
+significant first. The third checks all returns and entrances, including
+those in overlapping bases. The seed hash uses comma-separated decimal
+digits with no spaces or final newline.
+
+## Scope of the searches and bounds
+
+* For two equally growing periodic blocks with arbitrary finite ends
+  and center, the [period census](docs/paired-periods.md) gives minimum
+  periods 20 in base three and 12 in base six. It excludes every such
+  decimal period through 23. [Temporal graphs](docs/temporal-center.md)
+  exclude strictly alternating overflows in base seven at every period,
+  plus specific joint overflow and carry patterns in other bases.
+  If both overflows and neutral-strip carries alternate, an
+  [all-period congruence](docs/alternating-groups.md) excludes 199
+  of the 256 base classes. The only odd class left is 9 modulo 256.
+* For all positive trajectories, including ones that reach palindromes
+  and continue, [two outer pairs](docs/two-pair-growth.md) give a
+  length-growth lower bound $1/(2r+3)$ when $N=2^r$, $r\ge1$ and
+  $8N^3-4N^2<b\le8N^3-3N^2$. The [Lean source](formal/EndpointGrowth.lean)
+  proves finite-time inequalities. The [dyadic extension](docs/dyadic-growth.md)
+  improves the one-pair bound for $2^{D-2}-2D+4$ bases with $D$ binary
+  digits, $D\ge5$. [Local cycle means](docs/growth-means.md)
+  give independent bounds in ten small bases.
+* [Inserted closed walks](docs/paired-orbits.md) count disjoint
+  trajectories. [Preimage counts](docs/paired-preimages.md) allow
+  trajectories that meet. [Power-of-two preimages](docs/power-of-two-preimages.md)
+  lead to exact [cut ranks](docs/atg-carry-cuts.md) and
+  [approximation costs](docs/atg-entropy.md) in arithmetic tensor
+  geometry, including [ordered digit pairs](docs/atg-digit-entropy.md).
+  On the [five-digit ancestor tensor](docs/entrance-tensor.md), the
+  natural cut has rank $b(b-1)$ in every even base. The paired cut has
+  rank $m$ for $b=2^m$. At relative Frobenius error $1/2$ the minimum
+  real ranks are at least $b^2/2$ and exactly 1 respectively.
+  For the [six-digit tensor](docs/six-cuts.md), all ten balanced
+  cuts have exact formulas. The natural and best paired cuts cost
+  $\Theta(b^3)$ and $\Theta(b)$, even at half relative error.
+  For literal orbit codes see [exact ranks](docs/orbit-tensor.md) and
+  [spectral entropy](docs/orbit-entropy.md). These results concern
+  specified membership tables. They give no general lower bound on
+  search time.
+
+Use the [native build and verification guide](docs/native-search.md)
+to reproduce the computations. The [local packaging record](docs/submission-status.md)
+distinguishes the current working tree from the earlier archived revision.
+
+## One growing constant run in 200 bases
 
 The [one-run catalogue](docs/ordinary-one-run-families.md) gives
 infinite families of ordinary Lychrel integers in **200 distinct
@@ -66,6 +197,8 @@ remains open.
 
 A [second carry congruence](docs/one-run-transport.md) works for
 arbitrary growth, including asymmetric carry events. The
+[active-prime proof](docs/active-prime-density.md) gives density
+zero for fixed $p>2g$ with $\gcd(g,2^{p-g}-1)=1$. The
 [alternating obstruction](docs/one-run-alternating-obstruction.md)
 and [arbitrary-width searches](docs/one-run-frontiers.md) require
 period at least **48 in both base six and decimal** for this
@@ -1763,38 +1896,41 @@ Infinitely many actual completed returns remain unresolved.
 
 ## Run from the repository root
 
-Python 3.10 or later; runtime uses only the standard library. Installation
-is optional. All seed arguments are integers written in decimal, even
-when the selected base differs.
+Use Python 3.10 or later. The reference library needs only the standard
+library. The primary searches use [C++20, GMP and OpenMP](docs/native-search.md).
+The commands below compile their native engine on demand. Add
+`--bin-dir build/native` to a native subcommand to reuse the CMake
+build. All seed arguments are integers written in decimal, even when
+the selected base differs.
 
 ```bash
 # Exact digits and carry chains.
 python3 -m lychrelf trace 196 --base 10 --steps 10
 
 # Discover an affine run family and certify every parameter.
-python3 -m lychrelf patterns 318 --base 4 --steps 120
+python3 -B scripts/native_scan.py patterns 318 --base 4 --steps 120
 
 # Search repeated words, with an exact root-bound palindrome check.
-python3 -m lychrelf block-patterns 22 --base 2 --steps 200 --max-block-width 4
+python3 -B scripts/native_scan.py block-patterns 22 --base 2 --steps 200 --max-block-width 4
 
 # Generate a certified family in a chosen power-of-two base.
 python3 -m lychrelf power-family --base 8
 
 # Recover and certify published examples in bases 2, 4, 11, 17, and 26.
-python3 -m lychrelf examples --output results/known_examples.json
+python3 -B scripts/native_scan.py examples --output build/known_examples.json
 
 # Re-certify saved seeds and classify their eventual affine families.
 python3 -m lychrelf classify results/multibase_1_1024_steps300.json \
   --output results/family_catalogue_1_1024.json
 
 # Bounded parallel multibase search; --stop is exclusive.
-python3 -m lychrelf study --bases 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 \
+python3 -B scripts/native_scan.py study --bases 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 \
   --start 1 --stop 1025 --steps 300 --pattern-steps 300 --workers 2 \
-  --output results/multibase_1_1024_steps300.json
+  --output build/multibase_1_1024_steps300.json
 
 # Revisit saved unresolved seeds with the repeated-word search.
-python3 scripts/continue_research.py --all-survivors \
-  --output results/block_followup_all.json
+python3 -B scripts/native_scan.py followup --all-survivors \
+  --output build/block_followup_all.json
 
 # Reproducible finite checks of the independently proved carry criteria.
 python3 scripts/check_carry_criteria.py

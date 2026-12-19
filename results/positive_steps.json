@@ -1,0 +1,131 @@
+{
+  "entrances": {
+    "decimal_first_hit": {
+      "10": 1,
+      "11": 810,
+      "12": 90,
+      "13": 20
+    },
+    "decimal_members": 921,
+    "largest_odd_base": 18446744073709551615,
+    "odd_obstructions": 66
+  },
+  "finite_290": {
+    "base": 4,
+    "digits": 46096,
+    "final_integer_be_sha256": "31ac56772ec36b26646e3e77e4fb92f2553feb12b17d3fb0236bcd1bfcd5bd07",
+    "fit_through": 4096,
+    "minimum_cycles": 5,
+    "period_limit": 64,
+    "seed": 290,
+    "start_limit": 4000,
+    "status": "unresolved_within_limit",
+    "steps": 100000
+  },
+  "inputs": {
+    "lychrelf/__init__.py": "9fa22c7158567d3c802c6a14e0b9b616df3afab9ba8c0b260bf829ff2df0bb2b",
+    "lychrelf/block_patterns.py": "6a0cb90ebb3fd27eaeedce9f5c6cb9973a59538784c97e2cadf567aacb93c24b",
+    "lychrelf/blocks.py": "1ac5453c69f8c56e3c77892e84854067326a7a37e1cf4bab7ef4d9d9167b871c",
+    "lychrelf/certificates.py": "b265b22422cf66550adfacc920db8cb80da2779e96e847aa8256c4c480791a40",
+    "lychrelf/cli.py": "69a9ada33a3fbb1d771425251906fa1f44461a9e869a41c7df1635cbac4eaec9",
+    "lychrelf/core.py": "2916a59dd595e485365425eeec970e62a48098d383b6a8b93aa7500fb08dc609",
+    "lychrelf/examples.py": "79a25f91041d0fe1571101619808791926523dfeb59fd3da4e541fa2f0bb8875",
+    "lychrelf/patterns.py": "1ebef804220ec26fb03e754cecdd2cb95b20e39faa8112958b74643ffd3f4881",
+    "lychrelf/proofs.py": "21b56059a88ab7a08356c0c87dfe4254f8f24604b240cd1cd455f027f9f81e35",
+    "scripts/native.py": "a0ef4e46a981620eb0b3caf1625c9ba2408dadabb473be3966768d638c6cba29",
+    "scripts/native_scan.cpp": "f49815c4b4bc529acf5ea95ddb2dacf8ebfb83d5994bcc8aa0f5dda77fc086ec",
+    "scripts/native_scan.py": "c1c26449cfb6121a04e12dda4b0f0e4f82b999d3dc692f6d050b4d2ba198de96",
+    "scripts/verify_positive_steps.py": "b8eed734b78c321f1145098f86879b0dfad2915c7d36a3050d880ac93d04a18a",
+    "scripts/verify_power_ancestors.py": "a254e8ca479606b0254efdb2814392d150958ad9af9629619bf226c4b101c393"
+  },
+  "minima": [
+    {
+      "base": 2,
+      "from_step_0": {
+        "0": 8,
+        "1": 9,
+        "2": 2,
+        "4": 1,
+        "5": 1
+      },
+      "from_step_1": {
+        "1": 9,
+        "2": 10,
+        "4": 1,
+        "5": 1
+      },
+      "latest_positive": [
+        20
+      ],
+      "sharp_bound": 5,
+      "start": 1,
+      "stop_exclusive": 22
+    },
+    {
+      "base": 4,
+      "from_step_0": {
+        "0": 29,
+        "1": 83,
+        "2": 68,
+        "3": 44,
+        "4": 20,
+        "5": 2,
+        "11": 4,
+        "16": 4
+      },
+      "from_step_1": {
+        "1": 89,
+        "2": 80,
+        "3": 48,
+        "4": 22,
+        "5": 5,
+        "11": 5,
+        "16": 5
+      },
+      "latest_positive": [
+        199,
+        211,
+        223,
+        235,
+        247
+      ],
+      "sharp_bound": 16,
+      "start": 1,
+      "stop_exclusive": 255
+    }
+  ],
+  "patterns": {
+    "jobs": 132,
+    "statuses": {
+      "palindrome_found": 38,
+      "proved_by_symbolic_block_family": 13,
+      "proved_by_symbolic_family": 13,
+      "unresolved_within_limit": 68
+    }
+  },
+  "repdigits": {
+    "cases": 224,
+    "exponents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      16,
+      31,
+      63
+    ],
+    "largest_seed_digits": 16,
+    "outcomes": {
+      "first_positive_hit": 58,
+      "merged_without_hit": 166
+    }
+  }
+}

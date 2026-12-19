@@ -1,0 +1,148 @@
+# Archive and local verification record
+
+## Archive verified on 19 December 2026
+
+Software Heritage accepted [Save Code Now request 2780210](https://archive.softwareheritage.org/api/1/origin/save/2780210/)
+for the [public Git repository](https://github.com/TabNahida/LychrelF).
+The task succeeded with a full visit. The [snapshot](https://archive.softwareheritage.org/api/1/snapshot/8b3c3c781ead640e32165a56189957a71765f53f/)
+resolves HEAD to refs/heads/main and that branch to
+[swh:1:rev:45c0a7e1795537237495476398fbc65dc23498c8](https://archive.softwareheritage.org/swh:1:rev:45c0a7e1795537237495476398fbc65dc23498c8/).
+The [revision metadata](https://archive.softwareheritage.org/api/1/revision/45c0a7e1795537237495476398fbc65dc23498c8/)
+gives directory `5da9776a7d4cd08182a16c378d2fa9ad2e5f5be7`, identical to
+the Git tree. The [receipt](../results/software_heritage.json) records
+the comparison fields. This archive identifies the public files as
+they stood at that commit. Later work in the working directory, including
+the external checker supplement, has a separate provenance.
+
+See the [archive API](https://archive.softwareheritage.org/api/1/origin/save/doc/)
+and the [ethical charter](https://www.softwareheritage.org/legal/users-ethical-charter/).
+Archival provides a stable source reference. No result is certified by the archive.
+
+## Reproduce the proof bundle
+
+~~~sh
+python3 -B scripts/package_coded.py --replay
+cd build/release
+sha256sum -c LychrelF-coded-45c0a7e17955.zip.sha256
+~~~
+
+The [packer](../scripts/package_coded.py) reads 15 named blobs from
+the Git object database. It checks the Git tree against the receipt
+and the proof digest against three reports. The compact ZIP contains
+these files, three later files for additional verification, a README,
+a provenance record and SHA256SUMS. Replay uses a clean directory and
+isolated Python imports. The ZIP carries no submission metadata.
+An optional `--creator 'Family name, Given names'` writes a separate
+local Zenodo metadata draft. This command has no upload operation.
+
+The [external check](../scripts/verify_coded_export.py) uses an installed
+Lean 4.35.0 release with elan, leanchecker, leanexport and Nanoda.
+It compiles the source, replays the module and exports the dependency
+closure of 17 explicit statements, checking the names and the exact
+axiom list. Lean replays the export from an empty environment.
+Nanoda independently checked all 3,137 declarations. Both rejected
+a copy in which the proof of `Coded.different_shells` was replaced
+by a sort. Removing `Quot.sound` from the permission list caused
+Nanoda to reject the unchanged export. See the [machine report](../results/coded_export.json).
+For inspection use `python3 -B scripts/verify_coded_export.py --keep build/release/lean-export`.
+The export is reproducible from source and omitted from the ZIP.
+
+## Local review only
+
+No Zenodo record, DOI, OEIS edit or new sequence was submitted.
+The [evidence review](release-evidence.md) distinguishes the formal
+theorems, additional finite computations, related work and unresolved
+questions. There is no priority or human-review attestation.
+
+* **Zenodo.** Follow the [deposit instructions](https://help.zenodo.org/docs/deposit/create-new-upload/),
+  [creator fields](https://help.zenodo.org/docs/deposit/describe-records/creators/),
+  [license fields](https://help.zenodo.org/docs/deposit/describe-records/licenses/),
+  [terms](https://about.zenodo.org/terms/), [policies](https://about.zenodo.org/policies/)
+  and [generative AI guidance](https://support.zenodo.org/help/en-gb/13-policies/227).
+  Review the actual human research contribution and the scope of the AI
+  assistance before considering a deposit. Confirm who created the work,
+  their permission to distribute it, the exact GPL version option and
+  attribution of previous results. The local draft uses the repository's
+  GPL version 3 text as the basis for a proposed `gpl-3.0-only` entry.
+  The draft discloses the role of AI in the mathematics and software.
+  Only responsible human creators or eligible organisations belong in the
+  citation. Machine checking alone cannot settle research provenance.
+* **OEIS.** Check the [real-name rule](https://oeis.org/wiki/New_Users),
+  [contributor license](https://oeis.org/wiki/The_OEIS_Contributor%27s_License_Agreement),
+  [submission process](https://oeis.org/Submit.html) and
+  [AI guidance](https://oeis.org/wiki/Use_of_AI_for_OEIS_Submissions_is_Forbidden).
+  A registered human contributor must understand and verify material
+  they submit. Review [A077404](https://oeis.org/A077404) for relevance
+  to the explicit ternary proof and [A126116](https://oeis.org/A126116)
+  for the base-six orbit interpretation. The former evidence does not
+  determine the least ternary Lychrel number. No complete AI-written
+  comment or reply to an editor is supplied.
+
+## Local growth and source packages
+
+The local [packer](../scripts/package_local.py) also produces a compact
+growth supplement and a full checkpoint. The commands below stay on
+the local machine with the required tools already installed.
+
+~~~sh
+python3 -B scripts/package_local.py growth --replay
+python3 -B scripts/check_one_run_checkpoint.py
+python3 -B scripts/package_local.py source --replay
+~~~
+
+The growth supplement includes both Lean sources, the exported
+dependency closure for the five [growth statements](two-pair-growth.md),
+the checker configuration and statement text, the [integer cycle
+mean code](growth-means.md) and the reports. [Lean and Nanoda](../results/growth_export.json)
+checked 3,451 declarations. There are shared arithmetic dependencies
+with the earlier proof bundle. Adding the two declaration counts
+would overcount. The controls used a false proof term and a missing
+axiom permission. Both checks failed as required.
+
+The source ZIP has the first twelve hexadecimal digits of the SHA-256
+of `results/one_run_checkpoint_verification.json` in its name.
+That checkpoint is tied to the earlier research manifest.
+Each source file is checked against its digest before inclusion.
+ZIP members have fixed ordering, permissions and timestamps. Each
+package has a separate SHA-256 file. Extracted files can be checked
+using SHA256SUMS from the top directory inside the ZIP. The source
+archive adds LOCAL-REPLAY.md for the [native and Lean replays](native-search.md).
+Large census reruns are separate. Building a ZIP with a stale source
+fails before replacing an existing package.
+
+The source archive excludes Git history, draft platform metadata,
+compiled binaries and scratch files. It includes post-archive work
+that has no Software Heritage identifier. The local packages have
+not been submitted to a platform.
+
+## Combined local proof archive
+
+The combined package includes the [179 named results](formal-suite.md),
+the [209 selected seeds](catalogue-lean.md), all exported dependencies,
+the sources needed to recompile the proofs, the digit table and
+the [even-base checks](power-entrance.md), [two first-check conventions](positive-steps.md),
+[all-base inverse tests](five-chains.md) and [six-digit rank checks](six-cuts.md). There are
+twelve catalogue exports and one joint export. The shared checker
+lemmas appear repeatedly. The proofs archive and the research
+snapshot have different contents and independent checksums.
+
+Run these steps in a full source tree with the tools installed.
+The first two commands can take minutes. For concurrent batches use
+`--workers 3` on the catalogue command and the packer if memory permits.
+
+~~~sh
+python3 -I -B scripts/verify_formal_suite.py --keep build/release/joint-export
+python3 -I -B scripts/verify_catalogue_export.py --keep build/release/catalogue
+python3 -I -B scripts/catalogue_digits.py build/release/catalogue/starts.tsv --make
+python3 -I -B scripts/package_local.py proofs --replay
+~~~
+
+The proof archive's filename uses the first twelve hexadecimal digits
+of the SHA-256 of the sorted compact JSON mapping member paths to
+digests before adding SHA256SUMS. Use the separate `.zip.sha256` file
+for the byte digest of the complete ZIP. The packer verifies the input
+bindings before replacing an archive. Replay verifies every member,
+checks the saved exports, recompiles all the Lean sources in fresh
+directories, checks the integer controls and verifies all member
+hashes again. The source snapshot replay includes fresh generation
+of the proof batches from the original witnesses.

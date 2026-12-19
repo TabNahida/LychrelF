@@ -1,0 +1,4644 @@
+{
+  "census": {
+    "bases": [
+      3,
+      7,
+      15,
+      31,
+      63,
+      127,
+      255,
+      511,
+      1023,
+      2047,
+      4095,
+      8191,
+      16383,
+      32767,
+      65535,
+      131071,
+      262143,
+      524287,
+      1048575
+    ],
+    "class_totals_by_width": [
+      0,
+      0,
+      38,
+      57,
+      18348044,
+      4718471
+    ],
+    "native_sha256": "fa3ca3fed381f09a3221d29de9e28566bc9d84693d9c00eb79fc323f11fc01a3",
+    "through": 1048576
+  },
+  "controls": [
+    {
+      "base": 2,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        1
+      ],
+      "depth": 2,
+      "leading_coefficient": "1",
+      "literal": true,
+      "native_sha256": "6e6fd1b35539cdf2230276a003d62757b2f98efb5ba727fa45eead8ae106b6c8",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "total": 5
+    },
+    {
+      "base": 3,
+      "counts": [
+        0,
+        0,
+        3,
+        7,
+        23,
+        19,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "203/128",
+      "literal": true,
+      "native_sha256": "98974af4b46fdc0993b048e3d3fd8917d95401bcaddf4bb2b77f39529ab525f4",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        7,
+        3
+      ],
+      "total": 53
+    },
+    {
+      "base": 4,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        14,
+        36,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": true,
+      "native_sha256": "90a8009605020fd84cb10fc7756fc7c5220d481b71d6b5ae2a2d7c0bf01ad843",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 51
+    },
+    {
+      "base": 5,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        134,
+        146,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "421/256",
+      "literal": true,
+      "native_sha256": "3892a3573297681e5e96de04dc9365cffb15eb9d2bf000b832cded0565bc95aa",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        15,
+        5
+      ],
+      "total": 281
+    },
+    {
+      "base": 6,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        36,
+        150,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": true,
+      "native_sha256": "e3a86540bab601d1bf99f369e4bf59706e6198935bfe301effa7d2fa8642a5a3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 187
+    },
+    {
+      "base": 7,
+      "counts": [
+        0,
+        0,
+        7,
+        31,
+        241,
+        392,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "835/512",
+      "literal": true,
+      "native_sha256": "bf351eb92267fa684fffa871fcfcd30c5f66ace15da9c2e1b35979085c4b09e3",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        14,
+        5
+      ],
+      "total": 672
+    },
+    {
+      "base": 8,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        70,
+        392,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": true,
+      "native_sha256": "339a0b8746b8c4383b7d045a721474df841f9af96b5b5db79d1a6df555db23eb",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 463
+    },
+    {
+      "base": 9,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        812,
+        1024,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "3401/2048",
+      "literal": true,
+      "native_sha256": "f04ab600e4cbf1a9938b798e6d6057edf112414282d897846ed841aae87af181",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        31,
+        7
+      ],
+      "total": 1837
+    },
+    {
+      "base": 10,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        110,
+        810,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "098cbf7d5267b92d6403f8593cf5d13bdbdb5b7e9f41b26f03c8c32f014d1be4",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 921
+    },
+    {
+      "base": 11,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        633,
+        1761,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "52f9526de219a1b81d02e16b6788fbcb0e3d870e04b6eeec7911386cd5daa0c9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        15,
+        6
+      ],
+      "total": 2395
+    },
+    {
+      "base": 12,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        168,
+        1452,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "aefd20616aeed9af7c1b91a2d13bf23a114100d961e04b8c21307587f4ad0bb8",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1621
+    },
+    {
+      "base": 13,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        893,
+        3189,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "c208c5a6ccd9371f8f20256c5cce995edaa3bcf718b42f232d4db04f37be0bf1",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 4083
+    },
+    {
+      "base": 14,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        224,
+        2366,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1a87d7b1b701f5d69aecce9eec6d21ea6a058417c80d0f59b8409cbaca91f6aa",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 2591
+    },
+    {
+      "base": 15,
+      "counts": [
+        0,
+        0,
+        15,
+        127,
+        1623,
+        4655,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "3379/2048",
+      "literal": false,
+      "native_sha256": "9fe4190ca40453900ab18e482e2b3230b5d13401b6745961b8db42bc11d4fc43",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        21,
+        7
+      ],
+      "total": 6421
+    },
+    {
+      "base": 16,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        310,
+        3600,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "5eefb13a5a01cbb7893589723e1f91df1c983bbc3286fa858873a6726c401dc5",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 3911
+    },
+    {
+      "base": 17,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4552,
+        7492,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "27169/16384",
+      "literal": false,
+      "native_sha256": "6c39042382e26f5d4102c698a3e6543305c7426defca771a2e940517d3592851",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        55,
+        9
+      ],
+      "total": 12045
+    },
+    {
+      "base": 18,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        378,
+        5202,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "2eefa5a09bf4097ffe0697203b9e8afeb94d5f44536caf042ac0d823d57ae6dc",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 5581
+    },
+    {
+      "base": 19,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1929,
+        9819,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "d4e1d90c6faab60f0973932097b6282ad92f89ca32f72697fc1cbbf373380dfa",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 11749
+    },
+    {
+      "base": 20,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        490,
+        7220,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "28036c0393f843681ac4cf18a552111dd6fd62a96f039cbc9b37cd04d1f34831",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 7711
+    },
+    {
+      "base": 21,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2282,
+        14110,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "ef4e150e50db053dfeaa091780ba22923c9947ab1eaf1b3f3a35c28f308bc7e3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 16393
+    },
+    {
+      "base": 22,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        572,
+        9702,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "dc91c7075d5a0ecc7e07002ffa3c4ea1f1f3e1b065d11a30862b9f1ded2a0cda",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 10275
+    },
+    {
+      "base": 23,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4044,
+        17966,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "648febc35fecb85fff63eae8da994695948759d18860ee88c913a20c4dcc4750",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        21,
+        8
+      ],
+      "total": 22011
+    },
+    {
+      "base": 24,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        720,
+        12696,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "7d8af5a8a582ab1c4326a50119d1cae7ec2e7ee905aad78dd0cf1f7c2d0635dc",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 13417
+    },
+    {
+      "base": 25,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6003,
+        24471,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "df73b4decf90e413e1cd22fa5a827b8fc96a2b2e878b6dab149f9586ad56aebf",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        33,
+        8
+      ],
+      "total": 30475
+    },
+    {
+      "base": 26,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        806,
+        16250,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "aaf678289774f568ae3c6d1cdc735def8f390ed376f91bff4dfc49759e102a27",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 17057
+    },
+    {
+      "base": 27,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3830,
+        29065,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "aa85f44074b6824ce511cddd7365fd07030038b620a9eda26abaeea18547352b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 32896
+    },
+    {
+      "base": 28,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        980,
+        20412,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "16e2984466055c53bd7a6a12c974f12bf4761e1f4c0d1248cf41b1493a37818a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 21393
+    },
+    {
+      "base": 29,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4401,
+        37961,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "af921db7e25564f6a239787ed166470d3d96c43341f8802228e1062105861f35",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 42363
+    },
+    {
+      "base": 30,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1080,
+        25230,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "73ca3f5cb21b897f66be5f02c3e3f01088f9032d88087353cfe0f6495ff83997",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 26311
+    },
+    {
+      "base": 31,
+      "counts": [
+        0,
+        0,
+        31,
+        511,
+        9149,
+        44950,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "13587/8192",
+      "literal": false,
+      "native_sha256": "47248f00af7282f0f10c9cb01d61bb71bafd730013d1df17a4fa558ef31126a7",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        28,
+        9
+      ],
+      "total": 54642
+    },
+    {
+      "base": 32,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1302,
+        30752,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "e481b7c220d7185a966f2282701d034d2b7db7bce25d8c8dc60ae2628074d38a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1
+      ],
+      "total": 32055
+    },
+    {
+      "base": 33,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        23248,
+        57084,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "217169/131072",
+      "literal": false,
+      "native_sha256": "bed9190cd1b849312d01280ce925e225db814f9c718cc9b6ee656db67b7d6713",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        87,
+        11
+      ],
+      "total": 80333
+    },
+    {
+      "base": 34,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1394,
+        37026,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "81fba3f5e2fdaabb3555ee9b913a945a7f417da7e7f26720dc317aa5701779eb",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 38421
+    },
+    {
+      "base": 35,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6707,
+        64371,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "c0a0b030a443406ed475c7661794d176797959418f4d83df2992075ac3923d0b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        18,
+        6
+      ],
+      "total": 71079
+    },
+    {
+      "base": 36,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1638,
+        44100,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "053eae69263e70f273644a587befde5bc857bf741a26eb9f4c6dc1c9d04bb535",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 45739
+    },
+    {
+      "base": 37,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        7052,
+        79794,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "aa3c71114c83867be22140d63528587a4e475c70ccb9cd40db62cdeecc7505a3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 86847
+    },
+    {
+      "base": 38,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1748,
+        52022,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "332079b4e6fee242db5ced23c274c93345588d4643d7d3b138687bfb0e9dc10a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 53771
+    },
+    {
+      "base": 39,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        11602,
+        91308,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "d298b022aa5921b977e3ef512dca523221e2349114de5a5f7751f52743ef959a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        24,
+        8
+      ],
+      "total": 102911
+    },
+    {
+      "base": 40,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2050,
+        60840,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d730c40d49bc7794baa342b4f68197d22763e19530ff32d249149e1617b28929",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 62891
+    },
+    {
+      "base": 41,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        15918,
+        110460,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "cb525ef3d737f20dcdc454efa7b4b72d76ba6fd8110d0b6494eb351c22dca4f6",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        33,
+        8
+      ],
+      "total": 126379
+    },
+    {
+      "base": 42,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2142,
+        70602,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "ba29505bbea82625f1e2fdea7d7f32f8fa3cd1da8ee505016c2647d84389596a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 72745
+    },
+    {
+      "base": 43,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        9581,
+        120609,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "ff4e4e3f3ba2906f3d337a739bc6441e5b6515a7f88ffe9900c6017a4a320a7a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 130191
+    },
+    {
+      "base": 44,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2464,
+        81356,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "590332dd7f03af633ecf511f22b454c76cabe4e2cde460930baf9a5b64b919ae",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 83821
+    },
+    {
+      "base": 45,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        10567,
+        144661,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "78bd8390f9fdc9c0bd096574b072bd412342740c5cf40220f73834d4ea582e31",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 155229
+    },
+    {
+      "base": 46,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2576,
+        93150,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "001bd8255dcf580e6e18f2d68dc7e797f4f963b1cb9c6a2c4a5968f0c1260ac7",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 95727
+    },
+    {
+      "base": 47,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        22040,
+        162157,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "3379/2048",
+      "literal": false,
+      "native_sha256": "f3fbd2084d5f6a3215a97de73b3c3ec7387505971cab69ee64463af15b4a4d4c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        27,
+        10
+      ],
+      "total": 184198
+    },
+    {
+      "base": 48,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2976,
+        106032,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d703498e673490f64d951944d887252ae817f4f0472f1dd4a2e5bb15c566c15b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1
+      ],
+      "total": 109009
+    },
+    {
+      "base": 49,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        36701,
+        189579,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "27169/16384",
+      "literal": false,
+      "native_sha256": "82f8e3535d266bba3416ea04302b11dbad00a29db216c8e8b91456111a89f851",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        57,
+        10
+      ],
+      "total": 226281
+    },
+    {
+      "base": 50,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3050,
+        120050,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "f9730b8e34a9c3f892e512b742dddcaa9172181b8c0fbbcd17c08d72514d5242",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 123101
+    },
+    {
+      "base": 51,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        13917,
+        202651,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "c95d618ad092d1dcb39d17ee9238e8d68f03693a15ba52160cffe978d10591ca",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 216569
+    },
+    {
+      "base": 52,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3458,
+        135252,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "77434fb1d764b725a770b1becc9b4b24448eb250e4ebe3a37125f8f9c367152c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 138711
+    },
+    {
+      "base": 53,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        14444,
+        237614,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "48ad50db362190020106a77d9b99e3e781ce37ad08cd77f8d963810ec21072d9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 252059
+    },
+    {
+      "base": 54,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3564,
+        151686,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "139b6a38a0a0475020f486edda343d49600a1f0bdbef20c75b671588619a51ed",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 155251
+    },
+    {
+      "base": 55,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        22940,
+        260498,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "4196dea467e5222014b7637238324809681b096326d0475afbbc440c2691245f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        21,
+        8
+      ],
+      "total": 283439
+    },
+    {
+      "base": 56,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4060,
+        169400,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "31280409fa2c308ed7788ce32bf9ab5a6f549048d6854a96bfa95cf47c36ba4c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 173461
+    },
+    {
+      "base": 57,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        30790,
+        299803,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "2e9c48e3e0d21d2caedad9a997de9c249403d11981043d33822d0794533f5703",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        34,
+        8
+      ],
+      "total": 330594
+    },
+    {
+      "base": 58,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4118,
+        188442,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1c238ccfdf5f79162c748d914170e41391dd533875c713fecbb29d1d1b524a3e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 192561
+    },
+    {
+      "base": 59,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        18264,
+        315369,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "37d5d6743de7903f753028fa6a7fe064c45999b0d3ccf7ae0e976ab8242d14b2",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 333634
+    },
+    {
+      "base": 60,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4620,
+        208860,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b74e466c49962768d181e9a46e78a24f815a7b4564f03d9cbc27a3571f806718",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 213481
+    },
+    {
+      "base": 61,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        19391,
+        363705,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "29f32f6682fb158ab61e178c675cc4da4fe00428dd196cf56101ec5cef154e85",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 383097
+    },
+    {
+      "base": 62,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        4712,
+        230702,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "9bafe3bd217ed2c591d22eada2a262efefa21114ca027c0047515ab34a77e647",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 235415
+    },
+    {
+      "base": 63,
+      "counts": [
+        0,
+        0,
+        63,
+        2047,
+        47071,
+        395157,
+        1
+      ],
+      "depth": 12,
+      "leading_coefficient": "54483/32768",
+      "literal": false,
+      "native_sha256": "6ff4b6e2a08c1a7544c1e53c9335c9487413bdc577e1175b38b95265765904d4",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        35,
+        11
+      ],
+      "total": 444339
+    },
+    {
+      "base": 64,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        5334,
+        254016,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1eff0ded3fcbb3378101499b5ef3aca31d2564bb85c86e8138e697dbdaf2b53b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        1
+      ],
+      "total": 259351
+    },
+    {
+      "base": 65,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        113008,
+        445356,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "1736881/1048576",
+      "literal": false,
+      "native_sha256": "d5e5c0112b46548076cf014763241405ced864812e73516459ecddf19ce55fd5",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        127,
+        13
+      ],
+      "total": 558365
+    },
+    {
+      "base": 66,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        5346,
+        278850,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "3fbebb11577159e98b454c8ea9343ef62f75c0284ee6dd82f3afecd38961f701",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 284197
+    },
+    {
+      "base": 67,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        24464,
+        463635,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "5f3c1df483d28af66b877999a38068d7c5abbad73f08e35aa9a654df6e865cc9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 488100
+    },
+    {
+      "base": 68,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        5950,
+        305252,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1f1050404a10067421683bd0949e9523bc948ae3c0224f9d791594040db5f059",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 311203
+    },
+    {
+      "base": 69,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        24458,
+        527986,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "cd909e39402b17cc3469e3aba898ecbc9bb69fc8e8067698d0aceebb6f361b08",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 552445
+    },
+    {
+      "base": 70,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6020,
+        333270,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "3d5e689a66fb34ce3c18c5ad91eea5d0f23365a597df3b9b1a44ada853150948",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 339291
+    },
+    {
+      "base": 71,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        38232,
+        565616,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "f7460c15e0a1bf340c439ee1b4da78842784081328438c12e38baf58a7ea974f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        24,
+        8
+      ],
+      "total": 603849
+    },
+    {
+      "base": 72,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6750,
+        362952,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "72c546008c9440a146eff8dacafa3e8c34a40d6785f9ce02a7268a8736131f29",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 369703
+    },
+    {
+      "base": 73,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        50282,
+        633312,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "2619d1626497470f8d0a6ce192445fcdafa25b4e5c0cb64563550f9ec4ab4902",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        34,
+        8
+      ],
+      "total": 683595
+    },
+    {
+      "base": 74,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        6734,
+        394346,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "7306a575bb1cbe3d1df72b1fbdef2e799144e90cad84dae036accf82b942e3f9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 401081
+    },
+    {
+      "base": 75,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        29319,
+        652321,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "1b3fd2ea98df62d74d41ad986679b6d496952dd45c2269b780f2ea29c8a35655",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 681641
+    },
+    {
+      "base": 76,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        7448,
+        427500,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "dcf50fd61bbe71f09041266b54c74b27dd97f5431fc85220cc1adc6bb23d7abc",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 434949
+    },
+    {
+      "base": 77,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        30873,
+        735509,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "3399279ab94447311a69f726eac49329635d8a910c11044e5afe79e7b46bd521",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 766383
+    },
+    {
+      "base": 78,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        7488,
+        462462,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d234e6a1d6c1ba384cd60948b8641369ee6148dabf1eca616f987b40f3e388ce",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 469951
+    },
+    {
+      "base": 79,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        62385,
+        787547,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "3379/2048",
+      "literal": false,
+      "native_sha256": "f57598e4f92ca431a44ceaa18c5ac2796f93eacd1f2e4bc97a5c700493a85f8e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        29,
+        10
+      ],
+      "total": 849933
+    },
+    {
+      "base": 80,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        8370,
+        499280,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "e67516fde6409b0e3356ccce0a39cf036e54b1f012b582147349472ff4caa781",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1
+      ],
+      "total": 507651
+    },
+    {
+      "base": 81,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        99536,
+        866160,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "27169/16384",
+      "literal": false,
+      "native_sha256": "7d3ea74ccc861785a3642387bfa1eb80aa9e19660b8de6532f1c0032dfe6a87d",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        57,
+        10
+      ],
+      "total": 965697
+    },
+    {
+      "base": 82,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        8282,
+        538002,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "56b448245871d8295c2ea2430b644ecbe6f391aead95777f7aa42f4514af6e27",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 546285
+    },
+    {
+      "base": 83,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        36875,
+        886299,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "333d44d841841da83bc02f69686d6cffa175a4f9b9c7a9939f9054a3d64c30a3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 923175
+    },
+    {
+      "base": 84,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        9114,
+        578676,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "00d57394805d975c2ec9f7170f3319eeaea83f8e83d62f82b8f664bea6c2de62",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 587791
+    },
+    {
+      "base": 85,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        37094,
+        991326,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "26440163501a917a6bfb63e3222d1b20e2d4ad7b2ff7ddacf876143c3029a607",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 1028421
+    },
+    {
+      "base": 86,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        9116,
+        621350,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "858bf3d441f5bd1b0e8380879911688a9ec1173dc9dab23a86fee6cf14b2f447",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 630467
+    },
+    {
+      "base": 87,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        57280,
+        1046742,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "a7816931b997e31b9cf8e7d5644f828ce35c894d96bdc5ac12c94171079d805f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        21,
+        8
+      ],
+      "total": 1104023
+    },
+    {
+      "base": 88,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        10120,
+        666072,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "167a8b5aac37adb105baed6bfb5ffdf15ec5cb744966e06a0eddf37b99346e5f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 676193
+    },
+    {
+      "base": 89,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        74577,
+        1151799,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "0c8cbaef12363f3111e1054135023aad447f5564f8e74bdf4ee1ca8094c5cbf9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        34,
+        8
+      ],
+      "total": 1226377
+    },
+    {
+      "base": 90,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        9990,
+        712890,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "22f0fc993b13de65147936372b6b635cf04b18ba27dbf24830423a4cdd507bfa",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 722881
+    },
+    {
+      "base": 91,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        43432,
+        1170441,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "c96214eb74ec0ea03ede12b842e2f5215cffca3bda88deccc46730ec21504866",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 1213874
+    },
+    {
+      "base": 92,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        10948,
+        761852,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1a84ec9e75b27b310dec5ad7da2a960b400645079be7de47785a6b0f69620f76",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 772801
+    },
+    {
+      "base": 93,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        45013,
+        1300489,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "62b4ced7931fa3ad1c971866cc21308f0ccae40e69c22f1cc644bdf2abc5f751",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 1345503
+    },
+    {
+      "base": 94,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        10904,
+        813006,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "59b8db4b5bbb24aa1892517cca89aeb8408a53324c5f00ad2e2ef77ecad44df5",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 823911
+    },
+    {
+      "base": 95,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        111364,
+        1379700,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "13587/8192",
+      "literal": false,
+      "native_sha256": "875be7f59313de299e3aa9291c4f088c9a35451efabb20e28287d56bb29a262e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        33,
+        12
+      ],
+      "total": 1491065
+    },
+    {
+      "base": 96,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        12096,
+        866400,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b8ef8bee0322a8222e06f6140916f373efc780fcccc7bb3458ba7fa6dfd291aa",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        1
+      ],
+      "total": 878497
+    },
+    {
+      "base": 97,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        197113,
+        1490787,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "217169/131072",
+      "literal": false,
+      "native_sha256": "d5ce355be81696bbc9c7bd32940064bd551d1a2b882867e227361b327c32f0bb",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        89,
+        12
+      ],
+      "total": 1687901
+    },
+    {
+      "base": 98,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        11858,
+        922082,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "796fcdf7588e30c90c9c2811e6497cfa80f460ea608b83468608a7004bb13b59",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 933941
+    },
+    {
+      "base": 99,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        53698,
+        1509619,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "a13633ba7d873510fb39eda72df2ab51f814e39df460dde970ec158ac0d92914",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        19,
+        6
+      ],
+      "total": 1563318
+    },
+    {
+      "base": 100,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        12950,
+        980100,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "241cdb9efaf225ca9a5220d475c799d0ecf492f493dce1e08a5698ea6ea460a5",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 993051
+    },
+    {
+      "base": 101,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        52352,
+        1668050,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "525167897101077ed4365c43e525f650803955014328c57b853adeb7e5669830",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 1720403
+    },
+    {
+      "base": 102,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        12852,
+        1040502,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b417bcb234558e173b0233a8087eb6d74cf22b8e5ff71924efb4e18474e85eff",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1053355
+    },
+    {
+      "base": 103,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        80389,
+        1743956,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "ed51bbade8cf3162bb0649a3b2f62997d1dbca5528b527f118ab856f4e8dd5c7",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        25,
+        8
+      ],
+      "total": 1824346
+    },
+    {
+      "base": 104,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        14170,
+        1103336,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "90b9e8849283979f56d1421624788aeec83d2a9fe74eebfd3fdb8f468c40be31",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 1117507
+    },
+    {
+      "base": 105,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        103590,
+        1896076,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "e08d43d2a042f0a465116186eb0aea8f094f003531f2c73b83d832f72de9bf7a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        35,
+        8
+      ],
+      "total": 1999667
+    },
+    {
+      "base": 106,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        13886,
+        1168650,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "eacb3edc589d5b6cb0c80a115431f9318906ba34629df76288a80f766f6b1c77",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1182537
+    },
+    {
+      "base": 107,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        59435,
+        1908705,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "9c03e760278f69b5c4101a07a47ffe781f314a6bfd415aa950d6c0ca0dfb59dc",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        18,
+        6
+      ],
+      "total": 1968141
+    },
+    {
+      "base": 108,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        15120,
+        1236492,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "6105b3ebb953dc1cb3bc035e1311832ace8aed83b4b7e5b30da682c79b1e999b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1251613
+    },
+    {
+      "base": 109,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        61811,
+        2099061,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "f45c09443cf130cd0126f18815aa32569e7d118b8ed705a8c569902a63fd4615",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 2160873
+    },
+    {
+      "base": 110,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        14960,
+        1306910,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "c9719723cc5803b1f92ac59a6335b1970d3715c0874a2a91f1b0d0e94b584bea",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1321871
+    },
+    {
+      "base": 111,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        122244,
+        2205209,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "3379/2048",
+      "literal": false,
+      "native_sha256": "d38292e8189ce162e6c7e3bf11786a1f603c364528693a9e4ec25ce228747d1e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        27,
+        10
+      ],
+      "total": 2327454
+    },
+    {
+      "base": 112,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        16492,
+        1379952,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "68dedbb9d4ab4b306ce999c94f030d8c081b52c1a9cdfd4e690bd80968d301e9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1
+      ],
+      "total": 1396445
+    },
+    {
+      "base": 113,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        193357,
+        2363263,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "27169/16384",
+      "literal": false,
+      "native_sha256": "5347c64e64a439d145a0190af09fb9aa47e0ca118ac6b03d138a1ad4a46f6be0",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        57,
+        10
+      ],
+      "total": 2556621
+    },
+    {
+      "base": 114,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        16074,
+        1455666,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "e987737c91c845dbda4587bdedca1412ea83e602ac8379f1764e8475608448c2",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1471741
+    },
+    {
+      "base": 115,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        70803,
+        2372571,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "a5245f46490bb3eb4afb44ebfb3f44c3fbcda542cd958230d49c2f3a68558c11",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 2443375
+    },
+    {
+      "base": 116,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        17458,
+        1534100,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d2154d16e754a4ad9c186c8ddb641be5bebf9126053e3fb25912a85468f1da87",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1551559
+    },
+    {
+      "base": 117,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        70232,
+        2598574,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "3e2873a79b51cee74b313891a16b2740cb449864a826642252285b8ab4d1697a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 2668807
+    },
+    {
+      "base": 118,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        17228,
+        1615302,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "cabc553db542277f0cff103f7c94187f63e8ca15bf54d69c3ef9f382c7e20378",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1632531
+    },
+    {
+      "base": 119,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        107064,
+        2697338,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "835/512",
+      "literal": false,
+      "native_sha256": "5d9d5abd9f9ed66e4c02c5699a4e3d62128ff3f5710d1aa210269089ee3a7828",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        21,
+        8
+      ],
+      "total": 2804403
+    },
+    {
+      "base": 120,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        18900,
+        1699320,
+        1
+      ],
+      "depth": 5,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d9789cad9005224563139db6925a8ab9cf200b4ca0df994399f6460fd234a0ac",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        1
+      ],
+      "total": 1718221
+    },
+    {
+      "base": 121,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        137808,
+        2906955,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "3401/2048",
+      "literal": false,
+      "native_sha256": "6e6e71678edb873cf1943965f41d34de265cde7f8598ee843ffffc6f45e260d9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        34,
+        8
+      ],
+      "total": 3044764
+    },
+    {
+      "base": 122,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        18422,
+        1786202,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "13e00857ff70bdf8587e1f8778e4cad0308a2cf0ad3b6f03deb3b21bebb65a56",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1804625
+    },
+    {
+      "base": 123,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        79334,
+        2906089,
+        1
+      ],
+      "depth": 7,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "c34c4f0b80fa6ce09cf0794e63968a81baaa836dd0ee67a861826259c2fbcff0",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 2985424
+    },
+    {
+      "base": 124,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        19964,
+        1875996,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "229438233830f0a5d0fad7b448d1d436ca34ea668284cb2358863c39b360294b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1895961
+    },
+    {
+      "base": 125,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        81267,
+        3171641,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "a4b21075026f1ae282908f85e0bb3f4a2ab2fef58aab5db92576f7eb55c47836",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 3252909
+    },
+    {
+      "base": 126,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        19656,
+        1968750,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "a15181b11cf28e70d713dd895811661eb71e7bb864aff17ab4c6a3d41a21bd98",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1988407
+    },
+    {
+      "base": 127,
+      "counts": [
+        0,
+        0,
+        127,
+        8191,
+        229521,
+        3317748,
+        1
+      ],
+      "depth": 14,
+      "leading_coefficient": "218195/131072",
+      "literal": false,
+      "native_sha256": "1a1b66fd38e8728829fff70149135412c987639d1f28c24e917824b17d2901d7",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        42,
+        13
+      ],
+      "total": 3555588
+    },
+    {
+      "base": 128,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        21590,
+        2064512,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "04cb971ac3827e7765fba3a0caab31aa17c243563b06c4e0ce584479aed8559c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        7,
+        1
+      ],
+      "total": 2086103
+    },
+    {
+      "base": 129,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        533440,
+        3517964,
+        1
+      ],
+      "depth": 10,
+      "leading_coefficient": "13894001/8388608",
+      "literal": false,
+      "native_sha256": "89df3745c274d1e30e6ffca900d942ff0db55e2ab8e38554b5dc19fab212f0e6",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        175,
+        15
+      ],
+      "total": 4051405
+    },
+    {
+      "base": 252,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        82908,
+        15876252,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "ed98db2c55dab9e5bc018d394b523b4e0c592cf61809a093dbc9943d4521d2ac",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 15959161
+    },
+    {
+      "base": 253,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        332603,
+        26466489,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "bd6563c4dc86282ba7662e1af688b0d4dda85c475912a83735effc01e732ed8b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 26799093
+    },
+    {
+      "base": 254,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        80264,
+        16258286,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "dcbd94759a510fcee3d1b40bdf28722b77d488b2decd705b040951b7cf68c4e9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 16338551
+    },
+    {
+      "base": 255,
+      "counts": [
+        0,
+        0,
+        255,
+        32767,
+        1081043,
+        27214195,
+        1
+      ],
+      "depth": 16,
+      "leading_coefficient": "873299/524288",
+      "literal": false,
+      "native_sha256": "fdf3cf7b583ad1d4521820fd430ba6b13ea93359701229c97d8410e46679b473",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        49,
+        15
+      ],
+      "total": 28328261
+    },
+    {
+      "base": 256,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        86870,
+        16646400,
+        1
+      ],
+      "depth": 9,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "7897963c7b5579eb6e71ab5ebc96db9540676d6f853325249c5e9461dcf7548c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        1
+      ],
+      "total": 16733271
+    },
+    {
+      "base": 257,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        2466416,
+        27965132,
+        1
+      ],
+      "depth": 11,
+      "leading_coefficient": "111149809/67108864",
+      "literal": false,
+      "native_sha256": "cc8dea40aa7313946c461ae5c8f47ea9aef6ac46c7122e2190f2e6151fa15348",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        231,
+        17
+      ],
+      "total": 30431549
+    },
+    {
+      "base": 258,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        82818,
+        17040642,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "1999ac82b3df79429069d9b722130f6cc1db87ed9df4e66b985c895575ce5c06",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 17123461
+    },
+    {
+      "base": 259,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        365729,
+        27353619,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "deec0ebb916443a56b8ce06458ea6311bc91988b14b9412add5e9dc0280d312f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 27719349
+    },
+    {
+      "base": 260,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        88270,
+        17441060,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "aa393217a98051d6d9685c903b59ed723cc65c26fc02fac0f669062a3022a058",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 17529331
+    },
+    {
+      "base": 4092,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        21969948,
+        68484861852,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "ac55b2a0c15ea561a286bed803cf6e1f8f318d2c94cbdadb2b2a611d7f622041",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 68506831801
+    },
+    {
+      "base": 4093,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        86974763,
+        112719810489,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "cbf37b8fa3c77848bec56ddcdb990a89d2170444c88b5720ca922e117a72e23a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 112806785253
+    },
+    {
+      "base": 4094,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        20944904,
+        68585345006,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "a4af847907627ca3ce62cfe72b728c920f9d39de12e11f9354ce010ddb0929a3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 68606289911
+    },
+    {
+      "base": 4095,
+      "counts": [
+        0,
+        0,
+        4095,
+        8388607,
+        441343003,
+        114306086895,
+        1
+      ],
+      "depth": 24,
+      "leading_coefficient": "223688019/134217728",
+      "literal": false,
+      "native_sha256": "ad52a1a3d161cabe43026bc8daedd80bc86b01ce82cfdf3ac6bb9f3fa9aad610",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        77,
+        23
+      ],
+      "total": 114755822601
+    },
+    {
+      "base": 4096,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        22361430,
+        68685926400,
+        1
+      ],
+      "depth": 13,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "dd982dd0e40cb179372966a9ea5fa91eec1ddb48909c11ab715cb3dce71850bf",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        12,
+        1
+      ],
+      "total": 68708287831
+    },
+    {
+      "base": 4097,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        983158960,
+        113862077772,
+        1
+      ],
+      "depth": 15,
+      "leading_coefficient": "455266545649/274877906944",
+      "literal": false,
+      "native_sha256": "b74ee93382801c32a64f24eaaf2dbe809966af097bb8fc1555fd2e44c336abd9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        535,
+        25
+      ],
+      "total": 114845236733
+    },
+    {
+      "base": 4098,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        20985858,
+        68786606082,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "917c878db14c5f1a5c32ca9b8bdd35b11753ac140a1b34cc9dd54e5f0c2d5973",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 68807591941
+    },
+    {
+      "base": 4099,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        91617329,
+        109174169619,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "6ab6975d52563e58a0e45f8bc3c8301f63d808d4efbc3856171ebd20b598431e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 109265786949
+    },
+    {
+      "base": 4100,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        22055950,
+        68887384100,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "3d4f9a963bc033e3445d230e924b33df44a18579db89452dba6f9e9b2dbf5b2d",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 68909440051
+    },
+    {
+      "base": 1048572,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1443096166428,
+        1152906111512215452,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d1b97b474a5e7072f9020e67dac1b16bb836aa3cee4924438442f435383ffbd3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1152907554608381881
+    },
+    {
+      "base": 1048573,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        5707980144683,
+        1895996321992540089,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "472d520af9890896a7855934793590fe0853926119a89d50760686254aedfe8b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 1896002029972684773
+    },
+    {
+      "base": 1048574,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1374382718984,
+        1152912708535844846,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "f56b8f84acc47b0473a9583e54302cd52ad43e2d267829f1b7e615bc4842092f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1152914082918563831
+    },
+    {
+      "base": 1048575,
+      "counts": [
+        0,
+        0,
+        1048575,
+        549755813887,
+        50371330048043,
+        1921516599600742375,
+        1
+      ],
+      "depth": 40,
+      "leading_coefficient": "14660152939859/8796093022208",
+      "literal": false,
+      "native_sha256": "006988dd0faf2787ed8ac40352ab099cf676f5dd83792efcea23654fa14d46a7",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        133,
+        39
+      ],
+      "total": 1921567520687652881
+    },
+    {
+      "base": 1048576,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1466013406550,
+        1152919305584640000,
+        1
+      ],
+      "depth": 21,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b53ffee0f8936442b73fe5a333d5e3ce0c005c0f29822c7cdd92bb139bfeadb3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        20,
+        1
+      ],
+      "total": 1152920771598046551
+    },
+    {
+      "base": 1048577,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        111295372605488,
+        1909529219850655052,
+        1
+      ],
+      "depth": 23,
+      "leading_coefficient": "7638104968023506929/4611686018427387904",
+      "literal": false,
+      "native_sha256": "cd5e8597e4ef387f66abda6440df9298619911f7ce59fefbf8df89f07988ab8f",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        1527,
+        41
+      ],
+      "total": 1909640515223260541
+    },
+    {
+      "base": 1048578,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1374393204738,
+        1152925902658600962,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "9862f18405ddb69fc9de4bf9cd060f34e95ebce2a24d80fa71f408ab457297bd",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 1152927277051805701
+    },
+    {
+      "base": 1048579,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        5995539988529,
+        1828473852605235219,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "79b558c9ecce9dc04873bacb240aa595405e8bae45d08ae1044b0e9df675f7a0",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 1828479848145223749
+    },
+    {
+      "base": 1048580,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1443118186510,
+        1152932499757727780,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "c9e1337c97543fee9a09d94fa89357f7d51481ca0bb67ce8504c966990d45cdc",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 1152933942875914291
+    },
+    {
+      "base": 4294967292,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        24211351544130437148,
+        79228162256009920840783101852,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "3bc81951701d2145188f5019bfee741ebcae27e372b625144271906ab9ae938a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 79228162280221272384913539001
+    },
+    {
+      "base": 4294967293,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        95764542347825643563,
+        130293188813985865538270658489,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "aa06124bcf0476339525d3367a71bd73864e96f3abbe1d1ee70986e84c21a268",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 130293188909750407886096302053
+    },
+    {
+      "base": 4294967294,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        23058430064219652104,
+        79228162366690385094061850606,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "2519a5e1e9ba37cd54ccd97daa1b852b25dfbbaf5cb370d8f9ebb0c0687056d7",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 79228162389748815158281502711
+    },
+    {
+      "base": 4294967295,
+      "counts": [
+        0,
+        0,
+        4294967295,
+        9223372036854775807,
+        1384658726726806798403,
+        132046937090275410509752696795,
+        1
+      ],
+      "depth": 64,
+      "leading_coefficient": "245956587640870753619/147573952589676412928",
+      "literal": false,
+      "native_sha256": "1bc2e6c677bd37d14f95e9ee08059bc253fd1b1e56c148eeab8c9d69160fdf19",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        217,
+        63
+      ],
+      "total": 132046938484157509277709238301
+    },
+    {
+      "base": 4294967296,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        24595658756356134230,
+        79228162477370849450419814400,
+        1
+      ],
+      "depth": 33,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b1827c764ef3001c189d990ed073bee4d0bf4c8f75d8ab331611de276faeea6e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        32,
+        1
+      ],
+      "total": 79228162501966508206775948631
+    },
+    {
+      "base": 4294967297,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        3047812051137603712880,
+        131221644214210241012046320972,
+        1
+      ],
+      "depth": 35,
+      "leading_coefficient": "524886576657001236570113572849/316912650057057350374175801344",
+      "literal": false,
+      "native_sha256": "5094ecc7991a25d02df492d78c2721062a4e9dfcbcf9ddf6efcf3da86f129cee",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3975,
+        65
+      ],
+      "total": 131221647262022292149650033853
+    },
+    {
+      "base": 4294967298,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        23058430107169325058,
+        79228162588051313909856993282,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "127f9f833f81e6ba2d8ac619e63488ffd99b5bec684475b79f0e24cc2ae18d4e",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 79228162611109744017026318341
+    },
+    {
+      "base": 4294967299,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        100587897816906465329,
+        125650914195568429595466137619,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "fc5806f4977ae47a3a294418356f4026dc114a56acc6710f961e34d9d7853e8b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 125650914296156327412372602949
+    },
+    {
+      "base": 4294967300,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        24211351634324750350,
+        79228162698731778472373387300,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d32231c106eb00263e6bb5b30eb91ca9479e1da7f94d7e4488db5b151a2c15b9",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 79228162722943130106698137651
+    },
+    {
+      "base": 281474976710652,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        103986963299968495023061729308,
+        22300745198529513947260518590217925376868252,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "d06f1cc9a9ffd0f76fa85bfdc9aa3c735762923e519ca4f7925e373ac69e490a",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 22300745198529617934223818558712948438597561
+    },
+    {
+      "base": 281474976710653,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        411305578052559169678118748203,
+        36674272377269686010964937079490261611970489,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "d4db224d3dcdecd52ee695e262ea53a84b1803ddf0c39a6992cb64a923dd075b",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 36674272377270097316542989638659939730718693
+    },
+    {
+      "base": 281474976710654,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        99035203142828592404581318664,
+        22300745198529989316235604163858587665301486,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "0ebc3a5a9fe39cc8fee6d4bc48400ba60b7dfe20310f14d03ea6f2940042db17",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 22300745198530088351438746992450992246620151
+    },
+    {
+      "base": 281474976710655,
+      "counts": [
+        0,
+        0,
+        281474976710655,
+        39614081257132168796771975167,
+        9036962286783245818572354617443,
+        37167908664215209548773664484428583113064395,
+        1
+      ],
+      "depth": 96,
+      "leading_coefficient": "1056375500190190604963965916499/633825300114114700748351602688",
+      "literal": false,
+      "native_sha256": "7d349f90ef659e5f64fb768b59333ac1805619e79ad204c8fb5e85e813a10dc1",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        329,
+        95
+      ],
+      "total": 37167908664224286125141704862697427216367661
+    },
+    {
+      "base": 281474976710656,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        105637550019018553841438512470,
+        22300745198530464685210689744254649394790400,
+        1
+      ],
+      "depth": 49,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b8e08da3a94a5a23d1b992df7891ca73e7d0c16b38b3e84193df00810c72acdd",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        48,
+        1
+      ],
+      "total": 22300745198530570322760708762808490833302871
+    },
+    {
+      "base": 281474976710657,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        19851056274407597239307145721456,
+        36935609235066559154442009522077043724211532,
+        1
+      ],
+      "depth": 51,
+      "leading_coefficient": "147742436940265378312674133557139819907252209/89202980794122492566142873090593446023921664",
+      "literal": false,
+      "native_sha256": "f393b6bf46f6e5151514c37b837f74c7e4ddc1df16bb36a90920ed75da7050ae",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        9031,
+        97
+      ],
+      "total": 36935609235086410210716417119316350869932989
+    },
+    {
+      "base": 281474976710658,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        99035203142831407154348425218,
+        22300745198530940054185775331406110565335042,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "5cdec6cf9ec909a4c1862e4f18c9a9b2e3445242510206e6634e1f66453ba9d2",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 22300745198531039089388918162813264913760261
+    },
+    {
+      "base": 281474976710659,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        432021730897493029809742151729,
+        35367588088295553931237667249905087388057619,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "08af5baf9c0fa87d86cd6e09e50b365d207c229fe2538bb4c62189529dc84c9c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 35367588088295985952968564742934897130209349
+    },
+    {
+      "base": 281474976710660,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        103986963299974405997572653070,
+        22300745198531415423160860925312971176935460,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "532b7a6d5a510af7d5e9c42930618349f32b32c3be297e7864cdfbf043e76ea3",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 22300745198531519410124160899718968749588531
+    },
+    {
+      "base": 576460752303423484,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        436152936116925513734917475937550364,
+        191561942608236102642495393146583130258966579014270876,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b3cefeaaeb5287dd7c1cce0eade7a08725af687ae446ce242983ad3bb3099a0c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 191561942608236103078648329263508643993884054951821241
+    },
+    {
+      "base": 576460752303423485,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1725140631248196462321463633299636267,
+        315029600929950780045614269512397122062539047590428601,
+        1
+      ],
+      "depth": 6,
+      "leading_coefficient": "421/256",
+      "literal": false,
+      "native_sha256": "54fb966e662059d3c751a82ba3bb59c44bac758d916310208527cbdabf2316dd",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        16,
+        6
+      ],
+      "total": 315029600929950781770754900760593584384002680890064869
+    },
+    {
+      "base": 576460752303423486,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        415383748682786206535444816365355016,
+        191561942608236104636337386823956914250404068084154350,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "34a3eded1a2fce6348d652937c583ed0b3b087d22b8db892c2e1342309cf9528",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 191561942608236105051721135506743120785848884449509367
+    },
+    {
+      "base": 576460752303423487,
+      "counts": [
+        0,
+        0,
+        576460752303423487,
+        166153499473114484112975882535043071,
+        46813748476550005822738135600196485241,
+        319269904347060166529296669645842646155456738335129536,
+        1
+      ],
+      "depth": 118,
+      "leading_coefficient": "4430759985949719575193102029660968275/2658455991569831745807614120560689152",
+      "literal": false,
+      "native_sha256": "2ffd9cb9f251d25ae645e2859fe1d977cdacb49672485da1ea5a46a1ae442c72",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        406,
+        117
+      ],
+      "total": 319269904347060213509198645668962953583028973370081336
+    },
+    {
+      "base": 576460752303423488,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        443075998594971956481680848819934550,
+        191561942608236106630179380501330712076899612436201472,
+        1
+      ],
+      "depth": 60,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "8f4ca6c52f4cce0555c9947e2fad3732e29906690e8a4a88b7005a2cd8659a15",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        59,
+        1
+      ],
+      "total": 191561942608236107073255379096302668558580461256136023
+    },
+    {
+      "base": 576460752303423489,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        102756708674150580490231439183064217024,
+        317274467444891053606999655110749237981044242742859084,
+        1
+      ],
+      "depth": 62,
+      "leading_coefficient": "1269097869779564210828006131858849794413650592468566001/766247770432944429179173513575154591809369561091801088",
+      "literal": false,
+      "native_sha256": "329d83f28a4677f391bded53df66c473295b1336ca918170d3f826517e8d4aa8",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        13695,
+        119
+      ],
+      "total": 317274467444891156363708329261329728212483425807076109
+    },
+    {
+      "base": 576460752303423490,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        415383748682786212300052339399589890,
+        191561942608236108624021374178704523738453212070412290,
+        1
+      ],
+      "depth": 3,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "b71b010adfc5ce4bdcccd9192cd75507acbd06044ff366507064b26d5f626b8c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      "total": 191561942608236109039405122861490736038505551470002181
+    },
+    {
+      "base": 576460752303423491,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1812030473990240254410421879753932849,
+        303805268355249455161674705408544746648915919159427091,
+        1
+      ],
+      "depth": 8,
+      "leading_coefficient": "203/128",
+      "literal": false,
+      "native_sha256": "bffc903c17b64892c46e795cf62e2b68c4edbdca26ce040fc99787814aeb7abd",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        17,
+        6
+      ],
+      "total": 303805268355249456973705179398785001059337798913359941
+    },
+    {
+      "base": 576460752303423492,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        436152936116925525840593274309443598,
+        191561942608236110617863367856078349235064866986786852,
+        1
+      ],
+      "depth": 4,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "efe0ecdd38e8a9f6749296a4952f643615f5490f7f4408cce71bcf7d75d0efed",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "total": 191561942608236111054016303973003875075658141296230451
+    },
+    {
+      "base": 1152921504606846975,
+      "counts": [
+        0,
+        0,
+        1152921504606846975,
+        664613997892457936451903530140172287,
+        190494987145925755880747137332957675643,
+        2554159234776481380751195203316170188391385490983485375,
+        1
+      ],
+      "depth": 120,
+      "leading_coefficient": "17723039943798878303078251127857567059/10633823966279326983230456482242756608",
+      "literal": false,
+      "native_sha256": "b2e363c6d4ea8df934bb098013abffb81a2aefcfa89a529e3dbe77d73f5758ec",
+      "rows": [
+        0,
+        0,
+        2,
+        3,
+        413,
+        119
+      ],
+      "total": 2554159234776481571910796347134384006743347858688180281
+    },
+    {
+      "base": 1152921504606846976,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1772303994379887828232566404493432150,
+        1532495540865888855699891035580477438964046506229760000,
+        1
+      ],
+      "depth": 61,
+      "leading_coefficient": "1",
+      "literal": false,
+      "native_sha256": "fa3b3c99bd886cb1bc47eca02ca952dfb597d88de2ab952de939f8c0230e2c3c",
+      "rows": [
+        0,
+        0,
+        0,
+        0,
+        60,
+        1
+      ],
+      "total": 1532495540865888857472195029960365267196612910723192151
+    }
+  ],
+  "scope": "Positive ancestors of the seven-digit A, continuing through palindromes.",
+  "sources": {
+    "native.py": "a0ef4e46a981620eb0b3caf1625c9ba2408dadabb473be3966768d638c6cba29",
+    "short_ancestors.cpp": "22fd8bcd4e7ff3d1459665413f461d5022f80eb44fb746515828044ad0820cc4",
+    "verify_power_ancestors.py": "a254e8ca479606b0254efdb2814392d150958ad9af9629619bf226c4b101c393",
+    "verify_short_ancestors.py": "754a73c9a1e5c406578aecf1a4456e8a06816fc9b59b7300734191175ea2ae5a"
+  }
+}

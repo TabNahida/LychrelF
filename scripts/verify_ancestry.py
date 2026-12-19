@@ -8,12 +8,12 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from lychrelf import ancestry, base6, ternary  # noqa: E402
 from scripts.verify_ternary import SHORT  # noqa: E402
+from scripts.native import executable  # noqa: E402
 
 REPORT = ROOT / "results/ordinary_ancestry.json"
 SOURCES = [ROOT / "scripts" / f"{name}_ancestry.cpp" for name in ("certify", "audit")]
@@ -33,16 +33,13 @@ def targets():
             yield f"{fam}{k}", 6, base6.phase("", k, 0, fam)
 
 
-def compiled_outputs(cases):
+def compiled_outputs(cases, bin_dir=None):
     text = "".join(f"{b} {target}\n" for _, b, target in cases)
-    with tempfile.TemporaryDirectory() as tmp:
-        answers = []
-        for path in SOURCES:
-            exe = Path(tmp)/path.stem
-            subprocess.run(["g++", "-std=c++20", "-O3", "-Wall", "-Wextra", path,
-                            "-lgmpxx", "-lgmp", "-o", exe], check=True)
+    answers = []
+    for path in SOURCES:
+        with executable(path.stem, bin_dir=bin_dir, gmp=True) as exe:
             answers.append(subprocess.check_output([exe], text=True, input=text))
-        check(answers[0] == answers[1], "inverse solvers disagree")
+    check(answers[0] == answers[1], "inverse solvers disagree")
     lines = iter(answers[0].splitlines())
     for name, b, target in cases:
         check(next(lines) == f"START {b} {target}", "wrong target")
@@ -105,11 +102,11 @@ def stats(b, target, rows):
                 rows_sha256=sha256(detail.encode()).hexdigest())
 
 
-def run():
+def run(bin_dir=None):
     known = {(b, w): data for b, m in ((3, 7), (6, 4)) for w, data in controls(b, m).items()}
     cases = list(targets()) + [("tiny", b, w) for b, w in known]
     tables = {}
-    for name, b, w, rows in compiled_outputs(cases):
+    for name, b, w, rows in compiled_outputs(cases, bin_dir):
         if name == "tiny":
             expected = known.pop((b, w))
             check(rows == expected, f"literal enumeration at {b}, {w}")
@@ -139,8 +136,9 @@ def run():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
+    parser.add_argument("--bin-dir", type=Path)
     args = parser.parse_args()
-    data = json.dumps(run(), indent=2)+"\n"
+    data = json.dumps(run(args.bin_dir), indent=2)+"\n"
     if args.write:
         REPORT.write_text(data)
     check(data == REPORT.read_text(), "ancestry result differs")

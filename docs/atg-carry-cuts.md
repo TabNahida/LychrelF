@@ -266,3 +266,10 @@ In total the [report](../results/atg_carry_cuts.json) covers
 lists. The cited ATG theorems themselves are external mathematical
 inputs. No numerical verification of a small graph could establish
 them.
+
+The [full-table approximation theorem](atg-entropy.md) measures
+relative error on all input coordinates. The
+[weighted entropy estimate](atg-digit-entropy.md) compares sums
+with actual ordered pairs. A different predicate on the
+[closed-walk seeds](paired-orbits.md) has its own
+[exact ranks](orbit-tensor.md) and [approximation bounds](orbit-entropy.md).

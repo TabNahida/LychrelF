@@ -1,0 +1,537 @@
+{
+  "base_seven_alternating_exterior": [
+    {
+      "cut": null,
+      "sum_and_destination": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "cut": [
+        -1,
+        0,
+        4,
+        1
+      ],
+      "sum_and_destination": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "cut": [
+        0,
+        0,
+        5,
+        1
+      ],
+      "sum_and_destination": []
+    },
+    {
+      "cut": [
+        -1,
+        1,
+        3,
+        0
+      ],
+      "sum_and_destination": [
+        [
+          9,
+          5
+        ]
+      ]
+    },
+    {
+      "cut": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "sum_and_destination": []
+    },
+    {
+      "cut": [
+        -1,
+        1,
+        6,
+        0
+      ],
+      "sum_and_destination": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ]
+      ]
+    },
+    {
+      "cut": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "sum_and_destination": []
+    },
+    {
+      "cut": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "sum_and_destination": [
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "cut": [
+        -1,
+        0,
+        1,
+        1
+      ],
+      "sum_and_destination": []
+    },
+    {
+      "cut": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "sum_and_destination": [
+        [
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "cut": [
+        0,
+        0,
+        -1,
+        1
+      ],
+      "sum_and_destination": [
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "base": 5,
+      "carries": "11010101101010010",
+      "cyclic_edges": 241855,
+      "cyclic_vertices": 38893,
+      "discovery_depth": 13,
+      "edges": 181987,
+      "expanded_edges": 991464,
+      "expanded_vertices": 157622,
+      "graph_sha256": "3bf023ba9dc1dc0ef98b7992d19ed69db222a21983159adbbd51b83f9fbe156e",
+      "overflow": "00011100110010011",
+      "parity": 0,
+      "terminal_edges": 4412,
+      "vertices": 28124
+    },
+    {
+      "base": 5,
+      "carries": "11010101101010010",
+      "cyclic_edges": 208856,
+      "cyclic_vertices": 31255,
+      "discovery_depth": 13,
+      "edges": 166961,
+      "expanded_edges": 875672,
+      "expanded_vertices": 131062,
+      "graph_sha256": "06dddf49926e4b1842eab92e47190c87258ba04a9a6fa0679688218b14a42f73",
+      "overflow": "00011100110010011",
+      "parity": 1,
+      "terminal_edges": 3675,
+      "vertices": 24473
+    },
+    {
+      "base": 7,
+      "carries": "100100",
+      "cyclic_edges": 4,
+      "cyclic_vertices": 4,
+      "discovery_depth": 2,
+      "edges": 4,
+      "expanded_edges": 13,
+      "expanded_vertices": 11,
+      "graph_sha256": "5429ce46173b6212e699c26cd9bc262aa2ec32c6ab1a20390c5eb082d0fc6111",
+      "overflow": "001001",
+      "parity": 0,
+      "terminal_edges": 0,
+      "vertices": 4
+    },
+    {
+      "base": 7,
+      "carries": "100100",
+      "cyclic_edges": 4,
+      "cyclic_vertices": 4,
+      "discovery_depth": 2,
+      "edges": 4,
+      "expanded_edges": 13,
+      "expanded_vertices": 11,
+      "graph_sha256": "5429ce46173b6212e699c26cd9bc262aa2ec32c6ab1a20390c5eb082d0fc6111",
+      "overflow": "001001",
+      "parity": 1,
+      "terminal_edges": 0,
+      "vertices": 4
+    },
+    {
+      "base": 7,
+      "carries": "100110110100110110",
+      "cyclic_edges": 182,
+      "cyclic_vertices": 48,
+      "discovery_depth": 2,
+      "edges": 177,
+      "expanded_edges": 1228,
+      "expanded_vertices": 264,
+      "graph_sha256": "605930b7775718ace774daa88ac0b91468d4d4913a5a47d19e9680e314ceb753",
+      "overflow": "001001001001001001",
+      "parity": 0,
+      "terminal_edges": 0,
+      "vertices": 47
+    },
+    {
+      "base": 7,
+      "carries": "100110110100110110",
+      "cyclic_edges": 182,
+      "cyclic_vertices": 48,
+      "discovery_depth": 2,
+      "edges": 177,
+      "expanded_edges": 1228,
+      "expanded_vertices": 264,
+      "graph_sha256": "727d6076456c4b80d4b093b2907658f490496b5c96b3041dd37b83ff26d0d185",
+      "overflow": "001001001001001001",
+      "parity": 1,
+      "terminal_edges": 0,
+      "vertices": 47
+    },
+    {
+      "base": 10,
+      "carries": "00111010011",
+      "cyclic_edges": 350,
+      "cyclic_vertices": 102,
+      "discovery_depth": 4,
+      "edges": 308,
+      "expanded_edges": 1133,
+      "expanded_vertices": 365,
+      "graph_sha256": "aea64ad1f54b4d55a83a0b3b0c7ae6c36637668e0ea14f4038214285359f7489",
+      "overflow": "00001110001",
+      "parity": 0,
+      "terminal_edges": 0,
+      "vertices": 84
+    },
+    {
+      "base": 10,
+      "carries": "00111010011",
+      "cyclic_edges": 164,
+      "cyclic_vertices": 53,
+      "discovery_depth": 4,
+      "edges": 141,
+      "expanded_edges": 481,
+      "expanded_vertices": 178,
+      "graph_sha256": "2321342b3d2b45c74e4bd8b2d1cd12a9cd9419b255c9879b6f64f2ed84912a45",
+      "overflow": "00001110001",
+      "parity": 1,
+      "terminal_edges": 4,
+      "vertices": 44
+    },
+    {
+      "base": 10,
+      "carries": "010100101011010100101011",
+      "cyclic_edges": 302,
+      "cyclic_vertices": 98,
+      "discovery_depth": 4,
+      "edges": 268,
+      "expanded_edges": 1463,
+      "expanded_vertices": 386,
+      "graph_sha256": "bcf3867c741fc3dc5ffb960b9a002b64abeab5115d91b18af4191838a070a73c",
+      "overflow": "000100010001000100010001",
+      "parity": 0,
+      "terminal_edges": 0,
+      "vertices": 84
+    },
+    {
+      "base": 10,
+      "carries": "010100101011010100101011",
+      "cyclic_edges": 302,
+      "cyclic_vertices": 98,
+      "discovery_depth": 4,
+      "edges": 268,
+      "expanded_edges": 1463,
+      "expanded_vertices": 386,
+      "graph_sha256": "5d2eb6608ec3ca29cb376d9021cc2c921ef4a6a7c57c36dc11a1b36adac02769",
+      "overflow": "000100010001000100010001",
+      "parity": 1,
+      "terminal_edges": 0,
+      "vertices": 84
+    },
+    {
+      "base": 14,
+      "carries": "0101",
+      "cyclic_edges": 72,
+      "cyclic_vertices": 28,
+      "discovery_depth": 4,
+      "edges": 72,
+      "expanded_edges": 359,
+      "expanded_vertices": 125,
+      "graph_sha256": "c070bd04036740b29efdae54d9381e20331d8b42da631d23290fcd5bf3b451e6",
+      "overflow": "0101",
+      "parity": 0,
+      "terminal_edges": 0,
+      "vertices": 28
+    },
+    {
+      "base": 14,
+      "carries": "0101",
+      "cyclic_edges": 72,
+      "cyclic_vertices": 28,
+      "discovery_depth": 4,
+      "edges": 72,
+      "expanded_edges": 359,
+      "expanded_vertices": 125,
+      "graph_sha256": "c070bd04036740b29efdae54d9381e20331d8b42da631d23290fcd5bf3b451e6",
+      "overflow": "0101",
+      "parity": 1,
+      "terminal_edges": 0,
+      "vertices": 28
+    },
+    {
+      "base": 14,
+      "carries": "0001011101",
+      "cyclic_edges": 7118,
+      "cyclic_vertices": 1900,
+      "discovery_depth": 12,
+      "edges": 6182,
+      "expanded_edges": 37916,
+      "expanded_vertices": 9784,
+      "graph_sha256": "8d98d1962ce4ae7d24c1c90dda564acad3d9e09ab585410474c89dee4da42d5c",
+      "overflow": "0010100101",
+      "parity": 0,
+      "terminal_edges": 52,
+      "vertices": 1690
+    },
+    {
+      "base": 14,
+      "carries": "0001011101",
+      "cyclic_edges": 9388,
+      "cyclic_vertices": 2222,
+      "discovery_depth": 12,
+      "edges": 7160,
+      "expanded_edges": 42788,
+      "expanded_vertices": 10434,
+      "graph_sha256": "1d705c3591b1c5b00cbd1d241c0eaa953f89e7f6a9ceada9d73ee88b8862b33b",
+      "overflow": "0010100101",
+      "parity": 1,
+      "terminal_edges": 8,
+      "vertices": 1720
+    },
+    {
+      "base": 7,
+      "cyclic_edges": 6,
+      "cyclic_vertices": 6,
+      "discovery_depth": 0,
+      "edges": 6,
+      "expanded_edges": 12,
+      "expanded_vertices": 12,
+      "exterior_cycle": [
+        [
+          -1,
+          0,
+          4,
+          1
+        ],
+        [
+          -1,
+          1,
+          3,
+          0
+        ],
+        [
+          -1,
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "graph_sha256": "4f8426191f959d9bb571eeed52abbba9286a0f26cadae0340249b4cee84a1d0b",
+      "output_digits": [
+        [
+          2,
+          1,
+          4,
+          4
+        ],
+        [
+          3,
+          3,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          6,
+          1
+        ],
+        [
+          4,
+          5,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          6,
+          5,
+          0,
+          5
+        ]
+      ],
+      "overflow": "01",
+      "terminal_edges": 0,
+      "vertices": 6
+    },
+    {
+      "base": 13,
+      "cyclic_edges": 128,
+      "cyclic_vertices": 61,
+      "discovery_depth": 5,
+      "edges": 117,
+      "expanded_edges": 522,
+      "expanded_vertices": 217,
+      "exterior_cycle": [
+        [
+          -1,
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "graph_sha256": "eefaacf9bbe59fd39f61031d90ce89b7684bf9f68d3fe938ca138d5a55ace162",
+      "output_digits": [
+        [
+          2,
+          2,
+          10,
+          5
+        ],
+        [
+          7,
+          8,
+          5,
+          2
+        ],
+        [
+          9,
+          9,
+          3,
+          6
+        ],
+        [
+          6,
+          6,
+          6,
+          0
+        ],
+        [
+          12,
+          11,
+          0,
+          11
+        ]
+      ],
+      "overflow": "01",
+      "terminal_edges": 0,
+      "vertices": 55
+    }
+  ],
+  "scope": "No center at any finite radius or positive joint winding",
+  "sources": {
+    "paired_graph.hpp": "8385b90dbcb4d90889e309ff1c945fa4c034e18012cddeeb84976c338e1400b4",
+    "temporal_center.cpp": "176e655d03c77eb1286ed98fabfe808346a30fbf8af88c8757e17c3bd6d8ee24",
+    "verify_temporal_center.py": "72215066b4f4ad3650bc80fc83110d8cbb0f6ca83d99db868dd93258ba1df9dd"
+  }
+}

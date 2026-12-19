@@ -1,0 +1,54 @@
+{
+  "lean_sha256": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "export_sha256": "72ce456df2ed597fef1a9365eb640e7c76e6ff22dee2caeab6c260ddc0777003",
+  "declarations_checked": 3137,
+  "targets": [
+    "Coded.Ternary.shorter",
+    "Coded.Ternary.disjoint",
+    "Coded.Ternary.returns",
+    "Coded.Ternary.every_code",
+    "Coded.Ternary.arbitrarily_large",
+    "Coded.Ternary.seed",
+    "Coded.A.disjoint",
+    "Coded.A.returns",
+    "Coded.A.every_code",
+    "Coded.A.arbitrarily_large",
+    "Coded.A.seed",
+    "Coded.B.disjoint",
+    "Coded.B.returns",
+    "Coded.B.every_code",
+    "Coded.B.arbitrarily_large",
+    "Coded.B.seed",
+    "Coded.different_shells"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "module_replay": "passed",
+  "lean_export_replay": "passed",
+  "nanoda": "nanoda_bin 0.4.19",
+  "nanoda_export_replay": "passed",
+  "wrong_proof_rejected_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "missing_Quot.sound_permission_rejected_by": [
+    "nanoda_bin"
+  ]
+}

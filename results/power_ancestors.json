@@ -1,0 +1,825 @@
+{
+  "represented": 342365507003417,
+  "rows": [
+    {
+      "base": 2,
+      "by_depth": [
+        1,
+        2,
+        2
+      ],
+      "goal": 84,
+      "initial_palindromes": [],
+      "inputs": 5,
+      "least": 22,
+      "literal_through": 84,
+      "native_sha256": "5c7e4c00e9cf8243bf1fe97be9f292e2bfa957c9f744e4be21a255d6f385cce0",
+      "odd_part": 1,
+      "positive_starts_represented": 63,
+      "vectors_scanned": 43
+    },
+    {
+      "base": 4,
+      "by_depth": [
+        1,
+        36,
+        12,
+        2
+      ],
+      "goal": 5040,
+      "initial_palindromes": [],
+      "inputs": 51,
+      "least": 318,
+      "literal_through": 5040,
+      "native_sha256": "477cafe305990ec2ef363cc4be839b4c0c7d88a9e6451a0135e9535d6cd2aa40",
+      "odd_part": 1,
+      "positive_starts_represented": 4095,
+      "vectors_scanned": 537
+    },
+    {
+      "base": 6,
+      "by_depth": [
+        1,
+        150,
+        30,
+        6
+      ],
+      "goal": 54180,
+      "initial_palindromes": [
+        2365
+      ],
+      "inputs": 187,
+      "least": 1510,
+      "literal_through": 54180,
+      "native_sha256": "c7b1e1883d49ce2c7b9b3bc7caaf715fd3a54b3d6ed0b3b3a3af09f7bd54ea6c",
+      "odd_part": 3,
+      "positive_starts_represented": 46655,
+      "vectors_scanned": 2055
+    },
+    {
+      "base": 8,
+      "by_depth": [
+        1,
+        392,
+        56,
+        12,
+        2
+      ],
+      "goal": 294336,
+      "initial_palindromes": [],
+      "inputs": 463,
+      "least": 4606,
+      "literal_through": 294336,
+      "native_sha256": "af731e9a477c52adc1fc93393bfb4527689daf101aa0c7a7648d7e1ab5011063",
+      "odd_part": 1,
+      "positive_starts_represented": 262143,
+      "vectors_scanned": 5173
+    },
+    {
+      "base": 10,
+      "by_depth": [
+        1,
+        810,
+        90,
+        20
+      ],
+      "goal": 1098900,
+      "initial_palindromes": [
+        27972
+      ],
+      "inputs": 921,
+      "least": 10998,
+      "literal_through": 1098900,
+      "native_sha256": "c3fa1979325892a9d8e1b1621b71acebe36a483cdf827d201c2eb0b9b74b1b75",
+      "odd_part": 5,
+      "positive_starts_represented": 999999,
+      "vectors_scanned": 10467
+    },
+    {
+      "base": 12,
+      "by_depth": [
+        1,
+        1452,
+        132,
+        30,
+        6
+      ],
+      "goal": 3232944,
+      "initial_palindromes": [
+        39721
+      ],
+      "inputs": 1621,
+      "least": 22462,
+      "literal_through": 0,
+      "native_sha256": "27a7f7183c3881fcc7fedf090cd68a0d1e7240a6be18369b5aa553207675f7be",
+      "odd_part": 3,
+      "positive_starts_represented": 2985983,
+      "vectors_scanned": 18513
+    },
+    {
+      "base": 14,
+      "by_depth": [
+        1,
+        2366,
+        182,
+        42
+      ],
+      "goal": 8064420,
+      "initial_palindromes": [
+        145379
+      ],
+      "inputs": 2591,
+      "least": 41158,
+      "literal_through": 0,
+      "native_sha256": "f86835f32e699c563d48159140ecb2ddd6fc3d712f84be17f28bf6e60216e56a",
+      "odd_part": 7,
+      "positive_starts_represented": 7529535,
+      "vectors_scanned": 29887
+    },
+    {
+      "base": 16,
+      "by_depth": [
+        1,
+        3600,
+        240,
+        56,
+        12,
+        2
+      ],
+      "goal": 17821440,
+      "initial_palindromes": [],
+      "inputs": 3911,
+      "least": 69630,
+      "literal_through": 0,
+      "native_sha256": "dee27548a48d105f9478b0992f382371abfd3e81852794c6baaa8ffb7d50c5cd",
+      "odd_part": 1,
+      "positive_starts_represented": 16777215,
+      "vectors_scanned": 45165
+    },
+    {
+      "base": 18,
+      "by_depth": [
+        1,
+        5202,
+        306,
+        72
+      ],
+      "goal": 35895636,
+      "initial_palindromes": [
+        501466
+      ],
+      "inputs": 5581,
+      "least": 110806,
+      "literal_through": 0,
+      "native_sha256": "88e85678765a501f81ee0d8ce6857296bae935ef0ceb78323d6a73e7f039d6cf",
+      "odd_part": 9,
+      "positive_starts_represented": 34012223,
+      "vectors_scanned": 64923
+    },
+    {
+      "base": 20,
+      "by_depth": [
+        1,
+        7220,
+        380,
+        90,
+        20
+      ],
+      "goal": 67191600,
+      "initial_palindromes": [
+        463942
+      ],
+      "inputs": 7711,
+      "least": 167998,
+      "literal_through": 0,
+      "native_sha256": "026f5059652945e980aac225445ac2f53a1700e751f9d2d4117e6828939bf19c",
+      "odd_part": 5,
+      "positive_starts_represented": 63999999,
+      "vectors_scanned": 89737
+    },
+    {
+      "base": 22,
+      "by_depth": [
+        1,
+        9702,
+        462,
+        110
+      ],
+      "goal": 118522404,
+      "initial_palindromes": [
+        1352169
+      ],
+      "inputs": 10275,
+      "least": 244902,
+      "literal_through": 0,
+      "native_sha256": "183ce664ca71ae491c0b1fa04f7436b2cc899dec79a7ae3e967d188a694e1a13",
+      "odd_part": 11,
+      "positive_starts_represented": 113379903,
+      "vectors_scanned": 120183
+    },
+    {
+      "base": 24,
+      "by_depth": [
+        1,
+        12696,
+        552,
+        132,
+        30,
+        6
+      ],
+      "goal": 199051200,
+      "initial_palindromes": [
+        649681
+      ],
+      "inputs": 13417,
+      "least": 345598,
+      "literal_through": 0,
+      "native_sha256": "9b0e2b8d9516b6aec606a70ef3c5bc885846a03d20e7d152e313fcc2027d2d37",
+      "odd_part": 3,
+      "positive_starts_represented": 191102975,
+      "vectors_scanned": 156837
+    },
+    {
+      "base": 26,
+      "by_depth": [
+        1,
+        16250,
+        650,
+        156
+      ],
+      "goal": 320778900,
+      "initial_palindromes": [
+        3093200
+      ],
+      "inputs": 17057,
+      "least": 474550,
+      "literal_through": 0,
+      "native_sha256": "e56982ea663f81d0b8169a621356c50e349df03ddf0e83988caf81e110d2cb90",
+      "odd_part": 13,
+      "positive_starts_represented": 308915775,
+      "vectors_scanned": 200275
+    },
+    {
+      "base": 28,
+      "by_depth": [
+        1,
+        20412,
+        756,
+        182,
+        42
+      ],
+      "goal": 499077936,
+      "initial_palindromes": [
+        2392659
+      ],
+      "inputs": 21393,
+      "least": 636606,
+      "literal_through": 0,
+      "native_sha256": "61941e22ded8795b49eb62ded25e3e4fbf69fbe2d3d710b22a82e4c7b3dc9ff7",
+      "odd_part": 7,
+      "positive_starts_represented": 481890303,
+      "vectors_scanned": 251073
+    },
+    {
+      "base": 30,
+      "by_depth": [
+        1,
+        25230,
+        870,
+        210
+      ],
+      "goal": 753272100,
+      "initial_palindromes": [
+        6290767
+      ],
+      "inputs": 26311,
+      "least": 836998,
+      "literal_through": 0,
+      "native_sha256": "bb36e6569d844c146b1727ff7aaa395437f0ada3567210758ee3607e7d7c2db8",
+      "odd_part": 15,
+      "positive_starts_represented": 728999999,
+      "vectors_scanned": 309807
+    },
+    {
+      "base": 32,
+      "by_depth": [
+        1,
+        30752,
+        992,
+        240,
+        56,
+        12,
+        2
+      ],
+      "goal": 1107262464,
+      "initial_palindromes": [],
+      "inputs": 32055,
+      "least": 1081342,
+      "literal_through": 0,
+      "native_sha256": "ba55cf794c5a3c3b66d7a233cd01655a3338373a89094e78465133dc49d4dc24",
+      "odd_part": 1,
+      "positive_starts_represented": 1073741823,
+      "vectors_scanned": 377053
+    },
+    {
+      "base": 34,
+      "by_depth": [
+        1,
+        37026,
+        1122,
+        272
+      ],
+      "goal": 1590199380,
+      "initial_palindromes": [
+        11712294
+      ],
+      "inputs": 38421,
+      "least": 1375638,
+      "literal_through": 0,
+      "native_sha256": "e2519723ba42fcb3041ddb63427add60bb74cb225b6cbc2fbcebc4256107c843",
+      "odd_part": 17,
+      "positive_starts_represented": 1544804415,
+      "vectors_scanned": 453387
+    },
+    {
+      "base": 36,
+      "by_depth": [
+        1,
+        44100,
+        1260,
+        306,
+        72
+      ],
+      "goal": 2237200560,
+      "initial_palindromes": [
+        8211280
+      ],
+      "inputs": 45739,
+      "least": 1726270,
+      "literal_through": 0,
+      "native_sha256": "f87c11a585cf805c49c323486eb57cc4be438dd156022eeb7f7f262841a196ed",
+      "odd_part": 9,
+      "positive_starts_represented": 2176782335,
+      "vectors_scanned": 539385
+    },
+    {
+      "base": 38,
+      "by_depth": [
+        1,
+        52022,
+        1406,
+        342
+      ],
+      "goal": 3090115236,
+      "initial_palindromes": [
+        20357141
+      ],
+      "inputs": 53771,
+      "least": 2140006,
+      "literal_through": 0,
+      "native_sha256": "bfca219ee69389247911745b049d3295a438e56a60dcd0f5fd8881805b6156c3",
+      "odd_part": 19,
+      "positive_starts_represented": 3010936383,
+      "vectors_scanned": 635623
+    },
+    {
+      "base": 40,
+      "by_depth": [
+        1,
+        60840,
+        1560,
+        380,
+        90,
+        20
+      ],
+      "goal": 4198334400,
+      "initial_palindromes": [
+        7551882
+      ],
+      "inputs": 62891,
+      "least": 2623998,
+      "literal_through": 0,
+      "native_sha256": "54045afb900335038addc1983db35abd39ddb5138e09bac7fb672ac5e5584529",
+      "odd_part": 5,
+      "positive_starts_represented": 4095999999,
+      "vectors_scanned": 742677
+    },
+    {
+      "base": 42,
+      "by_depth": [
+        1,
+        70602,
+        1722,
+        420
+      ],
+      "goal": 5619647124,
+      "initial_palindromes": [
+        33487324
+      ],
+      "inputs": 72745,
+      "least": 3185782,
+      "literal_through": 0,
+      "native_sha256": "41c7f74bf23602ec3c39d3a078ed064d7abebfbdbdeabd72d8e8c2410ad02f63",
+      "odd_part": 21,
+      "positive_starts_represented": 5489031743,
+      "vectors_scanned": 861123
+    },
+    {
+      "base": 44,
+      "by_depth": [
+        1,
+        81356,
+        1892,
+        462,
+        110
+      ],
+      "goal": 7421142960,
+      "initial_palindromes": [
+        22062397
+      ],
+      "inputs": 83821,
+      "least": 3833278,
+      "literal_through": 0,
+      "native_sha256": "07f39847df9eb41e1b8e55cb4f4154ffaf71adcb6911e0b4f61bca1620db7d0b",
+      "odd_part": 11,
+      "positive_starts_represented": 7256313855,
+      "vectors_scanned": 991537
+    },
+    {
+      "base": 46,
+      "by_depth": [
+        1,
+        93150,
+        2070,
+        506
+      ],
+      "goal": 9680160420,
+      "initial_palindromes": [
+        52658235
+      ],
+      "inputs": 95727,
+      "least": 4574790,
+      "literal_through": 0,
+      "native_sha256": "25dfcf3156e20968ebe5d736966877e1fba7e52f56009606091afdbffbdf7a8d",
+      "odd_part": 23,
+      "positive_starts_represented": 9474296895,
+      "vectors_scanned": 1134495
+    },
+    {
+      "base": 48,
+      "by_depth": [
+        1,
+        106032,
+        2256,
+        552,
+        132,
+        30,
+        6
+      ],
+      "goal": 12485281536,
+      "initial_palindromes": [
+        10506145
+      ],
+      "inputs": 109009,
+      "least": 5419006,
+      "literal_through": 0,
+      "native_sha256": "f557d419b5125dc498c117f33aa377acbca4c6132e85bf681cfa6c91c4ab557f",
+      "odd_part": 3,
+      "positive_starts_represented": 12230590463,
+      "vectors_scanned": 1290573
+    },
+    {
+      "base": 50,
+      "by_depth": [
+        1,
+        120050,
+        2450,
+        600
+      ],
+      "goal": 15937372500,
+      "initial_palindromes": [
+        79749362
+      ],
+      "inputs": 123101,
+      "least": 6374998,
+      "literal_through": 0,
+      "native_sha256": "e47823cbdc0fb2b2cb2f32c96c5002e2bf4d9214a828c6ea8f5df9cc1a4a186a",
+      "odd_part": 25,
+      "positive_starts_represented": 15624999999,
+      "vectors_scanned": 1460347
+    },
+    {
+      "base": 52,
+      "by_depth": [
+        1,
+        135252,
+        2652,
+        650,
+        156
+      ],
+      "goal": 20150670384,
+      "initial_palindromes": [
+        50337306
+      ],
+      "inputs": 138711,
+      "least": 7452222,
+      "literal_through": 0,
+      "native_sha256": "f1fcde3d020f54d7c767d12b07d00667f8aac9b1ad25f22e87657d6e309b740f",
+      "odd_part": 13,
+      "positive_starts_represented": 19770609663,
+      "vectors_scanned": 1644393
+    },
+    {
+      "base": 54,
+      "by_depth": [
+        1,
+        151686,
+        2862,
+        702
+      ],
+      "goal": 25253915940,
+      "initial_palindromes": [
+        116995009
+      ],
+      "inputs": 155251,
+      "least": 8660518,
+      "literal_through": 0,
+      "native_sha256": "0a00db7e430c25c54d4498467e242b3ba5c2b001cb6992b22a203365c542bddb",
+      "odd_part": 27,
+      "positive_starts_represented": 24794911295,
+      "vectors_scanned": 1843287
+    },
+    {
+      "base": 56,
+      "by_depth": [
+        1,
+        169400,
+        3080,
+        756,
+        182,
+        42
+      ],
+      "goal": 31391532480,
+      "initial_palindromes": [
+        38810915
+      ],
+      "inputs": 173461,
+      "least": 10010110,
+      "literal_through": 0,
+      "native_sha256": "bf240f4884efb651247328948f0b4f87a346cfbed3fe88a1c9685c1bbbd7ecec",
+      "odd_part": 7,
+      "positive_starts_represented": 30840979455,
+      "vectors_scanned": 2057605
+    },
+    {
+      "base": 58,
+      "by_depth": [
+        1,
+        188442,
+        3306,
+        812
+      ],
+      "goal": 38724850836,
+      "initial_palindromes": [
+        167015016
+      ],
+      "inputs": 192561,
+      "least": 11511606,
+      "literal_through": 0,
+      "native_sha256": "e61a59f355dc2b21d987f23cd9307cfdb5f27bea7f9f732c67370d04cdd3be61",
+      "odd_part": 29,
+      "positive_starts_represented": 38068692543,
+      "vectors_scanned": 2287923
+    },
+    {
+      "base": 60,
+      "by_depth": [
+        1,
+        208860,
+        3540,
+        870,
+        210
+      ],
+      "goal": 47433380400,
+      "initial_palindromes": [
+        102167527
+      ],
+      "inputs": 213481,
+      "least": 13175998,
+      "literal_through": 0,
+      "native_sha256": "7d4c983524b7401894ebba5f0b6d3d62f8a169bc3656c5d6e154b7ec29f27e03",
+      "odd_part": 15,
+      "positive_starts_represented": 46655999999,
+      "vectors_scanned": 2534817
+    },
+    {
+      "base": 62,
+      "by_depth": [
+        1,
+        230702,
+        3782,
+        930
+      ],
+      "goal": 57716126244,
+      "initial_palindromes": [
+        232845479
+      ],
+      "inputs": 235415,
+      "least": 15014662,
+      "literal_through": 0,
+      "native_sha256": "9f22ed0716a1ad22d9d0490f71b3eb4776d383831d6c54004335a2aff8330b0b",
+      "odd_part": 31,
+      "positive_starts_represented": 56800235583,
+      "vectors_scanned": 2798863
+    },
+    {
+      "base": 64,
+      "by_depth": [
+        1,
+        254016,
+        4032,
+        992,
+        240,
+        56,
+        12,
+        2
+      ],
+      "goal": 69792952320,
+      "initial_palindromes": [],
+      "inputs": 259351,
+      "least": 17039358,
+      "literal_through": 0,
+      "native_sha256": "87b67dfb001ba38e8478d8c25882e29ab78efbf251a48e8658c16ca7e6ae92bd",
+      "odd_part": 1,
+      "positive_starts_represented": 68719476735,
+      "vectors_scanned": 3080637
+    },
+    {
+      "base": 80,
+      "by_depth": [
+        1,
+        499280,
+        6320,
+        1560,
+        380,
+        90,
+        20
+      ],
+      "goal": 265420281600,
+      "initial_palindromes": [
+        121855762
+      ],
+      "inputs": 507651,
+      "least": 41471998,
+      "literal_through": 0,
+      "native_sha256": "c16b803110a76a07ba1a0a22717f281b4cfb89deca45fa84989381d819e771e2",
+      "odd_part": 5,
+      "positive_starts_represented": 262143999999,
+      "vectors_scanned": 6042157
+    },
+    {
+      "base": 96,
+      "by_depth": [
+        1,
+        866400,
+        9120,
+        2256,
+        552,
+        132,
+        30,
+        6
+      ],
+      "goal": 790910622720,
+      "initial_palindromes": [
+        168984385
+      ],
+      "inputs": 878497,
+      "least": 85819390,
+      "literal_through": 0,
+      "native_sha256": "31a9d1acf998074ed743e3db409ad2d66ed8a76427b356a4c9e870b6ff1003f7",
+      "odd_part": 3,
+      "positive_starts_represented": 782757789695,
+      "vectors_scanned": 10470045
+    },
+    {
+      "base": 100,
+      "by_depth": [
+        1,
+        980100,
+        9900,
+        2450,
+        600
+      ],
+      "goal": 1009998990000,
+      "initial_palindromes": [
+        1287998712
+      ],
+      "inputs": 993051,
+      "least": 100999998,
+      "literal_through": 0,
+      "native_sha256": "8fc59f228778e6ffd850decb6080c986e4acc22cfae5f82eddeeef9756f9d24d",
+      "odd_part": 25,
+      "positive_starts_represented": 999999999999,
+      "vectors_scanned": 11840697
+    },
+    {
+      "base": 126,
+      "by_depth": [
+        1,
+        1968750,
+        15750,
+        3906
+      ],
+      "goal": 4033260094500,
+      "initial_palindromes": [
+        8003500375
+      ],
+      "inputs": 1988407,
+      "least": 254047750,
+      "literal_through": 0,
+      "native_sha256": "dbbea06eb62e2809251bdf08e9432df3db1098a6409356526275c9f9c5f3bc00",
+      "odd_part": 63,
+      "positive_starts_represented": 4001504141375,
+      "vectors_scanned": 23751375
+    },
+    {
+      "base": 128,
+      "by_depth": [
+        1,
+        2064512,
+        16256,
+        4032,
+        992,
+        240,
+        56,
+        12,
+        2
+      ],
+      "goal": 4432404135936,
+      "initial_palindromes": [],
+      "inputs": 2086103,
+      "least": 270532606,
+      "literal_through": 0,
+      "native_sha256": "31005cd72c462d26cbfe8fa318817574b2d715dc56747f034c47cc90b0c614bb",
+      "odd_part": 1,
+      "positive_starts_represented": 4398046511103,
+      "vectors_scanned": 24904573
+    },
+    {
+      "base": 192,
+      "by_depth": [
+        1,
+        7004352,
+        36672,
+        9120,
+        2256,
+        552,
+        132,
+        30,
+        6
+      ],
+      "goal": 50357410689024,
+      "initial_palindromes": [
+        2710830721
+      ],
+      "inputs": 7053121,
+      "least": 1366032382,
+      "literal_through": 0,
+      "native_sha256": "91a0b4b6a726161a2ba649d592f0371a64401b9aa104b8ebaf410c7b7c21f490",
+      "odd_part": 3,
+      "positive_starts_represented": 50096498540543,
+      "vectors_scanned": 84346173
+    },
+    {
+      "base": 256,
+      "by_depth": [
+        1,
+        16646400,
+        65280,
+        16256,
+        4032,
+        992,
+        240,
+        56,
+        12,
+        2
+      ],
+      "goal": 282574471495680,
+      "initial_palindromes": [],
+      "inputs": 16733271,
+      "least": 4311744510,
+      "literal_through": 0,
+      "native_sha256": "59c872c9f15bce35388286908403b29142c88093143c77dc3500b7a38f7499df",
+      "odd_part": 1,
+      "positive_starts_represented": 281474976710655,
+      "vectors_scanned": 200279805
+    }
+  ],
+  "scope": "Exact ancestors of A_1 including A_1. Finite controls for the Lean theorems.",
+  "sources": {
+    "native.py": "a0ef4e46a981620eb0b3caf1625c9ba2408dadabb473be3966768d638c6cba29",
+    "power_ancestors.cpp": "416996386c13fe1b62f8d604f3b91fef07c8dbac05ba6c08e06aec5e6cc3d974",
+    "verify_power_ancestors.py": "a254e8ca479606b0254efdb2814392d150958ad9af9629619bf226c4b101c393"
+  },
+  "vectors_scanned": 387673225
+}

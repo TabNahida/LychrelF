@@ -1,9 +1,11 @@
 # Experiment log and interpretation
 
-This log records the investigation through 23 October 2026. All seeds in
-JSON are ordinary decimal integers; each record explicitly names the base
-used for digit reversal. Counts below describe the specified finite search,
-not all integers. No result is claimed to be mathematically novel.
+The early entries record the investigation through 23 October 2026.
+The [December continuation](#ordinary-trajectories-and-carry-graphs-on-19-december-2026)
+adds explicit returns, growth bounds, tensor models and local verification.
+Seed integers are decimal. Digit lists and base-specific strings use the
+indicated base. Counts describe the specified sets. No result is claimed
+to be mathematically novel.
 
 ## Initial exact arithmetic and controls
 
@@ -15282,3 +15284,459 @@ separate from their finite orbit controls. No inherited broad suite is
 rerun. Ordinary Lychrel existence, arbitrary auxiliary termination and
 the prescribed short-kernel return horizons remain unresolved; the
 research goal remains active.
+
+## Ordinary trajectories and carry graphs on 19 December 2026
+
+The older unresolved existence statements refer to the constructions
+and evidence then available. The following direct return proofs now
+give ordinary examples in several odd bases. The auxiliary termination
+problems in the earlier log remain separate.
+
+### One growing run
+
+The [base-13 search](base13-one-run.md) and [base-197 search](base197-one-run.md)
+use complete radial cut graphs for their specified schedules. The
+important distinction is between an exterior closed walk and a return
+that actually closes at a stable middle. For base 13 the schedule
+`0010000101` and middle digit 8 pass both tests. Replay of the saved
+13 and 197 graph data with the native column engine matched 32 cases.
+The [shorter odd entrances](../results/odd_short_entries.json) were
+also checked by forward addition. The [one-run catalogue](ordinary-one-run-families.md)
+pools 200 bases. Each listed seed passed two-point interpolation and
+a fixed mismatch test in every phase, independently of the search.
+
+The [short-period search](short-period-minima.md) and the
+[period-seven argument](period-seven.md) give least bases 3921, 2076,
+1634662, 4 and 5348360272 at periods three through seven. In the
+single-overflow case the [lifted search](lifted-one-overflow.md)
+recovered 148 period-three bases through one billion. The two
+congruences in [one-run transport](one-run-transport.md) also explain
+why assuming equal outgoing carries discards examples. The base-44426
+control has a nonzero correction from two events at depth 6208.
+The [active-prime density argument](active-prime-density.md) removes
+gap assumptions when $p>2g$ and $\gcd(g,2^{p-g}-1)=1$. The independent
+check includes 24,840 finite edges and 152 further controls. A common
+factor outside that hypothesis and equality $p=2g$ need other ideas.
+
+The [frontier search](one-run-frontiers.md) uses one more layer of
+lookahead and rotation only when the schedule is preserved. The 131
+complete cases have 64,830,438 schedules. The audit solves temporal
+segments backwards and applies the pruning rule by inverse images.
+After making the final zero return explicit in the audit executable,
+a 61-minute rerun with three workers reproduced all 8,721,406,784
+audit visits. The only change to the report was the source hash.
+The decimal period-34 example cost more than nine billion entries
+in the forward implementation. At period 48 the decimal growth-12
+case and the base-six growth-20 case exceeded resource limits in
+the original search. Resource limits and large depths give no
+exclusion. The frontier table concerns one growing run.
+
+### Two growing blocks, finite entrances and arbitrary windings
+
+The [paired census](paired-periods.md) allows nonconstant words of
+equal block length. It uses a radial walk at the outside, followed by
+a parity-dependent alignment at the center. C++ and Python agreed on
+341 parameter rows. An additional C++ program omitted the symmetry
+quotient. The combined case counts are 14,218 schedules, 28,547,881
+exterior states and 5,451,284 center states. The 26 positive witnesses
+gave 292 exact polynomial equalities. In base three and base six the
+minimum periods in this model are 20 and 12. The decimal rows end at
+23. Unequal rates and additional growing regions are outside the model.
+
+A finite [reverse-tree calculation](ordinary-ancestry.md) starting at
+$W(5)$ found 12,333,350,320,579,436,910,640,357 nonpalindromic ancestors
+including the target. The least has 63 trits and distance 55.
+Two C++ solvers and checks on 3,305 small targets support the inverse
+counts. The [direct ternary argument](ternary-lychrel.md) needs only
+the forward entrance, twenty quadratic identities and twenty unequal
+pairs. A shorter entrance to some later target remains possible.
+The [coded constructions](base6-orbits.md) in both bases supply
+infinitely many disjoint trajectories. The comparison with earlier
+base-six work and the exact scope of the Lean proof are recorded
+in the [evidence review](release-evidence.md).
+
+A single unsuccessful traversal of a schedule does not exclude
+multiples. For example a base-six center appears at radius 50 on
+the third traversal of a four-step pattern. An early approximation
+identified equal labels without recording their different parents.
+This admitted apparent terminal cycles at radius 9 in base five
+and 11 in base fourteen. Retaining the parent, then looking for a
+label-preserving homomorphism of all cyclic child edges, resolved
+these artifacts. The [temporal report](../results/temporal_center.json)
+has 16 certificates. The Python verifier re-read the raw graphs
+and independently generated all child moves. It also checked the
+unique six-layer radial cycle for strict alternation in base seven.
+The [temporal theorem](temporal-center.md) covers every winding for
+the specified patterns. Attempts on other groups including a
+base-five period-16 case and a base-seven `110110` pattern reached
+limits. No inference follows from those attempts.
+
+### Counts and arithmetic tensor geometry
+
+[Closed-walk insertion](paired-orbits.md) preserves separation by
+the phase-zero word and improves several elementary codes. Inverse
+sets instead permit merging. The [power-of-two construction](power-of-two-preimages.md)
+led to the signed-prefix description on $4^m$ states. Checking
+1,398,100 states through $m=10$, 69,904 matrix units through $m=4$
+and 201,339 literal words supported the [exact rank calculation](atg-carry-cuts.md).
+The proof distinguishes saturation at $3m$ per side from generation
+of all matrix units at length $4m$.
+
+The [weighted entropy study](atg-entropy.md) covers both sum labels
+and ordered digit pairs. The [second estimate](atg-digit-entropy.md)
+controls the effect of the nonuniform digit weights. The numerical
+report has 20 rows and 18 exact block checks. On ten literal orbit
+graphs the [exact cut calculation](orbit-tensor.md) preceded the
+[singular spectrum calculation](orbit-entropy.md). The C++ Jacobi
+solver was compared to a Python tridiagonal reduction and Sturm
+counts. The spectra are numerical checks. The approximation proofs
+separately state their hypotheses, including the two-error result
+from the cited ATG preprint. The general two-error gap for small
+moduli on nonrectangular support is open.
+
+### Length bounds and failures of local extrapolation
+
+A recurrent graph on sums of reflected pairs gives [certified bounds](growth-means.md)
+by nonincreasing ranks, two integer potentials and attaining local
+cycles. Whole-block integer addition checked 34,413,968 candidate
+edges. The binary width-24 upper bound is 7/10. The lower bounds
+for bases five and six are 3/8. Larger exploratory graphs at widths
+26, 13, 9, 8 and 6 in bases 2, 3, 5, 6 and 10 respectively did not
+improve those rows. The base-nine width-seven trial hit its allocation
+limit. Tightness on a local graph does not ensure realization in a
+full integer trajectory.
+
+The [infinite-base improvement](two-pair-growth.md) followed from
+splitting the second sum into low and high carry cases after an
+overflow. Its finite-time bound applies to every positive starting
+integer, with no assumption about a return. The [Lean proof](../formal/EndpointGrowth.lean)
+connects these sums to actual digit extraction by division. The
+asymptotic estimate is obtained by division by elapsed time.
+
+### Native migration and verification boundary
+
+The [build and replay guide](native-search.md) gives the commands,
+timings, compiler requirements and group scopes. The parallel scan,
+pattern fitting, inverse graphs and tensor computations run in C++.
+Independent Python checks include malformed output, worker ordering
+and the zero-step palindrome. The combined [finite index](../results/ordinary_catalog.json)
+rechecks 231 witnesses in 209 distinct bases, with the power-of-two
+theorem counted separately. Its historical examples are explicitly
+identified. The selected seed in a base need not be the least one.
+
+Some exploratory Python processes on this machine exited by signal,
+including runs unrelated to the graph engines. Failed attempts were
+discarded. The later checks use a separate CPython 3.12.13 installation
+and fresh processes. The first attempted external Lean replay with
+Lean4Lean encountered incompatible headers. The pinned Lean 4.35.0
+release supplies Lean's export checker and the independent Nanoda
+0.4.19 checker. Both accepted the two dependency closures, and both
+rejected the wrong proof controls. Removing an axiom permission
+also caused rejection. This checks the named Lean statements, with
+no certification of the separate graph searches by Lean.
+
+See [local verification and provenance](submission-status.md) for the
+two compact packages, isolated replay, the earlier Software Heritage
+receipt and the distinction between archival and review. The focused
+checkpoint tests and default replay avoid rerunning every historical
+computation. Nothing in these checks decides decimal 196.
+
+### Alternation in arithmetic progressions of bases
+
+The [alternating groups calculation](alternating-groups.md) treats
+neutral returns with alternating overflows and alternating carries.
+For a group of four steps, solving for the unknown low digit leaves
+a congruence modulo four. This made it possible to replace the
+earlier tests at individual bases by interval checks on affine
+labels. Taking the union of possible children before looking for
+cycles can lose precision. Every required cyclic arc must still be
+covered, including the exceptional small bases. Extrapolating from
+the first two members failed in some cases as the sorted order of
+labels changed. In particular 33 cannot just use the template at
+161. Separate initial graphs and a split into finer progressions
+resolve these failures.
+
+C++ proposed 79 graphs. The independent Python check solved the
+equations in the opposite direction and repeated successfully from
+the saved data alone. There were 12,223 vertices, 34,870 arcs,
+198 subprogressions and 650,160 candidate child arcs. The two
+small-base graphs retaining parent labels were rechecked separately.
+The result excludes 199 classes modulo 256. Of the odd classes,
+only 9 modulo 256 survives, and base nine itself fails the growth
+test. This does not establish existence in any surviving class.
+The same search on more odd bases did not give a uniform proof.
+Some candidate graphs exceeded the exploratory size limit.
+In particular the class containing 265 is still unresolved by
+this argument.
+
+Separate depth-first trials with overflow `001001` and neutral
+carry `110110` in base seven found no terminal center at four,
+five, six or seven repetitions. The sixfold trial examined over
+a billion stack entries with possible revisits under bounded
+caching. These trials were exploratory only. They are outside
+the certified period census and the all-winding result for
+alternating overflows.
+
+### Wider growth bands and ordinary arithmetic
+
+The early growth argument used only bases near $8N^3$. Separating
+the two exponents in the reset argument gave the [dyadic estimate](dyadic-growth.md).
+Write $D=i+j+2$. If $2^j+2^m\le 2^D-b<2^{j+1}$ and
+$1\le m\le2i$, the rate is at least $2/(2D-m)$. For the explicit
+choice in that note this improves the one-pair estimate for
+$2^{D-2}-2D+4$ bases of bit length $D\ge5$. The finite inequalities
+are checked in Lean. Counting the parameter ranges and taking densities
+are separate elementary deductions.
+
+Added the division-based arithmetic interface with an accumulator,
+including equality with the word reversal on inputs ending in zeros.
+The list proofs give certified lower bounds on disjoint ordinary
+trajectories at specified lengths in bases three and six. The first
+joint export included 44 named results with 4,103 declarations.
+It became the smaller snapshot underlying the expanded
+[joint report](../results/formal_suite.json).
+
+### Formal seed catalogue
+
+The [batch generator](../scripts/catalogue_terms.py) translates each
+selected seed into fixed words and two variable runs. Odd growth of
+a single run requires two laps. The short ternary seed reaches
+the phase-zero template $W(5)$ at step 55. The original word proof
+starts the family argument earlier at a phase-four word reached
+after 39 steps. The six-step binary prefix belongs to the previously
+published example. The new power-of-two proof needs only two steps
+to its earlier target.
+
+Naive parsing of very large literals took excessive elaboration time.
+Balanced hexadecimal parsing and a raised exponentiation threshold
+of 262,144 let the largest rows reduce in the kernel. Their resulting
+statements are checked as natural numbers read from the exported
+syntax tree, outside the parser. Fixed-width reversal by recursive
+halving avoids linear recursion depth. Splitting by estimated
+digit work gave twelve batches. Generated terms matched the report
+after independent recompilation from the saved Lean files. Every
+batch passed both kernel checks and the damaged proof tests.
+An earlier scratch invocation of the external checker without
+the statement output file produced a diagnostic. The verifier
+requires all expected statements in its output and a success message.
+The [catalogue report](../results/catalogue_lean.json) covers 209
+explicit integers, 72 in odd bases, with 502,329 digits in total.
+
+### Five-digit power-of-two starts
+
+Extending the old phase identities down to empty runs yields the
+seven-digit target $A_1$. The seed $b^4+b^3-2$ reaches it in two
+steps, including in binary. Splitting a lap at the two half-base
+phases fixes the width at every step by monotonicity. Tracing
+predecessors column by column eliminates seven- and four-digit
+parents and leaves one six-digit class and a doubling chain of
+five-digit classes. The [proof](power-entrance.md) gives the exact
+minimum, arrival times and cubic count. The formal result constructs
+a list of distinct integers and proves its membership equivalence.
+
+C++ independently followed all 228,692,986 possible vectors of
+reflected sums for lengths one through six and power-of-two bases
+through 256. Each vector stands for all splittings with positive
+leading digit. No time cutoff is needed before the seven-digit
+threshold. Python recomputed the literal inverse sets up to the
+target in bases two, four and eight, with 5, 51 and 463 members.
+The first three modules dedicated to this family and the general
+template checker increased the joint export to 70 named theorems
+with 5,060 declarations. Lean and Nanoda rejected one damaged proof
+per module, including the inverse-orbit minimum and exact count.
+
+### Inconclusive repeated-schedule trials
+
+A base-five trial repeated the overflow word `0010010100100101`
+three times with three repetitions of `0010101100101011` or its
+complement for the neutral carries. Both center parities were
+tested. All four depth-first trials reached the limit of 500 million
+entries each. The period-48 decimal trial with growth 12 and
+twelve repetitions of `OOOH` reached 1.5 billion entries. Its
+maximum observed depth was 2,669 and its stack reached 207,048
+entries. These limits give no existence or exclusion result.
+
+### Odd factors and a finite power-of-two criterion
+
+Extending the vector scanner to general even bases suggested that
+all the arrivals are still determined by repeated halving. The
+parameter can now end in an odd value greater than one. Checking
+that case required changing the inverse proof. The output center
+$b-1$ forces a carry into the middle column, which forces a high
+carry into the first digit. Thus a five-digit parent of another
+five-digit row is possible only for even parameter. The terminal
+odd parameter, when greater than one, has exactly one palindromic
+splitting. The same splitting works as a witness in odd bases,
+where a complete classification would be different. For example,
+in base three even a three-digit input, 13 in decimal, reaches the
+target in six steps.
+
+These observations gave the [criterion](even-entrance.md), the
+full count for every even base and the first-hit times in decimal.
+Here continuation through a palindrome and stopping on first
+detection are different experiments. The decimal input 27972
+exemplifies the distinction. The independent C++ replay covers
+39 even bases. The Python scan of every positive integer up to
+the target through base ten in even bases agrees exactly. Earlier
+tests for powers of two were retained. A separate exploratory
+scan to step 300 of seeds below the five-digit formula left
+zero unresolved in binary, one in base four (290), 48 in base
+eight and 3,336 in base sixteen. This illustrates the gap between
+a target-specific minimum and a global one.
+
+### Arithmetic tensor geometry of a complete inverse set
+
+For the exact five-digit inverse set, complementing the last two
+digits puts an identity on the natural cut. The remaining shifts
+are at least half a base, giving square zero for the off-diagonal
+part. The block itself is the half-base matrix. Permuting the two
+column ranges identifies copies of the same binomial trees as in
+the neutral carry calculation. The [resulting rank separation](entrance-tensor.md)
+survives a relative Frobenius error of one half. Pairing reciprocal
+squared singular values gives the lower bound $b^2/2$ uniformly.
+An earlier bound using only the largest singular value loses
+a logarithmic factor along powers of two.
+
+Checked 43 spectrum calculations, including literal incidence
+graphs in the selected bases through 512. Removing private leaves
+of each component independently recovers the multiplicities.
+C++ used 96-bit fixed-point intervals for the Gram eigenvalues,
+with the smaller root obtained by reciprocation. Python used
+112-bit intervals with direct subtraction and an analytical tail
+bound after level 19. The limiting half-error rank divided by
+$b^2$ in power-of-two bases lies between 0.512792 and 0.512794.
+At $b=16$ the threshold before rounding is only about 0.00046
+below 128, one reason to check the exact ceiling carefully.
+
+The combined Lean export now has 87 named results in eleven
+modules, checked in a dependency closure of 5,271 declarations.
+It covers the connection between the integer ancestors and the
+tensor entries, the two cut structures and the row-independence
+certificate. Real spectral arguments and the asymptotic interval
+are outside Lean. This joint export and the 209 separate concrete
+seed theorems are included in the [local proof package](submission-status.md).
+
+### Which palindrome test is being certified?
+
+The [definition used by Wade VanLandingham](https://p196.org/html/definitions.html)
+allows an initially palindromic input. The previous run counted it
+as an immediate hit. Kept that interface and added a positive-time
+test to the C++ scanner. A pattern fitted to the first iterate has
+its own origin and seed. Fitting to the original input and just
+suppressing the initial palindrome flag would leave an invalid
+entrance for a strict certificate. The [two conventions](positive-steps.md)
+agree on all 209 previously certified inputs.
+
+The [minimum proof](../formal/FirstMinimum.lean) and integer controls
+exclude all smaller starts than 22 in binary and 255 in base four for
+positive-time testing. The bounds of five and sixteen additions on
+the smaller inputs are attained. The second seed is itself a palindrome.
+Its sixth iterate agrees with the eighth iterate from 318.
+The older examples in the [archived account](https://p196.org/html/papers3.html)
+precede these calculations. For strict testing the only unresolved
+smaller base-four candidate than 318 is 290. No palindrome was found
+in 100,000 additions from 290, ending at 46,096 base-four digits.
+A separate Python integer computation reversed bytes and reversed
+the four base-four positions within each byte, compensating for
+partial leading bytes. No infinite conclusion follows. The affine
+inspection covered just the first 4,096 additions, periods through
+64 and candidate starts through 4,000, requiring five cycles.
+
+Classifying maximal repdigits in power-of-two bases needed separate
+treatment of binary and lengths one through three. For example every
+positive binary repdigit reaches a palindrome in two additions.
+The [full result](positive-steps.md#maximal-repdigits) uses a common
+meeting with the earlier power-of-two orbit in the remaining cases.
+The [replay](../results/positive_steps.json) also checks 224 repdigits,
+132 suffix controls and decimal first-hit times. At the decimal
+seven-digit target there are 921 inputs. Under positive-time testing
+all have first hits ten steps after arrival. Counting the initial
+state moves one first hit from 13 to zero.
+
+### Closing the inverse search in odd bases
+
+Starting at the unique direct predecessor class of the seven-digit
+target, the [C++ inverse search](six-ancestors.md#inverse-search)
+tries internal column carries and solves for the sums. This gave
+23,066,610 classes below width seven over bases 2 through 1,048,576.
+There were just 38 three-digit and 57 four-digit classes. They all
+occurred in bases one below a power of two. The [short proof](mersenne-ancestors.md)
+needs more than the alternating-sum residue modulo $b+1$. The
+base-five triple $(6,2,2)$ passes that test but cannot occur after
+a shorter input. An additional parity condition closes the proof.
+The six-digit rows are controlled by halving the outer sum and
+separate valuations of $b-1$ and $b+1$.
+
+The [incoming positive times](entrance-times.md) have a one-step
+test for widths three and four and a two-step test for width six.
+At width five, a delayed hit was present even with a valid target
+entrance. The only class with first hit 12 in the above interval
+was in base 516159. The proof family containing it gives arbitrarily
+large first times, with two exact hits before arrival. The
+logarithmic upper bound applies only through the target.
+
+A naive backward uniqueness claim on arbitrary five-digit triples
+fails already in base five. Two different triples lead to $(3,4,1)$.
+On incoming paths an invariant rules out the unequal carries.
+Solving for a linear expression that doubles under equal carries
+gives $(2b^2-1)x+by+z$ with the actual center $z$. The spare
+middle slot in this mixed-radix representation might have
+interrupted halving. A further inequality on triples near the
+top of the middle range excludes the gap, giving an exact inverse
+depth by divisibility and the first sum. [The proof](five-chains.md)
+also puts all last-five codes into an interval of ratio two.
+This permits a single scale selection for a membership query.
+When implementing the independent root formula the shape
+$(X,2X,3X)$ alone also matched A at $X=d$. Enforcing the
+D-row scale bound $2X\le d$ removed the duplicate.
+
+The [GMP implementation](../scripts/five_chains.cpp) uses this
+coordinate and compares 120,823 rows by width, sums, arrival and
+first positive hits with the carry engine in 4,137 bases. It
+also handles 18 larger bases through $2^{521}-1$. The
+[point-query check](../results/five_chains.json) includes positive
+and negative cases, with all integers from zero to one above the
+target in bases two through nine. Counting splittings gives
+[closed forms](ancestor-counts.md) for both neighbors of powers
+of two, and a uniform asymptotic formula for all bases. The
+different orders of the number of classes on the two sides
+do not extend to the order of magnitude of their five-digit
+masses.
+
+The [full interval comparison](../results/inverse_interval.json)
+then matched every one of the 23,066,610 nonterminal classes,
+including both times. The two engines emit different orders.
+The verifier matches on base, width, both times and all sums,
+consumes each key exactly once and checks every multiplicity.
+The last first-hit class at time 12 accounts for 255 inputs.
+Across this interval 4,325,269 extra inputs pass through the
+target when counting positive times only. Looking first at
+the valuation of $b+1$ missed exceptions such as 11, 43 and
+171. The terminal quotient of a halving chain accounts for
+these exceptions exactly when a shifted sum is a power of two.
+The [formula and its aggregate](ancestor-counts.md#exactly-how-much-does-counting-the-input-change)
+are checked against every base in the interval. The mean change
+along dyadic intervals tends to $33/8$ inputs per base.
+
+### Six-digit tensor cuts and expanded replay
+
+Reordering the six digits gives ten balanced matrix cuts.
+The [rank calculation](six-cuts.md) required keeping the leading
+digit restriction. Swapping the outer pair can change the answer.
+Coincidences between distinct classes affect the formulas, including
+bases five and nine and a family with the terminal C parameter
+equal to one. The [C++ check](../scripts/six_cuts.cpp) constructed
+the matrices by forward arithmetic and completed unit elimination
+for all 550 cases in 55 bases. Python independently checked literal
+integer inputs and binary ranks through base nine. A lower bound
+from the leading square minor alone does not imply robustness to
+error. Using the two disjoint diagonal submatrices and an independent
+bound on total mass gives the half-error separation.
+
+The [joint proof](formal-suite.md) now includes 179 results in 24
+modules and 6,915 declarations. It includes the exact description of
+all incoming positive integers for every integer base, both time
+conventions, and the rank witnesses. The polynomial sums, density
+limits, exact ten-cut formulas and real error estimates are
+supplementary arguments. All packages in this continuation are
+for [local verification](submission-status.md).

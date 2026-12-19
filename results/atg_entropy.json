@@ -1,0 +1,383 @@
+{
+  "inputs": {
+    "scripts/verify_atg_entropy.py": "ae5ca6f9e721f0563902b12a5615f70f673e2bc2990b128623149ca35634e99e",
+    "scripts/verify_neutral_tree.py": "0a69b2f9b923b22debf54b69505d2bfc364b676bd74ab4faf5ce426b31103237",
+    "scripts/atg_entropy.cpp": "5e3e01c09b014e07bfe0b745bf55cd882fcde44afeb08758c2c3ecbd275e47a8",
+    "scripts/neutral_tree.hpp": "e2cd0a34e8dd1075be209088855d70b2b755d7c6438d34b7b43e90b0e09d2b05"
+  },
+  "numerical_scale": 1000000,
+  "numerical_values_are_certified_intervals": false,
+  "python_replay_max_m": {
+    "sums": 10,
+    "pairs": 5,
+    "exact_integer_counts": 3
+  },
+  "numerical": [
+    {
+      "m": 1,
+      "alphabet": "sums",
+      "states": 4,
+      "arcs": 6,
+      "lambda_micro": 1618034,
+      "entropy_microbits": 1850490,
+      "subset_microbits": 850490,
+      "mean_subset_size_micro": 276393,
+      "defect_micro": 0
+    },
+    {
+      "m": 1,
+      "alphabet": "pairs",
+      "states": 4,
+      "arcs": 6,
+      "lambda_micro": 2414214,
+      "entropy_microbits": 1600876,
+      "subset_microbits": 600876,
+      "mean_subset_size_micro": 146447,
+      "defect_micro": 57374
+    },
+    {
+      "m": 2,
+      "alphabet": "sums",
+      "states": 16,
+      "arcs": 28,
+      "lambda_micro": 2095294,
+      "entropy_microbits": 3542494,
+      "subset_microbits": 1542494,
+      "mean_subset_size_micro": 461913,
+      "defect_micro": 0
+    },
+    {
+      "m": 2,
+      "alphabet": "pairs",
+      "states": 16,
+      "arcs": 28,
+      "lambda_micro": 5864366,
+      "entropy_microbits": 2667092,
+      "subset_microbits": 1078376,
+      "mean_subset_size_micro": 258176,
+      "defect_micro": 170242
+    },
+    {
+      "m": 3,
+      "alphabet": "sums",
+      "states": 64,
+      "arcs": 120,
+      "lambda_micro": 2495944,
+      "entropy_microbits": 5122310,
+      "subset_microbits": 2122310,
+      "mean_subset_size_micro": 600231,
+      "defect_micro": 0
+    },
+    {
+      "m": 3,
+      "alphabet": "pairs",
+      "states": 64,
+      "arcs": 120,
+      "lambda_micro": 14122373,
+      "entropy_microbits": 3707358,
+      "subset_microbits": 1527951,
+      "mean_subset_size_micro": 378223,
+      "defect_micro": 252694
+    },
+    {
+      "m": 4,
+      "alphabet": "sums",
+      "states": 256,
+      "arcs": 496,
+      "lambda_micro": 2847170,
+      "entropy_microbits": 6621662,
+      "subset_microbits": 2621662,
+      "mean_subset_size_micro": 710044,
+      "defect_micro": 0
+    },
+    {
+      "m": 4,
+      "alphabet": "pairs",
+      "states": 256,
+      "arcs": 496,
+      "lambda_micro": 33030220,
+      "entropy_microbits": 4856005,
+      "subset_microbits": 1974719,
+      "mean_subset_size_micro": 485061,
+      "defect_micro": 302333
+    },
+    {
+      "m": 5,
+      "alphabet": "sums",
+      "states": 1024,
+      "arcs": 2016,
+      "lambda_micro": 3163296,
+      "entropy_microbits": 8060983,
+      "subset_microbits": 3060983,
+      "mean_subset_size_micro": 800900,
+      "defect_micro": 0
+    },
+    {
+      "m": 5,
+      "alphabet": "pairs",
+      "states": 1024,
+      "arcs": 2016,
+      "lambda_micro": 75305918,
+      "entropy_microbits": 6007130,
+      "subset_microbits": 2392285,
+      "mean_subset_size_micro": 576184,
+      "defect_micro": 338211
+    },
+    {
+      "m": 6,
+      "alphabet": "sums",
+      "states": 4096,
+      "arcs": 8128,
+      "lambda_micro": 3452907,
+      "entropy_microbits": 9453876,
+      "subset_microbits": 3453876,
+      "mean_subset_size_micro": 878284,
+      "defect_micro": 0
+    },
+    {
+      "m": 6,
+      "alphabet": "pairs",
+      "states": 4096,
+      "arcs": 8128,
+      "lambda_micro": 168315014,
+      "entropy_microbits": 7147820,
+      "subset_microbits": 2774469,
+      "mean_subset_size_micro": 656613,
+      "defect_micro": 366129
+    },
+    {
+      "m": 7,
+      "alphabet": "sums",
+      "states": 16384,
+      "arcs": 32640,
+      "lambda_micro": 3721608,
+      "entropy_microbits": 10809788,
+      "subset_microbits": 3809788,
+      "mean_subset_size_micro": 945622,
+      "defect_micro": 0
+    },
+    {
+      "m": 7,
+      "alphabet": "pairs",
+      "states": 16384,
+      "arcs": 32640,
+      "lambda_micro": 370423478,
+      "entropy_microbits": 8287823,
+      "subset_microbits": 3127701,
+      "mean_subset_size_micro": 728904,
+      "defect_micro": 387406
+    },
+    {
+      "m": 8,
+      "alphabet": "sums",
+      "states": 65536,
+      "arcs": 130816,
+      "lambda_micro": 3973289,
+      "entropy_microbits": 12135523,
+      "subset_microbits": 4135523,
+      "mean_subset_size_micro": 1005192,
+      "defect_micro": 0
+    },
+    {
+      "m": 8,
+      "alphabet": "pairs",
+      "states": 65536,
+      "arcs": 130816,
+      "lambda_micro": 805329043,
+      "entropy_microbits": 9429667,
+      "subset_microbits": 3457783,
+      "mean_subset_size_micro": 793994,
+      "defect_micro": 403273
+    },
+    {
+      "m": 9,
+      "alphabet": "sums",
+      "states": 262144,
+      "arcs": 523776,
+      "lambda_micro": 4210775,
+      "entropy_microbits": 13436143,
+      "subset_microbits": 4436143,
+      "mean_subset_size_micro": 1058581,
+      "defect_micro": 0
+    },
+    {
+      "m": 9,
+      "alphabet": "pairs",
+      "states": 262144,
+      "arcs": 523776,
+      "lambda_micro": 1733854610,
+      "entropy_microbits": 10570575,
+      "subset_microbits": 3767590,
+      "mean_subset_size_micro": 852696,
+      "defect_micro": 415139
+    },
+    {
+      "m": 10,
+      "alphabet": "sums",
+      "states": 1048576,
+      "arcs": 2096128,
+      "lambda_micro": 4436193,
+      "entropy_microbits": 14715517,
+      "subset_microbits": 4715517,
+      "mean_subset_size_micro": 1106937,
+      "defect_micro": 0
+    },
+    {
+      "m": 10,
+      "alphabet": "pairs",
+      "states": 1048576,
+      "arcs": 2096128,
+      "lambda_micro": 3703580978,
+      "entropy_microbits": 11707716,
+      "subset_microbits": 4058709,
+      "mean_subset_size_micro": 905963,
+      "defect_micro": 424161
+    }
+  ],
+  "exact_block_sizes": [
+    {
+      "m": 1,
+      "alphabet": "sums",
+      "length": 32,
+      "coefficient": 6097,
+      "paths": 18454930,
+      "selected": 17778852
+    },
+    {
+      "m": 1,
+      "alphabet": "sums",
+      "length": 64,
+      "coefficient": 129691672,
+      "paths": 89891140425706,
+      "selected": 89775687958528
+    },
+    {
+      "m": 1,
+      "alphabet": "sums",
+      "length": 128,
+      "coefficient": 47415188304396265,
+      "paths": 2132680834983421191629144338,
+      "selected": 2132677073239479142262005860
+    },
+    {
+      "m": 1,
+      "alphabet": "pairs",
+      "length": 32,
+      "coefficient": 2604073910,
+      "paths": 6054978619780,
+      "selected": 5752399267190
+    },
+    {
+      "m": 1,
+      "alphabet": "pairs",
+      "length": 64,
+      "coefficient": 20115259135428880051,
+      "paths": 10738275569531147085165316,
+      "selected": 10631497795589090544474979
+    },
+    {
+      "m": 1,
+      "alphabet": "pairs",
+      "length": 128,
+      "coefficient": 982913510465000751296420588768727774624,
+      "paths": 33773681728052572203183753358575655923427730843140,
+      "selected": 33773088313905380764307667716755863486227145482400
+    },
+    {
+      "m": 2,
+      "alphabet": "sums",
+      "length": 32,
+      "coefficient": 9704785,
+      "paths": 256549502460,
+      "selected": 245346669585
+    },
+    {
+      "m": 2,
+      "alphabet": "sums",
+      "length": 64,
+      "coefficient": 804823783892492,
+      "paths": 4886637212059168972580,
+      "selected": 4870471610603804587200
+    },
+    {
+      "m": 2,
+      "alphabet": "sums",
+      "length": 128,
+      "coefficient": 4515490659354828889969412090851,
+      "paths": 1772915108986339370841737289314376525391884,
+      "selected": 1772894762177550996980488240090739592977004
+    },
+    {
+      "m": 2,
+      "alphabet": "pairs",
+      "length": 32,
+      "coefficient": 236909390391386184640,
+      "paths": 37235667420896206561429520,
+      "selected": 10348439081686139931259840
+    },
+    {
+      "m": 2,
+      "alphabet": "pairs",
+      "length": 64,
+      "coefficient": 12556791183995494096895442131621951335681167,
+      "paths": 142571834487800095438165887277976101538551596568592,
+      "selected": 131734815683029992025315807751343817718742740418207
+    },
+    {
+      "m": 2,
+      "alphabet": "pairs",
+      "length": 128,
+      "coefficient": 3050736757898524322972673989742865494716159765132428096579549805997988956394044779757089,
+      "paths": 2090176387324761279793191088391765166713394665387203787482633999295387336072121241906225185578328080,
+      "selected": 2089702828133831726842329320800045502508019313984912149663471260770243688124082352021504869391468441
+    },
+    {
+      "m": 3,
+      "alphabet": "sums",
+      "length": 32,
+      "coefficient": 745926829,
+      "paths": 234360013261032,
+      "selected": 151050182872500
+    },
+    {
+      "m": 3,
+      "alphabet": "sums",
+      "length": 64,
+      "coefficient": 24434945607941941135,
+      "paths": 1206141587665332632634665816,
+      "selected": 1161999342355687149357756160
+    },
+    {
+      "m": 3,
+      "alphabet": "sums",
+      "length": 128,
+      "coefficient": 10368098076038705727898742111241286283481,
+      "paths": 31946836982052330625035834973420464498458479109524168,
+      "selected": 31944555835639762602986903017055186845978698775652100
+    },
+    {
+      "m": 3,
+      "alphabet": "pairs",
+      "length": 32,
+      "coefficient": 5856579108204070828333038287872,
+      "paths": 157016888503471562113818468394053763136,
+      "selected": 4545648297202779818189799330553019392
+    },
+    {
+      "m": 3,
+      "alphabet": "pairs",
+      "length": 64,
+      "coefficient": 3491814860625293004485146208508654484082528496862873243213831380480,
+      "paths": 983992687434622087707917175488176573049913270977466900196645136897615986752,
+      "selected": 639498267976160007078496046096704556794091517317496552304386152714861022720
+    },
+    {
+      "m": 3,
+      "alphabet": "pairs",
+      "length": 128,
+      "coefficient": 3230555427093746572585347545091197546815619502979997638253070068316793344612110130734973370238660750423579431784946928913431985225342934,
+      "paths": 38644087189045737560407352663170712250617301284535422212100495512667416044677555442289649630761452928325375883075513235357119142895025590860818939968,
+      "selected": 38556055502685001033572231579965806553828239625212300551768404858234628821413459387911000924153280311289748605325317836033084772982746240920576522294
+    }
+  ]
+}
