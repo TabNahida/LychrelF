@@ -1,0 +1,4045 @@
+{
+  "status": "all_depth_joint_center_lifting_and_uniform_divisor_bound_C_divides_5V",
+  "checkpoint": "results/extension_checkpoint_verification.json",
+  "checkpoint_sha256": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+  "normalized_C_forms": [
+    [
+      27392,
+      -23939,
+      -27403
+    ],
+    [
+      123648,
+      606021,
+      -23939
+    ]
+  ],
+  "integral_E_forms": [
+    [
+      89344,
+      -54806,
+      26970
+    ],
+    [
+      -449280,
+      -47878,
+      -54806
+    ]
+  ],
+  "E_identity": "E=(D-4*C)/5; all six coefficient differences are divisible by five",
+  "normalized_matrix_translation_certificates": [
+    {
+      "normalized_matrix_mod25": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          19
+        ],
+        [
+          0,
+          21,
+          0
+        ]
+      ],
+      "increment_matrix_mod25": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          19
+        ],
+        [
+          0,
+          21,
+          24
+        ]
+      ],
+      "fifth_power_mod25": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          20
+        ],
+        [
+          0,
+          5,
+          21
+        ]
+      ]
+    },
+    {
+      "normalized_matrix_mod25": [
+        [
+          0,
+          19
+        ],
+        [
+          21,
+          17
+        ]
+      ],
+      "increment_matrix_mod25": [
+        [
+          24,
+          19
+        ],
+        [
+          21,
+          16
+        ]
+      ],
+      "fifth_power_mod25": [
+        [
+          21,
+          20
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  ],
+  "normalized_C_E_affine_coefficients_mod5": [
+    [
+      4,
+      2,
+      2,
+      0
+    ],
+    [
+      4,
+      1,
+      2,
+      0
+    ]
+  ],
+  "jacobian_mod5": [
+    [
+      2,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "jacobian_determinant_mod5": 2,
+  "jacobian_inverse_mod5": [
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "complete_base_grid": [
+    {
+      "n": 0,
+      "m": 0,
+      "normalized_C_E_mod5": [
+        4,
+        4
+      ]
+    },
+    {
+      "n": 0,
+      "m": 1,
+      "normalized_C_E_mod5": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 0,
+      "m": 2,
+      "normalized_C_E_mod5": [
+        3,
+        3
+      ]
+    },
+    {
+      "n": 0,
+      "m": 3,
+      "normalized_C_E_mod5": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 0,
+      "m": 4,
+      "normalized_C_E_mod5": [
+        2,
+        2
+      ]
+    },
+    {
+      "n": 1,
+      "m": 0,
+      "normalized_C_E_mod5": [
+        1,
+        0
+      ]
+    },
+    {
+      "n": 1,
+      "m": 1,
+      "normalized_C_E_mod5": [
+        3,
+        2
+      ]
+    },
+    {
+      "n": 1,
+      "m": 2,
+      "normalized_C_E_mod5": [
+        0,
+        4
+      ]
+    },
+    {
+      "n": 1,
+      "m": 3,
+      "normalized_C_E_mod5": [
+        2,
+        1
+      ]
+    },
+    {
+      "n": 1,
+      "m": 4,
+      "normalized_C_E_mod5": [
+        4,
+        3
+      ]
+    },
+    {
+      "n": 2,
+      "m": 0,
+      "normalized_C_E_mod5": [
+        3,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "m": 1,
+      "normalized_C_E_mod5": [
+        0,
+        3
+      ]
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "normalized_C_E_mod5": [
+        2,
+        0
+      ]
+    },
+    {
+      "n": 2,
+      "m": 3,
+      "normalized_C_E_mod5": [
+        4,
+        2
+      ]
+    },
+    {
+      "n": 2,
+      "m": 4,
+      "normalized_C_E_mod5": [
+        1,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "m": 0,
+      "normalized_C_E_mod5": [
+        0,
+        2
+      ]
+    },
+    {
+      "n": 3,
+      "m": 1,
+      "normalized_C_E_mod5": [
+        2,
+        4
+      ]
+    },
+    {
+      "n": 3,
+      "m": 2,
+      "normalized_C_E_mod5": [
+        4,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "normalized_C_E_mod5": [
+        1,
+        3
+      ]
+    },
+    {
+      "n": 3,
+      "m": 4,
+      "normalized_C_E_mod5": [
+        3,
+        0
+      ]
+    },
+    {
+      "n": 4,
+      "m": 0,
+      "normalized_C_E_mod5": [
+        2,
+        3
+      ]
+    },
+    {
+      "n": 4,
+      "m": 1,
+      "normalized_C_E_mod5": [
+        4,
+        0
+      ]
+    },
+    {
+      "n": 4,
+      "m": 2,
+      "normalized_C_E_mod5": [
+        1,
+        2
+      ]
+    },
+    {
+      "n": 4,
+      "m": 3,
+      "normalized_C_E_mod5": [
+        3,
+        4
+      ]
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "normalized_C_E_mod5": [
+        0,
+        1
+      ]
+    }
+  ],
+  "unique_root_lift_controls": [
+    {
+      "exponent": 1,
+      "modulus": 5,
+      "n_star_residue": 0,
+      "m_star_residue": 3,
+      "sum_star_residue": 3,
+      "eta_terminal_residue": 3,
+      "eta_early_residue": 2,
+      "previous_representative_C_E_mod_current": null,
+      "lift_correction_digits": null,
+      "complete_lift_grid": [],
+      "normalized_offset_coordinates_mod_current": [
+        2,
+        3
+      ]
+    },
+    {
+      "exponent": 2,
+      "modulus": 25,
+      "n_star_residue": 10,
+      "m_star_residue": 13,
+      "sum_star_residue": 23,
+      "eta_terminal_residue": 3,
+      "eta_early_residue": 22,
+      "previous_representative_C_E_mod_current": [
+        10,
+        20
+      ],
+      "lift_correction_digits": [
+        2,
+        2
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        22,
+        8
+      ]
+    },
+    {
+      "exponent": 3,
+      "modulus": 125,
+      "n_star_residue": 10,
+      "m_star_residue": 38,
+      "sum_star_residue": 48,
+      "eta_terminal_residue": 28,
+      "eta_early_residue": 97,
+      "previous_representative_C_E_mod_current": [
+        75,
+        75
+      ],
+      "lift_correction_digits": [
+        0,
+        1
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        122,
+        8
+      ]
+    },
+    {
+      "exponent": 4,
+      "modulus": 625,
+      "n_star_residue": 10,
+      "m_star_residue": 38,
+      "sum_star_residue": 48,
+      "eta_terminal_residue": 28,
+      "eta_early_residue": 597,
+      "previous_representative_C_E_mod_current": [
+        0,
+        0
+      ],
+      "lift_correction_digits": [
+        0,
+        0
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        372,
+        508
+      ]
+    },
+    {
+      "exponent": 5,
+      "modulus": 3125,
+      "n_star_residue": 635,
+      "m_star_residue": 38,
+      "sum_star_residue": 673,
+      "eta_terminal_residue": 2528,
+      "eta_early_residue": 597,
+      "previous_representative_C_E_mod_current": [
+        1875,
+        2500
+      ],
+      "lift_correction_digits": [
+        1,
+        0
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        1622,
+        508
+      ]
+    },
+    {
+      "exponent": 6,
+      "modulus": 15625,
+      "n_star_residue": 13135,
+      "m_star_residue": 38,
+      "sum_star_residue": 13173,
+      "eta_terminal_residue": 2528,
+      "eta_early_residue": 13097,
+      "previous_representative_C_E_mod_current": [
+        6250,
+        3125
+      ],
+      "lift_correction_digits": [
+        4,
+        0
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        4747,
+        508
+      ]
+    },
+    {
+      "exponent": 7,
+      "modulus": 78125,
+      "n_star_residue": 60010,
+      "m_star_residue": 46913,
+      "sum_star_residue": 28798,
+      "eta_terminal_residue": 65028,
+      "eta_early_residue": 13097,
+      "previous_representative_C_E_mod_current": [
+        46875,
+        15625
+      ],
+      "lift_correction_digits": [
+        3,
+        3
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        20372,
+        47383
+      ]
+    },
+    {
+      "exponent": 8,
+      "modulus": 390625,
+      "n_star_residue": 372510,
+      "m_star_residue": 281288,
+      "sum_star_residue": 263173,
+      "eta_terminal_residue": 299403,
+      "eta_early_residue": 91222,
+      "previous_representative_C_E_mod_current": [
+        78125,
+        0
+      ],
+      "lift_correction_digits": [
+        4,
+        3
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        98497,
+        359883
+      ]
+    },
+    {
+      "exponent": 9,
+      "modulus": 1953125,
+      "n_star_residue": 372510,
+      "m_star_residue": 281288,
+      "sum_star_residue": 653798,
+      "eta_terminal_residue": 1861903,
+      "eta_early_residue": 91222,
+      "previous_representative_C_E_mod_current": [
+        0,
+        0
+      ],
+      "lift_correction_digits": [
+        0,
+        0
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        879747,
+        1531758
+      ]
+    },
+    {
+      "exponent": 10,
+      "modulus": 9765625,
+      "n_star_residue": 6231885,
+      "m_star_residue": 4187538,
+      "sum_star_residue": 653798,
+      "eta_terminal_residue": 7721278,
+      "eta_early_residue": 2044347,
+      "previous_representative_C_E_mod_current": [
+        0,
+        5859375
+      ],
+      "lift_correction_digits": [
+        3,
+        2
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        879747,
+        5438008
+      ]
+    },
+    {
+      "exponent": 11,
+      "modulus": 48828125,
+      "n_star_residue": 25763135,
+      "m_star_residue": 23718788,
+      "sum_star_residue": 653798,
+      "eta_terminal_residue": 46783778,
+      "eta_early_residue": 2044347,
+      "previous_representative_C_E_mod_current": [
+        19531250,
+        39062500
+      ],
+      "lift_correction_digits": [
+        2,
+        2
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        879747,
+        24969258
+      ]
+    },
+    {
+      "exponent": 12,
+      "modulus": 244140625,
+      "n_star_residue": 74591260,
+      "m_star_residue": 170203163,
+      "sum_star_residue": 653798,
+      "eta_terminal_residue": 95611903,
+      "eta_early_residue": 148528722,
+      "previous_representative_C_E_mod_current": [
+        97656250,
+        146484375
+      ],
+      "lift_correction_digits": [
+        1,
+        3
+      ],
+      "complete_lift_grid": [
+        {
+          "dn": 0,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            3
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            0
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            2
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            4
+          ]
+        },
+        {
+          "dn": 0,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            4
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            1
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            3
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            0
+          ]
+        },
+        {
+          "dn": 1,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            0
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            2
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            4
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            1
+          ]
+        },
+        {
+          "dn": 2,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            1
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            3
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            0
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            2
+          ]
+        },
+        {
+          "dn": 3,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 0,
+          "normalized_C_E_div_previous_mod5": [
+            0,
+            2
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 1,
+          "normalized_C_E_div_previous_mod5": [
+            2,
+            4
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 2,
+          "normalized_C_E_div_previous_mod5": [
+            4,
+            1
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 3,
+          "normalized_C_E_div_previous_mod5": [
+            1,
+            3
+          ]
+        },
+        {
+          "dn": 4,
+          "dm": 4,
+          "normalized_C_E_div_previous_mod5": [
+            3,
+            0
+          ]
+        }
+      ],
+      "normalized_offset_coordinates_mod_current": [
+        147364122,
+        220281758
+      ]
+    }
+  ],
+  "inherited_quotient_matches": [
+    {
+      "exponent": 1,
+      "n_residue_mod_previous": 0,
+      "sum_residue_mod_current": 3,
+      "inherited_common_zero_pairs": [
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          9
+        ]
+      ]
+    },
+    {
+      "exponent": 2,
+      "n_residue_mod_previous": 0,
+      "sum_residue_mod_current": 23,
+      "inherited_common_zero_pairs": [
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          48
+        ],
+        [
+          5,
+          18
+        ],
+        [
+          5,
+          43
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          38
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          25,
+          48
+        ],
+        [
+          30,
+          18
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          35,
+          13
+        ],
+        [
+          35,
+          38
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          40,
+          33
+        ],
+        [
+          45,
+          3
+        ],
+        [
+          45,
+          28
+        ]
+      ]
+    },
+    {
+      "exponent": 3,
+      "n_residue_mod_previous": 10,
+      "sum_residue_mod_current": 48,
+      "inherited_common_zero_pairs": [
+        [
+          10,
+          38
+        ],
+        [
+          10,
+          163
+        ],
+        [
+          35,
+          13
+        ],
+        [
+          35,
+          138
+        ],
+        [
+          60,
+          113
+        ],
+        [
+          60,
+          238
+        ],
+        [
+          85,
+          88
+        ],
+        [
+          85,
+          213
+        ],
+        [
+          110,
+          63
+        ],
+        [
+          110,
+          188
+        ],
+        [
+          135,
+          38
+        ],
+        [
+          135,
+          163
+        ],
+        [
+          160,
+          13
+        ],
+        [
+          160,
+          138
+        ],
+        [
+          185,
+          113
+        ],
+        [
+          185,
+          238
+        ],
+        [
+          210,
+          88
+        ],
+        [
+          210,
+          213
+        ],
+        [
+          235,
+          63
+        ],
+        [
+          235,
+          188
+        ]
+      ]
+    }
+  ],
+  "all_depth_common_zero_classification": "5^e divides C[n,m] and D[n,m] iff n=n_star mod 5^(e-1) and n+m=s_star mod 5^e",
+  "exact_common_valuation": "min(v5(n-n_star)+1,v5(n+m-s_star))",
+  "terminal_offset_root_projection_certificate": {
+    "eta_mod5": 3,
+    "normalized_a_b_mod5": [
+      2,
+      3
+    ],
+    "J0_mod5": 3
+  },
+  "exact_maximum_by_offset": "1+v5(h-eta) terminal; 1+v5(h+eta) early; attained on one running-index class",
+  "uniform_necessary_divisor_bound": "C[n,m] divides 5*V_h for every integer center in both offset directions",
+  "sharper_five_exponent": "1+v5(V_h) on terminal h=3 mod5 or early h=2 mod5; 1 on all other classes",
+  "offset_maximum_controls_h0_to32": [
+    {
+      "direction": "terminal",
+      "h": 0,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 1,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 2,
+      "V_valuation": 2,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 3,
+      "V_valuation": 2,
+      "offset_distance_valuation": 2,
+      "exact_maximum_common_valuation": 3,
+      "attaining_k_residue": 85,
+      "attaining_k_modulus": 125,
+      "witness_modulus": 625,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        250
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 4,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 5,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 6,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        5
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 7,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        5
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 8,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 20,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        50,
+        25
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 9,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 10,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        5
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 11,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        20
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 12,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        20
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 13,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 5,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        50,
+        100
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 14,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        5
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 15,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        20
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 16,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        10
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 17,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        10
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 18,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 15,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        25,
+        75
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 19,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        20
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 20,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        10
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 21,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 22,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 23,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        25,
+        25
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 24,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        10
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 25,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 26,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 27,
+      "V_valuation": 2,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 28,
+      "V_valuation": 4,
+      "offset_distance_valuation": 4,
+      "exact_maximum_common_valuation": 5,
+      "attaining_k_residue": 1885,
+      "attaining_k_modulus": 3125,
+      "witness_modulus": 15625,
+      "normalized_C_D_at_attaining_k": [
+        3125,
+        6250
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 29,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        0
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 30,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        15
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 31,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        5
+      ]
+    },
+    {
+      "direction": "terminal",
+      "h": 32,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 0,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 1,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        10
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 2,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 23,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        75,
+        100
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 3,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 4,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 5,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        15
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 6,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 7,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 8,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        100,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 8,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        15
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 9,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        20
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 10,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 11,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        15
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 12,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 18,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        100,
+        50
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 13,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 14,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        10
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 15,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        20
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 16,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 17,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 3,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        75
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 18,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        20
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 19,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 20,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        10
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 21,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        20,
+        20
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 22,
+      "V_valuation": 2,
+      "offset_distance_valuation": 2,
+      "exact_maximum_common_valuation": 3,
+      "attaining_k_residue": 13,
+      "attaining_k_modulus": 125,
+      "witness_modulus": 625,
+      "normalized_C_D_at_attaining_k": [
+        125,
+        375
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 23,
+      "V_valuation": 2,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        10
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 24,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        15
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 25,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 26,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        5,
+        10
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 27,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 23,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        0,
+        50
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 28,
+      "V_valuation": 1,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 0,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        10,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 29,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 2,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        5
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 30,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 4,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        15
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 31,
+      "V_valuation": 0,
+      "offset_distance_valuation": 0,
+      "exact_maximum_common_valuation": 1,
+      "attaining_k_residue": 1,
+      "attaining_k_modulus": 5,
+      "witness_modulus": 25,
+      "normalized_C_D_at_attaining_k": [
+        15,
+        0
+      ]
+    },
+    {
+      "direction": "early",
+      "h": 32,
+      "V_valuation": 1,
+      "offset_distance_valuation": 1,
+      "exact_maximum_common_valuation": 2,
+      "attaining_k_residue": 8,
+      "attaining_k_modulus": 25,
+      "witness_modulus": 125,
+      "normalized_C_D_at_attaining_k": [
+        25,
+        75
+      ]
+    }
+  ],
+  "budgets": {
+    "root_lift_control_maximum_exponent": 12,
+    "offset_control_maximum": 32,
+    "new_complete_integer_offset_exclusions": 0,
+    "new_integer_rectangle_scan": false,
+    "prime_orbit_budget_changed": false,
+    "base_1634_trajectory_extended": false
+  },
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/extension_checkpoint_verification.json": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+    "results/joint_offset_arithmetic.json": "74e6b26e15735b41217055a4154b4da5660036cf1f9ad956bb872374acd0a2f2",
+    "results/joint_offset_arithmetic_validation.json": "0b7c97624ef7eb34d3256a761bac0da6d8dbb0fba83966003af3a6ff54bd92d2",
+    "results/joint_offset_resultants.json": "08906b7fed690dba97e9cbc7d913fa949654cb03dec2ed043ee77572a4ef9fb7",
+    "results/joint_offset_resultants_validation.json": "12a1556af52e209a02d77bec40269a3e112c4bcf4b750257ba615b7d2f5735f2",
+    "scripts/joint_five_adic_centers.py": "120933a06742f49e55e63e0ee6bb1df2f1450486d2e502e784b75f5edba274b7",
+    "docs/joint-five-adic-centers.md": "907b72882076b57defac7f3e5be713bbbde92cfe51441ef737a2a18afe68d3cc"
+  }
+}

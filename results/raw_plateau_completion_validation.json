@@ -1,0 +1,180 @@
+{
+  "status": "independent_exact_raw_completion_chains_and_window_obstruction_verified",
+  "method": "Defining integer F, fixed-width reversal, and direct carry reconstruction; no solver or folded recognizer.",
+  "raw_predecessor_maps_verified": 22,
+  "additional_witness_output_maps_verified": 2,
+  "matched_outer_folded_pairs": 4,
+  "scope": "Finite P_11 counterexamples; no seed reachability or all-width absence inference.",
+  "sources_and_artifacts_sha256": {
+    "results/raw_plateau_completion.json": "6c37bcbe25b1ccd0d4182f13c3cff2e1cb9448ed479cae13cb708c4bbc78cfde",
+    "scripts/validate_raw_plateau_completion.py": "dcab4ff5123a35b093ed46009e42fac21b0f7cb564cf038a1e2bca2805b4f63a",
+    "docs/raw-plateau-completion.md": "9e0b26433472413b7a0bde04a8cd44cc4c107ec9a856df78729e5bb75188cddd",
+    "results/raw_plateau_completion_exploration.json": "14fc7b9b173d3d27a677d19dcccecda7a25538eae3a5c9001a362e14afbe623b"
+  },
+  "rows": [
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "raw_maps_verified": 11,
+      "radial_sums": [
+        1631,
+        1633,
+        1633,
+        1873,
+        1865,
+        3021,
+        2258,
+        966,
+        295
+      ],
+      "first_decisive_inner_depth": 3,
+      "drive": 1,
+      "first_addition_carries": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "next_word_least_first": [
+        1,
+        1630,
+        0,
+        0,
+        480,
+        464,
+        1142,
+        1250,
+        299,
+        591,
+        590,
+        299,
+        1250,
+        1142,
+        465,
+        479,
+        1633,
+        1633,
+        1630,
+        1
+      ],
+      "next_compressed_low_digit": 1630,
+      "outer_folded_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ]
+      ]
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "raw_maps_verified": 11,
+      "radial_sums": [
+        1631,
+        1633,
+        1633,
+        1632,
+        1551,
+        2005,
+        1082,
+        1758,
+        1614
+      ],
+      "first_decisive_inner_depth": 3,
+      "drive": 0,
+      "first_addition_carries": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "next_word_least_first": [
+        1,
+        1629,
+        1633,
+        1633,
+        1631,
+        1470,
+        743,
+        532,
+        249,
+        1595,
+        1596,
+        249,
+        532,
+        743,
+        1469,
+        1631,
+        1633,
+        1633,
+        1630,
+        1
+      ],
+      "next_compressed_low_digit": 1629,
+      "outer_folded_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ]
+      ]
+    }
+  ]
+}

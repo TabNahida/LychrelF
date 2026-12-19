@@ -1,0 +1,118 @@
+{
+  "status": "independent_mixed_carry_word_validation_passed",
+  "source_paths": 180,
+  "unique_prefixes": 441,
+  "anchors": 1116,
+  "simple_cycles_reconstructed": 1024,
+  "symbolic_edges_recomputed": 44927,
+  "successful_edge_domains": 28174,
+  "empty_edge_domains": 16753,
+  "zero_insertion_positive_controls": 1116,
+  "feasible_frontier_records_reconstructed": 5178,
+  "mixed_suffix_checks_reconstructed": 4592,
+  "formal_mixed_templates_excluded": 40964258975581556308482,
+  "formal_cycle_order_dependence_verified": true,
+  "layers": [
+    {
+      "cycle_count": 1,
+      "formal_mixed_templates": 0,
+      "feasible_prefix_words": 278,
+      "mixed_prefix_words": 0,
+      "mixed_suffix_checks": 0,
+      "suffix_status_counts": {},
+      "distinct_edge_queries_so_far": 1641
+    },
+    {
+      "cycle_count": 2,
+      "formal_mixed_templates": 151060016,
+      "feasible_prefix_words": 244,
+      "mixed_prefix_words": 127,
+      "mixed_suffix_checks": 214,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 33,
+        "odd_center_domain_empty": 77,
+        "suffix_digit_or_carry_failure": 104
+      },
+      "distinct_edge_queries_so_far": 3062
+    },
+    {
+      "cycle_count": 3,
+      "formal_mixed_templates": 105413186142,
+      "feasible_prefix_words": 284,
+      "mixed_prefix_words": 180,
+      "mixed_suffix_checks": 252,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 83,
+        "odd_center_domain_empty": 68,
+        "suffix_digit_or_carry_failure": 101
+      },
+      "distinct_edge_queries_so_far": 5214
+    },
+    {
+      "cycle_count": 4,
+      "formal_mixed_templates": 78722194310396,
+      "feasible_prefix_words": 423,
+      "mixed_prefix_words": 342,
+      "mixed_suffix_checks": 388,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 158,
+        "odd_center_domain_empty": 94,
+        "suffix_digit_or_carry_failure": 136
+      },
+      "distinct_edge_queries_so_far": 8794
+    },
+    {
+      "cycle_count": 5,
+      "formal_mixed_templates": 61511969033385990,
+      "feasible_prefix_words": 654,
+      "mixed_prefix_words": 573,
+      "mixed_suffix_checks": 594,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 253,
+        "odd_center_domain_empty": 170,
+        "suffix_digit_or_carry_failure": 171
+      },
+      "distinct_edge_queries_so_far": 14659
+    },
+    {
+      "cycle_count": 6,
+      "formal_mixed_templates": 49597676521793868956,
+      "feasible_prefix_words": 1108,
+      "mixed_prefix_words": 1027,
+      "mixed_suffix_checks": 1037,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 436,
+        "odd_center_domain_empty": 308,
+        "suffix_digit_or_carry_failure": 293
+      },
+      "distinct_edge_queries_so_far": 25076
+    },
+    {
+      "cycle_count": 7,
+      "formal_mixed_templates": 40914599708262970496982,
+      "feasible_prefix_words": 2187,
+      "mixed_prefix_words": 2106,
+      "mixed_suffix_checks": 2107,
+      "suffix_status_counts": {
+        "even_center_domain_empty": 841,
+        "odd_center_domain_empty": 626,
+        "suffix_digit_or_carry_failure": 640
+      },
+      "distinct_edge_queries_so_far": 44927
+    }
+  ],
+  "mixed_acceptances": 0,
+  "scope": "All integer bases for mixed words in rooted simple cycles at one frozen anchor, for every completed cycle-count layer only. No arbitrary-length, nested-cycle, alternative-prefix, or alternative-suffix exclusion.",
+  "source_sha256": {
+    "docs/mixed-carry-words.md": "f2b33ee67402097078e9bcb4712551f80f4dc8896eb39f5d6ee695d891a76aea",
+    "results/mixed_carry_words.json": "9b4a88569a6a214445fb244600c9be407f4aa07fd85c5d2fef2fd0342a93ae18",
+    "results/mixed_carry_words_audit.json.gz": "e6ab3c2cf8851943fdc0a731560fbf544d539e2bc3b1060d212851006d326689",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/probe_core_carry_pumping.py": "7658a8d11e4a555fd27a795c2ff468a5f2c687ca68d45828c9a401761eea9a2f",
+    "scripts/probe_mixed_carry_words.py": "47d05a4fee331400713c63a1ea964a2035ff3a4626db3e92d2babe51f4c3a778",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "scripts/validate_mixed_carry_words.py": "e69b918ad3f28fa1f656058648f0a0b171c772ba19c8e317da7a854e070746e8",
+    "tests/test_mixed_carry_words.py": "82a070de8d2119398f74272aa7f35d77784e2ee07f5611b83536c74717d5c846"
+  }
+}

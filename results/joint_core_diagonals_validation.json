@@ -1,0 +1,22 @@
+{
+  "status": "independent_all_positive_joint_diagonal_exclusion_checks_passed",
+  "scope": "n=m>0 has no integer center; n=m=0 gives base 52866. Other off-diagonal pairs are not classified.",
+  "carry_replay_seed_pairs": 6,
+  "carry_replay_diagonal_pairs": 4,
+  "exact_quadratic_transfer_and_row_annihilation": true,
+  "exact_bezout_identity": true,
+  "prime_factorization_verified": true,
+  "signed_divisor_targets": 864,
+  "complete_modular_orbits": 10,
+  "complete_modular_states": 219,
+  "remaining_target": -11,
+  "exact_three_adic_matrix_identity_and_unit_derivative": true,
+  "finite_control_indices": 65,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_core_diagonals.json": "b8a806473bea002097b75bac7e4313e213b8089eda34dc8431adfcf488f2d39a",
+    "docs/joint-core-diagonals.md": "32b6bbb0ac1b42713582fc475b93549d192e0096f3a775b2529923fa86d95311",
+    "scripts/joint_core_diagonals_validate.py": "578376aa79e268ac03ad20a803b0ec32714238729ac894ca22f9101a02828c3e",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619"
+  }
+}

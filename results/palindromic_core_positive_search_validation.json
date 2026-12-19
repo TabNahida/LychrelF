@@ -1,0 +1,467 @@
+{
+  "status": "palindromic_inverse_and_positive_search_independent_checks_passed",
+  "sources_sha256": {
+    "results/palindromic_core_scan_10000000.json": "2e75fa627e537ccaec00cd635b543a80df5557b13f4b7a7717a12514616bda6b",
+    "scripts/scan_palindromic_core_bases.py": "13bbb441855f7bd24ae50a4ff496a5cc768fbb264df2940b9631b990b3ba0b67",
+    "scripts/palindromic_core_recurrence.py": "d66c25b048b2da14918e8bc29bb101ef82fc39416961c3cc50e16d359f7ccc2d",
+    "scripts/palindromic_core_inverse.py": "8f83ac8178d7d4c27643c75ab4f3a0cca8e88329dee1c4fb4fac93abd1e0b9e6",
+    "scripts/validate_palindromic_core_positive_search.py": "d4e47d2febabe06349978b366a0f246385ea33dd04cd6a055ae6416cd75ec501"
+  },
+  "proof_document": "docs/palindromic-core-positive-search.md",
+  "search_source": "results/palindromic_core_scan_10000000.json",
+  "all_small_state_inverse_checks": 49152,
+  "inverse_rows": [
+    {
+      "base": 2,
+      "states": 512,
+      "indegree_histogram": {
+        "0": 400,
+        "1": 96,
+        "2": 16
+      }
+    },
+    {
+      "base": 3,
+      "states": 1152,
+      "indegree_histogram": {
+        "0": 848,
+        "1": 224,
+        "2": 80
+      }
+    },
+    {
+      "base": 4,
+      "states": 2048,
+      "indegree_histogram": {
+        "0": 1512,
+        "1": 304,
+        "2": 232
+      }
+    },
+    {
+      "base": 5,
+      "states": 3200,
+      "indegree_histogram": {
+        "0": 2344,
+        "1": 432,
+        "2": 424
+      }
+    },
+    {
+      "base": 6,
+      "states": 4608,
+      "indegree_histogram": {
+        "0": 3400,
+        "1": 496,
+        "2": 712
+      }
+    },
+    {
+      "base": 7,
+      "states": 6272,
+      "indegree_histogram": {
+        "0": 4616,
+        "1": 624,
+        "2": 1032
+      }
+    },
+    {
+      "base": 8,
+      "states": 8192,
+      "indegree_histogram": {
+        "0": 6056,
+        "1": 688,
+        "2": 1448
+      }
+    },
+    {
+      "base": 9,
+      "states": 10368,
+      "indegree_histogram": {
+        "0": 7656,
+        "1": 816,
+        "2": 1896
+      }
+    },
+    {
+      "base": 10,
+      "states": 12800,
+      "indegree_histogram": {
+        "0": 9480,
+        "1": 880,
+        "2": 2440
+      }
+    }
+  ],
+  "initial_state_formula_comparisons": 51,
+  "sampled_complete_graphs": [
+    {
+      "base": 2,
+      "states": 11,
+      "edges": 8,
+      "accepting_states": 1
+    },
+    {
+      "base": 14,
+      "states": 14,
+      "edges": 11,
+      "accepting_states": 0
+    },
+    {
+      "base": 26,
+      "states": 11,
+      "edges": 8,
+      "accepting_states": 0
+    },
+    {
+      "base": 38,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 50,
+      "states": 45,
+      "edges": 42,
+      "accepting_states": 1
+    },
+    {
+      "base": 62,
+      "states": 31,
+      "edges": 28,
+      "accepting_states": 0
+    },
+    {
+      "base": 74,
+      "states": 11,
+      "edges": 8,
+      "accepting_states": 0
+    },
+    {
+      "base": 86,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 98,
+      "states": 17,
+      "edges": 14,
+      "accepting_states": 0
+    },
+    {
+      "base": 110,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 122,
+      "states": 11,
+      "edges": 8,
+      "accepting_states": 0
+    },
+    {
+      "base": 134,
+      "states": 17,
+      "edges": 14,
+      "accepting_states": 0
+    },
+    {
+      "base": 146,
+      "states": 27,
+      "edges": 24,
+      "accepting_states": 0
+    },
+    {
+      "base": 158,
+      "states": 19,
+      "edges": 16,
+      "accepting_states": 0
+    },
+    {
+      "base": 170,
+      "states": 11,
+      "edges": 8,
+      "accepting_states": 0
+    },
+    {
+      "base": 182,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 194,
+      "states": 17,
+      "edges": 14,
+      "accepting_states": 0
+    },
+    {
+      "base": 434,
+      "states": 57,
+      "edges": 54,
+      "accepting_states": 0
+    },
+    {
+      "base": 1286,
+      "states": 37,
+      "edges": 34,
+      "accepting_states": 1
+    },
+    {
+      "base": 5810,
+      "states": 71,
+      "edges": 68,
+      "accepting_states": 0
+    },
+    {
+      "base": 16898,
+      "states": 81,
+      "edges": 78,
+      "accepting_states": 0
+    },
+    {
+      "base": 119990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 305726,
+      "states": 95,
+      "edges": 92,
+      "accepting_states": 0
+    },
+    {
+      "base": 426674,
+      "states": 107,
+      "edges": 104,
+      "accepting_states": 0
+    },
+    {
+      "base": 599990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 1079990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 1425842,
+      "states": 121,
+      "edges": 118,
+      "accepting_states": 0
+    },
+    {
+      "base": 1559990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 2039990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 2500550,
+      "states": 125,
+      "edges": 122,
+      "accepting_states": 0
+    },
+    {
+      "base": 2519990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 2999990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 3479990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 3844670,
+      "states": 131,
+      "edges": 128,
+      "accepting_states": 0
+    },
+    {
+      "base": 3959990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 4439990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 4919990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 5399990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 5879990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 6359990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 6839990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 7319990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 7799990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 8279990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 8759990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 9239990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    },
+    {
+      "base": 9719990,
+      "states": 13,
+      "edges": 10,
+      "accepting_states": 0
+    }
+  ],
+  "sampled_complete_graph_count": 47,
+  "sampled_graph_states": 1392,
+  "sampled_graph_edges": 1251,
+  "direct_positive_core_checks": 3,
+  "independent_outer_scalar_checks": 3,
+  "unreachable_cycle_counterexample": {
+    "base": 6,
+    "cycle_states_in_order": [
+      [
+        2,
+        5,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "cycle_length": 6,
+    "disjoint_from_valid_boundary_reachable_graph": true,
+    "scope": "Acyclicity on all admissible states is false; acyclicity on valid-boundary reachable states remains a different question."
+  },
+  "scope": "All arbitrary small-base states validate the inverse relation. Independent complete graph reconstruction audits a fixed selection from the large finite-base scan; the full scan is reproducible but is not independently rerun here."
+}

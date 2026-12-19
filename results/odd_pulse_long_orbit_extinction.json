@@ -1,0 +1,144 @@
+{
+  "status": "long_orbit_extinction_exact_controls_passed",
+  "theorem": {
+    "qualifying_modulus_cutoff": "N>=2^128",
+    "simple_length_condition": "L>=N/16",
+    "root_visit_parity": "either even or odd",
+    "extinction_boundary": "at most J-1",
+    "odd_root_family_application": "N=6661^k; k=1 modulo 4; k>=13"
+  },
+  "exact_constants": {
+    "threshold_power_of_two": 128,
+    "threshold_modulus_decimal": "340282366920938463463374607431768211456",
+    "formal_memory_cutoff_coefficient": "8385/134217728",
+    "formal_memory_upper_bound": "N/1024+3",
+    "fixed_gap_cutoff_K": 64,
+    "gap_mass_upper_bound": "1813*2^65",
+    "actual_memory_upper_bound": "N/1024+7+7252*2^65+2N/195",
+    "memory_coefficient_margin": "877/199680",
+    "memory_constant_decimal_fraction": "17123300866885333544862153/64",
+    "unit_density_lower_at_cutoff": "340282326356119256160033759537265639159/87112285931760246646623899502532662132736",
+    "unit_density_bound": "U/phi(N)>1/512",
+    "interval_discrepancy_bound": "4*N^(3/4)*(1+log N)*(2+log N)",
+    "counting_coefficient_margin": "7999/536870912",
+    "general_sufficient_length": "L>8192*N^(3/4)*(1+log N)*(2+log N)+12",
+    "simple_sufficient_length": "L>=N/16",
+    "last_tested_reference_phase": "P-6",
+    "latest_extinction_boundary": "P-3=J-1"
+  },
+  "primitive_even_character_controls": [
+    {
+      "prime": 13,
+      "nonprincipal_even_character_index": 2,
+      "cyclotomic_order": 156,
+      "exact_fourier_identities": 13,
+      "exact_gauss_squared_norm": 13
+    },
+    {
+      "prime": 13,
+      "nonprincipal_even_character_index": 4,
+      "cyclotomic_order": 156,
+      "exact_fourier_identities": 13,
+      "exact_gauss_squared_norm": 13
+    },
+    {
+      "prime": 13,
+      "nonprincipal_even_character_index": 6,
+      "cyclotomic_order": 156,
+      "exact_fourier_identities": 13,
+      "exact_gauss_squared_norm": 13
+    },
+    {
+      "prime": 13,
+      "nonprincipal_even_character_index": 8,
+      "cyclotomic_order": 156,
+      "exact_fourier_identities": 13,
+      "exact_gauss_squared_norm": 13
+    },
+    {
+      "prime": 13,
+      "nonprincipal_even_character_index": 10,
+      "cyclotomic_order": 156,
+      "exact_fourier_identities": 13,
+      "exact_gauss_squared_norm": 13
+    }
+  ],
+  "interval_subgroup_controls": {
+    "modulus": 377,
+    "unit_group_order": 336,
+    "subgroup_order": 42,
+    "extension_count": 8,
+    "cosets_checked": [
+      3,
+      5
+    ],
+    "exact_extension_average_checks": 252,
+    "exact_time_orthogonality_checks": 42,
+    "exact_prefix_fourier_checks": 24,
+    "intervals": [
+      {
+        "interval": [
+          1,
+          80
+        ],
+        "unit_count": 72,
+        "principal_subgroup_term_numerator": 72,
+        "principal_subgroup_term_denominator": 8
+      },
+      {
+        "interval": [
+          97,
+          211
+        ],
+        "unit_count": 102,
+        "principal_subgroup_term_numerator": 102,
+        "principal_subgroup_term_denominator": 8
+      },
+      {
+        "interval": [
+          280,
+          376
+        ],
+        "unit_count": 87,
+        "principal_subgroup_term_numerator": 87,
+        "principal_subgroup_term_denominator": 8
+      }
+    ]
+  },
+  "summary": {
+    "primitive_even_characters": 5,
+    "exact_gauss_identities": 65,
+    "exact_extension_averages": 252,
+    "exact_time_orthogonality_checks": 42,
+    "exact_prefix_fourier_checks": 24
+  },
+  "mathematical_proof_written": true,
+  "finite_controls_used_as_unbounded_proof": false,
+  "floating_point_arithmetic_used": false,
+  "arbitrary_prior_boundary_histories_allowed": true,
+  "third_normalized_reset_under_hypotheses_proved": true,
+  "fourth_avoiding_prefix_chain_excluded_under_hypotheses": true,
+  "all_qualifying_odd_bases_extinction_asserted": false,
+  "odd_local_window_unreachability_asserted": false,
+  "small_6661_exponents_1_5_9_replayed": false,
+  "new_raw_tail_replay_performed": false,
+  "large_reference_orbit_enumerated": false,
+  "inherited_test_suites_rerun": false,
+  "unrestricted_auxiliary_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "source_sha256": {
+    "scripts/validate_odd_pulse_long_orbit_extinction.py": "b840bac66c7ea6402b9ca64e9129976a91267f76c9e145a83a5466ac00fe58c0",
+    "docs/odd-pulse-long-orbit-extinction.md": "69cd68dfbd8e36532105de333816d2d9e8a8e64607cddcfbd1e9ccc7a23c6e7b",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "results/odd_pulse_character_bound.json": "64adee339d051898c42948621794bf35d05be9b5ce70fdad5cac6eee263b1e67",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "results/odd_pulse_boundary_contact_constraints_validation.json": "26e4adcf49b813d4a98d53fef14c34dc67ac073722612f08a384e176710adb4d",
+    "docs/odd-pulse-boundary-contact-review.md": "37d52d886f59652237e9366a513a5621cbbf046b991faf6343b54eff0d0452f5",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-pulse-family-extinction.md": "cdcebbf99d90296f3dcbd3fb9e2506d0a1ce778dbbdea1b6b4075c6c301cefaf",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "control_bases": 322,
+  "critical_control_bases": 38,
+  "complete_local_state_output_cases": 54720,
+  "unbounded_escape_systems": 64,
+  "complete_graphs": 644,
+  "maximum_observed_layer_states": 68,
+  "all_base_conclusion_from_finite_sampling": false,
+  "finite_center_realizability_asserted": false,
+  "certificate_sha256": "4a85f7c756c5a27540ff407c803a9ec7adefba8b0bbeef339d1968b38b1a39ef",
+  "source_hashes": {
+    "docs/odd-repeated-preimage-strips.md": "c45590ca981b1f6b6e0f995290c800430abdcf89d62bb9962a59b8d94bbfeaf9",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "lychrelf/critical_odd_growth.py": "2cdf97fddb0e3ccd6a0eb026afc0d45938fe97ea1647c9d0bc9bacb6ec008f0f",
+    "lychrelf/odd_auxiliary_growth.py": "7791c504a4dc17fad85d41e8dd9b36282a6b9e40adad4ed9e00cdc66eb2b9f85",
+    "lychrelf/odd_repeated_preimage_strips.py": "771accb555e11e65ac52da56f918dbc2d69b2d58934d4624bf0e34b3c9519ee7",
+    "results/structure_checkpoint_verification.json": "d00bbeb7ad1c6141a5f30bfbfe732e7a8e75446b03598ed45eff84874b951203",
+    "scripts/certify_odd_repeated_preimage_strips.py": "86cac212ffe466686a3b584b48d04457043c68431a7fb756e9ae3bab89629c4c",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_critical_odd_growth.py": "ed4d5d4f47ec070302b3e25f2260c4596541139f7ad868372aeacb76b189a865",
+    "scripts/validate_odd_noncritical_growth.py": "4dd3c59a9b56e96dee214ce13b832dcfe804d5c6c4f79f2ab63cd2cb8f563925",
+    "scripts/validate_odd_repeated_preimage_strips.py": "3322d118ef3574037d1a255b637fae6407f971bc70f57413472a3b5c1eeaf5a4",
+    "scripts/validate_odd_stationary_preimages.py": "9aff489956dca79a241b5438ed29282cbc0fba47f185e1534126b92686079e73",
+    "tests/test_odd_repeated_preimage_strips.py": "9b9de11f29223edf5539b4613c86d6199a07416c73c0f40e24971adbd350906b"
+  },
+  "checkpoint": "results/structure_checkpoint_verification.json",
+  "checkpoint_sha256": "d00bbeb7ad1c6141a5f30bfbfe732e7a8e75446b03598ed45eff84874b951203",
+  "preserved_non_overview_bindings": 1315
+}

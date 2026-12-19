@@ -1,0 +1,54 @@
+{
+  "status": "quaternary_period_exclusions_independently_verified",
+  "checkpoint": "results/rigidity_checkpoint_verification.json",
+  "checkpoint_sha256": "7b7c56b30e906365ada7fe64fa5b09a3396b37a4327a355915a6d30965230273",
+  "preserved_non_overview_bindings": 1248,
+  "imports_new_producer_arithmetic": false,
+  "frozen_two_map_dfa_independently_reconstructed": true,
+  "periods": [
+    {
+      "period": 2,
+      "all_reachable_product_states": 2866,
+      "reconstructed_transitions": 3586,
+      "accepted_center_labels": 22,
+      "complement_accepting_center_labels": 0,
+      "both_parities_and_empty_word_checked": true
+    },
+    {
+      "period": 3,
+      "all_reachable_product_states": 54836,
+      "reconstructed_transitions": 65850,
+      "accepted_center_labels": 42,
+      "complement_accepting_center_labels": 0,
+      "both_parities_and_empty_word_checked": true
+    }
+  ],
+  "all_width_period_two_and_three_exclusions_proved": true,
+  "all_temporal_periods_excluded": false,
+  "every_infinite_orbit_enters_two_map_growth_language_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "literal_controls": [
+    {
+      "period": 2,
+      "source_width_range": [
+        0,
+        10
+      ],
+      "all_radial_sources": 30812,
+      "accepted_sources": 29,
+      "decisions_sha256": "7c3812ded762351f2aa70bf7f3676fbe9ff5832e7bac1065da056e7a39f3851d"
+    },
+    {
+      "period": 3,
+      "source_width_range": [
+        0,
+        10
+      ],
+      "all_radial_sources": 30812,
+      "accepted_sources": 29,
+      "decisions_sha256": "7c3812ded762351f2aa70bf7f3676fbe9ff5832e7bac1065da056e7a39f3851d"
+    }
+  ],
+  "certificate": "results/quaternary_period_exclusions_certificate.json.gz",
+  "certificate_sha256": "505b3d0bbad6d74a93ce5219f33531b0bb082391537b4df4a4d483ffaac3265a"
+}

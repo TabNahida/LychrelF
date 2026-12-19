@@ -1,0 +1,37 @@
+{
+  "status": "auxiliary_growth_returns_independently_verified",
+  "checkpoint": "results/center_padding_checkpoint_verification.json",
+  "checkpoint_sha256": "d16b0745cce38d2dfbd1b7d871aa47380bc08061bb2de1f874d6f41889623e62",
+  "preserved_non_overview_bindings": 1127,
+  "imports_producer_arithmetic": false,
+  "preimages": {
+    "unbounded_source_width_necessary_paths": 16,
+    "width_five_exact_center_closures": 112,
+    "unfilled_paths_used_as_sufficiency": false
+  },
+  "block_constants": {
+    "all_eight_blocks_reconstructed": true,
+    "both_overflow_branches_checked": true
+  },
+  "longer_return_examples": {
+    "longer_edges_checked": 2,
+    "literal_six_map_factors_checked": 5
+  },
+  "all_finite_width_S_growth_cycles_excluded": true,
+  "arbitrary_Q_orbit_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "literal_controls": {
+    "literal_T_identity_controls": 57920,
+    "shift_defined": 3095,
+    "shift_failed": 545,
+    "random_temporal_claim_used_as_proof": false
+  },
+  "search": {
+    "reported_inputs": 107868377,
+    "all_reported_edges_replayed": 6332,
+    "independent_second_census_of_all_nonedges": false
+  },
+  "certificate": "results/auxiliary_growth_returns_certificate.json.gz",
+  "certificate_sha256": "b3d66e3e84516cbe82ffc0c45f1edd16e06e67dad22dbf7efcbcff8f02ccc35f"
+}

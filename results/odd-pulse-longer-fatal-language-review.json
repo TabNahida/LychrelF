@@ -1,0 +1,58 @@
+{
+  "status": "independent_longer_fatal_language_review_passed",
+  "review_scope": "All-length occupancy decay, finite-base counting, fatal hierarchy, and unbounded nonqualifying limiting family.",
+  "count_controls": {
+    "unreduced_states": 24,
+    "even_depth_counts_checked": 13,
+    "positive_vector_inequality_checked": true
+  },
+  "grid_controls": [
+    {
+      "m": 2047,
+      "depth": 4,
+      "bad": 317,
+      "safe_survivor": 2358
+    },
+    {
+      "m": 4095,
+      "depth": 6,
+      "bad": 1201,
+      "safe_survivor": 3098
+    },
+    {
+      "m": 16383,
+      "depth": 8,
+      "bad": 4357,
+      "safe_survivor": 9006
+    }
+  ],
+  "fatal_hierarchy_members": 5,
+  "inverse_affine_branches": 6,
+  "family_controls": {
+    "selected_family_members": 3,
+    "complete_occupancy_columns_checked": 2100
+  },
+  "saved_raw_controls": {
+    "saved_case_guards_checked": 32,
+    "raw_frontiers_replayed": false
+  },
+  "authored_report_source_bindings_checked": 11,
+  "authored_validator_imported": false,
+  "historical_suites_or_graphs_rerun": false,
+  "source_sha256": {
+    "results/odd_pulse_longer_fatal_language.json": "07c62b6f09e55be98b0ff50b2fcdf417f1cf5d0a0bdb6508b3833a4385be8d5f",
+    "docs/odd-pulse-longer-fatal-language-review.md": "41846561fc80c468fc3a48d41c5892dba07a09ea0c58f6c2e4d8ad94ed99c621",
+    "scripts/odd-pulse-longer-fatal-language-review.py": "f0a339d82db774407f4fc79e139a7e8252466f98e79318737287596aa6360a18",
+    "docs/odd-pulse-longer-fatal-language.md": "a9db3a157086ae3da00999d70f44e67481962e395b018e52e8cf4cc860581de3",
+    "scripts/validate_odd_pulse_longer_fatal_language.py": "e80be3ce1c99136576de42df29146b70fdcf0d40691fdfc9dae9c92348458c2b",
+    "results/short_orbit_pulse_checkpoint_verification.json": "f29d549c844fd99ff49e829c715bba5ad60acd1ebf3360076b24649a3ec9061e",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-short-memory-fatal-words-review.md": "1a70a3ce203509c428c9d1bef21cb4fda2f1c660ca8c6c2c11d9d839c0b65d0e",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-short-orbit-paired-avoidance.md": "48564c94a8f954d7966c958c18fb9fd6613bf6a649490af37b6b0509b688fc71",
+    "docs/odd-pulse-short-orbit-paired-avoidance-review.md": "eede204b4cf21cffd97880c1fb415241b7b4c1f47b842295f67e09cb5ec8881b",
+    "lychrelf/odd_pulse_root_window.py": "d87ab53ef76591d2dbf12795fd01e91326b073465f6b349582f90f18194fc57a",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c"
+  }
+}

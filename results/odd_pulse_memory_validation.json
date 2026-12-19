@@ -1,0 +1,31 @@
+{
+  "status": "odd_pulse_memory_independently_verified",
+  "certificate": "results/odd_pulse_memory_certificate.json.gz",
+  "certificate_sha256": "812b2f22dfa20839de28a1a4a8fc80b2c8c82a71ae8543d6a9bcf78e37f7e617",
+  "checkpoint": "results/spatial_reset_checkpoint_verification.json",
+  "checkpoint_sha256": "eab7582a57cd3d67a8d9478443d307d19bf8fb244c279df3481cc3f0eaa849ac",
+  "preserved_non_overview_bindings": 3650,
+  "unbounded_seed_cases": 16,
+  "symbolic_state_domains": 704,
+  "parameter_upper_bound": null,
+  "control_bases": 19,
+  "root_to_seed_layers": 11046,
+  "tail_layers": 313,
+  "raw_state_occurrences": 178426,
+  "maximum_tail_rows": 16,
+  "failed_equal_reset_projected_state_occurrences": 1237,
+  "observed_extinction_delay_range": [
+    12,
+    33
+  ],
+  "imports_new_producer_arithmetic": false,
+  "schema": "odd-pulse-memory-v1",
+  "base_scope": "stationary-positive odd b>=51, q=2, v2(b+5)=2",
+  "uniform_three_history_reduction": true,
+  "uniform_four_column_seed": true,
+  "uniform_half_period_congruent_two_mod_four": true,
+  "exact_tail_from_reset_superset": true,
+  "uniform_tail_extinction_asserted": false,
+  "uniform_three_row_normalized_reset_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

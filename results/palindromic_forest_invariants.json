@@ -1,0 +1,803 @@
+{
+  "status": "local_separation_and_reachable_centering_obstruction_verified",
+  "proof_document": "docs/palindromic-forest-obstructions.md",
+  "sources_sha256": {
+    "scripts/probe_palindromic_forest_invariants.py": "fb6242cf3a5756c3f7c44a0db51769786ba13807fb95af8dad74a3902f6ee137",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "scripts/palindromic_core_recurrence.py": "d66c25b048b2da14918e8bc29bb101ef82fc39416961c3cc50e16d359f7ccc2d",
+    "scripts/palindromic_core_inverse.py": "8f83ac8178d7d4c27643c75ab4f3a0cca8e88329dee1c4fb4fac93abd1e0b9e6"
+  },
+  "small_state_controls": [
+    {
+      "base": 2,
+      "arbitrary_states": 512,
+      "edges": 128,
+      "two_successor_pairs_separated": 48,
+      "two_predecessor_pairs_with_equal_signature": 16
+    },
+    {
+      "base": 4,
+      "arbitrary_states": 2048,
+      "edges": 768,
+      "two_successor_pairs_separated": 336,
+      "two_predecessor_pairs_with_equal_signature": 232
+    },
+    {
+      "base": 6,
+      "arbitrary_states": 4608,
+      "edges": 1920,
+      "two_successor_pairs_separated": 880,
+      "two_predecessor_pairs_with_equal_signature": 712
+    },
+    {
+      "base": 8,
+      "arbitrary_states": 8192,
+      "edges": 3584,
+      "two_successor_pairs_separated": 1680,
+      "two_predecessor_pairs_with_equal_signature": 1448
+    },
+    {
+      "base": 10,
+      "arbitrary_states": 12800,
+      "edges": 5760,
+      "two_successor_pairs_separated": 2736,
+      "two_predecessor_pairs_with_equal_signature": 2440
+    }
+  ],
+  "arbitrary_states_checked": 28160,
+  "two_successor_pairs_separated": 5680,
+  "two_predecessor_pairs_with_equal_signature": 4848,
+  "no_two_step_merger_theorem_scope": "Every admissible palindromic folded state in every even base; boundary reachability is not required.",
+  "five_step_merger_counterexample": {
+    "base": 6,
+    "paths": [
+      [
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          4,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          4,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "all_vertices_outside_valid_boundary_reachable_graph": true
+  },
+  "d_carry_removal_counterexample": {
+    "base": 50,
+    "sources": [
+      [
+        2,
+        31,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        32,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "shared_projected_source": [
+      2,
+      31,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "projected_successor_sets": [
+      [
+        [
+          20,
+          44,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          44,
+          44,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ]
+    ],
+    "source_boundary_reachability_paths": [
+      [
+        [
+          13,
+          24,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          31,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          13,
+          24,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          32,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    "projection": "(p,t+d_L-d_R,c_L,c_R,e_L,e_R,h_L,h_R)",
+    "all_edges_have_ordinary_c_and_d_carries": true,
+    "scope": "The r coordinate cancels d carries from its own update, but omitting both d bits does not give a closed projected recurrence, even on reachable ordinary states."
+  },
+  "reachable_only_centering_counterexample": {
+    "base": 50,
+    "matrix": [
+      [
+        "-3/4",
+        "-1/2"
+      ],
+      [
+        "1/2",
+        "-1"
+      ]
+    ],
+    "carry_chains": [
+      {
+        "edges": [
+          {
+            "source": [
+              13,
+              24,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "target": [
+              2,
+              31,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "translation": [
+              "95/4",
+              "97/2"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "source": [
+              2,
+              31,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "target": [
+              20,
+              45,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              "37",
+              "75"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                31,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "source": [
+              20,
+              45,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "target": [
+              12,
+              14,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "translation": [
+              "99/2",
+              "49"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                31,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                20,
+                45,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "composed_translation": [
+          "2183/64",
+          "259/32"
+        ]
+      },
+      {
+        "edges": [
+          {
+            "source": [
+              13,
+              24,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "target": [
+              2,
+              32,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "translation": [
+              "95/4",
+              "99/2"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "source": [
+              2,
+              45,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ],
+            "target": [
+              38,
+              31,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "translation": [
+              "62",
+              "75"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                31,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                20,
+                45,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                12,
+                15,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                20,
+                14,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                45,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "source": [
+              38,
+              31,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "target": [
+              5,
+              36,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "translation": [
+              "49",
+              "48"
+            ],
+            "source_boundary_reachability_path": [
+              [
+                13,
+                24,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                31,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                20,
+                45,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                12,
+                15,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                20,
+                14,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                2,
+                45,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              [
+                38,
+                31,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "composed_translation": [
+          "1007/64",
+          "651/32"
+        ]
+      }
+    ],
+    "composed_translation_difference": [
+      "147/8",
+      "-49/4"
+    ],
+    "hypothesis_rejected": "There exists any function q of the eight carries, at fixed base 50, such that every boundary-reachable edge obeys v_target+q(c_target)=A*(v_source+q(c_source)).",
+    "important_scope": "Both chains concatenate in carry space; every edge is individually boundary-reachable. No actual numerical merger of these two carry chains is asserted."
+  },
+  "open_question": "Whether every valid-boundary reachable palindromic graph is a forest, for all bases b = 2 modulo 4.",
+  "limitations": [
+    "No new base-range scan was performed for this artifact.",
+    "A two-step separation theorem does not exclude longer mergers or cycles.",
+    "The centering counterexample does not exclude nonlinear invariants, additional memory, or another linear part."
+  ],
+  "novelty_claimed": false
+}

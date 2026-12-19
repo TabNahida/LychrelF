@@ -1,0 +1,404 @@
+{
+  "status": "core_image_language_and_radius_four_audit_passed",
+  "proof_document": "docs/core-image-language.md",
+  "exact_preimage_validation": {
+    "complete_preimage_populations": 288353,
+    "all_output_multiplicities_checked": 288353,
+    "padding_multiplicity_checks": 20140,
+    "complete_high_digit_sets_checked": 540,
+    "scope": [
+      {
+        "base": 2,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 2,
+        "width": 1,
+        "values": 2
+      },
+      {
+        "base": 2,
+        "width": 2,
+        "values": 4
+      },
+      {
+        "base": 2,
+        "width": 3,
+        "values": 8
+      },
+      {
+        "base": 2,
+        "width": 4,
+        "values": 16
+      },
+      {
+        "base": 2,
+        "width": 5,
+        "values": 32
+      },
+      {
+        "base": 3,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 3,
+        "width": 1,
+        "values": 3
+      },
+      {
+        "base": 3,
+        "width": 2,
+        "values": 9
+      },
+      {
+        "base": 3,
+        "width": 3,
+        "values": 27
+      },
+      {
+        "base": 3,
+        "width": 4,
+        "values": 81
+      },
+      {
+        "base": 3,
+        "width": 5,
+        "values": 243
+      },
+      {
+        "base": 4,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 4,
+        "width": 1,
+        "values": 4
+      },
+      {
+        "base": 4,
+        "width": 2,
+        "values": 16
+      },
+      {
+        "base": 4,
+        "width": 3,
+        "values": 64
+      },
+      {
+        "base": 4,
+        "width": 4,
+        "values": 256
+      },
+      {
+        "base": 4,
+        "width": 5,
+        "values": 1024
+      },
+      {
+        "base": 5,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 5,
+        "width": 1,
+        "values": 5
+      },
+      {
+        "base": 5,
+        "width": 2,
+        "values": 25
+      },
+      {
+        "base": 5,
+        "width": 3,
+        "values": 125
+      },
+      {
+        "base": 5,
+        "width": 4,
+        "values": 625
+      },
+      {
+        "base": 5,
+        "width": 5,
+        "values": 3125
+      },
+      {
+        "base": 6,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 6,
+        "width": 1,
+        "values": 6
+      },
+      {
+        "base": 6,
+        "width": 2,
+        "values": 36
+      },
+      {
+        "base": 6,
+        "width": 3,
+        "values": 216
+      },
+      {
+        "base": 6,
+        "width": 4,
+        "values": 1296
+      },
+      {
+        "base": 6,
+        "width": 5,
+        "values": 7776
+      },
+      {
+        "base": 7,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 7,
+        "width": 1,
+        "values": 7
+      },
+      {
+        "base": 7,
+        "width": 2,
+        "values": 49
+      },
+      {
+        "base": 7,
+        "width": 3,
+        "values": 343
+      },
+      {
+        "base": 7,
+        "width": 4,
+        "values": 2401
+      },
+      {
+        "base": 7,
+        "width": 5,
+        "values": 16807
+      },
+      {
+        "base": 8,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 8,
+        "width": 1,
+        "values": 8
+      },
+      {
+        "base": 8,
+        "width": 2,
+        "values": 64
+      },
+      {
+        "base": 8,
+        "width": 3,
+        "values": 512
+      },
+      {
+        "base": 8,
+        "width": 4,
+        "values": 4096
+      },
+      {
+        "base": 8,
+        "width": 5,
+        "values": 32768
+      },
+      {
+        "base": 9,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 9,
+        "width": 1,
+        "values": 9
+      },
+      {
+        "base": 9,
+        "width": 2,
+        "values": 81
+      },
+      {
+        "base": 9,
+        "width": 3,
+        "values": 729
+      },
+      {
+        "base": 9,
+        "width": 4,
+        "values": 6561
+      },
+      {
+        "base": 9,
+        "width": 5,
+        "values": 59049
+      },
+      {
+        "base": 10,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 10,
+        "width": 1,
+        "values": 10
+      },
+      {
+        "base": 10,
+        "width": 2,
+        "values": 100
+      },
+      {
+        "base": 10,
+        "width": 3,
+        "values": 1000
+      },
+      {
+        "base": 10,
+        "width": 4,
+        "values": 10000
+      },
+      {
+        "base": 10,
+        "width": 5,
+        "values": 100000
+      },
+      {
+        "base": 11,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 11,
+        "width": 1,
+        "values": 11
+      },
+      {
+        "base": 11,
+        "width": 2,
+        "values": 121
+      },
+      {
+        "base": 11,
+        "width": 3,
+        "values": 1331
+      },
+      {
+        "base": 11,
+        "width": 4,
+        "values": 14641
+      },
+      {
+        "base": 12,
+        "width": 0,
+        "values": 1
+      },
+      {
+        "base": 12,
+        "width": 1,
+        "values": 12
+      },
+      {
+        "base": 12,
+        "width": 2,
+        "values": 144
+      },
+      {
+        "base": 12,
+        "width": 3,
+        "values": 1728
+      },
+      {
+        "base": 12,
+        "width": 4,
+        "values": 20736
+      }
+    ]
+  },
+  "complete_negative_graphs": [
+    {
+      "base": 14,
+      "radius": 4,
+      "complete_transition_sets": 547,
+      "all_filtered_edges_checked": 63110,
+      "independent_dead_edge_certificates": 62564,
+      "short_width_dependency_verified": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "complete_transition_sets": 102,
+      "all_filtered_edges_checked": 13596,
+      "independent_dead_edge_certificates": 13495,
+      "short_width_dependency_verified": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "complete_transition_sets": 108,
+      "all_filtered_edges_checked": 10488,
+      "independent_dead_edge_certificates": 10381,
+      "short_width_dependency_verified": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "complete_transition_sets": 77,
+      "all_filtered_edges_checked": 12020,
+      "independent_dead_edge_certificates": 11944,
+      "short_width_dependency_verified": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "positive_count_validation": {
+    "accepted_count_comparisons": 36,
+    "direct_words_checked": 5300,
+    "positive_accepted_words_preserved": 9
+  },
+  "scope": "Universal language proof supported by exhaustive finite multiplicities; complete radius-four graph audit with an explicitly reused prior short-width theorem."
+}

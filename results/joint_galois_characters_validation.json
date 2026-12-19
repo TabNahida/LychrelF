@@ -1,0 +1,50 @@
+{
+  "status": "joint_character_field_arithmetic_and_galois_counts_independently_verified",
+  "checkpoint": "results/lattice_checkpoint_verification.json",
+  "checkpoint_sha256": "3448517d3492e81e817cfc0089f34f0a8a03f533d7c839595e05fdac2ed3ad36",
+  "preserved_non_overview_bindings": 829,
+  "original_u_quadratic_basis_reconstruction_verified": true,
+  "exact_alpha_beta_norms_and_squareclasses_verified": true,
+  "independent_squareclass_cases_checked": 15,
+  "exceptional_prime_support_for_integrality_units_and_ramification_verified": true,
+  "group_elements_verified": 32,
+  "group_products_verified": 1024,
+  "group_associativity_triples_verified": 32768,
+  "conjugacy_classes_verified": 14,
+  "commutator_subgroup_order": 4,
+  "four_character_decision_cases_verified": 4,
+  "inert_frobenius_rejections": 16,
+  "split_frobenius_rejections": 9,
+  "quadratic_filter_prime_density": [
+    25,
+    32
+  ],
+  "density_basis": "Exact field independence and conjugacy-invariant group count; the documented density deduction invokes Chebotarev.",
+  "same_abelianization_opposite_outcomes_and_commutator_witness_verified": true,
+  "noncongruence_basis": "The documented proof applies Chebotarev to the compositum with each cyclotomic field; no claim about the full forbidden-prime set.",
+  "recursive_nonleaf_primality_certificates_replayed": 52,
+  "finite_control_counts": {
+    "good_primes_below_500": 84,
+    "inert_K_primes": 43,
+    "split_K_primes_rejected": 24,
+    "split_K_primes_passing": 17,
+    "legacy_prime_controls": 25,
+    "legacy_quadratic_rejections": 9
+  },
+  "small_prime_conic_parameters_and_quartic_arguments_checked_each": 21022,
+  "small_prime_conic_points_found": 82,
+  "small_prime_quartic_roots_found": 90,
+  "new_complete_offset_exclusions": 0,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_galois_characters.json": "0f4cecc4a711dfb5da45820f2b894baa743a5d4ad767f81f2b22ae9bcaa06350",
+    "scripts/joint_galois_characters_validate.py": "da785d3e946a2a85d83faf5f3b57332b5d94c1767080352c3430120111c77666",
+    "results/lattice_checkpoint_verification.json": "3448517d3492e81e817cfc0089f34f0a8a03f533d7c839595e05fdac2ed3ad36",
+    "results/joint_torus_annihilators.json": "b5211e692aa928bf20cb98204736b47d811bd4f947741f37bb55ae06ede9d1d9",
+    "results/joint_torus_annihilators_validation.json": "ccc50bf6c3bc0195674a9de18f3593f0f8f2406e80a6f51d89bc60721ec7b569",
+    "results/joint_five_adic_centers.json": "ddf0fcc490f95195808e50329eb42a086ad65fcff9a2136c1da7e5fc31a51406",
+    "results/joint_five_adic_centers_validation.json": "dafcc722d004505d294c02b04986ebf05c53a10f8d6107f46b7cddff236efbb3",
+    "scripts/joint_galois_characters.py": "520e2107af67896ca42a870e6e119ad8d9592aadff0545439968bb061919607d",
+    "docs/joint-galois-characters.md": "0cf96226cf9467c0274cd42d152e2e41e361dc59f7a705ca8dba9cd81cf45f7c"
+  }
+}

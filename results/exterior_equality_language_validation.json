@@ -1,0 +1,23 @@
+{
+  "status": "independent_exterior_equality_grammar_audit_passed",
+  "source_sha256": "3b5f481897d423fa79e25c333818964b17850c178ee5fc775c8f9fa123b63735",
+  "zero_reduced_cost_edges": 30,
+  "edges_in_cyclic_components": 17,
+  "cyclic_component_state_counts": [
+    8,
+    2
+  ],
+  "independently_enumerated_period_twenty_words": 886,
+  "anchored_atom_words": 125,
+  "bulk_preserving_representatives": 182,
+  "unrestricted_cyclic_necklaces": 48,
+  "primitive_overflow_period_counts": {
+    "20": 168,
+    "10": 8,
+    "4": 4,
+    "2": 2
+  },
+  "full_interior_carry_graph_expansions": 0,
+  "proof_document": "docs/exterior-equality-language.md",
+  "scope": "Exact period-twenty endpoint language at growth ten; interior closure remains unresolved."
+}

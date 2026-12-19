@@ -1,0 +1,56 @@
+{
+  "schema": "odd-pulse-logarithmic-transient-controls-v1",
+  "status": "bounded_independent_raw_controls_for_written_theorems",
+  "test_command": "python3 -B -m unittest tests.test_odd_pulse_logarithmic_transient -v",
+  "tests_passed": 8,
+  "small_parameter_selection": "m=27,31,...,3999",
+  "small_parameters": 994,
+  "small_raw_columns": 7487,
+  "large_family_exponents": [
+    1,
+    5,
+    9,
+    13,
+    25,
+    49,
+    101
+  ],
+  "large_safe_final_phases": [
+    8,
+    51,
+    94,
+    137,
+    267,
+    526,
+    1088
+  ],
+  "large_raw_columns": 2157,
+  "killer_interval_controls": 1366,
+  "killer_certified_examples": 2,
+  "local_endpoint_counterexamples": [
+    [
+      39,
+      5,
+      79
+    ],
+    [
+      83,
+      6,
+      0
+    ]
+  ],
+  "uniform_initial_closed_frontier_proof": "docs/odd-pulse-logarithmic-transient.md",
+  "no_base_independent_constant_seed_tail_extinction_bound_proved": true,
+  "conditional_three_a_column_extinction_proved": true,
+  "eventual_killer_interval_encounter_proved": false,
+  "uniform_tail_extinction_proved": false,
+  "third_normalized_reset_proved": false,
+  "ordinary_lychrel_existence_proved": false,
+  "source_sha256": {
+    "lychrelf/odd_pulse_logarithmic_transient.py": "c86fb1329575486849f58417bcad8c10cb7c9501fed52c68da9db01f6dc61976",
+    "docs/odd-pulse-logarithmic-transient.md": "af1dce0ae6270e2d1203c738201bd534bd1d9c2b909b6e5f5d1779da5d31c765",
+    "tests/test_odd_pulse_logarithmic_transient.py": "66469ecd9809a2ad4f0b8ff5ad349898ea0ced813e29c5cf06309cd9e0d0c2c7",
+    "results/odd_pulse_logarithmic_transient_tests.log": "0862248e2fd7ad92be3718dce1dc68133ce69c143aa07a2ecd50194f0e87cb4d"
+  },
+  "test_log": "results/odd_pulse_logarithmic_transient_tests.log"
+}

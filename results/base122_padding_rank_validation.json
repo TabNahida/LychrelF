@@ -1,0 +1,44 @@
+{
+  "status": "base122_padding_rank_independently_verified",
+  "checkpoint": "results/twisted_checkpoint_verification.json",
+  "checkpoint_sha256": "83b132e6af0fcdf259f4bfb4500fb5f7ab0198a1486ae650afd2a4094440fdb3",
+  "preserved_non_overview_bindings": 3214,
+  "prefix_counts": [
+    [
+      4,
+      2,
+      4,
+      2
+    ],
+    [
+      8,
+      4,
+      2,
+      1
+    ],
+    [
+      16,
+      8,
+      2,
+      1
+    ],
+    [
+      32,
+      16,
+      2,
+      1
+    ]
+  ],
+  "complete_width_seven_preimages": 4,
+  "membership_checks": 120048,
+  "defined_map_image_checks": 105043,
+  "rank_checks": 965,
+  "new_producer_arithmetic_imported": false,
+  "all_positive_half_block_return_cycles_excluded": true,
+  "exceptional_modular_block_counts_included": true,
+  "all_broad_orbits_terminate_asserted": false,
+  "all_self_similarity_mechanisms_excluded_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_padding_rank_certificate.json.gz",
+  "certificate_sha256": "72a74538dc4a6d0e36218d6f4119ecf8b098242199497ee6a5a71d97f3421368"
+}

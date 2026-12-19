@@ -1,0 +1,1378 @@
+{
+  "status": "passed",
+  "uniform_certificates": {
+    "compact_obstruction": {
+      "parameter": "m=2s+1, integer s>=5",
+      "base": [
+        4,
+        3
+      ],
+      "pairs": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          7,
+          -5
+        ]
+      ],
+      "delta": [
+        0,
+        5
+      ],
+      "head_lower": {
+        "expression": [
+          3,
+          -2
+        ],
+        "domain_lower": 5,
+        "value_at_lower": 13,
+        "strict": false
+      },
+      "head_upper": {
+        "expression": [
+          1,
+          1
+        ],
+        "domain_lower": 5,
+        "value_at_lower": 6,
+        "strict": false
+      },
+      "delta_upper": {
+        "expression": [
+          4,
+          -6
+        ],
+        "domain_lower": 5,
+        "value_at_lower": 14,
+        "strict": false
+      },
+      "pair_bounds": [
+        [
+          {
+            "expression": [
+              3,
+              0
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 15,
+            "strict": false
+          },
+          {
+            "expression": [
+              5,
+              4
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 29,
+            "strict": false
+          }
+        ],
+        [
+          {
+            "expression": [
+              3,
+              5
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 20,
+            "strict": false
+          },
+          {
+            "expression": [
+              5,
+              -1
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 24,
+            "strict": false
+          }
+        ],
+        [
+          {
+            "expression": [
+              7,
+              -5
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 30,
+            "strict": false
+          },
+          {
+            "expression": [
+              1,
+              9
+            ],
+            "domain_lower": 5,
+            "value_at_lower": 14,
+            "strict": false
+          }
+        ]
+      ],
+      "image_upper_violation": {
+        "expression": [
+          3,
+          -14
+        ],
+        "domain_lower": 5,
+        "value_at_lower": 1,
+        "strict": true
+      }
+    },
+    "alternative_filter": [
+      {
+        "bits": [
+          0,
+          0,
+          0
+        ],
+        "pairs": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            -6
+          ]
+        ],
+        "delta": [
+          0,
+          5
+        ],
+        "reason": "third pair exceeds image bound at delta=5",
+        "head_bounds": [
+          {
+            "expression": [
+              1,
+              -3
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 13,
+            "strict": false
+          },
+          {
+            "expression": [
+              3,
+              2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 50,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              0,
+              4
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 4,
+            "strict": false
+          },
+          {
+            "expression": [
+              4,
+              -6
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 58,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            1,
+            -15
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 1,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          0,
+          0,
+          1
+        ],
+        "pairs": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            -5
+          ]
+        ],
+        "delta": [
+          0,
+          5
+        ],
+        "reason": "third pair exceeds image bound at delta=5",
+        "head_bounds": [
+          {
+            "expression": [
+              1,
+              -3
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 13,
+            "strict": false
+          },
+          {
+            "expression": [
+              3,
+              2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 50,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              0,
+              4
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 4,
+            "strict": false
+          },
+          {
+            "expression": [
+              4,
+              -6
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 58,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            3,
+            -14
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 34,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          0,
+          1,
+          0
+        ],
+        "pairs": [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            -6
+          ]
+        ],
+        "delta": [
+          2,
+          6
+        ],
+        "reason": "not excluded; necessity only",
+        "head_bounds": [
+          {
+            "expression": [
+              1,
+              -3
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 13,
+            "strict": false
+          },
+          {
+            "expression": [
+              3,
+              2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 50,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              2,
+              5
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 37,
+            "strict": false
+          },
+          {
+            "expression": [
+              2,
+              -7
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 25,
+            "strict": false
+          }
+        ]
+      },
+      {
+        "bits": [
+          0,
+          1,
+          1
+        ],
+        "pairs": [
+          [
+            1,
+            -1
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            -5
+          ]
+        ],
+        "delta": [
+          2,
+          6
+        ],
+        "reason": "third pair exceeds image bound at delta=m+5",
+        "head_bounds": [
+          {
+            "expression": [
+              1,
+              -3
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 13,
+            "strict": false
+          },
+          {
+            "expression": [
+              3,
+              2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 50,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              2,
+              5
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 37,
+            "strict": false
+          },
+          {
+            "expression": [
+              2,
+              -7
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 25,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            1,
+            -15
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 1,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          1,
+          0,
+          0
+        ],
+        "pairs": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            -6
+          ]
+        ],
+        "delta": [
+          -2,
+          4
+        ],
+        "reason": "second low digit upper bound is negative",
+        "head_bounds": [
+          {
+            "expression": [
+              3,
+              -2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 46,
+            "strict": false
+          },
+          {
+            "expression": [
+              1,
+              1
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 17,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            2,
+            -6
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 26,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          1,
+          0,
+          1
+        ],
+        "pairs": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            7,
+            -5
+          ]
+        ],
+        "delta": [
+          -2,
+          4
+        ],
+        "reason": "second low digit upper bound is negative",
+        "head_bounds": [
+          {
+            "expression": [
+              3,
+              -2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 46,
+            "strict": false
+          },
+          {
+            "expression": [
+              1,
+              1
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 17,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            2,
+            -6
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 26,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          1,
+          1,
+          0
+        ],
+        "pairs": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            -6
+          ]
+        ],
+        "delta": [
+          0,
+          5
+        ],
+        "reason": "third pair exceeds image bound at delta=5",
+        "head_bounds": [
+          {
+            "expression": [
+              3,
+              -2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 46,
+            "strict": false
+          },
+          {
+            "expression": [
+              1,
+              1
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 17,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              0,
+              4
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 4,
+            "strict": false
+          },
+          {
+            "expression": [
+              4,
+              -6
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 58,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            1,
+            -15
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 1,
+          "strict": true
+        }
+      },
+      {
+        "bits": [
+          1,
+          1,
+          1
+        ],
+        "pairs": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            -5
+          ]
+        ],
+        "delta": [
+          0,
+          5
+        ],
+        "reason": "third pair exceeds image bound at delta=5",
+        "head_bounds": [
+          {
+            "expression": [
+              3,
+              -2
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 46,
+            "strict": false
+          },
+          {
+            "expression": [
+              1,
+              1
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 17,
+            "strict": false
+          }
+        ],
+        "delta_bounds": [
+          {
+            "expression": [
+              0,
+              4
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 4,
+            "strict": false
+          },
+          {
+            "expression": [
+              4,
+              -6
+            ],
+            "domain_lower": 16,
+            "value_at_lower": 58,
+            "strict": false
+          }
+        ],
+        "strict_violation": {
+          "expression": [
+            3,
+            -14
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 34,
+          "strict": true
+        }
+      }
+    ],
+    "forced_normalized_checks": [
+      {
+        "rho": [
+          2,
+          -2
+        ],
+        "above_zero": {
+          "expression": [
+            2,
+            -2
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 30,
+          "strict": true
+        },
+        "below_b_minus_one": {
+          "expression": [
+            2,
+            4
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 36,
+          "strict": true
+        },
+        "positive_shift_exceeds_b": {
+          "expression": [
+            2,
+            -1
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 31,
+          "strict": true
+        },
+        "negative_shift_below_minus_one": {
+          "expression": [
+            2,
+            5
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 37,
+          "strict": true
+        }
+      },
+      {
+        "rho": [
+          2,
+          9
+        ],
+        "above_zero": {
+          "expression": [
+            2,
+            9
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 41,
+          "strict": true
+        },
+        "below_b_minus_one": {
+          "expression": [
+            2,
+            -7
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 25,
+          "strict": true
+        },
+        "positive_shift_exceeds_b": {
+          "expression": [
+            2,
+            10
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 42,
+          "strict": true
+        },
+        "negative_shift_below_minus_one": {
+          "expression": [
+            2,
+            -6
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 26,
+          "strict": true
+        }
+      },
+      {
+        "rho": [
+          2,
+          -17
+        ],
+        "above_zero": {
+          "expression": [
+            2,
+            -17
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 15,
+          "strict": true
+        },
+        "below_b_minus_one": {
+          "expression": [
+            2,
+            19
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 51,
+          "strict": true
+        },
+        "positive_shift_exceeds_b": {
+          "expression": [
+            2,
+            -16
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 16,
+          "strict": true
+        },
+        "negative_shift_below_minus_one": {
+          "expression": [
+            2,
+            20
+          ],
+          "domain_lower": 16,
+          "value_at_lower": 52,
+          "strict": true
+        }
+      }
+    ],
+    "surviving_bits": [
+      0,
+      1,
+      0
+    ],
+    "surviving_bits_claim": "necessary, not sufficient"
+  },
+  "complete_image_controls": [
+    {
+      "base": 5,
+      "preimage_width": 5,
+      "image_width": 6,
+      "all_preimages": 3125,
+      "hypothesis_matches": 360
+    },
+    {
+      "base": 6,
+      "preimage_width": 5,
+      "image_width": 6,
+      "all_preimages": 7776,
+      "hypothesis_matches": 1764
+    },
+    {
+      "base": 7,
+      "preimage_width": 5,
+      "image_width": 6,
+      "all_preimages": 16807,
+      "hypothesis_matches": 5376
+    },
+    {
+      "base": 9,
+      "preimage_width": 5,
+      "image_width": 6,
+      "all_preimages": 59049,
+      "hypothesis_matches": 27000
+    }
+  ],
+  "bounded_raw_inverse_controls": [
+    {
+      "base": 67,
+      "target": [
+        31,
+        71,
+        56
+      ],
+      "raw_words_and_bits": [
+        [
+          [
+            15,
+            20,
+            74
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            15,
+            20,
+            107
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            15,
+            53,
+            74
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            15,
+            53,
+            107
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            48,
+            20,
+            74
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            48,
+            20,
+            107
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            48,
+            53,
+            74
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            48,
+            53,
+            107
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "surviving_bits": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "actual_image_attainment_asserted": false
+    },
+    {
+      "base": 71,
+      "target": [
+        33,
+        75,
+        60
+      ],
+      "raw_words_and_bits": [
+        [
+          [
+            16,
+            21,
+            79
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            16,
+            21,
+            114
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            16,
+            56,
+            79
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            16,
+            56,
+            114
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            51,
+            21,
+            79
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            51,
+            21,
+            114
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            51,
+            56,
+            79
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            51,
+            56,
+            114
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "surviving_bits": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "actual_image_attainment_asserted": false
+    },
+    {
+      "base": 131,
+      "target": [
+        63,
+        135,
+        120
+      ],
+      "raw_words_and_bits": [
+        [
+          [
+            31,
+            36,
+            154
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            31,
+            36,
+            219
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            31,
+            101,
+            154
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            31,
+            101,
+            219
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            96,
+            36,
+            154
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            96,
+            36,
+            219
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            96,
+            101,
+            154
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            96,
+            101,
+            219
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "surviving_bits": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "actual_image_attainment_asserted": false
+    },
+    {
+      "base": 2555,
+      "target": [
+        1275,
+        2559,
+        2544
+      ],
+      "raw_words_and_bits": [
+        [
+          [
+            637,
+            642,
+            3184
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            637,
+            642,
+            4461
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            637,
+            1919,
+            3184
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            637,
+            1919,
+            4461
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            1914,
+            642,
+            3184
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1914,
+            642,
+            4461
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1914,
+            1919,
+            3184
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            1914,
+            1919,
+            4461
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ]
+      ],
+      "surviving_bits": [
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "actual_image_attainment_asserted": false
+    }
+  ],
+  "frozen_compact_prefix_controls": [
+    {
+      "nu": 9,
+      "base": 2555,
+      "source_width": 23,
+      "first_three_pairs": [
+        1914,
+        1919,
+        4461
+      ],
+      "image_bound": 2561,
+      "violation": 1900
+    },
+    {
+      "nu": 33,
+      "base": 42949672955,
+      "source_width": 71,
+      "first_three_pairs": [
+        32212254714,
+        32212254719,
+        75161927661
+      ],
+      "image_bound": 42949672961,
+      "violation": 32212254700
+    },
+    {
+      "nu": 57,
+      "base": 720575940379279355,
+      "source_width": 119,
+      "first_three_pairs": [
+        540431955284459514,
+        540431955284459519,
+        1261007895663738861
+      ],
+      "image_bound": 720575940379279361,
+      "violation": 540431955284459500
+    },
+    {
+      "nu": 105,
+      "base": 202824096036516704239472512860155,
+      "source_width": 215,
+      "first_three_pairs": [
+        152118072027387528179604384645114,
+        152118072027387528179604384645119,
+        354942168063904232419076897505261
+      ],
+      "image_bound": 202824096036516704239472512860161,
+      "violation": 152118072027387528179604384645100
+    },
+    {
+      "nu": 249,
+      "base": 4523128485832663883733241601901871400518358776001584532791311875309106626555,
+      "source_width": 503,
+      "first_three_pairs": [
+        3392346364374497912799931201426403550388769082001188399593483906481829969914,
+        3392346364374497912799931201426403550388769082001188399593483906481829969919,
+        7915474850207161796533172803328274950907127858002772932384795781790936596461
+      ],
+      "image_bound": 4523128485832663883733241601901871400518358776001584532791311875309106626561,
+      "violation": 3392346364374497912799931201426403550388769082001188399593483906481829969900
+    }
+  ],
+  "all_splits_and_centers_of_constructor_prefix_excluded": true,
+  "all_third_predecessors_of_compact_intermediate_excluded": false,
+  "surviving_filter_asserted_realizable": false,
+  "arbitrary_ancestral_depth_bounded": false,
+  "ordinary_lychrel_claim_asserted": false,
+  "source_sha256": {
+    "docs/compact-constructor-ancestry-obstruction.md": "96fcdc9c3dd6ce11d4320fc766b408bf9963916715d7b3f7793499ca88ac009e",
+    "scripts/verify_compact_constructor_ancestry_obstruction.py": "9c325b30bee849e5542b7f47856a1a5f1463c5fc93b4a490bb766863b6c25609",
+    "results/compact_unbounded_critical_jumps.json": "36f3666706aeca69f592aa8fa46e5fec2dc1f9293a8b762135e3805023eb32e4",
+    "docs/compact-unbounded-critical-jumps.md": "402736b3e4821d54d57da9740906adff05cdfdad79fdce8e0327ec85d7d17f35",
+    "docs/odd-summary-image-provenance.md": "17aa83240b4543a93210ffdd4e12b803a6c143dbdbd7f05f2dc7cde108a5dd51",
+    "docs/critical-prefix-two-predecessor-projection.md": "03bcb4e1e4f525f4aa8bf6719bf5a4158c102cdf85534609e9a4002acf850877"
+  }
+}

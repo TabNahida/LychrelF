@@ -1,0 +1,638 @@
+{
+  "status": "palindromic_restriction_independent_checks_passed",
+  "proof_document": "docs/irreducible-palindromic-core-bases.md",
+  "maximum_core_width": 21,
+  "sampled_bases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    146,
+    482,
+    1286,
+    34706
+  ],
+  "numeric_state_layer_checks": 894,
+  "independent_numeric_edges_checked_before_filtering": 1391,
+  "direct_palindromic_words_checked": 11837,
+  "direct_count_comparisons": 49,
+  "rows": [
+    {
+      "base": 2,
+      "accepted": true,
+      "accepted_counts_by_width": {
+        "3": 1
+      }
+    },
+    {
+      "base": 3,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 4,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 5,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 6,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 7,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 8,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 9,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 10,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 11,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 12,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 13,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 14,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 15,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 16,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 17,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 18,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 19,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 20,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 21,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 22,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 23,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 24,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 25,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 26,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 27,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 28,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 29,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 30,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 31,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 32,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 33,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 34,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 35,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 36,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 37,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 38,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 39,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 40,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 41,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 42,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 43,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 44,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 45,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 46,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 47,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 48,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 49,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 50,
+      "accepted": true,
+      "accepted_counts_by_width": {
+        "7": 1
+      }
+    },
+    {
+      "base": 51,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 52,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 53,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 54,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 55,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 56,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 57,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 58,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 59,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 60,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 61,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 62,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 63,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 64,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 65,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 66,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 67,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 68,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 69,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 70,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 71,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 72,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 73,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 74,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 75,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 76,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 77,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 78,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 79,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 80,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 81,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 82,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 83,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 84,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 85,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 86,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 87,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 88,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 89,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 90,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 91,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 92,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 93,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 94,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 95,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 96,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 97,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 98,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 99,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 100,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 146,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 482,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    },
+    {
+      "base": 1286,
+      "accepted": true,
+      "accepted_counts_by_width": {
+        "7": 1
+      }
+    },
+    {
+      "base": 34706,
+      "accepted": false,
+      "accepted_counts_by_width": {}
+    }
+  ],
+  "scope": "Independent finite checks of the restricted generator; the all-base bounded-width conclusion uses symbolic domains and the proof document."
+}

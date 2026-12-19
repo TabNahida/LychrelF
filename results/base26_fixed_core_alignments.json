@@ -1,0 +1,1697 @@
+{
+  "base": 26,
+  "template_count": 47,
+  "all_aligned_with_reference": true,
+  "normalized_map_matches_symbolic_search": true,
+  "alignments": [
+    {
+      "core": [
+        2
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 0,
+        "iteration_shift": 0,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        3,
+        4
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 0,
+        "iteration_shift": 0,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        0,
+        20,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        1,
+        19,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        2,
+        18,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        2,
+        25,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        3,
+        17,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        3,
+        24,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        4,
+        16,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        4,
+        23,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        5,
+        15,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        5,
+        22,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        6,
+        14,
+        7
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 0,
+        "iteration_shift": 0,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        6,
+        21,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        7,
+        13,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        7,
+        20,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        8,
+        12,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        8,
+        19,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        9,
+        11,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        9,
+        18,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        10,
+        10,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        10,
+        17,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        11,
+        9,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        11,
+        16,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        12,
+        8,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        12,
+        15,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        13,
+        7,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        13,
+        14,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        14,
+        6,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        14,
+        13,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        15,
+        5,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        15,
+        12,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        16,
+        4,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        16,
+        11,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        17,
+        3,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        17,
+        10,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        18,
+        2,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        18,
+        9,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        19,
+        1,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        19,
+        8,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        20,
+        0,
+        7
+      ],
+      "witness": {
+        "rotation": 1,
+        "parameter_shift": 0,
+        "iteration_shift": 1,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 1,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 2,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 3,
+            "reference_parameter_offset": 0
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        20,
+        7,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        21,
+        6,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        22,
+        5,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        23,
+        4,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        24,
+        3,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    },
+    {
+      "core": [
+        25,
+        2,
+        0
+      ],
+      "witness": {
+        "rotation": 0,
+        "parameter_shift": 1,
+        "iteration_shift": 4,
+        "candidate_parameter_min": 0,
+        "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+        "phase_map": [
+          {
+            "candidate_phase": 0,
+            "reference_phase": 0,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 1,
+            "reference_phase": 1,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 2,
+            "reference_phase": 2,
+            "reference_parameter_offset": 1
+          },
+          {
+            "candidate_phase": 3,
+            "reference_phase": 3,
+            "reference_parameter_offset": 1
+          }
+        ]
+      }
+    }
+  ]
+}

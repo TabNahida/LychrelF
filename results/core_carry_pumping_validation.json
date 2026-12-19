@@ -1,0 +1,226 @@
+{
+  "status": "controlled_pumping_independent_arithmetic_checks_passed",
+  "template_count": 129,
+  "distinct_symbolic_fixed_edge_cases": 131,
+  "independent_numeric_fixed_carry_edge_comparisons": 571,
+  "self_loop_algebra": {
+    "matrix_invariance": true,
+    "initial_norm_identity": true,
+    "suffix_linear_identities_checked": 3,
+    "dual_norm_bounds_checked": 2,
+    "finite_divisor_identity_checked": true,
+    "derived_suffix_forms": [
+      {
+        "suffix": [
+          "00001100"
+        ],
+        "center_parity": "even",
+        "coefficient_order": [
+          "p",
+          "t",
+          "c",
+          "constant"
+        ],
+        "center_zero_expression_coefficients": [
+          "-7/4",
+          "-1/2",
+          "1/2",
+          "0"
+        ],
+        "intermediate_states": [
+          {
+            "carry_bits": "00001100",
+            "p_coefficients": [
+              "-3/4",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            "t_coefficients": [
+              "1/2",
+              "-1",
+              "1",
+              "0"
+            ],
+            "high_digit_coefficients": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ]
+      },
+      {
+        "suffix": [
+          "00011100",
+          "00111101"
+        ],
+        "center_parity": "odd",
+        "coefficient_order": [
+          "p",
+          "t",
+          "c",
+          "constant"
+        ],
+        "center_zero_expression_coefficients": [
+          "-61/16",
+          "17/8",
+          "-17/8",
+          "0"
+        ],
+        "intermediate_states": [
+          {
+            "carry_bits": "00011100",
+            "p_coefficients": [
+              "-3/4",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            "t_coefficients": [
+              "1/2",
+              "-1",
+              "1",
+              "1"
+            ],
+            "high_digit_coefficients": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "carry_bits": "00111101",
+            "p_coefficients": [
+              "5/16",
+              "7/8",
+              "1/8",
+              "-1"
+            ],
+            "t_coefficients": [
+              "-7/8",
+              "3/4",
+              "1/4",
+              "0"
+            ],
+            "high_digit_coefficients": [
+              "-3/4",
+              "-1/2",
+              "1/2",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "suffix": [
+          "00011100",
+          "00111101",
+          "00101110",
+          "00011100"
+        ],
+        "center_parity": "even",
+        "coefficient_order": [
+          "p",
+          "t",
+          "c",
+          "constant"
+        ],
+        "center_zero_expression_coefficients": [
+          "-223/256",
+          "251/128",
+          "-251/128",
+          "0"
+        ],
+        "intermediate_states": [
+          {
+            "carry_bits": "00011100",
+            "p_coefficients": [
+              "-3/4",
+              "-1/2",
+              "1/2",
+              "0"
+            ],
+            "t_coefficients": [
+              "1/2",
+              "-1",
+              "1",
+              "1"
+            ],
+            "high_digit_coefficients": [
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          },
+          {
+            "carry_bits": "00111101",
+            "p_coefficients": [
+              "5/16",
+              "7/8",
+              "1/8",
+              "-1"
+            ],
+            "t_coefficients": [
+              "-7/8",
+              "3/4",
+              "1/4",
+              "0"
+            ],
+            "high_digit_coefficients": [
+              "-3/4",
+              "-1/2",
+              "1/2",
+              "1"
+            ]
+          },
+          {
+            "carry_bits": "00101110",
+            "p_coefficients": [
+              "13/64",
+              "-33/32",
+              "33/32",
+              "1"
+            ],
+            "t_coefficients": [
+              "33/32",
+              "-5/16",
+              "21/16",
+              "-1"
+            ],
+            "high_digit_coefficients": [
+              "5/16",
+              "7/8",
+              "1/8",
+              "-1"
+            ]
+          },
+          {
+            "carry_bits": "00011100",
+            "p_coefficients": [
+              "-171/256",
+              "119/128",
+              "-119/128",
+              "0"
+            ],
+            "t_coefficients": [
+              "-119/128",
+              "-13/64",
+              "13/64",
+              "1"
+            ],
+            "high_digit_coefficients": [
+              "13/64",
+              "-33/32",
+              "33/32",
+              "0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

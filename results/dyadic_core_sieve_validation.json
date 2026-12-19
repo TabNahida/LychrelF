@@ -1,0 +1,132 @@
+{
+  "status": "independent_complete_dyadic_sieve_validation_passed",
+  "graphs": [
+    {
+      "base_residue": 10,
+      "base_modulus": 32,
+      "states": 40,
+      "all_carry_choices": 10240,
+      "edges": 40,
+      "singleton_states": 4,
+      "edges_with_singleton_targets": 4,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 14,
+      "base_modulus": 32,
+      "states": 31,
+      "all_carry_choices": 7936,
+      "edges": 31,
+      "singleton_states": 3,
+      "edges_with_singleton_targets": 3,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 22,
+      "base_modulus": 64,
+      "states": 56,
+      "all_carry_choices": 14336,
+      "edges": 56,
+      "singleton_states": 24,
+      "edges_with_singleton_targets": 24,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 38,
+      "base_modulus": 64,
+      "states": 82,
+      "all_carry_choices": 20992,
+      "edges": 91,
+      "singleton_states": 50,
+      "edges_with_singleton_targets": 59,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 26,
+      "base_modulus": 128,
+      "states": 128,
+      "all_carry_choices": 32768,
+      "edges": 137,
+      "singleton_states": 80,
+      "edges_with_singleton_targets": 89,
+      "odd_acceptances": 3,
+      "even_acceptances": 3,
+      "accepted_bases": [
+        26
+      ]
+    },
+    {
+      "base_residue": 30,
+      "base_modulus": 256,
+      "states": 48,
+      "all_carry_choices": 12288,
+      "edges": 48,
+      "singleton_states": 0,
+      "edges_with_singleton_targets": 0,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 70,
+      "base_modulus": 256,
+      "states": 110,
+      "all_carry_choices": 28160,
+      "edges": 110,
+      "singleton_states": 66,
+      "edges_with_singleton_targets": 66,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 194,
+      "base_modulus": 256,
+      "states": 88,
+      "all_carry_choices": 22528,
+      "edges": 88,
+      "singleton_states": 0,
+      "edges_with_singleton_targets": 0,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    },
+    {
+      "base_residue": 218,
+      "base_modulus": 256,
+      "states": 60,
+      "all_carry_choices": 15360,
+      "edges": 60,
+      "singleton_states": 0,
+      "edges_with_singleton_targets": 0,
+      "odd_acceptances": 0,
+      "even_acceptances": 0,
+      "accepted_bases": []
+    }
+  ],
+  "totals": {
+    "states": 643,
+    "all_carry_choices": 164608,
+    "edges": 661,
+    "singleton_states": 227
+  },
+  "disjoint_dyadic_profiles": 9,
+  "excluded_residue_classes_mod256_except_base26": 30,
+  "remaining_mod768_classes_after_mod3_filter": 68,
+  "positive_exception_integer_checked": 26,
+  "scope": "Exact graph closure and both center conditions at all widths. Remaining classes are not classified as accepting. The density is an upper asymptotic bound, not an attained density.",
+  "sources_sha256": {
+    "results/dyadic_core_sieve.json": "a71047e2ae4384176641befb309499373350b78b0e69a84be71a662f0c9b55f2",
+    "scripts/validate_dyadic_core_sieve.py": "94a8e20ec5d64a68a149c9ed35d9d014c89095872aedba5619ec1dbdc69e048a",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "docs/dyadic-core-base-sieve.md": "b23c37b5eb5228b587c26cdf6e8fef0ea4872641dd136bb7c54049d2e9dc0b72"
+  }
+}

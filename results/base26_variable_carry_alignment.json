@@ -1,0 +1,113 @@
+{
+  "experiment": "carry_solution_exact_tail_alignment",
+  "source": "results/base26_variable_carries.json",
+  "reports": [
+    {
+      "base": 2,
+      "matches": [
+        {
+          "reference": "base2-family1",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 7,
+            "iteration_shift": 30,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 8
+              }
+            ]
+          }
+        },
+        {
+          "reference": "reference_base_2",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 7,
+            "iteration_shift": 30,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 8
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "base": 26,
+      "matches": [
+        {
+          "reference": "reference_base_26",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 0,
+            "iteration_shift": 0,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 0
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 0
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 0
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Every comparison independently recertifies both families; an absent match would not prove distinct numerical orbits."
+}

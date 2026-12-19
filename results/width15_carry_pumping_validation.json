@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "source_sha256": {
+    "docs/width15-carry-pumping.md": "3c4437223485b9e3f803876b5d7966dca3a18ed53cd5c25dc7b66dd449a31a47",
+    "scripts/probe_width15_carry_pumping.py": "36422f1995f5ab2d90bdea4d230f399536a21f2ffd5df07880db58134f8d709a",
+    "scripts/validate_width15_carry_pumping.py": "447203b7047ab191037efa36acdbab69480b57aadfdeed056e04121a03355a0d",
+    "results/width15_carry_pumping.json": "48a4d81e53a569427b5dc7f5bef381ad1ec67da01021cff06944dd20f19bd704",
+    "results/width15_carry_pumping_audit.json.gz": "da88b60609914de23f01e96227ae40636812fd54f630e553d41b3891ee2dbd86",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "scripts/validate_core_carry_pumping.py": "2f9c9bf5f796f31333c44e99bdbc5f729ebb25b82611d316d9cd146974128ca6",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17"
+  },
+  "independent_symbolic_edges": 2496,
+  "successful_edge_domains": 1657,
+  "empty_edge_domains": 839,
+  "simple_cycles_reenumerated": 1024,
+  "templates_independently_replayed": 245322,
+  "norm_certificates_checked": 25,
+  "proved_and_unresolved_status_counts": {
+    "actual_state_loop": 369,
+    "norm_proves_only_zero_repetitions": 38,
+    "failed_prefix": 244900,
+    "repetition_budget": 15
+  },
+  "all_index_new_base_recurrence_reductions": 2,
+  "first_failed_repetition_counts": {
+    "1": 244578,
+    "2": 286,
+    "3": 13,
+    "4": 23
+  },
+  "new_base_integer_return_controls": 2,
+  "scope": "Every saved template and fixed-edge domain independently replayed. Unresolved means only the stated 32 repetitions were checked, not an exclusion beyond them."
+}

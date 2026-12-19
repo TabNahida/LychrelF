@@ -1,0 +1,473 @@
+{
+  "status": "passed_no_conceptual_defect_found",
+  "source_sha256": {
+    "docs/binary-multiple-extra-overflows.md": "954a536f16e58c27944a1513751975a1eb8ff0650f90dd76cf402315093403f7",
+    "docs/binary-single-extra-overflow.md": "f7f43d085f2857aa5c6d41041f64c8192188a2465f2d8305acfdf0edd1abc3ad",
+    "lychrelf/binary_pulse_language.py": "85c41de6bfbdd6f5f604cc737ac57956cd19375a18be0c546fdfdb7cc7bcc35f",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "lychrelf/binary_overflow_schedule.py": "991d0268ecb59c20948642d0561e4dffe197c6dc99cf31237cf6f7bbcf12ea63",
+    "scripts/certify_binary_multi_extra_overflow.py": "9d58dc9ceb8f35be3fffa8090e98189a199c7f9312c8e26362d4003c122ff848",
+    "scripts/validate_binary_multi_extra_overflow.py": "826acee340e898ecf1e34c05bed9d1e6fdcb84dbc2081bcdc5d599bbea5b0f49",
+    "tests/test_binary_multi_extra_overflow.py": "d8a36e0f68b7b7d265841e0a42c450d2244aa815117b330d4ae5ef9c7fe8aed8",
+    "results/binary_multi_extra_overflow.json.gz": "77de7e268e653e027cacb4c67dcba4cfb28f0741f63c4cdc66239814be42d13c",
+    "results/binary_multi_extra_overflow_summary.json": "e26c47c8491675c571dbe7076175fe6d2eb766c60d0d39a56ae6652e56613f36",
+    "results/binary_multi_extra_overflow_validation.json": "b0c19593d7c8acad81d5d86be4156c9dc6abe7f8f851ec64e0d60455c05e1d31",
+    "results/binary_overflow_schedules.json.gz": "b6f790c42a409ae4ad546a7d780631fad13d1a9431e0ac92f872c82f3a426964",
+    "scripts/validate_binary_overflow_schedules.py": "a2d925d5ea4b1ba86042bc557e16befde4e9d64475cf1803cb67a0ef339ddcdb",
+    "docs/binary-multiple-overflow-review.md": "e7d488b7271671ffa3e9bd83553a354f1a11de569b3ebff61c7cba983127ad65",
+    "scripts/review_binary_multiple_overflows.py": "981dd0d0c56f40f890b18fdb314fa96acf324e7dde3f0f53b775aab894a96049"
+  },
+  "author_validator_rerun": {
+    "status": "passed",
+    "isolated_pulses": [
+      {
+        "width": 3,
+        "candidates": 16,
+        "macro_edges": 54,
+        "closure_states_checked": 54,
+        "retained": 4
+      },
+      {
+        "width": 4,
+        "candidates": 16,
+        "macro_edges": 40,
+        "closure_states_checked": 57,
+        "retained": 6
+      },
+      {
+        "width": 5,
+        "candidates": 24,
+        "macro_edges": 53,
+        "closure_states_checked": 150,
+        "retained": 5
+      },
+      {
+        "width": 6,
+        "candidates": 20,
+        "macro_edges": 27,
+        "closure_states_checked": 151,
+        "retained": 3
+      },
+      {
+        "width": 7,
+        "candidates": 12,
+        "macro_edges": 7,
+        "closure_states_checked": 142,
+        "retained": 1
+      }
+    ],
+    "double_pulse_clusters": [
+      {
+        "width": 3,
+        "candidates": 16,
+        "macro_edges": 31,
+        "closure_states_checked": 31,
+        "retained": 4
+      },
+      {
+        "width": 4,
+        "candidates": 16,
+        "macro_edges": 57,
+        "closure_states_checked": 125,
+        "retained": 4
+      },
+      {
+        "width": 5,
+        "candidates": 16,
+        "macro_edges": 32,
+        "closure_states_checked": 204,
+        "retained": 2
+      },
+      {
+        "width": 6,
+        "candidates": 8,
+        "macro_edges": 8,
+        "closure_states_checked": 305,
+        "retained": 1
+      },
+      {
+        "width": 7,
+        "candidates": 4,
+        "macro_edges": 0,
+        "closure_states_checked": 149,
+        "retained": 0
+      }
+    ],
+    "alternating_positive_control": [
+      {
+        "width": 3,
+        "candidates": 16,
+        "macro_edges": 39,
+        "closure_states_checked": 39,
+        "retained": 2
+      },
+      {
+        "width": 4,
+        "candidates": 8,
+        "macro_edges": 18,
+        "closure_states_checked": 76,
+        "retained": 3
+      },
+      {
+        "width": 5,
+        "candidates": 12,
+        "macro_edges": 43,
+        "closure_states_checked": 149,
+        "retained": 3
+      },
+      {
+        "width": 6,
+        "candidates": 12,
+        "macro_edges": 43,
+        "closure_states_checked": 149,
+        "retained": 3
+      },
+      {
+        "width": 7,
+        "candidates": 12,
+        "macro_edges": 43,
+        "closure_states_checked": 149,
+        "retained": 3
+      }
+    ],
+    "triple_D": {
+      "width": 3,
+      "even_low_sources": 16,
+      "D_cubed_edges": 0
+    },
+    "mixed_language_counterexample": {
+      "width": 7,
+      "steps": 16,
+      "closed": true,
+      "scope": "Formal local cycle; no infinite trajectory claimed."
+    }
+  },
+  "full_space_recurrent_checks": [
+    {
+      "width": 3,
+      "D_run": 0,
+      "full_states": 16,
+      "full_macro_edges": 39,
+      "cyclic_states": [
+        [
+          0,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "width": 3,
+      "D_run": 1,
+      "full_states": 16,
+      "full_macro_edges": 54,
+      "cyclic_states": [
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "width": 3,
+      "D_run": 2,
+      "full_states": 16,
+      "full_macro_edges": 31,
+      "cyclic_states": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    {
+      "width": 4,
+      "D_run": 0,
+      "full_states": 64,
+      "full_macro_edges": 172,
+      "cyclic_states": [
+        [
+          0,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "width": 4,
+      "D_run": 1,
+      "full_states": 64,
+      "full_macro_edges": 223,
+      "cyclic_states": [
+        [
+          2,
+          14
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          6,
+          14
+        ],
+        [
+          6,
+          15
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "width": 4,
+      "D_run": 2,
+      "full_states": 64,
+      "full_macro_edges": 125,
+      "cyclic_states": [
+        [
+          2,
+          13
+        ],
+        [
+          6,
+          13
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          14,
+          13
+        ]
+      ]
+    },
+    {
+      "width": 5,
+      "D_run": 0,
+      "full_states": 256,
+      "full_macro_edges": 839,
+      "cyclic_states": [
+        [
+          0,
+          23
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          24,
+          22
+        ]
+      ]
+    },
+    {
+      "width": 5,
+      "D_run": 1,
+      "full_states": 256,
+      "full_macro_edges": 1231,
+      "cyclic_states": [
+        [
+          2,
+          28
+        ],
+        [
+          6,
+          29
+        ],
+        [
+          14,
+          29
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          26,
+          23
+        ]
+      ]
+    },
+    {
+      "width": 5,
+      "D_run": 2,
+      "full_states": 256,
+      "full_macro_edges": 635,
+      "cyclic_states": [
+        [
+          2,
+          27
+        ],
+        [
+          30,
+          26
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "D_run": 0,
+      "full_states": 1024,
+      "full_macro_edges": 4113,
+      "cyclic_states": [
+        [
+          0,
+          47
+        ],
+        [
+          32,
+          47
+        ],
+        [
+          48,
+          46
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "D_run": 1,
+      "full_states": 1024,
+      "full_macro_edges": 7243,
+      "cyclic_states": [
+        [
+          46,
+          59
+        ],
+        [
+          54,
+          58
+        ],
+        [
+          58,
+          47
+        ]
+      ]
+    },
+    {
+      "width": 6,
+      "D_run": 2,
+      "full_states": 1024,
+      "full_macro_edges": 4083,
+      "cyclic_states": [
+        [
+          62,
+          52
+        ]
+      ]
+    },
+    {
+      "width": 7,
+      "D_run": 0,
+      "full_states": 4096,
+      "full_macro_edges": 20195,
+      "cyclic_states": [
+        [
+          0,
+          95
+        ],
+        [
+          64,
+          95
+        ],
+        [
+          96,
+          94
+        ]
+      ]
+    },
+    {
+      "width": 7,
+      "D_run": 1,
+      "full_states": 4096,
+      "full_macro_edges": 41667,
+      "cyclic_states": [
+        [
+          122,
+          95
+        ]
+      ]
+    },
+    {
+      "width": 7,
+      "D_run": 2,
+      "full_states": 4096,
+      "full_macro_edges": 26017,
+      "cyclic_states": []
+    }
+  ],
+  "projection_steps_checked": 87296,
+  "forced_finite_segment_checks": {
+    "gaps": [
+      0,
+      64
+    ],
+    "checks": 65
+  },
+  "mixed_fixed_schedule_cross_check": {
+    "canonical_word": "0101010111011111",
+    "empty_at_width": 27,
+    "independent_schedule_audit": [
+      39372,
+      66342
+    ]
+  },
+  "conceptual_findings": {
+    "all_positive_gaps": "Least positive reachability closure is exact and uncapped.",
+    "recurrent_endpoint_lifting": "Projection preserves every step and macro label; only endpoints are restricted.",
+    "diagonal_fixed_gap_argument": "Valid for each recurring fixed finite gap; it does not assume simultaneous finite prefixes.",
+    "two_pulse_corollary": "Both positive, exactly one zero, and both zero cases are exhaustive.",
+    "periodic_mixed_scope": "Mixed singleton/double runs are necessary for any remaining nonalternating periodic schedule, not sufficient for existence.",
+    "remaining_open_case": "The general mixed-run class remains unresolved; increasingly separated isolated-pulse trajectories are not proved to exist."
+  },
+  "all_width_dependencies": [
+    "Exact exterior projection identity and finite-graph recurrence theorem.",
+    "Single-extra Lemmas 1 and 2 applied to the last ordinary pair.",
+    "Finite-phase diagonal compactness and forced eventually-one carry evolution."
+  ],
+  "review_script": "scripts/review_binary_multiple_overflows.py",
+  "review_script_sha256": "981dd0d0c56f40f890b18fdb314fa96acf324e7dde3f0f53b775aab894a96049"
+}

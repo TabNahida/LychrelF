@@ -1,0 +1,26 @@
+{
+  "schema": "auxiliary-image-restrictions-validation-v1",
+  "status": "independently_verified",
+  "image_language": {
+    "states_rebuilt": 793,
+    "complete_symbol_transitions_rebuilt": 29341,
+    "all_width_0_through_33_counts_rebuilt": true,
+    "padding_fixed_point_verified": true,
+    "imports_producer_arithmetic": false,
+    "literal_controls": {
+      "all_literal_source_values_replayed": 138835,
+      "all_radial_targets_replayed": 29129
+    }
+  },
+  "quaternary_embedding_obstruction": {
+    "complete_local_edges_rebuilt": 56,
+    "classes_rebuilt": 5,
+    "all_period_inductive_class_closure_verified": true,
+    "imports_producer_arithmetic": false
+  },
+  "ordinary_lychrel_existence_or_nonexistence_asserted": false,
+  "artifacts_sha256": {
+    "results/auxiliary_image_restrictions.json": "f9eacebb200fd038dbb4fd8c73185135443bded254dd628cce56c534979d6b6b",
+    "results/quaternary_auxiliary_embedding_obstruction.json": "8e46656250117b1cef739f0fcee13847dd8106136767f2f5670f78decae25055"
+  }
+}

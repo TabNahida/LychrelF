@@ -1,0 +1,51 @@
+{
+  "status": "compatible_temporal_heads_independently_verified",
+  "graphs": [
+    {
+      "base": 122,
+      "period": 2,
+      "states": 6139,
+      "edges": 6172,
+      "live_states": 24,
+      "live_edges": 25,
+      "maximum_bad_terminal_rank": 32,
+      "forcing_radius": 50,
+      "complete_bad_states_after_head": 48,
+      "stationary_live_grammar_verified": true
+    },
+    {
+      "base": 122,
+      "period": 3,
+      "states": 7639,
+      "edges": 7640,
+      "live_states": 24,
+      "live_edges": 25,
+      "maximum_bad_terminal_rank": 18,
+      "forcing_radius": 36,
+      "complete_bad_states_after_head": 288,
+      "stationary_live_grammar_verified": true
+    },
+    {
+      "base": 26,
+      "period": 2,
+      "states": 516,
+      "edges": 604,
+      "live_states": 42,
+      "live_edges": 48,
+      "nonstationary_necessary_ray_verified": true,
+      "ray_prefix_pairs": 2,
+      "ray_period_pairs": 11
+    }
+  ],
+  "all_edges_and_reachability_checked": true,
+  "dead_rank_recurrences_checked": true,
+  "imports_producer_arithmetic": false,
+  "all_width_consequences_are_written_proofs": true,
+  "infinite_finite_Q_seed_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/compatible_temporal_heads_certificate.json.gz",
+  "certificate_sha256": "3c33518d1f9862b7f785e7bb9b0b64162bb41b08b0dc574c3bfcc39d005ff6c2",
+  "checkpoint": "results/recurrence_checkpoint_verification.json",
+  "checkpoint_sha256": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+  "preserved_non_overview_bindings": 1351
+}

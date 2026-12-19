@@ -1,0 +1,17 @@
+{
+  "status": "independent_checks_passed",
+  "minimum_base": 2,
+  "maximum_base": 36,
+  "transition_sets_compared_with_full_target_state_equations": 3418,
+  "bounded_count_comparisons_with_independent_carry_enumerator": 385,
+  "direct_outer_equation_checks": 30,
+  "padding_lengths": [
+    0,
+    1,
+    2,
+    10,
+    37
+  ],
+  "universal_width_justification": "necessary-and-sufficient finite transducer and complete reachable graph, not the finite regression samples",
+  "proof_document": "docs/outer-carry-language.md"
+}

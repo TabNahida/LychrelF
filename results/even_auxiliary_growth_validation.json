@@ -1,0 +1,44 @@
+{
+  "status": "even_auxiliary_growth_independently_verified",
+  "checkpoint": "results/auxiliary_checkpoint_verification.json",
+  "checkpoint_sha256": "659f70e8a32e23fd2cd4cdf484853e726942db2f8413aa9f71354f9c306be8c1",
+  "preserved_non_overview_bindings": 1169,
+  "imports_producer_arithmetic": false,
+  "root_paddings_checked": 32,
+  "root_literal_controls": 16200,
+  "critical_heads_checked": 3,
+  "critical_defined_controls": 199,
+  "critical_domain_failure_controls": 605,
+  "critical_complement_controls": 199,
+  "base34_literal_counterexample_replayed": true,
+  "Q_growth": {
+    "inputs": 71240161,
+    "edges_replayed": 1952,
+    "graphs": 49,
+    "graphs_with_cycles": 9,
+    "independent_complete_nonedges_census": false
+  },
+  "F_growth": {
+    "inputs": 21666835,
+    "edges_replayed": 47096,
+    "graphs": 16,
+    "graphs_with_cycles": 0,
+    "independent_complete_nonedges_census": false
+  },
+  "lifetimes": {
+    "recorded_examples_replayed": 56,
+    "cap_counts_independently_recensused": false,
+    "cap_survivors_asserted_infinite": false
+  },
+  "continued_failure_successful_maps": [
+    1236,
+    1265
+  ],
+  "unbounded_arguments_bound_to_document_not_formalized": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "new_infinite_Q_seed_outside_base_four_proved": false,
+  "second_independent_census_of_nonedges": false,
+  "finite_search_used_as_unbounded_proof": false,
+  "certificate": "results/even_auxiliary_growth_certificate.json.gz",
+  "certificate_sha256": "a2aeec405c114e8de0856133f4c1d90efe2b1d22af60ac5bfad4df1d85223083"
+}

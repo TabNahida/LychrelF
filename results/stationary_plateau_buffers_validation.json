@@ -1,0 +1,529 @@
+{
+  "status": "stationary_plateau_buffers_independently_verified",
+  "certificate": "results/stationary_plateau_buffers_certificate.json.gz",
+  "certificate_sha256": "5cc9e9ae9c49d739d016daa6b91b504ef44576ec40e4ff312da47d5722a1b840",
+  "checkpoint": "results/descent_checkpoint_verification.json",
+  "checkpoint_sha256": "79a395d1cfb589e86dc12e09fe86cec6797fe95d7a2115785c31f82ac5c0c069",
+  "preserved_non_overview_bindings": 1019,
+  "source_hashes": {
+    "scripts/validate_stationary_plateau_buffers.py": "886a57c215816397297fc08e7e7329952f7b0e668ac17205f8556b91787a2055",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  },
+  "fixed_graphs": [
+    {
+      "base": 3,
+      "states": 11,
+      "edges": 9,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 4,
+      "states": 8,
+      "edges": 9,
+      "cyclic_vertices": 3,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 5,
+      "states": 8,
+      "edges": 6,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 6,
+      "states": 7,
+      "edges": 5,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 7,
+      "states": 14,
+      "edges": 12,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 8,
+      "states": 21,
+      "edges": 20,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 9,
+      "states": 29,
+      "edges": 27,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 10,
+      "states": 26,
+      "edges": 28,
+      "cyclic_vertices": 8,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 11,
+      "states": 43,
+      "edges": 41,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 12,
+      "states": 24,
+      "edges": 26,
+      "cyclic_vertices": 8,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 13,
+      "states": 12,
+      "edges": 10,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 14,
+      "states": 11,
+      "edges": 9,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 15,
+      "states": 59,
+      "edges": 57,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 16,
+      "states": 38,
+      "edges": 40,
+      "cyclic_vertices": 11,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 17,
+      "states": 30,
+      "edges": 28,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 18,
+      "states": 20,
+      "edges": 21,
+      "cyclic_vertices": 6,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 19,
+      "states": 40,
+      "edges": 38,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 20,
+      "states": 66,
+      "edges": 64,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 21,
+      "states": 71,
+      "edges": 69,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 22,
+      "states": 24,
+      "edges": 25,
+      "cyclic_vertices": 7,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 23,
+      "states": 91,
+      "edges": 89,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 24,
+      "states": 43,
+      "edges": 41,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 25,
+      "states": 28,
+      "edges": 26,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 26,
+      "states": 74,
+      "edges": 72,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 27,
+      "states": 107,
+      "edges": 105,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 28,
+      "states": 16,
+      "edges": 17,
+      "cyclic_vertices": 5,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 29,
+      "states": 16,
+      "edges": 14,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 30,
+      "states": 15,
+      "edges": 13,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 31,
+      "states": 78,
+      "edges": 76,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 32,
+      "states": 55,
+      "edges": 53,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 33,
+      "states": 28,
+      "edges": 26,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 34,
+      "states": 72,
+      "edges": 73,
+      "cyclic_vertices": 19,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 35,
+      "states": 107,
+      "edges": 105,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 36,
+      "states": 31,
+      "edges": 29,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    }
+  ],
+  "buffer_graphs": [
+    {
+      "base": 4,
+      "pattern": [
+        2,
+        1,
+        4
+      ],
+      "states": 12,
+      "edges": 12,
+      "incorrect_output_edges": 7,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 10,
+      "pattern": [
+        7,
+        12,
+        13,
+        11,
+        5,
+        7,
+        4,
+        10
+      ],
+      "states": 32,
+      "edges": 32,
+      "incorrect_output_edges": 17,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 12,
+      "pattern": [
+        9,
+        14,
+        17,
+        10,
+        13,
+        8,
+        5,
+        12
+      ],
+      "states": 32,
+      "edges": 32,
+      "incorrect_output_edges": 18,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 16,
+      "pattern": [
+        13,
+        19,
+        8,
+        12,
+        21,
+        19,
+        22,
+        17,
+        11,
+        7,
+        16
+      ],
+      "states": 44,
+      "edges": 44,
+      "incorrect_output_edges": 23,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 18,
+      "pattern": [
+        15,
+        21,
+        10,
+        13,
+        8,
+        18
+      ],
+      "states": 24,
+      "edges": 24,
+      "incorrect_output_edges": 13,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 22,
+      "pattern": [
+        19,
+        25,
+        14,
+        13,
+        16,
+        10,
+        22
+      ],
+      "states": 28,
+      "edges": 28,
+      "incorrect_output_edges": 15,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 28,
+      "pattern": [
+        25,
+        31,
+        20,
+        13,
+        28
+      ],
+      "states": 20,
+      "edges": 20,
+      "incorrect_output_edges": 11,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 34,
+      "pattern": [
+        31,
+        37,
+        25,
+        48,
+        38,
+        23,
+        19,
+        27,
+        45,
+        43,
+        46,
+        41,
+        17,
+        30,
+        40,
+        20,
+        25,
+        16,
+        34
+      ],
+      "states": 76,
+      "edges": 76,
+      "incorrect_output_edges": 39,
+      "prefix_pairs_lost_per_map": 1
+    }
+  ],
+  "finite_controls": {
+    "quaternary_exhaustive_boundaries": [
+      {
+        "pairs": 1,
+        "all_boundary_splits_and_centers": 63
+      },
+      {
+        "pairs": 2,
+        "all_boundary_splits_and_centers": 126
+      },
+      {
+        "pairs": 3,
+        "all_boundary_splits_and_centers": 378
+      },
+      {
+        "pairs": 4,
+        "all_boundary_splits_and_centers": 1134
+      },
+      {
+        "pairs": 5,
+        "all_boundary_splits_and_centers": 2268
+      },
+      {
+        "pairs": 6,
+        "all_boundary_splits_and_centers": 6804
+      }
+    ],
+    "quaternary_exhaustive_total": 10773,
+    "all_base_controls": [
+      {
+        "base": 4,
+        "one_step_controls": 147,
+        "seed_width": 19,
+        "guaranteed_seed_maps_replayed": 9
+      },
+      {
+        "base": 10,
+        "one_step_controls": 1887,
+        "seed_width": 49,
+        "guaranteed_seed_maps_replayed": 24
+      },
+      {
+        "base": 12,
+        "one_step_controls": 2669,
+        "seed_width": 49,
+        "guaranteed_seed_maps_replayed": 24
+      },
+      {
+        "base": 16,
+        "one_step_controls": 6279,
+        "seed_width": 67,
+        "guaranteed_seed_maps_replayed": 33
+      },
+      {
+        "base": 18,
+        "one_step_controls": 4459,
+        "seed_width": 37,
+        "guaranteed_seed_maps_replayed": 18
+      },
+      {
+        "base": 22,
+        "one_step_controls": 7605,
+        "seed_width": 43,
+        "guaranteed_seed_maps_replayed": 21
+      },
+      {
+        "base": 28,
+        "one_step_controls": 8943,
+        "seed_width": 31,
+        "guaranteed_seed_maps_replayed": 15
+      },
+      {
+        "base": 34,
+        "one_step_controls": 46449,
+        "seed_width": 115,
+        "guaranteed_seed_maps_replayed": 57
+      }
+    ],
+    "all_base_control_total": 78438,
+    "quaternary_finite_lifetimes": [
+      {
+        "repetitions": 1,
+        "initial_width": 7,
+        "successful_plateau_maps": 12
+      },
+      {
+        "repetitions": 2,
+        "initial_width": 13,
+        "successful_plateau_maps": 19
+      },
+      {
+        "repetitions": 3,
+        "initial_width": 19,
+        "successful_plateau_maps": 26
+      },
+      {
+        "repetitions": 4,
+        "initial_width": 25,
+        "successful_plateau_maps": 33
+      },
+      {
+        "repetitions": 5,
+        "initial_width": 31,
+        "successful_plateau_maps": 39
+      },
+      {
+        "repetitions": 6,
+        "initial_width": 37,
+        "successful_plateau_maps": 46
+      },
+      {
+        "repetitions": 7,
+        "initial_width": 43,
+        "successful_plateau_maps": 53
+      },
+      {
+        "repetitions": 8,
+        "initial_width": 49,
+        "successful_plateau_maps": 59
+      }
+    ],
+    "finite_lifetimes_extrapolated_to_all_repetitions": false
+  },
+  "unbounded_finite_plateau_bases": [
+    4,
+    10,
+    12,
+    16,
+    18,
+    22,
+    28,
+    34
+  ],
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

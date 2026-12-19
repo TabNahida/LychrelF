@@ -1,0 +1,54 @@
+{
+  "status": "quaternary_auxiliary_normalization_independently_verified",
+  "checkpoint": "results/transport_checkpoint_verification.json",
+  "checkpoint_sha256": "26e9af7d4f08a2276aa75f7a023d6abef7d872e0b1493084646c12920d7d12d6",
+  "preserved_non_overview_bindings": 1212,
+  "imports_new_producer_arithmetic": false,
+  "prefix_graph": {
+    "all_prefix_vertices": 343,
+    "independent_carry_paths": 686,
+    "unique_prefix_edges": 416,
+    "infinite_path_vertices": 27,
+    "maximum_dead_rank": 6,
+    "eligible_two_edge_paths_checked": 60
+  },
+  "image_restriction": {
+    "prefix_state_set_sizes": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "last_set_stationary": true,
+    "odd_center_boundary_checked": true
+  },
+  "small_centers": {
+    "all_small_centers": 240,
+    "infinite_small_centers": 5,
+    "finite_fates_replayed": 235
+  },
+  "delayed_example": {
+    "literal_trace_states": 11,
+    "first_growth_language_entry": 10
+  },
+  "all_finite_seed_survival_decidable": true,
+  "every_infinite_orbit_eventually_periodic_radial_growth": true,
+  "every_infinite_orbit_enters_two_map_growth_language_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "padding_controls": {
+    "literal_sources_with_three_outer_splits": 1023,
+    "largest_failed_center_padding_extension": 2
+  },
+  "census": {
+    "all_radial_inputs": 215689,
+    "infinite_radial_inputs": 290,
+    "maximum_direct_maps_to_growth_or_failure": 20,
+    "direct_orbit_diagnostic_cap": 64,
+    "all_per_source_decisions_and_traces_bound": true,
+    "all_observed_cycle_periods_in_two_map_blocks": [
+      1
+    ]
+  },
+  "certificate": "results/quaternary_auxiliary_normalization_certificate.json.gz",
+  "certificate_sha256": "f4df4cc25e8d12c404d1d63da001b15fde8205db96f55c020d7d4ee494b512eb"
+}

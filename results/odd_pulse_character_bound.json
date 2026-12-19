@@ -1,0 +1,467 @@
+{
+  "status": "analytic_memory_constants_and_bounded_fourier_controls_passed",
+  "exact_constants": {
+    "threshold_modulus_decimal": "79228162514264337593543950336",
+    "threshold_power_of_two": 96,
+    "cutoff_comparison_numerator": 10950912,
+    "cutoff_comparison_denominator": 16777216,
+    "formal_memory_large_modulus_bound": "N/72+3",
+    "actual_memory_even_root_bound": "17N/72-5",
+    "even_root_survival_threshold": "(N-25)/4",
+    "survival_threshold_minus_upper_bound": "N/72-5/4",
+    "odd_exact_center_clearance_numerator": "8N-144W-1017",
+    "odd_exact_center_clearance_denominator": 144
+  },
+  "primitive_character_controls": [
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 1,
+      "fourier_identity_maximum_error": 1.681245737844423e-14,
+      "gauss_squared_norm_error": 3.552713678800501e-15,
+      "maximum_prefix_magnitude": 2.9093129111764098
+    },
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 3,
+      "fourier_identity_maximum_error": 2.2693132434496382e-14,
+      "gauss_squared_norm_error": 1.4210854715202004e-14,
+      "maximum_prefix_magnitude": 3.16227766016838
+    },
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 5,
+      "fourier_identity_maximum_error": 3.13869297511132e-14,
+      "gauss_squared_norm_error": 1.4210854715202004e-14,
+      "maximum_prefix_magnitude": 2.236067977499791
+    },
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 7,
+      "fourier_identity_maximum_error": 4.558408634774554e-14,
+      "gauss_squared_norm_error": 7.105427357601002e-15,
+      "maximum_prefix_magnitude": 2.236067977499791
+    },
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 9,
+      "fourier_identity_maximum_error": 1.5190188108682065e-14,
+      "gauss_squared_norm_error": 1.7763568394002505e-14,
+      "maximum_prefix_magnitude": 3.1622776601683786
+    },
+    {
+      "modulus": 13,
+      "generator": 2,
+      "character_index": 11,
+      "fourier_identity_maximum_error": 7.656515266048677e-14,
+      "gauss_squared_norm_error": 1.0658141036401503e-14,
+      "maximum_prefix_magnitude": 2.909312911176412
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 1,
+      "fourier_identity_maximum_error": 8.117484303225423e-14,
+      "gauss_squared_norm_error": 1.7763568394002505e-14,
+      "maximum_prefix_magnitude": 5.111193522137436
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 3,
+      "fourier_identity_maximum_error": 1.0039952513291131e-13,
+      "gauss_squared_norm_error": 3.552713678800501e-15,
+      "maximum_prefix_magnitude": 4.021512590259504
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 5,
+      "fourier_identity_maximum_error": 7.822149574203036e-14,
+      "gauss_squared_norm_error": 7.105427357601002e-15,
+      "maximum_prefix_magnitude": 5.219441567314852
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 7,
+      "fourier_identity_maximum_error": 7.816474723899987e-14,
+      "gauss_squared_norm_error": 1.7763568394002505e-14,
+      "maximum_prefix_magnitude": 3.1622776601683733
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 9,
+      "fourier_identity_maximum_error": 6.129879041868595e-14,
+      "gauss_squared_norm_error": 4.618527782440651e-14,
+      "maximum_prefix_magnitude": 3.8383937467547056
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 11,
+      "fourier_identity_maximum_error": 8.884559321017419e-14,
+      "gauss_squared_norm_error": 1.4210854715202004e-14,
+      "maximum_prefix_magnitude": 4.692467988788422
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 13,
+      "fourier_identity_maximum_error": 1.0437566782860347e-13,
+      "gauss_squared_norm_error": 2.8421709430404007e-13,
+      "maximum_prefix_magnitude": 3.22784972123624
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 15,
+      "fourier_identity_maximum_error": 1.0846288027661556e-13,
+      "gauss_squared_norm_error": 2.3447910280083306e-13,
+      "maximum_prefix_magnitude": 3.2278497212362143
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 17,
+      "fourier_identity_maximum_error": 8.639361526499038e-14,
+      "gauss_squared_norm_error": 8.881784197001252e-14,
+      "maximum_prefix_magnitude": 4.69246798878842
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 19,
+      "fourier_identity_maximum_error": 1.5189668777134066e-13,
+      "gauss_squared_norm_error": 2.2382096176443156e-13,
+      "maximum_prefix_magnitude": 3.838393746754699
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 21,
+      "fourier_identity_maximum_error": 1.4588600915017264e-13,
+      "gauss_squared_norm_error": 1.8829382497642655e-13,
+      "maximum_prefix_magnitude": 3.162277660168369
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 23,
+      "fourier_identity_maximum_error": 1.2631196225257118e-13,
+      "gauss_squared_norm_error": 3.517186542012496e-13,
+      "maximum_prefix_magnitude": 5.219441567314854
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 25,
+      "fourier_identity_maximum_error": 1.3995004179934428e-13,
+      "gauss_squared_norm_error": 1.4921397450962104e-13,
+      "maximum_prefix_magnitude": 4.021512590259503
+    },
+    {
+      "modulus": 29,
+      "generator": 2,
+      "character_index": 27,
+      "fourier_identity_maximum_error": 2.758408927380213e-13,
+      "gauss_squared_norm_error": 3.694822225952521e-13,
+      "maximum_prefix_magnitude": 5.111193522137484
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 1,
+      "fourier_identity_maximum_error": 5.0571603244573135e-14,
+      "gauss_squared_norm_error": 1.0658141036401503e-14,
+      "maximum_prefix_magnitude": 4.542920272379415
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 3,
+      "fourier_identity_maximum_error": 3.218344867404965e-14,
+      "gauss_squared_norm_error": 0.0,
+      "maximum_prefix_magnitude": 4.428143192169967
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 7,
+      "fourier_identity_maximum_error": 4.448878522953306e-14,
+      "gauss_squared_norm_error": 4.263256414560601e-14,
+      "maximum_prefix_magnitude": 2.6824939766604112
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 9,
+      "fourier_identity_maximum_error": 7.476806005808028e-14,
+      "gauss_squared_norm_error": 3.552713678800501e-14,
+      "maximum_prefix_magnitude": 4.08684254875812
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 11,
+      "fourier_identity_maximum_error": 8.655525412638998e-14,
+      "gauss_squared_norm_error": 1.2434497875801753e-13,
+      "maximum_prefix_magnitude": 4.086842548758119
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 13,
+      "fourier_identity_maximum_error": 8.172327476813072e-14,
+      "gauss_squared_norm_error": 1.1723955140041653e-13,
+      "maximum_prefix_magnitude": 2.6824939766604166
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 17,
+      "fourier_identity_maximum_error": 5.2891379119285715e-14,
+      "gauss_squared_norm_error": 1.0658141036401503e-13,
+      "maximum_prefix_magnitude": 4.428143192169957
+    },
+    {
+      "modulus": 25,
+      "generator": 2,
+      "character_index": 19,
+      "fourier_identity_maximum_error": 1.4124624538095637e-13,
+      "gauss_squared_norm_error": 6.039613253960852e-14,
+      "maximum_prefix_magnitude": 4.542920272379422
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 1,
+      "fourier_identity_maximum_error": 2.0029211090139231e-13,
+      "gauss_squared_norm_error": 1.1368683772161603e-13,
+      "maximum_prefix_magnitude": 6.674065288185306
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 3,
+      "fourier_identity_maximum_error": 1.5948321867956844e-13,
+      "gauss_squared_norm_error": 2.842170943040401e-14,
+      "maximum_prefix_magnitude": 7.114152883128666
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 5,
+      "fourier_identity_maximum_error": 2.0097428796601651e-13,
+      "gauss_squared_norm_error": 6.394884621840902e-14,
+      "maximum_prefix_magnitude": 6.5359541331099695
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 9,
+      "fourier_identity_maximum_error": 2.501480056365453e-13,
+      "gauss_squared_norm_error": 3.552713678800501e-14,
+      "maximum_prefix_magnitude": 5.276982395983203
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 11,
+      "fourier_identity_maximum_error": 2.0973908375170252e-13,
+      "gauss_squared_norm_error": 1.8474111129762605e-13,
+      "maximum_prefix_magnitude": 4.012998002375952
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 13,
+      "fourier_identity_maximum_error": 1.57129782700821e-13,
+      "gauss_squared_norm_error": 1.9895196601282805e-13,
+      "maximum_prefix_magnitude": 7.230583832360453
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 15,
+      "fourier_identity_maximum_error": 2.3347588982594245e-13,
+      "gauss_squared_norm_error": 2.984279490192421e-13,
+      "maximum_prefix_magnitude": 3.693253339130716
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 17,
+      "fourier_identity_maximum_error": 1.9907880820997406e-13,
+      "gauss_squared_norm_error": 6.394884621840902e-14,
+      "maximum_prefix_magnitude": 4.859480276726547
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 19,
+      "fourier_identity_maximum_error": 3.050643990563934e-13,
+      "gauss_squared_norm_error": 1.9895196601282805e-13,
+      "maximum_prefix_magnitude": 4.602734000199028
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 23,
+      "fourier_identity_maximum_error": 2.748162392291424e-13,
+      "gauss_squared_norm_error": 2.8421709430404007e-13,
+      "maximum_prefix_magnitude": 4.602734000199015
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 25,
+      "fourier_identity_maximum_error": 3.206508614410474e-13,
+      "gauss_squared_norm_error": 3.339550858072471e-13,
+      "maximum_prefix_magnitude": 4.8594802767265355
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 27,
+      "fourier_identity_maximum_error": 2.8201168394530526e-13,
+      "gauss_squared_norm_error": 1.3500311979441904e-13,
+      "maximum_prefix_magnitude": 3.693253339130676
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 29,
+      "fourier_identity_maximum_error": 2.157121910216634e-13,
+      "gauss_squared_norm_error": 3.339550858072471e-13,
+      "maximum_prefix_magnitude": 7.230583832360471
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 31,
+      "fourier_identity_maximum_error": 3.98890262852209e-13,
+      "gauss_squared_norm_error": 5.613287612504791e-13,
+      "maximum_prefix_magnitude": 4.012998002376004
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 33,
+      "fourier_identity_maximum_error": 2.945393018425051e-13,
+      "gauss_squared_norm_error": 1.8474111129762605e-13,
+      "maximum_prefix_magnitude": 5.276982395983217
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 37,
+      "fourier_identity_maximum_error": 5.040913329993075e-13,
+      "gauss_squared_norm_error": 0.0,
+      "maximum_prefix_magnitude": 6.535954133110033
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 39,
+      "fourier_identity_maximum_error": 3.346644617460747e-13,
+      "gauss_squared_norm_error": 9.237055564881302e-13,
+      "maximum_prefix_magnitude": 7.114152883128672
+    },
+    {
+      "modulus": 49,
+      "generator": 3,
+      "character_index": 41,
+      "fourier_identity_maximum_error": 3.465674583693003e-13,
+      "gauss_squared_norm_error": 2.7000623958883807e-13,
+      "maximum_prefix_magnitude": 6.674065288185368
+    }
+  ],
+  "imprimitive_character_controls": [
+    {
+      "modulus": 377,
+      "conductor": 13,
+      "character_index": 1,
+      "extra_distinct_primes": [
+        29
+      ],
+      "maximum_identity_error": 1.9131948672901813e-14
+    },
+    {
+      "modulus": 13949,
+      "conductor": 13,
+      "character_index": 3,
+      "extra_distinct_primes": [
+        29,
+        37
+      ],
+      "maximum_identity_error": 3.116838194014462e-12
+    },
+    {
+      "modulus": 4901,
+      "conductor": 169,
+      "character_index": 1,
+      "extra_distinct_primes": [
+        29
+      ],
+      "maximum_identity_error": 2.8916994303251375e-13
+    },
+    {
+      "modulus": 175,
+      "conductor": 25,
+      "character_index": 3,
+      "extra_distinct_primes": [
+        7
+      ],
+      "maximum_identity_error": 1.4033236598070993e-14
+    }
+  ],
+  "subgroup_controls": {
+    "modulus": 377,
+    "subgroup_order": 42,
+    "extension_count": 8,
+    "cosets_checked": [
+      3,
+      5
+    ],
+    "twisted_sums_checked": 84,
+    "maximum_averaging_error": 3.073726180286632e-13,
+    "interval_lengths_checked": 43,
+    "maximum_normalized_interval_fourier_l1": 2.4555291898094893
+  },
+  "summary": {
+    "primitive_characters": 46,
+    "imprimitive_characters": 4,
+    "subgroup_twisted_sums": 84,
+    "interval_lengths": 43
+  },
+  "numerical_checks_used_as_unbounded_proof": false,
+  "floating_point_tolerance_used_to_certify_theorem_inequalities": false,
+  "mathematical_proof_written": true,
+  "independent_mathematical_review_complete": true,
+  "independent_review_documents": [
+    "docs/odd-pulse-character-bound-review.md",
+    "docs/odd-root-exact-memory-review.md"
+  ],
+  "claim_scope": "Qualifying even-root moduli N>=2^96; separately exact-formal-memory local odd-root windows of every finite radius on an infinite family.",
+  "all_smaller_even_root_moduli_checked": false,
+  "all_odd_root_extinction_asserted": false,
+  "odd_local_seed_reachability_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "new_raw_scan_performed": false,
+  "source_sha256": {
+    "scripts/validate_odd_pulse_character_bound.py": "480e9ce8739154b06a33a21b3e4a530b92506ddd182338a458d10e6ec62cfbe3",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-centered-root-criterion.md": "ed06751dd34283e77541ac483c2c458af7a9dd5f45b1b9ba4d010138c6b0720f",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-root-centered-compatibility.md": "50abaa3457b323b8c0f3ecfb73a028880ea7f0788a3c88d7197735af8b1eab17",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

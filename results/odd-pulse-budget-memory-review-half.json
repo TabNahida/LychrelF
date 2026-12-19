@@ -1,0 +1,250 @@
+{
+  "status": "independent_half_character_weighted_memory_review_passed",
+  "blocking_findings": [],
+  "exact_half_factorization_controls": [
+    {
+      "N": 169,
+      "primitive_conductor": 13,
+      "character_exponent": 1,
+      "missing_primes": [],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 84
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": false
+    },
+    {
+      "N": 221,
+      "primitive_conductor": 13,
+      "character_exponent": 1,
+      "missing_primes": [
+        17
+      ],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 110
+        },
+        {
+          "d": 17,
+          "length": 6
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": false
+    },
+    {
+      "N": 221,
+      "primitive_conductor": 13,
+      "character_exponent": 3,
+      "missing_primes": [
+        17
+      ],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 110
+        },
+        {
+          "d": 17,
+          "length": 6
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": false
+    },
+    {
+      "N": 689,
+      "primitive_conductor": 13,
+      "character_exponent": 1,
+      "missing_primes": [
+        53
+      ],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 344
+        },
+        {
+          "d": 53,
+          "length": 6
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": true
+    },
+    {
+      "N": 3757,
+      "primitive_conductor": 13,
+      "character_exponent": 1,
+      "missing_primes": [
+        17
+      ],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 1878
+        },
+        {
+          "d": 17,
+          "length": 110
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": false
+    },
+    {
+      "N": 6409,
+      "primitive_conductor": 13,
+      "character_exponent": 1,
+      "missing_primes": [
+        17,
+        29
+      ],
+      "exact_prefix_reductions": [
+        {
+          "d": 1,
+          "length": 3204
+        },
+        {
+          "d": 17,
+          "length": 188
+        },
+        {
+          "d": 29,
+          "length": 110
+        },
+        {
+          "d": 493,
+          "length": 6
+        }
+      ],
+      "half_sum_annihilated_by_missing_prime": false
+    }
+  ],
+  "paired_frequency_kernel_controls": [
+    {
+      "q": 13,
+      "paired_frequency_identities": 6,
+      "exact_even_frequency_weight": 12
+    },
+    {
+      "q": 17,
+      "paired_frequency_identities": 8,
+      "exact_even_frequency_weight": 20
+    },
+    {
+      "q": 25,
+      "paired_frequency_identities": 12,
+      "exact_even_frequency_weight": 42
+    }
+  ],
+  "weighted_gap_controls": {
+    "polynomial_controls": [
+      {
+        "K": 1,
+        "V": 0,
+        "T": 0,
+        "W": "0"
+      },
+      {
+        "K": 2,
+        "V": 76,
+        "T": 152,
+        "W": "76/3"
+      },
+      {
+        "K": 10,
+        "V": 1692,
+        "T": 11832,
+        "W": "6780/11"
+      },
+      {
+        "K": 166,
+        "V": 391380,
+        "T": 43357160,
+        "W": "22003300/167"
+      },
+      {
+        "K": 167,
+        "V": 396076,
+        "T": 44141392,
+        "W": "2799922/21"
+      }
+    ],
+    "relaxed_length_capacity_controls": [
+      {
+        "length": 0,
+        "max_relaxed_gap_count": 0
+      },
+      {
+        "length": 1,
+        "max_relaxed_gap_count": 0
+      },
+      {
+        "length": 2,
+        "max_relaxed_gap_count": 1
+      },
+      {
+        "length": 152,
+        "max_relaxed_gap_count": 76
+      },
+      {
+        "length": 1000,
+        "max_relaxed_gap_count": 313
+      },
+      {
+        "length": 10000,
+        "max_relaxed_gap_count": 1508
+      }
+    ]
+  },
+  "rational_cutoff_controls": {
+    "cutoff": 268435456,
+    "K": 167,
+    "weighted_mass": "2799922/21",
+    "formal_coefficient": "2342464219/120000000000",
+    "budget_difference_coefficient": "3602750467/840000000000",
+    "budget_difference_constant": "14933195/28",
+    "strict_cutoff_margin": "506943471155623/820312500",
+    "integer_minimizer_adjacent_differences": [
+      "-224194/10521",
+      "73418/10647"
+    ]
+  },
+  "reviewed_report_bindings": [
+    {
+      "path": "results/odd-pulse-budget-memory-review.json",
+      "bindings_checked": 14
+    },
+    {
+      "path": "results/odd_pulse_adaptive_memory_half_character.json",
+      "bindings_checked": 12
+    }
+  ],
+  "summary": {
+    "imprimitive_half_sum_identities": 6,
+    "exact_prefix_reductions": 13,
+    "paired_frequency_identities": 26,
+    "weighted_gap_polynomial_controls": 5,
+    "relaxed_length_capacity_controls": 6
+  },
+  "uniform_cutoff": 268435456,
+  "half_character_conductor_assumptions_reviewed": true,
+  "weighted_gap_all_history_quantifiers_reviewed": true,
+  "either_root_temporal_composition_reviewed": true,
+  "historical_suites_broad_scans_or_raw_replays_run": false,
+  "baseline_sha256": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+  "source_sha256": {
+    "docs/odd-pulse-budget-memory-review-half.md": "e4c4528fefc98d5f75e3a5540cf5840e22d6adca8fcfd008f1dee8093c5a235e",
+    "scripts/odd-pulse-budget-memory-review-half.py": "9203eca9a932c39e0ef463108241cfd6e13eea5dbbb3ac86a90638ef391b2d73",
+    "results/balanced_pulse_checkpoint_verification.json": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+    "scripts/odd-pulse-budget-memory-review.py": "574ea8697b6b569199e45455c03691b1598ae644fb8c9fa696cdfbbbd8e2a69d",
+    "docs/odd-pulse-budget-memory-review.md": "4a15110cec6b5a94440985d58a0d43ee4ddb7015c0645dcfbd8248b5bbc8ec7a",
+    "results/odd-pulse-budget-memory-review.json": "6cb251cbe33c0b691c4ba679884251eedac2bf0b7c83d7ac68d3d7b71698d130",
+    "docs/odd-pulse-adaptive-memory-half-character.md": "13c0ee37de797a41323a313884554f2310695aad848a404cd0609202b45401f0",
+    "scripts/validate_odd_pulse_adaptive_memory_half_character.py": "125effd645cbede5fea53e7d77198bd517a933337f24abffda3d6fc74fa7d6c6",
+    "results/odd_pulse_adaptive_memory_half_character.json": "2e60553b0542a93e70f8c7977134727421759a4daf0e89e4742635d63418b21d",
+    "docs/odd-pulse-adaptive-memory-bound.md": "e08f2bd63357fbab4e2e660e991754b668bc510b1d07c5d665d1163a81f5934f",
+    "docs/odd-pulse-centered-root-criterion.md": "ed06751dd34283e77541ac483c2c458af7a9dd5f45b1b9ba4d010138c6b0720f",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e"
+  }
+}

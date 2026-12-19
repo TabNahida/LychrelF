@@ -1,0 +1,37 @@
+{
+  "status": "two_cycle_waiting_language_independently_verified",
+  "checkpoint": "results/language_checkpoint_verification.json",
+  "checkpoint_sha256": "3187e9591786828b3adb47214accf26c649b581271426515879b8c96f607a444",
+  "preserved_non_overview_bindings": 901,
+  "certificate": "results/binary_waiting_attractor_certificate.json",
+  "certificate_sha256": "c61534c29e495c69a595d4a0bdc857c0b75b2565bf555e52c57f3d1a349f611a",
+  "counts": {
+    "core_states": 128,
+    "core_edges": 170,
+    "nfa_states": 130,
+    "reachable_subsets": 90,
+    "dfa_states": 48
+  },
+  "nfa_dfa_equivalence_product_states": 91,
+  "distinguished_state_pairs_including_sink": 1176,
+  "exhaustive_initial_width": 12,
+  "arithmetic_inputs_checked": 8191,
+  "known_cycle_members_checked": 20,
+  "branching_controls_checked": 264,
+  "full_integer_four_step_controls": 852,
+  "independent_validator_imports_package_code": false,
+  "all_infinite_waits_classified": false,
+  "sources_sha256": {
+    "results/language_checkpoint_verification.json": "3187e9591786828b3adb47214accf26c649b581271426515879b8c96f607a444",
+    "lychrelf/binary_waiting_attractor.py": "d66e9297c9369faa89bc8a2bd27cdb1da51363bbe56cf50f800ccd1a10b6798c",
+    "lychrelf/core_return_recurrence.py": "839d18bcb0ecaa9113de3415fb09c94df3cae0483f6a7b26f9c1936fcfbfece1",
+    "lychrelf/binary_output_language.py": "1f6f87ec989a43de450db159ae34ce250d2126cd94a345323c7f886506ebe372",
+    "lychrelf/binary_waiting_loops.py": "1a353bec57f3a4b88d63471d7d51aab52a92433dd55a399dcc61525bbe979e56",
+    "lychrelf/binary_variable_returns.py": "e99fb02fa9dfbdf64487c5e640f1189c477dcb6bc7153606546db950b1b08143",
+    "docs/binary-waiting-attractor.md": "7771cccba4ee69adfc06d083fea9ff8f07c1cee7bb1cf7904b7a061f51635d2d",
+    "scripts/certify_binary_waiting_attractor.py": "dc2cd32917249e16ff6b338973b6f175751ccf1c0e1dd3c21d384cf9ee7cc65f",
+    "tests/test_binary_waiting_attractor.py": "a42a37ea7a893d301939a1bb24bd08d673542773248c6a2d54e6c89467228c78",
+    "results/binary_waiting_loops_certificate.json": "cfad2c8d54dea46ec434d92413062f3320d8888656278f65f90d0f9a2eefcd54",
+    "scripts/validate_binary_waiting_attractor.py": "fb01a4f025f865538316d766ff72d5aa4c7ab2374b2f2e2c82bde3a3d702f315"
+  }
+}

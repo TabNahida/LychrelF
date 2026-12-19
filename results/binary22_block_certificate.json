@@ -1,0 +1,559 @@
+{
+  "base": 2,
+  "seed_decimal": 22,
+  "step_limit": 200,
+  "steps_completed": 200,
+  "status": "proved_by_symbolic_block_family",
+  "pattern": {
+    "status": "empirical_block_pattern",
+    "method": "aligned_chunk_runs",
+    "start_step": 6,
+    "period": 4,
+    "fit_cycles": 3,
+    "validation_cycles": 45,
+    "checked_through_step": 200,
+    "max_block_width": 4,
+    "phases": [
+      {
+        "phase": 0,
+        "segments": [
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 2,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 3,
+            "growth_per_cycle": 1
+          }
+        ],
+        "chunk_width": 1,
+        "prefix_length": 0
+      },
+      {
+        "phase": 1,
+        "segments": [
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 2,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 2,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          }
+        ],
+        "chunk_width": 1,
+        "prefix_length": 0
+      },
+      {
+        "phase": 2,
+        "segments": [
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 3,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 3,
+            "growth_per_cycle": 1
+          }
+        ],
+        "chunk_width": 1,
+        "prefix_length": 0
+      },
+      {
+        "phase": 3,
+        "segments": [
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 2,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 3,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 1
+          },
+          {
+            "word": [
+              0
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          },
+          {
+            "word": [
+              1
+            ],
+            "initial_repeats": 1,
+            "growth_per_cycle": 0
+          }
+        ],
+        "chunk_width": 1,
+        "prefix_length": 0
+      }
+    ],
+    "note": "Finite evidence only; exact symbolic and seed-prefix checks are required."
+  },
+  "note": "A bounded aligned-chunk search; a missing pattern does not exclude other structures.",
+  "certificate": {
+    "status": "proved_by_symbolic_block_family",
+    "method": "exact_rational_polynomial_identity",
+    "nonpalindrome_method": "exact_integer_dominance_bound",
+    "scope": "seed_and_infinite_block_family",
+    "seed_prefix_verified": true,
+    "formal_proof_kernel": false,
+    "parameter": "integer m >= 0; q = base**m",
+    "phase_checks": [
+      {
+        "phase": 0,
+        "polynomial": [
+          {
+            "power": 1,
+            "coefficient": "-24"
+          },
+          {
+            "power": 2,
+            "coefficient": "384"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "48"
+          }
+        ],
+        "nonpalindrome": {
+          "verified": true,
+          "method": "exact_integer_dominance_bound",
+          "difference_polynomial": [
+            {
+              "power": 0,
+              "coefficient": "3"
+            },
+            {
+              "power": 1,
+              "coefficient": "-72"
+            },
+            {
+              "power": 2,
+              "coefficient": "384"
+            }
+          ],
+          "evaluations": [
+            {
+              "parameter": 0,
+              "q": "1",
+              "difference": "315"
+            },
+            {
+              "parameter": 1,
+              "q": "2",
+              "difference": "1395"
+            }
+          ],
+          "degree": 2,
+          "leading_coefficient_absolute": "384",
+          "lower_coefficient_absolute_sum": "75",
+          "integer_root_bound": 3,
+          "bound_formula": "2 + ceil(sum(abs(lower coefficients)) / abs(leading coefficient))",
+          "beyond_bound": "For q >= B, the leading term strictly dominates all lower terms.",
+          "reason": "dominance_bound_and_exact_parameter_checks",
+          "first_q_at_or_above_bound": "4",
+          "checked_parameter_count": 2
+        },
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "24"
+          },
+          {
+            "power": 2,
+            "coefficient": "384"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 1,
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "24"
+          },
+          {
+            "power": 2,
+            "coefficient": "384"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "3"
+          },
+          {
+            "power": 1,
+            "coefficient": "-48"
+          },
+          {
+            "power": 2,
+            "coefficient": "384"
+          }
+        ],
+        "nonpalindrome": {
+          "verified": true,
+          "method": "exact_integer_dominance_bound",
+          "difference_polynomial": [
+            {
+              "power": 0,
+              "coefficient": "-6"
+            },
+            {
+              "power": 1,
+              "coefficient": "72"
+            }
+          ],
+          "evaluations": [
+            {
+              "parameter": 0,
+              "q": "1",
+              "difference": "66"
+            },
+            {
+              "parameter": 1,
+              "q": "2",
+              "difference": "138"
+            }
+          ],
+          "degree": 1,
+          "leading_coefficient_absolute": "72",
+          "lower_coefficient_absolute_sum": "6",
+          "integer_root_bound": 3,
+          "bound_formula": "2 + ceil(sum(abs(lower coefficients)) / abs(leading coefficient))",
+          "beyond_bound": "For q >= B, the leading term strictly dominates all lower terms.",
+          "reason": "dominance_bound_and_exact_parameter_checks",
+          "first_q_at_or_above_bound": "4",
+          "checked_parameter_count": 2
+        },
+        "successor_polynomial": [
+          {
+            "power": 1,
+            "coefficient": "-24"
+          },
+          {
+            "power": 2,
+            "coefficient": "768"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 2,
+        "polynomial": [
+          {
+            "power": 1,
+            "coefficient": "-24"
+          },
+          {
+            "power": 2,
+            "coefficient": "768"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "96"
+          }
+        ],
+        "nonpalindrome": {
+          "verified": true,
+          "method": "exact_integer_dominance_bound",
+          "difference_polynomial": [
+            {
+              "power": 0,
+              "coefficient": "3"
+            },
+            {
+              "power": 1,
+              "coefficient": "-120"
+            },
+            {
+              "power": 2,
+              "coefficient": "768"
+            }
+          ],
+          "evaluations": [
+            {
+              "parameter": 0,
+              "q": "1",
+              "difference": "651"
+            },
+            {
+              "parameter": 1,
+              "q": "2",
+              "difference": "2835"
+            }
+          ],
+          "degree": 2,
+          "leading_coefficient_absolute": "768",
+          "lower_coefficient_absolute_sum": "123",
+          "integer_root_bound": 3,
+          "bound_formula": "2 + ceil(sum(abs(lower coefficients)) / abs(leading coefficient))",
+          "beyond_bound": "For q >= B, the leading term strictly dominates all lower terms.",
+          "reason": "dominance_bound_and_exact_parameter_checks",
+          "first_q_at_or_above_bound": "4",
+          "checked_parameter_count": 2
+        },
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "72"
+          },
+          {
+            "power": 2,
+            "coefficient": "768"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 3,
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-3"
+          },
+          {
+            "power": 1,
+            "coefficient": "72"
+          },
+          {
+            "power": 2,
+            "coefficient": "768"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "3"
+          },
+          {
+            "power": 1,
+            "coefficient": "-120"
+          },
+          {
+            "power": 2,
+            "coefficient": "768"
+          }
+        ],
+        "nonpalindrome": {
+          "verified": true,
+          "method": "exact_integer_dominance_bound",
+          "difference_polynomial": [
+            {
+              "power": 0,
+              "coefficient": "-6"
+            },
+            {
+              "power": 1,
+              "coefficient": "192"
+            }
+          ],
+          "evaluations": [
+            {
+              "parameter": 0,
+              "q": "1",
+              "difference": "186"
+            },
+            {
+              "parameter": 1,
+              "q": "2",
+              "difference": "378"
+            }
+          ],
+          "degree": 1,
+          "leading_coefficient_absolute": "192",
+          "lower_coefficient_absolute_sum": "6",
+          "integer_root_bound": 3,
+          "bound_formula": "2 + ceil(sum(abs(lower coefficients)) / abs(leading coefficient))",
+          "beyond_bound": "For q >= B, the leading term strictly dominates all lower terms.",
+          "reason": "dominance_bound_and_exact_parameter_checks",
+          "first_q_at_or_above_bound": "4",
+          "checked_parameter_count": 2
+        },
+        "successor_polynomial": [
+          {
+            "power": 1,
+            "coefficient": "-48"
+          },
+          {
+            "power": 2,
+            "coefficient": "1536"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      }
+    ],
+    "base": 2,
+    "period": 4,
+    "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+    "seed_decimal": 22,
+    "entry_step": 6
+  }
+}

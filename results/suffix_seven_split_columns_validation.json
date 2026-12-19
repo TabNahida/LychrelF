@@ -1,0 +1,484 @@
+{
+  "status": "seven_edge_split_column_exclusion_independently_verified",
+  "checkpoint": "results/lattice_checkpoint_verification.json",
+  "checkpoint_sha256": "3448517d3492e81e817cfc0089f34f0a8a03f533d7c839595e05fdac2ed3ad36",
+  "imports_new_producer_or_bound_module": false,
+  "identity_controls": {
+    "row_transfer_characteristic_identity": true,
+    "central_phase_initial_values": [
+      7,
+      -33,
+      5,
+      13
+    ],
+    "lucas_duplication_norm_controls": 84,
+    "homogeneous_invariant_coefficient_tests": 3
+  },
+  "columns": [
+    {
+      "parity": "odd",
+      "d": -35418,
+      "r": -2112,
+      "split_square_root": 896,
+      "supported_forms_excluded": 40091,
+      "maximum_index": 47,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -35162,
+      "r": -2048,
+      "split_square_root": 4096,
+      "supported_forms_excluded": 40162,
+      "maximum_index": 45,
+      "arithmetic_candidates": 9
+    },
+    {
+      "parity": "odd",
+      "d": -34882,
+      "r": -1978,
+      "split_square_root": 5804,
+      "supported_forms_excluded": 39900,
+      "maximum_index": 45,
+      "arithmetic_candidates": 3
+    },
+    {
+      "parity": "odd",
+      "d": -34586,
+      "r": -1904,
+      "split_square_root": 7136,
+      "supported_forms_excluded": 39198,
+      "maximum_index": 44,
+      "arithmetic_candidates": 9
+    },
+    {
+      "parity": "odd",
+      "d": -34138,
+      "r": -1792,
+      "split_square_root": 8704,
+      "supported_forms_excluded": 39864,
+      "maximum_index": 44,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "odd",
+      "d": -33114,
+      "r": -1536,
+      "split_square_root": 11264,
+      "supported_forms_excluded": 39863,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -32442,
+      "r": -1368,
+      "split_square_root": 12496,
+      "supported_forms_excluded": 39431,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -31850,
+      "r": -1220,
+      "split_square_root": 13384,
+      "supported_forms_excluded": 39906,
+      "maximum_index": 44,
+      "arithmetic_candidates": 2
+    },
+    {
+      "parity": "odd",
+      "d": -31066,
+      "r": -1024,
+      "split_square_root": 14336,
+      "supported_forms_excluded": 40036,
+      "maximum_index": 44,
+      "arithmetic_candidates": 2
+    },
+    {
+      "parity": "odd",
+      "d": -29530,
+      "r": -640,
+      "split_square_root": 15616,
+      "supported_forms_excluded": 40243,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -28634,
+      "r": -416,
+      "split_square_root": 16064,
+      "supported_forms_excluded": 39833,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -27894,
+      "r": -231,
+      "split_square_root": 16286,
+      "supported_forms_excluded": 39023,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -26970,
+      "r": 0,
+      "split_square_root": 16384,
+      "supported_forms_excluded": 39833,
+      "maximum_index": 29,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "odd",
+      "d": -26046,
+      "r": 231,
+      "split_square_root": 16286,
+      "supported_forms_excluded": 40120,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -25306,
+      "r": 416,
+      "split_square_root": 16064,
+      "supported_forms_excluded": 39553,
+      "maximum_index": 43,
+      "arithmetic_candidates": 2
+    },
+    {
+      "parity": "odd",
+      "d": -24410,
+      "r": 640,
+      "split_square_root": 15616,
+      "supported_forms_excluded": 39465,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -22874,
+      "r": 1024,
+      "split_square_root": 14336,
+      "supported_forms_excluded": 39672,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -22090,
+      "r": 1220,
+      "split_square_root": 13384,
+      "supported_forms_excluded": 39280,
+      "maximum_index": 44,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "odd",
+      "d": -21498,
+      "r": 1368,
+      "split_square_root": 12496,
+      "supported_forms_excluded": 39901,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -20826,
+      "r": 1536,
+      "split_square_root": 11264,
+      "supported_forms_excluded": 39679,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -19802,
+      "r": 1792,
+      "split_square_root": 8704,
+      "supported_forms_excluded": 39698,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -19354,
+      "r": 1904,
+      "split_square_root": 7136,
+      "supported_forms_excluded": 39997,
+      "maximum_index": 44,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "odd",
+      "d": -19058,
+      "r": 1978,
+      "split_square_root": 5804,
+      "supported_forms_excluded": 39552,
+      "maximum_index": 45,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "odd",
+      "d": -18778,
+      "r": 2048,
+      "split_square_root": 4096,
+      "supported_forms_excluded": 39173,
+      "maximum_index": 45,
+      "arithmetic_candidates": 2
+    },
+    {
+      "parity": "odd",
+      "d": -18522,
+      "r": 2112,
+      "split_square_root": 896,
+      "supported_forms_excluded": 39496,
+      "maximum_index": 47,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -10750,
+      "r": -1056,
+      "split_square_root": 896,
+      "supported_forms_excluded": 17861,
+      "maximum_index": 46,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -10622,
+      "r": -1024,
+      "split_square_root": 4096,
+      "supported_forms_excluded": 17769,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -10482,
+      "r": -989,
+      "split_square_root": 5804,
+      "supported_forms_excluded": 17637,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -10334,
+      "r": -952,
+      "split_square_root": 7136,
+      "supported_forms_excluded": 17654,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -10110,
+      "r": -896,
+      "split_square_root": 8704,
+      "supported_forms_excluded": 17668,
+      "maximum_index": 43,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -9598,
+      "r": -768,
+      "split_square_root": 11264,
+      "supported_forms_excluded": 17597,
+      "maximum_index": 43,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -9262,
+      "r": -684,
+      "split_square_root": 12496,
+      "supported_forms_excluded": 17675,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -8966,
+      "r": -610,
+      "split_square_root": 13384,
+      "supported_forms_excluded": 17927,
+      "maximum_index": 43,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -8574,
+      "r": -512,
+      "split_square_root": 14336,
+      "supported_forms_excluded": 17742,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -7806,
+      "r": -320,
+      "split_square_root": 15616,
+      "supported_forms_excluded": 17716,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -7358,
+      "r": -208,
+      "split_square_root": 16064,
+      "supported_forms_excluded": 17659,
+      "maximum_index": 43,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -6526,
+      "r": 0,
+      "split_square_root": 16384,
+      "supported_forms_excluded": 17756,
+      "maximum_index": 27,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -5694,
+      "r": 208,
+      "split_square_root": 16064,
+      "supported_forms_excluded": 17693,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -5246,
+      "r": 320,
+      "split_square_root": 15616,
+      "supported_forms_excluded": 17595,
+      "maximum_index": 43,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -4478,
+      "r": 512,
+      "split_square_root": 14336,
+      "supported_forms_excluded": 17682,
+      "maximum_index": 43,
+      "arithmetic_candidates": 9
+    },
+    {
+      "parity": "even",
+      "d": -4086,
+      "r": 610,
+      "split_square_root": 13384,
+      "supported_forms_excluded": 17785,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -3790,
+      "r": 684,
+      "split_square_root": 12496,
+      "supported_forms_excluded": 17731,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -3454,
+      "r": 768,
+      "split_square_root": 11264,
+      "supported_forms_excluded": 17851,
+      "maximum_index": 43,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -2942,
+      "r": 896,
+      "split_square_root": 8704,
+      "supported_forms_excluded": 17869,
+      "maximum_index": 44,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -2718,
+      "r": 952,
+      "split_square_root": 7136,
+      "supported_forms_excluded": 17847,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -2570,
+      "r": 989,
+      "split_square_root": 5804,
+      "supported_forms_excluded": 17650,
+      "maximum_index": 44,
+      "arithmetic_candidates": 0
+    },
+    {
+      "parity": "even",
+      "d": -2430,
+      "r": 1024,
+      "split_square_root": 4096,
+      "supported_forms_excluded": 17740,
+      "maximum_index": 45,
+      "arithmetic_candidates": 1
+    },
+    {
+      "parity": "even",
+      "d": -2302,
+      "r": 1056,
+      "split_square_root": 896,
+      "supported_forms_excluded": 17723,
+      "maximum_index": 47,
+      "arithmetic_candidates": 0
+    }
+  ],
+  "counts": {
+    "split_columns": 48,
+    "odd_columns": 25,
+    "even_columns": 23,
+    "supported_forms_excluded": 1400796,
+    "maximum_index_bound": 47,
+    "index_cases": 2126,
+    "raw_e_congruence_positions": 1834,
+    "support_grid_positions": 102,
+    "supported_grid_positions": 88,
+    "arithmetic_candidate_forms": 52,
+    "numeric_candidate_pairs": 28,
+    "maximum_candidate_base": 25986,
+    "numeric_acceptances_before_column_filter": 13,
+    "accepted_split_forms": 0,
+    "remaining_seven_edge_forms": 204058308
+  },
+  "independent_base_positions": 59,
+  "raw_numeric_frontiers_replayed": 28,
+  "terminal_merged_edges_checked": 6,
+  "bound_method": "Unsimplified rational bounds on integer factors, followed by the positive Lucas norms.",
+  "candidate_method": "Original P,Q,R,S hierarchy coefficients and complete base congruences over exact rational endpoint intervals.",
+  "all_split_columns_excluded": true,
+  "all_seven_edge_forms_classified": false,
+  "sources_sha256": {
+    "results/suffix_seven_split_columns.json": "2a3619a34adae0fd4c3d709061cb4c4a73e49c81a5023a3b3d5c4cb38c3725c0",
+    "results/lattice_checkpoint_verification.json": "3448517d3492e81e817cfc0089f34f0a8a03f533d7c839595e05fdac2ed3ad36",
+    "scripts/validate_suffix_seven_split_columns.py": "34a0bbec677ba03daefaac5ee9aeee37352d140c0cc3b16188957203bfc62c7d",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "docs/suffix-split-index-bounds.md": "b42b5abdc4cbc318911bf85687e498daf65be384a900d511201598626874ba71",
+    "results/suffix_seven_support_validation.json": "01faa46e20ac415ead028ed3f0664e8e869c716341c1a07700b7e6c0ea3e7dda",
+    "results/dyadic_seven_numeric_validation.json": "5600bb58245a5e1333a23ef1ffbaa4d7dddb17c707d375eac744b782d1464fe4"
+  }
+}

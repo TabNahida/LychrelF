@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "scope": "focused new scalar/transient/range-control tests",
+  "modules": [
+    "tests.test_odd_pulse_scalar",
+    "tests.test_odd_pulse_logarithmic_transient",
+    "tests.test_odd_pulse_tail_range_controls"
+  ],
+  "tests": 21,
+  "unittest_seconds": 2.22,
+  "wrapper_seconds": 2.427110722999714,
+  "inherited_baseline_tests": 1254,
+  "inherited_previous_delta_tests": 28,
+  "inherited_suites_rerun": false,
+  "baseline": "results/prime_pulse_checkpoint_verification.json",
+  "baseline_sha256": "efdd7d6fd0b107d4a176c8374294fdda52ac908322699ea4393bada3c4c563e5",
+  "tested_new_code_sha256": {
+    "lychrelf/odd_pulse_logarithmic_transient.py": "c86fb1329575486849f58417bcad8c10cb7c9501fed52c68da9db01f6dc61976",
+    "lychrelf/odd_pulse_scalar.py": "6682ce1a96fadec25239483607b4311ba40171bb56587e3a74a449dcae23792c",
+    "scripts/check_scalar_pulse_checkpoint.py": "c9f8777bd1e2a2bb8455cb97f1dfb50f7124bc0972486c1fb8402f55c237db14",
+    "scripts/explore_odd_pulse_threshold_family.py": "385c954edd5c6dc11880da0ef1ae25109bfcde21591cfcfa0cd211bd4b568c96",
+    "scripts/scout_odd_pulse_tail_range.cpp": "5b7d98682d919598945956a7753eb6cd73cae2423bfed347e1dcdd62ae517f37",
+    "scripts/validate_odd_pulse_scalar.py": "ea37af1ed8b50668dbdd8ba66301214482f0170d0d3c2590ed99244e7e0e4c98",
+    "scripts/validate_odd_pulse_tail_range_controls.py": "f056be13c88859539748edc3f2142072e14a51db4d7fea49641e6e60dedff2f7",
+    "tests/test_odd_pulse_logarithmic_transient.py": "66469ecd9809a2ad4f0b8ff5ad349898ea0ced813e29c5cf06309cd9e0d0c2c7",
+    "tests/test_odd_pulse_scalar.py": "4265c2a016ac83d81232e50d85a28914bee9aa7c30b54b47d3e54b26e25416bb",
+    "tests/test_odd_pulse_tail_range_controls.py": "ef596aa37e47ad6dc697e7324e13835459ae964f54244e07a8a52768f7a72219"
+  },
+  "test_log": "results/scalar_pulse_checkpoint_tests.log",
+  "test_log_sha256": "5e2eb2b45922ac542b08675a9250362c42cb4c4530d2d8585ce5ab93632fc96f"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "independent_complete_graph_and_base146_codec_checks_passed",
+  "sources_sha256": {
+    "scripts/validate_base146_core_codec.py": "78c3bb1e6eba748e475d6fb6ef4c97d4ef52f0252e6f4e191d053603217629c1",
+    "scripts/validate_core_constructor_obstructions.py": "d4fe7eba45bdc41875f2da521414e1909775f2d2c5a8d46cd816ecc87a98df9f",
+    "results/base146_core_codec.json": "e50eeb4f6479cb9683c25e82aa0ae1ce603bdbd7f514cbbcd12c83f5f258fa68",
+    "results/core_constructor_obstructions.json.gz": "9efa9b225a1d6c94390e00fc9a2872954cdb03d203cd69887f2aaa953d910e8b"
+  },
+  "original_graph": {
+    "base": 146,
+    "states_checked": 588,
+    "edges_checked": 600,
+    "count_coefficients_checked": 41,
+    "first_single_seed_count_failure": 19,
+    "words_at_first_failure_checked": 4,
+    "junctions_checked": 8,
+    "literal_paths_checked": 18,
+    "useful_vertices_covered": 48,
+    "useful_edges_covered": 58
+  },
+  "complete_graph_words_checked": {
+    "T": 7308,
+    "E": 5124,
+    "R": 6104
+  },
+  "integer_half_steps_checked": 29280,
+  "first_K_only_extension_gap": 32,
+  "infinite_obstruction_samples": 10,
+  "nested_examples_checked": 12,
+  "maximum_word_width": 50,
+  "scope": "Original complete carry graph independently checked; all-width bijection follows from the documented elimination and unique parsing, with bounded literal and scalar audits here."
+}

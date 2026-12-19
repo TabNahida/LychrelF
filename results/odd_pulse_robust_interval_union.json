@@ -1,0 +1,241 @@
+{
+  "status": "expanded_robust_interval_and_antipodal_counting_verified",
+  "summary": {
+    "parameter_cases": 22072,
+    "complete_raw_sources": 710752,
+    "raw_edges": 1420584,
+    "initial_boundary_sources": 9184,
+    "initial_exceptional_sources": 2080,
+    "intermediate_boundary_rows": 1480,
+    "lower_reference_cases": 5136,
+    "upper_reference_cases": 16936
+  },
+  "local_parameters": [
+    {
+      "m": 55,
+      "memory_bound": 3,
+      "r_interval": [
+        24,
+        37
+      ],
+      "complete_fiber_cases": 104
+    },
+    {
+      "m": 59,
+      "memory_bound": 3,
+      "r_interval": [
+        26,
+        39
+      ],
+      "complete_fiber_cases": 104
+    },
+    {
+      "m": 67,
+      "memory_bound": 4,
+      "r_interval": [
+        30,
+        45
+      ],
+      "complete_fiber_cases": 120
+    },
+    {
+      "m": 127,
+      "memory_bound": 7,
+      "r_interval": [
+        56,
+        86
+      ],
+      "complete_fiber_cases": 480
+    },
+    {
+      "m": 127,
+      "memory_bound": 11,
+      "r_interval": [
+        56,
+        86
+      ],
+      "complete_fiber_cases": 720
+    },
+    {
+      "m": 255,
+      "memory_bound": 15,
+      "r_interval": [
+        113,
+        173
+      ],
+      "complete_fiber_cases": 1920
+    },
+    {
+      "m": 255,
+      "memory_bound": 25,
+      "r_interval": [
+        113,
+        173
+      ],
+      "complete_fiber_cases": 3120
+    },
+    {
+      "m": 443,
+      "memory_bound": 27,
+      "r_interval": [
+        196,
+        302
+      ],
+      "complete_fiber_cases": 5936
+    },
+    {
+      "m": 443,
+      "memory_bound": 46,
+      "r_interval": [
+        197,
+        301
+      ],
+      "complete_fiber_cases": 9568
+    }
+  ],
+  "invalid_residue_counterexample": {
+    "m": 443,
+    "memory_bound": 27,
+    "reference_c": 0,
+    "reference_r": 275,
+    "invalid_seed_memory": 17,
+    "normalized_path": [
+      505,
+      550,
+      887,
+      228
+    ],
+    "complete_raw_witness": [
+      {
+        "output": 1055,
+        "input": 1605,
+        "source": [
+          0,
+          1,
+          0,
+          1,
+          506
+        ],
+        "target": [
+          1,
+          0,
+          1,
+          0,
+          549
+        ]
+      },
+      {
+        "output": 549,
+        "input": 442,
+        "source": [
+          1,
+          0,
+          1,
+          0,
+          549
+        ],
+        "target": [
+          0,
+          1,
+          1,
+          0,
+          886
+        ]
+      },
+      {
+        "output": 1115,
+        "input": 1001,
+        "source": [
+          0,
+          1,
+          1,
+          0,
+          886
+        ],
+        "target": [
+          1,
+          0,
+          0,
+          0,
+          228
+        ]
+      }
+    ],
+    "seed_reachability_asserted": false
+  },
+  "antipodal_counting_controls": [
+    {
+      "modulus": 1781,
+      "subgroup_order": 102,
+      "interval_lengths": [
+        107,
+        107,
+        107,
+        107
+      ],
+      "unit_count": 392,
+      "full_coset_hits": 18,
+      "half_coset_hits": 9,
+      "usable_even_phase_hits": 8
+    },
+    {
+      "modulus": 2917,
+      "subgroup_order": 486,
+      "interval_lengths": [
+        176,
+        176,
+        176,
+        176
+      ],
+      "unit_count": 704,
+      "full_coset_hits": 98,
+      "half_coset_hits": 49,
+      "usable_even_phase_hits": 49
+    },
+    {
+      "modulus": 6661,
+      "subgroup_order": 1110,
+      "interval_lengths": [
+        403,
+        403,
+        403,
+        403
+      ],
+      "unit_count": 1612,
+      "full_coset_hits": 268,
+      "half_coset_hits": 134,
+      "usable_even_phase_hits": 134
+    },
+    {
+      "modulus": 12037,
+      "subgroup_order": 354,
+      "interval_lengths": [
+        729,
+        729,
+        729,
+        729
+      ],
+      "unit_count": 2916,
+      "full_coset_hits": 78,
+      "half_coset_hits": 39,
+      "usable_even_phase_hits": 39
+    }
+  ],
+  "global_corollary": "N>=2^52 and L>(200/3)*sqrt(N)*(1+ln N)+50/3",
+  "source_sha256": {
+    "docs/odd-pulse-robust-interval-union.md": "f6779da90c2a6d240ad33ff1e62f67e828b1b73bfa1bd84fff68072d246c2ec8",
+    "scripts/validate_odd_pulse_robust_interval_union.py": "4b92f22ff0ca53a6414511568e2bec7156e77456063a40c1f06d454202a1e4aa",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-logarithmic-transient.md": "af1dce0ae6270e2d1203c738201bd534bd1d9c2b909b6e5f5d1779da5d31c765",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "lychrelf/odd_pulse_root_window.py": "d87ab53ef76591d2dbf12795fd01e91326b073465f6b349582f90f18194fc57a",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-conductor-refinement-review.md": "2eb5142ef43d0d8eca7aa04e90f03410f475f512667b070162ef1b6b4835e76b"
+  },
+  "baseline_sha256": "967fba9402a0fd7a2e5f1845a8cd446596677dd1ca221d0acce9765ab70f94a7",
+  "all_prior_boundary_histories_allowed": true,
+  "intermediate_ordinary_boundary_targets_allowed": true,
+  "unconditional_all_odd_base_extinction_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

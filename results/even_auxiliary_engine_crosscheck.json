@@ -1,0 +1,140 @@
+{
+  "status": "even_auxiliary_engines_small_census_verified",
+  "source_hashes": {
+    "scripts/even_auxiliary_growth.cpp": "4d45dbb8148d2adbf27d84065ad88f1c80fba2217abc47a1ac16026a9ff9e904",
+    "scripts/even_auxiliary_critical_growth.cpp": "68e70fdd552f5e4a490d5bae891719ddf7f520fe2d73405d316ee71459cd2d2a",
+    "scripts/even_auxiliary_lifetime.cpp": "f8188ec88baa78c69b7967c27e698f9e319f9d799b6c55dc38249cf96e84bfc0",
+    "scripts/crosscheck_even_auxiliary_engines.py": "00284e22ce62835e491e0f10d61c3a7c4def0fd3f96adbfdbb9b67b33a55e016"
+  },
+  "source_files_unchanged_during_check": true,
+  "complete_rows": 39,
+  "enumerated_inputs": 43239,
+  "growth_edges": 91,
+  "growth_maximum_blocks": 3,
+  "Q_scopes": {
+    "4": [
+      0,
+      4
+    ],
+    "12": [
+      0,
+      4
+    ],
+    "14": [
+      0,
+      4
+    ],
+    "24": [
+      0,
+      4
+    ],
+    "34": [
+      0,
+      4
+    ]
+  },
+  "F_scopes": {
+    "6": [
+      0,
+      3
+    ],
+    "122": [
+      0,
+      3
+    ]
+  },
+  "lifetime_scopes": {
+    "122": [
+      0,
+      2
+    ],
+    "140": [
+      0,
+      2
+    ]
+  },
+  "lifetime_cap": 32,
+  "second_complete_large_census": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "comparison_log": [
+    "Independent C++ census cross-check",
+    "",
+    "Method: standalone Python integer arithmetic; fixed-width reversal via repeated divmod.",
+    "No producer arithmetic, parser, or cached census results were imported.",
+    "Q(c,m) = s + R_m(s) + 1, s = c + R_m(c), defined iff s < b^m.",
+    "F(c,m) = (b-1)b^m + z, h = c + R_m(c) - b^m, z = h + R_m(h) + 1,",
+    "defined iff h >= 0 and z < b^m.",
+    "Radial centers were independently decoded and encoded with radix 2b-1 and optional central radix b.",
+    "All output fields were compared for exact equality, including ordered edge lists and examples.",
+    "No discrepancies found if all checks below say PASS.",
+    "",
+    "Reproduction: python3 scripts/crosscheck_even_auxiliary_engines.py",
+    "Build commands:",
+    "  g++ -O2 -std=c++17 scripts/even_auxiliary_growth.cpp -o /tmp/even-engine-check-59tea5s8/Q",
+    "  g++ -O2 -std=c++17 scripts/even_auxiliary_critical_growth.cpp -o /tmp/even-engine-check-59tea5s8/F",
+    "  g++ -O2 -std=c++17 scripts/even_auxiliary_lifetime.cpp -o /tmp/even-engine-check-59tea5s8/lifetime",
+    "",
+    "Growth scopes: maximum_blocks=3; one row for every width, including width zero.",
+    "Command: /tmp/even-engine-check-59tea5s8/Q 4 4 3 0 2",
+    "  PASS Q b=4 width=0 inputs=1 survivors=[1, 1, 1] edges=[1, 1, 1]",
+    "  PASS Q b=4 width=1 inputs=4 survivors=[2, 1, 1] edges=[1, 1, 1]",
+    "  PASS Q b=4 width=2 inputs=7 survivors=[2, 1, 1] edges=[1, 1, 1]",
+    "  PASS Q b=4 width=3 inputs=28 survivors=[12, 5, 3] edges=[5, 3, 3]",
+    "  PASS Q b=4 width=4 inputs=49 survivors=[18, 5, 2] edges=[4, 2, 2]",
+    "Command: /tmp/even-engine-check-59tea5s8/Q 12 4 3 0 9,15,15,14,16,13,7,7,8,6",
+    "  PASS Q b=12 width=0 inputs=1 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS Q b=12 width=1 inputs=12 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS Q b=12 width=2 inputs=23 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS Q b=12 width=3 inputs=276 survivors=[9, 0, 0] edges=[0, 0, 0]",
+    "  PASS Q b=12 width=4 inputs=529 survivors=[13, 0, 0] edges=[0, 0, 0]",
+    "Command: /tmp/even-engine-check-59tea5s8/Q 14 4 3 0 11,17,19,15,9,7",
+    "  PASS Q b=14 width=0 inputs=1 survivors=[1, 1, 0] edges=[0, 0, 0]",
+    "  PASS Q b=14 width=1 inputs=14 survivors=[2, 1, 0] edges=[0, 0, 0]",
+    "  PASS Q b=14 width=2 inputs=27 survivors=[5, 3, 0] edges=[0, 0, 0]",
+    "  PASS Q b=14 width=3 inputs=378 survivors=[51, 15, 3] edges=[0, 0, 0]",
+    "  PASS Q b=14 width=4 inputs=729 survivors=[137, 40, 6] edges=[0, 0, 0]",
+    "Command: /tmp/even-engine-check-59tea5s8/Q 24 4 3 0 21,28,14,17,12",
+    "  PASS Q b=24 width=0 inputs=1 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS Q b=24 width=1 inputs=24 survivors=[7, 3, 3] edges=[0, 0, 0]",
+    "  PASS Q b=24 width=2 inputs=47 survivors=[12, 7, 6] edges=[0, 0, 0]",
+    "  PASS Q b=24 width=3 inputs=1128 survivors=[325, 188, 113] edges=[0, 0, 0]",
+    "  PASS Q b=24 width=4 inputs=2209 survivors=[639, 382, 216] edges=[0, 0, 0]",
+    "Command: /tmp/even-engine-check-59tea5s8/Q 34 4 3 0 31,38,24,17",
+    "  PASS Q b=34 width=0 inputs=1 survivors=[1, 1, 1] edges=[0, 0, 0]",
+    "  PASS Q b=34 width=1 inputs=34 survivors=[9, 9, 9] edges=[0, 0, 0]",
+    "  PASS Q b=34 width=2 inputs=67 survivors=[22, 21, 21] edges=[0, 0, 0]",
+    "  PASS Q b=34 width=3 inputs=2278 survivors=[841, 696, 578] edges=[0, 0, 0]",
+    "  PASS Q b=34 width=4 inputs=4489 survivors=[1661, 1320, 1112] edges=[0, 0, 0]",
+    "Command: /tmp/even-engine-check-59tea5s8/F 6 3 3 0 5",
+    "  PASS F b=6 width=0 inputs=1 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS F b=6 width=1 inputs=6 survivors=[1, 1, 0] edges=[0, 0, 0]",
+    "  PASS F b=6 width=2 inputs=11 survivors=[1, 0, 0] edges=[0, 0, 0]",
+    "  PASS F b=6 width=3 inputs=66 survivors=[10, 4, 2] edges=[2, 0, 0]",
+    "Command: /tmp/even-engine-check-59tea5s8/F 122 3 3 0 121",
+    "  PASS F b=122 width=0 inputs=1 survivors=[0, 0, 0] edges=[0, 0, 0]",
+    "  PASS F b=122 width=1 inputs=122 survivors=[15, 4, 1] edges=[0, 0, 0]",
+    "  PASS F b=122 width=2 inputs=243 survivors=[30, 8, 3] edges=[0, 0, 0]",
+    "  PASS F b=122 width=3 inputs=29646 survivors=[3751, 985, 257] edges=[61, 0, 0]",
+    "",
+    "Lifetime scopes: cap=32; exact count, capped, longest, and first 20 ordered examples.",
+    "Command: /tmp/even-engine-check-59tea5s8/lifetime 122 2 32",
+    "  PASS lifetime b=122 width=0 inputs=1 capped=1 longest=32 examples=[0]",
+    "  PASS lifetime b=122 width=1 inputs=122 capped=52 longest=32 examples=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 14, 15, 16, 17, 18, 20, 21, 22]",
+    "  PASS lifetime b=122 width=2 inputs=243 capped=103 longest=32 examples=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15, 17, 18, 20, 21, 22, 23]",
+    "Command: /tmp/even-engine-check-59tea5s8/lifetime 140 2 32",
+    "  PASS lifetime b=140 width=0 inputs=1 capped=1 longest=32 examples=[0]",
+    "  PASS lifetime b=140 width=1 inputs=140 capped=55 longest=32 examples=[0, 1, 2, 3, 4, 5, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24]",
+    "  PASS lifetime b=140 width=2 inputs=279 capped=110 longest=32 examples=[1, 2, 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 17, 19, 20, 21, 22, 24]",
+    "",
+    "Source SHA256 (identical before compilation and after all comparisons):",
+    "  4d45dbb8148d2adbf27d84065ad88f1c80fba2217abc47a1ac16026a9ff9e904  scripts/even_auxiliary_growth.cpp",
+    "  68e70fdd552f5e4a490d5bae891719ddf7f520fe2d73405d316ee71459cd2d2a  scripts/even_auxiliary_critical_growth.cpp",
+    "  f8188ec88baa78c69b7967c27e698f9e319f9d799b6c55dc38249cf96e84bfc0  scripts/even_auxiliary_lifetime.cpp",
+    "",
+    "PASS: 39 complete output rows; 43239 total enumerated inputs across scopes; 91 growth edges compared.",
+    "Elapsed seconds: 1.007",
+    "Scope limitation: small complete scopes; this is not a second large census.",
+    "Finite capped survivors do not constitute infinite-orbit proofs.",
+    "This cross-check establishes consistency with the stated finite maps, not novelty or a simpler independent persistence route for F."
+  ]
+}

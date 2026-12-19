@@ -1,0 +1,28 @@
+from collections import deque
+from pathlib import Path
+import sys,time,json
+sys.path.insert(0,str(Path.cwd()/'scripts'))
+from parametric_core_bases import Domain,starts,odd_domain
+from parametric_core_recurrence import transitions
+
+def probe(r,m,limit=2000,seconds=5):
+ d=Domain(r,m,r if r>=2 else r+m).bounded()
+ pending=deque((s,d) for s in starts());seen=set(pending)
+ finite=set();accept=set();edges=0;processed=0;start=time.monotonic();status='complete'
+ while pending:
+  if len(seen)>=limit:status='state_threshold';break
+  if time.monotonic()-start>=seconds:status='time_cap';break
+  s,dom=pending.popleft();processed+=1
+  a=odd_domain(s,dom)
+  if a is not None:accept.add((a.residue,a.modulus,a.lower,a.upper))
+  for t,td,low,high,a in transitions(s,dom):
+   edges+=1
+   if a is not None:accept.add((a.residue,a.modulus,a.lower,a.upper))
+   if td.upper is not None:finite.add((td.residue,td.modulus,td.lower,td.upper));continue
+   key=t,td
+   if key not in seen:seen.add(key);pending.append(key)
+ return dict(residue=r,modulus=m,status=status,states=len(seen),expanded=processed,edges=edges,pending=len(pending),finite_domains=sorted(finite),acceptances=sorted(accept),elapsed_seconds=time.monotonic()-start)
+rows=[]
+for r in range(2,128,4):
+ row=probe(r,128);rows.append(row);print(json.dumps(row),flush=True)
+Path('/tmp/base_residue_probe.json').write_text(json.dumps(rows,indent=2)+'\n')

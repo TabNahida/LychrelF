@@ -1,0 +1,115 @@
+{
+  "status": "finite_sufficient_window_archive_and_selected_controls_verified",
+  "theorem": "Every N=5 mod16 in [24037,2^28), except the recorded17, has an exact four-column hit by120; for a qualifying reference with L>8004 this yields extinction by124.",
+  "root_parities_for_local_cover": "either",
+  "qualifying_hypotheses_required_for_pulse_consequence": true,
+  "finite_cover_failures": [
+    28197,
+    41605,
+    125829,
+    153957,
+    163845,
+    267813,
+    449829,
+    617093,
+    652805,
+    791845,
+    2621445,
+    3406053,
+    10496005,
+    41893605,
+    41943045,
+    115050789,
+    167731205
+  ],
+  "failure_classification_is_separate": true,
+  "all_previous_boundary_histories_allowed": true,
+  "phase_archive": {
+    "encoding": "uint16 little-endian first even hit, zero on failure; ascending N with step16",
+    "phase_words_checked": 16775714,
+    "uncompressed_bytes": 33551428,
+    "uncompressed_sha256": "4481c6b5a8f0f72bac2b12b5b6db970aaa61831ed7feb675eb21e1b304a2c3eb",
+    "compressed_bytes": 402465,
+    "compressed_sha256": "802397131369ed3a0942a84bab775e58b669e87c04ccc449be73741f351559da",
+    "successful_first_phase_sum": 492473576,
+    "first_hit_histogram_bins": 54,
+    "maximum_first_hit_moduli": [
+      192180821,
+      201115029,
+      249865413
+    ],
+    "mathematical_endpoint_test_replayed_for_every_archived_success": false
+  },
+  "benchmark_prefix_check": {
+    "moduli": 64034,
+    "failures": 10,
+    "tested_even_phase_points": 700096,
+    "maximum_first_hit_phase": 84,
+    "benchmark_matches_full_trace_prefix": true
+  },
+  "maximum_phase_controls": [
+    {
+      "N": 192180821,
+      "phase": 120,
+      "memory": 393,
+      "coordinate": 158744496,
+      "region": "-C",
+      "extinction_by": 124
+    },
+    {
+      "N": 201115029,
+      "phase": 120,
+      "memory": 393,
+      "coordinate": 135396081,
+      "region": "A",
+      "extinction_by": 124
+    },
+    {
+      "N": 249865413,
+      "phase": 120,
+      "memory": 393,
+      "coordinate": 31761045,
+      "region": "C",
+      "extinction_by": 124
+    }
+  ],
+  "summary": {
+    "moduli_tested": 16775714,
+    "covered_moduli": 16775697,
+    "cover_failures": 17,
+    "tested_even_phase_points": 246261907,
+    "maximum_first_hit_phase": 120,
+    "maximum_certified_extinction_phase": 124,
+    "selected_failure_rechecks": 17,
+    "selected_delay_record_rechecks": 16,
+    "selected_maximum_phase_rechecks": 3,
+    "full_phase_words_checked": 16775714
+  },
+  "producer_rerun_by_this_validator": false,
+  "raw_pulse_replay_performed": false,
+  "floating_point_arithmetic_used": false,
+  "historical_scan_or_test_suite_rerun": false,
+  "cover_failure_interpreted_as_survival": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "unrestricted_auxiliary_termination_asserted": false,
+  "independent_full_scan_recorded_separately": true,
+  "baseline": "results/residual_pulse_checkpoint_verification.json",
+  "baseline_sha256": "b035d91c37a3b8cd2e457e98cc16d70472c735df47beb8e5c591257bc2c0df84",
+  "preserved_non_overview_direct_bindings": 2216,
+  "preserved_unique_non_overview_paths": 2201,
+  "source_sha256": {
+    "docs/odd-pulse-finite-cover-scan.md": "28cd0e2d6d6861f789468fccbb51807fb7bcb88cfc2ffd457be57b8724905d78",
+    "scripts/odd-pulse-finite-cover-scan.cpp": "b1a6806f8beff54ad2443395abfbe89288c5bd38e5977f76927fde440c2f6af5",
+    "scripts/odd-pulse-finite-cover-controls.py": "efe4de292d5b50aa99724de7dccdc30c92dbe5716830547ca3cf7f742ebebb42",
+    "results/odd-pulse-finite-cover-scan.json": "a86d622c4d0e08dfcdcb15fc91531c4fe44e13f7fd781c36023276fbb70b577a",
+    "results/odd-pulse-finite-cover-benchmark.json": "c3bcf8a3dee182ae6d344b91e75ee22aa8a107c7276f103652fb34aa5c8b3e20",
+    "results/odd-pulse-finite-cover-phases.u16.gz": "802397131369ed3a0942a84bab775e58b669e87c04ccc449be73741f351559da",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-short-memory-fatal-words-review.md": "1a70a3ce203509c428c9d1bef21cb4fda2f1c660ca8c6c2c11d9d839c0b65d0e",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-residual-arithmetic.md": "81b0d3c0b43ee4b69565f615265931f1883623f56569fafe3d94b708cd28c6cc",
+    "docs/odd-pulse-residual-research-continuation.md": "0f6cbaaa9ed06a402cc1f7872588152abf9d47bea48ca886e09161b23259e842"
+  }
+}

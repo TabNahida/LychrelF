@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "scope": "focused new signed-root window tests",
+  "modules": [
+    "tests.test_odd_pulse_root_window"
+  ],
+  "tests": 7,
+  "unittest_seconds": 0.023,
+  "wrapper_seconds": 0.20272543000100995,
+  "inherited_baseline_tests": 1254,
+  "inherited_previous_delta_tests": [
+    28,
+    21,
+    14
+  ],
+  "inherited_suites_rerun": false,
+  "baseline": "results/lift_atlas_checkpoint_verification.json",
+  "baseline_sha256": "113fc2aed84f88c3397eb3216a32eef1f95b833343a51ee0730578153c9c30eb",
+  "tested_new_code_sha256": {
+    "lychrelf/odd_pulse_root_window.py": "d87ab53ef76591d2dbf12795fd01e91326b073465f6b349582f90f18194fc57a",
+    "scripts/analyze_odd_pulse_signed_root_controls.py": "5f4b59da404e9a23c44db6d3bf4bee2701f6d61732e6fc9f8c968cbb678bb6ea",
+    "scripts/certify_odd_pulse_family_extinction.py": "28c75e057c9c8d6c0e5d6e2eb0bd287d4a62595795859063143f916c1d41fa15",
+    "scripts/certify_odd_threshold_odd_order_obstruction.py": "d0645eb4f0fe218041c6d74d1a620d6e4933a6a79eb7ea59621f4aa1fb09b821",
+    "scripts/check_root_window_checkpoint.py": "09ab6494dfee4e6e2dc3f8782e6d3f049755607554898db1ecb5b5b153f9a87d",
+    "scripts/validate_odd_pulse_critical_root_cocycle.py": "d5b97ec4193c5f25ed67e4b1b07975b767490f8dda87cad59cccf58fc21975f8",
+    "scripts/validate_odd_pulse_fiber_recovery.py": "d4dfa9652f32d521e1e32fc82cc6099b08641b6b44c02a86c198e1dc201e0206",
+    "tests/test_odd_pulse_root_window.py": "d40b39ef3344b66a15ef905f2ae3b14547558c97820baa9a9608b764d303e64a"
+  },
+  "test_log": "results/root_window_checkpoint_tests.log",
+  "test_log_sha256": "b3e3ebe144318998ebba435a1095565927eb3b4764ab838286357a4618927d26"
+}

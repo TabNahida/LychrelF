@@ -1,0 +1,364 @@
+{
+  "inputs": {
+    "verify_atg_strips.py": "e283c891cda308e0946f050f9891bfc7070ed556b62a305ab12be9208e8dc899",
+    "atg_strips.cpp": "6ef78e2ebd102faef7cca43df44fed48e60bc881a94a13b03ef08883e118e2f4",
+    "neutral_tree.hpp": "e2cd0a34e8dd1075be209088855d70b2b755d7c6438d34b7b43e90b0e09d2b05"
+  },
+  "output_sha256": "22e5008a784d023a37d8044839d97383041cbbb0d430f7ef54adcf0a5493c02b",
+  "graphs": [
+    {
+      "m": 1,
+      "base": 2,
+      "states": 4,
+      "edges": 6,
+      "first_full_cut_each_side": 3,
+      "first_uniform_interior": 4,
+      "tested_cpp_matrix_units": 16,
+      "identity_entries_both_parities": 32,
+      "middle_entries": 256,
+      "triangle_entries": 4096
+    },
+    {
+      "m": 2,
+      "base": 4,
+      "states": 16,
+      "edges": 28,
+      "first_full_cut_each_side": 6,
+      "first_uniform_interior": 8,
+      "tested_cpp_matrix_units": 256,
+      "identity_entries_both_parities": 512,
+      "middle_entries": 65536
+    },
+    {
+      "m": 3,
+      "base": 8,
+      "states": 64,
+      "edges": 120,
+      "first_full_cut_each_side": 9,
+      "first_uniform_interior": 12,
+      "tested_cpp_matrix_units": 4096,
+      "identity_entries_both_parities": 8192
+    },
+    {
+      "m": 4,
+      "base": 16,
+      "states": 256,
+      "edges": 496,
+      "first_full_cut_each_side": 12,
+      "first_uniform_interior": 16,
+      "tested_cpp_matrix_units": 65536
+    },
+    {
+      "m": 5,
+      "base": 32,
+      "states": 1024,
+      "edges": 2016,
+      "first_full_cut_each_side": 15,
+      "first_uniform_interior": 20,
+      "tested_cpp_matrix_units": 0
+    },
+    {
+      "m": 6,
+      "base": 64,
+      "states": 4096,
+      "edges": 8128,
+      "first_full_cut_each_side": 18,
+      "first_uniform_interior": 24,
+      "tested_cpp_matrix_units": 0
+    },
+    {
+      "m": 7,
+      "base": 128,
+      "states": 16384,
+      "edges": 32640,
+      "first_full_cut_each_side": 21,
+      "first_uniform_interior": 28,
+      "tested_cpp_matrix_units": 0
+    },
+    {
+      "m": 8,
+      "base": 256,
+      "states": 65536,
+      "edges": 130816,
+      "first_full_cut_each_side": 24,
+      "first_uniform_interior": 32,
+      "tested_cpp_matrix_units": 0
+    },
+    {
+      "m": 9,
+      "base": 512,
+      "states": 262144,
+      "edges": 523776,
+      "first_full_cut_each_side": 27,
+      "first_uniform_interior": 36,
+      "tested_cpp_matrix_units": 0
+    },
+    {
+      "m": 10,
+      "base": 1024,
+      "states": 1048576,
+      "edges": 2096128,
+      "first_full_cut_each_side": 30,
+      "first_uniform_interior": 40,
+      "tested_cpp_matrix_units": 0
+    }
+  ],
+  "literal_rank": [
+    {
+      "m": 1,
+      "length": 0,
+      "tested": 1,
+      "accepted": 1,
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 1,
+      "tested": 3,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 2,
+      "tested": 9,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 3,
+      "tested": 27,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 4,
+      "tested": 81,
+      "accepted": 2,
+      "ranks": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 5,
+      "tested": 243,
+      "accepted": 4,
+      "ranks": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 6,
+      "tested": 729,
+      "accepted": 7,
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 7,
+      "tested": 2187,
+      "accepted": 11,
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "m": 1,
+      "length": 8,
+      "tested": 6561,
+      "accepted": 17,
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 0,
+      "tested": 1,
+      "accepted": 1,
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 1,
+      "tested": 7,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 2,
+      "tested": 49,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 3,
+      "tested": 343,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 4,
+      "tested": 2401,
+      "accepted": 3,
+      "ranks": [
+        1,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 5,
+      "tested": 16807,
+      "accepted": 7,
+      "ranks": [
+        1,
+        3,
+        5,
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "m": 2,
+      "length": 6,
+      "tested": 117649,
+      "accepted": 13,
+      "ranks": [
+        1,
+        3,
+        5,
+        7,
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "length": 0,
+      "tested": 1,
+      "accepted": 1,
+      "ranks": [
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "length": 1,
+      "tested": 15,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "length": 2,
+      "tested": 225,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "length": 3,
+      "tested": 3375,
+      "accepted": 1,
+      "ranks": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "m": 3,
+      "length": 4,
+      "tested": 50625,
+      "accepted": 4,
+      "ranks": [
+        1,
+        4,
+        4,
+        4,
+        1
+      ]
+    }
+  ]
+}

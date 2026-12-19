@@ -1,0 +1,76 @@
+{
+  "status": "actual_fifth_entry_full_literal_reconstruction_passed",
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "certificate": "results/odd_valuation_three_actual_fifth_entry_certificate.json",
+  "certificate_sha256": "ea27cf6cc4633e74a78e6873eae62f4913cbb054eaf241542bffe25535dbac39",
+  "preserved_direct_bindings": 2346,
+  "metrics": {
+    "literal_maps": 5,
+    "full_digit_words": 6,
+    "first_entry": 5,
+    "digit_addition_columns": 1483100,
+    "source_width": 148308,
+    "source_leading_digit": 112344,
+    "S_prefix_flags": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "center_trace": [
+      [],
+      [
+        210162
+      ],
+      [
+        166577,
+        112236
+      ],
+      [
+        108246,
+        108245,
+        56160
+      ],
+      [
+        104122,
+        208290,
+        104123,
+        2
+      ],
+      [
+        208250,
+        175445,
+        175445,
+        208249,
+        0
+      ]
+    ],
+    "reference_method": "Sharp ordinary pending recurrence, distinct from modular decoding.",
+    "addition_method": "Direct carry comparison and subtraction, no producer helper imported."
+  },
+  "producer_imported": false,
+  "distinct_implementation_same_author": true,
+  "separate_researcher_review_asserted": false,
+  "mutation_controls_rejected": [
+    "claimed_ordinary_construction",
+    "wrong_source_width",
+    "changed_source_pair",
+    "changed_center_digit",
+    "omitted_final_map"
+  ],
+  "conditional_bound_five_sharp_for_actual_Q": true,
+  "new_ordinary_lychrel_construction_asserted": false,
+  "blocking_findings": [],
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "scripts/validate_odd_valuation_three_actual_fifth_entry.py": "bddeecbb273a3eeb220ef039d789323502f469c35d7925ba90f13078b6aff3b7",
+    "results/odd_valuation_three_actual_fifth_entry_certificate.json": "ea27cf6cc4633e74a78e6873eae62f4913cbb054eaf241542bffe25535dbac39",
+    "docs/odd-valuation-three-actual-fifth-entry.md": "87ec79a9eca8f2d4655d99e0724a879dd7e63f02da615b4fd9edac73eb335172",
+    "docs/odd-valuation-three-exceptional-depth-review.md": "b47a49fd6feb864570bc270ede0207162bbe20a6afbd4d149e7c2da2e24ba282",
+    "results/odd_valuation_three_exceptional_depth_review.json": "4d8e3685f853b658721f3abd725a6b11dca724d2b3568af67a1a346ead41d496",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

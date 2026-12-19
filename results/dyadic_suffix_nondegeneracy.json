@@ -1,0 +1,224 @@
+{
+  "status": "all_length_fixed_suffix_conic_nondegeneracy_certified",
+  "source_sha256": {
+    "docs/dyadic-suffix-nondegeneracy.md": "b0e57111497d657448619011de3114ace29c2a28e88bdfc89b0264ee79721f3b",
+    "scripts/certify_dyadic_suffix_nondegeneracy.py": "cacdee09116407d16a6159b175b4ecfbdeccd101f67dedb0908147bf3b0f72de",
+    "docs/dyadic-short-suffixes.md": "b99e7b941a2b779a25cbb2b5f71a1003f138501134dff1a520e267055b2ed83b",
+    "scripts/probe_width15_carry_pumping.py": "36422f1995f5ab2d90bdea4d230f399536a21f2ffd5df07880db58134f8d709a",
+    "scripts/certify_carry_pumping_remainder.py": "62c2b9bb1761b97472e24483afcc627903ab625f86f6b8da5b2ed0607f3a8f3a",
+    "lychrelf/dyadic_chain_acceleration.py": "081998ea19d901d4401bae84fa5adfee82f47368d5742cfd82e262b441b11fe8"
+  },
+  "initial_carries": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "edge_integer_matrix": [
+    [
+      -3,
+      -2
+    ],
+    [
+      2,
+      -4
+    ]
+  ],
+  "center_rows": {
+    "odd": [
+      -1,
+      4
+    ],
+    "even_last_edge": [
+      -7,
+      -2
+    ]
+  },
+  "minimum_suffix_edges": {
+    "odd": 0,
+    "even": 1
+  },
+  "potential_coefficients": [
+    1,
+    -1,
+    2,
+    -2,
+    1,
+    -1,
+    2,
+    -2
+  ],
+  "exact_potential_coefficients": [
+    1,
+    -1,
+    2,
+    1,
+    1,
+    -1,
+    -1,
+    -2
+  ],
+  "conic_coefficient_order": [
+    "C^2",
+    "C*D",
+    "D^2",
+    "C*E",
+    "D*E",
+    "E^2"
+  ],
+  "universal_valuation3": {
+    "H": 1,
+    "Z_raw": 2,
+    "content": 2,
+    "primitive_Z": 0
+  },
+  "universal_congruences": [
+    "2a+8c = 0 modulo 15",
+    "d+e = 0 modulo 3"
+  ],
+  "norm_formulas": {
+    "odd": "60*16^k",
+    "even": "15*16^k"
+  },
+  "symbolic_controls": {
+    "dual_norm_matrix": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "A_M_A_transpose": [
+      [
+        64,
+        16
+      ],
+      [
+        16,
+        64
+      ]
+    ],
+    "matrix_characteristic_coefficients": [
+      1,
+      7,
+      16
+    ],
+    "row_scalar_initials": {
+      "odd": [
+        30,
+        -90
+      ],
+      "even": [
+        -30,
+        210
+      ]
+    },
+    "coordinate_source_affine_basis_comparisons": 17,
+    "ell_A_mod3": [
+      2,
+      1
+    ],
+    "initial_potential": 0
+  },
+  "exhaustive_local_controls": {
+    "all_old_new_carry_pairs": 65536,
+    "odd_center_states": 64,
+    "even_center_pairs": 1024
+  },
+  "short_word_controls": {
+    "maximum_suffix_edges": 2,
+    "first_exit_restricted": false,
+    "cases_by_length_and_parity": {
+      "0_odd": 1,
+      "1_odd": 64,
+      "1_even": 4,
+      "2_odd": 16384,
+      "2_even": 1024
+    },
+    "total_center_cases": 17477,
+    "hierarchy_indices_for_conic_substitution": [
+      0,
+      1,
+      2
+    ],
+    "exact_conic_substitutions": 52431,
+    "valuation_histograms": {
+      "Z_raw_valuation3": {
+        "2": 17477
+      },
+      "content_valuation3": {
+        "2": 17477
+      },
+      "primitive_Z_valuation3": {
+        "0": 17477
+      }
+    },
+    "ordered_control_records_sha256": "f104f941bafa891a7ce8bc5e6d268df4b3f93cbd9a48fd96e5fd79c735804bab",
+    "scope": "Finite transcription controls only; the local identities and induction prove all lengths."
+  },
+  "zero_edge_odd_case": {
+    "numerator_coefficients_a_c_d_e": [
+      -1,
+      4,
+      -2,
+      2
+    ],
+    "H": 60,
+    "J": 0,
+    "K": 0,
+    "raw_conic_coefficients": [
+      8550,
+      -6525,
+      1800,
+      0,
+      0,
+      -180000
+    ],
+    "content": 225,
+    "primitive_conic_coefficients": [
+      38,
+      -29,
+      8,
+      0,
+      0,
+      -800
+    ]
+  },
+  "arbitrary_offsets_counterexample": {
+    "numerator_coefficients_a_c_d_e": [
+      11,
+      -14,
+      7,
+      -2
+    ],
+    "H": 960,
+    "J": 15,
+    "K": 60,
+    "raw_conic_coefficients": [
+      8550,
+      -6525,
+      1800,
+      144000,
+      -126000,
+      0
+    ],
+    "content": 225,
+    "primitive_conic_coefficients": [
+      38,
+      -29,
+      8,
+      640,
+      -560,
+      0
+    ],
+    "not_a_genuine_center_suffix_reason": "d+e=5 violates the necessary carry-potential congruence modulo three"
+  },
+  "scope": "Every finite center-compatible carry suffix from 00001100, odd length parameter k>=0 or even k>=1; no digit feasibility, base, hierarchy-index or suffix-length cutoff is required. This is conic nondegeneracy and a finite divisor target reduction for each fixed suffix, not an acceptance classification or a new Lychrel family."
+}

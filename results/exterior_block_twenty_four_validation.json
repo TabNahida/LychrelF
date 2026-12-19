@@ -1,0 +1,17 @@
+{
+  "status": "independently_validated",
+  "source_sha256": "4d4fd231bc81bb5618308e42f8708f105813225779ece4583fc96d4b2b590749",
+  "block_graphs_checked": 32,
+  "candidate_states_checked": 3381762,
+  "candidate_edges_checked": 5363880,
+  "bulk_compatible_edges_checked": 89974,
+  "maximum_degree_trimmed_states": 12484,
+  "closure_cycles_found": 0,
+  "rooted_endpoint_labelled_walks": 6623232,
+  "positive_cost_edges_per_endpoint_walk": [
+    4
+  ],
+  "growth_verification": "direct overflow counts 0..10; no potential used in reachability",
+  "imports_package_implementation": false,
+  "arbitrary_boundary_width_decided": false
+}

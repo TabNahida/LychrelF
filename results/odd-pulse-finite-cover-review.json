@@ -1,0 +1,421 @@
+{
+  "status": "independent_complete_finite_cover_and_odd_root_closure_review_passed",
+  "blocking_findings": [],
+  "independent_scan": {
+    "status": "independent_radial_cover_scan_complete",
+    "first_modulus": 24037,
+    "upper_exclusive": 268435456,
+    "last_modulus": 268435445,
+    "modulus_step": 16,
+    "last_even_phase": 3998,
+    "moduli_examined": 16775714,
+    "no_sufficient_window": 17,
+    "maximum_first_hit_phase": 120,
+    "sum_first_hit_phases": 492473576,
+    "hit_encoding": "little-endian unsigned 16-bit phase; zero means no eligible hit",
+    "histogram": {
+      "0": 17,
+      "12": 252,
+      "14": 3176,
+      "16": 13253,
+      "18": 53434,
+      "20": 214095,
+      "22": 856630,
+      "24": 3426694,
+      "26": 2452691,
+      "28": 2739921,
+      "30": 2007828,
+      "32": 1433530,
+      "34": 1025495,
+      "36": 731451,
+      "38": 521398,
+      "40": 371697,
+      "42": 265232,
+      "44": 189263,
+      "46": 134864,
+      "48": 95968,
+      "50": 68583,
+      "52": 48494,
+      "54": 34711,
+      "56": 24993,
+      "58": 17795,
+      "60": 12760,
+      "62": 9062,
+      "64": 6578,
+      "66": 4489,
+      "68": 3284,
+      "70": 2300,
+      "72": 1695,
+      "74": 1148,
+      "76": 822,
+      "78": 641,
+      "80": 402,
+      "82": 323,
+      "84": 200,
+      "86": 158,
+      "88": 99,
+      "90": 77,
+      "92": 62,
+      "94": 25,
+      "96": 40,
+      "98": 22,
+      "100": 17,
+      "102": 12,
+      "104": 10,
+      "106": 7,
+      "108": 4,
+      "110": 5,
+      "112": 2,
+      "114": 1,
+      "118": 1,
+      "120": 3
+    }
+  },
+  "full_phase_stream_byte_comparison": true,
+  "phase_stream_bytes": 33551428,
+  "phase_stream_sha256": "4481c6b5a8f0f72bac2b12b5b6db970aaa61831ed7feb675eb21e1b304a2c3eb",
+  "producer_phase_points_independently_reconstructed": 246261907,
+  "fraction_endpoint_controls": 144,
+  "selected_modular_power_recomputations": [
+    {
+      "N": 24037,
+      "first_hit_phase": 12,
+      "last_tested_phase": 12
+    },
+    {
+      "N": 24053,
+      "first_hit_phase": 12,
+      "last_tested_phase": 12
+    },
+    {
+      "N": 28069,
+      "first_hit_phase": 26,
+      "last_tested_phase": 26
+    },
+    {
+      "N": 28101,
+      "first_hit_phase": 34,
+      "last_tested_phase": 34
+    },
+    {
+      "N": 28133,
+      "first_hit_phase": 38,
+      "last_tested_phase": 38
+    },
+    {
+      "N": 28197,
+      "first_hit_phase": 0,
+      "last_tested_phase": 234
+    },
+    {
+      "N": 28485,
+      "first_hit_phase": 46,
+      "last_tested_phase": 46
+    },
+    {
+      "N": 29109,
+      "first_hit_phase": 54,
+      "last_tested_phase": 54
+    },
+    {
+      "N": 41221,
+      "first_hit_phase": 58,
+      "last_tested_phase": 58
+    },
+    {
+      "N": 41605,
+      "first_hit_phase": 0,
+      "last_tested_phase": 346
+    },
+    {
+      "N": 125829,
+      "first_hit_phase": 0,
+      "last_tested_phase": 1048
+    },
+    {
+      "N": 153957,
+      "first_hit_phase": 0,
+      "last_tested_phase": 1284
+    },
+    {
+      "N": 157237,
+      "first_hit_phase": 68,
+      "last_tested_phase": 68
+    },
+    {
+      "N": 163845,
+      "first_hit_phase": 0,
+      "last_tested_phase": 1366
+    },
+    {
+      "N": 206501,
+      "first_hit_phase": 72,
+      "last_tested_phase": 72
+    },
+    {
+      "N": 267813,
+      "first_hit_phase": 0,
+      "last_tested_phase": 2232
+    },
+    {
+      "N": 449829,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3748
+    },
+    {
+      "N": 617093,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 652805,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 791845,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 972245,
+      "first_hit_phase": 84,
+      "last_tested_phase": 84
+    },
+    {
+      "N": 2621445,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 3007493,
+      "first_hit_phase": 90,
+      "last_tested_phase": 90
+    },
+    {
+      "N": 3406053,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 4104469,
+      "first_hit_phase": 92,
+      "last_tested_phase": 92
+    },
+    {
+      "N": 7981221,
+      "first_hit_phase": 94,
+      "last_tested_phase": 94
+    },
+    {
+      "N": 10496005,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 13218021,
+      "first_hit_phase": 102,
+      "last_tested_phase": 102
+    },
+    {
+      "N": 41893605,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 41943045,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 46645301,
+      "first_hit_phase": 118,
+      "last_tested_phase": 118
+    },
+    {
+      "N": 115050789,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 115238261,
+      "first_hit_phase": 114,
+      "last_tested_phase": 114
+    },
+    {
+      "N": 163512773,
+      "first_hit_phase": 112,
+      "last_tested_phase": 112
+    },
+    {
+      "N": 167731205,
+      "first_hit_phase": 0,
+      "last_tested_phase": 3998
+    },
+    {
+      "N": 192180821,
+      "first_hit_phase": 120,
+      "last_tested_phase": 120
+    },
+    {
+      "N": 192301621,
+      "first_hit_phase": 112,
+      "last_tested_phase": 112
+    },
+    {
+      "N": 201115029,
+      "first_hit_phase": 120,
+      "last_tested_phase": 120
+    },
+    {
+      "N": 218486757,
+      "first_hit_phase": 110,
+      "last_tested_phase": 110
+    },
+    {
+      "N": 223292405,
+      "first_hit_phase": 110,
+      "last_tested_phase": 110
+    },
+    {
+      "N": 247508757,
+      "first_hit_phase": 110,
+      "last_tested_phase": 110
+    },
+    {
+      "N": 249865413,
+      "first_hit_phase": 120,
+      "last_tested_phase": 120
+    },
+    {
+      "N": 261918965,
+      "first_hit_phase": 110,
+      "last_tested_phase": 110
+    },
+    {
+      "N": 262853717,
+      "first_hit_phase": 110,
+      "last_tested_phase": 110
+    },
+    {
+      "N": 268435445,
+      "first_hit_phase": 50,
+      "last_tested_phase": 50
+    }
+  ],
+  "all_failed_moduli_excluded": [
+    {
+      "N": 28197,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 41605,
+      "gcd_with_30": 5
+    },
+    {
+      "N": 125829,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 153957,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 163845,
+      "gcd_with_30": 15
+    },
+    {
+      "N": 267813,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 449829,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 617093,
+      "prime_divisor": 43,
+      "local_order_of_minus_two": 7,
+      "minus_one_absent_from_local_generated_subgroup": true
+    },
+    {
+      "N": 652805,
+      "gcd_with_30": 5
+    },
+    {
+      "N": 791845,
+      "gcd_with_30": 5
+    },
+    {
+      "N": 2621445,
+      "gcd_with_30": 15
+    },
+    {
+      "N": 3406053,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 10496005,
+      "gcd_with_30": 5
+    },
+    {
+      "N": 41893605,
+      "gcd_with_30": 15
+    },
+    {
+      "N": 41943045,
+      "gcd_with_30": 15
+    },
+    {
+      "N": 115050789,
+      "gcd_with_30": 3
+    },
+    {
+      "N": 167731205,
+      "gcd_with_30": 5
+    }
+  ],
+  "integer_arithmetic_bounds": {
+    "four_times_coordinate": 1073741776,
+    "radial_ceiling_numerator": 469775343,
+    "radial_floor_numerator_upper_bound": 1543503757,
+    "local_size_rhs": 119913,
+    "sum_phase_upper_bound": 67069304572
+  },
+  "compiler_command": [
+    "g++",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Wconversion",
+    "-pedantic",
+    "scripts/odd-pulse-finite-cover-review.cpp"
+  ],
+  "independent_run_stdout": "examined=16775714 failed=17 maximum_first_hit_phase=120 last_modulus=268435445",
+  "baseline_sha256": "b035d91c37a3b8cd2e457e98cc16d70472c735df47beb8e5c591257bc2c0df84",
+  "preserved_non_overview_direct_bindings": 2216,
+  "preserved_unique_non_overview_paths": 2201,
+  "qualifying_odd_root_class_closed_by_frozen_composition": true,
+  "even_root_low_order_classification_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "historical_test_suites_or_raw_replays_run": false,
+  "proof_assistant_formalization_asserted": false,
+  "source_sha256": {
+    "docs/odd-pulse-finite-cover-review.md": "d945128c2c41e52f6057f7ea17378cb66c3c2629239efe6fad5d6de0889967ba",
+    "scripts/odd-pulse-finite-cover-review.py": "d4b65a01c24badae8ef69ce7e8491f6a42352f862dd0111739686360fabbdf47",
+    "scripts/odd-pulse-finite-cover-review.cpp": "b7280cdc717c6509882d0ccc611e9710a15faef75ca50b9cd6f982f9c11cb308",
+    "results/residual_pulse_checkpoint_verification.json": "b035d91c37a3b8cd2e457e98cc16d70472c735df47beb8e5c591257bc2c0df84",
+    "docs/odd-pulse-finite-cover-scan.md": "28cd0e2d6d6861f789468fccbb51807fb7bcb88cfc2ffd457be57b8724905d78",
+    "scripts/odd-pulse-finite-cover-scan.cpp": "b1a6806f8beff54ad2443395abfbe89288c5bd38e5977f76927fde440c2f6af5",
+    "results/odd-pulse-finite-cover-scan.json": "a86d622c4d0e08dfcdcb15fc91531c4fe44e13f7fd781c36023276fbb70b577a",
+    "results/odd-pulse-finite-cover-phases.u16.gz": "802397131369ed3a0942a84bab775e58b669e87c04ccc449be73741f351559da",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-short-memory-fatal-words-review.md": "1a70a3ce203509c428c9d1bef21cb4fda2f1c660ca8c6c2c11d9d839c0b65d0e",
+    "docs/odd-pulse-adaptive-memory-half-character.md": "13c0ee37de797a41323a313884554f2310695aad848a404cd0609202b45401f0",
+    "docs/odd-pulse-budget-memory-review-half.md": "e4c4528fefc98d5f75e3a5540cf5840e22d6adca8fcfd008f1dee8093c5a235e",
+    "docs/odd-pulse-residual-arithmetic.md": "81b0d3c0b43ee4b69565f615265931f1883623f56569fafe3d94b708cd28c6cc",
+    "docs/odd-pulse-residual-arithmetic-review.md": "eee646a1d58507768eb83a558487ccf5d0756bb838fe42d3fb382829f1cddf67",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e"
+  }
+}

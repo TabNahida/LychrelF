@@ -1,0 +1,31 @@
+{
+  "status": "joint_offset_arithmetic_independently_verified",
+  "checkpoint": "results/frontier_checkpoint_verification.json",
+  "checkpoint_sha256": "9ba53290d8cd0243bb136b26055c046fcad92251ef6ee878e71df782b5f73454",
+  "preserved_non_overview_bindings": 735,
+  "all_offset_prime_support_and_exact_11_13_valuations_verified": true,
+  "all_level_two_branch_five_adic_lifting_verified": true,
+  "conditional_all_offset_C_five_valuation_caps_verified": true,
+  "complete_joint_quotient_index_pairs": 65100,
+  "complete_joint_quotient_zero_pairs": 60,
+  "nonleaf_exact_primality_certificates": 39,
+  "complete_lines": 8,
+  "original_signed_targets": 470,
+  "refined_signed_targets": 170,
+  "complete_final_excluding_orbits": 24,
+  "complete_final_excluding_states": 256,
+  "all_actual_scanned_prime_orbits_replayed": 246,
+  "negative_index_C_only_obstruction_verified": true,
+  "complete_joint_mod125_obstruction_states": 125,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_offset_arithmetic.json": "74e6b26e15735b41217055a4154b4da5660036cf1f9ad956bb872374acd0a2f2",
+    "scripts/joint_offset_arithmetic_validate.py": "b0b52cfcc3c35aa132a25eb708d9ef8b798200ad91a4c8b9ec428589032fd6c5",
+    "results/frontier_checkpoint_verification.json": "9ba53290d8cd0243bb136b26055c046fcad92251ef6ee878e71df782b5f73454",
+    "results/joint_offset_resultants.json": "08906b7fed690dba97e9cbc7d913fa949654cb03dec2ed043ee77572a4ef9fb7",
+    "results/joint_offset_resultants_validation.json": "12a1556af52e209a02d77bec40269a3e112c4bcf4b750257ba615b7d2f5735f2",
+    "results/joint_core_offsets.json": "528ac18f8bf77308786d0f923e78bc2975eba45b3a09b9042cb0a208fc46876e",
+    "scripts/joint_offset_arithmetic.py": "24fac627f98770901cfa66262e6e554b1a55a629ba02268e101918cc415f6af3",
+    "docs/joint-offset-arithmetic.md": "06520faf98609ae6d2b3249eb8cb35c05f12c95c712eb43c83c8e5271cdd57c2"
+  }
+}

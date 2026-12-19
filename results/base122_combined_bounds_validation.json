@@ -1,0 +1,101 @@
+{
+  "status": "base122_combined_bounds_verified",
+  "checkpoint": "results/boundary_checkpoint_verification.json",
+  "checkpoint_sha256": "3015e952fde13693880779869aa6381cdb5f0268879d6986c647f6eff1a4a2bf",
+  "source_hashes": {
+    "docs/base122-combined-bounds.md": "92ea9d475fc05194a8490c73b6def87919b8b1718b773aa9fdf90d15ff640cee",
+    "results/base122_center_search_certificate.json.gz": "6e84a049e46740e41e3046edfc1b26f8ed419fe7382356a8104e36d1e72cdea6",
+    "results/base122_center_search_validation.json": "4d7ef10b57a1296228d40fa8f36e15a71e1a70c6b5bf28f0027c4065f4eebde1",
+    "results/base122_recurrent_centers_certificate.json.gz": "7014917062224bfb6215a11a21e9f3f960bd0be7adf35e013d9cb5aa66782fa4",
+    "results/base122_recurrent_centers_validation.json": "90d908f7fcd64bc2cf2e3c3bcdc936bd74563283bb6ea042c35d0def68e8c82f",
+    "results/boundary_checkpoint_verification.json": "3015e952fde13693880779869aa6381cdb5f0268879d6986c647f6eff1a4a2bf",
+    "scripts/validate_base122_combined_bounds.py": "29aef8738d4461e1f687c34ee592f86153c00f7030d5f953c94e81387d15da9c",
+    "tests/test_base122_combined_bounds.py": "75ac5410fb41c9eaa94473f322c3734ccf80187e609173a3db090bcbeb665160"
+  },
+  "literal_residue_controls": {
+    "even_width_radial_sources": 59293,
+    "defined_images": 29648,
+    "odd_width_radial_padding_sources": 29768
+  },
+  "width_bounds": [
+    {
+      "narrow_width": 8,
+      "residual_width": 1,
+      "residual_mod123": 112,
+      "census_sources": 1,
+      "broad_bound": 3,
+      "narrow_bound": 31
+    },
+    {
+      "narrow_width": 9,
+      "residual_width": 2,
+      "residual_mod123": null,
+      "census_sources": 243,
+      "broad_bound": 130,
+      "narrow_bound": 158
+    },
+    {
+      "narrow_width": 10,
+      "residual_width": 3,
+      "residual_mod123": 112,
+      "census_sources": 241,
+      "broad_bound": 129,
+      "narrow_bound": 157
+    },
+    {
+      "narrow_width": 11,
+      "residual_width": 4,
+      "residual_mod123": null,
+      "census_sources": 59049,
+      "broad_bound": 166,
+      "narrow_bound": 194
+    },
+    {
+      "narrow_width": 12,
+      "residual_width": 5,
+      "residual_mod123": 112,
+      "census_sources": 58569,
+      "broad_bound": 165,
+      "narrow_bound": 193
+    },
+    {
+      "narrow_width": 13,
+      "residual_width": 6,
+      "residual_mod123": null,
+      "census_sources": 14348907,
+      "broad_bound": 262,
+      "narrow_bound": 290
+    },
+    {
+      "narrow_width": 14,
+      "residual_width": 7,
+      "residual_mod123": 112,
+      "census_sources": 14232249,
+      "broad_bound": 286,
+      "narrow_bound": 314
+    }
+  ],
+  "narrow_width_lifetime_bounds": [
+    39,
+    38,
+    37,
+    36,
+    35,
+    34,
+    33,
+    32,
+    31,
+    158,
+    157,
+    194,
+    193,
+    290,
+    314
+  ],
+  "all_narrow_widths_through_fourteen_terminate": true,
+  "maximum_bound": 314,
+  "whole_census_reconstructed_by_this_script": false,
+  "unfiltered_odd_broad_termination_asserted": false,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

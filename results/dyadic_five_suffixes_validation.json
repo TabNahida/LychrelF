@@ -1,0 +1,57 @@
+{
+  "status": "independent_all_index_five_edge_suffix_checks_passed",
+  "imports_five_edge_producer_or_envelope_or_packed_implementation": false,
+  "envelopes_checked_by_support_halfplanes": [
+    {
+      "parity": "odd",
+      "positive_columns": 16253,
+      "nonpositive_columns": 265,
+      "maximum_base": 5580
+    },
+    {
+      "parity": "even",
+      "positive_columns": 7011,
+      "nonpositive_columns": 133,
+      "maximum_base": 2127
+    }
+  ],
+  "source_bindings_checked": 37,
+  "band_forms": 537699,
+  "band_word_multiplicity": 1122731393,
+  "all_word_parity_assignments": 18253611008,
+  "signed_divisor_targets": 16627930,
+  "exact_anchor_hits": 76629,
+  "used_anchor_indices": [
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "complete_modular_orbits": 1014,
+  "complete_modular_states": 72376,
+  "numeric_candidate_forms": 1154,
+  "numeric_frontiers": 1241,
+  "numeric_layers": 6205,
+  "numeric_states": 24671,
+  "merged_numeric_histories": 0,
+  "five_edge_acceptances": 6,
+  "distinct_binary_cores_through_five_edges": 8,
+  "distinct_nonbinary_cores_through_five_edges": 1,
+  "scope": "The packed-support package is a separately independently validated prerequisite. All positive column bounds, retained conics, targets, anchors, modular states, numeric frontiers, and accepted core witnesses are checked here. All bases and hierarchy indices are covered, with suffix length fixed at five.",
+  "sources_sha256": {
+    "results/dyadic_five_suffixes.json.gz": "8a637ee5cfb444f015e1dbcd9f2f617555c657eaca3a860a9a55434540c30226",
+    "scripts/validate_dyadic_five_suffixes.py": "ed27a78af30ab3d51cf030fa3d4e091e97ee42bf1e9ba7a86f019870afceb004",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "results/suffix_band_compression_validation.json": "f5738109c5c9b35da218e3bdb11db3f90ecfb396036f6b6c8a41258265a57472",
+    "results/dyadic_index_isometry_validation.json": "0a077cba52f2c24042261e3f30f45df2ce502207d3162601d244c5da77df04d5"
+  }
+}

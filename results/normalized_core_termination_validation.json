@@ -1,0 +1,14 @@
+{
+  "status": "independent_normalized_core_termination_audit_passed",
+  "source_sha256": "0fa1cb5f648c9e8490b25c9b0cb3a9cdeb2593e570978dad962005c75bb30fc3",
+  "source": "results/normalized_core_termination.json.gz",
+  "proof_document": "docs/normalized-core-termination.md",
+  "independent_cycle_edges": 8,
+  "complete_candidate_sets_verified": 44,
+  "full_checksum_progression_values_checked": 91164552,
+  "independent_digit_map_steps": 10091609,
+  "independent_cycle_entries": 24,
+  "independent_terminal_failures": 1263990,
+  "skipped_rows": 4,
+  "scope": "Every stored input outcome verified by complement digits; every completed candidate set checked against an independent full checksum progression. Skipped or capped cases are not exclusions."
+}

@@ -1,0 +1,158 @@
+{
+  "status": "independent_digit_column_review_passed",
+  "method": "Signed top-column raw addition followed by ordinary reverse-and-add with increment; no solver, integer-map validator, or recognizer imports.",
+  "predecessor_maps": 22,
+  "additional_successors": 2,
+  "document_arrays_checked": 6,
+  "rows": [
+    {
+      "first_word": [
+        1,
+        431,
+        152,
+        672,
+        718,
+        1352,
+        268,
+        266
+      ],
+      "final_word": [
+        1,
+        1630,
+        3,
+        1630,
+        242,
+        1624,
+        1397,
+        860,
+        107,
+        188,
+        107,
+        859,
+        1398,
+        1624,
+        241,
+        1631,
+        3,
+        1630,
+        1
+      ],
+      "radial_sums": [
+        1631,
+        1633,
+        1633,
+        1873,
+        1865,
+        3021,
+        2258,
+        966,
+        295
+      ],
+      "folded_prefix": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ]
+      ],
+      "decision_depth": 3,
+      "drive": 1,
+      "next_compressed_endpoints": [
+        1630,
+        1
+      ]
+    },
+    {
+      "first_word": [
+        1,
+        804,
+        16,
+        1089,
+        1621,
+        1573,
+        256,
+        72
+      ],
+      "final_word": [
+        1,
+        1630,
+        3,
+        1630,
+        1,
+        1550,
+        455,
+        627,
+        1131,
+        483,
+        1131,
+        627,
+        455,
+        1550,
+        1,
+        1631,
+        3,
+        1630,
+        1
+      ],
+      "radial_sums": [
+        1631,
+        1633,
+        1633,
+        1632,
+        1551,
+        2005,
+        1082,
+        1758,
+        1614
+      ],
+      "folded_prefix": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ]
+      ],
+      "decision_depth": 3,
+      "drive": 0,
+      "next_compressed_endpoints": [
+        1629,
+        1
+      ]
+    }
+  ],
+  "conceptual_review": [
+    "Eleven explicit low-one predecessor maps establish exact P_11 membership, including intermediate fixed-width leading zeros.",
+    "Critical sums s_1=s_2=b-1 propagate the carry forced by s_3; hence the decision depth is exactly three.",
+    "The outer sums b-3 give h_0=b-2 and h_last=b-3+d. Their sum modulo b is b-5+d.",
+    "The shared width and four outer folded pairs cannot determine the next low compressed digit on this exact image class.",
+    "The drive-zero successor still has compressed leading digit one, so stable endpoints fail forward preservation.",
+    "Neither finite witness establishes reachability from 021. The existing orbit observation and the uniform depth-eight bound are not contradicted."
+  ],
+  "sources_sha256": {
+    "results/raw_plateau_completion.json": "6c37bcbe25b1ccd0d4182f13c3cff2e1cb9448ed479cae13cb708c4bbc78cfde",
+    "docs/raw-plateau-completion.md": "9e0b26433472413b7a0bde04a8cd44cc4c107ec9a856df78729e5bb75188cddd",
+    "scripts/review_raw_plateau_completions.py": "b020ebbf91e8bbbba90c1aeaae23042f6c8c82e5d6d3cdf0fbd29b4e66104997"
+  }
+}

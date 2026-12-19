@@ -1,0 +1,1995 @@
+{
+  "status": "modular_projection_validated_and_bounded_search_completed",
+  "proof_document": "docs/core-period-congruences.md",
+  "validation": {
+    "bases": [
+      2,
+      12
+    ],
+    "widths": [
+      0,
+      4
+    ],
+    "input_cores_checked": 67529,
+    "valid_first_steps_checked": 34521,
+    "valid_second_steps_checked": 18481
+  },
+  "universal_radius_divisors": {
+    "14": 1,
+    "20": 1,
+    "24": 1,
+    "36": 1
+  },
+  "max_candidates_per_width": 250000,
+  "rows": [
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 1,
+      "total_cores": 14,
+      "candidate_count": 0,
+      "excluded_by_congruences": 14,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 2,
+      "total_cores": 196,
+      "candidate_count": 13,
+      "excluded_by_congruences": 183,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13,
+      "outcomes": {
+        "target_mismatch": 1,
+        "intermediate_width_failure": 12
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 3,
+      "total_cores": 2744,
+      "candidate_count": 182,
+      "excluded_by_congruences": 2562,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 182,
+      "outcomes": {
+        "intermediate_width_failure": 176,
+        "target_mismatch": 6
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 4,
+      "total_cores": 38416,
+      "candidate_count": 2561,
+      "excluded_by_congruences": 35855,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 2561,
+      "outcomes": {
+        "target_mismatch": 109,
+        "intermediate_width_failure": 2452
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 5,
+      "total_cores": 537824,
+      "candidate_count": 35854,
+      "excluded_by_congruences": 501970,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 35854,
+      "outcomes": {
+        "intermediate_width_failure": 34360,
+        "target_mismatch": 1494
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 3,
+      "width": 6,
+      "total_cores": 7529536,
+      "candidate_count": 501969,
+      "excluded_by_congruences": 7027567,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 1,
+      "total_cores": 14,
+      "candidate_count": 0,
+      "excluded_by_congruences": 14,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 2,
+      "total_cores": 196,
+      "candidate_count": 1,
+      "excluded_by_congruences": 195,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 3,
+      "total_cores": 2744,
+      "candidate_count": 14,
+      "excluded_by_congruences": 2730,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 14,
+      "outcomes": {
+        "intermediate_width_failure": 13,
+        "target_mismatch": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 4,
+      "total_cores": 38416,
+      "candidate_count": 197,
+      "excluded_by_congruences": 38219,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 197,
+      "outcomes": {
+        "intermediate_width_failure": 192,
+        "target_mismatch": 5
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 5,
+      "total_cores": 537824,
+      "candidate_count": 2758,
+      "excluded_by_congruences": 535066,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 2758,
+      "outcomes": {
+        "intermediate_width_failure": 2661,
+        "target_mismatch": 97
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 4,
+      "width": 6,
+      "total_cores": 7529536,
+      "candidate_count": 38613,
+      "excluded_by_congruences": 7490923,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 38613,
+      "outcomes": {
+        "intermediate_width_failure": 37284,
+        "target_mismatch": 1329
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 1,
+      "total_cores": 14,
+      "candidate_count": 0,
+      "excluded_by_congruences": 14,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 2,
+      "total_cores": 196,
+      "candidate_count": 1,
+      "excluded_by_congruences": 195,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 3,
+      "total_cores": 2744,
+      "candidate_count": 14,
+      "excluded_by_congruences": 2730,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 14,
+      "outcomes": {
+        "intermediate_width_failure": 13,
+        "target_mismatch": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 4,
+      "total_cores": 38416,
+      "candidate_count": 197,
+      "excluded_by_congruences": 38219,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 197,
+      "outcomes": {
+        "intermediate_width_failure": 192,
+        "target_mismatch": 5
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 5,
+      "total_cores": 537824,
+      "candidate_count": 2758,
+      "excluded_by_congruences": 535066,
+      "progression": [
+        74,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 2758,
+      "outcomes": {
+        "intermediate_width_failure": 2663,
+        "target_mismatch": 95
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 5,
+      "width": 6,
+      "total_cores": 7529536,
+      "candidate_count": 38613,
+      "excluded_by_congruences": 7490923,
+      "progression": [
+        61,
+        195
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 38613,
+      "outcomes": {
+        "intermediate_width_failure": 37309,
+        "target_mismatch": 1304
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 1,
+      "total_cores": 14,
+      "candidate_count": 0,
+      "excluded_by_congruences": 14,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 2,
+      "total_cores": 196,
+      "candidate_count": 13,
+      "excluded_by_congruences": 183,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13,
+      "outcomes": {
+        "target_mismatch": 1,
+        "intermediate_width_failure": 12
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 3,
+      "total_cores": 2744,
+      "candidate_count": 182,
+      "excluded_by_congruences": 2562,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 182,
+      "outcomes": {
+        "intermediate_width_failure": 177,
+        "target_mismatch": 5
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 4,
+      "total_cores": 38416,
+      "candidate_count": 2561,
+      "excluded_by_congruences": 35855,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 2561,
+      "outcomes": {
+        "target_mismatch": 88,
+        "intermediate_width_failure": 2473
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 5,
+      "total_cores": 537824,
+      "candidate_count": 35854,
+      "excluded_by_congruences": 501970,
+      "progression": [
+        14,
+        15
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 35854,
+      "outcomes": {
+        "intermediate_width_failure": 34859,
+        "target_mismatch": 995
+      },
+      "witnesses": []
+    },
+    {
+      "base": 14,
+      "radius": 6,
+      "width": 6,
+      "total_cores": 7529536,
+      "candidate_count": 501969,
+      "excluded_by_congruences": 7027567,
+      "progression": [
+        1,
+        15
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 1,
+      "total_cores": 20,
+      "candidate_count": 0,
+      "excluded_by_congruences": 20,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 2,
+      "total_cores": 400,
+      "candidate_count": 1,
+      "excluded_by_congruences": 399,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 3,
+      "total_cores": 8000,
+      "candidate_count": 20,
+      "excluded_by_congruences": 7980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 20,
+      "outcomes": {
+        "intermediate_width_failure": 19,
+        "target_mismatch": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 4,
+      "total_cores": 160000,
+      "candidate_count": 401,
+      "excluded_by_congruences": 159599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 401,
+      "outcomes": {
+        "intermediate_width_failure": 394,
+        "target_mismatch": 7
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 5,
+      "total_cores": 3200000,
+      "candidate_count": 8020,
+      "excluded_by_congruences": 3191980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 8020,
+      "outcomes": {
+        "intermediate_width_failure": 7789,
+        "target_mismatch": 231
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "width": 6,
+      "total_cores": 64000000,
+      "candidate_count": 160401,
+      "excluded_by_congruences": 63839599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 160401,
+      "outcomes": {
+        "intermediate_width_failure": 156158,
+        "target_mismatch": 4243
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 1,
+      "total_cores": 20,
+      "candidate_count": 0,
+      "excluded_by_congruences": 20,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 2,
+      "total_cores": 400,
+      "candidate_count": 1,
+      "excluded_by_congruences": 399,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 3,
+      "total_cores": 8000,
+      "candidate_count": 20,
+      "excluded_by_congruences": 7980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 20,
+      "outcomes": {
+        "intermediate_width_failure": 19,
+        "target_mismatch": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 4,
+      "total_cores": 160000,
+      "candidate_count": 401,
+      "excluded_by_congruences": 159599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 401,
+      "outcomes": {
+        "intermediate_width_failure": 394,
+        "target_mismatch": 7
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 5,
+      "total_cores": 3200000,
+      "candidate_count": 8020,
+      "excluded_by_congruences": 3191980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 8020,
+      "outcomes": {
+        "intermediate_width_failure": 7829,
+        "target_mismatch": 191
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 4,
+      "width": 6,
+      "total_cores": 64000000,
+      "candidate_count": 160401,
+      "excluded_by_congruences": 63839599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 160401,
+      "outcomes": {
+        "intermediate_width_failure": 156841,
+        "target_mismatch": 3560
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 1,
+      "total_cores": 20,
+      "candidate_count": 0,
+      "excluded_by_congruences": 20,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 2,
+      "total_cores": 400,
+      "candidate_count": 1,
+      "excluded_by_congruences": 399,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 3,
+      "total_cores": 8000,
+      "candidate_count": 20,
+      "excluded_by_congruences": 7980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 20,
+      "outcomes": {
+        "intermediate_width_failure": 19,
+        "target_mismatch": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 4,
+      "total_cores": 160000,
+      "candidate_count": 401,
+      "excluded_by_congruences": 159599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 401,
+      "outcomes": {
+        "intermediate_width_failure": 394,
+        "target_mismatch": 7
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 5,
+      "total_cores": 3200000,
+      "candidate_count": 8020,
+      "excluded_by_congruences": 3191980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 8020,
+      "outcomes": {
+        "intermediate_width_failure": 7853,
+        "target_mismatch": 167
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "width": 6,
+      "total_cores": 64000000,
+      "candidate_count": 160401,
+      "excluded_by_congruences": 63839599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 160401,
+      "outcomes": {
+        "intermediate_width_failure": 157731,
+        "target_mismatch": 2670
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 1,
+      "total_cores": 20,
+      "candidate_count": 0,
+      "excluded_by_congruences": 20,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 2,
+      "total_cores": 400,
+      "candidate_count": 1,
+      "excluded_by_congruences": 399,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 3,
+      "total_cores": 8000,
+      "candidate_count": 20,
+      "excluded_by_congruences": 7980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 20,
+      "outcomes": {
+        "intermediate_width_failure": 20
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 4,
+      "total_cores": 160000,
+      "candidate_count": 401,
+      "excluded_by_congruences": 159599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 401,
+      "outcomes": {
+        "intermediate_width_failure": 401
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 5,
+      "total_cores": 3200000,
+      "candidate_count": 8020,
+      "excluded_by_congruences": 3191980,
+      "progression": [
+        146,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 8020,
+      "outcomes": {
+        "intermediate_width_failure": 7906,
+        "target_mismatch": 114
+      },
+      "witnesses": []
+    },
+    {
+      "base": 20,
+      "radius": 6,
+      "width": 6,
+      "total_cores": 64000000,
+      "candidate_count": 160401,
+      "excluded_by_congruences": 63839599,
+      "progression": [
+        127,
+        399
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 160401,
+      "outcomes": {
+        "intermediate_width_failure": 158308,
+        "target_mismatch": 2093
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 1,
+      "total_cores": 24,
+      "candidate_count": 0,
+      "excluded_by_congruences": 24,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 2,
+      "total_cores": 576,
+      "candidate_count": 1,
+      "excluded_by_congruences": 575,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 3,
+      "total_cores": 13824,
+      "candidate_count": 24,
+      "excluded_by_congruences": 13800,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 24,
+      "outcomes": {
+        "intermediate_width_failure": 24
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 4,
+      "total_cores": 331776,
+      "candidate_count": 577,
+      "excluded_by_congruences": 331199,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 577,
+      "outcomes": {
+        "intermediate_width_failure": 561,
+        "target_mismatch": 16
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 5,
+      "total_cores": 7962624,
+      "candidate_count": 13848,
+      "excluded_by_congruences": 7948776,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13848,
+      "outcomes": {
+        "intermediate_width_failure": 13546,
+        "target_mismatch": 302
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "width": 6,
+      "total_cores": 191102976,
+      "candidate_count": 332353,
+      "excluded_by_congruences": 190770623,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 1,
+      "total_cores": 24,
+      "candidate_count": 0,
+      "excluded_by_congruences": 24,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 2,
+      "total_cores": 576,
+      "candidate_count": 1,
+      "excluded_by_congruences": 575,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 3,
+      "total_cores": 13824,
+      "candidate_count": 24,
+      "excluded_by_congruences": 13800,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 24,
+      "outcomes": {
+        "intermediate_width_failure": 24
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 4,
+      "total_cores": 331776,
+      "candidate_count": 577,
+      "excluded_by_congruences": 331199,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 577,
+      "outcomes": {
+        "intermediate_width_failure": 561,
+        "target_mismatch": 16
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 5,
+      "total_cores": 7962624,
+      "candidate_count": 13848,
+      "excluded_by_congruences": 7948776,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13848,
+      "outcomes": {
+        "intermediate_width_failure": 13591,
+        "target_mismatch": 257
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 4,
+      "width": 6,
+      "total_cores": 191102976,
+      "candidate_count": 332353,
+      "excluded_by_congruences": 190770623,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 1,
+      "total_cores": 24,
+      "candidate_count": 0,
+      "excluded_by_congruences": 24,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 2,
+      "total_cores": 576,
+      "candidate_count": 1,
+      "excluded_by_congruences": 575,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 3,
+      "total_cores": 13824,
+      "candidate_count": 24,
+      "excluded_by_congruences": 13800,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 24,
+      "outcomes": {
+        "intermediate_width_failure": 24
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 4,
+      "total_cores": 331776,
+      "candidate_count": 577,
+      "excluded_by_congruences": 331199,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 577,
+      "outcomes": {
+        "intermediate_width_failure": 561,
+        "target_mismatch": 16
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 5,
+      "total_cores": 7962624,
+      "candidate_count": 13848,
+      "excluded_by_congruences": 7948776,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13848,
+      "outcomes": {
+        "intermediate_width_failure": 13617,
+        "target_mismatch": 231
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "width": 6,
+      "total_cores": 191102976,
+      "candidate_count": 332353,
+      "excluded_by_congruences": 190770623,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 1,
+      "total_cores": 24,
+      "candidate_count": 0,
+      "excluded_by_congruences": 24,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 2,
+      "total_cores": 576,
+      "candidate_count": 1,
+      "excluded_by_congruences": 575,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1,
+      "outcomes": {
+        "intermediate_width_failure": 1
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 3,
+      "total_cores": 13824,
+      "candidate_count": 24,
+      "excluded_by_congruences": 13800,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 24,
+      "outcomes": {
+        "intermediate_width_failure": 24
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 4,
+      "total_cores": 331776,
+      "candidate_count": 577,
+      "excluded_by_congruences": 331199,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 577,
+      "outcomes": {
+        "intermediate_width_failure": 561,
+        "target_mismatch": 16
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 5,
+      "total_cores": 7962624,
+      "candidate_count": 13848,
+      "excluded_by_congruences": 7948776,
+      "progression": [
+        399,
+        575
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 13848,
+      "outcomes": {
+        "intermediate_width_failure": 13617,
+        "target_mismatch": 231
+      },
+      "witnesses": []
+    },
+    {
+      "base": 24,
+      "radius": 6,
+      "width": 6,
+      "total_cores": 191102976,
+      "candidate_count": 332353,
+      "excluded_by_congruences": 190770623,
+      "progression": [
+        376,
+        575
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 1,
+      "total_cores": 36,
+      "candidate_count": 0,
+      "excluded_by_congruences": 36,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 2,
+      "total_cores": 1296,
+      "candidate_count": 35,
+      "excluded_by_congruences": 1261,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 35,
+      "outcomes": {
+        "target_mismatch": 1,
+        "intermediate_width_failure": 34
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 3,
+      "total_cores": 46656,
+      "candidate_count": 1260,
+      "excluded_by_congruences": 45396,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1260,
+      "outcomes": {
+        "intermediate_width_failure": 1229,
+        "target_mismatch": 31
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 4,
+      "total_cores": 1679616,
+      "candidate_count": 45395,
+      "excluded_by_congruences": 1634221,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 45395,
+      "outcomes": {
+        "target_mismatch": 1185,
+        "intermediate_width_failure": 44210
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 5,
+      "total_cores": 60466176,
+      "candidate_count": 1634220,
+      "excluded_by_congruences": 58831956,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "width": 6,
+      "total_cores": 2176782336,
+      "candidate_count": 58831955,
+      "excluded_by_congruences": 2117950381,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 1,
+      "total_cores": 36,
+      "candidate_count": 0,
+      "excluded_by_congruences": 36,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 2,
+      "total_cores": 1296,
+      "candidate_count": 5,
+      "excluded_by_congruences": 1291,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 5,
+      "outcomes": {
+        "intermediate_width_failure": 5
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 3,
+      "total_cores": 46656,
+      "candidate_count": 180,
+      "excluded_by_congruences": 46476,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 180,
+      "outcomes": {
+        "intermediate_width_failure": 177,
+        "target_mismatch": 3
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 4,
+      "total_cores": 1679616,
+      "candidate_count": 6485,
+      "excluded_by_congruences": 1673131,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 6485,
+      "outcomes": {
+        "intermediate_width_failure": 6400,
+        "target_mismatch": 85
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 5,
+      "total_cores": 60466176,
+      "candidate_count": 233460,
+      "excluded_by_congruences": 60232716,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 233460,
+      "outcomes": {
+        "intermediate_width_failure": 230202,
+        "target_mismatch": 3258
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 4,
+      "width": 6,
+      "total_cores": 2176782336,
+      "candidate_count": 8404565,
+      "excluded_by_congruences": 2168377771,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 1,
+      "total_cores": 36,
+      "candidate_count": 0,
+      "excluded_by_congruences": 36,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 2,
+      "total_cores": 1296,
+      "candidate_count": 5,
+      "excluded_by_congruences": 1291,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 5,
+      "outcomes": {
+        "intermediate_width_failure": 5
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 3,
+      "total_cores": 46656,
+      "candidate_count": 180,
+      "excluded_by_congruences": 46476,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 180,
+      "outcomes": {
+        "intermediate_width_failure": 177,
+        "target_mismatch": 3
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 4,
+      "total_cores": 1679616,
+      "candidate_count": 6485,
+      "excluded_by_congruences": 1673131,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 6485,
+      "outcomes": {
+        "intermediate_width_failure": 6400,
+        "target_mismatch": 85
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 5,
+      "total_cores": 60466176,
+      "candidate_count": 233460,
+      "excluded_by_congruences": 60232716,
+      "progression": [
+        110,
+        259
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 233460,
+      "outcomes": {
+        "intermediate_width_failure": 230538,
+        "target_mismatch": 2922
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "width": 6,
+      "total_cores": 2176782336,
+      "candidate_count": 8404565,
+      "excluded_by_congruences": 2168377771,
+      "progression": [
+        75,
+        259
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 0,
+      "total_cores": 1,
+      "candidate_count": 0,
+      "excluded_by_congruences": 1,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 1,
+      "total_cores": 36,
+      "candidate_count": 0,
+      "excluded_by_congruences": 36,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 0,
+      "outcomes": {},
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 2,
+      "total_cores": 1296,
+      "candidate_count": 35,
+      "excluded_by_congruences": 1261,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 35,
+      "outcomes": {
+        "target_mismatch": 1,
+        "intermediate_width_failure": 34
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 3,
+      "total_cores": 46656,
+      "candidate_count": 1260,
+      "excluded_by_congruences": 45396,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 1260,
+      "outcomes": {
+        "intermediate_width_failure": 1246,
+        "target_mismatch": 14
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 4,
+      "total_cores": 1679616,
+      "candidate_count": 45395,
+      "excluded_by_congruences": 1634221,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "no_return_at_this_width_and_radius",
+      "directly_checked": 45395,
+      "outcomes": {
+        "target_mismatch": 526,
+        "intermediate_width_failure": 44869
+      },
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 5,
+      "total_cores": 60466176,
+      "candidate_count": 1634220,
+      "excluded_by_congruences": 58831956,
+      "progression": [
+        36,
+        37
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    },
+    {
+      "base": 36,
+      "radius": 6,
+      "width": 6,
+      "total_cores": 2176782336,
+      "candidate_count": 58831955,
+      "excluded_by_congruences": 2117950381,
+      "progression": [
+        1,
+        37
+      ],
+      "status": "not_searched_candidate_budget",
+      "directly_checked": 0,
+      "witnesses": []
+    }
+  ],
+  "total_directly_checked": 1467198,
+  "elapsed_seconds": 3.3109801340615377,
+  "scope": "Universal necessary congruences; exact finite-width searches only where a row is complete. No new all-width exclusion or Lychrel construction follows from a negative bounded row."
+}

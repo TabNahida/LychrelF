@@ -1,0 +1,738 @@
+{
+  "status": "all_nonnegative_indices_resolved",
+  "source_sha256": {
+    "docs/base51326-self-loop.md": "27d8cbddd8a1e0d70a975c25b86ef97ef79729c50727887df97214eb3a1d0804",
+    "scripts/certify_base51326_self_loop.py": "1e59a571df14d170d827579e2ded3d6dfd694edc663c4de3f5e7fb706e95cbed",
+    "docs/width15-carry-pumping.md": "3c4437223485b9e3f803876b5d7966dca3a18ed53cd5c25dc7b66dd449a31a47",
+    "results/width15_carry_pumping.json": "48a4d81e53a569427b5dc7f5bef381ad1ec67da01021cff06944dd20f19bd704",
+    "results/width15_carry_pumping_validation.json": "fc97d8249aafb9131a3e31648b7e79ca6729f4203854a2bf897783bb646ec6d7",
+    "results/width15_carry_pumping_review.json": "3f4c83e884645c13eec113114e1bc8bc44b71ecf164c538b4b9847ac7135da24"
+  },
+  "recurrence": {
+    "coefficients_newest_first": [
+      -7,
+      -16
+    ],
+    "initial_C": [
+      -1,
+      56727
+    ],
+    "initial_D": [
+      51326,
+      849838
+    ],
+    "transfer_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -16,
+        -7
+      ]
+    ]
+  },
+  "frozen_necessary_target_set": [
+    -1,
+    55
+  ],
+  "target_55_modular_exclusion": {
+    "modulus": 19,
+    "period": 3,
+    "states": [
+      [
+        18,
+        12
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        8,
+        18
+      ]
+    ],
+    "closing_state": [
+      18,
+      12
+    ],
+    "target_residue": 17
+  },
+  "target_minus_one_index_restriction": {
+    "modulus": 17,
+    "period": 8,
+    "states": [
+      [
+        16,
+        15
+      ],
+      [
+        15,
+        13
+      ],
+      [
+        13,
+        9
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        8,
+        16
+      ]
+    ],
+    "closing_state": [
+      16,
+      15
+    ],
+    "target_residue": 16,
+    "only_index_residue": 0
+  },
+  "matrix_lifting_certificate": {
+    "prime": 17,
+    "block_length": 8,
+    "matrix_power": [
+      [
+        52208,
+        26537
+      ],
+      [
+        -424592,
+        -133551
+      ]
+    ],
+    "B": [
+      [
+        3071,
+        1561
+      ],
+      [
+        -24976,
+        -7856
+      ]
+    ],
+    "functional": [
+      1,
+      0
+    ],
+    "initial_vector": [
+      -1,
+      56727
+    ],
+    "derivative_value": 88547776,
+    "derivative_residue": 12,
+    "all_positive_k_identity": "v_17(C_(8k)+1) = 1 + v_17(k)",
+    "proof": "Binomial induction: S^(p^r)=I+p^(r+1)B_r with B_r=B mod p; then k=p^r*u and p does not divide u."
+  },
+  "finite_lifting_controls": [
+    {
+      "k": 1,
+      "modulus": 289,
+      "residual_modulus": 204,
+      "exact_17_adic_valuation": 1
+    },
+    {
+      "k": 2,
+      "modulus": 289,
+      "residual_modulus": 119,
+      "exact_17_adic_valuation": 1
+    },
+    {
+      "k": 16,
+      "modulus": 289,
+      "residual_modulus": 85,
+      "exact_17_adic_valuation": 1
+    },
+    {
+      "k": 18,
+      "modulus": 289,
+      "residual_modulus": 204,
+      "exact_17_adic_valuation": 1
+    },
+    {
+      "k": 17,
+      "modulus": 4913,
+      "residual_modulus": 3468,
+      "exact_17_adic_valuation": 2
+    },
+    {
+      "k": 34,
+      "modulus": 4913,
+      "residual_modulus": 2023,
+      "exact_17_adic_valuation": 2
+    },
+    {
+      "k": 272,
+      "modulus": 4913,
+      "residual_modulus": 1445,
+      "exact_17_adic_valuation": 2
+    },
+    {
+      "k": 306,
+      "modulus": 4913,
+      "residual_modulus": 3468,
+      "exact_17_adic_valuation": 2
+    },
+    {
+      "k": 289,
+      "modulus": 83521,
+      "residual_modulus": 58956,
+      "exact_17_adic_valuation": 3
+    },
+    {
+      "k": 578,
+      "modulus": 83521,
+      "residual_modulus": 34391,
+      "exact_17_adic_valuation": 3
+    },
+    {
+      "k": 4624,
+      "modulus": 83521,
+      "residual_modulus": 24565,
+      "exact_17_adic_valuation": 3
+    },
+    {
+      "k": 5202,
+      "modulus": 83521,
+      "residual_modulus": 58956,
+      "exact_17_adic_valuation": 3
+    },
+    {
+      "k": 4913,
+      "modulus": 1419857,
+      "residual_modulus": 1002252,
+      "exact_17_adic_valuation": 4
+    },
+    {
+      "k": 9826,
+      "modulus": 1419857,
+      "residual_modulus": 584647,
+      "exact_17_adic_valuation": 4
+    },
+    {
+      "k": 78608,
+      "modulus": 1419857,
+      "residual_modulus": 417605,
+      "exact_17_adic_valuation": 4
+    },
+    {
+      "k": 88434,
+      "modulus": 1419857,
+      "residual_modulus": 1002252,
+      "exact_17_adic_valuation": 4
+    }
+  ],
+  "exploratory_modular_probe": {
+    "moduli": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      25,
+      31,
+      37,
+      41,
+      49,
+      55,
+      61,
+      71,
+      73,
+      79,
+      89,
+      97,
+      101,
+      109
+    ],
+    "transition_cap_per_modulus": 100000,
+    "used_in_proof": [
+      19,
+      17
+    ],
+    "rows": [
+      {
+        "modulus": 3,
+        "status": "complete_closed_period",
+        "period": 3,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": [
+            2
+          ]
+        }
+      },
+      {
+        "modulus": 5,
+        "status": "complete_closed_period",
+        "period": 10,
+        "target_index_residues": {
+          "-1": [
+            0,
+            3
+          ],
+          "55": [
+            4,
+            9
+          ]
+        }
+      },
+      {
+        "modulus": 7,
+        "status": "complete_closed_period",
+        "period": 12,
+        "target_index_residues": {
+          "-1": [
+            0,
+            1
+          ],
+          "55": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "modulus": 11,
+        "status": "complete_closed_period",
+        "period": 30,
+        "target_index_residues": {
+          "-1": [
+            0,
+            5
+          ],
+          "55": [
+            1,
+            4,
+            7,
+            10,
+            13,
+            16,
+            19,
+            22,
+            25,
+            28
+          ]
+        }
+      },
+      {
+        "modulus": 13,
+        "status": "complete_closed_period",
+        "period": 42,
+        "target_index_residues": {
+          "-1": [
+            0,
+            2,
+            12,
+            13,
+            38
+          ],
+          "55": [
+            5,
+            6,
+            31,
+            35,
+            37
+          ]
+        }
+      },
+      {
+        "modulus": 17,
+        "status": "complete_closed_period",
+        "period": 8,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": [
+            6
+          ]
+        }
+      },
+      {
+        "modulus": 19,
+        "status": "complete_closed_period",
+        "period": 3,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": []
+        }
+      },
+      {
+        "modulus": 23,
+        "status": "complete_closed_period",
+        "period": 11,
+        "target_index_residues": {
+          "-1": [
+            0,
+            2
+          ],
+          "55": [
+            1,
+            4
+          ]
+        }
+      },
+      {
+        "modulus": 25,
+        "status": "complete_closed_period",
+        "period": 50,
+        "target_index_residues": {
+          "-1": [
+            0,
+            23
+          ],
+          "55": [
+            14,
+            49
+          ]
+        }
+      },
+      {
+        "modulus": 31,
+        "status": "complete_closed_period",
+        "period": 15,
+        "target_index_residues": {
+          "-1": [
+            0,
+            10
+          ],
+          "55": [
+            6,
+            8
+          ]
+        }
+      },
+      {
+        "modulus": 37,
+        "status": "complete_closed_period",
+        "period": 342,
+        "target_index_residues": {
+          "-1": [
+            0,
+            4,
+            7,
+            12,
+            93,
+            139,
+            163,
+            208,
+            230,
+            250,
+            293,
+            333
+          ],
+          "55": [
+            108,
+            147,
+            225,
+            248,
+            275,
+            300
+          ]
+        }
+      },
+      {
+        "modulus": 41,
+        "status": "complete_closed_period",
+        "period": 210,
+        "target_index_residues": {
+          "-1": [
+            0,
+            11,
+            31,
+            79,
+            89
+          ],
+          "55": [
+            22,
+            24,
+            62,
+            144
+          ]
+        }
+      },
+      {
+        "modulus": 49,
+        "status": "complete_closed_period",
+        "period": 84,
+        "target_index_residues": {
+          "-1": [
+            0,
+            73
+          ],
+          "55": [
+            25,
+            60
+          ]
+        }
+      },
+      {
+        "modulus": 55,
+        "status": "complete_closed_period",
+        "period": 30,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": [
+            4,
+            19
+          ]
+        }
+      },
+      {
+        "modulus": 61,
+        "status": "complete_closed_period",
+        "period": 15,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": []
+        }
+      },
+      {
+        "modulus": 71,
+        "status": "complete_closed_period",
+        "period": 630,
+        "target_index_residues": {
+          "-1": [
+            0,
+            21,
+            115,
+            137,
+            221,
+            384,
+            440,
+            472,
+            613
+          ],
+          "55": [
+            55,
+            72,
+            93,
+            187,
+            209,
+            293,
+            456,
+            512,
+            544
+          ]
+        }
+      },
+      {
+        "modulus": 73,
+        "status": "complete_closed_period",
+        "period": 333,
+        "target_index_residues": {
+          "-1": [
+            0,
+            5,
+            14,
+            35,
+            196,
+            206,
+            304,
+            315
+          ],
+          "55": [
+            36,
+            279
+          ]
+        }
+      },
+      {
+        "modulus": 79,
+        "status": "complete_closed_period",
+        "period": 39,
+        "target_index_residues": {
+          "-1": [
+            0,
+            9
+          ],
+          "55": [
+            7,
+            8
+          ]
+        }
+      },
+      {
+        "modulus": 89,
+        "status": "complete_closed_period",
+        "period": 495,
+        "target_index_residues": {
+          "-1": [
+            0,
+            19,
+            219,
+            320,
+            323
+          ],
+          "55": [
+            155,
+            169,
+            416,
+            454
+          ]
+        }
+      },
+      {
+        "modulus": 97,
+        "status": "complete_closed_period",
+        "period": 1176,
+        "target_index_residues": {
+          "-1": [
+            0,
+            78,
+            94,
+            288,
+            369,
+            479,
+            798,
+            801,
+            887,
+            1174
+          ],
+          "55": [
+            73,
+            231,
+            298,
+            313,
+            351,
+            419,
+            463,
+            477,
+            511,
+            693,
+            818,
+            842,
+            941,
+            947,
+            970,
+            1013,
+            1026
+          ]
+        }
+      },
+      {
+        "modulus": 101,
+        "status": "complete_closed_period",
+        "period": 2550,
+        "target_index_residues": {
+          "-1": [
+            0,
+            86,
+            138,
+            248,
+            253,
+            292,
+            321,
+            447,
+            629,
+            836,
+            988,
+            1112,
+            1152,
+            1242,
+            1402,
+            1508,
+            1597,
+            1621,
+            1658,
+            1664,
+            1898,
+            2114,
+            2129,
+            2350,
+            2403,
+            2462
+          ],
+          "55": [
+            84,
+            148,
+            206,
+            232,
+            282,
+            314,
+            471,
+            634,
+            914,
+            1033,
+            1051,
+            1129,
+            1278,
+            1280,
+            1378,
+            1401,
+            1411,
+            1471,
+            1580,
+            1591,
+            1629,
+            1998,
+            2061,
+            2133,
+            2391
+          ]
+        }
+      },
+      {
+        "modulus": 109,
+        "status": "complete_closed_period",
+        "period": 27,
+        "target_index_residues": {
+          "-1": [
+            0
+          ],
+          "55": []
+        }
+      }
+    ]
+  },
+  "rejected_mod19_matrix_period_shortcut": {
+    "T_cubed_mod19": [
+      [
+        17,
+        14
+      ],
+      [
+        4,
+        14
+      ]
+    ],
+    "reason": "The initial vector has period three but T cubed is not the identity matrix modulo 19."
+  },
+  "solutions": {
+    "C_n_equals_minus_one": [
+      0
+    ],
+    "C_n_equals_55": [],
+    "integer_center_indices": [
+      0
+    ],
+    "integer_base_at_zero": 51326
+  },
+  "scope": "The fixed shortest base-51326 carry prefix followed by n copies of its terminal 11110011 self-loop and the retained immediate odd center. Every positive n has no integer center base. Other loops, edited paths, wider prefixes, and other unresolved templates are not classified."
+}

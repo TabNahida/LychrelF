@@ -1,0 +1,97 @@
+{
+  "status": "complete_streamed_centers_and_positive_paths_reconstructed",
+  "maximum_core_width": 17,
+  "base_cutoff": null,
+  "worker_processes": 16,
+  "partition_method": "Disjoint chunks of every source frontier; union of target sets, sum of edge/center counters and multiset digests.",
+  "terminal_odd_center_queries": 1050805,
+  "layers": [
+    {
+      "depth": 0,
+      "states_rebuilt": 4,
+      "edges_rebuilt": 46,
+      "next_states_rebuilt": 46,
+      "elapsed_seconds": 0.024608252104371786
+    },
+    {
+      "depth": 1,
+      "states_rebuilt": 46,
+      "edges_rebuilt": 252,
+      "next_states_rebuilt": 252,
+      "elapsed_seconds": 0.3067508330568671
+    },
+    {
+      "depth": 2,
+      "states_rebuilt": 252,
+      "edges_rebuilt": 1061,
+      "next_states_rebuilt": 1061,
+      "elapsed_seconds": 1.8201063730521128
+    },
+    {
+      "depth": 3,
+      "states_rebuilt": 1061,
+      "edges_rebuilt": 4225,
+      "next_states_rebuilt": 4225,
+      "elapsed_seconds": 2.3333257930353284
+    },
+    {
+      "depth": 4,
+      "states_rebuilt": 4225,
+      "edges_rebuilt": 16712,
+      "next_states_rebuilt": 16712,
+      "elapsed_seconds": 4.366327040013857
+    },
+    {
+      "depth": 5,
+      "states_rebuilt": 16712,
+      "edges_rebuilt": 66165,
+      "next_states_rebuilt": 66165,
+      "elapsed_seconds": 12.853917923057452
+    },
+    {
+      "depth": 6,
+      "states_rebuilt": 66165,
+      "edges_rebuilt": 263356,
+      "next_states_rebuilt": 263356,
+      "elapsed_seconds": 51.076864117057994
+    },
+    {
+      "depth": 7,
+      "states_rebuilt": 263356,
+      "edges_rebuilt": 1050805,
+      "next_states_rebuilt": 0,
+      "elapsed_seconds": 199.89089561603032
+    }
+  ],
+  "positive_paths": {
+    "accepted_paths": 296,
+    "numeric_path_edges": 1942,
+    "integer_four_half_step_returns": 296
+  },
+  "minimum_widths": {
+    "2": 2,
+    "26": 3,
+    "50": 7,
+    "98": 14,
+    "146": 5,
+    "482": 8,
+    "1010": 15,
+    "1106": 12,
+    "1286": 7,
+    "2906": 15,
+    "27026": 13,
+    "34706": 11,
+    "51326": 15,
+    "52866": 16,
+    "4073906": 17
+  },
+  "sources_sha256": {
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619",
+    "scripts/validate_terminal_core_layers.py": "91b97d6606e1158cd2f4145346ff7f27a3a9ca818a6a6cca8f0c45bfd527a0c8",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/validate_parametric_core_layers.py": "b92c1c1e20e4aa7abb40d9a24cc7ebc2942b9702863d361b90a31a06853da9c1",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17"
+  },
+  "scope": "All saved preterminal frontiers and every terminal center reconstructed using the original exhaustive carry generator, with independent integer positive paths. No base sampling or terminal-state truncation is used."
+}

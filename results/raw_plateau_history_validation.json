@@ -1,0 +1,144 @@
+{
+  "status": "independent_seed_selector_P12_chain_and_drive_frontier_verified",
+  "sources_and_proof_sha256": {
+    "results/raw_plateau_history.json": "34de7e8932b6a712db32b2af4a2749f29d183f2ec34b3b4eab2e9e9ec6ccae43",
+    "scripts/validate_raw_plateau_history.py": "3eb9a6f16d155295dde36acc985c3f61c4053032e29d0b21e6dd5f04f06e5837",
+    "scripts/validate_raw_plateau_acceptance.py": "1d9b1d48bc8b4f26d8bd929e6d4a7f3981e84ae33b6c0c6918db7edfcfea141d",
+    "scripts/validate_raw_plateau_carry_depth.py": "3d2f52f0fe37b3093bcbc8d2ae3ec0a38a98e28cce87e4f0a077f0e8b906d743",
+    "scripts/validate_raw_plateau_completion.py": "dcab4ff5123a35b093ed46009e42fac21b0f7cb564cf038a1e2bca2805b4f63a",
+    "docs/raw-plateau-history.md": "e476ec6fa2b6f3ebddf80361043a4f060a55ac36127c6297b3afcc265dd6cb7c"
+  },
+  "frontier": {
+    "deepest_states_reconstructed": 6,
+    "complete_pair_candidates_checked": 19602,
+    "surviving_pairs_reconstructed": 1636,
+    "positive_drive_depth_bound": 7,
+    "depth_eight_drive_if_any": 0,
+    "depth_eight_minimum_word_width": 22
+  },
+  "P12_witness": {
+    "base": 1634,
+    "raw_predecessor_depth": 12,
+    "input_width": 8,
+    "output_width": 20,
+    "raw_maps_verified": 12,
+    "radial_sums": [
+      1631,
+      1633,
+      1633,
+      1951,
+      1800,
+      2741,
+      1529,
+      1764,
+      2245,
+      1498
+    ],
+    "first_decisive_inner_depth": 3,
+    "drive": 1,
+    "first_addition_carries": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "next_word_least_first": [
+      1,
+      1630,
+      0,
+      0,
+      636,
+      334,
+      581,
+      1427,
+      262,
+      1223,
+      1364,
+      1224,
+      261,
+      1426,
+      582,
+      335,
+      635,
+      1633,
+      1633,
+      1630,
+      1
+    ],
+    "next_compressed_low_digit": 1630,
+    "outer_folded_pairs": [
+      [
+        1,
+        1
+      ],
+      [
+        1630,
+        1630
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1630,
+        1631
+      ]
+    ]
+  },
+  "seed_selector_scalar_controls": [
+    {
+      "base": 4,
+      "ancestor_digits": 2,
+      "per_ancestor_map_cap": 16,
+      "continuing_integer_maps_checked": 4,
+      "stable_states_checked": 0,
+      "zero_ancestor_words_selected": 3,
+      "distinct_residues_per_width_verified": true
+    },
+    {
+      "base": 6,
+      "ancestor_digits": 3,
+      "per_ancestor_map_cap": 16,
+      "continuing_integer_maps_checked": 8,
+      "stable_states_checked": 1,
+      "zero_ancestor_words_selected": 2,
+      "distinct_residues_per_width_verified": true
+    },
+    {
+      "base": 14,
+      "ancestor_digits": 7,
+      "per_ancestor_map_cap": 16,
+      "continuing_integer_maps_checked": 70,
+      "stable_states_checked": 11,
+      "zero_ancestor_words_selected": 16,
+      "distinct_residues_per_width_verified": true
+    },
+    {
+      "base": 1634,
+      "ancestor_digits": 817,
+      "per_ancestor_map_cap": 32,
+      "continuing_integer_maps_checked": 25774,
+      "stable_states_checked": 465,
+      "zero_ancestor_words_selected": 32,
+      "distinct_residues_per_width_verified": true
+    }
+  ],
+  "solver_negative_results_used_as_theorems": false,
+  "scope": "Exact finite carry-frontier reconstruction and positive-chain arithmetic. The all-width maximal-history seed selector is proved by the documented modular argument; finite controls do not prove depth two."
+}

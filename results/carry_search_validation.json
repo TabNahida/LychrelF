@@ -1,0 +1,98 @@
+{
+  "status": "carry_search_independent_validation_passed",
+  "source": "results/known_examples.json",
+  "boolean_oracle": {
+    "exhaustive_oracle_cases": 2000,
+    "satisfiable_cases": 244,
+    "limited_search_consistency_checks": 6000,
+    "random_seed": 1962026,
+    "maximum_boolean_variables": 9
+  },
+  "matrix_checks": [
+    {
+      "reference_base": 2,
+      "column_equations": 40,
+      "digit_matrix_rank": 30,
+      "invertible_equation_transformation_rank": 40,
+      "internal_carry_variables": 34,
+      "rhs_bases_checked": [
+        2,
+        3,
+        10
+      ],
+      "constraint_semantics_samples": 99
+    },
+    {
+      "reference_base": 4,
+      "column_equations": 166,
+      "digit_matrix_rank": 144,
+      "invertible_equation_transformation_rank": 166,
+      "internal_carry_variables": 157,
+      "rhs_bases_checked": [
+        2,
+        3,
+        4,
+        10
+      ],
+      "constraint_semantics_samples": 132
+    },
+    {
+      "reference_base": 11,
+      "column_equations": 353,
+      "digit_matrix_rank": 346,
+      "invertible_equation_transformation_rank": 353,
+      "internal_carry_variables": 345,
+      "rhs_bases_checked": [
+        2,
+        3,
+        10,
+        11
+      ],
+      "constraint_semantics_samples": 132
+    },
+    {
+      "reference_base": 17,
+      "column_equations": 499,
+      "digit_matrix_rank": 477,
+      "invertible_equation_transformation_rank": 499,
+      "internal_carry_variables": 491,
+      "rhs_bases_checked": [
+        2,
+        3,
+        10,
+        17
+      ],
+      "constraint_semantics_samples": 132
+    },
+    {
+      "reference_base": 26,
+      "column_equations": 100,
+      "digit_matrix_rank": 86,
+      "invertible_equation_transformation_rank": 100,
+      "internal_carry_variables": 94,
+      "rhs_bases_checked": [
+        2,
+        3,
+        10,
+        26
+      ],
+      "constraint_semantics_samples": 132
+    }
+  ],
+  "reference_binary_family_recertified": true,
+  "reference_binary_solution_nodes": 5,
+  "mathematical_review": [
+    "Ordinary columns have digit RHS base*carry_out-carry_in; every internal carry is a Boolean variable.",
+    "The final carry is fixed by the prescribed source and successor widths, not by a restriction on internal carry choices.",
+    "Exact row identities and an invertible equation transformation establish equivalence of pivot equations plus dependencies to all sampled columns.",
+    "Digit intervals enforce canonical leading digits; congruences impose integrality of every rational digit expression.",
+    "Interval propagation uses necessary bounds; stale bounds only weaken pruning. The modular GCD condition is also necessary.",
+    "Complete unsuccessful Boolean branching proves impossibility only for the specified parameter-zero layout and closing parameter-one target."
+  ],
+  "limitations": [
+    "This validation does not rerun or edit the concurrently generated base26_variable_carries search results.",
+    "The solver returns the first finite feasible assignment; if its universal certificate fails, other finite feasible assignments remain unexamined.",
+    "Node-limited searches are unresolved, and rank-deficient digit matrices are unsupported rather than infeasible.",
+    "Different origins, layouts, phase widths, growth patterns, or periods are outside a finite-layout negative result."
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "rows": [
+    {
+      "gaps": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "modulus": 343,
+      "literal_checks": 1519,
+      "population": {
+        "0": 240,
+        "1": 23,
+        "2": 27,
+        "3": 15,
+        "4": 17,
+        "5": 5,
+        "6": 4,
+        "7": 4,
+        "8": 5,
+        "11": 2,
+        "14": 1
+      }
+    },
+    {
+      "gaps": [
+        1,
+        2
+      ],
+      "depth": 2,
+      "modulus": 49,
+      "literal_checks": 161,
+      "population": {
+        "0": 29,
+        "1": 7,
+        "2": 5,
+        "3": 4,
+        "4": 3,
+        "8": 1
+      }
+    },
+    {
+      "gaps": [
+        4,
+        1
+      ],
+      "depth": 2,
+      "modulus": 961,
+      "literal_checks": 29,
+      "population": {
+        "0": 652,
+        "1": 36,
+        "2": 115,
+        "3": 28,
+        "4": 93,
+        "5": 9,
+        "6": 14,
+        "7": 2,
+        "8": 12
+      }
+    },
+    {
+      "gaps": [
+        3,
+        2
+      ],
+      "depth": 1,
+      "modulus": 31,
+      "literal_checks": 63,
+      "population": {
+        "0": 17,
+        "1": 3,
+        "2": 8,
+        "4": 3
+      }
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        1
+      ],
+      "depth": 1,
+      "modulus": 31,
+      "literal_checks": 63,
+      "population": {
+        "0": 19,
+        "1": 4,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      }
+    },
+    {
+      "gaps": [
+        3,
+        1,
+        1
+      ],
+      "depth": 1,
+      "modulus": 31,
+      "literal_checks": 63,
+      "population": {
+        "0": 19,
+        "1": 2,
+        "2": 5,
+        "3": 2,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "gaps": [
+        4,
+        1,
+        1,
+        1
+      ],
+      "depth": 1,
+      "modulus": 127,
+      "literal_checks": 17,
+      "population": {
+        "0": 96,
+        "1": 2,
+        "2": 7,
+        "3": 1,
+        "4": 12,
+        "6": 6,
+        "7": 1,
+        "8": 1,
+        "9": 1
+      }
+    }
+  ],
+  "literal_checks": 1915,
+  "residues": 1573,
+  "faces": [
+    {
+      "gaps": [
+        2,
+        1
+      ],
+      "depth": 2,
+      "coordinate": 0,
+      "paths": 49,
+      "classes": [
+        31,
+        10
+      ],
+      "peaks": [
+        5,
+        5
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        1
+      ],
+      "depth": 2,
+      "coordinate": 1,
+      "paths": 49,
+      "classes": [
+        15,
+        22
+      ],
+      "peaks": [
+        5,
+        5
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "coordinate": 0,
+      "paths": 343,
+      "classes": [
+        313,
+        215
+      ],
+      "peaks": [
+        9,
+        9
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        1
+      ],
+      "depth": 3,
+      "coordinate": 1,
+      "paths": 343,
+      "classes": [
+        3,
+        150
+      ],
+      "peaks": [
+        9,
+        9
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 0,
+      "paths": 31,
+      "classes": [
+        3,
+        27
+      ],
+      "peaks": [
+        6,
+        6
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 1,
+      "paths": 31,
+      "classes": [
+        29,
+        23
+      ],
+      "peaks": [
+        6,
+        6
+      ]
+    },
+    {
+      "gaps": [
+        2,
+        2,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 2,
+      "paths": 31,
+      "classes": [
+        12,
+        29
+      ],
+      "peaks": [
+        6,
+        6
+      ]
+    },
+    {
+      "gaps": [
+        3,
+        1,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 0,
+      "paths": 31,
+      "classes": [
+        9,
+        20
+      ],
+      "peaks": [
+        6,
+        6
+      ]
+    },
+    {
+      "gaps": [
+        3,
+        1,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 1,
+      "paths": 31,
+      "classes": [
+        15,
+        28
+      ],
+      "peaks": [
+        6,
+        6
+      ]
+    },
+    {
+      "gaps": [
+        3,
+        1,
+        1
+      ],
+      "depth": 1,
+      "coordinate": 2,
+      "paths": 31,
+      "classes": [
+        15,
+        24
+      ],
+      "peaks": [
+        6,
+        5
+      ]
+    }
+  ],
+  "outside_hypotheses": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ]
+  ],
+  "period_five": {
+    "symbols": [
+      0,
+      3,
+      0,
+      0,
+      1,
+      1,
+      2
+    ],
+    "prior_rows": 2081,
+    "excluded": 892,
+    "open": 1189
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "status": "independent_zero_buffer_validation_passed",
+  "symbolic": {
+    "all_index_word_identities": 4,
+    "symbolic_domain": "r>=4; u=2^r>=16",
+    "raw_overflow_pattern": "0101",
+    "nonoverflow_upper_bounds": [
+      "57/64",
+      "51/64"
+    ],
+    "overflow_lower_bounds": [
+      "45/32",
+      "93/64"
+    ]
+  },
+  "samples": {
+    "family_samples": 64,
+    "index_three_extension_refuted": true
+  },
+  "coupling": {
+    "widths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "both_carry_cases": 21844,
+    "zero_guard_necessity_control": {
+      "width": 2,
+      "low": 2,
+      "high_radial": 1,
+      "overflows_by_carry": [
+        0,
+        1
+      ]
+    },
+    "nonoverflow_precision_loss_control": {
+      "width": 3,
+      "low": 0,
+      "high_radial": 1,
+      "high_targets_by_carry": [
+        1,
+        5
+      ]
+    }
+  },
+  "precision": {
+    "finite_prefix_guard_requirements": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "prefix_nonoverflows": 2,
+    "ordinary_pair_boundary_bit_length": "13+j",
+    "first_step_guard": "m>=16+2j",
+    "complete_pair_guard": "m>=17+2j",
+    "final_pair_second_overflow": "forced by binary parity"
+  },
+  "direct_integers": {
+    "integer_cases": 882,
+    "additions_checked": 26754,
+    "cases_with_a_palindrome_in_the_checked_window": 240,
+    "empty_middle_hits_palindrome_at_step_one": true
+  },
+  "failed_invariant": {
+    "saved_widths": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "minimum_nonzero_valuations": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "finite_graph_counterexamples_checked": 5
+  },
+  "scope": "All-r algebra and an all-width conditional barrier, with bounded controls. No claim that recurrent starts must acquire arbitrarily deep zero buffers.",
+  "certificate_sha256": "9e7a2052fa95ff97aa095214a725b002fb215183fd1c3769d4550c44d3150bd0",
+  "validator_sha256": "bff5f051eaf45808dac79bbed1a9d050f89a2d21d48dcfc1fa8b500c1ff1cfa1",
+  "source_sha256": {
+    "results/binary_zero_buffer_certificate.json": "9e7a2052fa95ff97aa095214a725b002fb215183fd1c3769d4550c44d3150bd0",
+    "scripts/validate_binary_zero_buffer.py": "bff5f051eaf45808dac79bbed1a9d050f89a2d21d48dcfc1fa8b500c1ff1cfa1"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "quaternary_period_four_independently_verified",
+  "checkpoint": "results/closure_checkpoint_verification.json",
+  "checkpoint_sha256": "8df73a60e3c6976c4323b7decfb5fc1d8bd2edd2b246530556757fe3c26c1980",
+  "preserved_non_overview_bindings": 1277,
+  "imports_new_producer_arithmetic": false,
+  "frozen_two_map_dfa_independently_reconstructed": true,
+  "graph": {
+    "all_reachable_product_states": 1094574,
+    "reconstructed_transitions": 1271500,
+    "accepting_states": 54,
+    "accepting_center_labels": 78,
+    "complement_accepting_center_labels": 0,
+    "both_parities_and_empty_word_checked": true
+  },
+  "all_width_period_four_exclusion_proved": true,
+  "all_temporal_periods_excluded": false,
+  "every_infinite_orbit_enters_two_map_growth_language_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "literal_controls": {
+    "source_width_range": [
+      0,
+      10
+    ],
+    "all_radial_sources": 30812,
+    "accepted_sources": 29,
+    "decisions_sha256": "7c3812ded762351f2aa70bf7f3676fbe9ff5832e7bac1065da056e7a39f3851d"
+  },
+  "certificate": "results/quaternary_period_four_certificate.json.gz",
+  "certificate_sha256": "7d8962982184ce037fe60d4f0b0d43407e08d3e3cab78636d04efb81eb60728b"
+}

@@ -1,0 +1,2560 @@
+{
+  "schema": "binary-completed-returns-v1",
+  "small_prefix_digest": "80819fead8146a9659bb56752db18af82b4c3899b3aef0ea5c49ec83c17b7232",
+  "core_controls_digest": "334a7700a209a32e1250cdfec084f5a3ad0dd1b22e838d9ccafa4e6b5a78f748",
+  "exterior_width": 7,
+  "prefix_operations": [
+    [
+      "F",
+      0
+    ],
+    [
+      "F",
+      0
+    ],
+    [
+      "Z",
+      0
+    ],
+    [
+      "F",
+      0
+    ],
+    [
+      "F",
+      0
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "Z",
+      0
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "L",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "L",
+      1
+    ],
+    [
+      "F",
+      1
+    ],
+    [
+      "L",
+      1
+    ],
+    [
+      "F",
+      0
+    ],
+    [
+      "L",
+      1
+    ],
+    [
+      "P",
+      1
+    ]
+  ],
+  "palindrome_phases": [
+    1,
+    3,
+    7,
+    9
+  ],
+  "fixed_carries": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "controls": [
+    {
+      "input": [
+        0,
+        1
+      ],
+      "result": {
+        "initial_middle": 0,
+        "initial_width": 1,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 20669,
+          "width": 15,
+          "core": 4285,
+          "core_width": 14,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "0",
+              "width": 1,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "0",
+              "width": 2,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "0",
+              "width": 3,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "0",
+              "width": 3,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "0",
+              "width": 4,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "0",
+              "width": 5,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "1",
+              "width": 6,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "33",
+              "width": 6,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "67",
+              "width": 7,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "165",
+              "width": 8,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "331",
+              "width": 9,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "753",
+              "width": 10,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "1327",
+              "width": 11,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "1237",
+              "width": 11,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "2607",
+              "width": 12,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "2421",
+              "width": 12,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "5215",
+              "width": 13,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "5029",
+              "width": 13,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "10334",
+              "width": 14,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "1764",
+              "width": 14,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": [
+            1,
+            3,
+            7,
+            9
+          ]
+        },
+        "nonpalindromic": false,
+        "status": "proved_infinite_wait",
+        "loops": 2,
+        "cycle_start": 0,
+        "normalized_path": [
+          [
+            20669,
+            15
+          ],
+          [
+            53437,
+            16
+          ]
+        ],
+        "terminal_middle": "106874",
+        "terminal_width": 17
+      }
+    },
+    {
+      "input": [
+        87,
+        9
+      ],
+      "result": {
+        "initial_middle": 87,
+        "initial_width": 9,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 5249117,
+          "width": 23,
+          "core": 1054813,
+          "core_width": 22,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "87",
+              "width": 9,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 1,
+              "middle": "555",
+              "width": 10,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 2,
+              "middle": "1404",
+              "width": 11,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "1905",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 4,
+              "middle": "3048",
+              "width": 12,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "3429",
+              "width": 13,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 6,
+              "middle": "8764",
+              "width": 14,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "12621",
+              "width": 14,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "24049",
+              "width": 15,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "42447",
+              "width": 16,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "104821",
+              "width": 17,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "194217",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "347239",
+              "width": 19,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "294397",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "687087",
+              "width": 20,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "653781",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "1356751",
+              "width": 21,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "1256821",
+              "width": 21,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "2688014",
+              "width": 22,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "330804",
+              "width": 22,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": false,
+        "status": "completed",
+        "loops": 5,
+        "reset_source": [
+          "252568444",
+          28
+        ],
+        "recovery": {
+          "reset_middle": 1180800,
+          "reset_width": 29,
+          "first_recovery_middle": 3542400,
+          "final_middle": 7084800,
+          "final_width": 30,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": true
+        },
+        "final_middle": 7084800,
+        "final_width": 30,
+        "raw_steps": 34
+      }
+    },
+    {
+      "input": [
+        44,
+        11
+      ],
+      "result": {
+        "initial_middle": 44,
+        "initial_width": 11,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 30002765,
+          "width": 25,
+          "core": 13225549,
+          "core_width": 24,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "44",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "460",
+              "width": 12,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "1284",
+              "width": 13,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "2328",
+              "width": 13,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "3114",
+              "width": 14,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "8502",
+              "width": 15,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "22393",
+              "width": 16,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "63075",
+              "width": 16,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "113875",
+              "width": 17,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "217935",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "466555",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "922179",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "1717963",
+              "width": 21,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "1352791",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "3270909",
+              "width": 22,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "2207457",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "4426819",
+              "width": 23,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "2401573",
+              "width": 23,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 18,
+              "middle": "7796663",
+              "width": 24,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "6612774",
+              "width": 24,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true,
+        "status": "completed",
+        "loops": 1,
+        "reset_source": [
+          "59510878",
+          26
+        ],
+        "recovery": {
+          "reset_middle": 418272,
+          "reset_width": 27,
+          "first_recovery_middle": 4363488,
+          "final_middle": 8118000,
+          "final_width": 28,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "final_middle": 8118000,
+        "final_width": 28,
+        "raw_steps": 26
+      }
+    },
+    {
+      "input": [
+        1260,
+        14
+      ],
+      "result": {
+        "initial_middle": 1260,
+        "initial_width": 14,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 216543331,
+          "width": 28,
+          "core": 82325603,
+          "core_width": 27,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "1260",
+              "width": 14,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "4788",
+              "width": 15,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "10584",
+              "width": 16,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "17388",
+              "width": 16,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "31662",
+              "width": 17,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "92010",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "180997",
+              "width": 19,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "510239",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "1019327",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "2058463",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "4115391",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "8274079",
+              "width": 23,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "16433631",
+              "width": 24,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "16139583",
+              "width": 24,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "32696239",
+              "width": 25,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "31372879",
+              "width": 25,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "63148359",
+              "width": 26,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "55425111",
+              "width": 26,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "116797218",
+              "width": 27,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "18731678",
+              "width": 27,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true,
+        "status": "completed",
+        "loops": 0,
+        "reset_source": [
+          "216543331",
+          28
+        ],
+        "recovery": {
+          "reset_middle": 123648,
+          "reset_width": 29,
+          "first_recovery_middle": 1757952,
+          "final_middle": 3423744,
+          "final_width": 30,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "final_middle": 3423744,
+        "final_width": 30,
+        "raw_steps": 24
+      }
+    },
+    {
+      "input": [
+        2268,
+        14
+      ],
+      "result": {
+        "initial_middle": 2268,
+        "initial_width": 14,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 216543331,
+          "width": 28,
+          "core": 82325603,
+          "core_width": 27,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "2268",
+              "width": 14,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "6048",
+              "width": 15,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "6804",
+              "width": 16,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "17388",
+              "width": 16,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "31662",
+              "width": 17,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "92010",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "180997",
+              "width": 19,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "510239",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "1019327",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "2058463",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "4115391",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "8274079",
+              "width": 23,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "16433631",
+              "width": 24,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "16139583",
+              "width": 24,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "32696239",
+              "width": 25,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "31372879",
+              "width": 25,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "63148359",
+              "width": 26,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "55425111",
+              "width": 26,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "116797218",
+              "width": 27,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "18731678",
+              "width": 27,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true,
+        "status": "completed",
+        "loops": 0,
+        "reset_source": [
+          "216543331",
+          28
+        ],
+        "recovery": {
+          "reset_middle": 123648,
+          "reset_width": 29,
+          "first_recovery_middle": 1757952,
+          "final_middle": 3423744,
+          "final_width": 30,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "final_middle": 3423744,
+        "final_width": 30,
+        "raw_steps": 24
+      }
+    },
+    {
+      "input": [
+        3423744,
+        30
+      ],
+      "result": {
+        "initial_middle": 3423744,
+        "initial_width": 30,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 11040213419197,
+          "width": 44,
+          "core": 2244120396989,
+          "core_width": 43,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "3423744",
+              "width": 30,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "5458176",
+              "width": 31,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "10268160",
+              "width": 32,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "17950464",
+              "width": 32,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "33124224",
+              "width": 33,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "99004032",
+              "width": 34,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "196889857",
+              "width": 35,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "17470208897",
+              "width": 35,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "34899873731",
+              "width": 36,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "87500165125",
+              "width": 37,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "173419097931",
+              "width": 38,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "399939449041",
+              "width": 39,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "698557001007",
+              "width": 40,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "650099987061",
+              "width": 40,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "1398655274335",
+              "width": 41,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "1353142147237",
+              "width": 41,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "2771335117407",
+              "width": 42,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "2674668471525",
+              "width": 42,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "5545876519614",
+              "width": 43,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "1057635688772",
+              "width": 43,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true,
+        "status": "completed",
+        "loops": 10,
+        "reset_source": [
+          "17776902865419376",
+          54
+        ],
+        "recovery": {
+          "reset_middle": 39579209953536,
+          "reset_width": 55,
+          "first_recovery_middle": 118737629860608,
+          "final_middle": 230879794281984,
+          "final_width": 56,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "final_middle": 230879794281984,
+        "final_width": 56,
+        "raw_steps": 44
+      }
+    },
+    {
+      "input": [
+        311,
+        11
+      ],
+      "result": {
+        "initial_middle": 311,
+        "initial_width": 11,
+        "prefix": {
+          "status": "prefix_complete",
+          "middle": 33167408,
+          "width": 25,
+          "core": 16390192,
+          "core_width": 24,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "311",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 1,
+              "middle": "2203",
+              "width": 12,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 2,
+              "middle": "5676",
+              "width": 13,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "7353",
+              "width": 13,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 4,
+              "middle": "12384",
+              "width": 14,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "12771",
+              "width": 15,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 6,
+              "middle": "38314",
+              "width": 16,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "60243",
+              "width": 16,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "112171",
+              "width": 17,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "220935",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "451315",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "875823",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "1878235",
+              "width": 21,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "1575811",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "3163527",
+              "width": 22,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "2665995",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "6081361",
+              "width": 23,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "2241775",
+              "width": 23,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "10341137",
+              "width": 24,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "2531019",
+              "width": 24,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true,
+        "status": "completed",
+        "loops": 0,
+        "reset_source": [
+          "33167408",
+          25
+        ],
+        "recovery": {
+          "reset_middle": 28032,
+          "reset_width": 26,
+          "first_recovery_middle": 476544,
+          "final_middle": 905472,
+          "final_width": 27,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "final_middle": 905472,
+        "final_width": 27,
+        "raw_steps": 24
+      }
+    }
+  ],
+  "reset_reinjections": [
+    {
+      "input": [
+        15,
+        4
+      ],
+      "padding": 0,
+      "result": {
+        "recovery": {
+          "reset_middle": 6,
+          "reset_width": 5,
+          "first_recovery_middle": 18,
+          "final_middle": 27,
+          "final_width": 6,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 6,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "27",
+              "width": 6,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 1,
+              "middle": "81",
+              "width": 7,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 2,
+              "middle": "150",
+              "width": 8,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "255",
+              "width": 8,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 4,
+              "middle": "510",
+              "width": 9,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 5,
+              "middle": "765",
+              "width": 10,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 6,
+              "middle": "1531",
+              "width": 11,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 1
+            }
+          ],
+          "palindrome_phases": [
+            3
+          ]
+        },
+        "nonpalindromic": false
+      }
+    },
+    {
+      "input": [
+        15,
+        4
+      ],
+      "padding": 2,
+      "result": {
+        "recovery": {
+          "reset_middle": 24,
+          "reset_width": 9,
+          "first_recovery_middle": 72,
+          "final_middle": 108,
+          "final_width": 10,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 18,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "108",
+              "width": 10,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "324",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "600",
+              "width": 12,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "1020",
+              "width": 12,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "2040",
+              "width": 13,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "3060",
+              "width": 14,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "6121",
+              "width": 15,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "25565",
+              "width": 15,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "49601",
+              "width": 16,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "83269",
+              "width": 17,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "166539",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "380881",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "667503",
+              "width": 20,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "630453",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "1341007",
+              "width": 21,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "1229845",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "2607231",
+              "width": 22,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "2575737",
+              "width": 22,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "5175858",
+              "width": 23,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": [
+            3,
+            9
+          ]
+        },
+        "nonpalindromic": false
+      }
+    },
+    {
+      "input": [
+        15,
+        4
+      ],
+      "padding": 6,
+      "result": {
+        "recovery": {
+          "reset_middle": 384,
+          "reset_width": 17,
+          "first_recovery_middle": 1152,
+          "final_middle": 1728,
+          "final_width": 18,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_complete",
+          "middle": 2720483869,
+          "width": 32,
+          "core": 573000221,
+          "core_width": 31,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "1728",
+              "width": 18,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "5184",
+              "width": 19,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "9600",
+              "width": 20,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "16320",
+              "width": 20,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "32640",
+              "width": 21,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "48960",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "97921",
+              "width": 23,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "4341185",
+              "width": 23,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "8657891",
+              "width": 24,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "21754885",
+              "width": 25,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "42750891",
+              "width": 26,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "98794609",
+              "width": 27,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "173372079",
+              "width": 28,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "162159957",
+              "width": 28,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "341181103",
+              "width": 29,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "318640117",
+              "width": 29,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "687611871",
+              "width": 30,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "670707621",
+              "width": 30,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "1366771614",
+              "width": 31,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "241745636",
+              "width": 31,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": [
+            3
+          ]
+        },
+        "nonpalindromic": false
+      }
+    },
+    {
+      "input": [
+        255,
+        8
+      ],
+      "padding": 0,
+      "result": {
+        "recovery": {
+          "reset_middle": 126,
+          "reset_width": 9,
+          "first_recovery_middle": 378,
+          "final_middle": 567,
+          "final_width": 10,
+          "recovery_high_carries": [
+            0,
+            1
+          ],
+          "prescribed_zero_carry_recovery": false,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 2,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "567",
+              "width": 10,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 1,
+              "middle": "1512",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "1701",
+              "width": 12,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 1
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true
+      }
+    },
+    {
+      "input": [
+        255,
+        8
+      ],
+      "padding": 2,
+      "result": {
+        "recovery": {
+          "reset_middle": 504,
+          "reset_width": 13,
+          "first_recovery_middle": 1512,
+          "final_middle": 2268,
+          "final_width": 14,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_complete",
+          "middle": 216543331,
+          "width": 28,
+          "core": 82325603,
+          "core_width": 27,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "2268",
+              "width": 14,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "6048",
+              "width": 15,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "6804",
+              "width": 16,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "17388",
+              "width": 16,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "31662",
+              "width": 17,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "92010",
+              "width": 18,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "180997",
+              "width": 19,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "510239",
+              "width": 19,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "1019327",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "2058463",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "4115391",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "8274079",
+              "width": 23,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "16433631",
+              "width": 24,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "16139583",
+              "width": 24,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "32696239",
+              "width": 25,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 15,
+              "middle": "31372879",
+              "width": 25,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 16,
+              "middle": "63148359",
+              "width": 26,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 17,
+              "middle": "55425111",
+              "width": 26,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 18,
+              "middle": "116797218",
+              "width": 27,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 19,
+              "middle": "18731678",
+              "width": 27,
+              "operation": "P",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true
+      }
+    },
+    {
+      "input": [
+        255,
+        8
+      ],
+      "padding": 3,
+      "result": {
+        "recovery": {
+          "reset_middle": 1008,
+          "reset_width": 15,
+          "first_recovery_middle": 3024,
+          "final_middle": 4536,
+          "final_width": 16,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 14,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "4536",
+              "width": 16,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "12096",
+              "width": 17,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "13608",
+              "width": 18,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "34776",
+              "width": 18,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "63324",
+              "width": 19,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 5,
+              "middle": "184020",
+              "width": 20,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 0
+            },
+            {
+              "index": 6,
+              "middle": "361993",
+              "width": 21,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 7,
+              "middle": "1544765",
+              "width": 21,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 8,
+              "middle": "3087227",
+              "width": 22,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 9,
+              "middle": "6738361",
+              "width": 23,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 10,
+              "middle": "11900781",
+              "width": 24,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 11,
+              "middle": "23888155",
+              "width": 25,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 12,
+              "middle": "52265865",
+              "width": 26,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 13,
+              "middle": "23366253",
+              "width": 26,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 14,
+              "middle": "71159560",
+              "width": 27,
+              "operation": "L",
+              "alpha": 1,
+              "carry": 0
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true
+      }
+    },
+    {
+      "input": [
+        63,
+        6
+      ],
+      "padding": 0,
+      "result": {
+        "recovery": {
+          "reset_middle": 30,
+          "reset_width": 7,
+          "first_recovery_middle": 90,
+          "final_middle": 135,
+          "final_width": 8,
+          "recovery_high_carries": [
+            0,
+            1
+          ],
+          "prescribed_zero_carry_recovery": false,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 2,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "135",
+              "width": 8,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 1,
+              "middle": "360",
+              "width": 9,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "405",
+              "width": 10,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 1
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true
+      }
+    },
+    {
+      "input": [
+        63,
+        6
+      ],
+      "padding": 1,
+      "result": {
+        "recovery": {
+          "reset_middle": 60,
+          "reset_width": 9,
+          "first_recovery_middle": 180,
+          "final_middle": 270,
+          "final_width": 10,
+          "recovery_high_carries": [
+            0,
+            0
+          ],
+          "prescribed_zero_carry_recovery": true,
+          "recovery_palindrome": false
+        },
+        "next_prefix": {
+          "status": "prefix_exit",
+          "failure_index": 6,
+          "trace": [
+            {
+              "index": 0,
+              "middle": "270",
+              "width": 10,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 1,
+              "middle": "720",
+              "width": 11,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 2,
+              "middle": "810",
+              "width": 12,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 3,
+              "middle": "2166",
+              "width": 12,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 0
+            },
+            {
+              "index": 4,
+              "middle": "3927",
+              "width": 13,
+              "operation": "F",
+              "alpha": 0,
+              "carry": 1
+            },
+            {
+              "index": 5,
+              "middle": "11445",
+              "width": 14,
+              "operation": "F",
+              "alpha": 1,
+              "carry": 1
+            },
+            {
+              "index": 6,
+              "middle": "22531",
+              "width": 15,
+              "operation": "Z",
+              "alpha": 0,
+              "carry": 1
+            }
+          ],
+          "palindrome_phases": []
+        },
+        "nonpalindromic": true
+      }
+    }
+  ],
+  "width_identity": "core_width_after_reinjection = core_width_before_reset + 16",
+  "infinite_completed_returns_proved": false,
+  "source_hashes": {
+    "lychrelf/binary_completed_returns.py": "1a6e5aa0e311341f535c7bbe4ad3e7ed0061000e9a98494ebda09c20464d1f1f",
+    "scripts/certify_binary_completed_returns.py": "ba618b9759e73fee3cb563e6eb5e999134810a95fd0b6f0eb014808548e5470a",
+    "scripts/validate_binary_completed_returns.py": "bc988a3163164f507ff428bf4ff1394b8fe39a094d5ce821310a7dde606f1e5c",
+    "tests/test_binary_completed_returns.py": "290f81b6361d93ed35f923be0399cd56436c8dbdc5c0f47d25d1cab533d520c3",
+    "docs/binary-completed-returns.md": "82442abf0013c4ef6e3ddd297f01901de786aa778154f62abbcbfcd97d77a690",
+    "lychrelf/binary_waiting_loops.py": "1a353bec57f3a4b88d63471d7d51aab52a92433dd55a399dcc61525bbe979e56",
+    "lychrelf/binary_variable_returns.py": "e99fb02fa9dfbdf64487c5e640f1189c477dcb6bc7153606546db950b1b08143",
+    "lychrelf/binary_zero_buffer.py": "0ae5e0129f16c80de6ab5990730d18ff3e9f6cc6586ad105bb9a705ca9de449d",
+    "lychrelf/binary_buffer_return.py": "0833b7e85d18db2f641e216d72705d323f96fd58cf65b2a2545e3ceeb5e7e67f",
+    "docs/binary-waiting-loops.md": "6994ee7cff848e363e88ff7aebc134cbf32cf8e7107ea0437635235ab0560128",
+    "results/binary_waiting_loops_certificate.json": "cfad2c8d54dea46ec434d92413062f3320d8888656278f65f90d0f9a2eefcd54",
+    "results/binary_middle_recurrence_certificate.json": "ac5071f4032781d14a07ee466c7786458c9562d8061da3a25c989f1ceeb98974"
+  }
+}

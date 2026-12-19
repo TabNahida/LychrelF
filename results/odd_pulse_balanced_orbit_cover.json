@@ -1,0 +1,181 @@
+{
+  "status": "balanced_orbit_integer_certificate_and_uniform_cutoff_verified",
+  "baseline": "results/short_orbit_pulse_checkpoint_verification.json",
+  "baseline_sha256": "f29d549c844fd99ff49e829c715bba5ad60acd1ebf3360076b24649a3ec9061e",
+  "dual_certificates": {
+    "unpunctured": {
+      "partition_endpoints": 1857,
+      "safe_open_atoms": 944,
+      "full_graph_edges": 1960,
+      "origin_component_vertices": 248,
+      "origin_component_edges": 558,
+      "origin_nonself_exits": 3,
+      "minimum_exit_cost": 1,
+      "minimum_edge_cost": 0,
+      "maximum_absolute_potential": 10,
+      "maximum_absolute_bin_weight": 9,
+      "first_open_atom": [
+        "0",
+        "1/1280"
+      ],
+      "all_endpoint_denominators_supported_on_2_3_5": true
+    },
+    "punctured": {
+      "partition_endpoints": 1953,
+      "safe_open_atoms": 1024,
+      "full_graph_edges": 2160,
+      "origin_component_vertices": 386,
+      "origin_component_edges": 852,
+      "origin_nonself_exits": 4,
+      "minimum_exit_cost": 1,
+      "minimum_edge_cost": 0,
+      "maximum_absolute_potential": 27,
+      "maximum_absolute_bin_weight": 27,
+      "first_open_atom": [
+        "0",
+        "1/1280"
+      ],
+      "all_endpoint_denominators_supported_on_2_3_5": true
+    }
+  },
+  "terminal_and_composition_controls": {
+    "P_minus_4": [
+      {
+        "N_mod_64": 5,
+        "terminal_coefficient": 25,
+        "classification": "outside_core"
+      },
+      {
+        "N_mod_64": 21,
+        "terminal_coefficient": 9,
+        "classification": "inside_removed_terminal_neighborhood"
+      },
+      {
+        "N_mod_64": 37,
+        "terminal_coefficient": 57,
+        "classification": "outside_core"
+      },
+      {
+        "N_mod_64": 53,
+        "terminal_coefficient": 41,
+        "classification": "inside_removed_terminal_neighborhood"
+      }
+    ],
+    "P_minus_6_core_coefficients": [
+      41,
+      89,
+      169,
+      217
+    ],
+    "old_three_column_margin_pairs": [
+      [
+        13,
+        161
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        5,
+        137
+      ],
+      [
+        11,
+        39
+      ],
+      [
+        13,
+        33
+      ],
+      [
+        3,
+        143
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        11,
+        167
+      ]
+    ],
+    "short_orbit_sufficient_condition": "N>1280 and N>=60L+328",
+    "uniform_qualifying_cutoff_power_of_two": 44,
+    "overlap_margin_at_uniform_cutoff": "16561393893048"
+  },
+  "selected_orbit_controls": {
+    "actual_critical_cosets": [
+      {
+        "N": 6661,
+        "K_order": 1110,
+        "punctured_core_hits": 292,
+        "first_hit_index": 4,
+        "selected_arithmetic_control_only": true
+      },
+      {
+        "N": 8389,
+        "K_order": 1398,
+        "punctured_core_hits": 342,
+        "first_hit_index": 5,
+        "selected_arithmetic_control_only": true
+      },
+      {
+        "N": 9829,
+        "K_order": 702,
+        "punctured_core_hits": 192,
+        "first_hit_index": 14,
+        "selected_arithmetic_control_only": true
+      },
+      {
+        "N": 11701,
+        "K_order": 1170,
+        "punctured_core_hits": 294,
+        "first_hit_index": 10,
+        "selected_arithmetic_control_only": true
+      },
+      {
+        "N": 20101,
+        "K_order": 3350,
+        "punctured_core_hits": 878,
+        "first_hit_index": 5,
+        "selected_arithmetic_control_only": true
+      }
+    ],
+    "translated_avoiding_cycle": [
+      "6/17",
+      "7/17",
+      "11/17",
+      "10/17"
+    ],
+    "arbitrary_starting_coset_coverage_asserted": false
+  },
+  "full_orbit_theorem": "For N>1280, gcd(N,30)=1, and 3K=5K with K=<4>, the scaled coset 3K meets the punctured core.",
+  "short_orbit_extinction": "Every qualifying odd-root N>1280 with N>=60L+328 is extinct by J-1.",
+  "uniform_extinction": "Every qualifying N>=2^44 is extinct by J-1, with either root parity.",
+  "all_prior_boundary_histories_allowed": true,
+  "third_reset_and_fourth_avoiding_exclusion_under_hypotheses": true,
+  "integer_dual_rechecked_without_solver": true,
+  "floating_point_arithmetic_used": false,
+  "all_smaller_qualifying_moduli_checked": false,
+  "earlier_root_window_unreachability_asserted": false,
+  "unrestricted_auxiliary_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "historical_suites_or_scans_rerun": false,
+  "raw_pulse_replay_performed": false,
+  "independent_review_of_this_package_recorded": false,
+  "source_sha256": {
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "scripts/validate_odd_pulse_balanced_orbit_cover.py": "90c8b7b001ae9b80c676fdc9585766b26a011889bfbbcfb56c60abff8b86cf97",
+    "results/odd_pulse_balanced_orbit_cover_certificate.json": "257ff27c0b1eefd5d2b49b28bd169b0d87dc54a9a4d6233b32167d3244d75df2",
+    "results/short_orbit_pulse_checkpoint_verification.json": "f29d549c844fd99ff49e829c715bba5ad60acd1ebf3360076b24649a3ec9061e",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-short-memory-fatal-words-review.md": "1a70a3ce203509c428c9d1bef21cb4fda2f1c660ca8c6c2c11d9d839c0b65d0e",
+    "docs/odd-pulse-robust-interval-union.md": "f6779da90c2a6d240ad33ff1e62f67e828b1b73bfa1bd84fff68072d246c2ec8",
+    "docs/odd-pulse-antipodal-cutoff.md": "3350792910ea56f51c7011e1732e4f3a541a335582f162435fd35f75d43a1547",
+    "docs/odd-pulse-antipodal-cutoff-review.md": "faa399c7cb3358878770f0eda86fc312c0fbfb9c9a5c0d736e9e52665adfbab7",
+    "docs/odd-pulse-root-arithmetic-cocycle.md": "7788075e9609028f78964a79ebedffe031ff023e08865bcf86b1284fdcdd4e14",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

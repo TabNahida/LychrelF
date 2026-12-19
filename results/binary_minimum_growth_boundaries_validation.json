@@ -1,0 +1,30 @@
+{
+  "status": "independent_binary_minimum_growth_induction_passed",
+  "source": "results/binary_minimum_growth_boundaries.json",
+  "source_sha256": "bb29906ac209345defef16f2955e935f608adccc3307af6a01aba155f843cb54",
+  "validator_sources_sha256": {
+    "scripts/validate_binary_minimum_growth.py": "0a8851de5798544f8e917b81f06d7e87d40c10eb637c9cc29a9d059c92a589dd",
+    "scripts/validate_periodic_local_obstructions.py": "cbdc78ed3f76b5fb076fe2f5864fddffc683717cbdb41d1fd07b20256251ab68"
+  },
+  "imports_package_implementation": false,
+  "base_case_complete_vertices": 256,
+  "base_case_complete_edges": 256,
+  "symbolic_candidate_vertices": 24,
+  "affine_range_checks": 96,
+  "affine_candidate_equality_checks": 112,
+  "symbolic_raw_edges": 28,
+  "retained_vertices": 6,
+  "retained_edges": 7,
+  "two_layer_projection": [
+    0,
+    0,
+    0,
+    5,
+    5,
+    5
+  ],
+  "supplemental_literal_word_checks": 72,
+  "independently_regenerated_binary_bulk_components": 2,
+  "alternating_bulk_cycle_steps": 24,
+  "scope": "An algebraic induction for all exterior widths m>=4, not an extrapolation from finite profiles."
+}

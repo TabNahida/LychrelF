@@ -1,0 +1,126 @@
+{
+  "schema": "plateau-forward-image-probe-v1",
+  "state_cap": 20000,
+  "infinite_survival_asserted": false,
+  "ordinary_existence_asserted": false,
+  "source_hashes": {
+    "scripts/probe_plateau_forward_images.py": "12bd3c3183fd64944e2dc5b8cc88d8ebcf71b02215f42b0273ea1f0be3680022",
+    "lychrelf/plateau_backward_languages.py": "353d87a4a625e3fb26589b780bec2eace83b88ca764684c38ba7c539bc494ab6"
+  },
+  "batches": [
+    {
+      "base": 3,
+      "completed_stages": [
+        {
+          "depth": 1,
+          "Z_sizes": [
+            6,
+            7,
+            7
+          ],
+          "F_sizes": [
+            58,
+            65,
+            37
+          ],
+          "intersection_with_exit_language": [
+            40,
+            1
+          ]
+        }
+      ],
+      "first_incomplete_depth": 2,
+      "reason": [
+        "subset cap",
+        3410,
+        20000
+      ]
+    },
+    {
+      "base": 4,
+      "completed_stages": [
+        {
+          "depth": 1,
+          "Z_sizes": [
+            6,
+            16,
+            16
+          ],
+          "F_sizes": [
+            182,
+            15380,
+            178
+          ],
+          "intersection_with_exit_language": [
+            182,
+            1
+          ]
+        }
+      ],
+      "first_incomplete_depth": 2,
+      "reason": [
+        "subset cap",
+        467,
+        20000
+      ]
+    },
+    {
+      "base": 5,
+      "completed_stages": [
+        {
+          "depth": 1,
+          "Z_sizes": [
+            6,
+            7,
+            7
+          ],
+          "F_sizes": [
+            106,
+            113,
+            67
+          ],
+          "intersection_with_exit_language": [
+            70,
+            1
+          ]
+        }
+      ],
+      "first_incomplete_depth": 2,
+      "reason": [
+        "subset cap",
+        2486,
+        20000
+      ]
+    },
+    {
+      "base": 6,
+      "completed_stages": [],
+      "first_incomplete_depth": 1,
+      "reason": [
+        "subset cap",
+        302,
+        20000
+      ]
+    },
+    {
+      "base": 10,
+      "completed_stages": [],
+      "first_incomplete_depth": 1,
+      "reason": [
+        "subset cap",
+        542,
+        20000
+      ]
+    },
+    {
+      "base": 14,
+      "completed_stages": [],
+      "first_incomplete_depth": 1,
+      "reason": [
+        "subset cap",
+        782,
+        20000
+      ]
+    }
+  ]
+}

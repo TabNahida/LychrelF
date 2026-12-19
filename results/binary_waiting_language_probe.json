@@ -1,0 +1,64 @@
+{
+  "schema": "binary-waiting-language-probe-v1",
+  "rows": [
+    {
+      "depth": 1,
+      "status": "counterexample",
+      "visited_distinct_outputs": 4,
+      "input_width": 5,
+      "output": [
+        163,
+        8
+      ],
+      "normalized": [
+        163,
+        8
+      ],
+      "padding": 0
+    },
+    {
+      "depth": 2,
+      "status": "counterexample",
+      "visited_distinct_outputs": 79,
+      "input_width": 13,
+      "output": [
+        106586,
+        17
+      ],
+      "normalized": [
+        20525,
+        15
+      ],
+      "padding": 1
+    },
+    {
+      "depth": 3,
+      "status": "counterexample",
+      "visited_distinct_outputs": 183,
+      "input_width": 16,
+      "output": [
+        1801454,
+        21
+      ],
+      "normalized": [
+        376439,
+        19
+      ],
+      "padding": 1
+    },
+    {
+      "depth": 4,
+      "status": "bounded_inclusion_only",
+      "visited_distinct_outputs": 429,
+      "maximum_input_width": 18,
+      "all_width_inclusion_proved": false
+    }
+  ],
+  "all_gap_padding_proved": false,
+  "source_hashes": {
+    "scripts/explore_binary_waiting_language.py": "794d684f4db29793ed20d9d3f00419d56e8d1d53b2bbfa600e7601f7d40aa164",
+    "lychrelf/binary_reinjection_structure.py": "c34d248ca480a89e8e445ea89b29783936c82cbe9074c8b0c24ab4a9a4d75e24",
+    "lychrelf/binary_variable_returns.py": "e99fb02fa9dfbdf64487c5e640f1189c477dcb6bc7153606546db950b1b08143",
+    "lychrelf/binary_waiting_loops.py": "1a353bec57f3a4b88d63471d7d51aab52a92433dd55a399dcc61525bbe979e56"
+  }
+}

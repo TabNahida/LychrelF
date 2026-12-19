@@ -1,0 +1,59 @@
+{
+  "status": "independent_mathematical_source_and_integer_controls_passed",
+  "one_step": {
+    "bases": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      11
+    ],
+    "all_three_pair_prefixes": 12682,
+    "prefix_status_counts": {
+      "certified": 4626,
+      "needs_interior": 2102,
+      "first_sum_overflow": 5954
+    },
+    "distinct_constructed_retained_words": 151896,
+    "literal_status_counts": {
+      "certified": 55392,
+      "needs_interior": 25200,
+      "first_sum_overflow": 71304
+    },
+    "uncertified_but_defined_words": 20568,
+    "uncertified_and_undefined_words": 4632,
+    "interior_widths": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "exterior_splits": "two opposite extreme splits"
+  },
+  "multiple_steps": {
+    "constructed_temporal_cones": 48148,
+    "fully_certified_cones": 6152,
+    "stopped_unknown": 21204,
+    "stopped_first_overflow": 20792,
+    "certified_literal_step_counts": {
+      "2": 2,
+      "3": 108,
+      "5": 3312,
+      "11": 35076
+    },
+    "maximum_requested_steps": 3,
+    "unknown_returns_last_certified_prefix": true
+  },
+  "all_parameter_claim_basis": "written carry proof, supported by bounded controls",
+  "guards_claimed_necessary": false,
+  "unknown_claimed_undefined": false,
+  "historical_producers_replayed": false,
+  "source_sha256": {
+    "docs/guarded-radial-dynamics-review.md": "681af8c6f66883246bdf4033cf2c4f1f473012622652370941b593ec685af7da",
+    "scripts/review_guarded_radial_dynamics.py": "9341762e210d0286c8f24c041268ee726b1ad2b6c68c0a2ecd1226a9d8166a08",
+    "docs/guarded-radial-dynamics.md": "a9ff8f0b021d363b875649de5520a121927a66e1e53c1d3dcd5fa3381e6bc562",
+    "lychrelf/guarded_radial_dynamics.py": "e88026f5d40b6fdf892685356c520d84b1501e6fab022948c2fcebb3e1a8723b",
+    "tests/test_guarded_radial_dynamics.py": "f0bb39358377a82507536adbe15c317e64fbf6b03880cac561ca4215ab418c32"
+  }
+}

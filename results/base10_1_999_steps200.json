@@ -1,0 +1,129 @@
+{
+  "base": 10,
+  "seed_range_decimal": [
+    1,
+    1000
+  ],
+  "range_stop_exclusive": true,
+  "step_limit": 200,
+  "workers": 2,
+  "pattern_step_limit": 200,
+  "counts": {
+    "palindrome_found": 986,
+    "unresolved_within_limit": 13
+  },
+  "palindrome_step_histogram": {
+    "0": 108,
+    "1": 262,
+    "2": 301,
+    "3": 149,
+    "4": 67,
+    "5": 31,
+    "6": 11,
+    "7": 17,
+    "8": 7,
+    "10": 2,
+    "11": 7,
+    "14": 2,
+    "15": 7,
+    "17": 4,
+    "22": 2,
+    "23": 7,
+    "24": 2
+  },
+  "unresolved": [
+    {
+      "seed_decimal": 196,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 295,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 394,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 493,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 592,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 689,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 89,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 691,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 788,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 89,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 790,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 88,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 879,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 90,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 887,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 89,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 978,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 90,
+      "pattern": null
+    },
+    {
+      "seed_decimal": 986,
+      "status": "unresolved_within_limit",
+      "steps_completed": 200,
+      "final_length": 89,
+      "pattern": null
+    }
+  ],
+  "proved": [],
+  "note": "A finite survivor is not a proof of being a Lychrel number. Seeds may share a trajectory; this scan does not deduplicate them."
+}

@@ -1,0 +1,96 @@
+{
+  "status": "five_row_paper_mathematical_composition_review_passed",
+  "baseline": "results/valuation_three_uniform_checkpoint_verification.json",
+  "baseline_sha256": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+  "preserved_non_overview_direct_bindings": 2300,
+  "preserved_unique_non_overview_paths": 2292,
+  "paper": "docs/odd-valuation-three-five-row-research-continuation.md",
+  "paper_sha256": "34fdac1c63108adb7ff35222d20999ee51390b3de7bfd9604023f9a3bafd6a8e",
+  "review_note": "docs/odd-valuation-three-five-row-paper-review.md",
+  "mathematical_corrections_required": false,
+  "blocking_mathematical_findings": [],
+  "reviewer_authored_finite_and_exceptional_packages": true,
+  "separate_synthesis_composition_review": true,
+  "independent_authorship_review_of_all_underlying_packages": false,
+  "independent_finite_reconstruction": {
+    "status": "saved_endpoint_reconstruction_passed_and_bound",
+    "report": "results/odd_valuation_three_finite_remainder_validation.json",
+    "complete_reconstruction_rerun_here": false,
+    "report_sha256": "4f60cce87d13fe3307b64a55cda5d5fb9c2097202a1e13f3eae3eeecb56c96b9"
+  },
+  "verified_scope_statements": 9,
+  "composition_controls": {
+    "saved_source_bindings_checked": 55,
+    "finite_band_layer_records_read": 12723312,
+    "finite_band_layers_reconstructed_here": 0,
+    "later_critical_stops_arithmetically_disqualified": [
+      2889,
+      46089
+    ],
+    "short_boundary_residual_widths": {
+      "horizon_four": 3,
+      "horizon_five": 4
+    },
+    "D4_width_three_return_horizon": "2L",
+    "D5_extra_possible_horizon": "2L+1",
+    "graph_depth_decrease": "c=2L-4>0",
+    "graph_depth_bounds": [
+      "depth<=H+1+floor(n/c)",
+      "depth>=H+2 implies n>=2L+c*(depth-H-2)"
+    ],
+    "time_zero_prefixes_included": true,
+    "graph_universal_acyclicity_asserted": false,
+    "two_critical_density_margin": "59005406719/2546468929929216",
+    "two_critical_cutoff_margin": "7163/327680",
+    "late_phase_cells": {
+      "0": [
+        64
+      ],
+      "1": [
+        16
+      ],
+      "2": [
+        68,
+        196
+      ],
+      "3": [
+        17,
+        49,
+        81,
+        113,
+        145,
+        177,
+        209,
+        241
+      ]
+    },
+    "late_phase_residue_cases": 32,
+    "second_site_reset_inferred": false
+  },
+  "suggested_nonblocking_clarification": "Horizon five from width2L-1 leaves a width-four residual.",
+  "publication_evidence_condition": "Present-tense complete finite-band independent verification requires the endpoint report to pass.",
+  "historical_producers_or_test_suites_rerun": false,
+  "source_sha256": {
+    "results/valuation_three_uniform_checkpoint_verification.json": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+    "docs/odd-valuation-three-five-row-research-continuation.md": "34fdac1c63108adb7ff35222d20999ee51390b3de7bfd9604023f9a3bafd6a8e",
+    "docs/odd-valuation-three-five-row-paper-review.md": "779d49350e253c1e8f9edba0558fc9add91c5b2d4888aac5f2dae683aa4e8272",
+    "scripts/review_odd_valuation_three_five_row_paper.py": "0c6c8dfaa2aac4d10a6d7860e7f78ecd23a555f1a0794afa3388fcc1943e56a8",
+    "results/odd_valuation_three_finite_remainder_certificate.json": "084956459e1bf845edd32ac9a5f43a356885a1db98fa5dfdb5e771f622bc1d59",
+    "results/odd_valuation_three_exceptional_depth_validation.json": "77fed722078cbf1d9352cb17043545f58026301d2c94e37c796e185b3715d106",
+    "results/odd_valuation_three_fourth_entry_center_filter_review.json": "565de996c2be18c62d6e1e451988304c61aca748e33c53d3ea4853c29a9e59b7",
+    "results/odd_valuation_three_center_return_reduction_review.json": "2badb54c316b8dc119b428dfb6ceaa56a90cb1300b1634c14e337c5b52b58ed0",
+    "results/odd_valuation_three_two_critical_encounter_review.json": "b064ae8bc576ff0d30ca6e9aaed3c5936c740b0a185118762c172559c1f900a4",
+    "docs/odd-valuation-three-finite-remainder.md": "5f7d23253c4ddf750f3175610419f7fd7492c034cf250fea4992a316b5d6382c",
+    "docs/odd-valuation-three-exceptional-depth.md": "ca2acf6fcb2a9caf0ce7752278b156e6b563c694b30e5cd527632843aa3a3157",
+    "docs/odd-valuation-three-fourth-entry-center-filter.md": "fce48c5c56d72ee5fddb511cc22266e420cc5a8e180adca17848b2ee652d03b0",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "docs/odd-valuation-three-center-return-reduction.md": "97cf685c20a2d20ca50df74c761c9102beaab2689bb53287214ad57254e3cea9",
+    "docs/odd-valuation-three-center-return-reduction-review.md": "c9f91c379836d06275aa5b6d2ce79e8519bbf5420805837810b163f4083d1e86",
+    "docs/odd-valuation-three-two-critical-encounter.md": "71a924e16f46cae255eaa5b9a452782960ea3bd29c43f40bbe24aea0fac9ec7e",
+    "docs/odd-valuation-three-two-critical-encounter-review.md": "bb526888ab1dbbcc4626179bbc6be6c49c062c520c474903ab809ec994d49fee",
+    "docs/odd-valuation-three-four-row-cutoff-review.md": "6db14b92c348670513d5f7f9c87ff6d997f51ded002fc56f687e042dde0fe6b4",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "results/odd_valuation_three_finite_remainder_validation.json": "4f60cce87d13fe3307b64a55cda5d5fb9c2097202a1e13f3eae3eeecb56c96b9"
+  }
+}

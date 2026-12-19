@@ -1,0 +1,163 @@
+{
+  "status": "historical_capped_probes_and_unpromoted_small_survey_preserved",
+  "initial_probe": {
+    "log": "results/binary_two_copy_initial_probe.log",
+    "log_sha256": "d3dbb35a5e14f41799e4ab5d66aee7fce378613f38d52b7a7e751ce3b20265d2",
+    "state_cap": 50000,
+    "seconds_per_graph_cap": 15,
+    "cap_semantics": "Checked between full source expansions; the completed successor batch can exceed the nominal cap.",
+    "prototype_script": "from collections import deque\nfrom time import monotonic\nimport sys\nsys.path.insert(0,'/media/data1/Project/Math/LychrelF')\nfrom lychrelf.binary_temporal_boundary import overflow_necklaces,mask\n\ndef fast(overflow,state,leading=False):\n p=len(overflow);c,d,k=state\n for firsta in (0,1):\n  for firstz in ((1,) if leading else (0,1)):\n   stack=[(0,firsta,firstz,0,0,0,0,0,0)]\n   while stack:\n    t,a,z,cc,dd,kk,free,aa,zz=stack.pop()\n    if t==p:\n     if (a,z)!=(firsta,firstz):continue\n     sub=free\n     while True:\n      yield (cc,dd|sub,kk|sub),aa,zz\n      if not sub:break\n      sub=(sub-1)&free\n     continue\n    if leading and z!=1:continue\n    s=a+z;dt=d>>t&1;an=(s+(c>>t&1))&1;cn=cc|((s+(c>>t&1))>>1)<<t\n    aa1=aa|a<<t;zz1=zz|z<<t\n    if overflow[t]:\n     h0=s-2*dt\n     if h0==0:\n      stack.append((t+1,an,k>>t&1,cn,dd,kk,free|1<<t,aa1,zz1))\n     elif h0==1:\n      stack.append((t+1,an,k>>t&1,cn,dd,kk|1<<t,free,aa1,zz1))\n     elif h0==-1:\n      stack.append((t+1,an,k>>t&1,cn,dd|1<<t,kk,free,aa1,zz1))\n    else:\n     for q in(0,1):\n      h=s+q-2*dt\n      if h in (0,1):stack.append((t+1,an,h,cn,dd|q<<t,kk,free,aa1,zz1))\n\ndef probe(word,cap=50000,seconds=15):\n p=len(word);delta=mask(word);allbits=(1<<p)-1\n rotations=[i for i in range(p) if word[i:]+word[:i]==word]\n def canonical(s):\n  return min(tuple(((v>>i)|(v<<(p-i)))&allbits for v in s)for i in rotations)\n start=monotonic();init={canonical(s)for s,_,_ in fast(word,(0,delta,delta),True)}\n seen=set(init);q=deque(sorted(seen));edges=0;expanded=0;adj={};status='complete'\n while q:\n  if len(seen)>cap:status='state_cap';break\n  if monotonic()-start>seconds:status='time_cap';break\n  s=q.popleft();outs=set(canonical(t)for t,_,_ in fast(word,s));adj[s]=outs;edges+=len(outs);expanded+=1\n  for t in sorted(outs):\n   if t not in seen:seen.add(t);q.append(t)\n cyclic=None;maxdepth=None\n if not q:\n  indeg={s:0 for s in seen}\n  for outs in adj.values():\n   for t in outs:indeg[t]+=1\n  todo=deque(s for s in seen if not indeg[s]);depth={s:1 for s in init};visited=0\n  while todo:\n   s=todo.popleft();visited+=1\n   for t in adj[s]:\n    depth[t]=max(depth.get(t,0),depth[s]+1);indeg[t]-=1\n    if not indeg[t]:todo.append(t)\n  cyclic=visited!=len(seen);maxdepth=max(depth.values()) if not cyclic else None\n import json\n print(json.dumps(dict(p=p,g=sum(word),word=''.join(map(str,word)),sym=len(rotations),initial=len(init),states=len(seen),expanded=expanded,edges=edges,remaining=len(q),status=status,cyclic=cyclic,maxdepth=maxdepth,seconds=monotonic()-start)),flush=True)\n\nif __name__=='__main__':\n from lychrelf.binary_temporal_boundary import radial_edges\n for word in [(0,1),(0,1,1,1),(0,1,0,1,0,1,1,1)]:\n  de=mask(word)\n  states=list({s for s,_,_ in radial_edges(word,(0,de,de),leading=True)})\n  for s in states:\n   assert set(fast(word,s))==set(radial_edges(word,s))\n print('initial comparisons passed',flush=True)\n for p in (16,18,20,22):\n  words=overflow_necklaces(p,12)\n  print('period',p,'necklaces',len(words),flush=True)\n  for w in words:probe(w)\n",
+    "incomplete_rows": [
+      {
+        "overflow": "010101010111011111",
+        "period": 18,
+        "discovered_states": 50203,
+        "expanded_states": 25974,
+        "unexpanded_states": 24229
+      },
+      {
+        "overflow": "0101010101010101010111",
+        "period": 22,
+        "discovered_states": 51373,
+        "expanded_states": 22439,
+        "unexpanded_states": 28934
+      }
+    ]
+  },
+  "subsequent_prototype_retries": {
+    "state_cap": 1000000,
+    "seconds_per_graph_cap": 20,
+    "reported_complete_rows": [
+      {
+        "period": 18,
+        "overflow": "010101010111011111",
+        "states": 103875,
+        "edges": 103363,
+        "maximum_width": 11
+      },
+      {
+        "period": 22,
+        "overflow": "0101010101010101010111",
+        "states": 546893,
+        "edges": 576061,
+        "maximum_width": 20
+      }
+    ],
+    "scope": "These intermediate summaries are superseded as proof evidence by the complete durable certificate and independent validator."
+  },
+  "small_period_survey": {
+    "log": "results/binary_temporal_small_survey.jsonl",
+    "log_sha256": "6f3e404d67afcdf9c3fc0cf6661176931a970fd8f533f7484e6ebd539ab7324f",
+    "periods": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "growths": "Every integer g with p/2 < g <= p.",
+    "state_cap": 100000,
+    "seconds_per_graph_cap": 5,
+    "rows": [
+      {
+        "period": 2,
+        "overflow_necklaces": 1,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 2,
+        "total_quotient_states": 3
+      },
+      {
+        "period": 4,
+        "overflow_necklaces": 2,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 5,
+        "total_quotient_states": 51
+      },
+      {
+        "period": 6,
+        "overflow_necklaces": 3,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 4,
+        "total_quotient_states": 52
+      },
+      {
+        "period": 8,
+        "overflow_necklaces": 5,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 6,
+        "total_quotient_states": 410
+      },
+      {
+        "period": 10,
+        "overflow_necklaces": 7,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 10,
+        "total_quotient_states": 1338
+      },
+      {
+        "period": 12,
+        "overflow_necklaces": 13,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 13,
+        "total_quotient_states": 8472
+      },
+      {
+        "period": 14,
+        "overflow_necklaces": 19,
+        "all_reported_complete_acyclic": true,
+        "maximum_matching_outer_width": 19,
+        "total_quotient_states": 45508
+      }
+    ],
+    "scope": "Exploratory generator results only; full graphs were not archived or independently promoted in this checkpoint. These finite observations do not prove an all-period theorem."
+  },
+  "aggregate_identity_counterexamples": {
+    "overflow": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "source_artifact": "results/binary_temporal_boundaries.json",
+    "E_definition": "popcount(d)-popcount(k)",
+    "increase": {
+      "source": [
+        83,
+        207,
+        224
+      ],
+      "target": [
+        83,
+        205,
+        16
+      ],
+      "low_mask": 31,
+      "high_mask": 195,
+      "E": 3,
+      "E_next": 4
+    },
+    "decrease": {
+      "source": [
+        154,
+        67,
+        128
+      ],
+      "target": [
+        138,
+        71,
+        168
+      ],
+      "low_mask": 226,
+      "high_mask": 9,
+      "E": 2,
+      "E_next": 1
+    },
+    "scope": "Both are exact edges of a previously independently certified reachable graph. Therefore E is neither nonincreasing nor nondecreasing."
+  }
+}

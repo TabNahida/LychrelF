@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "critical_control_bases": 38,
+  "complete_deeper_graphs": 44,
+  "third_layer_nonempty_bases": [
+    5,
+    51,
+    767
+  ],
+  "literal_three_map_witness_verified": true,
+  "fourth_depth_landmark_witness_is_prefix_only": true,
+  "certificate_sha256": "a014cb34d25302c3d49b79fb9e4bc86b991c3ff484ad271c738bd844c4571ed2",
+  "checkpoint": "results/recurrence_checkpoint_verification.json",
+  "checkpoint_sha256": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+  "preserved_non_overview_bindings": 1351,
+  "source_hashes": {
+    "docs/odd-deeper-preimage-transfer.md": "3fa4d2522886c9d6cd687f195fb3ff644ba9fc57c387dd07da05d5224beb290c",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "lychrelf/critical_odd_growth.py": "2cdf97fddb0e3ccd6a0eb026afc0d45938fe97ea1647c9d0bc9bacb6ec008f0f",
+    "lychrelf/odd_auxiliary_growth.py": "7791c504a4dc17fad85d41e8dd9b36282a6b9e40adad4ed9e00cdc66eb2b9f85",
+    "lychrelf/odd_deeper_preimage_transfer.py": "a0981ce603c98ae2058ca2c37baeda8a936ecce6dc0663e9476398d67ab44eb3",
+    "lychrelf/odd_repeated_preimage_strips.py": "771accb555e11e65ac52da56f918dbc2d69b2d58934d4624bf0e34b3c9519ee7",
+    "lychrelf/stationary_arithmetic_classification.py": "0fa4fae08b9013a55613d74d82df265920f6290421b71bb49bce90dc586ff1ae",
+    "results/recurrence_checkpoint_verification.json": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+    "scripts/certify_odd_deeper_preimage_transfer.py": "65cbf308be3519352fab64016aca41702e4e17a57b7d63cd8a9449697ea55685",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_critical_odd_growth.py": "ed4d5d4f47ec070302b3e25f2260c4596541139f7ad868372aeacb76b189a865",
+    "scripts/validate_odd_deeper_preimage_transfer.py": "3a7c948afc3231771eabbaf02c5d9a5443d9b874919f7fdb1da14080f458dae5",
+    "scripts/validate_odd_repeated_preimage_strips.py": "3322d118ef3574037d1a255b637fae6407f971bc70f57413472a3b5c1eeaf5a4",
+    "tests/test_odd_deeper_preimage_transfer.py": "c260084bca7c4fcf328b4c9b8411a18009642ab33221e530fee0aca511e6e08b"
+  }
+}

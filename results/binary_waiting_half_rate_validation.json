@@ -1,0 +1,163 @@
+{
+  "status": "binary_waiting_half_rate_independently_verified",
+  "preserved_non_overview_bindings": 934,
+  "imports_new_producer_or_package_arithmetic": false,
+  "forward_equivalences": [
+    {
+      "operation": "L",
+      "alpha": 0,
+      "nfa_states": 6,
+      "nonempty_subsets": 5,
+      "minimal_dfa_states": 5,
+      "equivalence_product_states": 6,
+      "explicit_terminal_symbols_checked": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "operation": "P",
+      "alpha": 1,
+      "nfa_states": 30,
+      "nonempty_subsets": 47,
+      "minimal_dfa_states": 47,
+      "equivalence_product_states": 48,
+      "explicit_terminal_symbols_checked": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "operation": "L",
+      "alpha": 0,
+      "nfa_states": 142,
+      "nonempty_subsets": 1177,
+      "minimal_dfa_states": 105,
+      "equivalence_product_states": 1178,
+      "explicit_terminal_symbols_checked": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "operation": "P",
+      "alpha": 1,
+      "nfa_states": 430,
+      "nonempty_subsets": 3285,
+      "minimal_dfa_states": 425,
+      "equivalence_product_states": 3286,
+      "explicit_terminal_symbols_checked": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "backward_equivalences": [
+    {
+      "nfa": 10,
+      "subset": 6,
+      "reduced": 3,
+      "equivalence_product_states": 7,
+      "complete": true
+    },
+    {
+      "nfa": 6,
+      "subset": 5,
+      "reduced": 4,
+      "equivalence_product_states": 6,
+      "complete": true
+    },
+    {
+      "nfa": 562,
+      "subset": 326,
+      "reduced": 260,
+      "equivalence_product_states": 327,
+      "complete": true
+    },
+    {
+      "nfa": 830,
+      "subset": 1257,
+      "reduced": 1038,
+      "equivalence_product_states": 1258,
+      "complete": true
+    },
+    {
+      "nfa": 1693,
+      "subset": 1248,
+      "reduced": 793,
+      "equivalence_product_states": 1249,
+      "complete": true
+    },
+    {
+      "nfa": 2086,
+      "subset": 3002,
+      "reduced": 707,
+      "equivalence_product_states": 3003,
+      "complete": true
+    }
+  ],
+  "derived_language_equivalences": [
+    {
+      "product_states": 428,
+      "equivalence_states": 429
+    },
+    {
+      "product_states": 4,
+      "equivalence_states": 5
+    },
+    {
+      "product_states": 707,
+      "equivalence_states": 708
+    }
+  ],
+  "base_disjointness": {
+    "states": 3,
+    "complete_edges": 2,
+    "accepting_states": 0,
+    "empty": true
+  },
+  "invariant_disjointness": {
+    "states": 5,
+    "complete_edges": 4,
+    "accepting_states": 0,
+    "empty": true
+  },
+  "uniform_half_rate_proved": true,
+  "normalized_width_bound_proved": true,
+  "every_infinite_wait_eventually_normalized_periodic": true,
+  "all_normalized_cycles_have_period_two_asserted": false,
+  "finite_controls": {
+    "initial_middles": 8191,
+    "successful_raw_wait_prefixes": 16947,
+    "complete_fate_counts": {
+      "first_carry_failure": 4159,
+      "reset": 2966,
+      "infinite_wait": 1066
+    },
+    "named_fates": 4
+  },
+  "checkpoint": "results/padding_checkpoint_verification.json",
+  "checkpoint_sha256": "17d01c35435141e04466e49ebf005b7ece1fbf76a2250e5f73ca05479b352091",
+  "certificate": "results/binary_waiting_half_rate_certificate.json.gz",
+  "certificate_sha256": "13fbcbc553bf611124b25463766eaec72f7257dd99e76919ae96ca9f22b7c2b3",
+  "source_hashes": {
+    "results/padding_checkpoint_verification.json": "17d01c35435141e04466e49ebf005b7ece1fbf76a2250e5f73ca05479b352091",
+    "lychrelf/binary_waiting_half_rate.py": "9fff8ebc5d02b148ad981a9b3957f6362d0b7ec8cc02ee1dbb2a1471c38ef0bf",
+    "lychrelf/binary_backward_padding.py": "c6323a6fdf37a1d8ccc933cfcf09102dae87caef3feb905a0ed79784c4061d75",
+    "lychrelf/binary_output_language.py": "1f6f87ec989a43de450db159ae34ce250d2126cd94a345323c7f886506ebe372",
+    "lychrelf/binary_waiting_loops.py": "1a353bec57f3a4b88d63471d7d51aab52a92433dd55a399dcc61525bbe979e56",
+    "lychrelf/binary_variable_returns.py": "e99fb02fa9dfbdf64487c5e640f1189c477dcb6bc7153606546db950b1b08143",
+    "docs/binary-waiting-half-rate.md": "ce9854680311ce474bf7160694d49a3bd8839d6f5adf5c2c0aea937d163d9d15",
+    "tests/test_binary_waiting_half_rate.py": "5b6b2bba86102fe944967b646fb5679c46f28978cfe7717d638ee668c3f48c4f",
+    "scripts/certify_binary_waiting_half_rate.py": "537e238c337bddb5ab15a3800b4c4b14a0b64e601696a59b95b098b08030af99",
+    "scripts/validate_binary_output_language.py": "3d4b1e399a5433abd37170edf80e446bb0e8ab1d4c7aa6fdac54044e828a1912",
+    "scripts/validate_binary_backward_padding.py": "b125567c3c46181ebd0eeef428d7fefa8278894f013be3bd7ba86db1fd8f0472",
+    "docs/binary-waiting-attractor.md": "7771cccba4ee69adfc06d083fea9ff8f07c1cee7bb1cf7904b7a061f51635d2d",
+    "docs/binary-waiting-loops.md": "6994ee7cff848e363e88ff7aebc134cbf32cf8e7107ea0437635235ab0560128",
+    "scripts/validate_binary_waiting_half_rate.py": "17d915c7fea98ae4c9ea7dc5224467dc1e04797606b8b04b451b295dc007f660"
+  }
+}

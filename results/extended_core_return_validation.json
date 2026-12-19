@@ -1,0 +1,941 @@
+{
+  "status": "independent_extended_core_search_validation_passed",
+  "sources_sha256": {
+    "results/extended_core_return_search.json": "95629bc91a7200d53e9953326aa0fdb18e9d8a1bf5ad53879500cab7e1b4b093",
+    "lychrelf/core_return_recurrence.py": "839d18bcb0ecaa9113de3415fb09c94df3cae0483f6a7b26f9c1936fcfbfece1",
+    "scripts/validate_extended_core_search.py": "a2ff5a48af6bbd78593faaeee36f370f1146e2e8032c591894ef5574e57d2714"
+  },
+  "arbitrary_state_exhaustive_bases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "arbitrary_states_checked": 98304,
+  "arbitrary_state_outdegree_histogram": {
+    "0": 66712,
+    "1": 1440,
+    "2": 11440,
+    "3": 864,
+    "4": 17848
+  },
+  "large_base_sampled_and_boundary_states_checked": 417792,
+  "sharpness_examples": {
+    "four_successors": {
+      "base": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "edges": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          0,
+          1,
+          false
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          0,
+          1,
+          false
+        ],
+        [
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          1,
+          0,
+          false
+        ],
+        [
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          1,
+          0,
+          false
+        ]
+      ]
+    }
+  },
+  "selected_graph_prefixes_rebuilt_with_256_carry_enumeration": 115,
+  "states_independently_rebuilt": 132335,
+  "edges_independently_rebuilt": 135345,
+  "outer_selection_independently_checked_by_scalar_recurrence": 167,
+  "per_base": [
+    {
+      "base": 2,
+      "states_verified": 4,
+      "edges_verified": 13,
+      "minimum_core_width": 2,
+      "complete_graph": false
+    },
+    {
+      "base": 14,
+      "states_verified": 27,
+      "edges_verified": 27,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 26,
+      "states_verified": 16,
+      "edges_verified": 32,
+      "minimum_core_width": 3,
+      "complete_graph": false
+    },
+    {
+      "base": 38,
+      "states_verified": 48,
+      "edges_verified": 51,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 50,
+      "states_verified": 100,
+      "edges_verified": 150,
+      "minimum_core_width": 7,
+      "complete_graph": false
+    },
+    {
+      "base": 62,
+      "states_verified": 84,
+      "edges_verified": 84,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 86,
+      "states_verified": 26,
+      "edges_verified": 26,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 98,
+      "states_verified": 394,
+      "edges_verified": 622,
+      "minimum_core_width": 14,
+      "complete_graph": false
+    },
+    {
+      "base": 110,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 146,
+      "states_verified": 48,
+      "edges_verified": 92,
+      "minimum_core_width": 5,
+      "complete_graph": false
+    },
+    {
+      "base": 170,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 182,
+      "states_verified": 60,
+      "edges_verified": 60,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 194,
+      "states_verified": 84,
+      "edges_verified": 84,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 206,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 218,
+      "states_verified": 52,
+      "edges_verified": 52,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 230,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 242,
+      "states_verified": 2334,
+      "edges_verified": 2334,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 254,
+      "states_verified": 52,
+      "edges_verified": 52,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 266,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 278,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 290,
+      "states_verified": 96,
+      "edges_verified": 96,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 302,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 326,
+      "states_verified": 40,
+      "edges_verified": 40,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 350,
+      "states_verified": 3770,
+      "edges_verified": 3789,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 410,
+      "states_verified": 44,
+      "edges_verified": 44,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 422,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 434,
+      "states_verified": 2308,
+      "edges_verified": 2324,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 458,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 470,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 494,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 506,
+      "states_verified": 60,
+      "edges_verified": 60,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 518,
+      "states_verified": 260,
+      "edges_verified": 260,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 530,
+      "states_verified": 1570,
+      "edges_verified": 1573,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 542,
+      "states_verified": 44,
+      "edges_verified": 44,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 590,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 602,
+      "states_verified": 80,
+      "edges_verified": 80,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 626,
+      "states_verified": 192,
+      "edges_verified": 192,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 638,
+      "states_verified": 76,
+      "edges_verified": 76,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 650,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 662,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 674,
+      "states_verified": 100,
+      "edges_verified": 100,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 686,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 698,
+      "states_verified": 100,
+      "edges_verified": 100,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 710,
+      "states_verified": 52,
+      "edges_verified": 52,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 722,
+      "states_verified": 2312,
+      "edges_verified": 2312,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 734,
+      "states_verified": 80,
+      "edges_verified": 80,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 746,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 758,
+      "states_verified": 60,
+      "edges_verified": 60,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 782,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 806,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 830,
+      "states_verified": 112,
+      "edges_verified": 112,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 854,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 866,
+      "states_verified": 2212,
+      "edges_verified": 2212,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 890,
+      "states_verified": 84,
+      "edges_verified": 84,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 914,
+      "states_verified": 422,
+      "edges_verified": 422,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 926,
+      "states_verified": 68,
+      "edges_verified": 68,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 938,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 950,
+      "states_verified": 34396,
+      "edges_verified": 35881,
+      "minimum_core_width": 150,
+      "complete_graph": false
+    },
+    {
+      "base": 962,
+      "states_verified": 84,
+      "edges_verified": 84,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 986,
+      "states_verified": 52,
+      "edges_verified": 52,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1010,
+      "states_verified": 268,
+      "edges_verified": 352,
+      "minimum_core_width": 15,
+      "complete_graph": false
+    },
+    {
+      "base": 1022,
+      "states_verified": 64,
+      "edges_verified": 64,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1034,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1046,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1058,
+      "states_verified": 1508,
+      "edges_verified": 1508,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1082,
+      "states_verified": 5578,
+      "edges_verified": 5581,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1094,
+      "states_verified": 40,
+      "edges_verified": 40,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1106,
+      "states_verified": 140,
+      "edges_verified": 152,
+      "minimum_core_width": 12,
+      "complete_graph": false
+    },
+    {
+      "base": 1118,
+      "states_verified": 92,
+      "edges_verified": 92,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1130,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1142,
+      "states_verified": 68,
+      "edges_verified": 68,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1154,
+      "states_verified": 1632,
+      "edges_verified": 1632,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1166,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1214,
+      "states_verified": 108,
+      "edges_verified": 108,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1226,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1238,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1262,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1286,
+      "states_verified": 36,
+      "edges_verified": 68,
+      "minimum_core_width": 7,
+      "complete_graph": false
+    },
+    {
+      "base": 1310,
+      "states_verified": 44,
+      "edges_verified": 44,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1334,
+      "states_verified": 976,
+      "edges_verified": 976,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1346,
+      "states_verified": 216,
+      "edges_verified": 216,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1358,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1406,
+      "states_verified": 156,
+      "edges_verified": 156,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1418,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1430,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1442,
+      "states_verified": 120,
+      "edges_verified": 120,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1466,
+      "states_verified": 152,
+      "edges_verified": 152,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1478,
+      "states_verified": 284,
+      "edges_verified": 284,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1490,
+      "states_verified": 276,
+      "edges_verified": 276,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1502,
+      "states_verified": 3452,
+      "edges_verified": 3516,
+      "minimum_core_width": 95,
+      "complete_graph": false
+    },
+    {
+      "base": 1514,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1538,
+      "states_verified": 1320,
+      "edges_verified": 1484,
+      "minimum_core_width": 30,
+      "complete_graph": false
+    },
+    {
+      "base": 1550,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1598,
+      "states_verified": 148,
+      "edges_verified": 148,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1610,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1634,
+      "states_verified": 27364,
+      "edges_verified": 28136,
+      "minimum_core_width": 186,
+      "complete_graph": false
+    },
+    {
+      "base": 1646,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1658,
+      "states_verified": 208,
+      "edges_verified": 208,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1670,
+      "states_verified": 52,
+      "edges_verified": 52,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1682,
+      "states_verified": 2360,
+      "edges_verified": 2360,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1706,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1718,
+      "states_verified": 152,
+      "edges_verified": 152,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1730,
+      "states_verified": 84,
+      "edges_verified": 84,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1742,
+      "states_verified": 24,
+      "edges_verified": 24,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1766,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1778,
+      "states_verified": 292,
+      "edges_verified": 292,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1814,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1826,
+      "states_verified": 96,
+      "edges_verified": 96,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1874,
+      "states_verified": 116,
+      "edges_verified": 116,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1886,
+      "states_verified": 2014,
+      "edges_verified": 2014,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1898,
+      "states_verified": 32,
+      "edges_verified": 32,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1922,
+      "states_verified": 164,
+      "edges_verified": 164,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1946,
+      "states_verified": 44,
+      "edges_verified": 44,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1958,
+      "states_verified": 28,
+      "edges_verified": 28,
+      "minimum_core_width": null,
+      "complete_graph": true
+    },
+    {
+      "base": 1970,
+      "states_verified": 29584,
+      "edges_verified": 29590,
+      "minimum_core_width": null,
+      "complete_graph": true
+    }
+  ],
+  "accepted_bases": [
+    2,
+    26,
+    50,
+    98,
+    146,
+    950,
+    1010,
+    1106,
+    1286,
+    1502,
+    1538,
+    1634
+  ],
+  "scope": "Exact two-map core return with the specified outer shell, in the recorded base range."
+}

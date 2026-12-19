@@ -1,0 +1,224 @@
+{
+  "status": "mixed_core_tail_separation_finite_audit_passed",
+  "proof_document": "docs/base1286-mixed-tail-separation.md",
+  "script": "scripts/check_base1286_tail_separation.py",
+  "symbol_palindromes_checked": 45,
+  "even_phase_invariants_checked": 90,
+  "maximum_symbol_width": 7,
+  "maximum_core_width_checked": 133,
+  "core_counts_by_width": {
+    "7": 1,
+    "24": 1,
+    "25": 1,
+    "41": 1,
+    "43": 1,
+    "58": 1,
+    "59": 1,
+    "60": 1,
+    "61": 1,
+    "75": 1,
+    "77": 2,
+    "79": 1,
+    "92": 1,
+    "93": 1,
+    "94": 2,
+    "95": 2,
+    "96": 1,
+    "97": 1,
+    "109": 1,
+    "111": 3,
+    "113": 3,
+    "115": 1,
+    "126": 1,
+    "127": 1,
+    "128": 3,
+    "129": 3,
+    "130": 3,
+    "131": 3,
+    "132": 1,
+    "133": 1
+  },
+  "examples": [
+    {
+      "symbols": "",
+      "core_width": 7
+    },
+    {
+      "symbols": "A",
+      "core_width": 24
+    },
+    {
+      "symbols": "B",
+      "core_width": 25
+    },
+    {
+      "symbols": "AA",
+      "core_width": 41
+    },
+    {
+      "symbols": "BB",
+      "core_width": 43
+    },
+    {
+      "symbols": "AAA",
+      "core_width": 58
+    },
+    {
+      "symbols": "BAB",
+      "core_width": 60
+    },
+    {
+      "symbols": "ABA",
+      "core_width": 59
+    },
+    {
+      "symbols": "BBB",
+      "core_width": 61
+    },
+    {
+      "symbols": "AAAA",
+      "core_width": 75
+    },
+    {
+      "symbols": "BAAB",
+      "core_width": 77
+    },
+    {
+      "symbols": "ABBA",
+      "core_width": 77
+    },
+    {
+      "symbols": "BBBB",
+      "core_width": 79
+    },
+    {
+      "symbols": "AAAAA",
+      "core_width": 92
+    },
+    {
+      "symbols": "BAAAB",
+      "core_width": 94
+    },
+    {
+      "symbols": "ABABA",
+      "core_width": 94
+    },
+    {
+      "symbols": "BBABB",
+      "core_width": 96
+    },
+    {
+      "symbols": "AABAA",
+      "core_width": 93
+    },
+    {
+      "symbols": "BABAB",
+      "core_width": 95
+    },
+    {
+      "symbols": "ABBBA",
+      "core_width": 95
+    },
+    {
+      "symbols": "BBBBB",
+      "core_width": 97
+    },
+    {
+      "symbols": "AAAAAA",
+      "core_width": 109
+    },
+    {
+      "symbols": "BAAAAB",
+      "core_width": 111
+    },
+    {
+      "symbols": "ABAABA",
+      "core_width": 111
+    },
+    {
+      "symbols": "BBAABB",
+      "core_width": 113
+    },
+    {
+      "symbols": "AABBAA",
+      "core_width": 111
+    },
+    {
+      "symbols": "BABBAB",
+      "core_width": 113
+    },
+    {
+      "symbols": "ABBBBA",
+      "core_width": 113
+    },
+    {
+      "symbols": "BBBBBB",
+      "core_width": 115
+    },
+    {
+      "symbols": "AAAAAAA",
+      "core_width": 126
+    },
+    {
+      "symbols": "BAAAAAB",
+      "core_width": 128
+    },
+    {
+      "symbols": "ABAAABA",
+      "core_width": 128
+    },
+    {
+      "symbols": "BBAAABB",
+      "core_width": 130
+    },
+    {
+      "symbols": "AABABAA",
+      "core_width": 128
+    },
+    {
+      "symbols": "BABABAB",
+      "core_width": 130
+    },
+    {
+      "symbols": "ABBABBA",
+      "core_width": 130
+    },
+    {
+      "symbols": "BBBABBB",
+      "core_width": 132
+    },
+    {
+      "symbols": "AAABAAA",
+      "core_width": 127
+    },
+    {
+      "symbols": "BAABAAB",
+      "core_width": 129
+    },
+    {
+      "symbols": "ABABABA",
+      "core_width": 129
+    },
+    {
+      "symbols": "BBABABB",
+      "core_width": 131
+    },
+    {
+      "symbols": "AABBBAA",
+      "core_width": 129
+    },
+    {
+      "symbols": "BABBBAB",
+      "core_width": 131
+    },
+    {
+      "symbols": "ABBBBBA",
+      "core_width": 131
+    },
+    {
+      "symbols": "BBBBBBB",
+      "core_width": 133
+    }
+  ],
+  "scope": "Finite arithmetic audit; unrestricted pairwise exact-tail separation and generating function use the proof document."
+}

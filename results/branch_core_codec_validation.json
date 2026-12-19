@@ -1,0 +1,177 @@
+{
+  "certificate_sha256": "83a0113610042b3bb0af4466323b8c96f75655bcd7d129542f18a050dd7fded5",
+  "source_sha256": "9efa9b225a1d6c94390e00fc9a2872954cdb03d203cd69887f2aaa953d910e8b",
+  "rows": [
+    {
+      "base": 50,
+      "original_graph": {
+        "base": 50,
+        "states_checked": 1814,
+        "edges_checked": 2012,
+        "count_coefficients_checked": 18,
+        "first_single_seed_count_failure": 17,
+        "words_at_first_failure_checked": 2
+      },
+      "compression": {
+        "junctions": 24,
+        "paths": 50,
+        "terminal_productions": 12,
+        "covered_useful_states": 174,
+        "covered_useful_edges": 200
+      },
+      "exact_count_coefficients": 101,
+      "literal_exhaustion_width": 60,
+      "literal_round_trips_and_integer_returns": 3673,
+      "long_code_checks": 30,
+      "maximum_long_code_width": 521,
+      "free_word_obstruction": {
+        "first_positive_reciprocal_degree": 11,
+        "reciprocal_prefix": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "forced_alphabet_weights": {
+          "1": 1,
+          "10": 1
+        },
+        "contradiction_width": 18,
+        "actual_count": 2,
+        "forced_free_word_count": 3
+      }
+    },
+    {
+      "base": 98,
+      "original_graph": {
+        "base": 98,
+        "states_checked": 18732,
+        "edges_checked": 19414,
+        "count_coefficients_checked": 37,
+        "first_single_seed_count_failure": 36,
+        "words_at_first_failure_checked": 2
+      },
+      "compression": {
+        "junctions": 60,
+        "paths": 122,
+        "terminal_productions": 52,
+        "covered_useful_states": 818,
+        "covered_useful_edges": 880
+      },
+      "exact_count_coefficients": 101,
+      "literal_exhaustion_width": 60,
+      "literal_round_trips_and_integer_returns": 717,
+      "long_code_checks": 30,
+      "maximum_long_code_width": 1545,
+      "free_word_obstruction": {
+        "first_positive_reciprocal_degree": 23,
+        "reciprocal_prefix": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "forced_alphabet_weights": {
+          "1": 1,
+          "22": 1
+        },
+        "contradiction_width": 37,
+        "actual_count": 2,
+        "forced_free_word_count": 3
+      }
+    },
+    {
+      "base": 1286,
+      "original_graph": {
+        "base": 1286,
+        "states_checked": 8532,
+        "edges_checked": 8642,
+        "count_coefficients_checked": 34,
+        "first_single_seed_count_failure": 33,
+        "words_at_first_failure_checked": 12
+      },
+      "compression": {
+        "junctions": 18,
+        "paths": 36,
+        "terminal_productions": 20,
+        "covered_useful_states": 184,
+        "covered_useful_edges": 202
+      },
+      "exact_count_coefficients": 101,
+      "literal_exhaustion_width": 60,
+      "literal_round_trips_and_integer_returns": 2408,
+      "long_code_checks": 30,
+      "maximum_long_code_width": 1326,
+      "free_word_obstruction": {
+        "first_positive_reciprocal_degree": 27,
+        "reciprocal_prefix": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          1
+        ],
+        "forced_alphabet_weights": {
+          "1": 1,
+          "17": 1,
+          "26": 1
+        },
+        "contradiction_width": 34,
+        "actual_count": 13,
+        "forced_free_word_count": 14
+      }
+    }
+  ],
+  "interpretation": "Complete graph and path-cover proofs are all-width; literal and integer audits are bounded."
+}

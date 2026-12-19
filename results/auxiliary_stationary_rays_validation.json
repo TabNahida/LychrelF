@@ -1,0 +1,55 @@
+{
+  "status": "auxiliary_stationary_rays_independently_verified",
+  "checkpoint": "results/center_padding_checkpoint_verification.json",
+  "checkpoint_sha256": "d16b0745cce38d2dfbd1b7d871aa47380bc08061bb2de1f874d6f41889623e62",
+  "preserved_non_overview_bindings": 1127,
+  "imports_producer_arithmetic": false,
+  "symbolic_coordinate_checks": {
+    "unbounded_affine_identities_checked": 9,
+    "sufficient_progressions_checked": 3,
+    "all_parameter_live_state_lemma_bound_to_frozen_document": true,
+    "edge_sufficiency_padding_and_buffer_proofs_bound_to_new_document": true,
+    "finite_base_cutoff_used_as_proof": false
+  },
+  "complete_graphs": 100,
+  "fixed_states": 12998,
+  "fixed_edges": 12914,
+  "positive_bases": 58,
+  "exact_root_paddings": 58,
+  "complete_phase_graphs": 58,
+  "phase_states": 8132,
+  "phase_edges": 8132,
+  "all_odd_bases_classified": true,
+  "all_finite_centers_two_branch_padding_identity": true,
+  "arbitrary_center_one_pair_loss": true,
+  "source_domain_equivalence_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "finite_census_used_as_all_base_proof": false,
+  "literal_controls": {
+    "bases": [
+      5,
+      9,
+      13,
+      19,
+      29,
+      49
+    ],
+    "center_widths": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "padding_controls": 120,
+    "branch_counts": [
+      84,
+      36
+    ],
+    "guaranteed_duration_inputs": 72,
+    "guaranteed_maps_replayed": 352,
+    "finite_controls_used_as_unbounded_proof": false
+  },
+  "certificate": "results/auxiliary_stationary_rays_certificate.json.gz",
+  "certificate_sha256": "fb64a96b3e90f0fe2ec1cfe6275fe4eb42d62a9adce086608a7396ffae528e7a"
+}

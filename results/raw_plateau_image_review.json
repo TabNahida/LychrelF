@@ -1,0 +1,230 @@
+{
+  "status": "independent_scalar_raw_plateau_image_membership_verified",
+  "scope": "Exact finite membership comparison in two small bases, depths 1..3 and output widths 2..6; no normalization, padding closure, or all-width inference from these examples.",
+  "sources_sha256": {
+    "lychrelf/raw_plateau_images.py": "00074fcdc7eb216c6b66c618d24374804b50d68edb304b230643a9f4c704261e",
+    "lychrelf/repeated_core_images.py": "73035e723b19202ff1c7d07631da46c90e5aa9fa9374e94342f36794436c2c06",
+    "lychrelf/core_exact_image.py": "8eb6c98a24751b6064a8dbf0db22b3578801616252c166b249d97e2c050a4ccd",
+    "lychrelf/core_image_language.py": "43097f03382a48c59cec2d6fc75b008fab0f516c12128ee198f7127e04fce195",
+    "scripts/review_raw_plateau_images.py": "addec4956d4571f3eef534f176b9c8f4a5a8bd295abb7790f041b12e5e3f4cff"
+  },
+  "low_one_targets_checked": 29079,
+  "rows": [
+    {
+      "base": 3,
+      "raw_predecessor_depth": 1,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": 1,
+          "low_one_targets_checked": 3,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 2,
+          "low_one_targets_checked": 9,
+          "accepted_targets": 1
+        },
+        {
+          "output_width": 4,
+          "input_width": 3,
+          "low_one_targets_checked": 27,
+          "accepted_targets": 2
+        },
+        {
+          "output_width": 5,
+          "input_width": 4,
+          "low_one_targets_checked": 81,
+          "accepted_targets": 6
+        },
+        {
+          "output_width": 6,
+          "input_width": 5,
+          "low_one_targets_checked": 243,
+          "accepted_targets": 10
+        }
+      ]
+    },
+    {
+      "base": 3,
+      "raw_predecessor_depth": 2,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": 0,
+          "low_one_targets_checked": 3,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 1,
+          "low_one_targets_checked": 9,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 4,
+          "input_width": 2,
+          "low_one_targets_checked": 27,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 5,
+          "input_width": 3,
+          "low_one_targets_checked": 81,
+          "accepted_targets": 1
+        },
+        {
+          "output_width": 6,
+          "input_width": 4,
+          "low_one_targets_checked": 243,
+          "accepted_targets": 2
+        }
+      ]
+    },
+    {
+      "base": 3,
+      "raw_predecessor_depth": 3,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": -1,
+          "low_one_targets_checked": 3,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 0,
+          "low_one_targets_checked": 9,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 4,
+          "input_width": 1,
+          "low_one_targets_checked": 27,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 5,
+          "input_width": 2,
+          "low_one_targets_checked": 81,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 6,
+          "input_width": 3,
+          "low_one_targets_checked": 243,
+          "accepted_targets": 1
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "raw_predecessor_depth": 1,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": 1,
+          "low_one_targets_checked": 6,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 2,
+          "low_one_targets_checked": 36,
+          "accepted_targets": 3
+        },
+        {
+          "output_width": 4,
+          "input_width": 3,
+          "low_one_targets_checked": 216,
+          "accepted_targets": 5
+        },
+        {
+          "output_width": 5,
+          "input_width": 4,
+          "low_one_targets_checked": 1296,
+          "accepted_targets": 33
+        },
+        {
+          "output_width": 6,
+          "input_width": 5,
+          "low_one_targets_checked": 7776,
+          "accepted_targets": 60
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "raw_predecessor_depth": 2,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": 0,
+          "low_one_targets_checked": 6,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 1,
+          "low_one_targets_checked": 36,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 4,
+          "input_width": 2,
+          "low_one_targets_checked": 216,
+          "accepted_targets": 2
+        },
+        {
+          "output_width": 5,
+          "input_width": 3,
+          "low_one_targets_checked": 1296,
+          "accepted_targets": 4
+        },
+        {
+          "output_width": 6,
+          "input_width": 4,
+          "low_one_targets_checked": 7776,
+          "accepted_targets": 12
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "raw_predecessor_depth": 3,
+      "widths": [
+        {
+          "output_width": 2,
+          "input_width": -1,
+          "low_one_targets_checked": 6,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 3,
+          "input_width": 0,
+          "low_one_targets_checked": 36,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 4,
+          "input_width": 1,
+          "low_one_targets_checked": 216,
+          "accepted_targets": 0
+        },
+        {
+          "output_width": 5,
+          "input_width": 2,
+          "low_one_targets_checked": 1296,
+          "accepted_targets": 1
+        },
+        {
+          "output_width": 6,
+          "input_width": 3,
+          "low_one_targets_checked": 7776,
+          "accepted_targets": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "status": "outer_quadratic_character_obstructions_verified",
+  "proof_document": "docs/outer-quadratic-obstructions.md",
+  "source_survey": "results/outer_base_arithmetic_bases2_20000.json",
+  "new_base_scan_performed": false,
+  "universal_outer_necessary_base_residues_modulo_12": [
+    0,
+    2,
+    8
+  ],
+  "universal_exact_two_map_shell_necessary_base_residue_modulo_12": 2,
+  "base_six_modulo_twelve_checks": 1667,
+  "even_base_comparisons_with_existing_survey": 10000,
+  "prime_euler_criterion_checks": 5796,
+  "quadratic_obstruction_counts": {
+    "three_is_not_a_unit": 3333,
+    "quadratic_character_forbids_three": 2463,
+    "incompatible_exponent_parities": 917
+  },
+  "existing_outer_successes_by_base_modulo_12": {
+    "0": 509,
+    "2": 947,
+    "8": 390
+  },
+  "admissible_core_residue_summary": {
+    "total": 1667,
+    "not_character_rejected": 1324,
+    "outer_shell_exists": 947,
+    "character_rejected": 343
+  },
+  "example_obstructions": {
+    "three_is_not_a_unit": {
+      "base": 4,
+      "reason": "three_is_not_a_unit",
+      "modulus": 15
+    },
+    "quadratic_character_forbids_three": {
+      "base": 6,
+      "reason": "quadratic_character_forbids_three",
+      "modulus": 19,
+      "prime_witness": 19
+    },
+    "incompatible_exponent_parities": {
+      "base": 42,
+      "reason": "incompatible_exponent_parities",
+      "modulus": 91,
+      "odd_exponent_prime": 7,
+      "even_exponent_prime": 13
+    }
+  },
+  "forbidden_prime_residues_modulo_24": [
+    17,
+    19
+  ],
+  "incompatible_prime_residue_groups_modulo_24": [
+    [
+      5,
+      7
+    ],
+    [
+      13,
+      23
+    ]
+  ],
+  "sufficiency_claimed": false,
+  "novelty_claimed": false
+}

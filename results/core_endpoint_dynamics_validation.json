@@ -1,0 +1,912 @@
+{
+  "status": "all_core_endpoint_checks_passed",
+  "proof_document": "docs/core-endpoint-dynamics.md",
+  "checks": {
+    "arbitrary_overflow_lemma_instances": 33376,
+    "complement_domain_and_value_checks": 282266,
+    "normalized_image_endpoint_checks": 143654,
+    "nonpadding_digit_checks": 130650,
+    "padding_digit_checks": 5546,
+    "forbidden_digit_failure_checks": 179027,
+    "small_return_checks": 30933,
+    "small_returns_preserved": 12
+  },
+  "map_validation_scope": [
+    {
+      "base": 2,
+      "max_width": 4
+    },
+    {
+      "base": 3,
+      "max_width": 4
+    },
+    {
+      "base": 4,
+      "max_width": 4
+    },
+    {
+      "base": 5,
+      "max_width": 4
+    },
+    {
+      "base": 6,
+      "max_width": 4
+    },
+    {
+      "base": 7,
+      "max_width": 4
+    },
+    {
+      "base": 8,
+      "max_width": 4
+    },
+    {
+      "base": 9,
+      "max_width": 4
+    },
+    {
+      "base": 10,
+      "max_width": 4
+    },
+    {
+      "base": 11,
+      "max_width": 4
+    },
+    {
+      "base": 12,
+      "max_width": 4
+    },
+    {
+      "base": 13,
+      "max_width": 4
+    },
+    {
+      "base": 14,
+      "max_width": 4
+    },
+    {
+      "base": 15,
+      "max_width": 4
+    },
+    {
+      "base": 16,
+      "max_width": 4
+    },
+    {
+      "base": 26,
+      "max_width": 3
+    }
+  ],
+  "overflow_lemma_scope": {
+    "bases": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "small_return_scope": {
+    "bases": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "widths": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "radii": [
+      1,
+      2,
+      3
+    ]
+  },
+  "small_returns": [
+    {
+      "base": 2,
+      "width": 2,
+      "value": 1,
+      "radius": 1
+    },
+    {
+      "base": 2,
+      "width": 2,
+      "value": 1,
+      "radius": 2
+    },
+    {
+      "base": 2,
+      "width": 2,
+      "value": 1,
+      "radius": 3
+    },
+    {
+      "base": 2,
+      "width": 3,
+      "value": 5,
+      "radius": 1
+    },
+    {
+      "base": 2,
+      "width": 3,
+      "value": 5,
+      "radius": 2
+    },
+    {
+      "base": 2,
+      "width": 3,
+      "value": 5,
+      "radius": 3
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 1,
+      "radius": 1
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 1,
+      "radius": 2
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 1,
+      "radius": 3
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 10,
+      "radius": 1
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 10,
+      "radius": 2
+    },
+    {
+      "base": 2,
+      "width": 4,
+      "value": 10,
+      "radius": 3
+    }
+  ],
+  "endpoint_ladders": {
+    "2": [
+      1
+    ],
+    "4": [
+      2,
+      1
+    ],
+    "6": [
+      3,
+      2,
+      1
+    ],
+    "10": [
+      5,
+      3,
+      2,
+      1
+    ],
+    "14": [
+      7,
+      4,
+      2,
+      1
+    ],
+    "20": [
+      10,
+      5,
+      3,
+      2,
+      1
+    ],
+    "24": [
+      12,
+      6,
+      3,
+      2,
+      1
+    ],
+    "26": [
+      13,
+      7,
+      4,
+      2,
+      1
+    ],
+    "36": [
+      18,
+      9,
+      5,
+      3,
+      2,
+      1
+    ]
+  },
+  "radius_three_bounded_search": [
+    {
+      "base": 3,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 1,
+      "total_values": 3,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 2,
+      "total_values": 9,
+      "congruence_candidates": 2,
+      "endpoint_candidates_evaluated": 2,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 3,
+      "total_values": 27,
+      "congruence_candidates": 6,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 4,
+      "total_values": 81,
+      "congruence_candidates": 20,
+      "endpoint_candidates_evaluated": 12,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 5,
+      "total_values": 243,
+      "congruence_candidates": 60,
+      "endpoint_candidates_evaluated": 30,
+      "return_values": []
+    },
+    {
+      "base": 3,
+      "width": 6,
+      "total_values": 729,
+      "congruence_candidates": 182,
+      "endpoint_candidates_evaluated": 94,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 1,
+      "total_values": 4,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 2,
+      "total_values": 16,
+      "congruence_candidates": 3,
+      "endpoint_candidates_evaluated": 2,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 3,
+      "total_values": 64,
+      "congruence_candidates": 12,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 4,
+      "total_values": 256,
+      "congruence_candidates": 51,
+      "endpoint_candidates_evaluated": 16,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 5,
+      "total_values": 1024,
+      "congruence_candidates": 204,
+      "endpoint_candidates_evaluated": 54,
+      "return_values": []
+    },
+    {
+      "base": 4,
+      "width": 6,
+      "total_values": 4096,
+      "congruence_candidates": 819,
+      "endpoint_candidates_evaluated": 222,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 1,
+      "total_values": 5,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 2,
+      "total_values": 25,
+      "congruence_candidates": 2,
+      "endpoint_candidates_evaluated": 1,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 3,
+      "total_values": 125,
+      "congruence_candidates": 10,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 4,
+      "total_values": 625,
+      "congruence_candidates": 52,
+      "endpoint_candidates_evaluated": 14,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 5,
+      "total_values": 3125,
+      "congruence_candidates": 260,
+      "endpoint_candidates_evaluated": 66,
+      "return_values": []
+    },
+    {
+      "base": 5,
+      "width": 6,
+      "total_values": 15625,
+      "congruence_candidates": 1302,
+      "endpoint_candidates_evaluated": 327,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 1,
+      "total_values": 6,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 2,
+      "total_values": 36,
+      "congruence_candidates": 5,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 3,
+      "total_values": 216,
+      "congruence_candidates": 30,
+      "endpoint_candidates_evaluated": 5,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 4,
+      "total_values": 1296,
+      "congruence_candidates": 185,
+      "endpoint_candidates_evaluated": 36,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 5,
+      "total_values": 7776,
+      "congruence_candidates": 1110,
+      "endpoint_candidates_evaluated": 190,
+      "return_values": []
+    },
+    {
+      "base": 6,
+      "width": 6,
+      "total_values": 46656,
+      "congruence_candidates": 6665,
+      "endpoint_candidates_evaluated": 1149,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 1,
+      "total_values": 7,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 2,
+      "total_values": 49,
+      "congruence_candidates": 6,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 3,
+      "total_values": 343,
+      "congruence_candidates": 42,
+      "endpoint_candidates_evaluated": 6,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 4,
+      "total_values": 2401,
+      "congruence_candidates": 300,
+      "endpoint_candidates_evaluated": 42,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 5,
+      "total_values": 16807,
+      "congruence_candidates": 2100,
+      "endpoint_candidates_evaluated": 264,
+      "return_values": []
+    },
+    {
+      "base": 7,
+      "width": 6,
+      "total_values": 117649,
+      "congruence_candidates": 14706,
+      "endpoint_candidates_evaluated": 1845,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 1,
+      "total_values": 8,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 2,
+      "total_values": 64,
+      "congruence_candidates": 7,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 3,
+      "total_values": 512,
+      "congruence_candidates": 56,
+      "endpoint_candidates_evaluated": 5,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 4,
+      "total_values": 4096,
+      "congruence_candidates": 455,
+      "endpoint_candidates_evaluated": 48,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 5,
+      "total_values": 32768,
+      "congruence_candidates": 3640,
+      "endpoint_candidates_evaluated": 346,
+      "return_values": []
+    },
+    {
+      "base": 8,
+      "width": 6,
+      "total_values": 262144,
+      "congruence_candidates": 29127,
+      "endpoint_candidates_evaluated": 2781,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 1,
+      "total_values": 9,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 2,
+      "total_values": 81,
+      "congruence_candidates": 2,
+      "endpoint_candidates_evaluated": 1,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 3,
+      "total_values": 729,
+      "congruence_candidates": 18,
+      "endpoint_candidates_evaluated": 3,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 4,
+      "total_values": 6561,
+      "congruence_candidates": 164,
+      "endpoint_candidates_evaluated": 18,
+      "return_values": []
+    },
+    {
+      "base": 9,
+      "width": 5,
+      "total_values": 59049,
+      "congruence_candidates": 1476,
+      "endpoint_candidates_evaluated": 150,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 1,
+      "total_values": 11,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 2,
+      "total_values": 121,
+      "congruence_candidates": 10,
+      "endpoint_candidates_evaluated": 4,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 3,
+      "total_values": 1331,
+      "congruence_candidates": 110,
+      "endpoint_candidates_evaluated": 8,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 4,
+      "total_values": 14641,
+      "congruence_candidates": 1220,
+      "endpoint_candidates_evaluated": 88,
+      "return_values": []
+    },
+    {
+      "base": 11,
+      "width": 5,
+      "total_values": 161051,
+      "congruence_candidates": 13420,
+      "endpoint_candidates_evaluated": 896,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 1,
+      "total_values": 12,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 2,
+      "total_values": 144,
+      "congruence_candidates": 1,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 3,
+      "total_values": 1728,
+      "congruence_candidates": 12,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 4,
+      "total_values": 20736,
+      "congruence_candidates": 145,
+      "endpoint_candidates_evaluated": 8,
+      "return_values": []
+    },
+    {
+      "base": 12,
+      "width": 5,
+      "total_values": 248832,
+      "congruence_candidates": 1740,
+      "endpoint_candidates_evaluated": 96,
+      "return_values": []
+    },
+    {
+      "base": 14,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 14,
+      "width": 1,
+      "total_values": 14,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 14,
+      "width": 2,
+      "total_values": 196,
+      "congruence_candidates": 13,
+      "endpoint_candidates_evaluated": 4,
+      "return_values": []
+    },
+    {
+      "base": 14,
+      "width": 3,
+      "total_values": 2744,
+      "congruence_candidates": 182,
+      "endpoint_candidates_evaluated": 7,
+      "return_values": []
+    },
+    {
+      "base": 14,
+      "width": 4,
+      "total_values": 38416,
+      "congruence_candidates": 2561,
+      "endpoint_candidates_evaluated": 112,
+      "return_values": []
+    },
+    {
+      "base": 20,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 20,
+      "width": 1,
+      "total_values": 20,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 20,
+      "width": 2,
+      "total_values": 400,
+      "congruence_candidates": 1,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 20,
+      "width": 3,
+      "total_values": 8000,
+      "congruence_candidates": 20,
+      "endpoint_candidates_evaluated": 1,
+      "return_values": []
+    },
+    {
+      "base": 20,
+      "width": 4,
+      "total_values": 160000,
+      "congruence_candidates": 401,
+      "endpoint_candidates_evaluated": 10,
+      "return_values": []
+    },
+    {
+      "base": 24,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 24,
+      "width": 1,
+      "total_values": 24,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 24,
+      "width": 2,
+      "total_values": 576,
+      "congruence_candidates": 1,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 24,
+      "width": 3,
+      "total_values": 13824,
+      "congruence_candidates": 24,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 24,
+      "width": 4,
+      "total_values": 331776,
+      "congruence_candidates": 577,
+      "endpoint_candidates_evaluated": 10,
+      "return_values": []
+    },
+    {
+      "base": 36,
+      "width": 0,
+      "total_values": 1,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 36,
+      "width": 1,
+      "total_values": 36,
+      "congruence_candidates": 0,
+      "endpoint_candidates_evaluated": 0,
+      "return_values": []
+    },
+    {
+      "base": 36,
+      "width": 2,
+      "total_values": 1296,
+      "congruence_candidates": 35,
+      "endpoint_candidates_evaluated": 6,
+      "return_values": []
+    },
+    {
+      "base": 36,
+      "width": 3,
+      "total_values": 46656,
+      "congruence_candidates": 1260,
+      "endpoint_candidates_evaluated": 11,
+      "return_values": []
+    }
+  ],
+  "radius_three_totals": {
+    "total_values": 1637943,
+    "congruence_candidates": 84812,
+    "endpoint_candidates_evaluated": 9008,
+    "return_count": 0
+  },
+  "nonmonotone_deficit_examples": [
+    {
+      "base": 4,
+      "width": 1,
+      "value": 1,
+      "first_image": 6,
+      "second_image": 59,
+      "deficit_difference": -7
+    },
+    {
+      "base": 4,
+      "width": 2,
+      "value": 1,
+      "first_image": 9,
+      "second_image": 101,
+      "deficit_difference": 95
+    }
+  ],
+  "limitations": "Endpoint theorems do not exclude all longer primitive cycles. The scalar search is finite and cannot prove an all-width absence."
+}

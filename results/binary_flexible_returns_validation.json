@@ -1,0 +1,300 @@
+{
+  "status": "passed",
+  "imports_owner_arithmetic": false,
+  "batches": [
+    {
+      "gaps": [
+        0
+      ],
+      "graph_counts": [
+        [
+          1,
+          4,
+          12,
+          3
+        ],
+        [
+          2,
+          12,
+          36,
+          4
+        ],
+        [
+          3,
+          16,
+          80,
+          7
+        ],
+        [
+          4,
+          28,
+          357,
+          14
+        ],
+        [
+          5,
+          56,
+          173,
+          6
+        ],
+        [
+          6,
+          24,
+          112,
+          10
+        ],
+        [
+          7,
+          40,
+          190,
+          10
+        ],
+        [
+          8,
+          40,
+          180,
+          8
+        ],
+        [
+          9,
+          32,
+          42,
+          6
+        ],
+        [
+          10,
+          24,
+          0,
+          0
+        ]
+      ],
+      "supported_bounds_outer_to_inner": [
+        29,
+        28,
+        26,
+        25,
+        11,
+        9,
+        8,
+        6,
+        1,
+        0
+      ],
+      "candidate_states_checked": 276,
+      "return_edges_checked": 1182,
+      "phase_reachable_states_checked_with_multiplicity": 176960,
+      "uniform_bound": {
+        "required_middle_width": 20,
+        "minimum_growth_per_return": 16,
+        "initial_returns_for_disjointness": 2,
+        "maximum_returns_after_disjointness": 29,
+        "maximum_consecutive_visible_returns": 31
+      },
+      "refined_initial_width_bound": {
+        "initial_returns_for_disjointness": 1,
+        "maximum_returns_after_disjointness": 29,
+        "maximum_consecutive_visible_returns": 30,
+        "uses_complete_initial_width_controls_through": 10
+      }
+    },
+    {
+      "gaps": [
+        0,
+        1
+      ],
+      "graph_counts": [
+        [
+          1,
+          4,
+          12,
+          3
+        ],
+        [
+          2,
+          12,
+          36,
+          4
+        ],
+        [
+          3,
+          16,
+          84,
+          7
+        ],
+        [
+          4,
+          28,
+          405,
+          15
+        ],
+        [
+          5,
+          60,
+          908,
+          22
+        ],
+        [
+          6,
+          88,
+          1795,
+          38
+        ],
+        [
+          7,
+          152,
+          3929,
+          47
+        ],
+        [
+          8,
+          188,
+          5370,
+          55
+        ],
+        [
+          9,
+          220,
+          10204,
+          50
+        ],
+        [
+          10,
+          200,
+          12495,
+          93
+        ],
+        [
+          11,
+          372,
+          25010,
+          126
+        ],
+        [
+          12,
+          504,
+          33027,
+          167
+        ],
+        [
+          13,
+          668,
+          29020,
+          97
+        ],
+        [
+          14,
+          388,
+          9147,
+          67
+        ],
+        [
+          15,
+          268,
+          4749,
+          66
+        ],
+        [
+          16,
+          264,
+          4284,
+          68
+        ],
+        [
+          17,
+          272,
+          4054,
+          38
+        ],
+        [
+          18,
+          152,
+          1003,
+          7
+        ],
+        [
+          19,
+          28,
+          96,
+          5
+        ],
+        [
+          20,
+          20,
+          33,
+          1
+        ],
+        [
+          21,
+          4,
+          2,
+          0
+        ]
+      ],
+      "supported_bounds_outer_to_inner": [
+        469,
+        468,
+        466,
+        465,
+        464,
+        462,
+        460,
+        457,
+        454,
+        225,
+        223,
+        221,
+        108,
+        51,
+        23,
+        20,
+        18,
+        7,
+        5,
+        3,
+        1
+      ],
+      "candidate_states_checked": 3908,
+      "return_edges_checked": 145663,
+      "phase_reachable_states_checked_with_multiplicity": 13799053,
+      "uniform_bound": {
+        "required_middle_width": 42,
+        "minimum_growth_per_return": 16,
+        "initial_returns_for_disjointness": 3,
+        "maximum_returns_after_disjointness": 469,
+        "maximum_consecutive_visible_returns": 472
+      },
+      "refined_initial_width_bound": {
+        "initial_returns_for_disjointness": 2,
+        "maximum_returns_after_disjointness": 469,
+        "maximum_consecutive_visible_returns": 471,
+        "uses_complete_initial_width_controls_through": 10
+      }
+    }
+  ],
+  "small_initial_controls": {
+    "initial_middles_checked": 2047,
+    "full_integer_walk_attempts": 4094,
+    "zero_gap_successes": 0,
+    "one_gap_successes": [
+      [
+        9,
+        28
+      ],
+      [
+        9,
+        52
+      ],
+      [
+        9,
+        88
+      ],
+      [
+        9,
+        112
+      ]
+    ]
+  },
+  "actual_nonpalindromic_witness_additions": 50,
+  "source_bindings_checked": 12,
+  "certificate_sha256": "932ba8c92da00fc4dfecac0e0a53410f24b5b108567274c6e87bf604aa758100"
+}

@@ -1,0 +1,2008 @@
+{
+  "status": "complete_all_width_symbolic_rejection",
+  "base_domain": {
+    "residue": 26,
+    "modulus": 128,
+    "minimum_base": 154,
+    "maximum_base": null
+  },
+  "initial_states": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "state_cap": 1000,
+  "cap_reached": false,
+  "states": [
+    {
+      "id": 0,
+      "state": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 2,
+          "high_digit": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "target": 3,
+          "high_digit": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "target": 1,
+          "high_digit": [
+            1,
+            -1,
+            1
+          ]
+        },
+        {
+          "target": 0,
+          "high_digit": [
+            1,
+            -1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "state": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 4,
+          "high_digit": [
+            1,
+            -2,
+            2
+          ]
+        },
+        {
+          "target": 5,
+          "high_digit": [
+            1,
+            -2,
+            2
+          ]
+        },
+        {
+          "target": 6,
+          "high_digit": [
+            1,
+            0,
+            2
+          ]
+        },
+        {
+          "target": 7,
+          "high_digit": [
+            1,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "state": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          -2,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 8,
+          "high_digit": [
+            1,
+            -2,
+            4
+          ]
+        },
+        {
+          "target": 9,
+          "high_digit": [
+            1,
+            -2,
+            4
+          ]
+        },
+        {
+          "target": 10,
+          "high_digit": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "target": 11,
+          "high_digit": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "state": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 12,
+          "high_digit": [
+            1,
+            -2,
+            4
+          ]
+        },
+        {
+          "target": 13,
+          "high_digit": [
+            1,
+            -2,
+            4
+          ]
+        },
+        {
+          "target": 14,
+          "high_digit": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "target": 15,
+          "high_digit": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "state": [
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 16,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        },
+        {
+          "target": 17,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        },
+        {
+          "target": 18,
+          "high_digit": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "target": 19,
+          "high_digit": [
+            5,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "state": [
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 20,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        },
+        {
+          "target": 21,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        },
+        {
+          "target": 22,
+          "high_digit": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "target": 23,
+          "high_digit": [
+            5,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "state": [
+        [
+          5,
+          -10,
+          8
+        ],
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 24,
+          "high_digit": [
+            5,
+            -10,
+            8
+          ]
+        },
+        {
+          "target": 25,
+          "high_digit": [
+            5,
+            -10,
+            8
+          ]
+        },
+        {
+          "target": 26,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        },
+        {
+          "target": 27,
+          "high_digit": [
+            5,
+            -2,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "state": [
+        [
+          5,
+          -10,
+          8
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 8,
+      "state": [
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 9,
+      "state": [
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 10,
+      "state": [
+        [
+          1,
+          -26,
+          16
+        ],
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 11,
+      "state": [
+        [
+          1,
+          -26,
+          16
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 12,
+      "state": [
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          5,
+          -10,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 13,
+      "state": [
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 28,
+          "high_digit": [
+            9,
+            -10,
+            16
+          ]
+        },
+        {
+          "target": 29,
+          "high_digit": [
+            9,
+            -10,
+            16
+          ]
+        },
+        {
+          "target": 30,
+          "high_digit": [
+            9,
+            6,
+            16
+          ]
+        },
+        {
+          "target": 31,
+          "high_digit": [
+            9,
+            6,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "state": [
+        [
+          9,
+          -26,
+          16
+        ],
+        [
+          5,
+          -10,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 15,
+      "state": [
+        [
+          9,
+          -26,
+          16
+        ],
+        [
+          5,
+          -2,
+          8
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 16,
+      "state": [
+        [
+          13,
+          -18,
+          32
+        ],
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 17,
+      "state": [
+        [
+          13,
+          -18,
+          32
+        ],
+        [
+          1,
+          6,
+          16
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 18,
+      "state": [
+        [
+          13,
+          -50,
+          32
+        ],
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 19,
+      "state": [
+        [
+          13,
+          -50,
+          32
+        ],
+        [
+          1,
+          6,
+          16
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 20,
+      "state": [
+        [
+          29,
+          -50,
+          32
+        ],
+        [
+          1,
+          -26,
+          16
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 21,
+      "state": [
+        [
+          29,
+          -50,
+          32
+        ],
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 22,
+      "state": [
+        [
+          29,
+          -82,
+          32
+        ],
+        [
+          1,
+          -26,
+          16
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 23,
+      "state": [
+        [
+          29,
+          -82,
+          32
+        ],
+        [
+          1,
+          -10,
+          16
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 24,
+      "state": [
+        [
+          21,
+          -2,
+          32
+        ],
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 25,
+      "state": [
+        [
+          21,
+          -2,
+          32
+        ],
+        [
+          9,
+          6,
+          16
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 26,
+      "state": [
+        [
+          21,
+          -34,
+          32
+        ],
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 32,
+          "high_digit": [
+            21,
+            -66,
+            32
+          ]
+        },
+        {
+          "target": 33,
+          "high_digit": [
+            21,
+            -66,
+            32
+          ]
+        },
+        {
+          "target": 34,
+          "high_digit": [
+            21,
+            -34,
+            32
+          ]
+        },
+        {
+          "target": 35,
+          "high_digit": [
+            21,
+            -34,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "state": [
+        [
+          21,
+          -34,
+          32
+        ],
+        [
+          9,
+          6,
+          16
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 36,
+          "high_digit": [
+            21,
+            -66,
+            32
+          ]
+        },
+        {
+          "target": 37,
+          "high_digit": [
+            21,
+            -66,
+            32
+          ]
+        },
+        {
+          "target": 38,
+          "high_digit": [
+            21,
+            -34,
+            32
+          ]
+        },
+        {
+          "target": 39,
+          "high_digit": [
+            21,
+            -34,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "state": [
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          21,
+          -66,
+          32
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": [
+        {
+          "target": 40,
+          "high_digit": [
+            17,
+            -58,
+            64
+          ]
+        },
+        {
+          "target": 41,
+          "high_digit": [
+            17,
+            -58,
+            64
+          ]
+        },
+        {
+          "target": 42,
+          "high_digit": [
+            17,
+            -58,
+            64
+          ]
+        },
+        {
+          "target": 43,
+          "high_digit": [
+            17,
+            -58,
+            64
+          ]
+        },
+        {
+          "target": 44,
+          "high_digit": [
+            17,
+            6,
+            64
+          ]
+        },
+        {
+          "target": 45,
+          "high_digit": [
+            17,
+            6,
+            64
+          ]
+        },
+        {
+          "target": 46,
+          "high_digit": [
+            17,
+            6,
+            64
+          ]
+        },
+        {
+          "target": 47,
+          "high_digit": [
+            17,
+            6,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "state": [
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          21,
+          -34,
+          32
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 30,
+      "state": [
+        [
+          17,
+          -122,
+          64
+        ],
+        [
+          21,
+          -66,
+          32
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 31,
+      "state": [
+        [
+          17,
+          -122,
+          64
+        ],
+        [
+          21,
+          -34,
+          32
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 32,
+      "state": [
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 33,
+      "state": [
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          17,
+          6,
+          64
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 34,
+      "state": [
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 35,
+      "state": [
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          17,
+          6,
+          64
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 36,
+      "state": [
+        [
+          125,
+          78,
+          128
+        ],
+        [
+          17,
+          -122,
+          64
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 37,
+      "state": [
+        [
+          125,
+          78,
+          128
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 38,
+      "state": [
+        [
+          125,
+          -50,
+          128
+        ],
+        [
+          17,
+          -122,
+          64
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 39,
+      "state": [
+        [
+          125,
+          -50,
+          128
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 40,
+      "state": [
+        [
+          249,
+          182,
+          256
+        ],
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 256,
+        "minimum_base": 282,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 41,
+      "state": [
+        [
+          249,
+          54,
+          256
+        ],
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 42,
+      "state": [
+        [
+          249,
+          182,
+          256
+        ],
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 256,
+        "minimum_base": 282,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 43,
+      "state": [
+        [
+          249,
+          54,
+          256
+        ],
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 44,
+      "state": [
+        [
+          249,
+          -74,
+          256
+        ],
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 256,
+        "minimum_base": 282,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 45,
+      "state": [
+        [
+          249,
+          -202,
+          256
+        ],
+        [
+          61,
+          -50,
+          128
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 46,
+      "state": [
+        [
+          249,
+          -74,
+          256
+        ],
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 26,
+        "modulus": 256,
+        "minimum_base": 282,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    },
+    {
+      "id": 47,
+      "state": [
+        [
+          249,
+          -202,
+          256
+        ],
+        [
+          61,
+          78,
+          128
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ]
+      ],
+      "domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "odd_acceptance": null,
+      "edges": []
+    }
+  ],
+  "state_count": 48,
+  "edge_count": 48,
+  "odd_acceptances": 0,
+  "even_acceptances": 0,
+  "sources_sha256": {
+    "scripts/certify_quotient_core_obstruction.py": "5b5f14ceb7b2dc9c02ff0baf68cd8befdb319f3b7ebc3d4cda5eb90b22f64c93",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/parametric_core_recurrence.py": "906c280183aee3e44da66bb3df80438bf15c1e9236b653165cf90d4fd79b45ca"
+  },
+  "scope": "Every core width and every base b=26+128*k with k>=1, for the specified four-half-step returning-core equation. The separate base26 positive witness completes the classification on that progression."
+}

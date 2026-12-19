@@ -1,0 +1,116 @@
+{
+  "status": "nineteen_center_padding_independently_verified",
+  "schema": "nineteen-center-padding-v1",
+  "checkpoint": "results/center_checkpoint_verification.json",
+  "checkpoint_sha256": "f9fca08a7ad85deaef5ebccddf9ba48a8c53464d8379bb8c533a7c70a23cee57",
+  "preserved_non_overview_bindings": 1105,
+  "imports_new_producer_arithmetic": false,
+  "carry_induction": {
+    "fixed_heads": 2,
+    "closed_repeating_carry_states_checked": true,
+    "all_tail_counts_supported_by_carry_induction": true,
+    "supplementary_literal_tail_counts": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      11,
+      32
+    ]
+  },
+  "q_block_constants": {
+    "both_overflow_branches_verified": true,
+    "source_domain_equivalence": false
+  },
+  "eight_growth_edges": {
+    "edges_replayed": 8,
+    "G_steps_replayed": 48,
+    "Q_steps_replayed": 48,
+    "lifted_six_map_controls": 24,
+    "these_edges_form_cycle": false
+  },
+  "modular_filter": {
+    "mod18_residues": 18,
+    "mod360_residues": 360,
+    "cycle_length_required_divisor": 3,
+    "odd_width_target_mod40": 1,
+    "even_width_radial_mod40_filter_asserted": false
+  },
+  "solver_diagnostics": {
+    "queries_recorded": 21,
+    "solver_unsat_used_as_mathematical_proof": false,
+    "unknown_used_as_exclusion": false,
+    "solver_rerun_in_validator": false
+  },
+  "growth_search": {
+    "declared_inputs": 2915361,
+    "all_declared_edges_replayed": 196,
+    "graphs_acyclic": true,
+    "maximum_edge_chain": 1,
+    "six_map_relation_only": true,
+    "eighteen_map_returns_excluded": false,
+    "complete_input_replay": {
+      "programs": [
+        "nineteen_center_growth_search",
+        "verify_nineteen_center_growth"
+      ],
+      "every_input_replayed_by_both_programs": true,
+      "inputs_per_program": 2915361,
+      "edge_pairs_agree": 196,
+      "uint64_maximum_power": "799006685782884121",
+      "uint64_safety_checked": true
+    },
+    "all_declared_inputs_replayed": true
+  },
+  "controls_replayed": true,
+  "all_tail_counts_proved": true,
+  "growth_cycle_found": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "solver_unsat_used_as_mathematical_proof": false,
+  "recorded_padding_controls": {
+    "exhaustive_controls": 17032,
+    "random_controls": 1000,
+    "trace_digest_recomputed": "e61be26486d994b7dbbc66b6bc724ef61795f256af1f7d65ca88547e43cad931"
+  },
+  "recorded_complement_controls": {
+    "radial_conjugacy_and_padding_controls": 2129,
+    "trace_digest_recomputed": "2e1c5844ba37aeddfa01737c825fd2248a9e495b7e0db7c17c304ff1bd1747d4"
+  },
+  "additional_literal_controls": {
+    "all_k_identity_radial_controls": 34064,
+    "all_k_identity_branch_counts": [
+      16992,
+      17072
+    ],
+    "radial_width_range": [
+      0,
+      4
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "tail_counts": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "endpoint_splits_per_input": 2,
+    "literal_complement_controls": 7240,
+    "q_padding_controls": 14480,
+    "q_padding_branch_counts": [
+      7280,
+      7200
+    ],
+    "literal_center_width_range": [
+      0,
+      3
+    ],
+    "empty_center_included": true
+  },
+  "certificate": "results/nineteen_center_padding_certificate.json.gz",
+  "certificate_sha256": "1e036cc11b5d090a046c2615d1b759db7b25fd67642f61b616a38d1ea966060b"
+}

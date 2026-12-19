@@ -1,0 +1,426 @@
+{
+  "arbitrary_auxiliary_termination_asserted": false,
+  "baseline": "results/valuation_three_selective_checkpoint_verification.json",
+  "baseline_sha256": "cfaaf0cdcba8379a0cb61c042daca461ca140caa9c01930fa8e00b751b83a94f",
+  "blocking_findings": [],
+  "independent_end_to_end_composition_review": true,
+  "independent_reference_domain_audit": {
+    "affine_certificates": [
+      {
+        "at_N_7021": "525295/1024",
+        "constant": "-5/4",
+        "name": "early_even_class_lower",
+        "slope": "75/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2",
+        "constant": "2",
+        "name": "early_even_class_upper",
+        "slope": "0",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2320367/1024",
+        "constant": "-7/2",
+        "name": "early_even_normalized_lower",
+        "slope": "331/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "0",
+        "constant": "0",
+        "name": "early_even_normalized_upper",
+        "slope": "0",
+        "strict": false
+      },
+      {
+        "at_N_7021": "3",
+        "constant": "3",
+        "name": "early_odd_class_lower",
+        "slope": "0",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2321391/2048",
+        "constant": "-5/4",
+        "name": "early_odd_class_upper",
+        "slope": "331/2048",
+        "strict": true
+      },
+      {
+        "at_N_7021": "3",
+        "constant": "3",
+        "name": "early_odd_normalized_lower",
+        "slope": "0",
+        "strict": true
+      },
+      {
+        "at_N_7021": "5911535/2048",
+        "constant": "-7/2",
+        "name": "early_odd_normalized_upper",
+        "slope": "843/2048",
+        "strict": true
+      },
+      {
+        "at_N_7021": "525295/1024",
+        "constant": "-5/4",
+        "name": "window_0_class_lower",
+        "slope": "75/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "1255735/1024",
+        "constant": "-1",
+        "name": "window_0_class_upper",
+        "slope": "179/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2320367/1024",
+        "constant": "-7/2",
+        "name": "window_0_normalized_lower",
+        "slope": "331/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "1253687/1024",
+        "constant": "-3",
+        "name": "window_0_normalized_upper",
+        "slope": "179/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "357687/512",
+        "constant": "-3/4",
+        "name": "window_1_class_lower",
+        "slope": "51/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "525807/512",
+        "constant": "-3/2",
+        "name": "window_1_class_upper",
+        "slope": "75/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "1254711/512",
+        "constant": "-4",
+        "name": "window_1_normalized_lower",
+        "slope": "179/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "525295/512",
+        "constant": "-5/2",
+        "name": "window_1_normalized_upper",
+        "slope": "75/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "77039/256",
+        "constant": "-3/4",
+        "name": "window_2_class_lower",
+        "slope": "11/256",
+        "strict": true
+      },
+      {
+        "at_N_7021": "357687/256",
+        "constant": "-3/2",
+        "name": "window_2_class_upper",
+        "slope": "51/256",
+        "strict": true
+      },
+      {
+        "at_N_7021": "525551/256",
+        "constant": "-4",
+        "name": "window_2_normalized_lower",
+        "slope": "75/256",
+        "strict": true
+      },
+      {
+        "at_N_7021": "357431/256",
+        "constant": "-5/2",
+        "name": "window_2_normalized_upper",
+        "slope": "51/256",
+        "strict": true
+      },
+      {
+        "at_N_7021": "133303/128",
+        "constant": "-3/4",
+        "name": "window_3_class_lower",
+        "slope": "19/128",
+        "strict": true
+      },
+      {
+        "at_N_7021": "77039/128",
+        "constant": "-3/2",
+        "name": "window_3_class_upper",
+        "slope": "11/128",
+        "strict": true
+      },
+      {
+        "at_N_7021": "357559/128",
+        "constant": "-4",
+        "name": "window_3_normalized_lower",
+        "slope": "51/128",
+        "strict": true
+      },
+      {
+        "at_N_7021": "76911/128",
+        "constant": "-5/2",
+        "name": "window_3_normalized_upper",
+        "slope": "11/128",
+        "strict": true
+      },
+      {
+        "at_N_7021": "77039/64",
+        "constant": "-3",
+        "name": "window_4_class_lower",
+        "slope": "11/64",
+        "strict": true
+      },
+      {
+        "at_N_7021": "20983/64",
+        "constant": "-5/4",
+        "name": "window_4_class_upper",
+        "slope": "3/64",
+        "strict": true
+      },
+      {
+        "at_N_7021": "77039/64",
+        "constant": "-3",
+        "name": "window_4_normalized_lower",
+        "slope": "11/64",
+        "strict": true
+      },
+      {
+        "at_N_7021": "133175/64",
+        "constant": "-7/2",
+        "name": "window_4_normalized_upper",
+        "slope": "19/64",
+        "strict": true
+      },
+      {
+        "at_N_7021": "1752",
+        "constant": "-13/4",
+        "name": "critical_not_root",
+        "slope": "1/4",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2321391/512",
+        "constant": "-5",
+        "name": "earlier_unreduced_root_gap",
+        "slope": "331/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "2321391/1024",
+        "constant": "-5/2",
+        "name": "window_0_not_root",
+        "slope": "331/1024",
+        "strict": true
+      },
+      {
+        "at_N_7021": "527855/512",
+        "constant": "5/2",
+        "name": "window_1_not_root",
+        "slope": "75/512",
+        "strict": true
+      },
+      {
+        "at_N_7021": "358711/256",
+        "constant": "5/2",
+        "name": "window_2_not_root",
+        "slope": "51/256",
+        "strict": true
+      },
+      {
+        "at_N_7021": "77551/128",
+        "constant": "5/2",
+        "name": "window_3_not_root",
+        "slope": "11/128",
+        "strict": true
+      },
+      {
+        "at_N_7021": "133559/64",
+        "constant": "5/2",
+        "name": "window_4_not_root",
+        "slope": "19/64",
+        "strict": true
+      }
+    ],
+    "domain": "Every N>=7021 satisfying the stated rational ratio; no upper bound",
+    "first_postcritical_root_difference": -1,
+    "t_at_least": 5,
+    "window_classes": "BDDDC",
+    "window_ranges_times_1024": [
+      [
+        843,
+        845
+      ],
+      [
+        358,
+        362
+      ],
+      [
+        300,
+        308
+      ],
+      [
+        408,
+        424
+      ],
+      [
+        176,
+        208
+      ]
+    ]
+  },
+  "independent_size_and_selection_audit": {
+    "band_ratio_margin": "3/8",
+    "bounded_census_used_as_infinitude_proof": false,
+    "family_valuation_three_residue": 13,
+    "incoming_memory": "S=12*t+1>=61",
+    "induction_step_margin": "1296*t-9>0",
+    "irrational_positive_orbit_and_infinitely_many_tail_visits": "Written proof reviewed in docs/odd-valuation-three-mantissa-composition-review.md",
+    "mantissa_interval": [
+      "192/181",
+      "192/179"
+    ],
+    "selected_t_unique": true,
+    "size_induction_base_t": 5,
+    "size_induction_initial_margin": 14083
+  },
+  "mathematical_composition_review": {
+    "actual_empty_center_parity": "passed",
+    "actual_residual_padding_and_width_induction": "passed",
+    "all_earlier_root_exclusion": "passed",
+    "all_history_memory_band_application": "passed",
+    "arithmetic_family_qualification": "passed",
+    "boundary_reflection_and_all_entry_horizons": "passed",
+    "entire_interior_reference_segment": "passed",
+    "irrational_positive_orbit_infinitude": "passed",
+    "minimum_width_attained_at_time_zero": "passed",
+    "mixed_compatible_growth_cycle_exclusion": "passed",
+    "paper_scope_and_evidence_boundaries": "passed",
+    "unrestricted_prefix_exclusion": "passed"
+  },
+  "old_producers_or_validators_rerun": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "paper_other_results_audit": {
+    "general_memory_scope_matches_review": true,
+    "historical_terminal_frontier_replayed": false,
+    "separate_package_source_bindings_checked": 30,
+    "terminal_package_scope_matches_paper": true
+  },
+  "paper_scope_review_passed": true,
+  "preserved_non_overview_direct_bindings": 2281,
+  "preserved_unique_non_overview_paths": 2273,
+  "proof_assistant_formalization_asserted": false,
+  "reviewed_sources_or_reports_modified": false,
+  "saved_controls_audit": {
+    "full_stationary_roots_enumerated": false,
+    "new_complete_raw_replay_performed": false,
+    "new_selection_census_performed": false,
+    "saved_control_stream_comparisons": [
+      {
+        "first_empty_phase": 1890,
+        "k": 167,
+        "saved_frontiers": 1889,
+        "saved_raw_row_columns": 3776,
+        "t": 942
+      },
+      {
+        "first_empty_phase": 3114,
+        "k": 276,
+        "saved_frontiers": 3113,
+        "saved_raw_row_columns": 6224,
+        "t": 1554
+      },
+      {
+        "first_empty_phase": 4484,
+        "k": 398,
+        "saved_frontiers": 4483,
+        "saved_raw_row_columns": 8964,
+        "t": 2239
+      },
+      {
+        "first_empty_phase": 5708,
+        "k": 507,
+        "saved_frontiers": 5707,
+        "saved_raw_row_columns": 11412,
+        "t": 2851
+      }
+    ],
+    "saved_selected_integers_checked": [
+      {
+        "N_bits": 1889,
+        "k": 167,
+        "t": 942
+      },
+      {
+        "N_bits": 3113,
+        "k": 276,
+        "t": 1554
+      },
+      {
+        "N_bits": 4483,
+        "k": 398,
+        "t": 2239
+      },
+      {
+        "N_bits": 5707,
+        "k": 507,
+        "t": 2851
+      },
+      {
+        "N_bits": 6931,
+        "k": 616,
+        "t": 3463
+      },
+      {
+        "N_bits": 8301,
+        "k": 738,
+        "t": 4148
+      },
+      {
+        "N_bits": 9525,
+        "k": 847,
+        "t": 4760
+      },
+      {
+        "N_bits": 10895,
+        "k": 969,
+        "t": 5445
+      }
+    ],
+    "source_bindings_checked": 29
+  },
+  "source_corrections_required": false,
+  "source_sha256": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-higher-valuation-arithmetic-pulse-obstructions-review.md": "2d343b94d4d292a7d0d1ccb514561b94639c002a073dd732ecc0690619fafb03",
+    "docs/odd-higher-valuation-arithmetic-pulse-obstructions.md": "388aa75486f110fdd9915fe7e44d3c3f4a34d4557cc36542a9b9d3a2594a8bf6",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-interval-pulses.md": "0e38e2fe44cbe2b3535854394cbb3168b7f0a4a2daf6b5814ef1e69bd96f14c9",
+    "docs/odd-valuation-three-exceptional-memory-review.md": "2c1fbd7c74da034f9969a27be87b2fd5720354a2d69ae941a4c8741c3c03156f",
+    "docs/odd-valuation-three-local-memory-mathematical-review.md": "0900aa2167c4314605d21c54e46ad7668324666304c84815e0b67709d97e3a04",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-valuation-three-mantissa-composition-review.md": "94d9145b2cdb393ddc1c03bd32ed354097d0d77456622acdb334eb5c786da729",
+    "docs/odd-valuation-three-mantissa-extinction.md": "f21bd12b539bbf2847e3a08d3e905ab53db2641f0969c02b0e322f78f7d5c75b",
+    "docs/odd-valuation-three-memory-window.md": "de723e607a2d37b896a1d103977651a690de796f7dee980825ea664f7fd2b0be",
+    "docs/odd-valuation-three-selective-research-continuation.md": "a29f86cef01ef39e2eabd3656c5bfe3eae5fe50073b262d25ea340370adee974",
+    "docs/odd-valuation-three-terminal-row-obstruction.md": "5f11b36051c9bd580046bcbc8ddffb45bb978aee2163e85792edff04339ff90d",
+    "results/odd_valuation_three_exceptional_memory_review.json": "a0bf77149424cb108c7017130d50d817bf552fe2df076ff274c3bb40e5fc5943",
+    "results/odd_valuation_three_mantissa_extinction_certificate.json": "88d159f37a927ac424c46b88bd9ebba4014ac9b0b2f61ee5209f063b0d4d6852",
+    "results/odd_valuation_three_mantissa_extinction_validation.json": "d5ae91af27af7d625639e19dc1737b5bb3c35cf91933366bd951dedfbdfc79f9",
+    "results/odd_valuation_three_terminal_row_obstruction.json": "84a99d12139d847a41dc5fb69a34cda35bb9b3f9967c5d7220961f589202f021",
+    "results/valuation_three_selective_checkpoint_verification.json": "cfaaf0cdcba8379a0cb61c042daca461ca140caa9c01930fa8e00b751b83a94f",
+    "scripts/review_odd_valuation_three_mantissa_composition.py": "89f63743ea1c3e97dbba3edab0db88c94665ef05f22756b795a9c1ca031255e3"
+  },
+  "status": "independent_mantissa_infinitude_to_growth_and_paper_review_passed"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "quaternary_auxiliary_defects_independently_verified",
+  "checkpoint": "results/auxiliary_checkpoint_verification.json",
+  "checkpoint_sha256": "659f70e8a32e23fd2cd4cdf484853e726942db2f8413aa9f71354f9c306be8c1",
+  "preserved_non_overview_bindings": 1169,
+  "imports_producer_arithmetic": false,
+  "graph": {
+    "reachable_dfa_states": 41,
+    "reconstructed_transitions": 287,
+    "separate_even_and_odd_center_closures_verified": true
+  },
+  "counts": {
+    "exact_graph_count_width_range": [
+      0,
+      40
+    ],
+    "largest_width_count": 51268
+  },
+  "infinite_nonpalindromic_Q_finite_seeds_proved": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "all_infinite_Q_orbits_classified": false,
+  "exhaustive_controls": {
+    "radial_width_range": [
+      0,
+      12
+    ],
+    "all_radial_sources_checked": 215689,
+    "accepted_radial_sources": 52,
+    "full_literal_width_range": [
+      0,
+      7
+    ],
+    "all_literal_sources_checked": 21845,
+    "complete_sets_compared": true
+  },
+  "defect_controls": {
+    "family_center_width_range": [
+      0,
+      32
+    ],
+    "literal_states_checked": 2145,
+    "all_recorded_examples_replayed": true,
+    "bounded_tests_used_as_unbounded_proof": false
+  },
+  "certificate": "results/quaternary_auxiliary_defects_certificate.json.gz",
+  "certificate_sha256": "de279835b19aad497c7bf5c59a9aadce0d4640a272399a23b2a2c989793ac1f7"
+}

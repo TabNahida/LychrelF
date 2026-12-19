@@ -1,0 +1,53 @@
+{
+  "status": "base122_head_basin_independently_verified",
+  "checkpoint": "results/structure_checkpoint_verification.json",
+  "checkpoint_sha256": "d00bbeb7ad1c6141a5f30bfbfe732e7a8e75446b03598ed45eff84874b951203",
+  "preserved_non_overview_bindings": 1315,
+  "mathematical_checks": {
+    "complete_avoiding_language_counts": [
+      1,
+      49151,
+      73728,
+      327680,
+      868352,
+      0
+    ],
+    "basin_word_count": 1318912,
+    "basin_node_count": 159,
+    "certificate_nodes": 490,
+    "boundary_source_count": 356352,
+    "boundary_image_count": 11,
+    "boundary_image_preimage_counts": [
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      32768,
+      28672,
+      32768,
+      32768,
+      32768
+    ],
+    "boundary_image_exit_counts": {
+      "3": 2,
+      "1": 6,
+      "2": 3
+    },
+    "literal_four_map_first_entry_witness_verified": true,
+    "image_completeness_method": "exact inverse coverage of every boundary source"
+  },
+  "proved_maximum_first_entry_time": 4,
+  "proved_minimum_initial_width": 34,
+  "all_width_no_departure_and_return": true,
+  "boundary_image_completeness_independently_checked": true,
+  "forward_scout_counts_independently_reenumerated": false,
+  "forward_scout_used_for_any_theorem": false,
+  "imports_new_producer_arithmetic": false,
+  "all_time_consequences_are_written_mathematics_not_proof_assistant_formalization": true,
+  "infinite_finite_Q_seed_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_head_basin_certificate.json.gz",
+  "certificate_sha256": "863a84d96f3ea637c1ec5436a9b0dceec77c3c912f395a1b818af55284c3b10e"
+}

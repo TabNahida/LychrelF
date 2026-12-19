@@ -1,0 +1,57 @@
+{
+  "status": "mathematical_review_and_focused_tests_passed",
+  "proof_document": "docs/shared-core-language.md",
+  "review_scope": [
+    "Complete folded grammar and unique-carry path counting.",
+    "Even-center termination is preserved even when the successor is not useful.",
+    "Exact finite polynomial identities and formal-series uniqueness establish all widths.",
+    "Initial numerator cancellation includes the initialization digit.",
+    "Recurrence, binomial formula, and exact two-core-map return scope.",
+    "Nonuniversal counterexamples and historical resource caps remain explicit."
+  ],
+  "formula_bases": [
+    26,
+    1010,
+    1106
+  ],
+  "minimum_widths": [
+    3,
+    15,
+    12
+  ],
+  "reviewed_validation_totals": {
+    "states_checked": 16078,
+    "edges_checked": 16404,
+    "count_coefficients_checked": 487,
+    "polynomial_identities_checked": 138,
+    "literal_core_words_checked": 20
+  },
+  "focused_tests": {
+    "command": "python3 -m unittest tests.test_shared_core_languages -v",
+    "passed": 4,
+    "tests": [
+      "Accept the complete base-26 certificate.",
+      "Reject a numerator term beyond the entire coefficient discovery window.",
+      "Reject a changed center acceptance flag.",
+      "Retain the base-50 and base-1286 counterexample counts."
+    ]
+  },
+  "document_checks": {
+    "all_local_links_exist": true,
+    "git_diff_check_passed": true
+  },
+  "sources_sha256": {
+    "docs/shared-core-language.md": "e374c263e452c542bd8a2744b26c937f9a30322ac18dac2d62946447bab42358",
+    "scripts/classify_shared_core_languages.py": "ccf4a1049c65c470ff1c4f2f4edffea2bf019ffadef08b8529dfe7e1e3db17ef",
+    "scripts/validate_shared_core_languages.py": "cef7de7f464894bfe03059311d25dfc8e53fd7e89fa64500a1dd2db3b3fb1a86",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "tests/test_shared_core_languages.py": "2d81a77767f8952aa2a9e824bfd1ea4d76cd04a25779c2bdbd28604cea1cb0f3",
+    "results/shared_core_languages.json.gz": "711eb92d921270b012e1add1f8e53eb8050769c93669d3c09ed417e647448de8",
+    "results/shared_core_language_validation.json": "571d9d569b0df04d30e6bc7d839772ba58f9c62d044705ba79456a40eaba4804",
+    "results/shared_core_language_exploration.json": "3f12245a818cd98a04518cc0620012409bd76028f8631afd62059586fb19904c",
+    "results/shared_core_language_exploration.jsonl": "590676d257cef05e85649f91990994f6b7380a69bc4737af78bc3f59f9641ecb",
+    "results/shared_core_language_exploration_script.txt": "c45611a1f952d1d3f3b2ed9faa372f5c4abcdcfe27315cd9a64a51098f394ef0"
+  },
+  "scope_limit": "This review does not classify arbitrary reverse-and-add orbits or certify the historically capped graphs.",
+  "provenance_update": "The original exploratory script was subsequently archived verbatim; its SHA256 agrees with the historical record. No mathematical or verifier implementation changed."
+}

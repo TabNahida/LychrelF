@@ -1,0 +1,29 @@
+{
+  "status": "unshifted_odd_multiplier_obstruction_independently_verified",
+  "imports_new_producer_or_multiplier_module": false,
+  "method": "Binomial expansion, complete proved denominator domain, original canonical row and hierarchy recurrences.",
+  "preserved_non_overview_bindings": 864,
+  "counts": {
+    "root_records": 44,
+    "already_split_root_records": 34,
+    "nonsplit_root_records": 10,
+    "nonsplit_columns": 10,
+    "forms_in_affected_nonsplit_columns": 353578,
+    "odd_forms_in_affected_columns": 318051,
+    "even_forms_in_affected_columns": 35527,
+    "newly_excluded_all_index_forms": 0,
+    "remaining_unresolved_seven_edge_forms": 204058308
+  },
+  "polynomial_identity_evaluation_checks": 40,
+  "length_two_through_eight_root_controls": 162,
+  "cubic_factor_and_growth_controls": 576,
+  "quartic_expansion_controls": 25,
+  "length_nine_algebraic_possibilities": 4,
+  "new_all_index_seven_edge_exclusions": false,
+  "sources_sha256": {
+    "results/suffix_odd_multiplier_obstruction.json": "64fc070aaac11ac16be692758312bc7ea4904cd46cf19b98329e48ff040543e1",
+    "results/guard_checkpoint_verification.json": "cd8bdb5f31f13395dd0383ea4e4a3b375356f410870701a67b03ce12314beae2",
+    "scripts/validate_suffix_odd_multiplier_obstruction.py": "2158c756e93c1de157a4490c3d7da39ed895d9177d1d734a716e341471a30b92",
+    "docs/suffix-odd-multiplier-obstruction.md": "bce641ba45dc0080e6f6953912f64add45b4f6beea99ab16eef6c7864964deca"
+  }
+}

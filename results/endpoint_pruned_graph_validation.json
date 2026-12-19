@@ -1,0 +1,44 @@
+{
+  "status": "endpoint_pruned_all_width_graph_audit_passed",
+  "proof_document": "docs/core-endpoint-graph-reduction.md",
+  "complete_negative_graphs": [
+    {
+      "base": 14,
+      "radius": 3,
+      "complete_transition_sets": 975,
+      "all_filtered_edges_audited": 206878,
+      "dead_edges_independently_certified": 205904
+    },
+    {
+      "base": 20,
+      "radius": 3,
+      "complete_transition_sets": 60,
+      "all_filtered_edges_audited": 22825,
+      "dead_edges_independently_certified": 22766
+    },
+    {
+      "base": 24,
+      "radius": 3,
+      "complete_transition_sets": 72,
+      "all_filtered_edges_audited": 16601,
+      "dead_edges_independently_certified": 16530
+    },
+    {
+      "base": 36,
+      "radius": 3,
+      "complete_transition_sets": 212,
+      "all_filtered_edges_audited": 133417,
+      "dead_edges_independently_certified": 133206
+    }
+  ],
+  "small_count_validation": {
+    "accepted_count_comparisons": 45,
+    "direct_words_checked": 42138,
+    "accepted_words_preserved": 5
+  },
+  "exterior_potential_review": {
+    "document": "docs/exterior-growth-bounds.md",
+    "displayed_potential_inequalities_independently_checked": 120,
+    "algebra_review": "No endpoint, canonical-width, or fixed-boundary return discrepancy found."
+  }
+}

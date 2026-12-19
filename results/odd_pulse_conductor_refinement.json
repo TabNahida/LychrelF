@@ -1,0 +1,832 @@
+{
+  "status": "conductor_absorption_and_lower_cutoffs_exact_controls_passed",
+  "theorems": {
+    "formal_memory": "8*sqrt(N)*(1+ln N)*(2+ln N)+3",
+    "even_root_cutoff": "N>=2^28",
+    "either_root_cutoff_and_length": "N>=2^52 and L>=N/16",
+    "general_either_root_length": "L>2056*sqrt(N)*(1+ln N)*(2+ln N)+12 at N>=2^52",
+    "extinction_by": "J-1"
+  },
+  "conductor_controls": [
+    {
+      "modulus": 377,
+      "candidate_conductor": 29,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 116
+    },
+    {
+      "modulus": 377,
+      "candidate_conductor": 13,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 52
+    },
+    {
+      "modulus": 377,
+      "candidate_conductor": 377,
+      "missing_primes": [],
+      "squared_absorption_left": 377
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 137,
+      "missing_primes": [
+        13,
+        29
+      ],
+      "squared_absorption_left": 2192
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 29,
+      "missing_primes": [
+        13,
+        137
+      ],
+      "squared_absorption_left": 464
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 3973,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 15892
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 13,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 208
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 1781,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 7124
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 377,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 1508
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 51649,
+      "missing_primes": [],
+      "squared_absorption_left": 51649
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 169,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 2704
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 23153,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 92612
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 4901,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 19604
+    },
+    {
+      "modulus": 671437,
+      "candidate_conductor": 671437,
+      "missing_primes": [],
+      "squared_absorption_left": 671437
+    },
+    {
+      "modulus": 13112852264840949301,
+      "candidate_conductor": 6661,
+      "missing_primes": [],
+      "squared_absorption_left": 6661
+    },
+    {
+      "modulus": 13112852264840949301,
+      "candidate_conductor": 44368921,
+      "missing_primes": [],
+      "squared_absorption_left": 44368921
+    },
+    {
+      "modulus": 13112852264840949301,
+      "candidate_conductor": 295541382781,
+      "missing_primes": [],
+      "squared_absorption_left": 295541382781
+    },
+    {
+      "modulus": 13112852264840949301,
+      "candidate_conductor": 1968601150704241,
+      "missing_primes": [],
+      "squared_absorption_left": 1968601150704241
+    },
+    {
+      "modulus": 13112852264840949301,
+      "candidate_conductor": 13112852264840949301,
+      "missing_primes": [],
+      "squared_absorption_left": 13112852264840949301
+    },
+    {
+      "modulus": 1744033334653,
+      "candidate_conductor": 12037,
+      "missing_primes": [],
+      "squared_absorption_left": 12037
+    },
+    {
+      "modulus": 1744033334653,
+      "candidate_conductor": 144889369,
+      "missing_primes": [],
+      "squared_absorption_left": 144889369
+    },
+    {
+      "modulus": 1744033334653,
+      "candidate_conductor": 1744033334653,
+      "missing_primes": [],
+      "squared_absorption_left": 1744033334653
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 137,
+      "missing_primes": [
+        13,
+        29
+      ],
+      "squared_absorption_left": 2192
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 18769,
+      "missing_primes": [
+        13,
+        29
+      ],
+      "squared_absorption_left": 300304
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 29,
+      "missing_primes": [
+        13,
+        137
+      ],
+      "squared_absorption_left": 464
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 3973,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 15892
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 544301,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 2177204
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 841,
+      "missing_primes": [
+        13,
+        137
+      ],
+      "squared_absorption_left": 13456
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 115217,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 460868
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 15784729,
+      "missing_primes": [
+        13
+      ],
+      "squared_absorption_left": 63138916
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 13,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 208
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 1781,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 7124
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 243997,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 975988
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 377,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 1508
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 51649,
+      "missing_primes": [],
+      "squared_absorption_left": 51649
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 7075913,
+      "missing_primes": [],
+      "squared_absorption_left": 7075913
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 10933,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 43732
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 1497821,
+      "missing_primes": [],
+      "squared_absorption_left": 1497821
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 205201477,
+      "missing_primes": [],
+      "squared_absorption_left": 205201477
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 169,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 2704
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 23153,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 92612
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 3171961,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 12687844
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 4901,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 19604
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 671437,
+      "missing_primes": [],
+      "squared_absorption_left": 671437
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 91986869,
+      "missing_primes": [],
+      "squared_absorption_left": 91986869
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 142129,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 568516
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 19471673,
+      "missing_primes": [],
+      "squared_absorption_left": 19471673
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 2667619201,
+      "missing_primes": [],
+      "squared_absorption_left": 2667619201
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 2197,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 35152
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 300989,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 1203956
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 41235493,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 164941972
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 63713,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 254852
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 8728681,
+      "missing_primes": [],
+      "squared_absorption_left": 8728681
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 1195829297,
+      "missing_primes": [],
+      "squared_absorption_left": 1195829297
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 1847677,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 7390708
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 253131749,
+      "missing_primes": [],
+      "squared_absorption_left": 253131749
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 34679049613,
+      "missing_primes": [],
+      "squared_absorption_left": 34679049613
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 28561,
+      "missing_primes": [
+        29,
+        137
+      ],
+      "squared_absorption_left": 456976
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 3912857,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 15651428
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 536061409,
+      "missing_primes": [
+        29
+      ],
+      "squared_absorption_left": 2144245636
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 828269,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 3313076
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 113472853,
+      "missing_primes": [],
+      "squared_absorption_left": 113472853
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 15545780861,
+      "missing_primes": [],
+      "squared_absorption_left": 15545780861
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 24019801,
+      "missing_primes": [
+        137
+      ],
+      "squared_absorption_left": 96079204
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 3290712737,
+      "missing_primes": [],
+      "squared_absorption_left": 3290712737
+    },
+    {
+      "modulus": 450827644969,
+      "candidate_conductor": 450827644969,
+      "missing_primes": [],
+      "squared_absorption_left": 450827644969
+    }
+  ],
+  "local_order_gap_controls": [
+    {
+      "modulus": 377,
+      "order_valuation_certificate": 84,
+      "gap_lengths_checked": 128
+    },
+    {
+      "modulus": 671437,
+      "order_valuation_certificate": 18564,
+      "gap_lengths_checked": 128
+    },
+    {
+      "modulus": 13112852264840949301,
+      "order_valuation_certificate": 4370294554563415020,
+      "gap_lengths_checked": 128
+    },
+    {
+      "modulus": 1744033334653,
+      "order_valuation_certificate": 102581673252,
+      "gap_lengths_checked": 128
+    },
+    {
+      "modulus": 450827644969,
+      "order_valuation_certificate": 12464556468,
+      "gap_lengths_checked": 128
+    }
+  ],
+  "gap_mass_upper_bounds": {
+    "terms": [
+      {
+        "k": 2,
+        "odd_part": 1,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 77
+      },
+      {
+        "k": 3,
+        "odd_part": 3,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 105
+      },
+      {
+        "k": 4,
+        "odd_part": 1,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 133
+      },
+      {
+        "k": 5,
+        "odd_part": 5,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 161
+      },
+      {
+        "k": 6,
+        "odd_part": 3,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 189
+      },
+      {
+        "k": 7,
+        "odd_part": 7,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 217
+      },
+      {
+        "k": 8,
+        "odd_part": 1,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 245
+      },
+      {
+        "k": 9,
+        "odd_part": 9,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 273
+      },
+      {
+        "k": 10,
+        "odd_part": 5,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 301
+      },
+      {
+        "k": 11,
+        "odd_part": 11,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 329
+      },
+      {
+        "k": 12,
+        "odd_part": 3,
+        "gcd_upper_bound": 13,
+        "weighted_upper_bound": 4641
+      },
+      {
+        "k": 13,
+        "odd_part": 13,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 385
+      },
+      {
+        "k": 14,
+        "odd_part": 7,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 413
+      },
+      {
+        "k": 15,
+        "odd_part": 15,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 441
+      },
+      {
+        "k": 16,
+        "odd_part": 1,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 469
+      },
+      {
+        "k": 17,
+        "odd_part": 17,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 497
+      },
+      {
+        "k": 18,
+        "odd_part": 9,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 525
+      },
+      {
+        "k": 19,
+        "odd_part": 19,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 553
+      },
+      {
+        "k": 20,
+        "odd_part": 5,
+        "gcd_upper_bound": 205,
+        "weighted_upper_bound": 119105
+      },
+      {
+        "k": 21,
+        "odd_part": 21,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 609
+      },
+      {
+        "k": 22,
+        "odd_part": 11,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 637
+      },
+      {
+        "k": 23,
+        "odd_part": 23,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 665
+      },
+      {
+        "k": 24,
+        "odd_part": 3,
+        "gcd_upper_bound": 13,
+        "weighted_upper_bound": 9009
+      },
+      {
+        "k": 25,
+        "odd_part": 25,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 721
+      },
+      {
+        "k": 26,
+        "odd_part": 13,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 749
+      },
+      {
+        "k": 27,
+        "odd_part": 27,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 777
+      },
+      {
+        "k": 28,
+        "odd_part": 7,
+        "gcd_upper_bound": 3277,
+        "weighted_upper_bound": 2637985
+      },
+      {
+        "k": 29,
+        "odd_part": 29,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 833
+      },
+      {
+        "k": 30,
+        "odd_part": 15,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 861
+      },
+      {
+        "k": 31,
+        "odd_part": 31,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 889
+      },
+      {
+        "k": 32,
+        "odd_part": 1,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 917
+      },
+      {
+        "k": 33,
+        "odd_part": 33,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 945
+      },
+      {
+        "k": 34,
+        "odd_part": 17,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 973
+      },
+      {
+        "k": 35,
+        "odd_part": 35,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1001
+      },
+      {
+        "k": 36,
+        "odd_part": 9,
+        "gcd_upper_bound": 52429,
+        "weighted_upper_bound": 53949441
+      },
+      {
+        "k": 37,
+        "odd_part": 37,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1057
+      },
+      {
+        "k": 38,
+        "odd_part": 19,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1085
+      },
+      {
+        "k": 39,
+        "odd_part": 39,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1113
+      },
+      {
+        "k": 40,
+        "odd_part": 5,
+        "gcd_upper_bound": 205,
+        "weighted_upper_bound": 233905
+      },
+      {
+        "k": 41,
+        "odd_part": 41,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1169
+      },
+      {
+        "k": 42,
+        "odd_part": 21,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1197
+      },
+      {
+        "k": 43,
+        "odd_part": 43,
+        "gcd_upper_bound": 1,
+        "weighted_upper_bound": 1225
+      }
+    ],
+    "sums": {
+      "23": 130970,
+      "43": 56976822
+    }
+  },
+  "exact_constants": {
+    "exp_7_over_10_five_term_lower": "482921/240000",
+    "even_cutoff_power_of_two": 28,
+    "even_formal_coefficient": "2781/12800",
+    "even_gap_cutoff": 23,
+    "even_survival_margin_coefficient": "571/115200",
+    "even_survival_margin_constant": "2095573/4",
+    "long_cutoff_power_of_two": 52,
+    "long_formal_coefficient": "205/1048576",
+    "long_memory_comparison_coefficient": "31/135168",
+    "long_memory_comparison_constant": "14586066889/64",
+    "long_gap_cutoff": 43,
+    "unit_density_lower_at_cutoff": "4503582447501047/1152921504606846976",
+    "long_counting_margin_coefficient": "12851/1077936128",
+    "general_length_coefficient": 2056
+  },
+  "summary": {
+    "conductor_absorption_cases": 66,
+    "local_order_moduli": 5,
+    "gcd_identity_controls": 640,
+    "negative_hypothesis_controls": 2,
+    "gap_mass_terms": 42
+  },
+  "mathematical_proof_written": true,
+  "all_previous_boundary_histories_allowed": true,
+  "third_reset_and_fourth_avoiding_exclusion_under_hypotheses": true,
+  "finite_controls_used_as_unbounded_proof": false,
+  "floating_point_arithmetic_used": false,
+  "all_smaller_even_root_moduli_checked": false,
+  "all_short_odd_root_orbits_settled": false,
+  "earlier_local_window_unreachability_asserted": false,
+  "new_raw_scan_or_tail_replay_performed": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "source_sha256": {
+    "scripts/validate_odd_pulse_conductor_refinement.py": "e280fcf81f6ec5c7f20aae34a914efc30918b5abc86150612dc85982d96a6da1",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-character-bound-review.md": "e7386076d1e70b5767234f804b577e28f4847c734214ecbe857afcf791317df3",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "docs/odd-pulse-boundary-contact-review.md": "37d52d886f59652237e9366a513a5621cbbf046b991faf6343b54eff0d0452f5",
+    "docs/odd-pulse-long-orbit-extinction.md": "69cd68dfbd8e36532105de333816d2d9e8a8e64607cddcfbd1e9ccc7a23c6e7b",
+    "docs/odd-pulse-long-orbit-review.md": "f3c8f061581dd1a27ce6a3f7cb6ba87848278c2d8add0c8fa995bf0886e9eff3",
+    "docs/odd-pulse-centered-root-criterion.md": "ed06751dd34283e77541ac483c2c458af7a9dd5f45b1b9ba4d010138c6b0720f",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

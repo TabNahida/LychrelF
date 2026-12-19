@@ -1,0 +1,165 @@
+{
+  "status": "global_carry_dependent_centering_rejected_in_selected_bases",
+  "matrix": [
+    [
+      "-3/4",
+      "-1/2"
+    ],
+    [
+      "1/2",
+      "-1"
+    ]
+  ],
+  "rows": [
+    {
+      "base": 2,
+      "carry_edges": 128,
+      "consistent": false,
+      "component_root": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inconsistent_equations_in_root_coordinates": [
+        [
+          "-61/64",
+          "17/32",
+          "19/16"
+        ],
+        [
+          "-17/32",
+          "-11/16",
+          "7/8"
+        ],
+        [
+          "251/256",
+          "-7/128",
+          "219/64"
+        ]
+      ],
+      "eliminated_contradiction": [
+        "0",
+        "0",
+        "19/4"
+      ]
+    },
+    {
+      "base": 4,
+      "carry_edges": 576,
+      "consistent": false,
+      "component_root": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inconsistent_equations_in_root_coordinates": [
+        [
+          "1/4",
+          "-1",
+          "-31/8"
+        ],
+        [
+          "1",
+          "-1/4",
+          "1/16"
+        ],
+        [
+          "-1/4",
+          "-7/8",
+          "31/32"
+        ]
+      ],
+      "eliminated_contradiction": [
+        "0",
+        "0",
+        "39/8"
+      ]
+    },
+    {
+      "base": 6,
+      "carry_edges": 844,
+      "consistent": false,
+      "component_root": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inconsistent_equations_in_root_coordinates": [
+        [
+          "1/4",
+          "-1",
+          "-43/8"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-109/16"
+        ],
+        [
+          "-11/16",
+          "7/8",
+          "111/16"
+        ]
+      ],
+      "eliminated_contradiction": [
+        "0",
+        "0",
+        "-1/2"
+      ]
+    },
+    {
+      "base": 10,
+      "carry_edges": 1020,
+      "consistent": false,
+      "component_root": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "inconsistent_equations_in_root_coordinates": [
+        [
+          "-11/16",
+          "7/8",
+          "259/16"
+        ],
+        [
+          "-7/8",
+          "-1/4",
+          "53/8"
+        ],
+        [
+          "1",
+          "-1/4",
+          "-35/16"
+        ]
+      ],
+      "eliminated_contradiction": [
+        "0",
+        "0",
+        "87/8"
+      ]
+    }
+  ],
+  "recurrence_sha256": "d66c25b048b2da14918e8bc29bb101ef82fc39416961c3cc50e16d359f7ccc2d",
+  "scope": "Translation depending only on the eight carries, with fixed linear part A, on every admissible folded state. Reachable-only centerings, nonlinear invariants, and restricted carry paths are not decided."
+}

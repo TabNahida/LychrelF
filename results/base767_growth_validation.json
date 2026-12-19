@@ -1,0 +1,55 @@
+{
+  "status": "base767_growth_independently_verified",
+  "checkpoint": "results/closure_checkpoint_verification.json",
+  "checkpoint_sha256": "8df73a60e3c6976c4323b7decfb5fc1d8bd2edd2b246530556757fe3c26c1980",
+  "preserved_non_overview_bindings": 1277,
+  "base_result": {
+    "base": 767,
+    "pair_count": 66,
+    "maximum_entry_delay": 3,
+    "minimum_initial_width_for_positive_depth": 131,
+    "minimum_width_decrease_per_stripping": 129,
+    "complete_basin_word_count": 235195986939796783104,
+    "complete_basin_node_count": 114,
+    "certificate_nodes": 483,
+    "boundary_source_counts": [
+      73786976294838206464,
+      0
+    ]
+  },
+  "exact_width131_entry_exclusions": [
+    {
+      "maps": 1,
+      "source_width": 131,
+      "exact_source_count": 0,
+      "certificate_nodes": 68
+    },
+    {
+      "maps": 2,
+      "source_width": 131,
+      "exact_source_count": 0,
+      "certificate_nodes": 137
+    },
+    {
+      "maps": 3,
+      "source_width": 131,
+      "exact_source_count": 0,
+      "certificate_nodes": 220
+    },
+    {
+      "maps": 4,
+      "source_width": 131,
+      "exact_source_count": 0,
+      "certificate_nodes": 328
+    }
+  ],
+  "proved_minimum_initial_width": 132,
+  "minimum_width_decrease_per_stripping": 129,
+  "imports_producer_arithmetic": false,
+  "mixed_block_count_growth_cycles_excluded": true,
+  "all_width_induction_is_written_mathematics_not_proof_assistant_formalization": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "arbitrary_Q_orbit_termination_asserted": false,
+  "certificate": "results/base767_growth_certificate.json.gz",
+  "certificate_sha256": "0c5b7070b4f7e308c7d844e4aa5ab9105c6e0de06bbb5e213dc5949344b238bc"
+}

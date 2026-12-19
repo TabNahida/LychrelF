@@ -1,0 +1,127 @@
+{
+  "status": "critical_odd_growth_independently_verified",
+  "checkpoint": "results/rigidity_checkpoint_verification.json",
+  "checkpoint_sha256": "7b7c56b30e906365ada7fe64fa5b09a3396b37a4327a355915a6d30965230273",
+  "preserved_non_overview_bindings": 1248,
+  "imports_producer_arithmetic": false,
+  "bases": [
+    {
+      "base": 51,
+      "pair_count": 36,
+      "maximum_entry_delay": 6,
+      "minimum_initial_width_for_positive_depth": 71,
+      "minimum_width_decrease_per_stripping": 66,
+      "complete_basin_word_count": 74709077065728,
+      "complete_basin_node_count": 973,
+      "certificate_nodes": 2178,
+      "boundary_source_counts": [
+        19243600969728,
+        0
+      ]
+    },
+    {
+      "base": 65,
+      "pair_count": 68,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 136,
+      "minimum_width_decrease_per_stripping": 134,
+      "complete_basin_word_count": 259407338536540569600,
+      "complete_basin_node_count": 77,
+      "certificate_nodes": 311,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 75,
+      "pair_count": 52,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 104,
+      "minimum_width_decrease_per_stripping": 102,
+      "complete_basin_word_count": 13510798882111488,
+      "complete_basin_node_count": 236,
+      "certificate_nodes": 403,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 113,
+      "pair_count": 58,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 116,
+      "minimum_width_decrease_per_stripping": 114,
+      "complete_basin_word_count": 253327479039590400,
+      "complete_basin_node_count": 67,
+      "certificate_nodes": 263,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 141,
+      "pair_count": 136,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 272,
+      "minimum_width_decrease_per_stripping": 270,
+      "complete_basin_word_count": 76563532557211154279259286672147847577600,
+      "complete_basin_node_count": 145,
+      "certificate_nodes": 609,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 147,
+      "pair_count": 42,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 84,
+      "minimum_width_decrease_per_stripping": 82,
+      "complete_basin_word_count": 6322191859712,
+      "complete_basin_node_count": 149,
+      "certificate_nodes": 250,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 173,
+      "pair_count": 88,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 176,
+      "minimum_width_decrease_per_stripping": 174,
+      "complete_basin_word_count": 272008309413291564308889600,
+      "complete_basin_node_count": 97,
+      "certificate_nodes": 387,
+      "boundary_source_counts": [
+        0
+      ]
+    },
+    {
+      "base": 185,
+      "pair_count": 84,
+      "maximum_entry_delay": 2,
+      "minimum_initial_width_for_positive_depth": 168,
+      "minimum_width_decrease_per_stripping": 166,
+      "complete_basin_word_count": 17000519338330722769305600,
+      "complete_basin_node_count": 93,
+      "certificate_nodes": 399,
+      "boundary_source_counts": [
+        0
+      ]
+    }
+  ],
+  "certificate_node_count": 4800,
+  "complete_symbolic_preimage_languages_rebuilt": true,
+  "exact_finite_central_closures_rebuilt": true,
+  "literal_base51_depth_counterexample_replayed": true,
+  "failed_one_hundred_map_short_seed_cutoff_replayed": true,
+  "all_listed_bases_all_finite_width_S_growth_cycles_excluded": true,
+  "mixed_block_count_growth_cycles_excluded": true,
+  "all_width_induction_is_written_mathematics_not_proof_assistant_formalization": true,
+  "arbitrary_Q_orbit_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "all_critical_odd_bases_without_base_bound_asserted": false,
+  "certificate": "results/critical_odd_growth_certificate.json.gz",
+  "certificate_sha256": "1e5d88f67d12722b25db7e0a98f200169ead27def392a805f57137b383f75b4b"
+}

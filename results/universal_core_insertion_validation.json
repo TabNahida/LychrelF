@@ -1,0 +1,28 @@
+{
+  "status": "independent_universal_core_insertions_verified",
+  "sources_sha256": {
+    "results/universal_core_insertions.json": "d4cf16c0f9824e760880fa44507c35d61724c8acf4114932faa6a90d2670a452",
+    "scripts/validate_universal_core_insertions.py": "c385a7005103f60ccc552443df0de0a6a61c675016c8d00aa6cb04af14a9a19a"
+  },
+  "formal_explicit_table_audit": {
+    "identities_checked": 8,
+    "embedding_radix": 16,
+    "maximum_tracked_degrees": [
+      9,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "method": "Explicit value/reversal tables in a ten-variable sparse univariate embedding; all intermediate multidegrees stay below 16."
+  },
+  "constructed_chains_checked": 142,
+  "actual_word_value_reversal_formulas_checked": 1136,
+  "independent_digit_column_transitions_checked": 568,
+  "scope": "Independent exact residual identities plus fixed-width column arithmetic for every archived constructed chain."
+}

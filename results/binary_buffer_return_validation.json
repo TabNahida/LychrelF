@@ -1,0 +1,106 @@
+{
+  "status": "independent_binary_buffer_return_validation_passed",
+  "frozen_all_index_shadow_and_prefix_rechecked": true,
+  "projection": {
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "low_word_range": [
+      0,
+      63
+    ],
+    "odd_high_word_range": [
+      1,
+      63
+    ],
+    "cases": 12288,
+    "both_incoming_carries_exercised": true
+  },
+  "symbolic_reset": {
+    "domain": "w>=7; B=2^w=4b; b>=32",
+    "K_loop_carries": [
+      1,
+      0
+    ],
+    "K_to_J_carries": [
+      1,
+      1
+    ],
+    "J_to_S_carries": [
+      0,
+      0
+    ],
+    "K": "(0,3B/4-1)",
+    "J": "(0,3B/4)",
+    "S": "(6,3B/4)"
+  },
+  "sample_return_walks": 90,
+  "sample_raw_steps": 11820,
+  "finite_depth_cycle": {
+    "width": 19,
+    "repeated_start_depth": 8,
+    "double_gap": 7,
+    "raw_steps": 26,
+    "bounded_discovery": [
+      {
+        "gap": 4,
+        "sources_checked": 124,
+        "one_segment_self_returns": 0
+      },
+      {
+        "gap": 5,
+        "sources_checked": 124,
+        "one_segment_self_returns": 0
+      },
+      {
+        "gap": 6,
+        "sources_checked": 124,
+        "one_segment_self_returns": 0
+      },
+      {
+        "gap": 7,
+        "sources_checked": 124,
+        "one_segment_self_returns": 5
+      }
+    ],
+    "scope": "Refutes forced strict depth increase in this finite local graph only."
+  },
+  "saved_graph_shortest_shadow_returns": [
+    {
+      "width": 15,
+      "prefix_targets": 11,
+      "shortest_recorded_gap": 6
+    },
+    {
+      "width": 16,
+      "prefix_targets": 11,
+      "shortest_recorded_gap": 6
+    },
+    {
+      "width": 17,
+      "prefix_targets": 11,
+      "shortest_recorded_gap": 7
+    },
+    {
+      "width": 18,
+      "prefix_targets": 11,
+      "shortest_recorded_gap": 9
+    },
+    {
+      "width": 19,
+      "prefix_targets": 11,
+      "shortest_recorded_gap": 11
+    }
+  ],
+  "conclusion": "The stated arbitrary-carry normalized exterior graphs are nonempty at every finite width; their emptiness cannot prove the desired all-gap exclusion.",
+  "limitation": "No actual integer realization, coherent recurrent infinite trajectory, or Lychrel existence is established.",
+  "source_sha256": {
+    "results/binary_buffer_return_certificate.json": "7f808eb1b55d9e9fb0b14869a571907f77b84e11e2f500832dfd55fb0a34c742",
+    "scripts/validate_binary_buffer_return.py": "b327648d3066fcf78a47926d1eedaf817424ab903266ae90237e589cc33d2428"
+  }
+}

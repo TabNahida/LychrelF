@@ -1,0 +1,130 @@
+{
+  "experiment": "scalar_followup_of_short_core_map_survivors",
+  "bases": [
+    14,
+    20,
+    24
+  ],
+  "core_widths": [
+    1,
+    2,
+    3
+  ],
+  "core_step_filter": 64,
+  "shell_parameter": 3,
+  "scalar_steps": 512,
+  "max_period": 24,
+  "max_start": 128,
+  "minimum_cycles": 6,
+  "results": [
+    {
+      "base": 14,
+      "core": "0B1",
+      "seed_numeral": "1B54536DDD0B100073535B",
+      "seed_decimal": 2123455500360544700520069,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "1A1",
+      "seed_numeral": "1B54536DDD1A100073535B",
+      "seed_decimal": 2123455500364305011034757,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "291",
+      "seed_numeral": "1B54536DDD29100073535B",
+      "seed_decimal": 2123455500368065321549445,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "381",
+      "seed_numeral": "1B54536DDD38100073535B",
+      "seed_decimal": 2123455500371825632064133,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "471",
+      "seed_numeral": "1B54536DDD47100073535B",
+      "seed_decimal": 2123455500375585942578821,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "561",
+      "seed_numeral": "1B54536DDD56100073535B",
+      "seed_decimal": 2123455500379346253093509,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "651",
+      "seed_numeral": "1B54536DDD65100073535B",
+      "seed_decimal": 2123455500383106563608197,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "741",
+      "seed_numeral": "1B54536DDD74100073535B",
+      "seed_decimal": 2123455500386866874122885,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "831",
+      "seed_numeral": "1B54536DDD83100073535B",
+      "seed_decimal": 2123455500390627184637573,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "921",
+      "seed_numeral": "1B54536DDD92100073535B",
+      "seed_decimal": 2123455500394387495152261,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "A11",
+      "seed_numeral": "1B54536DDDA1100073535B",
+      "seed_decimal": 2123455500398147805666949,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    },
+    {
+      "base": 14,
+      "core": "B01",
+      "seed_numeral": "1B54536DDDB0100073535B",
+      "seed_decimal": 2123455500401908116181637,
+      "steps_completed": 512,
+      "palindrome_found": false,
+      "pattern": null
+    }
+  ],
+  "note": "The filter retains exactly cores not rejected and not recurrent within64 core-map steps. A finite no-pattern result is not a nonexistence proof."
+}

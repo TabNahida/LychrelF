@@ -1,0 +1,14 @@
+{
+  "status": "compatible_center_returns_independently_verified",
+  "certificate": "results/compatible_center_returns_certificate.json.gz",
+  "certificate_sha256": "30ef45c7a318c5b3bd3845c4568bdb746edd39e89ce997ea73d04b78b43e5090",
+  "checkpoint": "results/interface_checkpoint_verification.json",
+  "checkpoint_sha256": "1562310819206ba3f5e84a857aaf4f34bb99bd932b2ac24d7fc1b216abcd04bc",
+  "preserved_non_overview_bindings": 1389,
+  "complete_radial_sources": 8010,
+  "literal_transport_checks": 16020,
+  "complete_carry_paths": 8,
+  "all_four_phase_overflow_cases_checked": true,
+  "bounded_return_edges": 0,
+  "bounded_cap_survivors": 0
+}

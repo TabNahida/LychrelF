@@ -1,0 +1,2370 @@
+{
+  "status": "exploratory_not_independently_certified",
+  "prototype_source": "from lychrelf.exterior_block_lift import block_transition, cyclic_edges\nfrom itertools import product\nfrom time import monotonic\n\ndef lift(delta,maxwidth=50,cap=100000):\n p=len(delta); states={(t,x,1) for t in range(p) for x in (0,1)}; edges=[];rows=[]\n for m in range(1,maxwidth+1):\n  if m>1:\n   parent=set(edges); mod=2**(m-1)\n   states={(t,x+a*mod,2*y+z) for t,x,y in states for a in (0,1) for z in (0,1)}\n  if len(states)>cap:return rows,'cap'\n  edges=[]\n  for s in sorted(states):\n   t,x,y=s\n   for q in (0,1):\n    _,(xx,yy),d,_=block_transition(2,m,(x,y),q)\n    v=((t+1)%p,xx,yy)\n    if d!=delta[t] or v not in states:continue\n    if m>1:\n     projection=((t,x%mod,y//2),((t+1)%p,xx%mod,yy//2),d,(x//mod+y%2+q)//2)\n     if projection not in parent:continue\n    edges.append((s,v,d,q))\n  nc,ne=len(states),len(edges)\n  states,edges=cyclic_edges(states,edges)\n  rows.append((m,nc,ne,len(states),len(edges)))\n  if not states:return rows,'empty'\n return rows,'width_cap'\n\nif __name__=='__main__':\n for p in range(2,62,2):\n  d=(1,1)+tuple(i%2 for i in range(2,p));start=monotonic()\n  rows,status=lift(d,60,500000)\n  print(p,status,rows[-1],max(r[3] for r in rows),round(monotonic()-start,3),flush=True)\n",
+  "prototype_sha256": "626fae8433032816bd23359837b21e8966964530db3b5b0886258718f7fd3560",
+  "schedule_enumeration_source": "from binary_schedule_probe import lift\nfrom itertools import product\nfrom time import monotonic\nfrom collections import Counter\nimport json\n\ndef schedules(p):\n out=set()\n for bits in product((0,1),repeat=p//2):\n  if not any(bits):continue\n  d=tuple(v for b in bits for v in (b,1))\n  if any(d==d[:k]*(p//k) for k in range(1,p) if p%k==0):continue\n  out.add(min(d[i:]+d[:i] for i in range(p)))\n return sorted(out)\nstart=monotonic()\nfor p in range(4,23,2):\n rows=[]\n for d in schedules(p):\n  hist,status=lift(d,50,100000)\n  rows.append({'word':''.join(map(str,d)), 'status':status,'width':hist[-1][0], 'max_states':max(h[3] for h in hist), 'candidate_states':sum(h[1] for h in hist),'edges':sum(h[2] for h in hist)})\n print(json.dumps({'p':p,'n':len(rows),'status':dict(Counter(r['status'] for r in rows)),'max_width':max(r['width'] for r in rows),'max_states':max(r['max_states'] for r in rows),'total_candidates':sum(r['candidate_states'] for r in rows),'elapsed':monotonic()-start}),flush=True)\n open('/tmp/binary_schedules_'+str(p)+'.json','w').write(json.dumps(rows,indent=2))\n",
+  "initial_caps": {
+    "maximum_width": 50,
+    "candidate_states": 100000,
+    "time_cap": null
+  },
+  "period_20": [
+    {
+      "word": "01010101010101010111",
+      "status": "empty",
+      "width": 19,
+      "max_states": 299,
+      "candidate_states": 10828,
+      "edges": 17242
+    },
+    {
+      "word": "01010101010101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 93,
+      "candidate_states": 1056,
+      "edges": 1556
+    },
+    {
+      "word": "01010101010101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 24,
+      "candidate_states": 296,
+      "edges": 364
+    },
+    {
+      "word": "01010101010101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 314
+    },
+    {
+      "word": "01010101010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 32,
+      "candidate_states": 424,
+      "edges": 548
+    },
+    {
+      "word": "01010101010111011111",
+      "status": "empty",
+      "width": 12,
+      "max_states": 769,
+      "candidate_states": 12192,
+      "edges": 20538
+    },
+    {
+      "word": "01010101010111110111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 32,
+      "candidate_states": 572,
+      "edges": 766
+    },
+    {
+      "word": "01010101010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 316
+    },
+    {
+      "word": "01010101011101010111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 42,
+      "candidate_states": 740,
+      "edges": 1012
+    },
+    {
+      "word": "01010101011101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 59,
+      "candidate_states": 652,
+      "edges": 938
+    },
+    {
+      "word": "01010101011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 26,
+      "candidate_states": 304,
+      "edges": 386
+    },
+    {
+      "word": "01010101011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 368
+    },
+    {
+      "word": "01010101011111010111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 39,
+      "candidate_states": 656,
+      "edges": 898
+    },
+    {
+      "word": "01010101011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 63,
+      "candidate_states": 704,
+      "edges": 1024
+    },
+    {
+      "word": "01010101011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 332
+    },
+    {
+      "word": "01010101011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 318
+    },
+    {
+      "word": "01010101110101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 85,
+      "candidate_states": 960,
+      "edges": 1406
+    },
+    {
+      "word": "01010101110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 26,
+      "candidate_states": 304,
+      "edges": 386
+    },
+    {
+      "word": "01010101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 332
+    },
+    {
+      "word": "01010101110111010111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 26,
+      "candidate_states": 304,
+      "edges": 386
+    },
+    {
+      "word": "01010101110111011111",
+      "status": "cap",
+      "width": 29,
+      "max_states": 26011,
+      "candidate_states": 508064,
+      "edges": 897152
+    },
+    {
+      "word": "01010101110111110111",
+      "status": "empty",
+      "width": 9,
+      "max_states": 61,
+      "candidate_states": 1340,
+      "edges": 2024
+    },
+    {
+      "word": "01010101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 370
+    },
+    {
+      "word": "01010101111101010111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 56,
+      "candidate_states": 804,
+      "edges": 1134
+    },
+    {
+      "word": "01010101111101011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 81,
+      "candidate_states": 1236,
+      "edges": 1832
+    },
+    {
+      "word": "01010101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 33,
+      "candidate_states": 372,
+      "edges": 512
+    },
+    {
+      "word": "01010101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 370
+    },
+    {
+      "word": "01010101111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 332
+    },
+    {
+      "word": "01010101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 370
+    },
+    {
+      "word": "01010101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 334
+    },
+    {
+      "word": "01010101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 320
+    },
+    {
+      "word": "01010111010101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 26,
+      "candidate_states": 304,
+      "edges": 386
+    },
+    {
+      "word": "01010111010101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 332
+    },
+    {
+      "word": "01010111010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 26,
+      "candidate_states": 396,
+      "edges": 522
+    },
+    {
+      "word": "01010111010111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 60,
+      "candidate_states": 720,
+      "edges": 1092
+    },
+    {
+      "word": "01010111010111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 33,
+      "candidate_states": 464,
+      "edges": 640
+    },
+    {
+      "word": "01010111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 334
+    },
+    {
+      "word": "01010111011101011111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 37,
+      "candidate_states": 400,
+      "edges": 564
+    },
+    {
+      "word": "01010111011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 312,
+      "edges": 408
+    },
+    {
+      "word": "01010111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 422
+    },
+    {
+      "word": "01010111011111010111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 81,
+      "candidate_states": 1216,
+      "edges": 1876
+    },
+    {
+      "word": "01010111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 56,
+      "candidate_states": 720,
+      "edges": 1078
+    },
+    {
+      "word": "01010111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 386
+    },
+    {
+      "word": "01010111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 372
+    },
+    {
+      "word": "01010111110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 34,
+      "candidate_states": 388,
+      "edges": 544
+    },
+    {
+      "word": "01010111110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 386
+    },
+    {
+      "word": "01010111110111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 33,
+      "candidate_states": 464,
+      "edges": 640
+    },
+    {
+      "word": "01010111110111011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 64,
+      "candidate_states": 1108,
+      "edges": 1686
+    },
+    {
+      "word": "01010111110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 38,
+      "candidate_states": 500,
+      "edges": 698
+    },
+    {
+      "word": "01010111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 372
+    },
+    {
+      "word": "01010111111101011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 386
+    },
+    {
+      "word": "01010111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 252,
+      "edges": 350
+    },
+    {
+      "word": "01010111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 372
+    },
+    {
+      "word": "01010111111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 334
+    },
+    {
+      "word": "01010111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 372
+    },
+    {
+      "word": "01010111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 336
+    },
+    {
+      "word": "01010111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 322
+    },
+    {
+      "word": "01011101011101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 34,
+      "candidate_states": 508,
+      "edges": 712
+    },
+    {
+      "word": "01011101011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 312,
+      "edges": 408
+    },
+    {
+      "word": "01011101011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 386
+    },
+    {
+      "word": "01011101011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 38,
+      "candidate_states": 544,
+      "edges": 770
+    },
+    {
+      "word": "01011101011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 252,
+      "edges": 350
+    },
+    {
+      "word": "01011101011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 336
+    },
+    {
+      "word": "01011101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 252,
+      "edges": 350
+    },
+    {
+      "word": "01011101110111011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 79,
+      "candidate_states": 1280,
+      "edges": 2002
+    },
+    {
+      "word": "01011101110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 60,
+      "candidate_states": 660,
+      "edges": 1002
+    },
+    {
+      "word": "01011101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 424
+    },
+    {
+      "word": "01011101111101011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 78,
+      "candidate_states": 1436,
+      "edges": 2238
+    },
+    {
+      "word": "01011101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 45,
+      "candidate_states": 460,
+      "edges": 678
+    },
+    {
+      "word": "01011101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 424
+    },
+    {
+      "word": "01011101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 424
+    },
+    {
+      "word": "01011101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 388
+    },
+    {
+      "word": "01011101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 374
+    },
+    {
+      "word": "01011111010111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 44,
+      "candidate_states": 592,
+      "edges": 858
+    },
+    {
+      "word": "01011111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 388
+    },
+    {
+      "word": "01011111011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 35,
+      "candidate_states": 380,
+      "edges": 534
+    },
+    {
+      "word": "01011111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 424
+    },
+    {
+      "word": "01011111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 43,
+      "candidate_states": 596,
+      "edges": 856
+    },
+    {
+      "word": "01011111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 388
+    },
+    {
+      "word": "01011111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 374
+    },
+    {
+      "word": "01011111110111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 292,
+      "edges": 424
+    },
+    {
+      "word": "01011111110111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 272,
+      "edges": 388
+    },
+    {
+      "word": "01011111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 374
+    },
+    {
+      "word": "01011111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 252,
+      "edges": 352
+    },
+    {
+      "word": "01011111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 374
+    },
+    {
+      "word": "01011111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 264,
+      "edges": 374
+    },
+    {
+      "word": "01011111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 244,
+      "edges": 338
+    },
+    {
+      "word": "01011111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 236,
+      "edges": 324
+    },
+    {
+      "word": "01110111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 48,
+      "candidate_states": 312,
+      "edges": 460
+    },
+    {
+      "word": "01110111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 58,
+      "candidate_states": 664,
+      "edges": 1000
+    },
+    {
+      "word": "01110111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 41,
+      "candidate_states": 284,
+      "edges": 410
+    },
+    {
+      "word": "01110111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 41,
+      "candidate_states": 284,
+      "edges": 410
+    },
+    {
+      "word": "01110111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 41,
+      "candidate_states": 284,
+      "edges": 410
+    },
+    {
+      "word": "01110111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 41,
+      "candidate_states": 284,
+      "edges": 410
+    },
+    {
+      "word": "01110111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 34,
+      "candidate_states": 256,
+      "edges": 360
+    },
+    {
+      "word": "01111101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 41,
+      "candidate_states": 284,
+      "edges": 410
+    },
+    {
+      "word": "01111101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 34,
+      "candidate_states": 256,
+      "edges": 360
+    },
+    {
+      "word": "01111111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 34,
+      "candidate_states": 256,
+      "edges": 360
+    },
+    {
+      "word": "01111111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 27,
+      "candidate_states": 228,
+      "edges": 310
+    }
+  ],
+  "period_22": [
+    {
+      "word": "0101010101010101010111",
+      "status": "empty",
+      "width": 21,
+      "max_states": 471,
+      "candidate_states": 18240,
+      "edges": 29610
+    },
+    {
+      "word": "0101010101010101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 103,
+      "candidate_states": 1144,
+      "edges": 1676
+    },
+    {
+      "word": "0101010101010101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 26,
+      "candidate_states": 324,
+      "edges": 396
+    },
+    {
+      "word": "0101010101010101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 338
+    },
+    {
+      "word": "0101010101010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 37,
+      "candidate_states": 472,
+      "edges": 608
+    },
+    {
+      "word": "0101010101010111011111",
+      "status": "empty",
+      "width": 12,
+      "max_states": 523,
+      "candidate_states": 9764,
+      "edges": 16286
+    },
+    {
+      "word": "0101010101010111110111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 37,
+      "candidate_states": 628,
+      "edges": 834
+    },
+    {
+      "word": "0101010101010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 340
+    },
+    {
+      "word": "0101010101011101010111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 52,
+      "candidate_states": 868,
+      "edges": 1192
+    },
+    {
+      "word": "0101010101011101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 69,
+      "candidate_states": 732,
+      "edges": 1050
+    },
+    {
+      "word": "0101010101011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 332,
+      "edges": 418
+    },
+    {
+      "word": "0101010101011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 392
+    },
+    {
+      "word": "0101010101011111010111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 44,
+      "candidate_states": 712,
+      "edges": 966
+    },
+    {
+      "word": "0101010101011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 73,
+      "candidate_states": 784,
+      "edges": 1136
+    },
+    {
+      "word": "0101010101011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 356
+    },
+    {
+      "word": "0101010101011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 342
+    },
+    {
+      "word": "0101010101110101010111",
+      "status": "empty",
+      "width": 9,
+      "max_states": 56,
+      "candidate_states": 1304,
+      "edges": 1828
+    },
+    {
+      "word": "0101010101110101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 103,
+      "candidate_states": 1112,
+      "edges": 1658
+    },
+    {
+      "word": "0101010101110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 332,
+      "edges": 418
+    },
+    {
+      "word": "0101010101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 356
+    },
+    {
+      "word": "0101010101110111010111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 332,
+      "edges": 418
+    },
+    {
+      "word": "0101010101110111011111",
+      "status": "empty",
+      "width": 31,
+      "max_states": 8161,
+      "candidate_states": 276136,
+      "edges": 476636
+    },
+    {
+      "word": "0101010101110111110111",
+      "status": "empty",
+      "width": 11,
+      "max_states": 87,
+      "candidate_states": 2284,
+      "edges": 3492
+    },
+    {
+      "word": "0101010101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 394
+    },
+    {
+      "word": "0101010101111101010111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 58,
+      "candidate_states": 860,
+      "edges": 1202
+    },
+    {
+      "word": "0101010101111101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 91,
+      "candidate_states": 1128,
+      "edges": 1684
+    },
+    {
+      "word": "0101010101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 35,
+      "candidate_states": 400,
+      "edges": 544
+    },
+    {
+      "word": "0101010101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 394
+    },
+    {
+      "word": "0101010101111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 356
+    },
+    {
+      "word": "0101010101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 394
+    },
+    {
+      "word": "0101010101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 358
+    },
+    {
+      "word": "0101010101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 344
+    },
+    {
+      "word": "0101010111010101011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 87,
+      "candidate_states": 1016,
+      "edges": 1474
+    },
+    {
+      "word": "0101010111010101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 332,
+      "edges": 418
+    },
+    {
+      "word": "0101010111010101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 356
+    },
+    {
+      "word": "0101010111010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 28,
+      "candidate_states": 444,
+      "edges": 582
+    },
+    {
+      "word": "0101010111010111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 72,
+      "candidate_states": 808,
+      "edges": 1228
+    },
+    {
+      "word": "0101010111010111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 35,
+      "candidate_states": 512,
+      "edges": 700
+    },
+    {
+      "word": "0101010111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 358
+    },
+    {
+      "word": "0101010111011101010111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 28,
+      "candidate_states": 332,
+      "edges": 418
+    },
+    {
+      "word": "0101010111011101011111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 42,
+      "candidate_states": 440,
+      "edges": 616
+    },
+    {
+      "word": "0101010111011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 30,
+      "candidate_states": 340,
+      "edges": 440
+    },
+    {
+      "word": "0101010111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 446
+    },
+    {
+      "word": "0101010111011111010111",
+      "status": "empty",
+      "width": 9,
+      "max_states": 105,
+      "candidate_states": 2172,
+      "edges": 3392
+    },
+    {
+      "word": "0101010111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 63,
+      "candidate_states": 808,
+      "edges": 1214
+    },
+    {
+      "word": "0101010111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101010111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 396
+    },
+    {
+      "word": "0101010111110101011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 103,
+      "candidate_states": 1460,
+      "edges": 2176
+    },
+    {
+      "word": "0101010111110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 36,
+      "candidate_states": 416,
+      "edges": 576
+    },
+    {
+      "word": "0101010111110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101010111110111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 35,
+      "candidate_states": 512,
+      "edges": 700
+    },
+    {
+      "word": "0101010111110111011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 76,
+      "candidate_states": 1232,
+      "edges": 1862
+    },
+    {
+      "word": "0101010111110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 40,
+      "candidate_states": 548,
+      "edges": 758
+    },
+    {
+      "word": "0101010111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 396
+    },
+    {
+      "word": "0101010111111101010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 356
+    },
+    {
+      "word": "0101010111111101011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101010111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101010111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 396
+    },
+    {
+      "word": "0101010111111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 358
+    },
+    {
+      "word": "0101010111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 396
+    },
+    {
+      "word": "0101010111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 360
+    },
+    {
+      "word": "0101010111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 346
+    },
+    {
+      "word": "0101011101010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 28,
+      "candidate_states": 444,
+      "edges": 582
+    },
+    {
+      "word": "0101011101010111011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 116,
+      "candidate_states": 1584,
+      "edges": 2460
+    },
+    {
+      "word": "0101011101010111110111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 35,
+      "candidate_states": 612,
+      "edges": 840
+    },
+    {
+      "word": "0101011101010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 358
+    },
+    {
+      "word": "0101011101011101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 43,
+      "candidate_states": 600,
+      "edges": 844
+    },
+    {
+      "word": "0101011101011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 30,
+      "candidate_states": 340,
+      "edges": 440
+    },
+    {
+      "word": "0101011101011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101011101011111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 36,
+      "candidate_states": 556,
+      "edges": 772
+    },
+    {
+      "word": "0101011101011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 43,
+      "candidate_states": 636,
+      "edges": 902
+    },
+    {
+      "word": "0101011101011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101011101011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 360
+    },
+    {
+      "word": "0101011101110101011111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 39,
+      "candidate_states": 428,
+      "edges": 596
+    },
+    {
+      "word": "0101011101110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 30,
+      "candidate_states": 340,
+      "edges": 440
+    },
+    {
+      "word": "0101011101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101011101110111010111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 30,
+      "candidate_states": 340,
+      "edges": 440
+    },
+    {
+      "word": "0101011101110111011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 135,
+      "candidate_states": 1912,
+      "edges": 3022
+    },
+    {
+      "word": "0101011101110111110111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 62,
+      "candidate_states": 996,
+      "edges": 1506
+    },
+    {
+      "word": "0101011101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 448
+    },
+    {
+      "word": "0101011101111101011111",
+      "status": "empty",
+      "width": 7,
+      "max_states": 114,
+      "candidate_states": 1816,
+      "edges": 2842
+    },
+    {
+      "word": "0101011101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 47,
+      "candidate_states": 488,
+      "edges": 710
+    },
+    {
+      "word": "0101011101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 448
+    },
+    {
+      "word": "0101011101111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101011101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 448
+    },
+    {
+      "word": "0101011101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 398
+    },
+    {
+      "word": "0101011111010101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 410
+    },
+    {
+      "word": "0101011111010111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 36,
+      "candidate_states": 556,
+      "edges": 772
+    },
+    {
+      "word": "0101011111010111011111",
+      "status": "empty",
+      "width": 8,
+      "max_states": 93,
+      "candidate_states": 2032,
+      "edges": 3170
+    },
+    {
+      "word": "0101011111010111110111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 46,
+      "candidate_states": 728,
+      "edges": 1034
+    },
+    {
+      "word": "0101011111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011111011101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 49,
+      "candidate_states": 684,
+      "edges": 990
+    },
+    {
+      "word": "0101011111011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 37,
+      "candidate_states": 408,
+      "edges": 566
+    },
+    {
+      "word": "0101011111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 448
+    },
+    {
+      "word": "0101011111011111010111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 40,
+      "candidate_states": 592,
+      "edges": 830
+    },
+    {
+      "word": "0101011111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 47,
+      "candidate_states": 688,
+      "edges": 988
+    },
+    {
+      "word": "0101011111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 398
+    },
+    {
+      "word": "0101011111110101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101011111110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011111110111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101011111110111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 448
+    },
+    {
+      "word": "0101011111110111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 398
+    },
+    {
+      "word": "0101011111111101011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101011111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 376
+    },
+    {
+      "word": "0101011111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 398
+    },
+    {
+      "word": "0101011111111111010111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 360
+    },
+    {
+      "word": "0101011111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 398
+    },
+    {
+      "word": "0101011111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 362
+    },
+    {
+      "word": "0101011111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 348
+    },
+    {
+      "word": "0101110101110101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 30,
+      "candidate_states": 340,
+      "edges": 440
+    },
+    {
+      "word": "0101110101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 374
+    },
+    {
+      "word": "0101110101110111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 66,
+      "candidate_states": 812,
+      "edges": 1250
+    },
+    {
+      "word": "0101110101110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 47,
+      "candidate_states": 592,
+      "edges": 862
+    },
+    {
+      "word": "0101110101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101110101111101011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 52,
+      "candidate_states": 708,
+      "edges": 1034
+    },
+    {
+      "word": "0101110101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 37,
+      "candidate_states": 408,
+      "edges": 566
+    },
+    {
+      "word": "0101110101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101110101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 412
+    },
+    {
+      "word": "0101110101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 376
+    },
+    {
+      "word": "0101110101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 362
+    },
+    {
+      "word": "0101110111010111011111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 51,
+      "candidate_states": 504,
+      "edges": 742
+    },
+    {
+      "word": "0101110111010111110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 37,
+      "candidate_states": 408,
+      "edges": 566
+    },
+    {
+      "word": "0101110111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 376
+    },
+    {
+      "word": "0101110111011101011111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 37,
+      "candidate_states": 424,
+      "edges": 598
+    },
+    {
+      "word": "0101110111011101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 32,
+      "candidate_states": 348,
+      "edges": 462
+    },
+    {
+      "word": "0101110111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 52,
+      "candidate_states": 340,
+      "edges": 500
+    },
+    {
+      "word": "0101110111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 70,
+      "candidate_states": 812,
+      "edges": 1240
+    },
+    {
+      "word": "0101110111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 47,
+      "candidate_states": 320,
+      "edges": 464
+    },
+    {
+      "word": "0101110111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101110111110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 47,
+      "candidate_states": 320,
+      "edges": 464
+    },
+    {
+      "word": "0101110111110111011111",
+      "status": "empty",
+      "width": 11,
+      "max_states": 96,
+      "candidate_states": 2656,
+      "edges": 4236
+    },
+    {
+      "word": "0101110111110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 51,
+      "candidate_states": 628,
+      "edges": 920
+    },
+    {
+      "word": "0101110111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101110111111101011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 47,
+      "candidate_states": 320,
+      "edges": 464
+    },
+    {
+      "word": "0101110111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 42,
+      "candidate_states": 300,
+      "edges": 428
+    },
+    {
+      "word": "0101110111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101110111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101110111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101110111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111101011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 56,
+      "candidate_states": 760,
+      "edges": 1120
+    },
+    {
+      "word": "0101111101011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 42,
+      "candidate_states": 300,
+      "edges": 428
+    },
+    {
+      "word": "0101111101011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101111101110101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 42,
+      "candidate_states": 300,
+      "edges": 428
+    },
+    {
+      "word": "0101111101110111011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 78,
+      "candidate_states": 1176,
+      "edges": 1844
+    },
+    {
+      "word": "0101111101110111110111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 51,
+      "candidate_states": 628,
+      "edges": 920
+    },
+    {
+      "word": "0101111101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111101111101110111",
+      "status": "empty",
+      "width": 4,
+      "max_states": 42,
+      "candidate_states": 444,
+      "edges": 632
+    },
+    {
+      "word": "0101111101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111101111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101111101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111111010111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101111111011101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 37,
+      "candidate_states": 280,
+      "edges": 392
+    },
+    {
+      "word": "0101111111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111111011111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111111011111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101111111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111111110111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 45,
+      "candidate_states": 312,
+      "edges": 450
+    },
+    {
+      "word": "0101111111110111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 40,
+      "candidate_states": 292,
+      "edges": 414
+    },
+    {
+      "word": "0101111111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111111111101110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 35,
+      "candidate_states": 272,
+      "edges": 378
+    },
+    {
+      "word": "0101111111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 38,
+      "candidate_states": 284,
+      "edges": 400
+    },
+    {
+      "word": "0101111111111111110111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 33,
+      "candidate_states": 264,
+      "edges": 364
+    },
+    {
+      "word": "0101111111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 31,
+      "candidate_states": 256,
+      "edges": 350
+    },
+    {
+      "word": "0111011101110111011111",
+      "status": "empty",
+      "width": 6,
+      "max_states": 86,
+      "candidate_states": 1036,
+      "edges": 1612
+    },
+    {
+      "word": "0111011101110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 50,
+      "candidate_states": 332,
+      "edges": 486
+    },
+    {
+      "word": "0111011101111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 50,
+      "candidate_states": 332,
+      "edges": 486
+    },
+    {
+      "word": "0111011101111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 50,
+      "candidate_states": 332,
+      "edges": 486
+    },
+    {
+      "word": "0111011101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111011111011101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 50,
+      "candidate_states": 332,
+      "edges": 486
+    },
+    {
+      "word": "0111011111011111011111",
+      "status": "empty",
+      "width": 5,
+      "max_states": 50,
+      "candidate_states": 632,
+      "edges": 918
+    },
+    {
+      "word": "0111011111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111011111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111011111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111011111111111011111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111011111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 276,
+      "edges": 386
+    },
+    {
+      "word": "0111110111110111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111110111111101111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 43,
+      "candidate_states": 304,
+      "edges": 436
+    },
+    {
+      "word": "0111110111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 276,
+      "edges": 386
+    },
+    {
+      "word": "0111111101111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 276,
+      "edges": 386
+    },
+    {
+      "word": "0111111111011111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 36,
+      "candidate_states": 276,
+      "edges": 386
+    },
+    {
+      "word": "0111111111111111111111",
+      "status": "empty",
+      "width": 3,
+      "max_states": 29,
+      "candidate_states": 248,
+      "edges": 336
+    }
+  ],
+  "exceptional_retry": {
+    "overflow": "01010101110111011111",
+    "caps": {
+      "maximum_width": 70,
+      "candidate_states": 1000000,
+      "time_cap": null
+    },
+    "status": "empty",
+    "empty_width": 44,
+    "elapsed_seconds_observed": 41.428,
+    "largest_retained_state_count": 81190,
+    "largest_candidate_state_count": 324760,
+    "final_layer": {
+      "width": 44,
+      "candidates": 8304,
+      "edges": 13564,
+      "retained_states": 0,
+      "retained_edges": 0
+    },
+    "scope": "The full retry graph was not archived. This observation does not support the promoted theorem."
+  },
+  "single_optional_overflow_probe": {
+    "schedule": "11(01)^((q-2)/2)",
+    "completed_even_periods": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40
+    ],
+    "empty_widths": [
+      3,
+      7,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39
+    ],
+    "caps": {
+      "maximum_width": 60,
+      "candidate_states": 500000,
+      "time_cap": null
+    },
+    "stopped": "The enclosing q<=60 exploratory loop was interrupted after q=40. No result for q>=42 is claimed.",
+    "scope": "A finite pattern suggesting a parameterized proof; no all-q theorem."
+  }
+}

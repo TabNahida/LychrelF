@@ -1,0 +1,38 @@
+{
+  "json_files": 140,
+  "gzip_json_files": 17,
+  "jsonl_files": 1,
+  "markdown_files": 72,
+  "python_files": 197,
+  "local_links": 482,
+  "current_source_hash_checks": 39,
+  "git_diff_check_passed": true,
+  "errors": [],
+  "link_scan_method": "Multiline Markdown links, excluding fenced/inline code and dollar/bracket-delimited LaTeX.",
+  "current_implementation_sha256": {
+    "scripts/classify_shared_core_languages.py": "ccf4a1049c65c470ff1c4f2f4edffea2bf019ffadef08b8529dfe7e1e3db17ef",
+    "scripts/validate_shared_core_languages.py": "cef7de7f464894bfe03059311d25dfc8e53fd7e89fa64500a1dd2db3b3fb1a86",
+    "lychrelf/run_core_lifts.py": "c563f9250302ef99df0dae2334f3cb3408857dff55d29ba46521eeec2ca04076",
+    "scripts/certify_run_core_lifts.py": "dc71f0a5b8eee6123d369f961bde5b62a658fdc4a356fa2b90221ab9b246b2c0",
+    "scripts/validate_run_core_lifts.py": "f76ef175e6aaba280138813c5b96cfef94316a0f1e42af59926d777300ca4b76",
+    "lychrelf/binary_minimum_growth.py": "c1a86a4efb8abc55fa695b9e71d4b405db0f2678f13ff68967a72a2a52579ff5",
+    "scripts/certify_binary_minimum_growth.py": "28ddb83aebc719f5f7ff360d9af915554b743359330e681f88caf943b611c368",
+    "scripts/validate_binary_minimum_growth.py": "0a8851de5798544f8e917b81f06d7e87d40c10eb637c9cc29a9d059c92a589dd",
+    "scripts/probe_palindromic_forest_invariants.py": "fb6242cf3a5756c3f7c44a0db51769786ba13807fb95af8dad74a3902f6ee137",
+    "lychrelf/one_digit_plateaus.py": "7ef37e85948ba218d34bc61514f39be26c375fb93157eff6133fe73fbfe1bb65",
+    "scripts/probe_one_digit_plateaus.py": "e05ca5470c91819488c8147ccb71f03e7b4221e928c298ae529973fe9b109bd0",
+    "scripts/validate_one_digit_plateaus.py": "2cc5042007b3bccb9912b25edab82fc8f664de1d23b2a1ed51eb28e854e344ea",
+    "tests/test_run_core_lifts.py": "39d3bf9665700f009f4743aab4797c393eee42d3f77cdc7b7ff82a557629d605",
+    "tests/test_shared_core_languages.py": "2d81a77767f8952aa2a9e824bfd1ea4d76cd04a25779c2bdbd28604cea1cb0f3",
+    "tests/test_binary_minimum_growth.py": "88390d39db61be2d396959bbf0ed300160ede0e2e46edd3fcd3422f91e84b7fb",
+    "tests/test_one_digit_plateaus.py": "d061e01f043dd9d58ca7eff66b09e8c1a7ba853e10177bf8a060ba43c7cce794"
+  },
+  "status": "checkpoint_verified",
+  "full_test_suite": {
+    "command": "python3 -m unittest discover -s tests -v",
+    "passed": 230,
+    "seconds": 5.299,
+    "terminal_log": "/tmp/lychrel-language-run-checkpoint-tests.log"
+  },
+  "scope": "Repository verification for the complete-language, run-lift, binary-boundary, forest-obstruction, and plateau checkpoint. Mathematical scopes are recorded in their respective proof documents."
+}

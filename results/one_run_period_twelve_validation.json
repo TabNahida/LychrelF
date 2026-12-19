@@ -1,0 +1,15 @@
+{
+  "status": "independent_base_six_period_twelve_certificate_audit_passed",
+  "source": "results/one_run_period_twelve_certificates.json",
+  "source_sha256": "5e2ed40c52d208c177c958a29d91d7488e18728197a35907fe5ea2e4b44914b3",
+  "all_4095_nonzero_patterns_verified": true,
+  "distinct_exhaustive_integer_edge_enumerations": 11715,
+  "independent_modular_exclusions": 3237,
+  "complete_edge_sets_checked": 28050,
+  "recorded_edges_checked": 27192,
+  "complete_negative_graphs_verified": 858,
+  "state_mask_pairs_checked": 27192,
+  "proof_document": "docs/one-run-reverse-automaton.md",
+  "scope": "All boundary widths for base six, period twelve, and its unique nonextreme bulk cycle.",
+  "old_graph_digests_used_as_proofs": false
+}

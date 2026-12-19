@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "preserved_non_overview_bindings": 1040,
+  "imports_new_producer_arithmetic": false,
+  "period_two_exclusion": {
+    "states": 13,
+    "edges": 9,
+    "cyclic_vertices": 0,
+    "complete": true,
+    "every_edge_target_dead": true,
+    "two_phase_radial_ray_excluded": true
+  },
+  "buffer_graphs": [
+    {
+      "temporal_phase": 0,
+      "states": 96,
+      "edges": 96,
+      "incorrect_output_edges": 50,
+      "incorrect_continuation_vertices": 50,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2,
+      "all_inward_carry_choices_checked": true
+    },
+    {
+      "temporal_phase": 1,
+      "states": 96,
+      "edges": 96,
+      "incorrect_output_edges": 50,
+      "incorrect_continuation_vertices": 50,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2,
+      "all_inward_carry_choices_checked": true
+    },
+    {
+      "temporal_phase": 2,
+      "states": 96,
+      "edges": 96,
+      "incorrect_output_edges": 53,
+      "incorrect_continuation_vertices": 53,
+      "maximum_pairs_after_incorrect_output": 2,
+      "prefix_pairs_lost_per_map": 3,
+      "all_inward_carry_choices_checked": true
+    }
+  ],
+  "finite_controls": {
+    "canonical_all_centers_per_phase": [
+      2107,
+      2107,
+      2107
+    ],
+    "canonical_all_centers_total": 6321,
+    "all_boundary_splits_short_prefixes": 7955,
+    "guaranteed_map_controls": [
+      {
+        "phase": 0,
+        "pairs": 7,
+        "guaranteed_maps_replayed": 3
+      },
+      {
+        "phase": 0,
+        "pairs": 14,
+        "guaranteed_maps_replayed": 6
+      },
+      {
+        "phase": 0,
+        "pairs": 21,
+        "guaranteed_maps_replayed": 9
+      },
+      {
+        "phase": 0,
+        "pairs": 49,
+        "guaranteed_maps_replayed": 21
+      },
+      {
+        "phase": 1,
+        "pairs": 7,
+        "guaranteed_maps_replayed": 3
+      },
+      {
+        "phase": 1,
+        "pairs": 14,
+        "guaranteed_maps_replayed": 6
+      },
+      {
+        "phase": 1,
+        "pairs": 21,
+        "guaranteed_maps_replayed": 9
+      },
+      {
+        "phase": 1,
+        "pairs": 49,
+        "guaranteed_maps_replayed": 21
+      },
+      {
+        "phase": 2,
+        "pairs": 7,
+        "guaranteed_maps_replayed": 3
+      },
+      {
+        "phase": 2,
+        "pairs": 14,
+        "guaranteed_maps_replayed": 6
+      },
+      {
+        "phase": 2,
+        "pairs": 21,
+        "guaranteed_maps_replayed": 9
+      },
+      {
+        "phase": 2,
+        "pairs": 49,
+        "guaranteed_maps_replayed": 21
+      }
+    ],
+    "finite_lifetimes": [
+      {
+        "pairs": 24,
+        "phase": 0,
+        "center_digits": [
+          0
+        ],
+        "canonical_split": true,
+        "successful_plateau_maps": 116
+      },
+      {
+        "pairs": 48,
+        "phase": 0,
+        "center_digits": [
+          0
+        ],
+        "canonical_split": true,
+        "successful_plateau_maps": 209
+      },
+      {
+        "pairs": 72,
+        "phase": 0,
+        "center_digits": [
+          0
+        ],
+        "canonical_split": true,
+        "successful_plateau_maps": 296
+      },
+      {
+        "pairs": 96,
+        "phase": 0,
+        "center_digits": [
+          0
+        ],
+        "canonical_split": true,
+        "successful_plateau_maps": 401
+      },
+      {
+        "pairs": 120,
+        "phase": 0,
+        "center_digits": [
+          0
+        ],
+        "canonical_split": true,
+        "successful_plateau_maps": 500
+      }
+    ],
+    "finite_lifetimes_extrapolated": false
+  },
+  "base": 6,
+  "temporal_period": 3,
+  "radial_period": 24,
+  "losses": [
+    2,
+    2,
+    3
+  ],
+  "arbitrary_finite_center_allowed": true,
+  "unbounded_finite_plateau_proved": true,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "higher_period_diagnostics_used_as_proof": false,
+  "certificate": "results/temporal_plateau_buffers_certificate.json.gz",
+  "certificate_sha256": "4c336b0f05fd9d974325ba0555804bed876542d2c03b71c41361a66b386575f9",
+  "checkpoint": "results/even_core_checkpoint_verification.json",
+  "checkpoint_sha256": "f0aba0f28fafe3c203de7f72b7cd9360e683ca54aa65e53a78fcb56862ec18e5"
+}

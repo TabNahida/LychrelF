@@ -1,0 +1,1710 @@
+{
+  "status": "all_shift_and_multiplier_scalar_factor_obstruction",
+  "checkpoint": "results/language_checkpoint_verification.json",
+  "checkpoint_sha256": "3187e9591786828b3adb47214accf26c649b581271426515879b8c96f607a444",
+  "preserved_non_overview_bindings": 901,
+  "power_polynomials": [
+    {
+      "multiplier": 1,
+      "trace_coordinate_C": [
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        1
+      ],
+      "sine_polynomial_P": [
+        0,
+        1
+      ],
+      "trace_over_v_polynomial_Q": [
+        1
+      ]
+    },
+    {
+      "multiplier": 2,
+      "trace_coordinate_C": [
+        -2,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        0,
+        1
+      ],
+      "trace_polynomial_H": [
+        2,
+        0,
+        -15
+      ],
+      "sine_over_v_polynomial_R": [
+        0,
+        1
+      ]
+    },
+    {
+      "multiplier": 3,
+      "trace_coordinate_C": [
+        0,
+        -3,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        -1,
+        0,
+        1
+      ],
+      "sine_polynomial_P": [
+        0,
+        3,
+        0,
+        -15
+      ],
+      "trace_over_v_polynomial_Q": [
+        1,
+        0,
+        -15
+      ]
+    },
+    {
+      "multiplier": 4,
+      "trace_coordinate_C": [
+        2,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        0,
+        -2,
+        0,
+        1
+      ],
+      "trace_polynomial_H": [
+        2,
+        0,
+        -60,
+        0,
+        225
+      ],
+      "sine_over_v_polynomial_R": [
+        0,
+        2,
+        0,
+        -15
+      ]
+    },
+    {
+      "multiplier": 5,
+      "trace_coordinate_C": [
+        0,
+        5,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        1,
+        0,
+        -3,
+        0,
+        1
+      ],
+      "sine_polynomial_P": [
+        0,
+        5,
+        0,
+        -75,
+        0,
+        225
+      ],
+      "trace_over_v_polynomial_Q": [
+        1,
+        0,
+        -45,
+        0,
+        225
+      ]
+    },
+    {
+      "multiplier": 6,
+      "trace_coordinate_C": [
+        -2,
+        0,
+        9,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        0,
+        3,
+        0,
+        -4,
+        0,
+        1
+      ],
+      "trace_polynomial_H": [
+        2,
+        0,
+        -135,
+        0,
+        1350,
+        0,
+        -3375
+      ],
+      "sine_over_v_polynomial_R": [
+        0,
+        3,
+        0,
+        -60,
+        0,
+        225
+      ]
+    },
+    {
+      "multiplier": 7,
+      "trace_coordinate_C": [
+        0,
+        -7,
+        0,
+        14,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        -1,
+        0,
+        6,
+        0,
+        -5,
+        0,
+        1
+      ],
+      "sine_polynomial_P": [
+        0,
+        7,
+        0,
+        -210,
+        0,
+        1575,
+        0,
+        -3375
+      ],
+      "trace_over_v_polynomial_Q": [
+        1,
+        0,
+        -90,
+        0,
+        1125,
+        0,
+        -3375
+      ]
+    },
+    {
+      "multiplier": 8,
+      "trace_coordinate_C": [
+        2,
+        0,
+        -16,
+        0,
+        20,
+        0,
+        -8,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        0,
+        -4,
+        0,
+        10,
+        0,
+        -6,
+        0,
+        1
+      ],
+      "trace_polynomial_H": [
+        2,
+        0,
+        -240,
+        0,
+        4500,
+        0,
+        -27000,
+        0,
+        50625
+      ],
+      "sine_over_v_polynomial_R": [
+        0,
+        4,
+        0,
+        -150,
+        0,
+        1350,
+        0,
+        -3375
+      ]
+    },
+    {
+      "multiplier": 9,
+      "trace_coordinate_C": [
+        0,
+        9,
+        0,
+        -30,
+        0,
+        27,
+        0,
+        -9,
+        0,
+        1
+      ],
+      "divided_sine_D": [
+        1,
+        0,
+        -10,
+        0,
+        15,
+        0,
+        -7,
+        0,
+        1
+      ],
+      "sine_polynomial_P": [
+        0,
+        9,
+        0,
+        -450,
+        0,
+        6075,
+        0,
+        -30375,
+        0,
+        50625
+      ],
+      "trace_over_v_polynomial_Q": [
+        1,
+        0,
+        -150,
+        0,
+        3375,
+        0,
+        -23625,
+        0,
+        50625
+      ]
+    }
+  ],
+  "shift_coordinates": [
+    {
+      "shift": -4,
+      "A": [
+        17,
+        16
+      ],
+      "B": [
+        7,
+        16
+      ]
+    },
+    {
+      "shift": -3,
+      "A": [
+        -11,
+        8
+      ],
+      "B": [
+        3,
+        8
+      ]
+    },
+    {
+      "shift": -2,
+      "A": [
+        -7,
+        4
+      ],
+      "B": [
+        -1,
+        4
+      ]
+    },
+    {
+      "shift": -1,
+      "A": [
+        1,
+        2
+      ],
+      "B": [
+        -1,
+        2
+      ]
+    },
+    {
+      "shift": 0,
+      "A": [
+        2,
+        1
+      ],
+      "B": [
+        0,
+        1
+      ]
+    },
+    {
+      "shift": 1,
+      "A": [
+        1,
+        2
+      ],
+      "B": [
+        1,
+        2
+      ]
+    },
+    {
+      "shift": 2,
+      "A": [
+        -7,
+        4
+      ],
+      "B": [
+        1,
+        4
+      ]
+    },
+    {
+      "shift": 3,
+      "A": [
+        -11,
+        8
+      ],
+      "B": [
+        -3,
+        8
+      ]
+    },
+    {
+      "shift": 4,
+      "A": [
+        17,
+        16
+      ],
+      "B": [
+        -7,
+        16
+      ]
+    }
+  ],
+  "eliminant_controls": [
+    {
+      "name": "shifted_nonsplit_odd_cubic",
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "multiplier": 3,
+      "shift": 1,
+      "coordinate": "U",
+      "target": [
+        1,
+        4096
+      ],
+      "column_discriminant": 268435396,
+      "split": false,
+      "eliminant_coefficients_ascending": [
+        [
+          -4194303,
+          16777216
+        ],
+        [
+          -3,
+          8192
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          15,
+          8192
+        ],
+        [
+          -90,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          225,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        1,
+        2
+      ],
+      "rational_root_control": null,
+      "even_factor_degree_theorem_applies": true
+    },
+    {
+      "name": "unshifted_nonsplit_even_doubling",
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "multiplier": 2,
+      "shift": 0,
+      "coordinate": "U",
+      "target": [
+        -1,
+        2048
+      ],
+      "column_discriminant": 268435216,
+      "split": false,
+      "eliminant_coefficients_ascending": [
+        [
+          15,
+          4194304
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -60,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          225,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        2,
+        1
+      ],
+      "rational_root_control": null,
+      "even_factor_degree_theorem_applies": true
+    },
+    {
+      "name": "nonsplit_companion_cubic",
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "multiplier": 3,
+      "shift": 0,
+      "coordinate": "V",
+      "target": [
+        1,
+        4096
+      ],
+      "column_discriminant": 268435396,
+      "split": false,
+      "eliminant_coefficients_ascending": [
+        [
+          -67108849,
+          16777216
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -6,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        2,
+        1
+      ],
+      "rational_root_control": null,
+      "even_factor_degree_theorem_applies": true
+    },
+    {
+      "name": "shifted_split_cubic_control",
+      "parity": "odd",
+      "length": 7,
+      "r": -1792,
+      "multiplier": 3,
+      "shift": 1,
+      "coordinate": "U",
+      "target": [
+        -7,
+        16
+      ],
+      "column_discriminant": 75759616,
+      "split": true,
+      "eliminant_coefficients_ascending": [
+        [
+          -15,
+          256
+        ],
+        [
+          21,
+          32
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          -105,
+          32
+        ],
+        [
+          -90,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          225,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        1,
+        2
+      ],
+      "rational_root_control": [
+        1,
+        2
+      ],
+      "even_factor_degree_theorem_applies": false
+    },
+    {
+      "name": "unshifted_split_doubling_control",
+      "parity": "even",
+      "length": 7,
+      "r": 896,
+      "multiplier": 2,
+      "shift": 0,
+      "coordinate": "U",
+      "target": [
+        -7,
+        16
+      ],
+      "column_discriminant": 75759616,
+      "split": true,
+      "eliminant_coefficients_ascending": [
+        [
+          735,
+          256
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -60,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          225,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        2,
+        1
+      ],
+      "rational_root_control": [
+        1,
+        4
+      ],
+      "even_factor_degree_theorem_applies": false
+    },
+    {
+      "name": "unshifted_odd_exception",
+      "parity": "odd",
+      "length": 9,
+      "r": 31810,
+      "multiplier": 5,
+      "shift": 0,
+      "coordinate": "U",
+      "target": [
+        15905,
+        32768
+      ],
+      "column_discriminant": 8006910736,
+      "split": false,
+      "eliminant_coefficients_ascending": [
+        [
+          252969025,
+          1073741824
+        ],
+        [
+          -79525,
+          16384
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          1192875,
+          16384
+        ],
+        [
+          -750,
+          1
+        ],
+        [
+          -3578625,
+          16384
+        ],
+        [
+          7875,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          -33750,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          50625,
+          1
+        ]
+      ],
+      "squareclass_multiplier": [
+        0,
+        1
+      ],
+      "rational_root_control": [
+        1,
+        8
+      ],
+      "even_factor_degree_theorem_applies": false
+    }
+  ],
+  "quadratic_discriminant_controls": [
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -4,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -3211263,
+          16777216
+        ],
+        [
+          -17,
+          65536
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        3288333601,
+        4294967296
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -4,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -18939889,
+          16777216
+        ],
+        [
+          -105,
+          65536
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        19394457361,
+        4294967296
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -3,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -2359295,
+          16777216
+        ],
+        [
+          11,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        603979641,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -3,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -31719409,
+          16777216
+        ],
+        [
+          -45,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        8120170729,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -2,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -1048575,
+          16777216
+        ],
+        [
+          7,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -2,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -51380209,
+          16777216
+        ],
+        [
+          15,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        3288333601,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -1,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -4194303,
+          16777216
+        ],
+        [
+          -1,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": -1,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -4194289,
+          16777216
+        ],
+        [
+          15,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 0,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          1,
+          16777216
+        ],
+        [
+          -1,
+          2048
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        0,
+        1
+      ],
+      "multiplier_is_zero": true
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 0,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -67108849,
+          16777216
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        4194304
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 1,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -4194303,
+          16777216
+        ],
+        [
+          -1,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 1,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -4194289,
+          16777216
+        ],
+        [
+          -15,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 2,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -1048575,
+          16777216
+        ],
+        [
+          7,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        67108849,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 2,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -51380209,
+          16777216
+        ],
+        [
+          -15,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        3288333601,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 3,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -2359295,
+          16777216
+        ],
+        [
+          11,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        603979641,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 3,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -31719409,
+          16777216
+        ],
+        [
+          45,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        8120170729,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 4,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -3211263,
+          16777216
+        ],
+        [
+          -17,
+          65536
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        3288333601,
+        4294967296
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "r": 1,
+      "shift": 4,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -18939889,
+          16777216
+        ],
+        [
+          105,
+          65536
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        19394457361,
+        4294967296
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -4,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -802815,
+          4194304
+        ],
+        [
+          17,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        822082849,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -4,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -4734961,
+          4194304
+        ],
+        [
+          105,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        4848611089,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -3,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -589823,
+          4194304
+        ],
+        [
+          -11,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        150994809,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -3,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -7929841,
+          4194304
+        ],
+        [
+          45,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        2030041321,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -2,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -262143,
+          4194304
+        ],
+        [
+          -7,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -2,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -12845041,
+          4194304
+        ],
+        [
+          -15,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        822082849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -1,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -1048575,
+          4194304
+        ],
+        [
+          1,
+          4096
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        16777216
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": -1,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -1048561,
+          4194304
+        ],
+        [
+          -15,
+          4096
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        16777216
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 0,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          1,
+          4194304
+        ],
+        [
+          1,
+          1024
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        0,
+        1
+      ],
+      "multiplier_is_zero": true
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 0,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -16777201,
+          4194304
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        1048576
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 1,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -1048575,
+          4194304
+        ],
+        [
+          1,
+          4096
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        16777216
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 1,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -1048561,
+          4194304
+        ],
+        [
+          15,
+          4096
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        16777216
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 2,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -262143,
+          4194304
+        ],
+        [
+          -7,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        16777201,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 2,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -12845041,
+          4194304
+        ],
+        [
+          15,
+          8192
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        822082849,
+        67108864
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 3,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -589823,
+          4194304
+        ],
+        [
+          -11,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        150994809,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 3,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -7929841,
+          4194304
+        ],
+        [
+          -45,
+          16384
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        2030041321,
+        268435456
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 4,
+      "kind": "odd_U",
+      "coefficients_ascending": [
+        [
+          -802815,
+          4194304
+        ],
+        [
+          17,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        822082849,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "r": 1,
+      "shift": 4,
+      "kind": "even_U_or_V",
+      "coefficients_ascending": [
+        [
+          -4734961,
+          4194304
+        ],
+        [
+          -105,
+          32768
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "discriminant": [
+        4848611089,
+        1073741824
+      ],
+      "multiplier_is_zero": false
+    }
+  ],
+  "inherited_unshifted_nonsplit_exception": {
+    "parity": "odd",
+    "length": 9,
+    "multiplier": 5,
+    "root_numerator": 1,
+    "root_denominator_exponent": 3,
+    "r": 31810,
+    "discriminant": 8006910736,
+    "split": false,
+    "index_residue": 4,
+    "index_modulus": 5
+  },
+  "theorem": {
+    "all_canonical_lengths_k_at_least": 2,
+    "all_positive_multipliers": true,
+    "all_integer_shifts": true,
+    "U_coordinate_exception": "Odd multiplier and zero shift are outside the even-factor-degree theorem.",
+    "V_coordinate_exception": null,
+    "nonsplit_conclusion": "Every irreducible rational factor has even degree; in particular there is no rational linear factor.",
+    "all_factorizations_classified": false
+  },
+  "newly_excluded_all_index_forms": 0,
+  "remaining_unresolved_seven_edge_forms": 204058308,
+  "budgets": {
+    "new_divisor_scans": 0,
+    "new_modular_orbits": 0,
+    "new_prime_scans": 0,
+    "new_support_enumeration": false,
+    "base_1634_trajectory_extended": false,
+    "polynomial_multiplier_controls": [
+      1,
+      9
+    ],
+    "shift_controls": [
+      -4,
+      4
+    ]
+  },
+  "sources_sha256": {
+    "results/language_checkpoint_verification.json": "3187e9591786828b3adb47214accf26c649b581271426515879b8c96f607a444",
+    "docs/suffix-shifted-factor-obstruction.md": "d0b70ba534fcc57d21f819407a9aeb0371042bbfb3d59378c880bfbb3b210c0f",
+    "scripts/certify_suffix_shifted_factors.py": "e7adbf890a46bc75322602b74d0314b13201cdfef81c0da77db22e2cdfd2a36c",
+    "docs/suffix-split-index-bounds.md": "b42b5abdc4cbc318911bf85687e498daf65be384a900d511201598626874ba71",
+    "docs/suffix-odd-multiplier-obstruction.md": "bce641ba45dc0080e6f6953912f64add45b4f6beea99ab16eef6c7864964deca",
+    "results/suffix_seven_split_columns.json": "2a3619a34adae0fd4c3d709061cb4c4a73e49c81a5023a3b3d5c4cb38c3725c0",
+    "results/suffix_seven_split_columns_validation.json": "e906a2d3bb89b0f43bce5073d365483fda2ffb79fbb34673fa54ff40ad41fc7a",
+    "results/suffix_odd_multiplier_obstruction.json": "64fc070aaac11ac16be692758312bc7ea4904cd46cf19b98329e48ff040543e1",
+    "results/suffix_odd_multiplier_obstruction_validation.json": "44ff9560bcd5e34723ec9087f27ac85302d1ce6e28cba6c1c90be4039c3fc8ea"
+  }
+}

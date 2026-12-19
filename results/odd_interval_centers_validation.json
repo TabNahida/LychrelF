@@ -1,0 +1,32 @@
+{
+  "status": "odd_interval_centers_independently_verified",
+  "control_bases": 662,
+  "interval_patterns": 955,
+  "odd_width_witnesses": 955,
+  "even_width_witnesses": 863,
+  "nonstationary_two_map_patterns": 293,
+  "symbolic_center_cases": 6,
+  "preserved_non_overview_bindings": 3408,
+  "imports_new_producer_arithmetic": false,
+  "large_family_root_cycles_enumerated": false,
+  "certificate": "results/odd_interval_centers_certificate.json.gz",
+  "certificate_sha256": "c512e947cbffd293ff9d22b97f1c245dee0b0306b6fc346e37e07f923f4c9962",
+  "source_hashes": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-finite-entry.md": "9ba9b960728de6a0f5624d9a81fba34f955968aebfe18a54006895bfc0745dec",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-interval-pulses.md": "0e38e2fe44cbe2b3535854394cbb3168b7f0a4a2daf6b5814ef1e69bd96f14c9",
+    "docs/odd-live-preimage-strips.md": "cb601cd42a698abffd743c557f0abdae70d97a9091f0b45c88a9e67913087257",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea",
+    "lychrelf/odd_interval_centers.py": "661002f473d7feff4fb930df1ea1958fce2b74b97bd150e46a5750f4507e3ffd",
+    "results/odd_interval_pulses_certificate.json.gz": "e3441b0e9b1946658fd55ecfd6c5c4eb8ac13d5965dba0dbe4906cab1ce9b093",
+    "results/odd_interval_pulses_validation.json": "2b8092f552aff1d04734e56fee55ec03d8f93d12856ad5d219a3297e0ccb7f22",
+    "results/spatial_checkpoint_verification.json": "7f795005548805b0668efddf4977f02bd1b93d4664380b85ca289382b26c67d1",
+    "scripts/certify_odd_interval_centers.py": "a7868f3b3a7f960643b295477fc6ac3f658ecde6f22af5f2e1bc8e7337ebc440",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_critical_odd_growth.py": "ed4d5d4f47ec070302b3e25f2260c4596541139f7ad868372aeacb76b189a865",
+    "scripts/validate_odd_interval_centers.py": "9ecaee3a55a41c5a4b6784ad562651f1fee9fdf6366b49629b9a43e0b8292671",
+    "tests/test_odd_interval_centers.py": "6ff5d7e43f4886f9be276727bbb72032a6fd25753ccd4dba877f9ec666ae3f48"
+  }
+}

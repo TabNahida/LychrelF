@@ -1,0 +1,56 @@
+{
+  "status": "independent_all_fixed_offset_reduction_and_four_exclusion_checks_passed",
+  "scope": "Every fixed offset has a nonzero resultant bound. Only h=1,2 in both directions are fully excluded here.",
+  "all_offset_mod17_complete_states": 16,
+  "full_degrees_and_nonzero_sylvester_residues": 16,
+  "failed_single_modulus_states_replayed": 168,
+  "all_offset_quartic_row_operator_induction_seeds_checked": true,
+  "six_joint_seed_pairs_and_sixteen_offset_pairs_rebuilt_from_carry_columns": true,
+  "four_explicit_integer_bezout_identities_checked": true,
+  "complete_prime_factorizations_checked": 4,
+  "slices": [
+    {
+      "direction": "terminal",
+      "offset": 1,
+      "signed_divisor_targets": 162,
+      "complete_orbits": 9,
+      "complete_states": 171,
+      "finite_controls": 65
+    },
+    {
+      "direction": "terminal",
+      "offset": 2,
+      "signed_divisor_targets": 1080,
+      "complete_orbits": 8,
+      "complete_states": 168,
+      "finite_controls": 65
+    },
+    {
+      "direction": "early",
+      "offset": 1,
+      "signed_divisor_targets": 486,
+      "complete_orbits": 7,
+      "complete_states": 89,
+      "finite_controls": 65
+    },
+    {
+      "direction": "early",
+      "offset": 2,
+      "signed_divisor_targets": 648,
+      "complete_orbits": 8,
+      "complete_states": 121,
+      "finite_controls": 65
+    }
+  ],
+  "total_excluding_orbits": 32,
+  "total_excluding_states": 549,
+  "preserved_nondegeneracy_checkpoint_non_overview_bindings": 673,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_core_offsets.json": "528ac18f8bf77308786d0f923e78bc2975eba45b3a09b9042cb0a208fc46876e",
+    "docs/joint-core-offsets.md": "7a3641ce2a3851e35193ddf2bf68d2e05c62db3faf513979139cca4a7ebe6d53",
+    "scripts/joint_core_offsets_validate.py": "007dddc4498cbe2a8beb85f5658c93a1d4ec646e9bfaaf2e804afb05090cbfed",
+    "results/nondegeneracy_checkpoint_verification.json": "d88b5526b5f4c25fdfb32e2411ac531765dab160ec169b4ce2fa12f7de52c8be",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619"
+  }
+}

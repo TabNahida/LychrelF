@@ -1,0 +1,90 @@
+{
+  "status": "exceptional_growth_composition_premises_and_arithmetic_verified",
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_direct_bindings": 2346,
+  "preserved_unique_paths": 2331,
+  "premises": {
+    "six_edge_necessary_chain_penultimate_S": true,
+    "loss_then_recovery_excluded": true,
+    "short_boundary_possible_horizons": [
+      4,
+      5
+    ],
+    "short_boundary_excluded_horizons": [
+      4,
+      5
+    ],
+    "source_width_for_short_horizon_exclusions": 148307,
+    "D": 5,
+    "L": 74154,
+    "actual_first_entry": 5,
+    "actual_initial_width": 148308,
+    "new_ordinary_lychrel_construction": false,
+    "growth_inequality_attained_at_every_depth": false
+  },
+  "conclusion": {
+    "base": 224691,
+    "L": 74154,
+    "short_width": 148307,
+    "short_boundary_ever_entry_language_empty": true,
+    "exact_minimum_initial_entry_width": 148308,
+    "minimum_attained_at_time_zero": true,
+    "minimum_also_attained_with_first_entry_at_five": true,
+    "sharp_actual_conditional_entry_bound": 5,
+    "all_width_depth_constant": 148303,
+    "all_width_depth_bound": "depth>=d>=1 => n>=148308+148303*(d-1)",
+    "loss_then_recovery_excluded": true,
+    "compatible_positive_stationary_block_cycles_excluded": true,
+    "base224691_mixed_center_graph_edges_empty_without_enumeration": true,
+    "growth_inequality_attained_at_every_depth": false,
+    "arbitrary_Q_termination_proved": false,
+    "new_ordinary_lychrel_construction": false
+  },
+  "source_bindings_checked": 52,
+  "mathematical_proof_location": "docs/odd-valuation-three-exceptional-growth-completion.md",
+  "proof_obligations": [
+    "Unrestricted six-edge theorem gives D5 and no recovery.",
+    "Reflected short source and parity leave exactly horizons four and five.",
+    "Both complete center exclusions use the same short source width.",
+    "Crossing the empty short language excludes all smaller initial widths.",
+    "Time-zero S gives minimum attainment; the literal example gives sharp D5.",
+    "Exact padding and no recovery justify stripping through the selected later event.",
+    "Positive residual width decrease supports strong induction, including time zero.",
+    "A positive-block cycle would violate the fixed-initial-width depth bound."
+  ],
+  "finite_depth_sampling_used_as_unbounded_proof": false,
+  "symbolic_products_or_literal_trajectories_replayed": false,
+  "separate_component_reviews_bound": true,
+  "same_author_composition_audit": true,
+  "separate_paper_composition_review_claimed_by_this_script": false,
+  "mutation_controls_rejected": [
+    "omitted_fourth_horizon",
+    "omitted_fifth_horizon",
+    "wrong_short_width",
+    "false_D4_assumption",
+    "necessary_prefix_substituted_for_actual_entry",
+    "unsupported_all_depth_attainment",
+    "ordinary_construction_overclaim"
+  ],
+  "blocking_findings": [],
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "docs/odd-valuation-three-exceptional-growth-completion.md": "36a205ef6a87e46a37afa50f68fc84d99391e161be024dd923f4c24d4f3ec910",
+    "scripts/verify_odd_valuation_three_exceptional_growth_completion.py": "1afa66fde5a3cdc2dbe904564018d2d26a676ae474a0c0c5ac32cd21d4bae792",
+    "results/odd_valuation_three_exceptional_fourth_entry_validation.json": "436b39803258cbb87db50cd4e8b618a34b26fa3809521d511ac1f341b899654b",
+    "results/odd_valuation_three_exceptional_fourth_entry_review.json": "3e9c877dfbe894d1362ec4d49e2677a68104a8c7120cd3b5baa93ad9b5dd7659",
+    "results/odd_valuation_three_exceptional_horizon_five_centers_review.json": "e7637dcb10c3a805ca691e255ec003b5032cced8704471ffa0613e3889a1a7c1",
+    "results/odd_valuation_three_actual_fifth_entry_review.json": "3d56e2877a9c30936d04b000aaa29687469496a0ae5b6ead42391448b9841c4c",
+    "docs/odd-valuation-three-five-row-research-continuation.md": "34fdac1c63108adb7ff35222d20999ee51390b3de7bfd9604023f9a3bafd6a8e",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-valuation-three-exceptional-fourth-entry.md": "a7f196a52717c7e3d1e38500a3789b4860581e68664b7a00d98cd93f7f2c0897",
+    "docs/odd-valuation-three-exceptional-fourth-entry-review.md": "160882b3a6610f493dcd67b3e17156539b36df7372f243cef475fd323bae7e58",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers.md": "1a77033b0de75de689d9bdd27294e39065af22958373e772061a88dd95fed07d",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers-review.md": "e4245793073d7470468ffd7c7773b0e675f062cc0a344d4507d97801e6db5e0f",
+    "docs/odd-valuation-three-actual-fifth-entry.md": "87ec79a9eca8f2d4655d99e0724a879dd7e63f02da615b4fd9edac73eb335172",
+    "docs/odd-valuation-three-actual-fifth-entry-review.md": "98ba378557a24e4b1d12349ee0f75f1e07864a1d23bfa9cb0b7c255eb687fb05",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

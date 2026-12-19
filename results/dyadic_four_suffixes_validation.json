@@ -1,0 +1,63 @@
+{
+  "status": "independent_all_index_four_edge_suffix_classification_checks_passed",
+  "imports_producer_arithmetic": false,
+  "formal_affine_bit_maps": 4,
+  "directly_enumerated_three_edge_cases": 278528,
+  "compressed_forms": 770976,
+  "covered_word_parity_cases": 71581696,
+  "batches": [
+    {
+      "length": 3,
+      "parity": "odd",
+      "forms": 19772,
+      "word_parity_cases": 262144,
+      "maximum_norm_base": 169
+    },
+    {
+      "length": 3,
+      "parity": "even",
+      "forms": 3140,
+      "word_parity_cases": 16384,
+      "maximum_norm_base": 70
+    },
+    {
+      "length": 4,
+      "parity": "odd",
+      "forms": 632988,
+      "word_parity_cases": 67108864,
+      "maximum_norm_base": 852
+    },
+    {
+      "length": 4,
+      "parity": "even",
+      "forms": 115076,
+      "word_parity_cases": 4194304,
+      "maximum_norm_base": 690
+    }
+  ],
+  "complete_modular_orbits": 576,
+  "complete_modular_states": 13976,
+  "exact_anchor_checks": 4611,
+  "numeric_candidate_forms": 194,
+  "complete_numeric_frontiers": 76,
+  "new_binary_witnesses": 2,
+  "inherited_short_suffix_prerequisite": {
+    "source_bound_reports": [
+      "results/dyadic_short_suffixes.json",
+      "results/dyadic_short_suffixes_validation.json"
+    ],
+    "distinct_nested_source_bindings_checked": 11,
+    "replayed_binary_witnesses": 2
+  },
+  "total_binary_witnesses_replayed": 4,
+  "sharp_nonbinary_minimum_suffix_edges": 5,
+  "scope": "All legal hierarchy indices and all integer bases; suffix length at most four, with the older source-bound zero-to-two theorem as a prerequisite. The length-five nonbinary witness proves sharpness, not an all-length classification.",
+  "sources_sha256": {
+    "results/dyadic_four_suffixes.json.gz": "a4ba86b98a913a3a892ba387d44b63930a449b755b1e081afb596e84eb43f5fb",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "docs/dyadic-four-suffixes.md": "f2c3c6378009e5d4e400e23c2aad45298ed0223a51fec08ff698ec9abeb9dc91",
+    "tests/test_dyadic_four_suffixes_independent.py": "a57edcdb4b08ce6581f47aad0ac826165e3e41470d98fd1e5d1c62df20336f5c",
+    "results/dyadic_short_suffixes.json": "6f410167a4fcb38a1e0cf1bcbeb4a97f81f44b90aad44efb178226e19b8976eb",
+    "results/dyadic_short_suffixes_validation.json": "0fcc49adfc689894b18a8b6f26e296d17ee7f9e8752d874ca9a638eff034a34f"
+  }
+}

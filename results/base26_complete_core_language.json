@@ -1,0 +1,4152 @@
+{
+  "status": "complete_base26_returning_core_language_certified",
+  "source": "results/core_return_automata_bases2_36.json",
+  "proof_document": "docs/base26-complete-core-language.md",
+  "reachable_states": 80,
+  "coaccessible_states": 18,
+  "trimmed_edges": 24,
+  "strongly_connected_components": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  ],
+  "initial_states": [
+    {
+      "state_index": 1,
+      "last_digit": 0
+    },
+    {
+      "state_index": 3,
+      "last_digit": 7
+    },
+    {
+      "state_index": 10,
+      "last_digit": 13
+    }
+  ],
+  "states": [
+    {
+      "index": 0,
+      "state": [
+        0,
+        12,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 1
+        },
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 10
+        }
+      ],
+      "inner_count_numerator": {
+        "5": 1
+      }
+    },
+    {
+      "index": 1,
+      "state": [
+        0,
+        25,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            7,
+            12,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            7,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 1
+        },
+        {
+          "target": [
+            7,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 3
+        },
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 10
+        }
+      ],
+      "inner_count_numerator": {
+        "4": 1
+      }
+    },
+    {
+      "index": 2,
+      "state": [
+        6,
+        15,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            25,
+            12,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            25,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            25,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false,
+          "target_index": 17
+        }
+      ],
+      "inner_count_numerator": {
+        "7": 1
+      }
+    },
+    {
+      "index": 3,
+      "state": [
+        7,
+        13,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            14,
+            15,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            14,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            15,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 7,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 7,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            14,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false,
+          "target_index": 11
+        }
+      ],
+      "inner_count_numerator": {
+        "2": 1,
+        "3": -1
+      }
+    },
+    {
+      "index": 4,
+      "state": [
+        9,
+        11,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            13,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 9,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            19,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 9,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            12,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            12,
+            19,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            12,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false,
+          "target_index": 8
+        }
+      ],
+      "inner_count_numerator": {
+        "8": 1
+      }
+    },
+    {
+      "index": 5,
+      "state": [
+        10,
+        19,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            9,
+            10,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            9,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": true
+        },
+        {
+          "target": [
+            8,
+            10,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 8,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            8,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 8,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            9,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": true,
+          "target_index": 4
+        }
+      ],
+      "inner_count_numerator": {
+        "1": 1,
+        "2": -1
+      }
+    },
+    {
+      "index": 6,
+      "state": [
+        11,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "odd_center_accepting": true,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            20,
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 20,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            20,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 20,
+          "high_w_digit": 10,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            19,
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            19,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            19,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false,
+          "target_index": 15
+        }
+      ],
+      "inner_count_numerator": {
+        "0": 1,
+        "1": -1
+      }
+    },
+    {
+      "index": 7,
+      "state": [
+        12,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            10,
+            18,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            10,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            9,
+            18,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 13,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            9,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 13,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            10,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 5
+        }
+      ],
+      "inner_count_numerator": {
+        "3": 1,
+        "4": -1
+      }
+    },
+    {
+      "index": 8,
+      "state": [
+        12,
+        18,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 12,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 1
+        }
+      ],
+      "inner_count_numerator": {
+        "6": 1
+      }
+    },
+    {
+      "index": 9,
+      "state": [
+        13,
+        7,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 13,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 16
+        }
+      ],
+      "inner_count_numerator": {
+        "6": 1
+      }
+    },
+    {
+      "index": 10,
+      "state": [
+        13,
+        25,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            16,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 12,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            16,
+            7,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 12,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            15,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            15,
+            7,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            15,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 12
+        }
+      ],
+      "inner_count_numerator": {
+        "3": 1,
+        "4": -1
+      }
+    },
+    {
+      "index": 11,
+      "state": [
+        14,
+        16,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "odd_center_accepting": true,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            6,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            6,
+            16,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            5,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 5,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            5,
+            16,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 5,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            6,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false,
+          "target_index": 2
+        }
+      ],
+      "inner_count_numerator": {
+        "0": 1,
+        "1": -1
+      }
+    },
+    {
+      "index": 12,
+      "state": [
+        15,
+        6,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            17,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 17,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            17,
+            15,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 17,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            16,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": true
+        },
+        {
+          "target": [
+            16,
+            15,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            16,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": true,
+          "target_index": 13
+        }
+      ],
+      "inner_count_numerator": {
+        "1": 1,
+        "2": -1
+      }
+    },
+    {
+      "index": 13,
+      "state": [
+        16,
+        14,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            13,
+            6,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            13,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            12,
+            6,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 16,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            12,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 16,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            13,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false,
+          "target_index": 9
+        }
+      ],
+      "inner_count_numerator": {
+        "8": 1
+      }
+    },
+    {
+      "index": 14,
+      "state": [
+        18,
+        12,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            12,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 18,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            12,
+            10,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 18,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            11,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            11,
+            10,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            11,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false,
+          "target_index": 6
+        }
+      ],
+      "inner_count_numerator": {
+        "2": 1,
+        "3": -1
+      }
+    },
+    {
+      "index": 15,
+      "state": [
+        19,
+        10,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            0,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            0,
+            13,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            0,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false,
+          "target_index": 0
+        }
+      ],
+      "inner_count_numerator": {
+        "7": 1
+      }
+    },
+    {
+      "index": 16,
+      "state": [
+        25,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            18,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            18,
+            13,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 7
+        },
+        {
+          "target": [
+            18,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 14
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 16
+        }
+      ],
+      "inner_count_numerator": {
+        "4": 1
+      }
+    },
+    {
+      "index": 17,
+      "state": [
+        25,
+        13,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "odd_center_accepting": false,
+      "can_reach_acceptance": true,
+      "edges": [
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false
+        }
+      ],
+      "trimmed_edges": [
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 7
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 16
+        }
+      ],
+      "inner_count_numerator": {
+        "5": 1
+      }
+    }
+  ],
+  "simple_directed_cycles": [
+    {
+      "states": [
+        0,
+        1,
+        3,
+        11,
+        2,
+        17,
+        16,
+        14,
+        6,
+        15
+      ],
+      "length": 10,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 1
+        },
+        {
+          "target": [
+            7,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 3
+        },
+        {
+          "target": [
+            14,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false,
+          "target_index": 11
+        },
+        {
+          "target": [
+            6,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false,
+          "target_index": 2
+        },
+        {
+          "target": [
+            25,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false,
+          "target_index": 17
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 16
+        },
+        {
+          "target": [
+            18,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 14
+        },
+        {
+          "target": [
+            11,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false,
+          "target_index": 6
+        },
+        {
+          "target": [
+            19,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false,
+          "target_index": 15
+        },
+        {
+          "target": [
+            0,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false,
+          "target_index": 0
+        }
+      ]
+    },
+    {
+      "states": [
+        0,
+        1,
+        10,
+        12,
+        13,
+        9,
+        16,
+        14,
+        6,
+        15
+      ],
+      "length": 10,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 1
+        },
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 10
+        },
+        {
+          "target": [
+            15,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 12
+        },
+        {
+          "target": [
+            16,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": true,
+          "target_index": 13
+        },
+        {
+          "target": [
+            13,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false,
+          "target_index": 9
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 16
+        },
+        {
+          "target": [
+            18,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 14
+        },
+        {
+          "target": [
+            11,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false,
+          "target_index": 6
+        },
+        {
+          "target": [
+            19,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false,
+          "target_index": 15
+        },
+        {
+          "target": [
+            0,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false,
+          "target_index": 0
+        }
+      ]
+    },
+    {
+      "states": [
+        0,
+        10,
+        12,
+        13,
+        9,
+        16,
+        14,
+        6,
+        15
+      ],
+      "length": 9,
+      "edges": [
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 10
+        },
+        {
+          "target": [
+            15,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 12
+        },
+        {
+          "target": [
+            16,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": true,
+          "target_index": 13
+        },
+        {
+          "target": [
+            13,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false,
+          "target_index": 9
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 16
+        },
+        {
+          "target": [
+            18,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 18,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 14
+        },
+        {
+          "target": [
+            11,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 11,
+          "high_w_digit": 19,
+          "even_center_accepting": false,
+          "target_index": 6
+        },
+        {
+          "target": [
+            19,
+            10,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 19,
+          "high_w_digit": 11,
+          "even_center_accepting": false,
+          "target_index": 15
+        },
+        {
+          "target": [
+            0,
+            12,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 18,
+          "even_center_accepting": false,
+          "target_index": 0
+        }
+      ]
+    },
+    {
+      "states": [
+        1
+      ],
+      "length": 1,
+      "edges": [
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 1
+        }
+      ]
+    },
+    {
+      "states": [
+        1,
+        3,
+        11,
+        2,
+        17,
+        7,
+        5,
+        4,
+        8
+      ],
+      "length": 9,
+      "edges": [
+        {
+          "target": [
+            7,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 3
+        },
+        {
+          "target": [
+            14,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false,
+          "target_index": 11
+        },
+        {
+          "target": [
+            6,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false,
+          "target_index": 2
+        },
+        {
+          "target": [
+            25,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false,
+          "target_index": 17
+        },
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 7
+        },
+        {
+          "target": [
+            10,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 5
+        },
+        {
+          "target": [
+            9,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": true,
+          "target_index": 4
+        },
+        {
+          "target": [
+            12,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false,
+          "target_index": 8
+        },
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 1
+        }
+      ]
+    },
+    {
+      "states": [
+        1,
+        3,
+        11,
+        2,
+        17,
+        16,
+        7,
+        5,
+        4,
+        8
+      ],
+      "length": 10,
+      "edges": [
+        {
+          "target": [
+            7,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 7,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 3
+        },
+        {
+          "target": [
+            14,
+            16,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 14,
+          "high_w_digit": 6,
+          "even_center_accepting": false,
+          "target_index": 11
+        },
+        {
+          "target": [
+            6,
+            15,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 6,
+          "high_w_digit": 14,
+          "even_center_accepting": false,
+          "target_index": 2
+        },
+        {
+          "target": [
+            25,
+            13,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 7,
+          "even_center_accepting": false,
+          "target_index": 17
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 16
+        },
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 7
+        },
+        {
+          "target": [
+            10,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 5
+        },
+        {
+          "target": [
+            9,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": true,
+          "target_index": 4
+        },
+        {
+          "target": [
+            12,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false,
+          "target_index": 8
+        },
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 1
+        }
+      ]
+    },
+    {
+      "states": [
+        1,
+        10,
+        12,
+        13,
+        9,
+        16,
+        7,
+        5,
+        4,
+        8
+      ],
+      "length": 10,
+      "edges": [
+        {
+          "target": [
+            13,
+            25,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 25,
+          "even_center_accepting": false,
+          "target_index": 10
+        },
+        {
+          "target": [
+            15,
+            6,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 15,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 12
+        },
+        {
+          "target": [
+            16,
+            14,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "low_w_digit": 16,
+          "high_w_digit": 16,
+          "even_center_accepting": true,
+          "target_index": 13
+        },
+        {
+          "target": [
+            13,
+            7,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 13,
+          "high_w_digit": 15,
+          "even_center_accepting": false,
+          "target_index": 9
+        },
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 13,
+          "even_center_accepting": false,
+          "target_index": 16
+        },
+        {
+          "target": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 7
+        },
+        {
+          "target": [
+            10,
+            19,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 10,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 5
+        },
+        {
+          "target": [
+            9,
+            11,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "low_w_digit": 9,
+          "high_w_digit": 9,
+          "even_center_accepting": true,
+          "target_index": 4
+        },
+        {
+          "target": [
+            12,
+            18,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 12,
+          "high_w_digit": 10,
+          "even_center_accepting": false,
+          "target_index": 8
+        },
+        {
+          "target": [
+            0,
+            25,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "low_w_digit": 0,
+          "high_w_digit": 12,
+          "even_center_accepting": false,
+          "target_index": 1
+        }
+      ]
+    },
+    {
+      "states": [
+        16
+      ],
+      "length": 1,
+      "edges": [
+        {
+          "target": [
+            25,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "low_w_digit": 25,
+          "high_w_digit": 0,
+          "even_center_accepting": false,
+          "target_index": 16
+        }
+      ]
+    }
+  ],
+  "inner_count_common_denominator": "1-x-x^9",
+  "all_core_generating_function": "x^3/(1-x-x^9)",
+  "primitive_F_tail_representative_generating_function": "x^3*(1-x)/(1-x-x^9)",
+  "count_formula": "c_l=sum(binomial(l-3-8*j,j), j=0..floor((l-3)/9)), for l>=3; otherwise zero",
+  "state_generating_function_polynomial_identities_checked": 18,
+  "count_width_bound": 200,
+  "width_counts": [
+    {
+      "width": 0,
+      "count": 0
+    },
+    {
+      "width": 1,
+      "count": 0
+    },
+    {
+      "width": 2,
+      "count": 0
+    },
+    {
+      "width": 3,
+      "count": 1
+    },
+    {
+      "width": 4,
+      "count": 1
+    },
+    {
+      "width": 5,
+      "count": 1
+    },
+    {
+      "width": 6,
+      "count": 1
+    },
+    {
+      "width": 7,
+      "count": 1
+    },
+    {
+      "width": 8,
+      "count": 1
+    },
+    {
+      "width": 9,
+      "count": 1
+    },
+    {
+      "width": 10,
+      "count": 1
+    },
+    {
+      "width": 11,
+      "count": 1
+    },
+    {
+      "width": 12,
+      "count": 2
+    },
+    {
+      "width": 13,
+      "count": 3
+    },
+    {
+      "width": 14,
+      "count": 4
+    },
+    {
+      "width": 15,
+      "count": 5
+    },
+    {
+      "width": 16,
+      "count": 6
+    },
+    {
+      "width": 17,
+      "count": 7
+    },
+    {
+      "width": 18,
+      "count": 8
+    },
+    {
+      "width": 19,
+      "count": 9
+    },
+    {
+      "width": 20,
+      "count": 10
+    },
+    {
+      "width": 21,
+      "count": 12
+    },
+    {
+      "width": 22,
+      "count": 15
+    },
+    {
+      "width": 23,
+      "count": 19
+    },
+    {
+      "width": 24,
+      "count": 24
+    },
+    {
+      "width": 25,
+      "count": 30
+    },
+    {
+      "width": 26,
+      "count": 37
+    },
+    {
+      "width": 27,
+      "count": 45
+    },
+    {
+      "width": 28,
+      "count": 54
+    },
+    {
+      "width": 29,
+      "count": 64
+    },
+    {
+      "width": 30,
+      "count": 76
+    },
+    {
+      "width": 31,
+      "count": 91
+    },
+    {
+      "width": 32,
+      "count": 110
+    },
+    {
+      "width": 33,
+      "count": 134
+    },
+    {
+      "width": 34,
+      "count": 164
+    },
+    {
+      "width": 35,
+      "count": 201
+    },
+    {
+      "width": 36,
+      "count": 246
+    },
+    {
+      "width": 37,
+      "count": 300
+    },
+    {
+      "width": 38,
+      "count": 364
+    },
+    {
+      "width": 39,
+      "count": 440
+    },
+    {
+      "width": 40,
+      "count": 531
+    },
+    {
+      "width": 41,
+      "count": 641
+    },
+    {
+      "width": 42,
+      "count": 775
+    },
+    {
+      "width": 43,
+      "count": 939
+    },
+    {
+      "width": 44,
+      "count": 1140
+    },
+    {
+      "width": 45,
+      "count": 1386
+    },
+    {
+      "width": 46,
+      "count": 1686
+    },
+    {
+      "width": 47,
+      "count": 2050
+    },
+    {
+      "width": 48,
+      "count": 2490
+    },
+    {
+      "width": 49,
+      "count": 3021
+    },
+    {
+      "width": 50,
+      "count": 3662
+    },
+    {
+      "width": 51,
+      "count": 4437
+    },
+    {
+      "width": 52,
+      "count": 5376
+    },
+    {
+      "width": 53,
+      "count": 6516
+    },
+    {
+      "width": 54,
+      "count": 7902
+    },
+    {
+      "width": 55,
+      "count": 9588
+    },
+    {
+      "width": 56,
+      "count": 11638
+    },
+    {
+      "width": 57,
+      "count": 14128
+    },
+    {
+      "width": 58,
+      "count": 17149
+    },
+    {
+      "width": 59,
+      "count": 20811
+    },
+    {
+      "width": 60,
+      "count": 25248
+    },
+    {
+      "width": 61,
+      "count": 30624
+    },
+    {
+      "width": 62,
+      "count": 37140
+    },
+    {
+      "width": 63,
+      "count": 45042
+    },
+    {
+      "width": 64,
+      "count": 54630
+    },
+    {
+      "width": 65,
+      "count": 66268
+    },
+    {
+      "width": 66,
+      "count": 80396
+    },
+    {
+      "width": 67,
+      "count": 97545
+    },
+    {
+      "width": 68,
+      "count": 118356
+    },
+    {
+      "width": 69,
+      "count": 143604
+    },
+    {
+      "width": 70,
+      "count": 174228
+    },
+    {
+      "width": 71,
+      "count": 211368
+    },
+    {
+      "width": 72,
+      "count": 256410
+    },
+    {
+      "width": 73,
+      "count": 311040
+    },
+    {
+      "width": 74,
+      "count": 377308
+    },
+    {
+      "width": 75,
+      "count": 457704
+    },
+    {
+      "width": 76,
+      "count": 555249
+    },
+    {
+      "width": 77,
+      "count": 673605
+    },
+    {
+      "width": 78,
+      "count": 817209
+    },
+    {
+      "width": 79,
+      "count": 991437
+    },
+    {
+      "width": 80,
+      "count": 1202805
+    },
+    {
+      "width": 81,
+      "count": 1459215
+    },
+    {
+      "width": 82,
+      "count": 1770255
+    },
+    {
+      "width": 83,
+      "count": 2147563
+    },
+    {
+      "width": 84,
+      "count": 2605267
+    },
+    {
+      "width": 85,
+      "count": 3160516
+    },
+    {
+      "width": 86,
+      "count": 3834121
+    },
+    {
+      "width": 87,
+      "count": 4651330
+    },
+    {
+      "width": 88,
+      "count": 5642767
+    },
+    {
+      "width": 89,
+      "count": 6845572
+    },
+    {
+      "width": 90,
+      "count": 8304787
+    },
+    {
+      "width": 91,
+      "count": 10075042
+    },
+    {
+      "width": 92,
+      "count": 12222605
+    },
+    {
+      "width": 93,
+      "count": 14827872
+    },
+    {
+      "width": 94,
+      "count": 17988388
+    },
+    {
+      "width": 95,
+      "count": 21822509
+    },
+    {
+      "width": 96,
+      "count": 26473839
+    },
+    {
+      "width": 97,
+      "count": 32116606
+    },
+    {
+      "width": 98,
+      "count": 38962178
+    },
+    {
+      "width": 99,
+      "count": 47266965
+    },
+    {
+      "width": 100,
+      "count": 57342007
+    },
+    {
+      "width": 101,
+      "count": 69564612
+    },
+    {
+      "width": 102,
+      "count": 84392484
+    },
+    {
+      "width": 103,
+      "count": 102380872
+    },
+    {
+      "width": 104,
+      "count": 124203381
+    },
+    {
+      "width": 105,
+      "count": 150677220
+    },
+    {
+      "width": 106,
+      "count": 182793826
+    },
+    {
+      "width": 107,
+      "count": 221756004
+    },
+    {
+      "width": 108,
+      "count": 269022969
+    },
+    {
+      "width": 109,
+      "count": 326364976
+    },
+    {
+      "width": 110,
+      "count": 395929588
+    },
+    {
+      "width": 111,
+      "count": 480322072
+    },
+    {
+      "width": 112,
+      "count": 582702944
+    },
+    {
+      "width": 113,
+      "count": 706906325
+    },
+    {
+      "width": 114,
+      "count": 857583545
+    },
+    {
+      "width": 115,
+      "count": 1040377371
+    },
+    {
+      "width": 116,
+      "count": 1262133375
+    },
+    {
+      "width": 117,
+      "count": 1531156344
+    },
+    {
+      "width": 118,
+      "count": 1857521320
+    },
+    {
+      "width": 119,
+      "count": 2253450908
+    },
+    {
+      "width": 120,
+      "count": 2733772980
+    },
+    {
+      "width": 121,
+      "count": 3316475924
+    },
+    {
+      "width": 122,
+      "count": 4023382249
+    },
+    {
+      "width": 123,
+      "count": 4880965794
+    },
+    {
+      "width": 124,
+      "count": 5921343165
+    },
+    {
+      "width": 125,
+      "count": 7183476540
+    },
+    {
+      "width": 126,
+      "count": 8714632884
+    },
+    {
+      "width": 127,
+      "count": 10572154204
+    },
+    {
+      "width": 128,
+      "count": 12825605112
+    },
+    {
+      "width": 129,
+      "count": 15559378092
+    },
+    {
+      "width": 130,
+      "count": 18875854016
+    },
+    {
+      "width": 131,
+      "count": 22899236265
+    },
+    {
+      "width": 132,
+      "count": 27780202059
+    },
+    {
+      "width": 133,
+      "count": 33701545224
+    },
+    {
+      "width": 134,
+      "count": 40885021764
+    },
+    {
+      "width": 135,
+      "count": 49599654648
+    },
+    {
+      "width": 136,
+      "count": 60171808852
+    },
+    {
+      "width": 137,
+      "count": 72997413964
+    },
+    {
+      "width": 138,
+      "count": 88556792056
+    },
+    {
+      "width": 139,
+      "count": 107432646072
+    },
+    {
+      "width": 140,
+      "count": 130331882337
+    },
+    {
+      "width": 141,
+      "count": 158112084396
+    },
+    {
+      "width": 142,
+      "count": 191813629620
+    },
+    {
+      "width": 143,
+      "count": 232698651384
+    },
+    {
+      "width": 144,
+      "count": 282298306032
+    },
+    {
+      "width": 145,
+      "count": 342470114884
+    },
+    {
+      "width": 146,
+      "count": 415467528848
+    },
+    {
+      "width": 147,
+      "count": 504024320904
+    },
+    {
+      "width": 148,
+      "count": 611456966976
+    },
+    {
+      "width": 149,
+      "count": 741788849313
+    },
+    {
+      "width": 150,
+      "count": 899900933709
+    },
+    {
+      "width": 151,
+      "count": 1091714563329
+    },
+    {
+      "width": 152,
+      "count": 1324413214713
+    },
+    {
+      "width": 153,
+      "count": 1606711520745
+    },
+    {
+      "width": 154,
+      "count": 1949181635629
+    },
+    {
+      "width": 155,
+      "count": 2364649164477
+    },
+    {
+      "width": 156,
+      "count": 2868673485381
+    },
+    {
+      "width": 157,
+      "count": 3480130452357
+    },
+    {
+      "width": 158,
+      "count": 4221919301670
+    },
+    {
+      "width": 159,
+      "count": 5121820235379
+    },
+    {
+      "width": 160,
+      "count": 6213534798708
+    },
+    {
+      "width": 161,
+      "count": 7537948013421
+    },
+    {
+      "width": 162,
+      "count": 9144659534166
+    },
+    {
+      "width": 163,
+      "count": 11093841169795
+    },
+    {
+      "width": 164,
+      "count": 13458490334272
+    },
+    {
+      "width": 165,
+      "count": 16327163819653
+    },
+    {
+      "width": 166,
+      "count": 19807294272010
+    },
+    {
+      "width": 167,
+      "count": 24029213573680
+    },
+    {
+      "width": 168,
+      "count": 29151033809059
+    },
+    {
+      "width": 169,
+      "count": 35364568607767
+    },
+    {
+      "width": 170,
+      "count": 42902516621188
+    },
+    {
+      "width": 171,
+      "count": 52047176155354
+    },
+    {
+      "width": 172,
+      "count": 63141017325149
+    },
+    {
+      "width": 173,
+      "count": 76599507659421
+    },
+    {
+      "width": 174,
+      "count": 92926671479074
+    },
+    {
+      "width": 175,
+      "count": 112733965751084
+    },
+    {
+      "width": 176,
+      "count": 136763179324764
+    },
+    {
+      "width": 177,
+      "count": 165914213133823
+    },
+    {
+      "width": 178,
+      "count": 201278781741590
+    },
+    {
+      "width": 179,
+      "count": 244181298362778
+    },
+    {
+      "width": 180,
+      "count": 296228474518132
+    },
+    {
+      "width": 181,
+      "count": 359369491843281
+    },
+    {
+      "width": 182,
+      "count": 435968999502702
+    },
+    {
+      "width": 183,
+      "count": 528895670981776
+    },
+    {
+      "width": 184,
+      "count": 641629636732860
+    },
+    {
+      "width": 185,
+      "count": 778392816057624
+    },
+    {
+      "width": 186,
+      "count": 944307029191447
+    },
+    {
+      "width": 187,
+      "count": 1145585810933037
+    },
+    {
+      "width": 188,
+      "count": 1389767109295815
+    },
+    {
+      "width": 189,
+      "count": 1685995583813947
+    },
+    {
+      "width": 190,
+      "count": 2045365075657228
+    },
+    {
+      "width": 191,
+      "count": 2481334075159930
+    },
+    {
+      "width": 192,
+      "count": 3010229746141706
+    },
+    {
+      "width": 193,
+      "count": 3651859382874566
+    },
+    {
+      "width": 194,
+      "count": 4430252198932190
+    },
+    {
+      "width": 195,
+      "count": 5374559228123637
+    },
+    {
+      "width": 196,
+      "count": 6520145039056674
+    },
+    {
+      "width": 197,
+      "count": 7909912148352489
+    },
+    {
+      "width": 198,
+      "count": 9595907732166436
+    },
+    {
+      "width": 199,
+      "count": 11641272807823664
+    },
+    {
+      "width": 200,
+      "count": 14122606882983594
+    }
+  ],
+  "word_grammar_and_graph_equality_checked_through_width": 40,
+  "distinct_accepted_words_checked_by_integer_core_equations": 3020,
+  "full_scalar_enumeration_maximum_width": 4,
+  "full_scalar_core_values_checked": 475254,
+  "core_examples_through_width_23": {
+    "1": [],
+    "2": [],
+    "3": [
+      "6E7"
+    ],
+    "4": [
+      "DGFD"
+    ],
+    "5": [
+      "P6E70"
+    ],
+    "6": [
+      "PDGFD0"
+    ],
+    "7": [
+      "PP6E700"
+    ],
+    "8": [
+      "PPDGFD00"
+    ],
+    "9": [
+      "PPP6E7000"
+    ],
+    "10": [
+      "PPPDGFD000"
+    ],
+    "11": [
+      "PPPP6E70000"
+    ],
+    "12": [
+      "6E70C9ACP6E7",
+      "PPPPDGFD0000"
+    ],
+    "13": [
+      "6E700JBIPP6E7",
+      "DGFD0JBIPDGFD",
+      "PPPPP6E700000"
+    ],
+    "14": [
+      "6E700C9ACPP6E7",
+      "DGFD0C9ACPDGFD",
+      "P6E70C9ACP6E70",
+      "PPPPPDGFD00000"
+    ],
+    "15": [
+      "6E7000JBIPPP6E7",
+      "DGFD00JBIPPDGFD",
+      "P6E700JBIPP6E70",
+      "PDGFD0JBIPDGFD0",
+      "PPPPPP6E7000000"
+    ],
+    "16": [
+      "6E7000C9ACPPP6E7",
+      "DGFD00C9ACPPDGFD",
+      "P6E700C9ACPP6E70",
+      "PDGFD0C9ACPDGFD0",
+      "PP6E70C9ACP6E700",
+      "PPPPPPDGFD000000"
+    ],
+    "17": [
+      "6E70000JBIPPPP6E7",
+      "DGFD000JBIPPPDGFD",
+      "P6E7000JBIPPP6E70",
+      "PDGFD00JBIPPDGFD0",
+      "PP6E700JBIPP6E700",
+      "PPDGFD0JBIPDGFD00",
+      "PPPPPPP6E70000000"
+    ],
+    "18": [
+      "6E70000C9ACPPPP6E7",
+      "DGFD000C9ACPPPDGFD",
+      "P6E7000C9ACPPP6E70",
+      "PDGFD00C9ACPPDGFD0",
+      "PP6E700C9ACPP6E700",
+      "PPDGFD0C9ACPDGFD00",
+      "PPP6E70C9ACP6E7000",
+      "PPPPPPPDGFD0000000"
+    ],
+    "19": [
+      "6E700000JBIPPPPP6E7",
+      "DGFD0000JBIPPPPDGFD",
+      "P6E70000JBIPPPP6E70",
+      "PDGFD000JBIPPPDGFD0",
+      "PP6E7000JBIPPP6E700",
+      "PPDGFD00JBIPPDGFD00",
+      "PPP6E700JBIPP6E7000",
+      "PPPDGFD0JBIPDGFD000",
+      "PPPPPPPP6E700000000"
+    ],
+    "20": [
+      "6E700000C9ACPPPPP6E7",
+      "DGFD0000C9ACPPPPDGFD",
+      "P6E70000C9ACPPPP6E70",
+      "PDGFD000C9ACPPPDGFD0",
+      "PP6E7000C9ACPPP6E700",
+      "PPDGFD00C9ACPPDGFD00",
+      "PPP6E700C9ACPP6E7000",
+      "PPPDGFD0C9ACPDGFD000",
+      "PPPP6E70C9ACP6E70000",
+      "PPPPPPPPDGFD00000000"
+    ],
+    "21": [
+      "6E7000000JBIPPPPPP6E7",
+      "6E70C9ACP6E70C9ACP6E7",
+      "DGFD00000JBIPPPPPDGFD",
+      "P6E700000JBIPPPPP6E70",
+      "PDGFD0000JBIPPPPDGFD0",
+      "PP6E70000JBIPPPP6E700",
+      "PPDGFD000JBIPPPDGFD00",
+      "PPP6E7000JBIPPP6E7000",
+      "PPPDGFD00JBIPPDGFD000",
+      "PPPP6E700JBIPP6E70000",
+      "PPPPDGFD0JBIPDGFD0000",
+      "PPPPPPPPP6E7000000000"
+    ],
+    "22": [
+      "6E7000000C9ACPPPPPP6E7",
+      "6E700JBIPDGFD0JBIPP6E7",
+      "6E70C9ACPDGFD0C9ACP6E7",
+      "DGFD00000C9ACPPPPPDGFD",
+      "DGFD0JBIPDGFD0JBIPDGFD",
+      "P6E700000C9ACPPPPP6E70",
+      "PDGFD0000C9ACPPPPDGFD0",
+      "PP6E70000C9ACPPPP6E700",
+      "PPDGFD000C9ACPPPDGFD00",
+      "PPP6E7000C9ACPPP6E7000",
+      "PPPDGFD00C9ACPPDGFD000",
+      "PPPP6E700C9ACPP6E70000",
+      "PPPPDGFD0C9ACPDGFD0000",
+      "PPPPP6E70C9ACP6E700000",
+      "PPPPPPPPPDGFD000000000"
+    ],
+    "23": [
+      "6E70000000JBIPPPPPPP6E7",
+      "6E700C9ACP6E70C9ACPP6E7",
+      "6E700JBIPP6E700JBIPP6E7",
+      "6E70C9ACPP6E700C9ACP6E7",
+      "DGFD000000JBIPPPPPPDGFD",
+      "DGFD0C9ACP6E70C9ACPDGFD",
+      "DGFD0JBIPP6E700JBIPDGFD",
+      "P6E7000000JBIPPPPPP6E70",
+      "P6E70C9ACP6E70C9ACP6E70",
+      "PDGFD00000JBIPPPPPDGFD0",
+      "PP6E700000JBIPPPPP6E700",
+      "PPDGFD0000JBIPPPPDGFD00",
+      "PPP6E70000JBIPPPP6E7000",
+      "PPPDGFD000JBIPPPDGFD000",
+      "PPPP6E7000JBIPPP6E70000",
+      "PPPPDGFD00JBIPPDGFD0000",
+      "PPPPP6E700JBIPP6E700000",
+      "PPPPPDGFD0JBIPDGFD00000",
+      "PPPPPPPPPP6E70000000000"
+    ]
+  },
+  "additional_internal_run_families": [
+    {
+      "kind": "even",
+      "parameter": 0,
+      "width": 12,
+      "word": "6E70C9ACP6E7"
+    },
+    {
+      "kind": "even",
+      "parameter": 1,
+      "width": 14,
+      "word": "6E700C9ACPP6E7"
+    },
+    {
+      "kind": "even",
+      "parameter": 2,
+      "width": 16,
+      "word": "6E7000C9ACPPP6E7"
+    },
+    {
+      "kind": "even",
+      "parameter": 3,
+      "width": 18,
+      "word": "6E70000C9ACPPPP6E7"
+    },
+    {
+      "kind": "even",
+      "parameter": 10,
+      "width": 32,
+      "word": "6E700000000000C9ACPPPPPPPPPPP6E7"
+    },
+    {
+      "kind": "even",
+      "parameter": 100,
+      "width": 212,
+      "word": "6E700000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000C9ACPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 0,
+      "width": 13,
+      "word": "6E700JBIPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 1,
+      "width": 15,
+      "word": "6E7000JBIPPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 2,
+      "width": 17,
+      "word": "6E70000JBIPPPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 3,
+      "width": 19,
+      "word": "6E700000JBIPPPPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 10,
+      "width": 33,
+      "word": "6E7000000000000JBIPPPPPPPPPPPP6E7"
+    },
+    {
+      "kind": "odd",
+      "parameter": 100,
+      "width": 213,
+      "word": "6E7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000JBIPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP6E7"
+    }
+  ],
+  "limitations": [
+    "This classifies only the exact two-core-map return with all stated widths.",
+    "Regularity is asserted for folded paths; the unfolded word grammar is a different representation.",
+    "Distinct exact polynomial tails do not establish numerical orbit disjointness or mathematical novelty."
+  ]
+}

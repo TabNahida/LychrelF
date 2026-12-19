@@ -1,0 +1,42 @@
+{
+  "status": "quaternary_period_collapse_independently_verified",
+  "checkpoint": "results/recurrence_checkpoint_verification.json",
+  "checkpoint_sha256": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+  "preserved_non_overview_bindings": 1351,
+  "interfaces": {
+    "profiles": 26,
+    "complete_saved_arcs": 2070,
+    "maximum_prefix_component_vertices": 15,
+    "maximum_first_discovery_depth": 8,
+    "exact_terminal_edges": 643,
+    "terminal_self_loops": 70,
+    "terminal_graphs_checked": 52
+  },
+  "small_boundary": {
+    "normalized_radial_sources": 35,
+    "cyclic_sources": [
+      [
+        0,
+        [
+          [],
+          null
+        ]
+      ],
+      [
+        1,
+        [
+          [],
+          1
+        ]
+      ]
+    ]
+  },
+  "bounded_normalized_states_checked": 26411,
+  "imports_producer_arithmetic": false,
+  "all_finite_normalized_Q_squared_cycles_are_fixed": true,
+  "all_positive_period_growth_languages_equal_L1": true,
+  "every_infinite_finite_seed_Q_orbit_eventually_enters_L1": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/quaternary_period_collapse_certificate.json.gz",
+  "certificate_sha256": "f76c3ce2023f3136dbfa0569bd3be08647e19454bfed67eb1d6f091980f2f6b2"
+}

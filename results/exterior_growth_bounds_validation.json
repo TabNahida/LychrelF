@@ -1,0 +1,15 @@
+{
+  "status": "independent_exterior_growth_bound_audit_passed",
+  "source_sha256": "62bcce356c16b3ffb7f38b1a8f294294824df152386bbf09de2ef145af92e830",
+  "complete_endpoint_edge_sets_checked": 2,
+  "integer_edge_inequalities_checked": 120,
+  "endpoint_states": 30,
+  "endpoint_transitions": 60,
+  "modular_pattern_exclusions": 53143,
+  "endpoint_bound_pattern_exclusions": 12392,
+  "all_65535_period_sixteen_patterns_excluded": true,
+  "period_twenty_endpoint_representatives_checked": 36956,
+  "period_twenty_endpoint_surviving_representatives": 182,
+  "scope": "Every finite boundary width for base-six one-run period sixteen.",
+  "proof_document": "docs/exterior-growth-bounds.md"
+}

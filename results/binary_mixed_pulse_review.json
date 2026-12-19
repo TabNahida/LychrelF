@@ -1,0 +1,33 @@
+{
+  "status": "conceptual_mixed_pulse_review_and_bounded_controls_passed",
+  "conceptual_defects_found": [],
+  "owner_files_modified": false,
+  "projection_columns_exhausted_at_widths_2_through_5": 5440,
+  "local_language_controls": {
+    "width_three_D_cubed_sources": 16,
+    "width_seven_mixed_cycle_edges": 2,
+    "isolated_return_first_gap": 4
+  },
+  "saved_layer_bookkeeping": {
+    "layers": 25,
+    "empty_width": 27,
+    "candidate_states": 21564,
+    "macro_edges": 194395,
+    "pair_evaluations": 154713
+  },
+  "producer_repeated": false,
+  "full_macro_validator_repeated": false,
+  "sources_and_artifacts_sha256": {
+    "docs/binary-mixed-pulse-languages.md": "97969aca91d3b6493e79cf08314005c2fbd2415297ca1b261383f3bd8753f72c",
+    "lychrelf/binary_mixed_pulses.py": "89841820f69da39d73b567083d27261339d2579718a421084148e9dba5b02b3a",
+    "scripts/certify_binary_mixed_pulses.py": "8652652964b37476b46073caeb21e0935afd4a97a96c40fe3849f12de96aef4f",
+    "scripts/validate_binary_mixed_pulses.py": "060a0de57de28d7eb14fbeaea9c8c420b111dff2990d082e19d6ffd55849fb31",
+    "tests/test_binary_mixed_pulses.py": "66f00ef6317d3a3b75778601b48096f5c29489346cbd8d3696aa33b236edc101",
+    "docs/binary-multiple-extra-overflows.md": "954a536f16e58c27944a1513751975a1eb8ff0650f90dd76cf402315093403f7",
+    "results/binary_mixed_pulses.json.gz": "e22322f2fcfd8f5da0807ea3b341e1e61b29c8afd17f8c8cce207be0abb3472e",
+    "results/binary_mixed_pulses_summary.json": "d887293cda7849d5c01d48cd72c6648c34ce4c3533409679dd7bd79ee05d7e02",
+    "docs/binary-mixed-pulse-review.md": "a4d67145ff44aa109281da6d99eb6bfd3985163f6b854e41f463d09010c9f030",
+    "scripts/review_binary_mixed_pulses.py": "fb4b2fe61cbb1bd3dee46046bf79f3b38102c75ce1c3fd3e39afc978231c4931"
+  },
+  "scope": "Conceptual arbitrary-gap, phase-lift and three-pulse review; bounded controls and source binding supplement the separate full certificate audit."
+}

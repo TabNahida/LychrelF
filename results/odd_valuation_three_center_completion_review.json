@@ -1,0 +1,157 @@
+{
+  "status": "exceptional_center_completion_separate_composition_review_passed",
+  "blocking_findings": [],
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_non_overview_direct_bindings": 2346,
+  "preserved_unique_non_overview_paths": 2331,
+  "separate_researcher_from_synthesis_and_component_authors": true,
+  "reviewed_saved_component_source_bindings": 148,
+  "independent_complete_terminal_center_checks": {
+    "fourth_terminal_count": 320,
+    "fourth_empty_center_survivors": 96,
+    "fourth_forced_center": 168506,
+    "fourth_actual_first_high_carry": 1,
+    "fifth_gate_counts": [
+      448,
+      64,
+      16,
+      0
+    ],
+    "fifth_forced_two_digit_center": [
+      224252,
+      168506
+    ],
+    "fifth_actual_first_high_carry": 1,
+    "required_first_high_carry": 0
+  },
+  "independent_actual_witness_local_checks": {
+    "local_maps_recomputed": 5,
+    "exact_center_trace": [
+      [],
+      [
+        210162
+      ],
+      [
+        166577,
+        112236
+      ],
+      [
+        108246,
+        108245,
+        56160
+      ],
+      [
+        104122,
+        208290,
+        104123,
+        2
+      ],
+      [
+        208250,
+        175445,
+        175445,
+        208249,
+        0
+      ]
+    ],
+    "modified_last_column_rows_checked": 4,
+    "source_overrides_matched": 25,
+    "global_actual_existence_relies_on_separate_full_literal_review": true
+  },
+  "synthesis_premises": {
+    "complete_nonstationary_predecessor_exclusions": {
+      "P1": 5,
+      "P2": 2,
+      "P3": 3
+    },
+    "short_source_width": 148307,
+    "short_possible_horizons": [
+      4,
+      5
+    ],
+    "short_excluded_horizons": [
+      4,
+      5
+    ],
+    "unrestricted_six_edge_theorem": true,
+    "no_recovery": true,
+    "padding_inner_domain_only": true,
+    "padding_overflow_destroys_outer_block": true,
+    "time_zero_entry_allowed": true,
+    "actual_witness_first_entry": 5,
+    "ordinary_construction": false,
+    "all_depth_attainment": false
+  },
+  "symbolic_width_induction": {
+    "B": 148308,
+    "D": 5,
+    "c": 148303,
+    "induction_slacks_for_j_zero_through_five": [
+      5,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "depth_indeterminate": true,
+    "depth_sampling_used": false
+  },
+  "full_horizon_union_reviewed": true,
+  "no_recovery_and_padding_domain_reviewed": true,
+  "time_zero_and_all_width_scope_reviewed": true,
+  "mixed_width_graph_summary_scope_reviewed": true,
+  "full_general_graph_symbolic_arithmetic_reproved_here": false,
+  "fixed_base_conclusion_independent_of_graph_enumeration": true,
+  "composition_audit_role_accurately_labelled": true,
+  "interface_negative_controls_rejected": [
+    "omitted_fourth_horizon",
+    "omitted_fifth_horizon",
+    "wrong_source_width",
+    "avoiding_only_substitution",
+    "discarded_no_recovery",
+    "invalid_padding_domain_equivalence",
+    "omitted_time_zero",
+    "prefix_only_existence",
+    "unsupported_depth_attainment",
+    "ordinary_construction_overclaim"
+  ],
+  "full_inherited_products_replayed": false,
+  "full_literal_witness_replayed": false,
+  "historical_tests_replayed": false,
+  "proof_assistant_formalization_asserted": false,
+  "arbitrary_Q_termination_asserted": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "docs/odd-valuation-three-center-completion-review.md": "b7bd70d6a54c9c7a3cf22565e4cae0628689d95d39c287ac4ff9650ee1e47df8",
+    "scripts/review_odd_valuation_three_center_completion.py": "a8f3ebb40b1c52104abf93f406836325921225810d0bb642de471a2af70fa531",
+    "results/odd_valuation_three_exceptional_fourth_entry_certificate.json.gz": "4245a8ffeeefcc610b87abcb5d4d3e6e2866a597954724a703b1500144a8afd4",
+    "results/odd_valuation_three_exceptional_depth_certificate.json.gz": "bd1c12180d843ac00da65846169d51e8b63a39d25f0c83f7cecbb4079b2ed326",
+    "results/odd_valuation_three_actual_fifth_entry_certificate.json": "ea27cf6cc4633e74a78e6873eae62f4913cbb054eaf241542bffe25535dbac39",
+    "results/odd_valuation_three_exceptional_fourth_entry_validation.json": "436b39803258cbb87db50cd4e8b618a34b26fa3809521d511ac1f341b899654b",
+    "results/odd_valuation_three_exceptional_fourth_entry_review.json": "3e9c877dfbe894d1362ec4d49e2677a68104a8c7120cd3b5baa93ad9b5dd7659",
+    "results/odd_valuation_three_exceptional_horizon_five_centers.json": "dceb79b7e1f104975a941939fb7e972ca1779efab3bf6a95605a6ae166e6def9",
+    "results/odd_valuation_three_exceptional_horizon_five_centers_review.json": "e7637dcb10c3a805ca691e255ec003b5032cced8704471ffa0613e3889a1a7c1",
+    "results/odd_valuation_three_actual_fifth_entry_validation.json": "c8aa6988bfdd2e8f99e350d4c14861616ecc2871ebecc7179759cd762c5195c3",
+    "results/odd_valuation_three_actual_fifth_entry_review.json": "3d56e2877a9c30936d04b000aaa29687469496a0ae5b6ead42391448b9841c4c",
+    "results/odd_valuation_three_exceptional_growth_completion.json": "b2acdd1b579e9041047b4c6ac22f7825a0f805c9506bf52aee0919303ed83662",
+    "results/odd_valuation_three_exceptional_depth_review.json": "4d8e3685f853b658721f3abd725a6b11dca724d2b3568af67a1a346ead41d496",
+    "results/odd_valuation_three_five_step_center_graph.json": "79fba018a12c549626226621ecfa176080c9abecd1234f5c708f4d4114d38d07",
+    "docs/odd-valuation-three-exceptional-growth-completion.md": "36a205ef6a87e46a37afa50f68fc84d99391e161be024dd923f4c24d4f3ec910",
+    "docs/odd-valuation-three-center-completion-research-continuation.md": "06477d85dd0e89a78c21ea7133312dc823af166a956bdf7ff451cea0c0e64a53",
+    "scripts/verify_odd_valuation_three_exceptional_growth_completion.py": "1afa66fde5a3cdc2dbe904564018d2d26a676ae474a0c0c5ac32cd21d4bae792",
+    "docs/odd-valuation-three-five-row-research-continuation.md": "34fdac1c63108adb7ff35222d20999ee51390b3de7bfd9604023f9a3bafd6a8e",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-valuation-three-exceptional-fourth-entry.md": "a7f196a52717c7e3d1e38500a3789b4860581e68664b7a00d98cd93f7f2c0897",
+    "docs/odd-valuation-three-exceptional-fourth-entry-review.md": "160882b3a6610f493dcd67b3e17156539b36df7372f243cef475fd323bae7e58",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers.md": "1a77033b0de75de689d9bdd27294e39065af22958373e772061a88dd95fed07d",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers-review.md": "e4245793073d7470468ffd7c7773b0e675f062cc0a344d4507d97801e6db5e0f",
+    "docs/odd-valuation-three-actual-fifth-entry.md": "87ec79a9eca8f2d4655d99e0724a879dd7e63f02da615b4fd9edac73eb335172",
+    "docs/odd-valuation-three-actual-fifth-entry-review.md": "98ba378557a24e4b1d12349ee0f75f1e07864a1d23bfa9cb0b7c255eb687fb05",
+    "docs/odd-valuation-three-five-step-center-graph.md": "4497ba66da3957cc529789b157e3abdebd9e8a5e4c789d76663c18e21b9fae68",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

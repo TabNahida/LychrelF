@@ -1,0 +1,23 @@
+{
+  "status": "independent_literal_family_and_outer_obstruction_verified",
+  "checks": {
+    "base": 27026,
+    "outer_scalar_states": 4495,
+    "outer_order": 27029,
+    "outer_integer_identities": 4,
+    "core_half_steps": 4,
+    "literal_value_and_reversal_polynomials": 8,
+    "coefficient_identities": 4,
+    "ordinary_column_transitions": 16,
+    "seed_digits": 9008,
+    "seed_decimal_encoding_digits": 39918,
+    "other_base_rejected_outer_order": 5100
+  },
+  "sources_sha256": {
+    "results/parametric_discovered_shell_family.json": "40f7c80a7132cc6b157ca461f9b70b589722c0eb11776080b6b0fbdd6bde394c",
+    "scripts/validate_parametric_shell_family.py": "6ef93662b140226f144e3cc8b391fa97e083e6bd01ed5b7abf51c5562bb33e5a",
+    "scripts/review_base2906_independent.py": "1b8af503fe55cbe1aedd99915bab61a487aedbe46b2b953c0f4998277cb5e140",
+    "docs/parametric-core-layers.md": "e464a8a04a3a76f9d03c8576631135598cf14a82326b848fbf101dabed359278"
+  },
+  "scope": "Exact literal polynomial identities on k>=1 plus canonical unequal endpoints prove the whole family. Finite full-word controls audit implementation."
+}

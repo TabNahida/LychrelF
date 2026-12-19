@@ -1,0 +1,287 @@
+{
+  "status": "conditional_center_return_reduction_independently_reviewed",
+  "preserved_direct_bindings": 2300,
+  "base147_modular_reference": {
+    "modulus": 301,
+    "root_orbit": [
+      153,
+      296,
+      10,
+      281,
+      40,
+      221,
+      160,
+      282,
+      38,
+      225,
+      152,
+      298,
+      6,
+      289,
+      24,
+      253,
+      96,
+      109,
+      83,
+      135,
+      31,
+      239,
+      124,
+      53,
+      195,
+      212,
+      178,
+      246,
+      110,
+      81,
+      139,
+      23,
+      255,
+      92,
+      117,
+      67,
+      167,
+      268,
+      66,
+      169,
+      264,
+      74
+    ],
+    "signed_power_count": 84,
+    "critical_indices": [
+      9
+    ],
+    "traps_absent": true
+  },
+  "complete_raw_reconstruction": {
+    "complete_layers": [
+      {
+        "absolute_boundary": 0,
+        "raw_stacks": 16,
+        "complete_layer_sha256": "2ce1cbeebd9595d6f1c343b6a6da86763bc3a7a457ec7086f80ad26afbad2f16"
+      },
+      {
+        "absolute_boundary": 1,
+        "raw_stacks": 256,
+        "complete_layer_sha256": "447615dc743e1051e8ccbe6057c8ff6be0b6c75515417d489e9ac64df1cb6e30"
+      },
+      {
+        "absolute_boundary": 2,
+        "raw_stacks": 800,
+        "complete_layer_sha256": "f1722de3ad5e993df6b45de40b390873629fb9dc42e44e1210fc1c767a7317d7"
+      },
+      {
+        "absolute_boundary": 3,
+        "raw_stacks": 1344,
+        "complete_layer_sha256": "6cc36c0510dee05ca3f7b851a524fc798e8ebefaf60c0e8d5b3e089e6bd7bf8f"
+      },
+      {
+        "absolute_boundary": 4,
+        "raw_stacks": 1936,
+        "complete_layer_sha256": "5a67a857bb01c82982fc5825f7c03d3d80750efe5ef639aa78e9569f88a49c2c"
+      },
+      {
+        "absolute_boundary": 5,
+        "raw_stacks": 32,
+        "complete_layer_sha256": "a634c323210ac6bfe9ae2eeec0b265a7f82dd58c9cc2c87156fb8746de386245"
+      },
+      {
+        "absolute_boundary": 6,
+        "raw_stacks": 32,
+        "complete_layer_sha256": "9cfa1d34ef0c47b9a36b69048889afe595c8d34b17691702732f3420c77a06d9"
+      },
+      {
+        "absolute_boundary": 7,
+        "raw_stacks": 256,
+        "complete_layer_sha256": "f00942417babf8eca08439cbd0612dcda879ab869907b8a2e4f34489bb57fe4a"
+      },
+      {
+        "absolute_boundary": 8,
+        "raw_stacks": 800,
+        "complete_layer_sha256": "7daf8d4f9dbc5ed4b18cb36417804d3a0748c288e324d837eb31638359c91c28"
+      },
+      {
+        "absolute_boundary": 9,
+        "raw_stacks": 192,
+        "complete_layer_sha256": "ca6b988cc211c7ff728b84a0d0e7988671161b25993637a6b7b8e9af6cc3869b"
+      },
+      {
+        "absolute_boundary": 10,
+        "raw_stacks": 448,
+        "complete_layer_sha256": "9f1f7d9cb2fe613c3f9c38fd1111d994b98b0a03a9fd8deec14931225af68bb7"
+      },
+      {
+        "absolute_boundary": 11,
+        "raw_stacks": 288,
+        "complete_layer_sha256": "d4d749e6f353f698fab4c1484494cd3180e61ef8dbd9709737bb7edd8c14ec21"
+      },
+      {
+        "absolute_boundary": 12,
+        "raw_stacks": 288,
+        "complete_layer_sha256": "a34d9c1de5b2a1a262fedd97d6897ffd91ac5bcd5df361c8d12a0260d359b159"
+      },
+      {
+        "absolute_boundary": 13,
+        "raw_stacks": 512,
+        "complete_layer_sha256": "8c69572360eb66f056b19d2ea224305e4a7437083d6eddcc822eb83e9bbe0b44"
+      },
+      {
+        "absolute_boundary": 14,
+        "raw_stacks": 928,
+        "complete_layer_sha256": "440870e9e683c0a0281d3195b8eda58cf4d5bd90aa104388944dd1025f5741ec"
+      },
+      {
+        "absolute_boundary": 15,
+        "raw_stacks": 320,
+        "complete_layer_sha256": "9ce553e7b1be22fb9c5bbfdb2c2684b01af874c7e1a6839d66d7fa7e3a33c4d8"
+      },
+      {
+        "absolute_boundary": 16,
+        "raw_stacks": 352,
+        "complete_layer_sha256": "79ab7eb01bd27237fa86662b98c462761cdd118b761f6a05a6b2125219570e81"
+      },
+      {
+        "absolute_boundary": 17,
+        "raw_stacks": 0,
+        "complete_layer_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "compared_raw_stacks": 8800,
+    "engine": "independent direct-input numerator with all sixteen target bit choices"
+  },
+  "complete_center_graph": {
+    "vertices": 73,
+    "horizon": 84,
+    "edges": [],
+    "longest_path_edges": 0,
+    "first_undefined_map_histogram": [
+      [
+        2,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        24,
+        1
+      ],
+      [
+        27,
+        1
+      ],
+      [
+        38,
+        2
+      ],
+      [
+        42,
+        1
+      ],
+      [
+        49,
+        1
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        51,
+        1
+      ],
+      [
+        61,
+        1
+      ],
+      [
+        63,
+        1
+      ],
+      [
+        64,
+        1
+      ],
+      [
+        69,
+        1
+      ],
+      [
+        74,
+        1
+      ],
+      [
+        77,
+        1
+      ],
+      [
+        78,
+        1
+      ],
+      [
+        83,
+        1
+      ]
+    ],
+    "survive_horizon": 48,
+    "compared_complete_trajectory_hashes": 73,
+    "defined_maps": 4977,
+    "defined_addition_digit_columns": 417086,
+    "all_attempted_addition_digit_columns": 418106,
+    "uniform_bound": "depth <= 1+floor(n/80)",
+    "sharper_bound": "depth>=2 implies n>=84+80*(depth-2)"
+  },
+  "failed_shortcut_reconstruction": {
+    "complete_new_128_map_experiment_reconstructed": true,
+    "undefined_count": 64,
+    "still_defined_count": 1689,
+    "no_future_termination_inferred": true,
+    "historical_3507_product_replayed": false
+  },
+  "theorem": "Under explicit D4 hypotheses, a graph cycle exists iff some finite-seed Q orbit has unbounded S-depth.",
+  "cycle_implication_and_all_width_bounds_mathematically_reviewed": true,
+  "independent_endpoint_scout_agreement": true,
+  "endpoint_scout_used_as_computational_input": false,
+  "base224691_D4_hypotheses_assumed": false,
+  "all_bases_graph_acyclicity_asserted": false,
+  "arbitrary_Q_termination_asserted": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "historical_producers_or_test_suites_rerun": false,
+  "source_sha256": {
+    "results/valuation_three_uniform_checkpoint_verification.json": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+    "docs/odd-valuation-three-center-return-reduction-review.md": "c9f91c379836d06275aa5b6d2ce79e8519bbf5420805837810b163f4083d1e86",
+    "scripts/review_odd_valuation_three_center_return_reduction.py": "1035db7422666dde3d6dc2bb70c927b12d7ccb10baea802c12044ae4bf41d357",
+    "docs/odd-valuation-three-center-return-reduction.md": "97cf685c20a2d20ca50df74c761c9102beaab2689bb53287214ad57254e3cea9",
+    "scripts/verify_odd_valuation_three_center_return_reduction.py": "5c9dcfcf2b79917b9195f4e067293d3f36ddd9777cd36f9f391fabf1bc5f67fe",
+    "results/odd_valuation_three_center_return_reduction.json": "be4344b776c1a64a05bc2f8c6db3aedbdedf0f9a7bc8108df576f80d01500439",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "results/odd_valuation_three_fourth_entry_center_filter_review.json": "565de996c2be18c62d6e1e451988304c61aca748e33c53d3ea4853c29a9e59b7",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-valuation-three-local-memory-mathematical-review.md": "0900aa2167c4314605d21c54e46ad7668324666304c84815e0b67709d97e3a04",
+    "docs/odd-valuation-three-four-row-cutoff-review.md": "6db14b92c348670513d5f7f9c87ff6d997f51ded002fc56f687e042dde0fe6b4",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "status": "persistent_head_second_pair_controls_verified",
+  "base_scope_of_written_proof": "all odd b>=19",
+  "finite_trap_width_guard": "image retained width at least six",
+  "finite_trap_image_premise": "Y=Q(Z), both heads b-3",
+  "finite_trap_head_change_bound": {
+    "19_21_23": 7,
+    "odd_b_at_least_25": 6
+  },
+  "infinite_tail_second_pair_intervals": "[b+4,(3b-3)/2] union [(3b+7)/2,2b-6]",
+  "shared_dynamics_or_stationary_ray_imported": false,
+  "integer_Q_and_column_carries_compared": true,
+  "complete_radial_classes_in_stated_finite_scope": true,
+  "unbounded_proof_inferred_from_finite_controls": false,
+  "finite_head_exit_bound_claimed_optimal": false,
+  "second_pair_eventual_constancy_proved": false,
+  "auxiliary_Q_termination_proved": false,
+  "short_kernel_return_exclusion_proved": false,
+  "ordinary_Lychrel_existence_asserted": false,
+  "totals": {
+    "source_radial_profiles": 59839,
+    "persistent_head_images": 29913,
+    "independent_column_comparisons": 29913,
+    "finite_head_exit_bounds": 10355,
+    "exact_second_pair_recurrences": 24634,
+    "image_adjacency_bounds_at_b_plus_3": 1232,
+    "exact_third_pair_trap_recurrences": 416,
+    "two_interval_implications": 14682
+  },
+  "controls": [
+    {
+      "base": 19,
+      "source_widths": [
+        5,
+        6,
+        7
+      ],
+      "counts": {
+        "source_radial_profiles": 28083,
+        "persistent_head_images": 14040,
+        "independent_column_comparisons": 14040,
+        "finite_head_exit_bounds": 6450,
+        "exact_second_pair_recurrences": 10773,
+        "image_adjacency_bounds_at_b_plus_3": 762,
+        "exact_third_pair_trap_recurrences": 303,
+        "two_interval_implications": 4554
+      },
+      "head_exit_time_histogram": {
+        "1": 3267,
+        "2": 1665,
+        "3": 756,
+        "4": 459,
+        "5": 232,
+        "6": 71
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 459,
+        "2": 232,
+        "3": 71
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          16,
+          18,
+          18,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          15,
+          8,
+          17,
+          8,
+          14,
+          1
+        ],
+        "first_changed_head_time": 6,
+        "first_three_pairs_through_head_change": [
+          [
+            16,
+            22,
+            25
+          ],
+          [
+            16,
+            22,
+            21
+          ],
+          [
+            16,
+            22,
+            13
+          ],
+          [
+            16,
+            21,
+            15
+          ],
+          [
+            16,
+            19,
+            18
+          ],
+          [
+            16,
+            16,
+            1
+          ],
+          [
+            15,
+            28,
+            17
+          ]
+        ]
+      }
+    },
+    {
+      "base": 21,
+      "source_widths": [
+        5,
+        6
+      ],
+      "counts": {
+        "source_radial_profiles": 2542,
+        "persistent_head_images": 1270,
+        "independent_column_comparisons": 1270,
+        "finite_head_exit_bounds": 526,
+        "exact_second_pair_recurrences": 1002,
+        "image_adjacency_bounds_at_b_plus_3": 64,
+        "exact_third_pair_trap_recurrences": 22,
+        "two_interval_implications": 496
+      },
+      "head_exit_time_histogram": {
+        "1": 268,
+        "2": 134,
+        "3": 60,
+        "4": 42,
+        "5": 16,
+        "6": 6
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 42,
+        "2": 16,
+        "3": 6
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          18,
+          20,
+          15,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          17,
+          8,
+          20,
+          7,
+          16,
+          1
+        ],
+        "first_changed_head_time": 6,
+        "first_three_pairs_through_head_change": [
+          [
+            18,
+            24,
+            27
+          ],
+          [
+            18,
+            24,
+            21
+          ],
+          [
+            18,
+            24,
+            9
+          ],
+          [
+            18,
+            23,
+            25
+          ],
+          [
+            18,
+            22,
+            15
+          ],
+          [
+            18,
+            19,
+            13
+          ],
+          [
+            17,
+            34,
+            25
+          ]
+        ]
+      }
+    },
+    {
+      "base": 23,
+      "source_widths": [
+        5,
+        6
+      ],
+      "counts": {
+        "source_radial_profiles": 3060,
+        "persistent_head_images": 1529,
+        "independent_column_comparisons": 1529,
+        "finite_head_exit_bounds": 577,
+        "exact_second_pair_recurrences": 1235,
+        "image_adjacency_bounds_at_b_plus_3": 70,
+        "exact_third_pair_trap_recurrences": 23,
+        "two_interval_implications": 680
+      },
+      "head_exit_time_histogram": {
+        "1": 294,
+        "2": 147,
+        "3": 66,
+        "4": 47,
+        "5": 23
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 47,
+        "2": 23
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          20,
+          22,
+          15,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          19,
+          8,
+          16,
+          7,
+          18,
+          1
+        ],
+        "first_changed_head_time": 5,
+        "first_three_pairs_through_head_change": [
+          [
+            20,
+            26,
+            23
+          ],
+          [
+            20,
+            26,
+            9
+          ],
+          [
+            20,
+            25,
+            25
+          ],
+          [
+            20,
+            24,
+            11
+          ],
+          [
+            20,
+            21,
+            3
+          ],
+          [
+            19,
+            38,
+            26
+          ]
+        ]
+      }
+    },
+    {
+      "base": 25,
+      "source_widths": [
+        5,
+        6
+      ],
+      "counts": {
+        "source_radial_profiles": 3626,
+        "persistent_head_images": 1812,
+        "independent_column_comparisons": 1812,
+        "finite_head_exit_bounds": 628,
+        "exact_second_pair_recurrences": 1490,
+        "image_adjacency_bounds_at_b_plus_3": 76,
+        "exact_third_pair_trap_recurrences": 22,
+        "two_interval_implications": 888
+      },
+      "head_exit_time_histogram": {
+        "1": 322,
+        "2": 158,
+        "3": 72,
+        "4": 54,
+        "5": 22
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 54,
+        "2": 22
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          22,
+          24,
+          17,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          21,
+          8,
+          20,
+          7,
+          20,
+          1
+        ],
+        "first_changed_head_time": 5,
+        "first_three_pairs_through_head_change": [
+          [
+            22,
+            28,
+            27
+          ],
+          [
+            22,
+            28,
+            13
+          ],
+          [
+            22,
+            27,
+            9
+          ],
+          [
+            22,
+            25,
+            23
+          ],
+          [
+            22,
+            21,
+            24
+          ],
+          [
+            21,
+            38,
+            42
+          ]
+        ]
+      }
+    },
+    {
+      "base": 35,
+      "source_widths": [
+        5,
+        6
+      ],
+      "counts": {
+        "source_radial_profiles": 7176,
+        "persistent_head_images": 3587,
+        "independent_column_comparisons": 3587,
+        "finite_head_exit_bounds": 883,
+        "exact_second_pair_recurrences": 3131,
+        "image_adjacency_bounds_at_b_plus_3": 106,
+        "exact_third_pair_trap_recurrences": 23,
+        "two_interval_implications": 2288
+      },
+      "head_exit_time_histogram": {
+        "1": 456,
+        "2": 219,
+        "3": 102,
+        "4": 83,
+        "5": 23
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 83,
+        "2": 23
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          32,
+          34,
+          24,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          31,
+          8,
+          28,
+          7,
+          30,
+          1
+        ],
+        "first_changed_head_time": 5,
+        "first_three_pairs_through_head_change": [
+          [
+            32,
+            38,
+            35
+          ],
+          [
+            32,
+            38,
+            9
+          ],
+          [
+            32,
+            37,
+            25
+          ],
+          [
+            32,
+            35,
+            21
+          ],
+          [
+            32,
+            31,
+            10
+          ],
+          [
+            31,
+            58,
+            48
+          ]
+        ]
+      }
+    },
+    {
+      "base": 51,
+      "source_widths": [
+        5,
+        6
+      ],
+      "counts": {
+        "source_radial_profiles": 15352,
+        "persistent_head_images": 7675,
+        "independent_column_comparisons": 7675,
+        "finite_head_exit_bounds": 1291,
+        "exact_second_pair_recurrences": 7003,
+        "image_adjacency_bounds_at_b_plus_3": 154,
+        "exact_third_pair_trap_recurrences": 23,
+        "two_interval_implications": 5776
+      },
+      "head_exit_time_histogram": {
+        "1": 672,
+        "2": 315,
+        "3": 150,
+        "4": 131,
+        "5": 23
+      },
+      "b_plus_3_initial_run_histogram": {
+        "1": 131,
+        "2": 23
+      },
+      "longest_observed_head_exit": {
+        "source_digits_low_first": [
+          48,
+          50,
+          36,
+          4,
+          0
+        ],
+        "image_digits_low_first": [
+          47,
+          8,
+          44,
+          7,
+          46,
+          1
+        ],
+        "first_changed_head_time": 5,
+        "first_three_pairs_through_head_change": [
+          [
+            48,
+            54,
+            51
+          ],
+          [
+            48,
+            54,
+            9
+          ],
+          [
+            48,
+            53,
+            25
+          ],
+          [
+            48,
+            51,
+            5
+          ],
+          [
+            48,
+            47,
+            11
+          ],
+          [
+            47,
+            90,
+            66
+          ]
+        ]
+      }
+    }
+  ],
+  "repeated_nonconstant_second_pair_cycle": {
+    "base": 19,
+    "initial_digits_low_first": [
+      16,
+      18,
+      0,
+      13,
+      0,
+      6,
+      0
+    ],
+    "head_preserving_image_states": 12,
+    "second_pair_four_cycle_traversals": 2,
+    "records": [
+      {
+        "time": 0,
+        "width": 7,
+        "value": 14946119,
+        "digits_low_first": [
+          16,
+          18,
+          0,
+          13,
+          0,
+          6,
+          0
+        ],
+        "first_three_pairs": [
+          16,
+          24,
+          0
+        ]
+      },
+      {
+        "time": 1,
+        "width": 8,
+        "value": 1577632677,
+        "digits_low_first": [
+          15,
+          11,
+          2,
+          14,
+          2,
+          10,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          25,
+          12
+        ]
+      },
+      {
+        "time": 2,
+        "width": 9,
+        "value": 30128619481,
+        "digits_low_first": [
+          15,
+          13,
+          6,
+          14,
+          14,
+          7,
+          13,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          27,
+          19
+        ]
+      },
+      {
+        "time": 3,
+        "width": 10,
+        "value": 575764996925,
+        "digits_low_first": [
+          15,
+          18,
+          2,
+          6,
+          1,
+          7,
+          2,
+          17,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          32,
+          19
+        ]
+      },
+      {
+        "time": 4,
+        "width": 11,
+        "value": 11108985700761,
+        "digits_low_first": [
+          15,
+          9,
+          2,
+          17,
+          16,
+          16,
+          17,
+          1,
+          8,
+          15,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          24,
+          10
+        ]
+      },
+      {
+        "time": 5,
+        "width": 12,
+        "value": 205943229135685,
+        "digits_low_first": [
+          15,
+          11,
+          3,
+          0,
+          11,
+          10,
+          11,
+          0,
+          4,
+          11,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          25,
+          14
+        ]
+      },
+      {
+        "time": 6,
+        "width": 13,
+        "value": 3927265960197641,
+        "digits_low_first": [
+          15,
+          13,
+          10,
+          9,
+          4,
+          6,
+          5,
+          4,
+          9,
+          10,
+          13,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          27,
+          23
+        ]
+      },
+      {
+        "time": 7,
+        "width": 14,
+        "value": 75081837508334805,
+        "digits_low_first": [
+          15,
+          18,
+          10,
+          1,
+          8,
+          2,
+          2,
+          2,
+          9,
+          2,
+          10,
+          17,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          32,
+          27
+        ]
+      },
+      {
+        "time": 8,
+        "width": 15,
+        "value": 1449636140971396921,
+        "digits_low_first": [
+          15,
+          9,
+          18,
+          4,
+          2,
+          4,
+          9,
+          8,
+          3,
+          2,
+          5,
+          18,
+          8,
+          15,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          24,
+          26
+        ]
+      },
+      {
+        "time": 9,
+        "width": 16,
+        "value": 26866128195053821925,
+        "digits_low_first": [
+          15,
+          12,
+          16,
+          7,
+          15,
+          12,
+          5,
+          14,
+          6,
+          13,
+          15,
+          7,
+          16,
+          11,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          26,
+          27
+        ]
+      },
+      {
+        "time": 10,
+        "width": 17,
+        "value": 513742421476942147401,
+        "digits_low_first": [
+          15,
+          16,
+          18,
+          10,
+          8,
+          18,
+          0,
+          4,
+          4,
+          0,
+          18,
+          8,
+          10,
+          18,
+          15,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          30,
+          33
+        ]
+      },
+      {
+        "time": 11,
+        "width": 18,
+        "value": 9892545690559281923005,
+        "digits_low_first": [
+          15,
+          5,
+          12,
+          2,
+          1,
+          15,
+          18,
+          9,
+          16,
+          9,
+          18,
+          15,
+          0,
+          1,
+          12,
+          5,
+          15,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          20,
+          17
+        ]
+      },
+      {
+        "time": 12,
+        "width": 19,
+        "value": 181983601085327223093641,
+        "digits_low_first": [
+          15,
+          3,
+          16,
+          10,
+          5,
+          12,
+          11,
+          0,
+          15,
+          14,
+          18,
+          10,
+          13,
+          5,
+          9,
+          17,
+          3,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          16,
+          17,
+          19
+        ]
+      },
+      {
+        "time": 13,
+        "width": 20,
+        "value": 3524459938057714492314045,
+        "digits_low_first": [
+          14,
+          17,
+          2,
+          17,
+          10,
+          17,
+          11,
+          3,
+          11,
+          2,
+          11,
+          4,
+          11,
+          16,
+          11,
+          18,
+          1,
+          16,
+          14,
+          1
+        ],
+        "first_three_pairs": [
+          15,
+          31,
+          18
+        ]
+      }
+    ],
+    "infinite_orbit_asserted": false
+  },
+  "source_sha256": {
+    "scripts/verify_odd_persistent_head_second_pair.py": "1f2d353670c345a2350cb95148e6f7f985dcfe6d49d32ab3bc876f66633f1181",
+    "docs/odd-persistent-head-second-pair.md": "e56583210407d407f84cc9e6ce741d62dbef32e2389f0f903efba0451d12c045",
+    "docs/odd-summary-dwell-and-head-trap.md": "1bc6da32c0857a625eddd3c7c64576de5c95408e9b0643836e5227cdf43355e5",
+    "docs/odd-kernel-head-provenance.md": "9c71db9a7baf8cb93928307543d759048fa34a0ba47f69d1f1c13460c29c2da4",
+    "docs/odd-summary-image-provenance.md": "17aa83240b4543a93210ffdd4e12b803a6c143dbdbd7f05f2dc7cde108a5dd51"
+  }
+}

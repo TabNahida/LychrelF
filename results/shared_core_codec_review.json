@@ -1,0 +1,43 @@
+{
+  "status": "independent_complete_codec_proof_review_passed",
+  "issues_found": [],
+  "primitive_decomposition_review": [
+    "Combining beta M Y beta and beta M M T 0 beta is justified by Phi(T)=Y disjoint-union M T 0.",
+    "Finite traversal of the sole R self-loop yields exactly A_(q+1), B_q, I_(q+1), and II_q, while the two direct X branches supply A_0 and I_0.",
+    "The zero-run and unequal nonzero first complement digits recover the unique branch and extension. A leaf is strictly shorter than a wrapper at fixed branch and run.",
+    "Primitive normalization is unique, and inverse Phi strips exactly one (M,0) pair from Phi(E), even when E already contains padding.",
+    "Each wrapper reduces inner width strictly; the resulting parse terminates and inverts the code decomposition by its first two L symbols."
+  ],
+  "composition_bijection_review": [
+    "Every finite code has exactly one decomposition 1^j, 1^j L 1^t, or 1^j L 1^t L gamma.",
+    "Even or odd t selects the corresponding A/B leaf or I/II wrapper, with no missing code strings.",
+    "Widths are ell+count(1)+(2ell+3)*count(L); prefix 1 is exactly the raw core map.",
+    "Completeness uses the previously certified exact grammar, not finite coefficient agreement or finite constructor samples."
+  ],
+  "unary_closure_review": [
+    "For source Phi^j(V), j=2q+e, output endpoints force exactly q padding pairs and e further inverse steps in primitive normalization. Exactly j width units are removed.",
+    "The normalized minimum widths 3n+2j+3 and 5n+4j+7 justify the finite source-phase bound and increasing-width closure enumeration.",
+    "Run-lift phase covariance follows block by block from complement(M C 0)=0 complement(C) M; it does not assume corresponding covariance for the old unary insertions.",
+    "In base 26, all nontrivial new primitive sources have width at least 12, so none can contribute below 39. At 23 only W and its phases matter.",
+    "Old unary insertions have width 22+4j. Run lifts at total block budget 20 have only one block of width 20 or two equal blocks of width 10. Thus precisely B_5 and repeated B_0 occur, while codes L11L and LL11 are missing.",
+    "The explicit coverage argument through widths 21 and 22 establishes first failure at 23, rather than merely the first observed failure."
+  ],
+  "implementation_scope_review": "The encoder is iterative; the decoder strictly decreases inner width and finally re-encodes to reject malformed partial matches. Completeness applies only to bases 26,1010,1106 and the exact core-return architecture. No arbitrary-base codec, ordinary-orbit classification, fixed local operation for L, or regular digit-language claim is inferred.",
+  "targeted_boundary_examples_checked": 12,
+  "existing_independent_audit_reviewed": {
+    "complete_graph_words": 4605,
+    "integer_half_steps": 18576
+  },
+  "document_links_verified": true,
+  "sources_sha256": {
+    "docs/shared-core-codec.md": "c52b6ca99babb4ac16271275e6be16d03a55651f20416ebe707872942d36497d",
+    "docs/shared-core-grammar.md": "5e6c6afac8796ba5a5ba390e0d0728f7a1062f47a6e058f3169cb6b687fdcecf",
+    "lychrelf/shared_core_codec.py": "ae4c39afd0b4faeefe4829e344af510281bf90b4d73b951673324f499c3b987c",
+    "scripts/certify_shared_core_codec.py": "4369e88249f487a65d6c06b11d6703ac76b1aac908145b27b32300ae199851d1",
+    "scripts/validate_shared_core_codec.py": "f665c4bb47ca9f16d22746a8ebc6643a2fb5f7b4e910f5f360e924bd9ae8c3d1",
+    "scripts/audit_unary_core_closure.py": "daabd09ccd1e611216270ed39e0fdae7c80b7e72d993a45088c26aaf965170e8",
+    "results/shared_core_codec.json": "48e749e0e731d4dc2d8a26364cd2432ab7b0ff6eca22b0e4768354c9752cc3ce",
+    "results/shared_core_codec_validation.json": "a5c2dd4a3688a6c2563bf6adf6768923d48acc5f9b788de376f9b1f6148de599",
+    "results/unary_core_closure.json": "c7b389c50dd1b735ab47213354270295fe700c9547be2a5d55043cdddf424bc1"
+  }
+}

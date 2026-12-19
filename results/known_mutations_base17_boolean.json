@@ -1,0 +1,3444 @@
+{
+  "status": "verified_boolean_preimage_family",
+  "base": 17,
+  "parameter": "integer m >= 0 and one independent Boolean choice per listed flip",
+  "choice_count": 17,
+  "templates_per_parameter": 131072,
+  "identity": "T_17^2(N_epsilon(m)) = T_17^2(N_reference(m))",
+  "same_eventual_orbit_as_reference": true,
+  "new_recurrent_family_claimed": false,
+  "novelty_claimed": false,
+  "reference_fixed_parts": [
+    "10023AB83E3B983CFGEC556G4G01",
+    "FGCG10FG505GF020CGF",
+    "11G4F655DDGGB299B3D38BB320G"
+  ],
+  "reference_variable_runs": [
+    [
+      0,
+      4,
+      1
+    ],
+    [
+      16,
+      4,
+      1
+    ]
+  ],
+  "input_length": {
+    "constant": 82,
+    "slope": 2
+  },
+  "first_successor_length": {
+    "constant": 83,
+    "slope": 2
+  },
+  "flips": [
+    {
+      "block": 0,
+      "index": 2,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 2,
+        "slope": 0
+      },
+      "sign": 1
+    },
+    {
+      "block": 0,
+      "index": 17,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 17,
+        "slope": 0
+      },
+      "sign": -1
+    },
+    {
+      "block": 0,
+      "index": 23,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 23,
+        "slope": 0
+      },
+      "sign": -1
+    },
+    {
+      "block": 0,
+      "index": 25,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 25,
+        "slope": 0
+      },
+      "sign": -1
+    },
+    {
+      "block": 0,
+      "index": 26,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 26,
+        "slope": 0
+      },
+      "sign": 1
+    },
+    {
+      "block": 1,
+      "index": 1,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 33,
+        "slope": 1
+      },
+      "sign": -1
+    },
+    {
+      "block": 1,
+      "index": 3,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 35,
+        "slope": 1
+      },
+      "sign": -1
+    },
+    {
+      "block": 1,
+      "index": 5,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 37,
+        "slope": 1
+      },
+      "sign": 1
+    },
+    {
+      "block": 1,
+      "index": 7,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 39,
+        "slope": 1
+      },
+      "sign": -1
+    },
+    {
+      "block": 1,
+      "index": 9,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 41,
+        "slope": 1
+      },
+      "sign": 1
+    },
+    {
+      "block": 1,
+      "index": 11,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 43,
+        "slope": 1
+      },
+      "sign": -1
+    },
+    {
+      "block": 1,
+      "index": 13,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 45,
+        "slope": 1
+      },
+      "sign": 1
+    },
+    {
+      "block": 1,
+      "index": 15,
+      "old": 0,
+      "new": 16,
+      "most_first_position": {
+        "constant": 47,
+        "slope": 1
+      },
+      "sign": 1
+    },
+    {
+      "block": 1,
+      "index": 17,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 49,
+        "slope": 1
+      },
+      "sign": -1
+    },
+    {
+      "block": 2,
+      "index": 2,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 57,
+        "slope": 2
+      },
+      "sign": -1
+    },
+    {
+      "block": 2,
+      "index": 10,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 65,
+        "slope": 2
+      },
+      "sign": -1
+    },
+    {
+      "block": 2,
+      "index": 11,
+      "old": 16,
+      "new": 0,
+      "most_first_position": {
+        "constant": 66,
+        "slope": 2
+      },
+      "sign": -1
+    }
+  ],
+  "column_bounds": [
+    {
+      "least_first_position": {
+        "constant": 2,
+        "slope": 0
+      },
+      "baseline_digit": 2,
+      "coefficients_by_flip": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 1,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 2,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 3,
+        "slope": 0
+      },
+      "baseline_digit": 5,
+      "coefficients_by_flip": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 5,
+      "maximum_digit_over_all_subsets": 6,
+      "baseline_run_least_first": 3,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 15,
+        "slope": 0
+      },
+      "baseline_digit": 11,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 12,
+      "baseline_run_least_first": 15,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 16,
+        "slope": 0
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 16,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 17,
+        "slope": 0
+      },
+      "baseline_digit": 13,
+      "coefficients_by_flip": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 12,
+      "maximum_digit_over_all_subsets": 14,
+      "baseline_run_least_first": 17,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 18,
+        "slope": 0
+      },
+      "baseline_digit": 11,
+      "coefficients_by_flip": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 10,
+      "maximum_digit_over_all_subsets": 11,
+      "baseline_run_least_first": 18,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 23,
+        "slope": 0
+      },
+      "baseline_digit": 4,
+      "coefficients_by_flip": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 4,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 21,
+      "distance_from_run_start": {
+        "constant": 1,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 1,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 24,
+        "slope": 0
+      },
+      "baseline_digit": 4,
+      "coefficients_by_flip": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 3,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 21,
+      "distance_from_run_start": {
+        "constant": 2,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 25,
+        "slope": 0
+      },
+      "baseline_digit": 1,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 22,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 26,
+        "slope": 0
+      },
+      "baseline_digit": 2,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 23,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 27,
+        "slope": 0
+      },
+      "baseline_digit": 0,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 1,
+      "baseline_run_least_first": 24,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 3,
+        "slope": 1
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 32,
+        "slope": 1
+      },
+      "baseline_digit": 14,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 15,
+      "baseline_run_least_first": 26,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 33,
+        "slope": 1
+      },
+      "baseline_digit": 12,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 13,
+      "baseline_run_least_first": 27,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 34,
+        "slope": 1
+      },
+      "baseline_digit": 13,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 13,
+      "baseline_run_least_first": 28,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 35,
+        "slope": 1
+      },
+      "baseline_digit": 1,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 1,
+      "maximum_digit_over_all_subsets": 3,
+      "baseline_run_least_first": 29,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 36,
+        "slope": 1
+      },
+      "baseline_digit": 2,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 30,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 37,
+        "slope": 1
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 31,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 38,
+        "slope": 1
+      },
+      "baseline_digit": 14,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 32,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 39,
+        "slope": 1
+      },
+      "baseline_digit": 5,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 4,
+      "maximum_digit_over_all_subsets": 6,
+      "baseline_run_least_first": 33,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 40,
+        "slope": 1
+      },
+      "baseline_digit": 6,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 4,
+      "maximum_digit_over_all_subsets": 6,
+      "baseline_run_least_first": 34,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 41,
+        "slope": 1
+      },
+      "baseline_digit": 5,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 5,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 35,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 42,
+        "slope": 1
+      },
+      "baseline_digit": 4,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 4,
+      "maximum_digit_over_all_subsets": 6,
+      "baseline_run_least_first": 36,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 43,
+        "slope": 1
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 37,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 44,
+        "slope": 1
+      },
+      "baseline_digit": 16,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 38,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 45,
+        "slope": 1
+      },
+      "baseline_digit": 1,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 39,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 1,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 46,
+        "slope": 1
+      },
+      "baseline_digit": 1,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 1,
+      "maximum_digit_over_all_subsets": 3,
+      "baseline_run_least_first": 39,
+      "distance_from_run_start": {
+        "constant": 1,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 47,
+        "slope": 1
+      },
+      "baseline_digit": 13,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 13,
+      "baseline_run_least_first": 40,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 48,
+        "slope": 1
+      },
+      "baseline_digit": 11,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 13,
+      "baseline_run_least_first": 41,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 49,
+        "slope": 1
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 42,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 50,
+        "slope": 1
+      },
+      "baseline_digit": 16,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 15,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 43,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 3,
+        "slope": 1
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 55,
+        "slope": 2
+      },
+      "baseline_digit": 2,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 1,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 45,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 56,
+        "slope": 2
+      },
+      "baseline_digit": 0,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 46,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 57,
+        "slope": 2
+      },
+      "baseline_digit": 4,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 3,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 47,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 1,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 58,
+        "slope": 2
+      },
+      "baseline_digit": 4,
+      "coefficients_by_flip": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 3,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 47,
+      "distance_from_run_start": {
+        "constant": 1,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 59,
+        "slope": 2
+      },
+      "baseline_digit": 5,
+      "coefficients_by_flip": [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 4,
+      "maximum_digit_over_all_subsets": 5,
+      "baseline_run_least_first": 48,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 64,
+        "slope": 2
+      },
+      "baseline_digit": 13,
+      "coefficients_by_flip": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 13,
+      "maximum_digit_over_all_subsets": 14,
+      "baseline_run_least_first": 53,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 65,
+        "slope": 2
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 16,
+      "baseline_run_least_first": 54,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 66,
+        "slope": 2
+      },
+      "baseline_digit": 12,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        1
+      ],
+      "minimum_digit_over_all_subsets": 11,
+      "maximum_digit_over_all_subsets": 13,
+      "baseline_run_least_first": 55,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 67,
+        "slope": 2
+      },
+      "baseline_digit": 15,
+      "coefficients_by_flip": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ],
+      "minimum_digit_over_all_subsets": 14,
+      "maximum_digit_over_all_subsets": 15,
+      "baseline_run_least_first": 56,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 79,
+        "slope": 2
+      },
+      "baseline_digit": 2,
+      "coefficients_by_flip": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 1,
+      "maximum_digit_over_all_subsets": 2,
+      "baseline_run_least_first": 67,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 0,
+        "slope": 0
+      }
+    },
+    {
+      "least_first_position": {
+        "constant": 80,
+        "slope": 2
+      },
+      "baseline_digit": 0,
+      "coefficients_by_flip": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_digit_over_all_subsets": 0,
+      "maximum_digit_over_all_subsets": 1,
+      "baseline_run_least_first": 68,
+      "distance_from_run_start": {
+        "constant": 0,
+        "slope": 0
+      },
+      "distance_from_run_end": {
+        "constant": 1,
+        "slope": 0
+      }
+    }
+  ],
+  "all_affected_columns_stay_in_their_baseline_run": true,
+  "distinct_affine_columns_never_meet_at_nonnegative_integer_parameters": true,
+  "correction_vectors_are_antisymmetric": true,
+  "input_endpoints": [
+    1,
+    16
+  ],
+  "first_successor_endpoints": [
+    1,
+    0
+  ],
+  "reference_phases": [
+    {
+      "phase": 0,
+      "digits_most_first": [
+        1,
+        0,
+        2,
+        3,
+        10,
+        11,
+        8,
+        3,
+        14,
+        3,
+        11,
+        9,
+        8,
+        3,
+        12,
+        15,
+        16,
+        14,
+        12,
+        5,
+        6,
+        16,
+        4,
+        16,
+        0,
+        1,
+        0,
+        15,
+        16,
+        12,
+        16,
+        1,
+        0,
+        15,
+        16,
+        5,
+        0,
+        5,
+        16,
+        15,
+        0,
+        2,
+        0,
+        12,
+        16,
+        15,
+        16,
+        1,
+        16,
+        4,
+        15,
+        6,
+        5,
+        13,
+        16,
+        11,
+        2,
+        9,
+        11,
+        3,
+        13,
+        3,
+        8,
+        11,
+        3,
+        2,
+        0,
+        16
+      ],
+      "initial_lengths": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 1,
+      "digits_most_first": [
+        1,
+        0,
+        2,
+        5,
+        15,
+        5,
+        2,
+        12,
+        0,
+        15,
+        4,
+        1,
+        10,
+        15,
+        12,
+        15,
+        13,
+        11,
+        0,
+        10,
+        12,
+        5,
+        4,
+        0,
+        2,
+        0,
+        16,
+        15,
+        11,
+        13,
+        1,
+        16,
+        15,
+        4,
+        5,
+        6,
+        5,
+        14,
+        15,
+        2,
+        1,
+        13,
+        12,
+        14,
+        16,
+        0,
+        2,
+        1,
+        4,
+        11,
+        1,
+        11,
+        13,
+        15,
+        11,
+        14,
+        11,
+        2,
+        3,
+        15,
+        0,
+        16,
+        12,
+        3,
+        4,
+        14,
+        5,
+        2,
+        1,
+        0
+      ],
+      "initial_lengths": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 2,
+      "digits_most_first": [
+        1,
+        2,
+        8,
+        3,
+        2,
+        8,
+        15,
+        11,
+        0,
+        16,
+        1,
+        6,
+        13,
+        8,
+        10,
+        11,
+        12,
+        7,
+        12,
+        4,
+        16,
+        9,
+        8,
+        5,
+        2,
+        1,
+        0,
+        16,
+        14,
+        11,
+        7,
+        14,
+        4,
+        0,
+        14,
+        3,
+        10,
+        11,
+        4,
+        13,
+        16,
+        3,
+        15,
+        8,
+        11,
+        14,
+        15,
+        16,
+        0,
+        2,
+        5,
+        8,
+        10,
+        0,
+        4,
+        11,
+        13,
+        8,
+        12,
+        11,
+        10,
+        7,
+        12,
+        7,
+        1,
+        15,
+        1,
+        11,
+        14,
+        9,
+        3,
+        2,
+        7,
+        2,
+        1
+      ],
+      "initial_lengths": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 3,
+      "digits_most_first": [
+        2,
+        4,
+        15,
+        5,
+        6,
+        1,
+        13,
+        5,
+        2,
+        14,
+        2,
+        14,
+        8,
+        16,
+        4,
+        6,
+        7,
+        16,
+        9,
+        6,
+        9,
+        0,
+        2,
+        16,
+        10,
+        4,
+        2,
+        0,
+        15,
+        12,
+        5,
+        16,
+        12,
+        8,
+        0,
+        10,
+        8,
+        5,
+        4,
+        8,
+        10,
+        16,
+        8,
+        12,
+        16,
+        6,
+        12,
+        14,
+        16,
+        1,
+        4,
+        11,
+        0,
+        2,
+        16,
+        9,
+        7,
+        8,
+        16,
+        8,
+        6,
+        3,
+        16,
+        8,
+        13,
+        3,
+        14,
+        2,
+        6,
+        13,
+        0,
+        5,
+        15,
+        4,
+        2
+      ],
+      "initial_lengths": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 4,
+      "digits_most_first": [
+        4,
+        9,
+        13,
+        10,
+        11,
+        2,
+        9,
+        11,
+        5,
+        11,
+        6,
+        11,
+        0,
+        15,
+        7,
+        12,
+        16,
+        0,
+        14,
+        1,
+        16,
+        5,
+        0,
+        4,
+        8,
+        4,
+        0,
+        13,
+        7,
+        12,
+        16,
+        8,
+        0,
+        3,
+        16,
+        9,
+        8,
+        10,
+        0,
+        4,
+        0,
+        8,
+        15,
+        12,
+        8,
+        12,
+        16,
+        3,
+        8,
+        9,
+        4,
+        16,
+        5,
+        0,
+        1,
+        14,
+        1,
+        15,
+        12,
+        8,
+        16,
+        0,
+        10,
+        6,
+        11,
+        4,
+        12,
+        9,
+        1,
+        11,
+        13,
+        8,
+        4
+      ],
+      "initial_lengths": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 5,
+      "digits_most_first": [
+        8,
+        9,
+        1,
+        10,
+        5,
+        4,
+        2,
+        6,
+        10,
+        5,
+        13,
+        4,
+        1,
+        14,
+        16,
+        8,
+        15,
+        14,
+        2,
+        11,
+        2,
+        16,
+        10,
+        16,
+        9,
+        0,
+        16,
+        8,
+        0,
+        8,
+        16,
+        8,
+        14,
+        16,
+        0,
+        8,
+        0,
+        3,
+        0,
+        2,
+        16,
+        7,
+        0,
+        1,
+        0,
+        15,
+        7,
+        16,
+        8,
+        16,
+        8,
+        0,
+        8,
+        16,
+        10,
+        16,
+        3,
+        11,
+        2,
+        15,
+        7,
+        16,
+        14,
+        1,
+        4,
+        13,
+        5,
+        10,
+        7,
+        1,
+        4,
+        6,
+        5,
+        10,
+        0,
+        8
+      ],
+      "initial_lengths": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "growth_per_cycle": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "reference_certificate": {
+    "status": "verified_symbolic_family",
+    "method": "exact_rational_polynomial_identity",
+    "scope": "affine_family_only",
+    "seed_prefix_verified": false,
+    "formal_proof_kernel": false,
+    "parameter": "integer m >= 0; q = base**m",
+    "phase_checks": [
+      {
+        "phase": 0,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-1558310925024108832520059160417586"
+          },
+          {
+            "power": 1,
+            "coefficient": "31313823109880998095561885092366575431478690217118324235568850"
+          },
+          {
+            "power": 2,
+            "coefficient": "4640430220045991637667258578414610397957411812909962764241392558087210523874787653749226688983430208"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "1761726052791773762442390864224352"
+          },
+          {
+            "power": 1,
+            "coefficient": "-33875448310435609983363044872699906413166814990109565990232736"
+          },
+          {
+            "power": 2,
+            "coefficient": "74249028725326567378692616316872534167770306618908360951785626776065485195980554067629909142499089824"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "203415127767664929922331703806766"
+          },
+          {
+            "power": 1,
+            "coefficient": "-2561625200554611887801159780333330981688124772991241754663886"
+          },
+          {
+            "power": 2,
+            "coefficient": "78889458945372559016359874895287144565727718431818323716027019334152695719855341721379135831482520032"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 1,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "203415127767664929922331703806766"
+          },
+          {
+            "power": 1,
+            "coefficient": "-2561625200554611887801159780333330981688124772991241754663886"
+          },
+          {
+            "power": 2,
+            "coefficient": "78889458945372559016359874895287144565727718431818323716027019334152695719855341721379135831482520032"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-478608594531734870716244955787503378"
+          },
+          {
+            "power": 1,
+            "coefficient": "9548852108213303545991305561905129997234104853961551529970803076"
+          },
+          {
+            "power": 2,
+            "coefficient": "5277727542679307980718333274913422724553758684716476062378301936746898139572598275711342945574626574"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-478405179403967205786322624083696612"
+          },
+          {
+            "power": 1,
+            "coefficient": "9546290483012748934103504402124796666252416729188560288216139190"
+          },
+          {
+            "power": 2,
+            "coefficient": "84167186488051866997078208170200567290281477116534799778405321270899593859427939997090478777057146606"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 2,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-478405179403967205786322624083696612"
+          },
+          {
+            "power": 1,
+            "coefficient": "9546290483012748934103504402124796666252416729188560288216139190"
+          },
+          {
+            "power": 2,
+            "coefficient": "84167186488051866997078208170200567290281477116534799778405321270899593859427939997090478777057146606"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "31914484008899629735882883149909614"
+          },
+          {
+            "power": 1,
+            "coefficient": "-643430602405841541579704857920903337706630836216985314423761084"
+          },
+          {
+            "power": 2,
+            "coefficient": "84150251381653795107841841996463186026377443637210700161885123806687824402836265111813765553681384078"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-446490695395067576050439740933786998"
+          },
+          {
+            "power": 1,
+            "coefficient": "8902859880606907392523799544203893328545785892971574973792378106"
+          },
+          {
+            "power": 2,
+            "coefficient": "168317437869705662104920050166663753316658920753745499940290445077587418262264205108904244330738530684"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 3,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-446490695395067576050439740933786998"
+          },
+          {
+            "power": 1,
+            "coefficient": "8902859880606907392523799544203893328545785892971574973792378106"
+          },
+          {
+            "power": 2,
+            "coefficient": "168317437869705662104920050166663753316658920753745499940290445077587418262264205108904244330738530684"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "63828610943047717630169291932446876"
+          },
+          {
+            "power": 1,
+            "coefficient": "-1285023976376360275632109687412211800916633540619961747430122136"
+          },
+          {
+            "power": 2,
+            "coefficient": "168317379079223803175505047910497493747048443199311660595201269362920998653041799807128216054720305148"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-382662084452019858420270449001340122"
+          },
+          {
+            "power": 1,
+            "coefficient": "7617835904230547116891689856791681527629152352351613226362255970"
+          },
+          {
+            "power": 2,
+            "coefficient": "336634816948929465280425098077161247063707363953057160535491714440508416915306004916032460385458835832"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 4,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-382662084452019858420270449001340122"
+          },
+          {
+            "power": 1,
+            "coefficient": "7617835904230547116891689856791681527629152352351613226362255970"
+          },
+          {
+            "power": 2,
+            "coefficient": "336634816948929465280425098077161247063707363953057160535491714440508416915306004916032460385458835832"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "127554067079629640125141216958170200"
+          },
+          {
+            "power": 1,
+            "coefficient": "-2538822244388764257491755661584219980071404789355096473533219408"
+          },
+          {
+            "power": 2,
+            "coefficient": "336362914226417848694161649688965871865393943361412462171412139674795950699764782069150771465580807960"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-255108017372390218295129232043169922"
+          },
+          {
+            "power": 1,
+            "coefficient": "5079013659841782859399934195207461547557747562996516752829036562"
+          },
+          {
+            "power": 2,
+            "coefficient": "672997731175347313974586747766127118929101307314469622706903854115304367615070786985183231851039643792"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      },
+      {
+        "phase": 5,
+        "nonpalindrome": {
+          "verified": true,
+          "reason": "asymmetric_run_digits"
+        },
+        "polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-255108017372390218295129232043169922"
+          },
+          {
+            "power": 1,
+            "coefficient": "5079013659841782859399934195207461547557747562996516752829036562"
+          },
+          {
+            "power": 2,
+            "coefficient": "672997731175347313974586747766127118929101307314469622706903854115304367615070786985183231851039643792"
+          }
+        ],
+        "reverse_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "253549706447366109462609172882752336"
+          },
+          {
+            "power": 1,
+            "coefficient": "-4546678666973805891775382148637229765222609829305505240824366112"
+          },
+          {
+            "power": 2,
+            "coefficient": "668086602417944269311250981395695286080590706616509616158858595171899473784742844948343281265171686320"
+          }
+        ],
+        "successor_polynomial": [
+          {
+            "power": 0,
+            "coefficient": "-1558310925024108832520059160417586"
+          },
+          {
+            "power": 1,
+            "coefficient": "532334992867976967624552046570231782335137733691011512004670450"
+          },
+          {
+            "power": 2,
+            "coefficient": "1341084333593291583285837729161822405009692013930979238865762449287203841399813631933526513116211330112"
+          }
+        ],
+        "transition_difference": [],
+        "transition_verified": true
+      }
+    ],
+    "base": 17,
+    "period": 6,
+    "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0."
+  },
+  "finite_integer_regression_cases": 111,
+  "finite_checks_are_the_universal_proof": false,
+  "proof_document": "docs/known-family-mutations.md"
+}

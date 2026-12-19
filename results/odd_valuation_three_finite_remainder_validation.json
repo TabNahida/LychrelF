@@ -1,0 +1,256 @@
+{
+  "status": "finite_valuation_three_remainder_independently_reconstructed",
+  "blocking_findings": [],
+  "certificate": "results/odd_valuation_three_finite_remainder_certificate.json",
+  "certificate_sha256": "084956459e1bf845edd32ac9a5f43a356885a1db98fa5dfdb5e771f622bc1d59",
+  "baseline": "results/valuation_three_uniform_checkpoint_verification.json",
+  "baseline_sha256": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+  "preserved_non_overview_direct_bindings": 2300,
+  "preserved_unique_non_overview_paths": 2292,
+  "finite_parameter_count": 98301,
+  "complete_affine_residue_cases": 32,
+  "compared_complete_layers": 1402,
+  "compared_state_domain_records": 12723312,
+  "maximum_affine_frontier": 52256,
+  "latest_empty_unstopped_boundary": 58,
+  "exact_stopping_root_parameters": [
+    25,
+    217,
+    7633,
+    112345
+  ],
+  "qualifying_stopping_root_parameters": [
+    112345
+  ],
+  "compared_stopping_root_stacks": 6872,
+  "compared_later_critical_stops": 2,
+  "separate_sum_difference_equations": true,
+  "frozen_fraction_column_differential_controls": 4096,
+  "all_complete_layer_hashes_recomputed_from_states": true,
+  "producer_imported": false,
+  "ordinary_reference_ranges_are_safe_overapproximation": true,
+  "scope": "Single-critical stationary-positive v2(b+5)=3; Pre^4(P1) empty except possibly base224691.",
+  "finite_reset_survivor_is_full_root_witness_asserted": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "all_width_growth_bound_asserted": false,
+  "arbitrary_auxiliary_termination_asserted": false,
+  "proof_assistant_formalization_asserted": false,
+  "historical_products_or_test_suites_rerun": false,
+  "mutation_controls_rejected": [
+    "omitted_residue",
+    "discarded_exception",
+    "unsupported_full_root_reachability",
+    "unsupported_uniform_fourth_emptiness",
+    "changed_parameter_endpoint",
+    "changed_complete_layer_commitment",
+    "changed_complete_layer_count",
+    "omitted_stopping_root_stack"
+  ],
+  "residue_summary": [
+    {
+      "residue": 1,
+      "complete_layers": 44,
+      "state_domain_records": 387384,
+      "empty_boundary": 40
+    },
+    {
+      "residue": 9,
+      "complete_layers": 49,
+      "state_domain_records": 334208,
+      "empty_boundary": 45
+    },
+    {
+      "residue": 17,
+      "complete_layers": 41,
+      "state_domain_records": 280720,
+      "empty_boundary": 37
+    },
+    {
+      "residue": 25,
+      "complete_layers": 40,
+      "state_domain_records": 312908,
+      "empty_boundary": 36
+    },
+    {
+      "residue": 33,
+      "complete_layers": 62,
+      "state_domain_records": 609272,
+      "empty_boundary": 58
+    },
+    {
+      "residue": 41,
+      "complete_layers": 39,
+      "state_domain_records": 280960,
+      "empty_boundary": 35
+    },
+    {
+      "residue": 49,
+      "complete_layers": 58,
+      "state_domain_records": 335408,
+      "empty_boundary": 54
+    },
+    {
+      "residue": 57,
+      "complete_layers": 41,
+      "state_domain_records": 308896,
+      "empty_boundary": 37
+    },
+    {
+      "residue": 65,
+      "complete_layers": 39,
+      "state_domain_records": 315512,
+      "empty_boundary": 35
+    },
+    {
+      "residue": 73,
+      "complete_layers": 43,
+      "state_domain_records": 396112,
+      "empty_boundary": 39
+    },
+    {
+      "residue": 81,
+      "complete_layers": 42,
+      "state_domain_records": 353580,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 89,
+      "complete_layers": 37,
+      "state_domain_records": 327424,
+      "empty_boundary": 33
+    },
+    {
+      "residue": 97,
+      "complete_layers": 44,
+      "state_domain_records": 372048,
+      "empty_boundary": 40
+    },
+    {
+      "residue": 105,
+      "complete_layers": 50,
+      "state_domain_records": 478800,
+      "empty_boundary": 46
+    },
+    {
+      "residue": 113,
+      "complete_layers": 42,
+      "state_domain_records": 343144,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 121,
+      "complete_layers": 41,
+      "state_domain_records": 314536,
+      "empty_boundary": 37
+    },
+    {
+      "residue": 129,
+      "complete_layers": 40,
+      "state_domain_records": 302832,
+      "empty_boundary": 36
+    },
+    {
+      "residue": 137,
+      "complete_layers": 45,
+      "state_domain_records": 358232,
+      "empty_boundary": 41
+    },
+    {
+      "residue": 145,
+      "complete_layers": 42,
+      "state_domain_records": 378392,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 153,
+      "complete_layers": 38,
+      "state_domain_records": 329528,
+      "empty_boundary": 34
+    },
+    {
+      "residue": 161,
+      "complete_layers": 42,
+      "state_domain_records": 394264,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 169,
+      "complete_layers": 44,
+      "state_domain_records": 361608,
+      "empty_boundary": 40
+    },
+    {
+      "residue": 177,
+      "complete_layers": 43,
+      "state_domain_records": 529240,
+      "empty_boundary": 39
+    },
+    {
+      "residue": 185,
+      "complete_layers": 42,
+      "state_domain_records": 506776,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 193,
+      "complete_layers": 41,
+      "state_domain_records": 465464,
+      "empty_boundary": 37
+    },
+    {
+      "residue": 201,
+      "complete_layers": 44,
+      "state_domain_records": 525424,
+      "empty_boundary": 40
+    },
+    {
+      "residue": 209,
+      "complete_layers": 52,
+      "state_domain_records": 616216,
+      "empty_boundary": 48
+    },
+    {
+      "residue": 217,
+      "complete_layers": 47,
+      "state_domain_records": 619272,
+      "empty_boundary": 43
+    },
+    {
+      "residue": 225,
+      "complete_layers": 41,
+      "state_domain_records": 358912,
+      "empty_boundary": 37
+    },
+    {
+      "residue": 233,
+      "complete_layers": 42,
+      "state_domain_records": 419304,
+      "empty_boundary": 38
+    },
+    {
+      "residue": 241,
+      "complete_layers": 48,
+      "state_domain_records": 398592,
+      "empty_boundary": 44
+    },
+    {
+      "residue": 249,
+      "complete_layers": 39,
+      "state_domain_records": 408344,
+      "empty_boundary": 35
+    }
+  ],
+  "source_sha256": {
+    "results/valuation_three_uniform_checkpoint_verification.json": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+    "results/odd_valuation_three_finite_remainder_certificate.json": "084956459e1bf845edd32ac9a5f43a356885a1db98fa5dfdb5e771f622bc1d59",
+    "scripts/validate_odd_valuation_three_finite_remainder.py": "e0ccab3cc1007964d6e0429d10d9eab7d0de040d05378a64038406a24c71fce1",
+    "docs/odd-valuation-three-finite-remainder-review.md": "4da688855fbed381559faad02d5a3c0112c0c58720a944ec6aaf48cfe6560249",
+    "scripts/certify_odd_valuation_three_finite_remainder.py": "7f2079ef54feaf0ca0c8a9178d7152969af0f3692b32386580818560980a371e",
+    "docs/odd-valuation-three-finite-remainder.md": "5f7d23253c4ddf750f3175610419f7fd7492c034cf250fea4992a316b5d6382c",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-valuation-three-four-row-cutoff.md": "1ba7f478b8283bb01295cce0d335b8150747ddefc69fee6780b1583e207b7b2a",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72"
+  }
+}

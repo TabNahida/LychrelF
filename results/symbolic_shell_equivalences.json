@@ -1,0 +1,2193 @@
+{
+  "experiment": "saved_symbolic_shell_tail_alignment",
+  "catalogue": "results/family_catalogue_1_1024.json",
+  "templates": [
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        1
+      ],
+      "seed_decimal": 1488,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 4,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 4,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        0,
+        1
+      ],
+      "seed_decimal": 2960,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 2,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 2,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        1
+      ],
+      "seed_decimal": 2992,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 1,
+            "iteration_shift": 7,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 1,
+            "iteration_shift": 7,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "seed_decimal": 5904,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 77",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 4,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "seed_decimal": 5968,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 77",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 1,
+            "iteration_shift": 7,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "seed_decimal": 6000,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 2,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 2,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 4,
+      "core": [
+        2,
+        3
+      ],
+      "seed_decimal": 1309440,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 6,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 6,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 4,
+      "core": [
+        2,
+        3,
+        3
+      ],
+      "seed_decimal": 5238528,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 1,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 1,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 4,
+      "core": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "seed_decimal": 20954880,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 2,
+            "iteration_shift": 15,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 2,
+            "iteration_shift": 15,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 8,
+      "core": [
+        6,
+        7
+      ],
+      "seed_decimal": 1207922688,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 8,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 6,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 7,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 8,
+      "core": [
+        6,
+        7,
+        7
+      ],
+      "seed_decimal": 9663410176,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 5,
+            "parameter_shift": 1,
+            "iteration_shift": 13,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 6,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 7,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 4,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 8,
+      "core": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "seed_decimal": 77307310080,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 2,
+            "iteration_shift": 20,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 6,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 7,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 2,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 3,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 16,
+      "core": [
+        14,
+        15
+      ],
+      "seed_decimal": 1168229990400,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 0,
+            "parameter_shift": 1,
+            "iteration_shift": 10,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 0,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 1,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 2,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 3,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 4,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 5,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 6,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 7,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 8,
+                "reference_phase": 8,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 9,
+                "reference_phase": 9,
+                "reference_parameter_offset": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 16,
+      "core": [
+        14,
+        15,
+        15
+      ],
+      "seed_decimal": 18691680829440,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 6,
+            "parameter_shift": 1,
+            "iteration_shift": 16,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 6,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 7,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 8,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 9,
+                "reference_parameter_offset": 1
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 0,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 1,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 2,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 3,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 8,
+                "reference_phase": 4,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 9,
+                "reference_phase": 5,
+                "reference_parameter_offset": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search.json",
+      "base": 16,
+      "core": [
+        14,
+        15,
+        15,
+        15
+      ],
+      "seed_decimal": 299066894254080,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 5,
+            "parameter_shift": 2,
+            "iteration_shift": 25,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 5,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 6,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 7,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 8,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 9,
+                "reference_parameter_offset": 2
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 0,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 1,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 2,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 8,
+                "reference_phase": 3,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 9,
+                "reference_phase": 4,
+                "reference_parameter_offset": 3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "seed_decimal": 194752,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 6,
+            "iteration_shift": 26,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 6,
+            "iteration_shift": 26,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "seed_decimal": 195008,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 77",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 3,
+            "iteration_shift": 15,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 0,
+                "reference_parameter_offset": 4
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 1,
+                "reference_parameter_offset": 4
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 2,
+                "reference_parameter_offset": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "seed_decimal": 195264,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 77",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 3,
+            "iteration_shift": 14,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 3
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 4
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_decimal": 195520,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 5,
+            "iteration_shift": 22,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 6
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 5,
+            "iteration_shift": 22,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "seed_decimal": 389184,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 8,
+            "iteration_shift": 34,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 9
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 8,
+            "iteration_shift": 34,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 8
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 9
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "seed_decimal": 390464,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 9,
+            "iteration_shift": 38,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 10
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 10
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 9,
+            "iteration_shift": 38,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 10
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "seed_decimal": 390976,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 9,
+            "iteration_shift": 38,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 10
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 10
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 9,
+            "iteration_shift": 38,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 9
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 10
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 10
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 2,
+      "core": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_decimal": 391104,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 22",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 6,
+            "iteration_shift": 26,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 2,
+            "parameter_shift": 6,
+            "iteration_shift": 26,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 4,
+      "core": [
+        2,
+        0,
+        0,
+        3,
+        3
+      ],
+      "seed_decimal": 21472800768,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 6,
+            "iteration_shift": 39,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 6,
+            "iteration_shift": 39,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 4,
+      "core": [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_decimal": 21473783808,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 5,
+            "iteration_shift": 33,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 5,
+            "iteration_shift": 33,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 4,
+      "core": [
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_decimal": 85895147520,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "catalogue seed 318",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 6,
+            "iteration_shift": 39,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        },
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 3,
+            "parameter_shift": 6,
+            "iteration_shift": 39,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 8,
+      "core": [
+        6,
+        0,
+        0,
+        7,
+        7
+      ],
+      "seed_decimal": 2533272659427328,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 6,
+            "iteration_shift": 52,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 6,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 7,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 3,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 8,
+      "core": [
+        6,
+        7,
+        7,
+        7,
+        7
+      ],
+      "seed_decimal": 2533273716391936,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 5,
+            "iteration_shift": 44,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 6,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 7,
+                "reference_parameter_offset": 5
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 0,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 1,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 2,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 3,
+                "reference_parameter_offset": 6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source": "results/symbolic_shell_search_wide.json",
+      "base": 8,
+      "core": [
+        6,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "seed_decimal": 20266189732970496,
+      "recertified_seed_status": "proved_by_symbolic_family",
+      "alignments": [
+        {
+          "reference": "uniform power-of-two construction",
+          "witness": {
+            "rotation": 4,
+            "parameter_shift": 6,
+            "iteration_shift": 52,
+            "candidate_parameter_min": 0,
+            "identity": "candidate[j](m) = reference[(j+r) mod p](m + k + floor((j+r)/p)); r=rotation, k=parameter_shift",
+            "phase_map": [
+              {
+                "candidate_phase": 0,
+                "reference_phase": 4,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 1,
+                "reference_phase": 5,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 2,
+                "reference_phase": 6,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 3,
+                "reference_phase": 7,
+                "reference_parameter_offset": 6
+              },
+              {
+                "candidate_phase": 4,
+                "reference_phase": 0,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 5,
+                "reference_phase": 1,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 6,
+                "reference_phase": 2,
+                "reference_parameter_offset": 7
+              },
+              {
+                "candidate_phase": 7,
+                "reference_phase": 3,
+                "reference_parameter_offset": 7
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "total_templates": 29,
+  "recertified_templates": 29,
+  "aligned_templates": 29,
+  "note": "Alignment proves equality of eventual affine tails under rotation and integer parameter shift. A missing alignment would not prove disjointness or novelty."
+}

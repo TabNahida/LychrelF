@@ -1,0 +1,628 @@
+{
+  "status": "bounded_language_exploration_incomplete",
+  "state_cap": 20000,
+  "bases": [
+    {
+      "base": 3,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 19,
+            "subset": 11,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 11,
+            "subset": 14,
+            "reduced": 10
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 73,
+            "subset": 46,
+            "reduced": 41
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 112,
+            "subset": 139,
+            "reduced": 129
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 534,
+            "subset": 350,
+            "reduced": 272
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 930,
+            "subset": 1249,
+            "reduced": 1152
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 4797,
+            "subset": 3101,
+            "reduced": 2346
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 7758,
+            "subset": 10878,
+            "reduced": 10111
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "F",
+          "complete": false,
+          "status": "product cap",
+          "product_states": 20001,
+          "subset_states": 0
+        }
+      ]
+    },
+    {
+      "base": 4,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 23,
+            "subset": 13,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 17,
+            "subset": 22,
+            "reduced": 17
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 137,
+            "subset": 82,
+            "reduced": 55
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 178,
+            "subset": 219,
+            "reduced": 205
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 1065,
+            "subset": 658,
+            "reduced": 430
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 1471,
+            "subset": 1911,
+            "reduced": 1762
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 4551,
+            "subset": 2788,
+            "reduced": 2040
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 6998,
+            "subset": 9383,
+            "reduced": 8668
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "F",
+          "complete": false,
+          "status": "product cap",
+          "product_states": 20001,
+          "subset_states": 0
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 31,
+            "subset": 17,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 17,
+            "subset": 22,
+            "reduced": 17
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 185,
+            "subset": 106,
+            "reduced": 71
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 244,
+            "subset": 298,
+            "reduced": 283
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 1377,
+            "subset": 802,
+            "reduced": 466
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 1719,
+            "subset": 2185,
+            "reduced": 2086
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 2400,
+            "subset": 1375,
+            "reduced": 876
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 3087,
+            "subset": 3915,
+            "reduced": 3762
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 8801,
+            "subset": 5072,
+            "reduced": 3500
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 12825,
+            "subset": 16928,
+            "reduced": 16275
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 6,
+          "operation": "F",
+          "complete": false,
+          "status": "product cap",
+          "product_states": 20001,
+          "subset_states": 0
+        }
+      ]
+    },
+    {
+      "base": 10,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 47,
+            "subset": 25,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 17,
+            "subset": 22,
+            "reduced": 17
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 281,
+            "subset": 154,
+            "reduced": 103
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 372,
+            "subset": 440,
+            "reduced": 425
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 540,
+            "subset": 300,
+            "reduced": 211
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 757,
+            "subset": 874,
+            "reduced": 833
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 1355,
+            "subset": 743,
+            "reduced": 502
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 1858,
+            "subset": 2200,
+            "reduced": 2134
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 13863,
+            "subset": 7614,
+            "reduced": 4938
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "Z",
+          "complete": false,
+          "status": "subset cap",
+          "product_states": 16818,
+          "subset_states": 20000
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 63,
+            "subset": 33,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 17,
+            "subset": 22,
+            "reduced": 17
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 377,
+            "subset": 202,
+            "reduced": 135
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 500,
+            "subset": 584,
+            "reduced": 569
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 6313,
+            "subset": 3384,
+            "reduced": 2077
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 7964,
+            "subset": 9274,
+            "reduced": 9057
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": false,
+          "status": "product cap",
+          "product_states": 20001,
+          "subset_states": 0
+        }
+      ]
+    },
+    {
+      "base": 26,
+      "stages": [
+        {
+          "delay": 1,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 111,
+            "subset": 57,
+            "reduced": 6
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 1,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 17,
+            "subset": 22,
+            "reduced": 17
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 665,
+            "subset": 346,
+            "reduced": 231
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 2,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 884,
+            "subset": 1016,
+            "reduced": 1001
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 926,
+            "subset": 482,
+            "reduced": 326
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 3,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 1232,
+            "subset": 1403,
+            "reduced": 1378
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "F",
+          "complete": true,
+          "counts": {
+            "nfa": 4556,
+            "subset": 2359,
+            "reduced": 1689
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 4,
+          "operation": "Z",
+          "complete": true,
+          "counts": {
+            "nfa": 6617,
+            "subset": 7546,
+            "reduced": 7450
+          },
+          "nonempty": true
+        },
+        {
+          "delay": 5,
+          "operation": "F",
+          "complete": false,
+          "status": "product cap",
+          "product_states": 20001,
+          "subset_states": 0
+        }
+      ]
+    }
+  ],
+  "source_hashes": {
+    "lychrelf/plateau_backward_languages.py": "353d87a4a625e3fb26589b780bec2eace83b88ca764684c38ba7c539bc494ab6",
+    "scripts/certify_plateau_backward_languages.py": "afac6bfeeb7c5ce92e4b3dd861efe4b7be34bbdb5d6cdd8b326fead79bf3a07c"
+  },
+  "universal_eventual_emptiness_asserted": false
+}

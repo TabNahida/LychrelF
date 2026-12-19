@@ -1,0 +1,22 @@
+{
+  "status": "finite_independent_checks_passed",
+  "base26_phase_edges_checked": 32,
+  "base26_parameters_k": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "outer_enumerator_compared_with_brute_u_search": {
+    "widths": [
+      2,
+      3
+    ],
+    "u_values_checked": 10920,
+    "minimum_base": 2,
+    "maximum_base": 14
+  },
+  "all_saved_outer_hits_satisfy_modular_obstruction": true,
+  "is_universal_proof": false,
+  "proof_document": "docs/base26-core-analysis.md"
+}

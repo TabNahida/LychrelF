@@ -1,0 +1,26 @@
+{
+  "status": "independent_full_column_and_exhaustive_suffix_checks_passed",
+  "exits": {
+    "hierarchy_levels": 65,
+    "full_carry_assignments": 16640,
+    "impossible_assignments": 15600,
+    "exact_outgoing_domains": 1040
+  },
+  "suffixes": {
+    "complete_frontier_states": 49188,
+    "exhaustive_carry_assignments_at_expanded_states": 3142656,
+    "integer_witnesses_replayed": 10,
+    "maximum_repetitions": 8,
+    "maximum_suffix_depth": 5,
+    "base_cutoff": null,
+    "state_cap": null
+  },
+  "sources_and_artifacts_sha256": {
+    "results/dyadic_exits.json": "843c8e43d0c1a9bfca16343294a412cb6fc583be00c1f64e1301bc0d6288a9bd",
+    "docs/dyadic-exits.md": "51f91b530d3bff3cc0212b731419e34a91719777adcc4e146c6520e47d8b9f9d",
+    "scripts/validate_dyadic_exits.py": "27e3a9ba92068522cb785ab779357c4861d8256e5c962f95736a8d6d15f7b646",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73"
+  },
+  "scope": "The first-edge proof is all-index. The independently re-enumerated suffix statement has n<=8 and depth<=5, with no base cutoff. No arbitrary-suffix or all-index center exclusion is inferred."
+}

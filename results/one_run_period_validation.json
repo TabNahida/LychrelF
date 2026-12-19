@@ -1,0 +1,16 @@
+{
+  "status": "independent_one_run_period_graph_audit_passed",
+  "source": "results/one_run_period_graphs.json",
+  "source_sha256": "03aaf56439fdd586787f7a86b082b2dba3b5a9940429f44c11715f133670812f",
+  "distinct_exhaustive_integer_edge_enumerations": 5940,
+  "complete_edge_sets_checked": 14223,
+  "recorded_edges_checked": 14076,
+  "complete_negative_graphs_verified": 594,
+  "state_mask_pairs_checked": 13710,
+  "independently_verified_families": 1,
+  "independent_fixed_word_polynomial_identities": 6,
+  "independent_integer_reverse_add_steps": 24,
+  "proof_document": "docs/one-run-period-automaton.md",
+  "scope": "Complete edge sets and reachability for the saved default graphs; exact word-polynomial and digit checks for the positive control.",
+  "period_twelve_profile_audited": false
+}

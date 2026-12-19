@@ -1,0 +1,70 @@
+{
+  "status": "base1535_growth_independently_verified",
+  "checkpoint": "results/spatial_checkpoint_verification.json",
+  "checkpoint_sha256": "7f795005548805b0668efddf4977f02bd1b93d4664380b85ca289382b26c67d1",
+  "preserved_non_overview_bindings": 3408,
+  "base_result": {
+    "base": 1535,
+    "pair_count": 360,
+    "maximum_entry_delay": 3,
+    "minimum_initial_width_for_positive_depth": 719,
+    "minimum_width_decrease_per_stripping": 717,
+    "complete_basin_word_count": 7485979482591593413897719402266011774759988124645269587879489971758916267552814413540540557351450240914292736,
+    "complete_basin_node_count": 410,
+    "certificate_nodes": 2538,
+    "boundary_source_counts": [
+      1174271291386916613944740298394668513687841274454159935353645485766104512557304221731849499192384351515967488,
+      0
+    ]
+  },
+  "exact_width719_entry_exclusions": [
+    {
+      "maps": 1,
+      "source_width": 719,
+      "exact_source_count": 0,
+      "certificate_nodes": 362
+    },
+    {
+      "maps": 2,
+      "source_width": 719,
+      "exact_source_count": 0,
+      "certificate_nodes": 725
+    },
+    {
+      "maps": 3,
+      "source_width": 719,
+      "exact_source_count": 0,
+      "certificate_nodes": 1103
+    },
+    {
+      "maps": 4,
+      "source_width": 719,
+      "exact_source_count": 0,
+      "certificate_nodes": 1519
+    }
+  ],
+  "family": {
+    "complete_prefix_layers": 361,
+    "terminal_prefix_stacks": 8,
+    "unary_layer_sizes": [
+      8,
+      64,
+      64,
+      64,
+      64
+    ],
+    "unary_fixed_point_begins_at_pair_count": 3
+  },
+  "literal_controls": 11,
+  "sharp_entry_delay": 3,
+  "sharp_at_every_width_at_least_720": true,
+  "proved_minimum_initial_width": 720,
+  "minimum_width_decrease_per_stripping": 717,
+  "imports_producer_arithmetic": false,
+  "mixed_block_count_growth_cycles_excluded": true,
+  "all_width_induction_is_written_mathematics_not_proof_assistant_formalization": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "arbitrary_Q_orbit_termination_asserted": false,
+  "certificate": "results/base1535_growth_certificate.json.gz",
+  "certificate_sha256": "0ca9f9c7c70d0080132f11101e35bde909e69fe634ede576d8977bc33dfd26bf"
+}

@@ -1,0 +1,35 @@
+from collections import deque,Counter
+from pathlib import Path
+import json,gzip,time,sys
+sys.path.insert(0,'/media/data1/Project/Math/LychrelF')
+from lychrelf.core_return_recurrence import inward_edges,initial_states,odd_center
+for b in [26,50,98,146,1286,1010,1106,1502,1538,1634,950]:
+ start=time.monotonic(); seen=set(initial_states(b)); q=deque(sorted(seen)); graph={}; reverse={s:[] for s in seen}; cap=500000
+ while q and len(seen)<=cap:
+  s=q.popleft(); edges=sorted(inward_edges(b,s));graph[s]=edges
+  for t,x,y,even in edges:
+   reverse.setdefault(t,[]).append(s)
+   if t not in seen:seen.add(t);q.append(t)
+ if q:
+  print(json.dumps({'base':b,'status':'incomplete','states':len(seen),'expanded':len(graph),'seconds':time.monotonic()-start}),flush=True)
+  continue
+ accept={s for s,es in graph.items() if odd_center(b,s) or any(e[3] for e in es)}; good=set(accept);q=deque(accept)
+ while q:
+  t=q.popleft()
+  for s in reverse[t]:
+   if s not in good: good.add(s);q.append(s)
+ trimmed={s:[e for e in graph[s] if e[0] in good] for s in good}
+ # Edge acceptances are distinct terminals even when the edge target is dead.
+ rows=[{'state':s,'odd':odd_center(b,s),'edges':graph[s]} for s in sorted(graph)]
+ with gzip.open(f'/tmp/core-language-{b}.json.gz','wt') as f:json.dump({'base':b,'rows':rows,'good':sorted(good)},f,separators=(',',':'))
+ counts={s:int(odd_center(b,s)) for s in good}; seq=[sum(counts.get(s,0) for s in initial_states(b))]
+ even={s:sum(e[3] for e in graph[s]) for s in good};seq_even=[sum(even.get(s,0) for s in initial_states(b))]
+ for _ in range(250):
+  counts={s:sum(counts[e[0]] for e in trimmed[s]) for s in good}
+  even={s:sum(even[e[0]] for e in trimmed[s]) for s in good}
+  seq.append(sum(counts.get(s,0) for s in initial_states(b)))
+  seq_even.append(sum(even.get(s,0) for s in initial_states(b)))
+ widths={2*i+1:n for i,n in enumerate(seq) if n}; widths.update({2*i+2:n for i,n in enumerate(seq_even) if n})
+ out={'base':b,'states':len(graph),'edges':sum(map(len,graph.values())),'useful':len(good),'useful_edges':sum(map(len,trimmed.values())),'acceptstates':len(accept),'odd':sum(odd_center(b,s) for s in graph),'even':sum(e[3] for es in graph.values() for e in es),'useful_degree_histogram':dict(Counter(map(len,trimmed.values()))),'initials':[s for s in initial_states(b) if s in good],'first_counts':list(sorted(widths.items()))[:25],'seconds':time.monotonic()-start}
+ print(json.dumps(out),flush=True)
+ Path(f'/tmp/core-language-{b}-counts.json').write_text(json.dumps(widths))

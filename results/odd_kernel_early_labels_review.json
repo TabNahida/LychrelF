@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "candidate_sets": {
+    "odd_m_inclusive": [
+      1,
+      257
+    ],
+    "extra_m": [
+      513,
+      1753,
+      8000000000000000000000000000001
+    ],
+    "horizons_inclusive": [
+      1,
+      12
+    ],
+    "exact_set_comparisons": 3168,
+    "huge_horizon": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+    "huge_horizon_checks": 2
+  },
+  "complete_small_kernels": {
+    "odd_m_inclusive": [
+      1,
+      257
+    ],
+    "horizon": 12,
+    "kernels": 16641,
+    "defined_maps": 195380,
+    "first_failure_events": 713,
+    "head_occurrences": 2787,
+    "initial_nonzero_noises": 16640,
+    "failure_examples": [
+      {
+        "m": 1,
+        "label": 1,
+        "first_failure": 4
+      },
+      {
+        "m": 3,
+        "label": 1,
+        "first_failure": 7
+      },
+      {
+        "m": 3,
+        "label": 3,
+        "first_failure": 7
+      },
+      {
+        "m": 3,
+        "label": 5,
+        "first_failure": 2
+      },
+      {
+        "m": 5,
+        "label": 1,
+        "first_failure": 7
+      },
+      {
+        "m": 5,
+        "label": 7,
+        "first_failure": 10
+      },
+      {
+        "m": 5,
+        "label": 9,
+        "first_failure": 3
+      },
+      {
+        "m": 7,
+        "label": 5,
+        "first_failure": 7
+      }
+    ],
+    "insufficiency_example": {
+      "m": 5,
+      "label": 9,
+      "map2_defined": true
+    },
+    "positive_head_sentinel": {
+      "m": 17,
+      "label": 3,
+      "step": 2,
+      "head": 32
+    },
+    "later_zero_noise_example": {
+      "base": 7,
+      "source": 1,
+      "first": 101,
+      "second": 2289
+    }
+  },
+  "fixed_residue": {
+    "small_odd_m_inclusive": [
+      3,
+      1025
+    ],
+    "restriction": "gcd(3,m)=1",
+    "small_horizon": 16,
+    "large_m": [
+      80000000009,
+      800000000000000000009,
+      8000000000000000000000000000009,
+      8000000000000000000000000000000000000000000000000000000000009
+    ],
+    "large_horizon": 32,
+    "fixed_label_traces": 345,
+    "defined_maps": 5494,
+    "failure_inequality_checks": 1925,
+    "head_inequality_checks": 1925,
+    "stationary_root_existence_assumed": false
+  },
+  "full_symbolic_parameter_partition_replayed": false,
+  "stationary_root_census_replayed": false,
+  "universal_return_cycle_exclusion_asserted": false,
+  "source_sha256": {
+    "docs/odd-kernel-early-labels-review.md": "d1657ca80585c576195feb048567b09524c0dd3e4eb28d82693bb21803df1ce4",
+    "scripts/review_odd_kernel_early_labels.py": "e19bee38e3163a404043514e7ebef69a2c4ddf2c6643287118652b3d7d635a7a",
+    "lychrelf/odd_kernel_early_labels.py": "e9fe70f64a48ef8b188a8eebd968f2e1288b9933a2513667eb7b77216827cc0d"
+  }
+}

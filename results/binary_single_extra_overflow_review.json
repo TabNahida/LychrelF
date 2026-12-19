@@ -1,0 +1,312 @@
+{
+  "status": "independent_single_extra_scalar_controls_passed",
+  "scope": "Complete finite local relations and all scalar states through width nine. The arbitrary-width and arbitrary-period proof is analytic.",
+  "conceptual_review": "docs/binary-single-extra-overflow-review.md",
+  "correctness_defects_found": [],
+  "controls": {
+    "seeds": {
+      "width_three_states": 16,
+      "A_four_equals_A_three": true,
+      "k_two_pulse_cycles": [
+        [
+          2,
+          5
+        ]
+      ],
+      "k_at_least_three_pulse_cycles": [
+        [
+          2,
+          5
+        ]
+      ],
+      "k_zero_empty_width": 3,
+      "k_one_empty_width": 7,
+      "k_one_states": 4096,
+      "k_one_edges": 8855
+    },
+    "inverse_01": [
+      {
+        "width": 4,
+        "minimum_post_compulsory_H": 11,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 2,
+            "H_values": [
+              10
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 2,
+            "H_values": [
+              10
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 2,
+            "H_values": [
+              10
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 4,
+            "H_values": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "width": 5,
+        "minimum_post_compulsory_H": 23,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 4,
+            "H_values": [
+              22
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 4,
+            "H_values": [
+              22
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 4,
+            "H_values": [
+              22
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 8,
+            "H_values": [
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "width": 6,
+        "minimum_post_compulsory_H": 47,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 8,
+            "H_values": [
+              46
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 8,
+            "H_values": [
+              46
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 8,
+            "H_values": [
+              46
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 16,
+            "H_values": [
+              47
+            ]
+          }
+        ]
+      },
+      {
+        "width": 7,
+        "minimum_post_compulsory_H": 95,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 16,
+            "H_values": [
+              94
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 16,
+            "H_values": [
+              94
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 16,
+            "H_values": [
+              94
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 32,
+            "H_values": [
+              95
+            ]
+          }
+        ]
+      },
+      {
+        "width": 8,
+        "minimum_post_compulsory_H": 191,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 32,
+            "H_values": [
+              190
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 32,
+            "H_values": [
+              190
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 32,
+            "H_values": [
+              190
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 64,
+            "H_values": [
+              191
+            ]
+          }
+        ]
+      },
+      {
+        "width": 9,
+        "minimum_post_compulsory_H": 383,
+        "inverse_01_targets": [
+          {
+            "extension": [
+              0,
+              0
+            ],
+            "predecessors": 64,
+            "H_values": [
+              382
+            ]
+          },
+          {
+            "extension": [
+              0,
+              1
+            ],
+            "predecessors": 64,
+            "H_values": [
+              382
+            ]
+          },
+          {
+            "extension": [
+              1,
+              0
+            ],
+            "predecessors": 64,
+            "H_values": [
+              382
+            ]
+          },
+          {
+            "extension": [
+              1,
+              1
+            ],
+            "predecessors": 128,
+            "H_values": [
+              383
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "sources_sha256": {
+    "scripts/review_binary_single_extra_overflow.py": "91a6589535eca3aa8754550b5e022c7fac80aeb33856ec1fac2918c4fb08842f",
+    "docs/binary-single-extra-overflow.md": "f7f43d085f2857aa5c6d41041f64c8192188a2465f2d8305acfdf0edd1abc3ad",
+    "docs/binary-single-extra-overflow-review.md": "61cf64e81b63a5b97c5013a001c31b1d6973e9c5a73651dc91e0b6977566de37",
+    "results/binary_single_extra_overflow.json": "7f2589795399a189995a798ebed7c5653413d55544f8f0d2fec0d0623cf61c68"
+  }
+}

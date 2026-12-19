@@ -1,0 +1,30 @@
+{
+  "status": "odd_live_preimage_strips_independently_verified",
+  "control_bases": 322,
+  "complete_graphs": 644,
+  "unbounded_dead_endpoint_inequalities": 16,
+  "maximum_observed_layer_states": 68,
+  "all_base_conclusion_from_finite_sampling": false,
+  "certificate": "results/odd_live_preimage_strips_certificate.json.gz",
+  "certificate_sha256": "15a653ae4bd899430c05b3b2aba64707915f5f9085ec43c594c798a7f7e6a75d",
+  "checkpoint": "results/recurrence_checkpoint_verification.json",
+  "checkpoint_sha256": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+  "preserved_non_overview_bindings": 1351,
+  "source_hashes": {
+    "docs/odd-live-preimage-strips.md": "cb601cd42a698abffd743c557f0abdae70d97a9091f0b45c88a9e67913087257",
+    "docs/odd-repeated-preimage-strips.md": "c45590ca981b1f6b6e0f995290c800430abdcf89d62bb9962a59b8d94bbfeaf9",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "lychrelf/critical_odd_growth.py": "2cdf97fddb0e3ccd6a0eb026afc0d45938fe97ea1647c9d0bc9bacb6ec008f0f",
+    "lychrelf/odd_live_preimage_strips.py": "689d0a3a90bb03172a1743a5f63228ee52c63d4825483ccb25314116b61e9b5a",
+    "lychrelf/odd_repeated_preimage_strips.py": "771accb555e11e65ac52da56f918dbc2d69b2d58934d4624bf0e34b3c9519ee7",
+    "results/recurrence_checkpoint_verification.json": "03a54a053f2753ef27956b10c388971f9250686c4578aab99c2a013be6db6c36",
+    "scripts/certify_odd_live_preimage_strips.py": "6188ea116d76337324cb62f2d4cd2decc41e6780c0cf82afe95a5c2677aa1a78",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_critical_odd_growth.py": "ed4d5d4f47ec070302b3e25f2260c4596541139f7ad868372aeacb76b189a865",
+    "scripts/validate_odd_live_preimage_strips.py": "b6f3f111ce25ce32581362725656996a2870a62ab3726002f100f125e817873f",
+    "scripts/validate_odd_repeated_preimage_strips.py": "3322d118ef3574037d1a255b637fae6407f971bc70f57413472a3b5c1eeaf5a4",
+    "tests/test_odd_live_preimage_strips.py": "c2cb415325a1199f65f16e338994c405d564295507025fcc6574fbe960a90442"
+  }
+}

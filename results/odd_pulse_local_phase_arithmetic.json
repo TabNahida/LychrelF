@@ -1,0 +1,235 @@
+{
+  "status": "local_phase_arithmetic_and_8389_family_exact_checks_passed",
+  "parity_theorem": "Under qualifying hypotheses, odd relative root parity iff Jacobi(15,N)=+1.",
+  "parity_modulus_classes": [
+    {
+      "N_mod_240": 37,
+      "b_mod_120": 15,
+      "jacobi_15": -1,
+      "relative_root_parity_under_qualifying_hypotheses": "even"
+    },
+    {
+      "N_mod_240": 53,
+      "b_mod_120": 23,
+      "jacobi_15": 1,
+      "relative_root_parity_under_qualifying_hypotheses": "odd"
+    },
+    {
+      "N_mod_240": 101,
+      "b_mod_120": 47,
+      "jacobi_15": -1,
+      "relative_root_parity_under_qualifying_hypotheses": "even"
+    },
+    {
+      "N_mod_240": 133,
+      "b_mod_120": 63,
+      "jacobi_15": -1,
+      "relative_root_parity_under_qualifying_hypotheses": "even"
+    },
+    {
+      "N_mod_240": 149,
+      "b_mod_120": 71,
+      "jacobi_15": -1,
+      "relative_root_parity_under_qualifying_hypotheses": "even"
+    },
+    {
+      "N_mod_240": 181,
+      "b_mod_120": 87,
+      "jacobi_15": 1,
+      "relative_root_parity_under_qualifying_hypotheses": "odd"
+    },
+    {
+      "N_mod_240": 197,
+      "b_mod_120": 95,
+      "jacobi_15": 1,
+      "relative_root_parity_under_qualifying_hypotheses": "odd"
+    },
+    {
+      "N_mod_240": 229,
+      "b_mod_120": 111,
+      "jacobi_15": 1,
+      "relative_root_parity_under_qualifying_hypotheses": "odd"
+    }
+  ],
+  "odd_root_prime_factor_classes_mod_60": [
+    1,
+    17,
+    49,
+    53
+  ],
+  "local_signature_theorem": "For p-1=2^a*q with q odd, (3/5)^q=(-2)^(e*q); the phase e mod4 is common at all primes.",
+  "odd_root_signature_theorem": "All local ratio signatures equal one common sign, +1 or -1.",
+  "fixed_prime_certificates": [
+    {
+      "prime": 137,
+      "primality_last_trial_divisor": 11,
+      "order": 68,
+      "order_prime_divisors": [
+        2,
+        17
+      ],
+      "order_quotient_residues": [
+        136,
+        16
+      ],
+      "critical_logarithm": 13,
+      "critical_logarithm_mod_4": 1,
+      "two_adic_valuation_of_p_minus_one": 3,
+      "odd_cofactor_of_p_minus_one": 17,
+      "generator_signature": 37,
+      "critical_ratio_signature": 37,
+      "jacobi_15": 1,
+      "lifting_coefficient": null,
+      "five_to_order_residue": 136
+    },
+    {
+      "prime": 6661,
+      "primality_last_trial_divisor": 81,
+      "order": 2220,
+      "order_prime_divisors": [
+        2,
+        3,
+        5,
+        37
+      ],
+      "order_quotient_residues": [
+        6660,
+        5312,
+        2144,
+        3468
+      ],
+      "critical_logarithm": 1560,
+      "critical_logarithm_mod_4": 0,
+      "two_adic_valuation_of_p_minus_one": 2,
+      "odd_cofactor_of_p_minus_one": 1665,
+      "generator_signature": 6003,
+      "critical_ratio_signature": 1,
+      "jacobi_15": 1,
+      "lifting_coefficient": 1751,
+      "five_to_order_residue": 5312
+    },
+    {
+      "prime": 8389,
+      "primality_last_trial_divisor": 91,
+      "order": 2796,
+      "order_prime_divisors": [
+        2,
+        3,
+        233
+      ],
+      "order_quotient_residues": [
+        8388,
+        7697,
+        4096
+      ],
+      "critical_logarithm": 790,
+      "critical_logarithm_mod_4": 2,
+      "two_adic_valuation_of_p_minus_one": 2,
+      "odd_cofactor_of_p_minus_one": 2097,
+      "generator_signature": 3449,
+      "critical_ratio_signature": 8388,
+      "jacobi_15": 1,
+      "lifting_coefficient": 7849,
+      "five_to_order_residue": 691
+    }
+  ],
+  "unbounded_exclusions": {
+    "incompatible_prime_divisors": [
+      6661,
+      8389
+    ],
+    "candidate_global_phases_modulo_four": [],
+    "all_positive_factor_exponents_excluded": true,
+    "additional_factors_cannot_remove_obstruction": true,
+    "odd_root_factor_137_excluded_at_every_exponent": true,
+    "two_primary_signature_is_not_full_membership": {
+      "modulus": 6661,
+      "unit": 5,
+      "signature": 1,
+      "unit_to_H_order": 5312
+    }
+  },
+  "opposite_sign_family": {
+    "modulus": "8389^k",
+    "exponents": "all positive k=1 modulo 4",
+    "order": "2796*8389^(k-1)",
+    "critical_logarithm_mod_4": 2,
+    "common_signature": -1,
+    "relative_root_parity": "odd",
+    "analytic_extinction_exponents": "all qualifying k>=5",
+    "extinction_for_all_qualifying_exponents": true,
+    "latest_extinction_boundary": "J-1",
+    "third_normalized_reset_proved": true,
+    "fourth_avoiding_prefix_chain_excluded": true
+  },
+  "archived_base_case": {
+    "exponent": 1,
+    "base": 4191,
+    "modulus": 8389,
+    "critical_absolute_phases": [
+      789,
+      2187
+    ],
+    "absolute_seed_boundary": 791,
+    "absolute_extinction_boundary": 803,
+    "absolute_target_boundary": 2185,
+    "relative_extinction_phase": 14,
+    "relative_target_boundary": 1396,
+    "archived_tail_layer_sizes": [
+      2,
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      2,
+      4,
+      6,
+      10,
+      4,
+      0
+    ],
+    "complete_incoming_seed_superset": true,
+    "new_raw_replay_performed": false,
+    "certificate": "results/odd_pulse_memory_certificate.json.gz",
+    "certificate_sha256": "812b2f22dfa20839de28a1a4a8fc80b2c8c82a71ae8543d6a9bcf78e37f7e617",
+    "validation": "results/odd_pulse_memory_validation.json",
+    "validation_sha256": "8b7e1a5522212efd5afd52a45879f51b6212976fb0525c9ebaf9eb23a6cdebab"
+  },
+  "baseline": "results/conductor_pulse_checkpoint_verification.json",
+  "baseline_sha256": "69ebc8ef9fbbc81bdea6cc2e8d95a8b7d7d2835eb2a73ff9a286c8b88e5c3bc6",
+  "preserved_non_overview_direct_bindings": 2140,
+  "preserved_unique_non_overview_paths": 2125,
+  "new_general_short_odd_orbit_extinction_asserted": false,
+  "phase_sign_is_an_odd_root_obstruction_asserted": false,
+  "local_signatures_suffice_for_full_membership_asserted": false,
+  "new_power_scale_order_lower_bound_asserted": false,
+  "earlier_local_root_window_unreachability_asserted": false,
+  "broad_prime_or_base_scan_performed": false,
+  "large_reference_orbit_enumerated": false,
+  "new_raw_tail_replay_performed": false,
+  "inherited_test_suites_rerun": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "unrestricted_auxiliary_termination_asserted": false,
+  "source_sha256": {
+    "docs/odd-pulse-local-phase-arithmetic.md": "6245642af9487ff27094db6090292b21e122d84527804ca6e4c9b3cef0ea86b2",
+    "scripts/validate_odd_pulse_local_phase_arithmetic.py": "479f0e1f43b5774da0e322dcfaf407d8d60f114e9e891c0b8883640bf17b0b9f",
+    "results/conductor_pulse_checkpoint_verification.json": "69ebc8ef9fbbc81bdea6cc2e8d95a8b7d7d2835eb2a73ff9a286c8b88e5c3bc6",
+    "results/odd_pulse_memory_certificate.json.gz": "812b2f22dfa20839de28a1a4a8fc80b2c8c82a71ae8543d6a9bcf78e37f7e617",
+    "results/odd_pulse_memory_validation.json": "8b7e1a5522212efd5afd52a45879f51b6212976fb0525c9ebaf9eb23a6cdebab",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-antipodal-cutoff.md": "3350792910ea56f51c7011e1732e4f3a541a335582f162435fd35f75d43a1547",
+    "results/odd_pulse_antipodal_cutoff.json": "3ab80139d8e104e7eabd5006d544e82683e499efb662582c2c13c923a647eb26",
+    "docs/odd-pulse-antipodal-cutoff-review.md": "faa399c7cb3358878770f0eda86fc312c0fbfb9c9a5c0d736e9e52665adfbab7",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-pulse-memory-review.md": "39479baba29f4ef54c7878f1dfd21e4d634bc7990e291d8afd83ba959adca773",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-pulse-family-extinction.md": "cdcebbf99d90296f3dcbd3fb9e2506d0a1ce778dbbdea1b6b4075c6c301cefaf",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "docs/odd-pulse-short-orbit-symbolic-obstructions.md": "f4db66412274b9b72c1d357e26050aa36fc68fd9f1a5035d97e3b84addb94cd0"
+  }
+}

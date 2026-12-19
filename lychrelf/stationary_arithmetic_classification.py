@@ -1,0 +1,216 @@
+"""Complete stationary-ray arithmetic, with unbounded integer carry certificates.
+
+The theorem classifies stationary necessary carry rays. Positive even bases
+also receive finite-buffer constructions, not infinite finite-seed claims.
+"""
+from math import gcd
+from itertools import product
+from lychrelf.stationary_base_family import add, sub, scale, witness
+from lychrelf.stationary_plateau_buffers import fixed_graph, buffer_graph
+Z=(0,0,0);O=(0,0,1)
+def num(n):return(0,0,n)
+def tight(v):
+ g=gcd(abs(v[0]),abs(v[1]))
+ return (v[0]//g,v[1]//g,v[2]//g) if g else v
+
+def constraints_digits(base,values):
+ return [tight(q) for v in values for q in (v,sub(sub(base,O),v))]
+
+def live_state_cells():
+ out=[]
+ for parity in (0,1):
+  base=(2,0,parity); minimum=2 if parity==0 else 1
+  for c,d,f,cc,dd,ff in product((0,1),repeat=6):
+   k=(0,1,0);e=1-c;ee=1-cc
+   s=add(scale(1+d,base),scale(-1,k),num(-1-dd))
+   u=add(s,num(c),scale(-cc,base));v=add(s,num(dd),scale(-d,base))
+   t=add(u,v);a=add(t,num(e),scale(-ee,base));z=add(t,num(ff),scale(-f,base))
+   cons=[(1,0,-minimum)]+constraints_digits(base,[k,u,v,a,z])
+   infeasible=witness(cons,num(-1))
+   cell={'parity':parity,'bits':[c,d,f,cc,dd,ff],'constraints':cons}
+   if infeasible is not None:cell['infeasible']=infeasible
+   else:
+    if (c,d,f) in ((0,0,1),(1,0,1)):lo=Z;hi=(1,0,parity-1)
+    elif (c,d,f) in ((0,1,0),(1,1,0)):lo=(1,0,0);hi=sub(base,O)
+    elif (c,d,f)==(0,0,0):lo=hi=(1,0,parity-1)
+    elif (c,d,f)==(1,1,1):lo=hi=(1,0,0)
+    elif (c,d,f)==(1,0,0):lo=hi=Z
+    else:lo=hi=sub(base,O)
+    goals={'source_lower':sub(k,lo),'source_upper':sub(hi,k)}
+    if cc!=d:goals['critical_upper']=sub(sub(base,O),s);goals['critical_lower']=sub(s,sub(base,O))
+    proofs={n:witness(cons,g) for n,g in goals.items()}
+    assert all(p is not None for p in proofs.values()),(parity,cell,goals,proofs)
+    cell.update({'input':s,'target_pending':z,'goals':goals,'proofs':proofs})
+   out.append(cell)
+ return out
+
+def cut_closure(constraints):
+ cons=list(constraints);seen=set(cons);cuts=[]
+ for _ in range(2):
+  before=len(cons)
+  for i in range(before):
+   for j in range(i):
+    for coordinate in (0,1):
+     a,b=cons[i][coordinate],cons[j][coordinate]
+     if a*b>=0:continue
+     common=gcd(abs(a),abs(b));wi,wj=abs(b)//common,abs(a)//common
+     value=tight(add(scale(wi,cons[i]),scale(wj,cons[j])))
+     if value in seen or (value[:2]==(0,0) and value[2]>=0):continue
+     cuts.append({'parents':[i,j],'weights':[wi,wj],'result':value})
+     cons.append(value);seen.add(value)
+  if len(cons)==before:break
+ return cons,cuts
+
+def even_state(kind,w):
+ flags={'A':(0,0,1,1),'B':(0,1,1,0),'C':(1,0,0,1),'D':(1,1,0,0),'E':(0,0,1,0),'G':(1,1,0,1)}[kind]
+ pending={'A':sub(w,(2,0,5)),'B':sub(w,(2,0,7)),'C':sub(w,O),'D':sub(w,num(3)), 'E':(1,0,-1),'G':(1,0,0)}[kind]
+ return tuple(num(x) for x in flags)+(pending,)
+
+def even_transition_cells():
+ B=(2,0,0);K=(0,1,0);out=[]
+ for source in ('A','B','C','D'):
+  flags={'A':(0,0,1,1),'B':(0,1,1,0),'C':(1,0,0,1),'D':(1,1,0,0)}[source]
+  q=tuple(num(x) for x in flags)+(K,)
+  domain=[(1,0,-2),(0,1,0),(1,-1,-1)] if source in ('A','C') else [(1,0,-2),(-1,1,0),(2,-1,-1)]
+  y={'A':(4,-2,4),'B':(4,-2,0),'C':(4,-2,5),'D':(4,-2,1)}[source]
+  ranges={'A':((2,0,5),(3,0,4)),'B':((3,0,7),(4,0,6)),'C':(O,(1,0,0)),'D':((1,0,3),(2,0,2)),'E':((3,0,5),(3,0,5)),'G':((1,0,2),(1,0,2))}
+  for target,(lower,upper) in ranges.items():
+   cons=domain+[tight(sub(y,lower)),tight(sub(upper,y))]
+   cell={'source':source,'target':target,'constraints':cons}
+   cons,cuts=cut_closure(cons)
+   cell['integer_cuts']=cuts
+   neg=witness(cons,num(-1))
+   if neg is not None:cell['infeasible']=neg;out.append(cell);continue
+   z=even_state(target,y)
+   c,d,e,f,k=q;cc,dd,ee,ff,kk=z
+   s=add(scale(1+d[2],B),scale(-1,k),num(-1),scale(-1,dd))
+   u=add(s,c,scale(-cc[2],B));v=add(s,dd,scale(-d[2],B));t=add(u,v)
+   a=add(t,e,scale(-ee[2],B));high=add(t,ff,scale(-f[2],B))
+   ids={'stationary':sub(add(a,k),s),'target_pending':sub(high,kk),'carry_match':sub(cc,d)}
+   goals={name+'_'+bound:val for name,digit in [('u',u),('v',v),('a',a),('z',kk)] for bound,val in [('lo',digit),('hi',sub(sub(B,O),digit))]}
+   goals['input_noncritical']=sub(sub(B,num(2)),s) if source in ('A','C') else sub(s,B)
+   goals['second_noncritical']=sub(t,B) if source in ('A','C') else sub(sub(B,num(2)),t)
+   proofs={n:witness(cons,g) for n,g in goals.items()}
+   identity_proofs={n:[witness(cons,g),witness(cons,scale(-1,g))] for n,g in ids.items()}
+   assert all(v is not None for v in proofs.values()),(source,target,proofs)
+   assert all(x is not None for vs in identity_proofs.values() for x in vs),(source,target,ids)
+   cell.update({'input':s,'second_sum':t,'identities':ids,'identity_proofs':identity_proofs,'goals':goals,'proofs':proofs})
+   out.append(cell)
+ return out
+
+
+def signed_powers(modulus):
+    """Return the complete signed subgroup generated by two, for odd modulus."""
+    residue, values = 1, []
+    while residue not in values:
+        values.append(residue)
+        residue = 2*residue % modulus
+    assert residue == 1
+    return sorted(set(values) | {(-value) % modulus for value in values})
+
+
+def positive_base(base):
+    if type(base) is not int or base < 2:
+        raise ValueError('base must be an integer at least two')
+    return base % 2 == 0 and 3 not in signed_powers(2*base+7)
+
+
+def even_states(base):
+    """The six nontransient live classes, keyed by their modular coordinate."""
+    half = base//2
+    records = []
+    for pending in range(half):
+        records.extend([('A', (0, 0, 1, 1, pending)), ('C', (1, 0, 0, 1, pending))])
+    for pending in range(half, base):
+        records.extend([('B', (0, 1, 1, 0, pending)), ('D', (1, 1, 0, 0, pending))])
+    records.extend([('E', (0, 0, 1, 0, half-1)), ('G', (1, 1, 0, 1, half))])
+    result = {}
+    for kind, state in records:
+        c, d, e, f, pending = state
+        coordinate = (pending+(base+3)*c+d-f-base-1) % (2*base+7)
+        assert coordinate not in result
+        result[coordinate] = kind, state
+    return result
+
+
+def construct_buffer(base):
+    if not positive_base(base):
+        raise ValueError('a stationary buffer requires a positive even base')
+    modulus = 2*base+7
+    states = even_states(base)
+    current, walk, pattern = 2, [], []
+    while True:
+        kind, state = states[current]
+        target = (4*current if kind in ('E', 'G') else -2*current) % modulus
+        target_kind, target_state = states[target]
+        symbol = base*(1+state[1])-state[4]-1-target_state[1]
+        walk.append({'coordinate': current, 'class': kind, 'state': state,
+                     'input_symbol': symbol, 'target_coordinate': target,
+                     'target_class': target_kind, 'target_state': target_state,
+                     'skipped_residue': (-2*current) % modulus if kind in ('E', 'G') else None})
+        pattern.append(symbol)
+        current = target
+        if current == 2:
+            break
+        assert len(walk) < modulus
+    return {'base': base, 'modulus': modulus, 'root_cycle': walk, 'pattern': pattern,
+            'buffer_graph': buffer_graph(base, pattern)}
+
+
+def exceptional_edges():
+    """Affine digits for all exceptional branches, before substituting m."""
+    result = []
+    for parity in (0, 1):
+        base = (2, 0, parity)
+        for kind, flags, pending, inward in (
+                ('E', (0, 0, 1, 0), (1, 0, parity-1), (0, 1-parity, 1, 0)),
+                ('G', (1, 1, 0, 1), (1, 0, 0), (1, parity, 0, 1)),
+                ('R', (1, 0, 0, 0), Z, (1, 0, 0, 0)),
+                ('T', (0, 1, 1, 1), sub(base, O), (0, 1, 1, 1))):
+            c,d,e,f = flags
+            cc,dd,ee,ff = inward
+            symbol = add(scale(1+d, base), scale(-1, pending), num(-1-dd))
+            u = add(symbol, num(c), scale(-cc, base))
+            v = add(symbol, num(dd), scale(-d, base))
+            t = add(u, v)
+            a = add(t, num(e), scale(-ee, base))
+            z = add(t, num(ff), scale(-f, base))
+            result.append({'parity': parity, 'class': kind, 'source_flags': flags,
+                           'source_pending': pending, 'target_flags': inward,
+                           'input_symbol': symbol, 'digits': [u,v,a,z]})
+    return result
+
+
+def build_certificate():
+    fixed = [fixed_graph(base) for base in range(2, 97)]
+    positives = [graph['base'] for graph in fixed if positive_base(graph['base'])]
+    assert positives == [g['base'] for g in fixed if g['cyclic_vertices']]
+    return {
+        'schema': 'stationary-arithmetic-classification-v1',
+        'checkpoint': 'results/radial_checkpoint_verification.json',
+        'checkpoint_sha256': '1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c',
+        'preserved_non_overview_bindings': 1068,
+        'all_odd_bases_stationary_ray_excluded': True,
+        'even_stationary_ray_iff_three_not_signed_power_two': True,
+        'classification_modulus_formula': '2b+7',
+        'all_positive_even_bases_have_robust_buffers': True,
+        'arbitrary_finite_centers_and_digit_splits': True,
+        'prefix_pairs_lost_per_map': 1,
+        'complete_stationary_transducer_classification_asserted': True,
+        'all_plateau_mechanisms_classified': False,
+        'one_fixed_finite_seed_infinite_survival_asserted': False,
+        'ordinary_lychrel_existence_asserted': False,
+        'live_state_cells': live_state_cells(),
+        'even_transition_cells': even_transition_cells(),
+        'exceptional_edges': exceptional_edges(),
+        'fixed_graphs': fixed,
+        'positive_even_bases_in_census': positives,
+        'finite_positive_buffers': [construct_buffer(base) for base in positives],
+        'sufficient_progressions': [
+            {'base_residue': 4, 'base_modulus': 6, 'divisor_of_classification_modulus': 3,
+             'signed_powers_of_two': signed_powers(3)},
+            {'base_residue': 12, 'base_modulus': 62, 'divisor_of_classification_modulus': 31,
+             'signed_powers_of_two': signed_powers(31)},
+            {'base_residue': 18, 'base_modulus': 86, 'divisor_of_classification_modulus': 43,
+             'signed_powers_of_two': signed_powers(43)}],
+    }

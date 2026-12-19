@@ -1,0 +1,433 @@
+{
+  "status": "odd_stationary_preimages_independently_verified",
+  "checkpoint": "results/closure_checkpoint_verification.json",
+  "checkpoint_sha256": "8df73a60e3c6976c4323b7decfb5fc1d8bd2edd2b246530556757fe3c26c1980",
+  "preserved_non_overview_bindings": 1277,
+  "symbolic": {
+    "necessary_cases": 512,
+    "sufficient_cases": 128,
+    "excluded_violation_systems": 3200
+  },
+  "finite_controls": [
+    {
+      "base": 5,
+      "pair_count": 8,
+      "critical_sites": 2,
+      "predecessor_words": 100,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 9,
+      "pair_count": 4,
+      "critical_sites": 0,
+      "predecessor_words": 16,
+      "certificate_nodes": 6
+    },
+    {
+      "base": 13,
+      "pair_count": 5,
+      "critical_sites": 0,
+      "predecessor_words": 32,
+      "certificate_nodes": 7
+    },
+    {
+      "base": 19,
+      "pair_count": 3,
+      "critical_sites": 0,
+      "predecessor_words": 8,
+      "certificate_nodes": 5
+    },
+    {
+      "base": 25,
+      "pair_count": 9,
+      "critical_sites": 0,
+      "predecessor_words": 512,
+      "certificate_nodes": 11
+    },
+    {
+      "base": 29,
+      "pair_count": 12,
+      "critical_sites": 0,
+      "predecessor_words": 4096,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 33,
+      "pair_count": 18,
+      "critical_sites": 0,
+      "predecessor_words": 262144,
+      "certificate_nodes": 20
+    },
+    {
+      "base": 39,
+      "pair_count": 8,
+      "critical_sites": 0,
+      "predecessor_words": 256,
+      "certificate_nodes": 10
+    },
+    {
+      "base": 41,
+      "pair_count": 22,
+      "critical_sites": 0,
+      "predecessor_words": 4194304,
+      "certificate_nodes": 24
+    },
+    {
+      "base": 43,
+      "pair_count": 10,
+      "critical_sites": 0,
+      "predecessor_words": 1024,
+      "certificate_nodes": 12
+    },
+    {
+      "base": 45,
+      "pair_count": 48,
+      "critical_sites": 0,
+      "predecessor_words": 281474976710656,
+      "certificate_nodes": 50
+    },
+    {
+      "base": 49,
+      "pair_count": 6,
+      "critical_sites": 0,
+      "predecessor_words": 64,
+      "certificate_nodes": 8
+    },
+    {
+      "base": 51,
+      "pair_count": 36,
+      "critical_sites": 2,
+      "predecessor_words": 26843545600,
+      "certificate_nodes": 42
+    },
+    {
+      "base": 53,
+      "pair_count": 28,
+      "critical_sites": 0,
+      "predecessor_words": 268435456,
+      "certificate_nodes": 30
+    },
+    {
+      "base": 55,
+      "pair_count": 12,
+      "critical_sites": 0,
+      "predecessor_words": 4096,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 59,
+      "pair_count": 20,
+      "critical_sites": 0,
+      "predecessor_words": 1048576,
+      "certificate_nodes": 22
+    },
+    {
+      "base": 61,
+      "pair_count": 7,
+      "critical_sites": 0,
+      "predecessor_words": 128,
+      "certificate_nodes": 9
+    },
+    {
+      "base": 65,
+      "pair_count": 68,
+      "critical_sites": 2,
+      "predecessor_words": 115292150460684697600,
+      "certificate_nodes": 74
+    },
+    {
+      "base": 69,
+      "pair_count": 28,
+      "critical_sites": 0,
+      "predecessor_words": 268435456,
+      "certificate_nodes": 30
+    },
+    {
+      "base": 73,
+      "pair_count": 24,
+      "critical_sites": 0,
+      "predecessor_words": 16777216,
+      "certificate_nodes": 26
+    },
+    {
+      "base": 75,
+      "pair_count": 52,
+      "critical_sites": 2,
+      "predecessor_words": 1759218604441600,
+      "certificate_nodes": 58
+    },
+    {
+      "base": 79,
+      "pair_count": 5,
+      "critical_sites": 0,
+      "predecessor_words": 32,
+      "certificate_nodes": 7
+    },
+    {
+      "base": 85,
+      "pair_count": 29,
+      "critical_sites": 0,
+      "predecessor_words": 536870912,
+      "certificate_nodes": 31
+    },
+    {
+      "base": 89,
+      "pair_count": 36,
+      "critical_sites": 0,
+      "predecessor_words": 68719476736,
+      "certificate_nodes": 38
+    },
+    {
+      "base": 91,
+      "pair_count": 18,
+      "critical_sites": 0,
+      "predecessor_words": 262144,
+      "certificate_nodes": 20
+    },
+    {
+      "base": 93,
+      "pair_count": 96,
+      "critical_sites": 0,
+      "predecessor_words": 79228162514264337593543950336,
+      "certificate_nodes": 98
+    },
+    {
+      "base": 99,
+      "pair_count": 20,
+      "critical_sites": 0,
+      "predecessor_words": 1048576,
+      "certificate_nodes": 22
+    },
+    {
+      "base": 105,
+      "pair_count": 30,
+      "critical_sites": 0,
+      "predecessor_words": 1073741824,
+      "certificate_nodes": 32
+    },
+    {
+      "base": 107,
+      "pair_count": 24,
+      "critical_sites": 0,
+      "predecessor_words": 16777216,
+      "certificate_nodes": 26
+    },
+    {
+      "base": 109,
+      "pair_count": 12,
+      "critical_sites": 0,
+      "predecessor_words": 4096,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 111,
+      "pair_count": 76,
+      "critical_sites": 0,
+      "predecessor_words": 75557863725914323419136,
+      "certificate_nodes": 78
+    },
+    {
+      "base": 113,
+      "pair_count": 58,
+      "critical_sites": 2,
+      "predecessor_words": 112589990684262400,
+      "certificate_nodes": 64
+    },
+    {
+      "base": 117,
+      "pair_count": 24,
+      "critical_sites": 0,
+      "predecessor_words": 16777216,
+      "certificate_nodes": 26
+    },
+    {
+      "base": 119,
+      "pair_count": 42,
+      "critical_sites": 0,
+      "predecessor_words": 4398046511104,
+      "certificate_nodes": 44
+    },
+    {
+      "base": 125,
+      "pair_count": 16,
+      "critical_sites": 0,
+      "predecessor_words": 65536,
+      "certificate_nodes": 18
+    },
+    {
+      "base": 129,
+      "pair_count": 52,
+      "critical_sites": 0,
+      "predecessor_words": 4503599627370496,
+      "certificate_nodes": 54
+    },
+    {
+      "base": 133,
+      "pair_count": 12,
+      "critical_sites": 0,
+      "predecessor_words": 4096,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 135,
+      "pair_count": 92,
+      "critical_sites": 0,
+      "predecessor_words": 4951760157141521099596496896,
+      "certificate_nodes": 94
+    },
+    {
+      "base": 137,
+      "pair_count": 35,
+      "critical_sites": 0,
+      "predecessor_words": 34359738368,
+      "certificate_nodes": 37
+    },
+    {
+      "base": 139,
+      "pair_count": 9,
+      "critical_sites": 0,
+      "predecessor_words": 512,
+      "certificate_nodes": 11
+    },
+    {
+      "base": 141,
+      "pair_count": 136,
+      "critical_sites": 2,
+      "predecessor_words": 34028236692093846346337460743176821145600,
+      "certificate_nodes": 142
+    },
+    {
+      "base": 145,
+      "pair_count": 45,
+      "critical_sites": 0,
+      "predecessor_words": 35184372088832,
+      "certificate_nodes": 47
+    },
+    {
+      "base": 147,
+      "pair_count": 42,
+      "critical_sites": 1,
+      "predecessor_words": 2748779069440,
+      "certificate_nodes": 46
+    },
+    {
+      "base": 149,
+      "pair_count": 60,
+      "critical_sites": 0,
+      "predecessor_words": 1152921504606846976,
+      "certificate_nodes": 62
+    },
+    {
+      "base": 153,
+      "pair_count": 156,
+      "critical_sites": 0,
+      "predecessor_words": 91343852333181432387730302044767688728495783936,
+      "certificate_nodes": 158
+    },
+    {
+      "base": 159,
+      "pair_count": 12,
+      "critical_sites": 0,
+      "predecessor_words": 4096,
+      "certificate_nodes": 14
+    },
+    {
+      "base": 165,
+      "pair_count": 42,
+      "critical_sites": 0,
+      "predecessor_words": 4398046511104,
+      "certificate_nodes": 44
+    },
+    {
+      "base": 167,
+      "pair_count": 10,
+      "critical_sites": 0,
+      "predecessor_words": 1024,
+      "certificate_nodes": 12
+    },
+    {
+      "base": 169,
+      "pair_count": 22,
+      "critical_sites": 0,
+      "predecessor_words": 4194304,
+      "certificate_nodes": 24
+    },
+    {
+      "base": 173,
+      "pair_count": 88,
+      "critical_sites": 2,
+      "predecessor_words": 120892581961462917470617600,
+      "certificate_nodes": 94
+    },
+    {
+      "base": 175,
+      "pair_count": 24,
+      "critical_sites": 0,
+      "predecessor_words": 16777216,
+      "certificate_nodes": 26
+    },
+    {
+      "base": 179,
+      "pair_count": 18,
+      "critical_sites": 0,
+      "predecessor_words": 262144,
+      "certificate_nodes": 20
+    },
+    {
+      "base": 185,
+      "pair_count": 84,
+      "critical_sites": 2,
+      "predecessor_words": 7555786372591432341913600,
+      "certificate_nodes": 90
+    },
+    {
+      "base": 187,
+      "pair_count": 14,
+      "critical_sites": 0,
+      "predecessor_words": 16384,
+      "certificate_nodes": 16
+    },
+    {
+      "base": 189,
+      "pair_count": 30,
+      "critical_sites": 0,
+      "predecessor_words": 1073741824,
+      "certificate_nodes": 32
+    },
+    {
+      "base": 193,
+      "pair_count": 65,
+      "critical_sites": 0,
+      "predecessor_words": 36893488147419103232,
+      "certificate_nodes": 67
+    },
+    {
+      "base": 195,
+      "pair_count": 44,
+      "critical_sites": 0,
+      "predecessor_words": 17592186044416,
+      "certificate_nodes": 46
+    },
+    {
+      "base": 199,
+      "pair_count": 27,
+      "critical_sites": 0,
+      "predecessor_words": 134217728,
+      "certificate_nodes": 29
+    },
+    {
+      "base": 767,
+      "pair_count": 66,
+      "critical_sites": 1,
+      "predecessor_words": 46116860184273879040,
+      "certificate_nodes": 70
+    }
+  ],
+  "control_bases": 59,
+  "certificate_nodes": 2253,
+  "one_step_language_theorem_all_positive_odd_bases": true,
+  "all_critical_growth_cycles_excluded_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/odd_stationary_preimages_certificate.json.gz",
+  "certificate_sha256": "82dab0b69391f24405333837f8c346d97059ec762a40064650b1dd9f49ed9a43"
+}

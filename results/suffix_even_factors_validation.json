@@ -1,0 +1,29 @@
+{
+  "status": "all_even_factor_reduction_and_bounds_independently_verified",
+  "checkpoint": "results/inverse_checkpoint_verification.json",
+  "checkpoint_sha256": "6dc3a139318a1b4435ace383c72c31e5fd853de2331c6a9cb2e06b928c7bc33c",
+  "preserved_non_overview_bindings": 968,
+  "imports_producer_arithmetic": false,
+  "method": "Independent binomial expansions, polynomial long division, explicit four-coordinate products, and original canonical cubic rows.",
+  "direct_factorizations": 21,
+  "maximum_control_degree": 20,
+  "rational_field_root_powers": 21,
+  "complete_seven_edge_nonsplit_columns": 10,
+  "integer_factor_bounds": 14,
+  "original_canonical_C_controls": 106,
+  "non_Lucas_integer_bound_controls": 1792,
+  "binary_lift_precisions": 64,
+  "rejected_certificate_mutations": [
+    "direct_factor_coefficient",
+    "shift_divisibility",
+    "index_bound_constant"
+  ],
+  "theorem_basis": "Prime-binomial constant terms, relative norms, the split-2 valuation, Galois descent, and homogeneous integer bounds.",
+  "newly_excluded_all_index_forms": 0,
+  "remaining_unresolved_seven_edge_forms": 204058308,
+  "certificate": "results/suffix_even_factors.json",
+  "certificate_sha256": "c496910f4e813983ddb0d9c81c87c47a2a11acb5869f488ff9ab392a26a1ce20",
+  "sources_sha256": {
+    "scripts/validate_suffix_even_factors.py": "c6212d162ae863386814628f55bb050b22ea5f2a9548c398b2b2f6846300fb23"
+  }
+}

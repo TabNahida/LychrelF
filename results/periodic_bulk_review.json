@@ -1,0 +1,61 @@
+{
+  "status": "independent_conceptual_review_and_targeted_checks_passed",
+  "review_document": "docs/periodic-bulk-review.md",
+  "implementation_sha256": "ca7fe28e77e75502e7a167d47676127992dff3b1f1dc35780e01310ff6ca8d25",
+  "sampled_states_checked": 598,
+  "exact_labelled_transitions_checked": 1424,
+  "post_overflow_successor_edges_checked": 2102,
+  "all_complementary_sum_cases_checked": 38,
+  "periodic_residue_successors_checked": 335,
+  "complete_graphs_enumerated": 0,
+  "per_base": [
+    {
+      "base": 2,
+      "sampled_states": 16,
+      "sampled_periodic_residues": 2,
+      "odd_part_b_squared_minus_one": 3
+    },
+    {
+      "base": 3,
+      "sampled_states": 51,
+      "sampled_periodic_residues": 0,
+      "odd_part_b_squared_minus_one": 1
+    },
+    {
+      "base": 17,
+      "sampled_states": 89,
+      "sampled_periodic_residues": 8,
+      "odd_part_b_squared_minus_one": 9
+    },
+    {
+      "base": 32,
+      "sampled_states": 88,
+      "sampled_periodic_residues": 69,
+      "odd_part_b_squared_minus_one": 1023
+    },
+    {
+      "base": 127,
+      "sampled_states": 89,
+      "sampled_periodic_residues": 43,
+      "odd_part_b_squared_minus_one": 63
+    },
+    {
+      "base": 128,
+      "sampled_states": 88,
+      "sampled_periodic_residues": 71,
+      "odd_part_b_squared_minus_one": 16383
+    },
+    {
+      "base": 1286,
+      "sampled_states": 88,
+      "sampled_periodic_residues": 71,
+      "odd_part_b_squared_minus_one": 1653795
+    },
+    {
+      "base": 1000003,
+      "sampled_states": 89,
+      "sampled_periodic_residues": 71,
+      "odd_part_b_squared_minus_one": 125000750001
+    }
+  ]
+}

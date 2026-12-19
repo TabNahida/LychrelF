@@ -1,0 +1,39 @@
+{
+  "status": "exceptional_fourth_entry_separate_researcher_review_passed",
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_direct_bindings": 2346,
+  "complete_layers_compared": 25,
+  "complete_stack_records_compared": 2688,
+  "complete_final_edges_compared": 928,
+  "middle_closed_terminals": 96,
+  "forced_center": 168506,
+  "actual_first_outgoing_carry": 1,
+  "required_first_outgoing_carry": 0,
+  "strict_digit_excess": 112323,
+  "global_D4_assumed": false,
+  "separate_researcher_from_package_author": true,
+  "producer_or_validator_imported": false,
+  "blocking_findings": [],
+  "mutation_controls_rejected": [
+    "omitted_terminal_stack",
+    "changed_center",
+    "wrong_required_carry"
+  ],
+  "ordinary_lychrel_construction_asserted": false,
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "docs/odd-valuation-three-exceptional-fourth-entry-review.md": "160882b3a6610f493dcd67b3e17156539b36df7372f243cef475fd323bae7e58",
+    "scripts/review_odd_valuation_three_exceptional_fourth_entry.py": "a5c76f6761ec6f6fd7a825ca7dbfe3fcee01c9c397240e9980add27dde29a080",
+    "results/odd_valuation_three_exceptional_fourth_entry_certificate.json.gz": "4245a8ffeeefcc610b87abcb5d4d3e6e2866a597954724a703b1500144a8afd4",
+    "docs/odd-valuation-three-exceptional-fourth-entry.md": "a7f196a52717c7e3d1e38500a3789b4860581e68664b7a00d98cd93f7f2c0897",
+    "scripts/certify_odd_valuation_three_exceptional_fourth_entry.py": "e57b06c703036059b733a0f17017c5b7b00844107367b24813eacafbc19ed031",
+    "scripts/validate_odd_valuation_three_exceptional_fourth_entry.py": "d962b69a09fac7ad46e1e3dac28c3a0972383d17d42e930dd1ad27531c1bcad2",
+    "results/odd_valuation_three_exceptional_fourth_entry_validation.json": "436b39803258cbb87db50cd4e8b618a34b26fa3809521d511ac1f341b899654b",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-valuation-three-fourth-entry-center-filter.md": "fce48c5c56d72ee5fddb511cc22266e420cc5a8e180adca17848b2ee652d03b0",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "docs/odd-higher-valuation-short-entry-review.md": "4dc338767708b87282d9b90893beb0cfd9cb98690a6c1d936b7cc44d9af0477c",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

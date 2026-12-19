@@ -1,0 +1,92 @@
+{
+  "status": "base122_recurrent_centers_independently_verified",
+  "checkpoint": "results/boundary_checkpoint_verification.json",
+  "checkpoint_sha256": "3015e952fde13693880779869aa6381cdb5f0268879d6986c647f6eff1a4a2bf",
+  "preserved_non_overview_bindings": 3122,
+  "prefix_layer_counts": [
+    [
+      243,
+      132,
+      1,
+      2
+    ],
+    [
+      486,
+      210,
+      2,
+      4
+    ],
+    [
+      972,
+      344,
+      4,
+      8
+    ],
+    [
+      1944,
+      596,
+      8,
+      16
+    ],
+    [
+      3888,
+      986,
+      878,
+      3352
+    ]
+  ],
+  "dead_prefix_quotient": {
+    "states": 1929,
+    "edges": 2658,
+    "maximum_rank": 27,
+    "departure_rank": 26,
+    "counts_and_maximum_ranks_by_prefix_length": [
+      [
+        1,
+        242,
+        6
+      ],
+      [
+        2,
+        241,
+        14
+      ],
+      [
+        3,
+        482,
+        21
+      ],
+      [
+        4,
+        964,
+        27
+      ]
+    ]
+  },
+  "literal_padding_controls": 30014,
+  "broad_boundary_sources": 366,
+  "broad_boundary_maximum_lifetimes": [
+    4,
+    73,
+    130
+  ],
+  "narrow_width_lifetime_bounds": [
+    109,
+    108,
+    107,
+    106,
+    105,
+    104,
+    103,
+    102,
+    101,
+    158
+  ],
+  "imports_producer_arithmetic": false,
+  "same_padded_seed_infinite_survival_equivalence": true,
+  "all_narrow_widths_through_nine_terminate": true,
+  "finite_center_infinite_orbit_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_recurrent_centers_certificate.json.gz",
+  "certificate_sha256": "7014917062224bfb6215a11a21e9f3f960bd0be7adf35e013d9cb5aa66782fa4"
+}

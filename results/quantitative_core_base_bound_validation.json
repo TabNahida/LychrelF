@@ -1,0 +1,16 @@
+{
+  "status": "independent_quantitative_core_base_bound_audit_passed",
+  "translation_assignments_checked": 256,
+  "quadratic_identities_checked": 3,
+  "symbolic_accepting_paths_checked": 65,
+  "symbolic_prefixes_checked": 246,
+  "saved_core_controls_checked": 71,
+  "integer_half_steps_checked": 544,
+  "sources_sha256": {
+    "scripts/validate_core_base_bounds.py": "4157e68b9cb73f9f9f51acfed12dc99ab7adf47b4b7891b226ea6b9d6f75a204",
+    "results/quantitative_core_base_bounds.json": "8b04497ad8e58633a13ff21fa795731d8a8d6f15582030dd772763e2048bff32",
+    "results/parametric_core_bases_width11.json": "b3b3cb7ca61b95ffdd3b8c4dbdcb7e4e2cc21b6ba8476c3d1aae8eb461a64e29",
+    "results/run_core_lifts.json": "4ae6ebca735075a07819b59a5d166f0b4378b98620eb12e8eebc354015ef1b7d"
+  },
+  "scope": "Independent finite constants, exact affine path/center reconstruction, and integer controls. The all-width theorem uses the induction and dyadic argument in the proof document."
+}

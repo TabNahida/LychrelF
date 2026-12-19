@@ -1,0 +1,18 @@
+{
+  "status": "independent_all_index_short_suffix_validation_passed",
+  "raw_column_cases": 1094,
+  "center_recurrence_groups": 502,
+  "odd_conic_divisors_and_lifting": 54,
+  "modular_states": 836,
+  "lifting_certificates": 42,
+  "negative_anchors": 37,
+  "norm_bound": 448,
+  "exact_candidate_replays": 4,
+  "integer_core_witnesses": 2,
+  "source_sha256": {
+    "results/dyadic_short_suffixes.json": "6f410167a4fcb38a1e0cf1bcbeb4a97f81f44b90aad44efb178226e19b8976eb",
+    "scripts/validate_dyadic_short_suffixes.py": "e6ee7dd11bc53e88b6cd5f8171dd9d459ee710bfffc23d45138f4426f919f216",
+    "docs/dyadic-short-suffixes.md": "b99e7b941a2b779a25cbb2b5f71a1003f138501134dff1a520e267055b2ed83b"
+  },
+  "scope": "Independent raw-column derivation of all cases, primitive conics, norm bounds, closed modular orbits, backward anchors, lifting identities, and finite integer replays. The all-index proof uses the documented divisibility and binomial arguments; no infinite claim is inferred from finite sampling."
+}

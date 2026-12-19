@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "family_samples": 40,
+  "family_exterior_widths": [
+    3,
+    7,
+    20
+  ],
+  "padded_integer_pair_cases": 6141,
+  "reset_recovery_integer_cases": 768,
+  "leading_one_core_cases": 1023,
+  "classified_initial_middles": 8191,
+  "classification_integer_pair_evaluations": 17326,
+  "normalized_cycles": 9,
+  "classification_totals": {
+    "first_carry_failure": 4159,
+    "reset": 2966,
+    "cycle": 1066,
+    "cap_incomplete": 0
+  },
+  "source_bindings_checked": 11,
+  "certificate_sha256": "cfad2c8d54dea46ec434d92413062f3320d8888656278f65f90d0f9a2eefcd54"
+}

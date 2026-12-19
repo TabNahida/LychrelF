@@ -1,0 +1,22 @@
+{
+  "status": "independent_all_index_joint_slice_and_uniform_reduction_controls_passed",
+  "all_index_excluded_slices": [
+    "m=1, all n>=0",
+    "m=2, all n>=0",
+    "n=2, all m>=0"
+  ],
+  "independently_rebuilt_suffixes_and_conics": 2,
+  "complete_modular_orbits": 5,
+  "complete_modular_states": 45,
+  "determinant_and_norm_operator_checks": true,
+  "strict_dual_norm_margins": 2,
+  "finite_control_indices_per_slice": 65,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_core_insertions.json": "9160165b989b2fac87589afb86b9385c2f19cde71de44ae2a178ebe334708abf",
+    "docs/joint-core-insertions.md": "e8235dc1475a30f161d2f4ede061a028331c81865384ddbbda151f9f86e976a9",
+    "scripts/joint_core_insertions_validate.py": "a729972d526099579f339d97a6257d8050eee1fa95c7cc3096799464197e5cd4",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619"
+  },
+  "scope": "The proof covers three infinite slices and an all-parameter determinant/norm reduction. The remaining two-dimensional region is not classified."
+}

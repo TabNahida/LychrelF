@@ -1,0 +1,104 @@
+{
+  "status": "base122_carry_normal_form_independently_verified",
+  "certificate": "results/base122_carry_normal_form_certificate.json.gz",
+  "certificate_sha256": "2c32ee1204d4503dc472638f131b7345f015688eb743bf3664d2b17401874de6",
+  "checkpoint": "results/periodic_checkpoint_verification.json",
+  "checkpoint_sha256": "d0b5b6106baafa716a9a7840fa93463c2beb4ae2879e1a311f6d18bdb4b8a68f",
+  "preserved_non_overview_bindings": 3544,
+  "raw_carry_states": 1952,
+  "complete_raw_columns": 474336,
+  "exceptional_columns": 1952,
+  "exceptional_source_alphabet": [
+    60,
+    121,
+    182
+  ],
+  "exception_counts": [
+    [
+      60,
+      false,
+      true,
+      488
+    ],
+    [
+      121,
+      true,
+      false,
+      488
+    ],
+    [
+      121,
+      true,
+      true,
+      488
+    ],
+    [
+      182,
+      false,
+      true,
+      488
+    ]
+  ],
+  "exterior_raw_columns": 486,
+  "exterior_domain_compatible_columns": 450,
+  "exterior_cyclic_symbols": 105,
+  "exterior_cyclic_labelled_arcs": 400,
+  "exterior_cycle_applies_to_every_positive_temporal_period": true,
+  "additive_conservation_variable_count": 2195,
+  "additive_conservation_rank": 2193,
+  "additive_conservation_real_nullity": 2,
+  "monotone_equality_class_counts": [
+    [
+      1924,
+      124
+    ],
+    [
+      565,
+      112
+    ],
+    [
+      477,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      21,
+      2
+    ]
+  ],
+  "monotone_common_row_class_size": 1932,
+  "imports_new_producer_arithmetic": false,
+  "arbitrary_period_spatial_extension_asserted": false,
+  "all_period_periodic_limits_excluded": false,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "schema": "base122-carry-normal-form-v1",
+  "base": 122,
+  "normalized_pending_digit": "r=k+e-f",
+  "normalized_output_identity": "y=242-r-r_next+123*(E-f)",
+  "exterior_root_codes": [
+    147,
+    171
+  ],
+  "exterior_recurrence": "z_next=113-2*z+121*f-D",
+  "exterior_next_normalized_pending": "r_next=112-z_next",
+  "exterior_cycle_requires_all_phases_in_broad_domain": true,
+  "finite_center_acceptance_inferred": false,
+  "additive_conservation_scope": "V(q_next)+W(y)=V(q)+W(x) on every legal raw column",
+  "nonconstant_real_additive_conservation_laws_excluded": true,
+  "monotone_potential_scope": "V(q_next)+W(y)<=V(q)+W(x) on every legal raw column",
+  "context_dependent_potentials_excluded": false,
+  "naive_pending_transfer": "-2*(2*I+T)^(-1)",
+  "naive_transfer_minimum_spectral_magnitude": [
+    2,
+    3
+  ],
+  "naive_transfer_maximum_spectral_magnitude": [
+    2,
+    1
+  ],
+  "naive_uniform_contraction_asserted": false
+}

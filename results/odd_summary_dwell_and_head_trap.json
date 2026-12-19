@@ -1,0 +1,322 @@
+{
+  "status": "summary_dwell_and_image_head_trap_verified",
+  "Z_dwell_bound": "2^(r-1)*(A0+1)<=m",
+  "H_low_head_dwell_bound": "2^(r-1)*(b-3-A0)<=m-2 when A0<=b-4",
+  "dwell_width_guard": "retained width at least two",
+  "image_head_trap_base_scope": "all odd b>=11",
+  "image_head_trap_maximum_further_defined_maps": 3,
+  "independent_integer_summary_and_Q": true,
+  "complete_controls": [
+    {
+      "base": 3,
+      "maximum_source_width": 6,
+      "counts": {
+        "complete_radial_profiles": 248,
+        "independent_summary_comparisons": 248,
+        "exact_head_drift_controls": 83
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 38
+        },
+        "H_below_b_minus_3": {}
+      },
+      "terminal_trap_defined_map_histogram": {}
+    },
+    {
+      "base": 5,
+      "maximum_source_width": 6,
+      "counts": {
+        "complete_radial_profiles": 1274,
+        "independent_summary_comparisons": 1274,
+        "exact_head_drift_controls": 531
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 184,
+          "2": 67
+        },
+        "H_below_b_minus_3": {}
+      },
+      "terminal_trap_defined_map_histogram": {}
+    },
+    {
+      "base": 7,
+      "maximum_source_width": 5,
+      "counts": {
+        "complete_radial_profiles": 1463,
+        "independent_summary_comparisons": 1463,
+        "exact_head_drift_controls": 642
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 201,
+          "2": 108
+        },
+        "H_below_b_minus_3": {
+          "1": 82
+        }
+      },
+      "terminal_trap_defined_map_histogram": {}
+    },
+    {
+      "base": 9,
+      "maximum_source_width": 5,
+      "counts": {
+        "complete_radial_profiles": 3069,
+        "independent_summary_comparisons": 3069,
+        "exact_head_drift_controls": 1396
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 409,
+          "2": 186,
+          "3": 83
+        },
+        "H_below_b_minus_3": {
+          "1": 241,
+          "2": 71
+        }
+      },
+      "terminal_trap_defined_map_histogram": {}
+    },
+    {
+      "base": 11,
+      "maximum_source_width": 5,
+      "counts": {
+        "complete_radial_profiles": 5555,
+        "independent_summary_comparisons": 5555,
+        "actual_image_terminal_traps": 269,
+        "zero_inward_carry_traps": 70,
+        "exact_head_drift_controls": 2574
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 730,
+          "2": 392,
+          "3": 134
+        },
+        "H_below_b_minus_3": {
+          "1": 480,
+          "2": 244
+        }
+      },
+      "terminal_trap_defined_map_histogram": {
+        "1": 143,
+        "2": 107,
+        "3": 19
+      }
+    },
+    {
+      "base": 19,
+      "maximum_source_width": 6,
+      "counts": {
+        "complete_radial_profiles": 78792,
+        "independent_summary_comparisons": 78792,
+        "actual_image_terminal_traps": 2135,
+        "zero_inward_carry_traps": 305,
+        "exact_head_drift_controls": 37811,
+        "actual_image_000011_transitions": 148,
+        "surviving_000011_zero_head_resets": 138
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 10131,
+          "2": 5315,
+          "3": 2184,
+          "4": 1012
+        },
+        "H_below_b_minus_3": {
+          "1": 8067,
+          "2": 4172,
+          "3": 2129
+        }
+      },
+      "terminal_trap_defined_map_histogram": {
+        "1": 1582,
+        "2": 553
+      }
+    },
+    {
+      "base": 35,
+      "maximum_source_width": 4,
+      "counts": {
+        "complete_radial_profiles": 7280,
+        "independent_summary_comparisons": 7280,
+        "actual_image_terminal_traps": 109,
+        "zero_inward_carry_traps": 12,
+        "exact_head_drift_controls": 3541,
+        "actual_image_000011_transitions": 5,
+        "surviving_000011_zero_head_resets": 5
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 919,
+          "2": 471,
+          "3": 215,
+          "4": 106,
+          "5": 48
+        },
+        "H_below_b_minus_3": {
+          "1": 815,
+          "2": 417,
+          "3": 210,
+          "4": 105
+        }
+      },
+      "terminal_trap_defined_map_histogram": {
+        "1": 91,
+        "2": 18
+      }
+    },
+    {
+      "base": 51,
+      "maximum_source_width": 3,
+      "counts": {
+        "complete_radial_profiles": 5303,
+        "independent_summary_comparisons": 5303,
+        "actual_image_terminal_traps": 55,
+        "zero_inward_carry_traps": 5,
+        "exact_head_drift_controls": 2585,
+        "actual_image_000011_transitions": 2,
+        "surviving_000011_zero_head_resets": 2
+      },
+      "dwell_histograms": {
+        "Z": {
+          "1": 663,
+          "2": 337,
+          "3": 158,
+          "4": 81,
+          "5": 48
+        },
+        "H_below_b_minus_3": {
+          "1": 611,
+          "2": 311,
+          "3": 156,
+          "4": 79,
+          "5": 25
+        }
+      },
+      "terminal_trap_defined_map_histogram": {
+        "1": 48,
+        "2": 7
+      }
+    }
+  ],
+  "terminal_witnesses": {
+    "3": {
+      "base": 11,
+      "predecessor_digits": [
+        2
+      ],
+      "defined_maps_after_image": 3,
+      "image_head_schedule_including_terminal": [
+        9,
+        9,
+        10,
+        11
+      ],
+      "image_states_digits": [
+        [
+          9,
+          0
+        ],
+        [
+          8,
+          8,
+          1
+        ],
+        [
+          9,
+          0,
+          9,
+          1
+        ],
+        [
+          10,
+          8,
+          8,
+          10,
+          1
+        ]
+      ]
+    },
+    "2": {
+      "base": 11,
+      "predecessor_digits": [
+        4,
+        0
+      ],
+      "defined_maps_after_image": 2,
+      "image_head_schedule_including_terminal": [
+        9,
+        10,
+        11
+      ],
+      "image_states_digits": [
+        [
+          9,
+          8,
+          0
+        ],
+        [
+          9,
+          0,
+          9,
+          1
+        ],
+        [
+          10,
+          8,
+          8,
+          10,
+          1
+        ]
+      ]
+    },
+    "1": {
+      "base": 11,
+      "predecessor_digits": [
+        4,
+        1,
+        0
+      ],
+      "defined_maps_after_image": 1,
+      "image_head_schedule_including_terminal": [
+        9,
+        10
+      ],
+      "image_states_digits": [
+        [
+          9,
+          4,
+          8,
+          0
+        ],
+        [
+          9,
+          4,
+          3,
+          8,
+          1
+        ]
+      ]
+    }
+  },
+  "unbounded_proof_is_documented_not_inferred_from_controls": true,
+  "eventual_H_only_infinite_orbit_requires_head_b_minus_3": true,
+  "surviving_actual_image_000011_transition_resets_head_to_zero": true,
+  "finite_seed_infinite_Q_orbit_constructed": false,
+  "arbitrary_Q_termination_proved": false,
+  "dwell_bound_optimality_asserted": false,
+  "full_return_horizon_exclusion_proved": false,
+  "ordinary_Lychrel_existence_asserted": false,
+  "source_sha256": {
+    "scripts/verify_odd_summary_dwell_and_head_trap.py": "6071a9a36440eed256de4bb8b145019764cadf8c995488117b7381aafe3bc900",
+    "docs/odd-summary-dwell-and-head-trap.md": "1bc6da32c0857a625eddd3c7c64576de5c95408e9b0643836e5227cdf43355e5",
+    "lychrelf/center_carry_summary.py": "934b2d0808dcf11d235b110eef87843d990508a400b486a943ffbbcbc30ff3b3",
+    "docs/odd-kernel-head-provenance.md": "9c71db9a7baf8cb93928307543d759048fa34a0ba47f69d1f1c13460c29c2da4",
+    "docs/odd-summary-image-provenance.md": "17aa83240b4543a93210ffdd4e12b803a6c143dbdbd7f05f2dc7cde108a5dd51",
+    "results/odd_summary_image_provenance.json": "55c0af738cdcd9b637f4ac4435f0774406c8c69198407f6b2d8e2cd1ac43ba1f"
+  }
+}

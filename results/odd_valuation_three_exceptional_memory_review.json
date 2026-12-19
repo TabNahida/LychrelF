@@ -1,0 +1,67 @@
+{
+  "status": "independent_mathematical_review_passed",
+  "unresolved_mathematical_gaps": [],
+  "wording_corrections_resolved_before_binding": [
+    "The inherited seed is introduced at the first critical site.",
+    "The gap-two sentence has no stray punctuation character."
+  ],
+  "independent_affine_prefix_audit": {
+    "raw_rows_by_layer": [
+      4,
+      4,
+      8
+    ],
+    "raw_state_domain_records": 16,
+    "direct_input_edges": 24,
+    "parameter_domain": [
+      3,
+      null
+    ],
+    "shared_package_prefix_solver_used": false
+  },
+  "mathematical_review": {
+    "changed_seed_and_signed_potential": "passed",
+    "unit_orbit_from_critical_membership": "passed",
+    "composite_Jacobi_order_equality": "passed",
+    "centered_gap_signs_and_constants": "passed",
+    "nonrepetition_and_complete_return_exclusion": "passed",
+    "weighted_gap_count_and_uniform_asymptotic": "passed",
+    "formal_memory_and_extinction_scope": "passed"
+  },
+  "author_saved_control_counts": {
+    "affine_prefix_layers": 3,
+    "affine_prefix_raw_rows": 16,
+    "affine_prefix_edges": 24,
+    "potential_inequalities": 16,
+    "centered_recurrence_identities": 96,
+    "unit_congruence_controls": 20,
+    "complete_return_negative_controls": 5
+  },
+  "historical_producer_or_whole_root_replay_performed": false,
+  "broad_modulus_scan_performed": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "universal_P1_extinction_asserted": false,
+  "baseline": "results/higher_valuation_checkpoint_verification.json",
+  "baseline_sha256": "75d9c9640863a8f67698bb08850a07855022e2c99a33ef1bc613dc810dc3a6e7",
+  "preserved_non_overview_bindings": 2269,
+  "source_sha256": {
+    "docs/odd-pulse-adaptive-memory-bound.md": "e08f2bd63357fbab4e2e660e991754b668bc510b1d07c5d665d1163a81f5934f",
+    "docs/odd-pulse-adaptive-memory-half-character.md": "13c0ee37de797a41323a313884554f2310695aad848a404cd0609202b45401f0",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-valuation-three-exceptional-memory-review.md": "2c1fbd7c74da034f9969a27be87b2fd5720354a2d69ae941a4c8741c3c03156f",
+    "docs/odd-valuation-three-exceptional-memory.md": "d7bf40c5105a96522a7b9778b96abf0565ad016d0233453af6e73d21ca50874a",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-valuation-three-memory-window.md": "de723e607a2d37b896a1d103977651a690de796f7dee980825ea664f7fd2b0be",
+    "results/higher_valuation_checkpoint_verification.json": "75d9c9640863a8f67698bb08850a07855022e2c99a33ef1bc613dc810dc3a6e7",
+    "results/odd_higher_valuation_entries_certificate.json.gz": "795496f50b071761395c47a1781b02f4f6e9b248f8e88df31a951e97d12dbb7b",
+    "results/odd_higher_valuation_entries_validation.json": "b4e79c4f8f0e52ac8ddd9a90f4d089a55ea46f002a42f2ba1649c8299524bee9",
+    "results/odd_valuation_three_exceptional_memory.json": "40dbe01633d72313b54db448030a7fe47d78ad8d7d5c877e812af791b99ffe50",
+    "results/odd_valuation_three_local_windows_validation.json": "af9f1ca53ea8640de8104b059be30da81ef9b8a8242117980b389cb501ad42d3",
+    "scripts/review_odd_valuation_three_exceptional_memory.py": "c9a852a2d0ae93130ca395048e520194f20d30ad65b4ca37303b5881c2e073f2",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "scripts/validate_odd_valuation_three_exceptional_memory.py": "0cb04ad0dbf0610763f795dc4fc25bb7287df90e6e3550e89b80e28e0ba71602"
+  }
+}

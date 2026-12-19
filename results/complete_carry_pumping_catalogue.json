@@ -1,0 +1,115 @@
+{
+  "status": "complete_all_repetition_controlled_catalogue_classification",
+  "template_count": 245322,
+  "original_base_at_every_repetition": 369,
+  "original_base_only_at_zero_repetitions": 244953,
+  "unresolved_templates": 0,
+  "historical_status_counts": {
+    "actual_state_loop": 369,
+    "norm_proves_only_zero_repetitions": 38,
+    "failed_prefix": 244900,
+    "repetition_budget": 15
+  },
+  "new_proof_partition": {
+    "base27026": [
+      [
+        131,
+        1,
+        1
+      ],
+      [
+        142,
+        2,
+        1
+      ]
+    ],
+    "base51326": [
+      [
+        179,
+        7,
+        1023
+      ]
+    ],
+    "base2_and_1106": [
+      [
+        77,
+        3,
+        971
+      ],
+      [
+        84,
+        4,
+        971
+      ],
+      [
+        118,
+        2,
+        1019
+      ],
+      [
+        118,
+        3,
+        1019
+      ],
+      [
+        121,
+        3,
+        971
+      ],
+      [
+        121,
+        4,
+        971
+      ],
+      [
+        128,
+        1,
+        1
+      ],
+      [
+        128,
+        2,
+        1
+      ],
+      [
+        140,
+        2,
+        1
+      ],
+      [
+        140,
+        3,
+        1
+      ],
+      [
+        146,
+        4,
+        971
+      ],
+      [
+        146,
+        5,
+        971
+      ]
+    ]
+  },
+  "all_historical_template_identities_checked": 245322,
+  "component_source_bindings_checked": 57,
+  "sources_and_artifacts_sha256": {
+    "results/width15_carry_pumping.json": "48a4d81e53a569427b5dc7f5bef381ad1ec67da01021cff06944dd20f19bd704",
+    "results/width15_carry_pumping_audit.json.gz": "da88b60609914de23f01e96227ae40636812fd54f630e553d41b3891ee2dbd86",
+    "results/width15_carry_pumping_validation.json": "fc97d8249aafb9131a3e31648b7e79ca6729f4203854a2bf897783bb646ec6d7",
+    "results/width15_carry_pumping_review.json": "3f4c83e884645c13eec113114e1bc8bc44b71ecf164c538b4b9847ac7135da24",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17",
+    "results/base27026_self_loop.json": "1a9deeae25416eebfe6ebe9c50df840c5ad34899345da13eb079e5687dccb8ae",
+    "results/base27026_self_loop_validation.json": "6d389a598fa1eae9af1661340c40bfe53c9ed49a86e1a6d6f63d7ff1b29568bd",
+    "results/base51326_self_loop.json": "3ee31726e36fb8d42c74f4f54af8fdaba7cd273e0f6b3a9bfea54caec50efe09",
+    "results/base51326_self_loop_validation.json": "44ed60f8738abb675b2964ab0a685a8128884fe5ae0c060d86cd952a21fcce2d",
+    "results/carry_pumping_remainder.json": "b47bf23f9b70873fa776cf2767e1e3b59b6f2bb2bd67d7bf683b6107b6d7fb38",
+    "results/carry_pumping_remainder_validation.json": "370bc6463cdae10d2bcf97307b22a38a73176bd9429b3ec993ae4d84c4dfd93f",
+    "docs/complete-carry-pumping-catalogue.md": "ecc1ff71e740f47e52e7a1dcfbec1f2ac2720ca04b26f61f18e3d5b9715b1367",
+    "scripts/integrate_carry_pumping_catalogue.py": "def924b4c54a3183292a44483db230a8e216c89409d79fc79ff363b77f7c02ad"
+  },
+  "conclusion": "No controlled template generates a different accepting base at any repetition count.",
+  "scope": "One chosen simple carry cycle repeated at one position of a frozen accepting path, with its original suffix. Arbitrary mixed/nested excursions, other prefixes, and unrestricted carry paths remain open. Component mathematical validators remain separate from this inventory integration."
+}

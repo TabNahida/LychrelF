@@ -1,0 +1,26 @@
+{
+  "status": "saved_positive_smt_models_verified_without_solver",
+  "query_status_counts": {
+    "unknown": 7,
+    "sat": 1
+  },
+  "models": [
+    {
+      "base": 2906,
+      "width": 16,
+      "half_steps_verified": 4
+    }
+  ],
+  "reconstructed_queries": 8,
+  "sources_sha256": {
+    "results/bounded_core_smt_initial_exploration.json": "91012eaf927f43541c107f2950d7d32a632fa51726df5d320ec73b0d76629974",
+    "results/bounded_core_smt_followup_exploration.json": "be00273f53539d0661475cc438639c6d72869731c9998fde12df4fc0abbe9301",
+    "results/bounded_core_smt_queries.json.gz": "942a86fed960704af9658e4c8eb10774e04c1729d90d41d1a27a919f691f151e",
+    "scripts/validate_bounded_core_smt.py": "b3447a2d3a0c85327a77a8c94322b00da214060ca5f374a5a80067c9de9a9ce2",
+    "scripts/probe_bounded_core_bases.py": "0be9a512bdd2b1fc17bcca187f9237cfcb7df8dd8e232b4f087c8febb43a6df5",
+    "lychrelf/bounded_core_smt.py": "3cb487a6c0efde31cd49144a217eaa299052d58d4c7c974dbd64c444bad019df",
+    "lychrelf/core_base_bounds.py": "2e75bff26bee9062bd3a9751237941a03386bd252e7cabe4ae5d73130a72ded8",
+    "docs/base2906-smt-family.md": "cb324ba389d119c410e9fd3c2af6f2f61c3188b49a3ca7c202ad9037bc0d5466"
+  },
+  "scope": "Positive integer witnesses only. The seven unknown queries imply no exclusion or complete classification."
+}

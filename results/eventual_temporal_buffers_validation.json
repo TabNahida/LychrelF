@@ -1,0 +1,519 @@
+{
+  "status": "eventual_temporal_buffers_independently_verified",
+  "preserved_non_overview_bindings": 1068,
+  "imports_new_producer_arithmetic": false,
+  "two_phase_graphs": [
+    {
+      "base": 3,
+      "states": 23,
+      "edges": 19,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 4,
+      "states": 14,
+      "edges": 15,
+      "cyclic_vertices": 3,
+      "complete": true
+    },
+    {
+      "base": 5,
+      "states": 14,
+      "edges": 10,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 6,
+      "states": 13,
+      "edges": 9,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 7,
+      "states": 94,
+      "edges": 90,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 8,
+      "states": 69,
+      "edges": 66,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 9,
+      "states": 67,
+      "edges": 63,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 10,
+      "states": 170,
+      "edges": 192,
+      "cyclic_vertices": 8,
+      "complete": true
+    },
+    {
+      "base": 11,
+      "states": 259,
+      "edges": 271,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 12,
+      "states": 60,
+      "edges": 62,
+      "cyclic_vertices": 8,
+      "complete": true
+    },
+    {
+      "base": 13,
+      "states": 42,
+      "edges": 38,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 14,
+      "states": 65,
+      "edges": 61,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 15,
+      "states": 147,
+      "edges": 143,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 16,
+      "states": 254,
+      "edges": 292,
+      "cyclic_vertices": 17,
+      "complete": true
+    },
+    {
+      "base": 17,
+      "states": 356,
+      "edges": 352,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 18,
+      "states": 78,
+      "edges": 79,
+      "cyclic_vertices": 6,
+      "complete": true
+    },
+    {
+      "base": 19,
+      "states": 542,
+      "edges": 602,
+      "cyclic_vertices": 3,
+      "complete": true
+    },
+    {
+      "base": 20,
+      "states": 592,
+      "edges": 588,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 21,
+      "states": 279,
+      "edges": 275,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 22,
+      "states": 134,
+      "edges": 135,
+      "cyclic_vertices": 7,
+      "complete": true
+    },
+    {
+      "base": 23,
+      "states": 739,
+      "edges": 735,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 24,
+      "states": 293,
+      "edges": 321,
+      "cyclic_vertices": 24,
+      "complete": true
+    },
+    {
+      "base": 25,
+      "states": 910,
+      "edges": 1050,
+      "cyclic_vertices": 32,
+      "complete": true
+    },
+    {
+      "base": 26,
+      "states": 602,
+      "edges": 714,
+      "cyclic_vertices": 36,
+      "complete": true
+    },
+    {
+      "base": 27,
+      "states": 991,
+      "edges": 1007,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 28,
+      "states": 494,
+      "edges": 495,
+      "cyclic_vertices": 5,
+      "complete": true
+    },
+    {
+      "base": 29,
+      "states": 3180,
+      "edges": 3320,
+      "cyclic_vertices": 42,
+      "complete": true
+    },
+    {
+      "base": 30,
+      "states": 73,
+      "edges": 69,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 31,
+      "states": 962,
+      "edges": 1054,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 32,
+      "states": 1185,
+      "edges": 1181,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 33,
+      "states": 86,
+      "edges": 82,
+      "cyclic_vertices": 0,
+      "complete": true
+    },
+    {
+      "base": 34,
+      "states": 486,
+      "edges": 487,
+      "cyclic_vertices": 19,
+      "complete": true
+    },
+    {
+      "base": 35,
+      "states": 3667,
+      "edges": 3915,
+      "cyclic_vertices": 36,
+      "complete": true
+    },
+    {
+      "base": 36,
+      "states": 209,
+      "edges": 205,
+      "cyclic_vertices": 0,
+      "complete": true
+    }
+  ],
+  "two_phase_ray_positive_bases": [
+    4,
+    10,
+    12,
+    16,
+    18,
+    19,
+    22,
+    24,
+    25,
+    26,
+    28,
+    29,
+    34,
+    35
+  ],
+  "new_unbounded_finite_plateau_bases": [
+    19,
+    24,
+    25,
+    26,
+    29,
+    35
+  ],
+  "odd_bases_with_unbounded_finite_plateaus": [
+    19,
+    25,
+    29,
+    35
+  ],
+  "buffer_graphs": [
+    {
+      "base": 19,
+      "phase": 0,
+      "states": 82,
+      "edges": 84,
+      "incorrect_edges": 43,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 19,
+      "phase": 1,
+      "states": 78,
+      "edges": 80,
+      "incorrect_edges": 42,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    },
+    {
+      "base": 24,
+      "phase": 0,
+      "states": 46,
+      "edges": 48,
+      "incorrect_edges": 24,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 24,
+      "phase": 1,
+      "states": 42,
+      "edges": 44,
+      "incorrect_edges": 22,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 25,
+      "phase": 0,
+      "states": 78,
+      "edges": 80,
+      "incorrect_edges": 40,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    },
+    {
+      "base": 25,
+      "phase": 1,
+      "states": 82,
+      "edges": 84,
+      "incorrect_edges": 43,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 26,
+      "phase": 0,
+      "states": 54,
+      "edges": 56,
+      "incorrect_edges": 28,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 26,
+      "phase": 1,
+      "states": 58,
+      "edges": 60,
+      "incorrect_edges": 30,
+      "maximum_pairs_after_incorrect_output": 0,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 29,
+      "phase": 0,
+      "states": 54,
+      "edges": 56,
+      "incorrect_edges": 28,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    },
+    {
+      "base": 29,
+      "phase": 1,
+      "states": 50,
+      "edges": 52,
+      "incorrect_edges": 26,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    },
+    {
+      "base": 35,
+      "phase": 0,
+      "states": 158,
+      "edges": 160,
+      "incorrect_edges": 81,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    },
+    {
+      "base": 35,
+      "phase": 1,
+      "states": 154,
+      "edges": 156,
+      "incorrect_edges": 78,
+      "maximum_pairs_after_incorrect_output": 1,
+      "prefix_pairs_lost_per_map": 2
+    }
+  ],
+  "base19_growth_return_restriction": {
+    "modulus": 18,
+    "six_map_affine_multiplier": 10,
+    "six_map_affine_constant": 12,
+    "tail_sum": 60,
+    "necessary_map_period_divisible_by": 18,
+    "sufficiency_asserted": false
+  },
+  "base19_center_probe": {
+    "radial_centers_checked": 78793,
+    "transitions": 8,
+    "center_preserving_transitions": 0,
+    "independent_literal_replay_performed": true,
+    "input_tail_copies": 2,
+    "all_tail_counts_asserted": false
+  },
+  "finite_controls": {
+    "one_step_split_and_center_controls": 7296,
+    "guaranteed_maps_replayed": 345,
+    "finite_lifetimes": [
+      {
+        "base": 19,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          91,
+          117,
+          165,
+          309
+        ]
+      },
+      {
+        "base": 24,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          113,
+          211,
+          341,
+          628
+        ]
+      },
+      {
+        "base": 25,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          130,
+          216,
+          281,
+          464
+        ]
+      },
+      {
+        "base": 26,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          95,
+          234,
+          321,
+          665
+        ]
+      },
+      {
+        "base": 29,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          85,
+          112,
+          206,
+          314
+        ]
+      },
+      {
+        "base": 35,
+        "tail_repetitions": [
+          1,
+          2,
+          4,
+          8
+        ],
+        "phase": 0,
+        "center_digit": 0,
+        "lifetimes": [
+          334,
+          476,
+          857,
+          1535
+        ]
+      }
+    ],
+    "lifetime_extrapolation_used": false
+  },
+  "arbitrary_finite_centers_and_digit_splits": true,
+  "temporal_period_one_excluded_in_new_bases": true,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "all_odd_base_core_termination_asserted": false,
+  "certificate": "results/eventual_temporal_buffers_certificate.json.gz",
+  "certificate_sha256": "deb223857388bfe11db19eaf7978cc5662fafec243d5f64f03ffa2bb52121479",
+  "checkpoint": "results/radial_checkpoint_verification.json",
+  "checkpoint_sha256": "1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c"
+}

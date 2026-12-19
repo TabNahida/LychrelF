@@ -1,0 +1,40 @@
+{
+  "status": "dyadic_suffix_nondegeneracy_independent_validation_passed",
+  "source_sha256": {
+    "results/dyadic_suffix_nondegeneracy.json": "28725e2a91ad1e7ebd17b66583be559c71f8cd2352ff526f5863d4f11561b9ee",
+    "scripts/validate_dyadic_suffix_nondegeneracy.py": "a3dcb665a45c7c7cca8907929bb91ac6a01897a611bb6416df69e22bf2055d17",
+    "docs/dyadic-suffix-nondegeneracy.md": "b0e57111497d657448619011de3114ace29c2a28e88bdfc89b0264ee79721f3b"
+  },
+  "local_identity_checks": {
+    "all_carry_edges": 65536,
+    "odd_terminals": 64,
+    "even_terminals": 1024
+  },
+  "symbolic_induction_checks": {
+    "quadratic_basis_checks": 3,
+    "mod_three_offset_pairs": 3,
+    "odd_initial_norm": 60,
+    "even_initial_norm": 240
+  },
+  "finite_transcription_controls": {
+    "zero_edge_odd": 1,
+    "one_edge": 68,
+    "two_edges": 17408,
+    "total_actual_center_forms": 17477,
+    "abstract_zero_conic_counterexample": [
+      11,
+      -14,
+      7,
+      -2
+    ]
+  },
+  "saved_certificate_checks": {
+    "independently_reconstructed_control_records": 17477,
+    "independently_reconstructed_conic_substitutions": 52431,
+    "ordered_control_records_digest_matches": true
+  },
+  "suffix_length_cutoff": null,
+  "hierarchy_index_cutoff": null,
+  "base_cutoff": null,
+  "proof_scope": "Every genuine finite odd/even center suffix from carry 00001100; even suffixes need at least one edge. No digit-feasibility premise is used. Raw Z has exactly 3-adic valuation two; the primitive canonical conic has nonzero Z coprime to three. Divisor target finiteness does not itself settle recurrence target hits or the unbounded language of all suffixes."
+}

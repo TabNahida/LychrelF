@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "imports_owner_arithmetic": false,
+  "graph": {
+    "complete_states": 285,
+    "complete_edges": 359,
+    "first_row_states": 44,
+    "center_completions_checked": 855,
+    "single_bit_cases_checked": 16,
+    "reachable_self_loops": [
+      [
+        233,
+        226,
+        41,
+        1
+      ],
+      [
+        234,
+        225,
+        42,
+        0
+      ]
+    ]
+  },
+  "identities": {
+    "full_integer_identity_controls": 2047,
+    "prefix_outcomes": {
+      "completed": 298,
+      "exit_14": 1473,
+      "exit_16": 63,
+      "exit_18": 142,
+      "exit_19": 71
+    }
+  },
+  "sharpness": {
+    "positive_reduced_control": [
+      2,
+      6
+    ],
+    "two_zero_guard_counterexample": [
+      44,
+      11
+    ]
+  },
+  "source_bindings_checked": 9,
+  "certificate_sha256": "2d8d7783b347da5dab04be7ece81a8cb8dba0608b3783eec3994ed11ca0c3d95"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "test_scope": "focused tests of the three added packages",
+  "modules": [
+    "tests.test_odd_prime_power_families",
+    "tests.test_odd_pulse_memory",
+    "tests.test_base122_period_ten"
+  ],
+  "tests": 28,
+  "unittest_seconds": 17.595,
+  "wrapper_seconds": 17.69438596799955,
+  "inherited_full_suite_tests": 1254,
+  "inherited_suite_rerun": false,
+  "baseline": "results/spatial_reset_checkpoint_verification.json",
+  "baseline_sha256": "eab7582a57cd3d67a8d9478443d307d19bf8fb244c279df3481cc3f0eaa849ac",
+  "tested_inputs_sha256": {
+    "docs/base122-period-ten.md": "5d8feef23c02d143f163027d993ff7e9d32a846f4d1a63cef3db897543d008ec",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "lychrelf/base122_period_ten.py": "da0a45e3596632291a601c8998ddfe7a1b9005ccc87954f113c59d968a3fb5ca",
+    "lychrelf/odd_prime_power_families.py": "6ecc7109aca425c81416120c74c117a6edfa52217c1c7a3de5c69c515af3ca50",
+    "lychrelf/odd_pulse_memory.py": "1636f2c648926fa4f879662970e016271d89e66284ea156be10cb0d52823bb66",
+    "results/base122_period_ten_certificate.json.gz": "36894f933cb844aaed3b67ca6c0c6986d03831e9258cde810c9d7a0c6fb2203c",
+    "results/base122_period_ten_graph.bin.gz": "709820597f3d9a954f20bd1501ce9b3fa96a9556e26cb05f2563bf671b42d117",
+    "results/odd_prime_power_families_certificate.json": "a8b7f975f82edf37bb7289a8a0b7148ffa67aa3e338e0655094a1431648b7250",
+    "results/odd_pulse_memory_certificate.json.gz": "812b2f22dfa20839de28a1a4a8fc80b2c8c82a71ae8543d6a9bcf78e37f7e617",
+    "scripts/base122_period_ten_checker.cpp": "a335c723840ebcd0fd665549f6278709f4fe604372c989280bce124a1a19e586",
+    "scripts/base122_period_ten_graph.cpp": "2be48ce9be78c798826499b8c3f26e9e0dd5140dd1dd8cd2e4442513aa2a2f07",
+    "scripts/certify_base122_period_ten.py": "d711b6ffad08cab01c98518bedb080855f102acfb81999072c2466dd33cca10c",
+    "scripts/certify_odd_prime_power_families.py": "83830d8951cb946df833e8465c5052848c30c81e3583d18c2316194d3d66bafc",
+    "scripts/certify_odd_pulse_memory.py": "f326680ab0aeece198a24731f36057e692dfffa1cb2d8575df6b6851d6067347",
+    "scripts/validate_base122_period_ten.py": "542f9e5af046aae34f20865ff996cda1bc644093a7b1e61ed0fea7689b3a2ba9",
+    "scripts/validate_odd_prime_power_families.py": "1e431ab4bcf2e289b3181254972ca976f7cac0d1c8f9137bb6ae19dec43455a7",
+    "scripts/validate_odd_pulse_memory.py": "ae0d05f313977d58ffbcd4ef2cbb3374063499a4085471923e05f48ad3147d06",
+    "tests/test_base122_period_ten.py": "56bd8545956285314c1bb871d37f0df445a598ffdff2fb516809748ae9fb9af5",
+    "tests/test_odd_prime_power_families.py": "baa3b9112683cbcb1b647660b860b9702d1ee467276cf362766c7a04474f8d36",
+    "tests/test_odd_pulse_memory.py": "c0066c10608f19162fe36027524aeb945344df08c6a6a7d5555d16ffea0e88a4"
+  },
+  "log": "results/prime_pulse_checkpoint_tests.log",
+  "log_sha256": "aad1415deb813803914404d8ea04750807229bc58637d5bf8286787a822c650a"
+}

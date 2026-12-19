@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "isolated_pulses": [
+    {
+      "width": 3,
+      "candidates": 16,
+      "macro_edges": 54,
+      "closure_states_checked": 54,
+      "retained": 4
+    },
+    {
+      "width": 4,
+      "candidates": 16,
+      "macro_edges": 40,
+      "closure_states_checked": 57,
+      "retained": 6
+    },
+    {
+      "width": 5,
+      "candidates": 24,
+      "macro_edges": 53,
+      "closure_states_checked": 150,
+      "retained": 5
+    },
+    {
+      "width": 6,
+      "candidates": 20,
+      "macro_edges": 27,
+      "closure_states_checked": 151,
+      "retained": 3
+    },
+    {
+      "width": 7,
+      "candidates": 12,
+      "macro_edges": 7,
+      "closure_states_checked": 142,
+      "retained": 1
+    }
+  ],
+  "double_pulse_clusters": [
+    {
+      "width": 3,
+      "candidates": 16,
+      "macro_edges": 31,
+      "closure_states_checked": 31,
+      "retained": 4
+    },
+    {
+      "width": 4,
+      "candidates": 16,
+      "macro_edges": 57,
+      "closure_states_checked": 125,
+      "retained": 4
+    },
+    {
+      "width": 5,
+      "candidates": 16,
+      "macro_edges": 32,
+      "closure_states_checked": 204,
+      "retained": 2
+    },
+    {
+      "width": 6,
+      "candidates": 8,
+      "macro_edges": 8,
+      "closure_states_checked": 305,
+      "retained": 1
+    },
+    {
+      "width": 7,
+      "candidates": 4,
+      "macro_edges": 0,
+      "closure_states_checked": 149,
+      "retained": 0
+    }
+  ],
+  "alternating_positive_control": [
+    {
+      "width": 3,
+      "candidates": 16,
+      "macro_edges": 39,
+      "closure_states_checked": 39,
+      "retained": 2
+    },
+    {
+      "width": 4,
+      "candidates": 8,
+      "macro_edges": 18,
+      "closure_states_checked": 76,
+      "retained": 3
+    },
+    {
+      "width": 5,
+      "candidates": 12,
+      "macro_edges": 43,
+      "closure_states_checked": 149,
+      "retained": 3
+    },
+    {
+      "width": 6,
+      "candidates": 12,
+      "macro_edges": 43,
+      "closure_states_checked": 149,
+      "retained": 3
+    },
+    {
+      "width": 7,
+      "candidates": 12,
+      "macro_edges": 43,
+      "closure_states_checked": 149,
+      "retained": 3
+    }
+  ],
+  "triple_D": {
+    "width": 3,
+    "even_low_sources": 16,
+    "D_cubed_edges": 0
+  },
+  "mixed_language_counterexample": {
+    "width": 7,
+    "steps": 16,
+    "closed": true,
+    "scope": "Formal local cycle; no infinite trajectory claimed."
+  },
+  "certificate_sha256": "77de7e268e653e027cacb4c67dcba4cfb28f0741f63c4cdc66239814be42d13c",
+  "validator_sha256": "826acee340e898ecf1e34c05bed9d1e6fdcb84dbc2081bcdc5d599bbea5b0f49"
+}

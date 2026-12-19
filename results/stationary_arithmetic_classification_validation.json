@@ -1,0 +1,992 @@
+{
+  "status": "stationary_arithmetic_classification_independently_verified",
+  "certificate": "results/stationary_arithmetic_classification_certificate.json.gz",
+  "certificate_sha256": "cecf0cbc1ff5510c7f4c12624d6feb0a8a15c610dca51f4f29b2bc90d3bc8f1c",
+  "source_hashes": {
+    "scripts/validate_stationary_arithmetic_classification.py": "79dcbb507cc11440c0fe8a7a271a91365d3d5f830926595d1c7c4abf0fd6a227",
+    "scripts/validate_stationary_base_family.py": "af173eb52e7d328fa3692d9395718f7ed970810f1af3f2763dc77a1e84aee7a8",
+    "scripts/validate_stationary_plateau_buffers.py": "886a57c215816397297fc08e7e7329952f7b0e668ac17205f8556b91787a2055",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  },
+  "checkpoint": "results/radial_checkpoint_verification.json",
+  "checkpoint_sha256": "1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c",
+  "preserved_non_overview_bindings": 1068,
+  "all_odd_bases_stationary_ray_excluded": true,
+  "even_stationary_ray_iff_three_not_signed_power_two": true,
+  "classification_modulus_formula": "2b+7",
+  "all_positive_even_bases_have_robust_buffers": true,
+  "arbitrary_finite_centers_and_digit_splits": true,
+  "prefix_pairs_lost_per_map": 1,
+  "complete_stationary_transducer_classification_asserted": true,
+  "all_plateau_mechanisms_classified": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "symbolic_verification": {
+    "live_state_classification": {
+      "complete_inward_bit_cells": 128,
+      "feasible_cells": 44,
+      "infeasible_cells": 84,
+      "rational_witnesses_checked": 188
+    },
+    "even_edge_existence": {
+      "integer_parameter_cells": 24,
+      "feasible_cells": 12,
+      "infeasible_cells": 12,
+      "integer_rounding_cuts_checked": 201,
+      "rational_witnesses_checked": 204
+    },
+    "exceptional_edges": {
+      "exceptional_affine_edges": 8,
+      "unbounded_digit_ranges_checked": true
+    },
+    "modular_identities": {
+      "ordinary_modular_identities": 32,
+      "odd_trap_identities": 3,
+      "even_shortcut_and_obstruction_identities": 5,
+      "unbounded_interval_partitions_checked": true,
+      "finite_parameter_cutoff_used": false
+    }
+  },
+  "fixed_graphs": [
+    {
+      "base": 2,
+      "states": 3,
+      "edges": 1,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 3,
+      "states": 11,
+      "edges": 9,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 4,
+      "states": 8,
+      "edges": 9,
+      "cyclic_vertices": 3,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 5,
+      "states": 8,
+      "edges": 6,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 6,
+      "states": 7,
+      "edges": 5,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 7,
+      "states": 14,
+      "edges": 12,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 8,
+      "states": 21,
+      "edges": 20,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 9,
+      "states": 29,
+      "edges": 27,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 10,
+      "states": 26,
+      "edges": 28,
+      "cyclic_vertices": 8,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 11,
+      "states": 43,
+      "edges": 41,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 12,
+      "states": 24,
+      "edges": 26,
+      "cyclic_vertices": 8,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 13,
+      "states": 12,
+      "edges": 10,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 14,
+      "states": 11,
+      "edges": 9,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 15,
+      "states": 59,
+      "edges": 57,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 16,
+      "states": 38,
+      "edges": 40,
+      "cyclic_vertices": 11,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 17,
+      "states": 30,
+      "edges": 28,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 18,
+      "states": 20,
+      "edges": 21,
+      "cyclic_vertices": 6,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 19,
+      "states": 40,
+      "edges": 38,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 20,
+      "states": 66,
+      "edges": 64,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 21,
+      "states": 71,
+      "edges": 69,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 22,
+      "states": 24,
+      "edges": 25,
+      "cyclic_vertices": 7,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 23,
+      "states": 91,
+      "edges": 89,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 24,
+      "states": 43,
+      "edges": 41,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 25,
+      "states": 28,
+      "edges": 26,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 26,
+      "states": 74,
+      "edges": 72,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 27,
+      "states": 107,
+      "edges": 105,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 28,
+      "states": 16,
+      "edges": 17,
+      "cyclic_vertices": 5,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 29,
+      "states": 16,
+      "edges": 14,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 30,
+      "states": 15,
+      "edges": 13,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 31,
+      "states": 78,
+      "edges": 76,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 32,
+      "states": 55,
+      "edges": 53,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 33,
+      "states": 28,
+      "edges": 26,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 34,
+      "states": 72,
+      "edges": 73,
+      "cyclic_vertices": 19,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 35,
+      "states": 107,
+      "edges": 105,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 36,
+      "states": 31,
+      "edges": 29,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 37,
+      "states": 98,
+      "edges": 96,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 38,
+      "states": 113,
+      "edges": 112,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 39,
+      "states": 24,
+      "edges": 22,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 40,
+      "states": 102,
+      "edges": 104,
+      "cyclic_vertices": 27,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 41,
+      "states": 36,
+      "edges": 34,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 42,
+      "states": 40,
+      "edges": 41,
+      "cyclic_vertices": 11,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 43,
+      "states": 32,
+      "edges": 30,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 44,
+      "states": 115,
+      "edges": 113,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 45,
+      "states": 85,
+      "edges": 83,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 46,
+      "states": 52,
+      "edges": 53,
+      "cyclic_vertices": 14,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 47,
+      "states": 187,
+      "edges": 185,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 48,
+      "states": 27,
+      "edges": 25,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 49,
+      "states": 40,
+      "edges": 38,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 50,
+      "states": 59,
+      "edges": 57,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 51,
+      "states": 64,
+      "edges": 62,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 52,
+      "states": 134,
+      "edges": 136,
+      "cyclic_vertices": 35,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 53,
+      "states": 48,
+      "edges": 46,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 54,
+      "states": 67,
+      "edges": 65,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 55,
+      "states": 40,
+      "edges": 38,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 56,
+      "states": 88,
+      "edges": 89,
+      "cyclic_vertices": 23,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 57,
+      "states": 207,
+      "edges": 205,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 58,
+      "states": 70,
+      "edges": 72,
+      "cyclic_vertices": 19,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 59,
+      "states": 189,
+      "edges": 187,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 60,
+      "states": 40,
+      "edges": 42,
+      "cyclic_vertices": 12,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 61,
+      "states": 20,
+      "edges": 18,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 62,
+      "states": 19,
+      "edges": 17,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 63,
+      "states": 62,
+      "edges": 60,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 64,
+      "states": 136,
+      "edges": 137,
+      "cyclic_vertices": 35,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 65,
+      "states": 128,
+      "edges": 126,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 66,
+      "states": 154,
+      "edges": 152,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 67,
+      "states": 174,
+      "edges": 172,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 68,
+      "states": 103,
+      "edges": 101,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 69,
+      "states": 48,
+      "edges": 46,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 70,
+      "states": 158,
+      "edges": 160,
+      "cyclic_vertices": 41,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 71,
+      "states": 283,
+      "edges": 281,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 72,
+      "states": 104,
+      "edges": 106,
+      "cyclic_vertices": 28,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 73,
+      "states": 88,
+      "edges": 86,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 74,
+      "states": 72,
+      "edges": 73,
+      "cyclic_vertices": 19,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 75,
+      "states": 96,
+      "edges": 94,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 76,
+      "states": 198,
+      "edges": 200,
+      "cyclic_vertices": 51,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 77,
+      "states": 122,
+      "edges": 120,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 78,
+      "states": 69,
+      "edges": 68,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 79,
+      "states": 72,
+      "edges": 70,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 80,
+      "states": 182,
+      "edges": 180,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 81,
+      "states": 299,
+      "edges": 297,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 82,
+      "states": 28,
+      "edges": 29,
+      "cyclic_vertices": 8,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 83,
+      "states": 331,
+      "edges": 329,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 84,
+      "states": 59,
+      "edges": 57,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 85,
+      "states": 108,
+      "edges": 106,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 86,
+      "states": 67,
+      "edges": 65,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 87,
+      "states": 347,
+      "edges": 345,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 88,
+      "states": 230,
+      "edges": 232,
+      "cyclic_vertices": 59,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 89,
+      "states": 64,
+      "edges": 62,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 90,
+      "states": 152,
+      "edges": 153,
+      "cyclic_vertices": 39,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 91,
+      "states": 64,
+      "edges": 62,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 92,
+      "states": 346,
+      "edges": 344,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 93,
+      "states": 181,
+      "edges": 179,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 94,
+      "states": 40,
+      "edges": 41,
+      "cyclic_vertices": 11,
+      "stationary_radial_ray_excluded": false
+    },
+    {
+      "base": 95,
+      "states": 379,
+      "edges": 377,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    },
+    {
+      "base": 96,
+      "states": 330,
+      "edges": 328,
+      "cyclic_vertices": 0,
+      "stationary_radial_ray_excluded": true
+    }
+  ],
+  "finite_positive_buffers": [
+    {
+      "base": 4,
+      "modulus": 15,
+      "root_period": 3,
+      "phase_states": 12,
+      "phase_edges": 12,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 10,
+      "modulus": 27,
+      "root_period": 8,
+      "phase_states": 32,
+      "phase_edges": 32,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 12,
+      "modulus": 31,
+      "root_period": 8,
+      "phase_states": 32,
+      "phase_edges": 32,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 16,
+      "modulus": 39,
+      "root_period": 11,
+      "phase_states": 44,
+      "phase_edges": 44,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 18,
+      "modulus": 43,
+      "root_period": 6,
+      "phase_states": 24,
+      "phase_edges": 24,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 22,
+      "modulus": 51,
+      "root_period": 7,
+      "phase_states": 28,
+      "phase_edges": 28,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 28,
+      "modulus": 63,
+      "root_period": 5,
+      "phase_states": 20,
+      "phase_edges": 20,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 34,
+      "modulus": 75,
+      "root_period": 19,
+      "phase_states": 76,
+      "phase_edges": 76,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 40,
+      "modulus": 87,
+      "root_period": 27,
+      "phase_states": 108,
+      "phase_edges": 108,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 42,
+      "modulus": 91,
+      "root_period": 11,
+      "phase_states": 44,
+      "phase_edges": 44,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 46,
+      "modulus": 99,
+      "root_period": 14,
+      "phase_states": 56,
+      "phase_edges": 56,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 52,
+      "modulus": 111,
+      "root_period": 35,
+      "phase_states": 140,
+      "phase_edges": 140,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 56,
+      "modulus": 119,
+      "root_period": 23,
+      "phase_states": 92,
+      "phase_edges": 92,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 58,
+      "modulus": 123,
+      "root_period": 19,
+      "phase_states": 76,
+      "phase_edges": 76,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 60,
+      "modulus": 127,
+      "root_period": 12,
+      "phase_states": 48,
+      "phase_edges": 48,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 64,
+      "modulus": 135,
+      "root_period": 35,
+      "phase_states": 140,
+      "phase_edges": 140,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 70,
+      "modulus": 147,
+      "root_period": 41,
+      "phase_states": 164,
+      "phase_edges": 164,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 72,
+      "modulus": 151,
+      "root_period": 28,
+      "phase_states": 112,
+      "phase_edges": 112,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 74,
+      "modulus": 155,
+      "root_period": 19,
+      "phase_states": 76,
+      "phase_edges": 76,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 76,
+      "modulus": 159,
+      "root_period": 51,
+      "phase_states": 204,
+      "phase_edges": 204,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 82,
+      "modulus": 171,
+      "root_period": 8,
+      "phase_states": 32,
+      "phase_edges": 32,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 88,
+      "modulus": 183,
+      "root_period": 59,
+      "phase_states": 236,
+      "phase_edges": 236,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 90,
+      "modulus": 187,
+      "root_period": 39,
+      "phase_states": 156,
+      "phase_edges": 156,
+      "prefix_pairs_lost_per_map": 1
+    },
+    {
+      "base": 94,
+      "modulus": 195,
+      "root_period": 11,
+      "phase_states": 44,
+      "phase_edges": 44,
+      "prefix_pairs_lost_per_map": 1
+    }
+  ],
+  "positive_even_bases_in_census": [
+    4,
+    10,
+    12,
+    16,
+    18,
+    22,
+    28,
+    34,
+    40,
+    42,
+    46,
+    52,
+    56,
+    58,
+    60,
+    64,
+    70,
+    72,
+    74,
+    76,
+    82,
+    88,
+    90,
+    94
+  ],
+  "sufficient_progressions": [
+    {
+      "base_residue": 4,
+      "base_modulus": 6,
+      "divisor_of_classification_modulus": 3,
+      "signed_powers_of_two": [
+        1,
+        2
+      ]
+    },
+    {
+      "base_residue": 12,
+      "base_modulus": 62,
+      "divisor_of_classification_modulus": 31,
+      "signed_powers_of_two": [
+        1,
+        2,
+        4,
+        8,
+        15,
+        16,
+        23,
+        27,
+        29,
+        30
+      ]
+    },
+    {
+      "base_residue": 18,
+      "base_modulus": 86,
+      "divisor_of_classification_modulus": 43,
+      "signed_powers_of_two": [
+        1,
+        2,
+        4,
+        8,
+        11,
+        16,
+        21,
+        22,
+        27,
+        32,
+        35,
+        39,
+        41,
+        42
+      ]
+    }
+  ],
+  "finite_controls": {
+    "finite_center_and_split_controls": 864,
+    "guaranteed_maps_replayed": 1022,
+    "finite_controls_used_as_unbounded_proof": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "base122_branch_runs_independently_verified",
+  "checkpoint": "results/ancestry_checkpoint_verification.json",
+  "checkpoint_sha256": "0d8aa378323b3cd5f47762c8a2a0854c0653da2178a663cf9d7feb7c6ea40aed",
+  "preserved_non_overview_bindings": 3292,
+  "broad_only_quotient": {
+    "vertices": 370,
+    "edges": 492,
+    "maximum_run": 10
+  },
+  "literal_maps_replayed": 248,
+  "literal_states_replayed": 251,
+  "sharp_broad_only_run": 10,
+  "rank_zero_narrow_witness_run": 24,
+  "rank_one_narrow_counterexample_run": 95,
+  "new_producer_arithmetic_imported": false,
+  "all_broad_orbits_terminate_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_branch_runs_certificate.json.gz",
+  "certificate_sha256": "26bb682831a312d6ef04b69fec61bccda37cb68467f549edbc1c093b94cc8c0b"
+}

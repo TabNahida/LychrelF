@@ -1,0 +1,187 @@
+{
+  "status": "independent_base19_persistent_head_stability_verified",
+  "base": 19,
+  "standard_library_only": true,
+  "producer_or_summary_api_imported": false,
+  "producer_results_used_to_construct_or_select_graphs": false,
+  "all_raw_terminal_states_accept": true,
+  "both_additions_rebuilt_from_raw_digit_and_carry_equations": true,
+  "initial_six_to_five_restriction_independently_reconstructed": true,
+  "all_four_layers_compared_in_full": true,
+  "pruning_uses_independent_reverse_outdegree_algorithm": true,
+  "all_producer_source_bindings_current": true,
+  "producer_source_bindings_checked": 8,
+  "all_radius5_survivor_edges_target_stationary_prefix": true,
+  "infinite_tail_pruning_and_radius_extension_argument_reviewed": true,
+  "all_width_temporal_stripping_and_normal_form_argument_reviewed": true,
+  "normal_form_exact_stationary_shell_only_claimed_from_time_two": true,
+  "arbitrary_graph_paths_claimed_attained": false,
+  "all_odd_bases_stationarity_claimed": false,
+  "universal_Q_termination_or_ordinary_Lychrel_existence_claimed": false,
+  "initial_second_pair_successors_with_persistent_head": {
+    "23": [
+      23,
+      24
+    ],
+    "24": [
+      25,
+      26
+    ],
+    "25": [
+      27,
+      28
+    ],
+    "26": [
+      29,
+      30
+    ],
+    "27": [
+      31,
+      32
+    ],
+    "32": [
+      23,
+      24
+    ]
+  },
+  "initial_six_to_six_edges": {
+    "23": [
+      23,
+      24
+    ],
+    "24": [
+      25,
+      26
+    ],
+    "25": [
+      27
+    ],
+    "26": [],
+    "27": [
+      32
+    ],
+    "32": [
+      23,
+      24
+    ]
+  },
+  "retained_second_pairs": [
+    23,
+    24,
+    25,
+    27,
+    32
+  ],
+  "layers": [
+    {
+      "radius": 2,
+      "vertex_count": 5,
+      "edge_count": 7,
+      "survivor_count": 5,
+      "strict_pruning_rounds": 0,
+      "survivor_edge_count": 7,
+      "successive_survivor_sizes": [
+        5
+      ],
+      "cyclic_scc_sizes": [
+        5
+      ],
+      "full_raw_layer_sha256": "afeac81e85bc0c1268e340f95f8b80ccfa110da09fac35088ba142dae10bbeb0",
+      "all_vertices_edges_and_deletion_layers_match_producer": true
+    },
+    {
+      "radius": 3,
+      "vertex_count": 185,
+      "edge_count": 270,
+      "survivor_count": 55,
+      "strict_pruning_rounds": 5,
+      "survivor_edge_count": 79,
+      "successive_survivor_sizes": [
+        185,
+        131,
+        101,
+        82,
+        67,
+        55
+      ],
+      "cyclic_scc_sizes": [
+        1,
+        4,
+        14
+      ],
+      "full_raw_layer_sha256": "52087b327570f3b0f208139e29330ab69c92b997a2c49bc2fe8d5b3585f4489c",
+      "all_vertices_edges_and_deletion_layers_match_producer": true
+    },
+    {
+      "radius": 4,
+      "vertex_count": 2035,
+      "edge_count": 3025,
+      "survivor_count": 125,
+      "strict_pruning_rounds": 8,
+      "survivor_edge_count": 197,
+      "successive_survivor_sizes": [
+        2035,
+        1468,
+        989,
+        653,
+        423,
+        284,
+        194,
+        145,
+        125
+      ],
+      "cyclic_scc_sizes": [
+        1,
+        4,
+        16
+      ],
+      "full_raw_layer_sha256": "3dcb76727ae900ddd8cc4dec1afcfd2b6461d698b0a1c284a8b03dbe293aa982",
+      "all_vertices_edges_and_deletion_layers_match_producer": true
+    },
+    {
+      "radius": 5,
+      "vertex_count": 4625,
+      "edge_count": 7290,
+      "survivor_count": 2060,
+      "strict_pruning_rounds": 7,
+      "survivor_edge_count": 4168,
+      "successive_survivor_sizes": [
+        4625,
+        3541,
+        2910,
+        2594,
+        2385,
+        2247,
+        2077,
+        2060
+      ],
+      "cyclic_scc_sizes": [
+        275
+      ],
+      "full_raw_layer_sha256": "cfdd8eb6119175d3214df8bd69f99a28fcbc53c46542f81d1b065e72cf532680",
+      "all_vertices_edges_and_deletion_layers_match_producer": true,
+      "survivors_outside_stationary_prefix": 1536,
+      "survivors_with_stationary_prefix": 524,
+      "survivor_edges_targeting_nonstationary_prefix": 0,
+      "survivor_edge_target_three_prefixes": [
+        [
+          16,
+          23,
+          9
+        ]
+      ]
+    }
+  ],
+  "source_sha256": {
+    "docs/auxiliary-growth-returns.md": "919100e61d352cb1ce3fa84edc53b81029097ccb11cd579691d91c556ec493cd",
+    "docs/base19-persistent-head-stability.md": "278537f366e77237e516d0d0e1a433643a9e0cd4628b18ab4a608cd70ca7fa3e",
+    "docs/center-carry-summary.md": "516726c76c4cceb6e2b490d05ab5d5aa5c90e3fce56d7b651dd7a321714b75a3",
+    "docs/critical-prefix-entry-languages.md": "ecce88e0f1791aae4e240e7ecbd9a79c29bcacdd6e4f214bd500044d2f4c9783",
+    "docs/odd-persistent-head-second-pair.md": "e56583210407d407f84cc9e6ce741d62dbef32e2389f0f903efba0451d12c045",
+    "docs/odd-summary-dwell-and-head-trap.md": "1bc6da32c0857a625eddd3c7c64576de5c95408e9b0643836e5227cdf43355e5",
+    "lychrelf/center_carry_summary.py": "934b2d0808dcf11d235b110eef87843d990508a400b486a943ffbbcbc30ff3b3",
+    "results/base19_persistent_head_stability.json": "4861ac589a5d8a3f82ed741497d9b1ab59601ae278867c114851940e55ab1af3",
+    "scripts/review_base19_persistent_head_stability.py": "d58e82a02c808caf91329fd069edaa05bc3d7e235b072c5c9d3e05fc8cd59005",
+    "scripts/verify_base19_persistent_head_stability.py": "a1490dfc4861e631911b889f788973164da2adf924a18d1d93029c8c6e3de8f2"
+  }
+}

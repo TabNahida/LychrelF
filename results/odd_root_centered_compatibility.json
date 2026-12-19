@@ -1,0 +1,503 @@
+{
+  "status": "bounded_odd_root_centered_compatibility_controls_passed",
+  "baseline_sha256": "9c498b82c2fe2c9840716b75820343c7bc33fe669e498ea101708c5fdbd1d80e",
+  "unbounded_shift_margin": "(2223u-80W-259)/48",
+  "controls": [
+    {
+      "base": 3327,
+      "exponent": 1,
+      "radius": 2,
+      "root_phase": 661,
+      "root_sign": 1,
+      "root_formal_memory": -1,
+      "odd_base_four_digit_count": 164,
+      "quotient_n": 329,
+      "root_correction": 0,
+      "window": [
+        {
+          "offset": -2,
+          "coordinate": 5829,
+          "reference": [
+            0,
+            1,
+            2496
+          ],
+          "memory": -5,
+          "height": -1,
+          "rho": 1662,
+          "output_bit": 0,
+          "absolute_relative_phase": 659,
+          "formal_memory": -5,
+          "correction": 0,
+          "correction_bound": 219
+        },
+        {
+          "offset": -1,
+          "coordinate": 1664,
+          "reference": [
+            1,
+            0,
+            1662
+          ],
+          "memory": 3,
+          "height": 1,
+          "rho": 2495,
+          "output_bit": 0,
+          "absolute_relative_phase": 660,
+          "formal_memory": 3,
+          "correction": 0,
+          "correction_bound": 219
+        },
+        {
+          "offset": 0,
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "memory": -1,
+          "height": 1,
+          "rho": 832,
+          "output_bit": 0,
+          "absolute_relative_phase": 661,
+          "formal_memory": -1,
+          "correction": 0,
+          "correction_bound": 219
+        },
+        {
+          "offset": 1,
+          "reference": [
+            0,
+            1,
+            3323
+          ],
+          "memory": 1,
+          "height": -3,
+          "rho": 829,
+          "output_bit": 1,
+          "absolute_relative_phase": 662,
+          "formal_memory": 1,
+          "correction": 0,
+          "correction_bound": 220
+        },
+        {
+          "offset": 2,
+          "reference": [
+            1,
+            0,
+            8
+          ],
+          "memory": -3,
+          "height": 1,
+          "rho": 838,
+          "output_bit": 0,
+          "absolute_relative_phase": 663,
+          "formal_memory": -3,
+          "correction": 0,
+          "correction_bound": 220
+        }
+      ],
+      "raw_witness": [
+        {
+          "phase": 659,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            1662
+          ]
+        },
+        {
+          "phase": 660,
+          "previous_output": 4157,
+          "emitted_input": 1247,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            1,
+            0,
+            0,
+            2495
+          ]
+        },
+        {
+          "phase": 661,
+          "previous_output": 3327,
+          "emitted_input": 3743,
+          "second_carry_switch": 0,
+          "raw_row": [
+            1,
+            0,
+            0,
+            0,
+            832
+          ]
+        },
+        {
+          "phase": 662,
+          "previous_output": 1661,
+          "emitted_input": 414,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            829
+          ]
+        },
+        {
+          "phase": 663,
+          "previous_output": 1667,
+          "emitted_input": 419,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            838
+          ]
+        }
+      ],
+      "seed_reachability_asserted": false
+    },
+    {
+      "base": 3327,
+      "exponent": 1,
+      "radius": 2,
+      "root_phase": 661,
+      "root_sign": 1,
+      "root_formal_memory": -1,
+      "odd_base_four_digit_count": 164,
+      "quotient_n": 329,
+      "root_correction": -50,
+      "window": [
+        {
+          "offset": -2,
+          "coordinate": 5829,
+          "reference": [
+            0,
+            1,
+            2496
+          ],
+          "memory": -205,
+          "height": -1,
+          "rho": 1562,
+          "output_bit": 0,
+          "absolute_relative_phase": 659,
+          "formal_memory": -5,
+          "correction": -50,
+          "correction_bound": 219
+        },
+        {
+          "offset": -1,
+          "coordinate": 1664,
+          "reference": [
+            1,
+            0,
+            1662
+          ],
+          "memory": 203,
+          "height": 1,
+          "rho": 2595,
+          "output_bit": 0,
+          "absolute_relative_phase": 660,
+          "formal_memory": 3,
+          "correction": 50,
+          "correction_bound": 219
+        },
+        {
+          "offset": 0,
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "memory": -201,
+          "height": 1,
+          "rho": 732,
+          "output_bit": 0,
+          "absolute_relative_phase": 661,
+          "formal_memory": -1,
+          "correction": -50,
+          "correction_bound": 219
+        },
+        {
+          "offset": 1,
+          "reference": [
+            0,
+            1,
+            3323
+          ],
+          "memory": 201,
+          "height": -3,
+          "rho": 929,
+          "output_bit": 1,
+          "absolute_relative_phase": 662,
+          "formal_memory": 1,
+          "correction": 50,
+          "correction_bound": 220
+        },
+        {
+          "offset": 2,
+          "reference": [
+            1,
+            0,
+            8
+          ],
+          "memory": -203,
+          "height": 1,
+          "rho": 738,
+          "output_bit": 0,
+          "absolute_relative_phase": 663,
+          "formal_memory": -3,
+          "correction": -50,
+          "correction_bound": 220
+        }
+      ],
+      "raw_witness": [
+        {
+          "phase": 659,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            1562
+          ]
+        },
+        {
+          "phase": 660,
+          "previous_output": 4157,
+          "emitted_input": 1297,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            1,
+            0,
+            0,
+            2595
+          ]
+        },
+        {
+          "phase": 661,
+          "previous_output": 3327,
+          "emitted_input": 3693,
+          "second_carry_switch": 0,
+          "raw_row": [
+            1,
+            0,
+            0,
+            0,
+            732
+          ]
+        },
+        {
+          "phase": 662,
+          "previous_output": 1661,
+          "emitted_input": 464,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            929
+          ]
+        },
+        {
+          "phase": 663,
+          "previous_output": 1667,
+          "emitted_input": 369,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            738
+          ]
+        }
+      ],
+      "seed_reachability_asserted": false
+    },
+    {
+      "base": 3327,
+      "exponent": 1,
+      "radius": 2,
+      "root_phase": 661,
+      "root_sign": 1,
+      "root_formal_memory": -1,
+      "odd_base_four_digit_count": 164,
+      "quotient_n": 329,
+      "root_correction": 50,
+      "window": [
+        {
+          "offset": -2,
+          "coordinate": 5829,
+          "reference": [
+            0,
+            1,
+            2496
+          ],
+          "memory": 195,
+          "height": -1,
+          "rho": 1762,
+          "output_bit": 0,
+          "absolute_relative_phase": 659,
+          "formal_memory": -5,
+          "correction": 50,
+          "correction_bound": 219
+        },
+        {
+          "offset": -1,
+          "coordinate": 1664,
+          "reference": [
+            1,
+            0,
+            1662
+          ],
+          "memory": -197,
+          "height": 1,
+          "rho": 2395,
+          "output_bit": 0,
+          "absolute_relative_phase": 660,
+          "formal_memory": 3,
+          "correction": -50,
+          "correction_bound": 219
+        },
+        {
+          "offset": 0,
+          "reference": [
+            0,
+            0,
+            1
+          ],
+          "memory": 199,
+          "height": 1,
+          "rho": 932,
+          "output_bit": 0,
+          "absolute_relative_phase": 661,
+          "formal_memory": -1,
+          "correction": 50,
+          "correction_bound": 219
+        },
+        {
+          "offset": 1,
+          "reference": [
+            0,
+            1,
+            3323
+          ],
+          "memory": -199,
+          "height": -3,
+          "rho": 729,
+          "output_bit": 1,
+          "absolute_relative_phase": 662,
+          "formal_memory": 1,
+          "correction": -50,
+          "correction_bound": 220
+        },
+        {
+          "offset": 2,
+          "reference": [
+            1,
+            0,
+            8
+          ],
+          "memory": 197,
+          "height": 1,
+          "rho": 938,
+          "output_bit": 0,
+          "absolute_relative_phase": 663,
+          "formal_memory": -3,
+          "correction": 50,
+          "correction_bound": 220
+        }
+      ],
+      "raw_witness": [
+        {
+          "phase": 659,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            1762
+          ]
+        },
+        {
+          "phase": 660,
+          "previous_output": 4157,
+          "emitted_input": 1197,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            1,
+            0,
+            0,
+            2395
+          ]
+        },
+        {
+          "phase": 661,
+          "previous_output": 3327,
+          "emitted_input": 3793,
+          "second_carry_switch": 0,
+          "raw_row": [
+            1,
+            0,
+            0,
+            0,
+            932
+          ]
+        },
+        {
+          "phase": 662,
+          "previous_output": 1661,
+          "emitted_input": 364,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            729
+          ]
+        },
+        {
+          "phase": 663,
+          "previous_output": 1667,
+          "emitted_input": 469,
+          "second_carry_switch": 0,
+          "raw_row": [
+            0,
+            0,
+            0,
+            0,
+            938
+          ]
+        }
+      ],
+      "seed_reachability_asserted": false
+    }
+  ],
+  "raw_selected_paths_checked": 3,
+  "raw_columns_checked": 12,
+  "actual_seed_reachability_proved": false,
+  "full_root_or_tail_scan_performed": false,
+  "uniform_extinction_disproved": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "source_sha256": {
+    "results/root_window_checkpoint_verification.json": "9c498b82c2fe2c9840716b75820343c7bc33fe669e498ea101708c5fdbd1d80e",
+    "docs/odd-root-centered-compatibility.md": "50abaa3457b323b8c0f3ecfb73a028880ea7f0788a3c88d7197735af8b1eab17",
+    "scripts/validate_odd_root_centered_compatibility.py": "b938d71d800b306405f7e540944053bd0fc48772a85e243ef1d48b0a4744c7e9",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "lychrelf/odd_pulse_root_window.py": "d87ab53ef76591d2dbf12795fd01e91326b073465f6b349582f90f18194fc57a",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "results/odd_pulse_critical_root_cocycle.json": "1dc13cd24766aab3ceed2feeddfcf908b180f3c4fe7566f60b9f6ccfe6e80362"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "independent_index_isometry_checks_passed",
+  "raw_column_cases": 69,
+  "signed_valuation_comparisons": 8280,
+  "finite_permutations": 20,
+  "target_lift_traces": 48,
+  "exact_anchors": 5,
+  "primitive_odd_rescaling_controls": 1,
+  "r1_positive_slope_checked": true,
+  "imports_producer_or_module": false,
+  "source_sha256": {
+    "results/dyadic_index_isometry.json": "9eb95c39f3a65c4a760216310fb06b7a4c67ab3905be2dc874bd98a97bc1b7c4",
+    "scripts/validate_dyadic_index_isometry.py": "19653db1c0a4f31f5cda8bafdf657c756a1bde013f0da2513573d41d9aeac0a6",
+    "tests/test_dyadic_index_isometry.py": "1315444cf5269a82c67444baf52be47bd62007762574574e71b0794e43fc4b5b"
+  }
+}

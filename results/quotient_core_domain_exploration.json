@@ -1,0 +1,57 @@
+{
+  "status": "two_completed_domains_and_one_capped_adjacent_domain",
+  "rows": [
+    {
+      "base_domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "state_threshold": 3000,
+      "status": "complete_domain_graph",
+      "states_seen": 44,
+      "sources_expanded": 44,
+      "edges_generated": 44,
+      "pending_sources": 0,
+      "accepting_domains_seen": [],
+      "scope": "A pending frontier gives no all-width exclusion."
+    },
+    {
+      "base_domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "state_threshold": 3000,
+      "status": "complete_domain_graph",
+      "states_seen": 48,
+      "sources_expanded": 48,
+      "edges_generated": 48,
+      "pending_sources": 0,
+      "accepting_domains_seen": [],
+      "scope": "A pending frontier gives no all-width exclusion."
+    },
+    {
+      "base_domain": {
+        "residue": 90,
+        "modulus": 128,
+        "minimum_base": 90,
+        "maximum_base": null
+      },
+      "state_threshold": 3000,
+      "status": "state_threshold_incomplete",
+      "states_seen": 3010,
+      "sources_expanded": 765,
+      "edges_generated": 3010,
+      "pending_sources": 2245,
+      "accepting_domains_seen": [],
+      "scope": "A pending frontier gives no all-width exclusion."
+    }
+  ],
+  "sources_sha256": {
+    "scripts/probe_quotient_core_domains.py": "71ca828d95bfbff788863f9099abeac7394b6a3e7f123265e9266633d2058fe4",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73"
+  }
+}

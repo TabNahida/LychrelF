@@ -1,0 +1,39 @@
+{
+  "status": "independent_conceptual_review_no_correctness_defect_found",
+  "proof_document": "docs/core-base-bound-review.md",
+  "sources_sha256": {
+    "docs/quantitative-core-base-bounds.md": "37c635daec5d1d8809b732c4977e12af70533271bde257ec76bd4f566660268b",
+    "lychrelf/core_base_bounds.py": "2e75bff26bee9062bd3a9751237941a03386bd252e7cabe4ae5d73130a72ded8",
+    "scripts/certify_core_base_bounds.py": "6ca91568afa125229ce7d58e670207c082f23ef7eccbbaacfa6ee10f3525434c",
+    "scripts/validate_core_base_bounds.py": "4157e68b9cb73f9f9f51acfed12dc99ab7adf47b4b7891b226ea6b9d6f75a204",
+    "results/quantitative_core_base_bounds.json": "8b04497ad8e58633a13ff21fa795731d8a8d6f15582030dd772763e2048bff32",
+    "docs/parametric-core-base-classification.md": "5d27937ea7963ec8d05d90d40238ecd6d25c7a16066c453a5ae375d476168352",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "scripts/review_core_base_bounds.py": "a13990bbe030f114731c31eec3cc4543593a0bf8419583ea62a1442a633f9aa2",
+    "docs/core-base-bound-review.md": "bd3d90afcd03fb3e607aace8759f1851a38bdd76c6f358b3ecee150be9b8c9ec"
+  },
+  "controls": {
+    "full_affine_polynomial_identities": 2,
+    "quadratic_polynomial_identities": 3,
+    "translation_assignments": 256,
+    "maximum_translation_Q": 40,
+    "maximum_even_offset": 4,
+    "zero_class_sample_bases": 65,
+    "api_widths_checked": 1024,
+    "inverse_boundary_checks": 2048,
+    "incompatible_residue_controls": 6
+  },
+  "findings": [],
+  "reviewed_arguments": [
+    "Dyadic rationality plus exact negative 2-adic valuation gives an ordinary absolute-value lower bound.",
+    "The Q norm bounds all intercepts by a strict linear majorant.",
+    "Odd and even center estimates use the correct source depths and denominator exponents.",
+    "Initial zero-class removal preserves the base and removes two digits per step.",
+    "The API implements necessary size/residue conditions only, with exact integer thresholds."
+  ],
+  "limits": [
+    "This is an independent mathematical/code review with exact algebra controls, not proof-assistant certification.",
+    "The inherited complete folded recurrence and the base-congruence theorem remain proof dependencies.",
+    "Sampled zero-class transitions and API boundaries support, but do not replace, the all-width reasoning in the review."
+  ]
+}

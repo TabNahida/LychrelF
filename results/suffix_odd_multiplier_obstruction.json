@@ -1,0 +1,943 @@
+{
+  "status": "unshifted_rational_odd_multiplier_routes_redundant_through_length_eight",
+  "checkpoint": "results/guard_checkpoint_verification.json",
+  "checkpoint_sha256": "cd8bdb5f31f13395dd0383ea4e4a3b375356f410870701a67b03ce12314beae2",
+  "preserved_non_overview_bindings": 864,
+  "theorem_scope": "All nonzero rational roots of every unshifted scalar odd Lucas multiplication polynomial at canonical lengths 2 through 8.",
+  "seven_edge_denominator_budgets": {
+    "odd": 12,
+    "even": 11
+  },
+  "central_root_zero_covered_by_split_theorem_for_every_multiplier": true,
+  "polynomial_coefficients": {
+    "3": [
+      0,
+      3,
+      0,
+      -15
+    ],
+    "5": [
+      0,
+      5,
+      0,
+      -75,
+      0,
+      225
+    ],
+    "7": [
+      0,
+      7,
+      0,
+      -210,
+      0,
+      1575,
+      0,
+      -3375
+    ],
+    "9": [
+      0,
+      9,
+      0,
+      -450,
+      0,
+      6075,
+      0,
+      -30375,
+      0,
+      50625
+    ],
+    "11": [
+      0,
+      11,
+      0,
+      -825,
+      0,
+      17325,
+      0,
+      -148500,
+      0,
+      556875,
+      0,
+      -759375
+    ]
+  },
+  "seven_edge_roots": [
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": 1536,
+      "discriminant": 126877696,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -20826,
+      "supported_forms": 39679,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": -1536,
+      "discriminant": 126877696,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -33114,
+      "supported_forms": 39863,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 2,
+      "r": -2112,
+      "discriminant": 802816,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -35418,
+      "supported_forms": 40091,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 2,
+      "r": 2112,
+      "discriminant": 802816,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -18522,
+      "supported_forms": 39496,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -3,
+      "root_denominator_exponent": 3,
+      "r": -1368,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -32442,
+      "supported_forms": 39431,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 3,
+      "r": -1416,
+      "discriminant": 148132096,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -32634,
+      "supported_forms": 39676,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 3,
+      "r": 1416,
+      "discriminant": 148132096,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -21306,
+      "supported_forms": 39920,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 3,
+      "root_denominator_exponent": 3,
+      "r": 1368,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -21498,
+      "supported_forms": 39901,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -7,
+      "root_denominator_exponent": 4,
+      "r": -231,
+      "discriminant": 265233796,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -27894,
+      "supported_forms": 39023,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -5,
+      "root_denominator_exponent": 4,
+      "r": -1965,
+      "discriminant": 36761956,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -34830,
+      "supported_forms": 39716,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -3,
+      "root_denominator_exponent": 4,
+      "r": -1899,
+      "discriminant": 52063396,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -34566,
+      "supported_forms": 39602,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 4,
+      "r": -753,
+      "discriminant": 234414916,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -29982,
+      "supported_forms": 40162,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 4,
+      "r": 753,
+      "discriminant": 234414916,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -23958,
+      "supported_forms": 39749,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 3,
+      "root_denominator_exponent": 4,
+      "r": 1899,
+      "discriminant": 52063396,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -19374,
+      "supported_forms": 39525,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 5,
+      "root_denominator_exponent": 4,
+      "r": 1965,
+      "discriminant": 36761956,
+      "split": false,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -19110,
+      "supported_forms": 39701,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 7,
+      "root_denominator_exponent": 4,
+      "r": 231,
+      "discriminant": 265233796,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 3,
+      "d": -26046,
+      "supported_forms": 40120,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": -640,
+      "discriminant": 243859456,
+      "split": true,
+      "index_residue": 1,
+      "index_modulus": 5,
+      "d": -29530,
+      "supported_forms": 40243,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": 640,
+      "discriminant": 243859456,
+      "split": true,
+      "index_residue": 1,
+      "index_modulus": 5,
+      "d": -24410,
+      "supported_forms": 39465,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 2,
+      "r": -1220,
+      "discriminant": 179131456,
+      "split": true,
+      "index_residue": 1,
+      "index_modulus": 5,
+      "d": -31850,
+      "supported_forms": 39906,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 2,
+      "r": 1220,
+      "discriminant": 179131456,
+      "split": true,
+      "index_residue": 1,
+      "index_modulus": 5,
+      "d": -22090,
+      "supported_forms": 39280,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 7,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": -416,
+      "discriminant": 258052096,
+      "split": true,
+      "index_residue": 5,
+      "index_modulus": 7,
+      "d": -28634,
+      "supported_forms": 39833,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 7,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": 416,
+      "discriminant": 258052096,
+      "split": true,
+      "index_residue": 5,
+      "index_modulus": 7,
+      "d": -25306,
+      "supported_forms": 39553,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 9,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": 1368,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 9,
+      "d": -21498,
+      "supported_forms": 39901,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 9,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": -1368,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 0,
+      "index_modulus": 9,
+      "d": -32442,
+      "supported_forms": 39431,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 11,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": -1978,
+      "discriminant": 33686416,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 11,
+      "d": -34882,
+      "supported_forms": 39900,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "odd",
+      "length": 7,
+      "multiplier": 11,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": 1978,
+      "discriminant": 33686416,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 11,
+      "d": -19058,
+      "supported_forms": 39552,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": -768,
+      "discriminant": 126877696,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -9598,
+      "supported_forms": 17597,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": 768,
+      "discriminant": 126877696,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -3454,
+      "supported_forms": 17851,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 2,
+      "r": 1056,
+      "discriminant": 802816,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -2302,
+      "supported_forms": 17723,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 2,
+      "r": -1056,
+      "discriminant": 802816,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -10750,
+      "supported_forms": 17861,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -3,
+      "root_denominator_exponent": 3,
+      "r": 684,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -3790,
+      "supported_forms": 17731,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": -1,
+      "root_denominator_exponent": 3,
+      "r": 708,
+      "discriminant": 148132096,
+      "split": false,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -3694,
+      "supported_forms": 17778,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 1,
+      "root_denominator_exponent": 3,
+      "r": -708,
+      "discriminant": 148132096,
+      "split": false,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -9358,
+      "supported_forms": 17749,
+      "disposition": "already_forbidden_modulo_three_progression",
+      "initial_C_D_residues_mod3": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 3,
+      "root_numerator": 3,
+      "root_denominator_exponent": 3,
+      "r": -684,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 3,
+      "d": -9262,
+      "supported_forms": 17675,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": 320,
+      "discriminant": 243859456,
+      "split": true,
+      "index_residue": 4,
+      "index_modulus": 5,
+      "d": -5246,
+      "supported_forms": 17595,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": -320,
+      "discriminant": 243859456,
+      "split": true,
+      "index_residue": 4,
+      "index_modulus": 5,
+      "d": -7806,
+      "supported_forms": 17716,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 2,
+      "r": 610,
+      "discriminant": 179131456,
+      "split": true,
+      "index_residue": 4,
+      "index_modulus": 5,
+      "d": -4086,
+      "supported_forms": 17785,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 2,
+      "r": -610,
+      "discriminant": 179131456,
+      "split": true,
+      "index_residue": 4,
+      "index_modulus": 5,
+      "d": -8966,
+      "supported_forms": 17927,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 7,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": 208,
+      "discriminant": 258052096,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 7,
+      "d": -5694,
+      "supported_forms": 17693,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 7,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": -208,
+      "discriminant": 258052096,
+      "split": true,
+      "index_residue": 2,
+      "index_modulus": 7,
+      "d": -7358,
+      "supported_forms": 17659,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 9,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": -684,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 5,
+      "index_modulus": 9,
+      "d": -9262,
+      "supported_forms": 17675,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 9,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": 684,
+      "discriminant": 156150016,
+      "split": true,
+      "index_residue": 5,
+      "index_modulus": 9,
+      "d": -3790,
+      "supported_forms": 17731,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 11,
+      "root_numerator": -1,
+      "root_denominator_exponent": 1,
+      "r": 989,
+      "discriminant": 33686416,
+      "split": true,
+      "index_residue": 8,
+      "index_modulus": 11,
+      "d": -2570,
+      "supported_forms": 17650,
+      "disposition": "already_excluded_split_column"
+    },
+    {
+      "parity": "even",
+      "length": 7,
+      "multiplier": 11,
+      "root_numerator": 1,
+      "root_denominator_exponent": 1,
+      "r": -989,
+      "discriminant": 33686416,
+      "split": true,
+      "index_residue": 8,
+      "index_modulus": 11,
+      "d": -10482,
+      "supported_forms": 17637,
+      "disposition": "already_excluded_split_column"
+    }
+  ],
+  "counts": {
+    "root_records": 44,
+    "already_split_root_records": 34,
+    "nonsplit_root_records": 10,
+    "nonsplit_columns": 10,
+    "forms_in_affected_nonsplit_columns": 353578,
+    "odd_forms_in_affected_columns": 318051,
+    "even_forms_in_affected_columns": 35527,
+    "newly_excluded_all_index_forms": 0,
+    "remaining_unresolved_seven_edge_forms": 204058308
+  },
+  "length_nine_nonsplit_quintic_possibilities": [
+    {
+      "parity": "odd",
+      "length": 9,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 3,
+      "r": -31810,
+      "discriminant": 8006910736,
+      "split": false,
+      "index_residue": 4,
+      "index_modulus": 5
+    },
+    {
+      "parity": "odd",
+      "length": 9,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 3,
+      "r": 31810,
+      "discriminant": 8006910736,
+      "split": false,
+      "index_residue": 4,
+      "index_modulus": 5
+    },
+    {
+      "parity": "even",
+      "length": 9,
+      "multiplier": 5,
+      "root_numerator": -1,
+      "root_denominator_exponent": 3,
+      "r": 15905,
+      "discriminant": 8006910736,
+      "split": false,
+      "index_residue": 2,
+      "index_modulus": 5
+    },
+    {
+      "parity": "even",
+      "length": 9,
+      "multiplier": 5,
+      "root_numerator": 1,
+      "root_denominator_exponent": 3,
+      "r": -15905,
+      "discriminant": 8006910736,
+      "split": false,
+      "index_residue": 2,
+      "index_modulus": 5
+    }
+  ],
+  "length_nine_support_or_digit_feasibility_asserted": false,
+  "all_possible_factorizations_classified": false,
+  "all_nonsplit_seven_edge_forms_excluded": false,
+  "divisor_targets_enumerated": 0,
+  "new_modular_orbits_computed": 0,
+  "sources_sha256": {
+    "results/guard_checkpoint_verification.json": "cd8bdb5f31f13395dd0383ea4e4a3b375356f410870701a67b03ce12314beae2",
+    "results/suffix_seven_support.json.gz": "c56365686b45ec2a2f6428227283fe4d70181986915c16ca5e03a5ba2505bec9",
+    "results/suffix_seven_support_validation.json": "01faa46e20ac415ead028ed3f0664e8e869c716341c1a07700b7e6c0ea3e7dda",
+    "results/suffix_seven_split_columns.json": "2a3619a34adae0fd4c3d709061cb4c4a73e49c81a5023a3b3d5c4cb38c3725c0",
+    "results/suffix_seven_split_columns_validation.json": "e906a2d3bb89b0f43bce5073d365483fda2ffb79fbb34673fa54ff40ad41fc7a",
+    "docs/suffix-odd-multiplier-obstruction.md": "bce641ba45dc0080e6f6953912f64add45b4f6beea99ab16eef6c7864964deca",
+    "lychrelf/suffix_odd_multipliers.py": "5cc58223b0ea70b6d292a868f31459791e5005786ad3345cebb59060980e7fac",
+    "scripts/certify_suffix_odd_multiplier_obstruction.py": "b670c7087ebc3c81a4d9b70842ea9139bd866e91bba6826808b54a770705dca2",
+    "tests/test_suffix_odd_multipliers.py": "aa39e185e890b6c577807d3dc7b224cfcec1ab0971d57300cd28360ca145f61b"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": "independent_mathematical_review_passed",
+  "issues_found": [],
+  "review_scope": [
+    "Actual reachable palindromic path, including valid boundary initialization.",
+    "Direct modulo-7 matrix square/fourth power and nonzero endpoint displacement.",
+    "Reduction from modulo 49 to modulo 7.",
+    "Rational denominator and inconsistency safeguards.",
+    "Direct finite-base edge checks of centered homogeneous recurrence and quadratic invariant.",
+    "Exact rational contradiction multiplier combination for base 1286; no modular inference."
+  ],
+  "source_sha256": {
+    "docs/modular-carry-centering.md": "1f4d2e342dacc9ae6834adb201e5a8ed10a428b956099d36c65f51724dff815f",
+    "scripts/probe_modular_carry_centering.py": "e9328119f1be7b5a6de92e07e370a2a627021c0c8d29fa59d8ef97e604758e9e",
+    "results/modular_carry_centering.json": "a79a0523dc0e3ddfcb74b5e1e1bd9527b22e89b6f643fc317b5cc753315510e8"
+  },
+  "direct_reconstructed_graph_checks": [
+    {
+      "base": 2,
+      "full_states": 12,
+      "full_edges": 8,
+      "direct_modular_rotation_and_quadratic_checks": 8
+    },
+    {
+      "base": 14,
+      "full_states": 15,
+      "full_edges": 11,
+      "direct_modular_rotation_and_quadratic_checks": 11
+    },
+    {
+      "base": 26,
+      "full_states": 12,
+      "full_edges": 8,
+      "direct_modular_rotation_and_quadratic_checks": 8
+    },
+    {
+      "base": 50,
+      "full_states": 46,
+      "full_edges": 42,
+      "direct_modular_rotation_and_quadratic_checks": 0
+    },
+    {
+      "base": 98,
+      "full_states": 18,
+      "full_edges": 14,
+      "direct_modular_rotation_and_quadratic_checks": 14
+    },
+    {
+      "base": 146,
+      "full_states": 28,
+      "full_edges": 24,
+      "direct_modular_rotation_and_quadratic_checks": 24
+    },
+    {
+      "base": 326,
+      "full_states": 18,
+      "full_edges": 14,
+      "direct_modular_rotation_and_quadratic_checks": 14
+    },
+    {
+      "base": 1286,
+      "full_states": 38,
+      "full_edges": 34,
+      "direct_modular_rotation_and_quadratic_checks": 0
+    },
+    {
+      "base": 1634,
+      "full_states": 18,
+      "full_edges": 14,
+      "direct_modular_rotation_and_quadratic_checks": 14
+    }
+  ],
+  "reachable_path_steps_checked": 5,
+  "scope_limit": "This review confirms the stated finite graphs and fixed carry-only translation obstruction; it supplies no all-base forest criterion.",
+  "quadratic_identity_basis_checks": 3,
+  "document_links_and_git_diff_check_passed": true
+}

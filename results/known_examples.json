@@ -1,0 +1,4634 @@
+{
+  "known_examples": [
+    {
+      "base": 2,
+      "digits": "10110",
+      "source": "https://oeis.org/A058042/a058042.txt",
+      "expected_period": 4,
+      "seed_decimal": 22,
+      "pattern": {
+        "status": "empirical_pattern",
+        "start_step": 6,
+        "period": 4,
+        "fit_cycles": 3,
+        "checked_full_cycles": 28,
+        "validation_cycles": 25,
+        "checked_through_step": 120,
+        "parameter": "m >= 0; phase j occurs at start_step + period*m + j",
+        "phases": [
+          {
+            "phase": 0,
+            "digits_most_first": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              2,
+              1,
+              1,
+              3
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "phase": 1,
+            "digits_most_first": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "initial_lengths": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 2,
+            "digits_most_first": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              3,
+              1,
+              1,
+              3
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "phase": 3,
+            "digits_most_first": [
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "initial_lengths": [
+              2,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "proof_obligations": [
+          "Prove every phase transition for every integer m >= 0.",
+          "Prove every phase is non-palindromic for every m >= 0.",
+          "Verify the finite prefix enters the family without a palindrome."
+        ]
+      },
+      "steps_completed": 120,
+      "certificate": {
+        "status": "proved_by_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "seed_and_infinite_affine_family",
+        "seed_prefix_verified": true,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-24"
+              },
+              {
+                "power": 2,
+                "coefficient": "384"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "48"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "24"
+              },
+              {
+                "power": 2,
+                "coefficient": "384"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "unequal_mirror_lengths_for_every_parameter",
+              "mirror_length_equations": [
+                {
+                  "constant": 1,
+                  "slope": 0
+                }
+              ]
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "24"
+              },
+              {
+                "power": 2,
+                "coefficient": "384"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "3"
+              },
+              {
+                "power": 1,
+                "coefficient": "-48"
+              },
+              {
+                "power": 2,
+                "coefficient": "384"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-24"
+              },
+              {
+                "power": 2,
+                "coefficient": "768"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-24"
+              },
+              {
+                "power": 2,
+                "coefficient": "768"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "96"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "72"
+              },
+              {
+                "power": 2,
+                "coefficient": "768"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "unequal_mirror_lengths_for_every_parameter",
+              "mirror_length_equations": [
+                {
+                  "constant": 1,
+                  "slope": 0
+                }
+              ]
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "72"
+              },
+              {
+                "power": 2,
+                "coefficient": "768"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "3"
+              },
+              {
+                "power": 1,
+                "coefficient": "-120"
+              },
+              {
+                "power": 2,
+                "coefficient": "768"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-48"
+              },
+              {
+                "power": 2,
+                "coefficient": "1536"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 2,
+        "period": 4,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+        "seed_decimal": 22,
+        "entry_step": 6
+      }
+    },
+    {
+      "base": 4,
+      "digits": "10332020002322302333113230",
+      "source": "https://www.mathpages.com/home/dseal.htm",
+      "expected_period": 6,
+      "description": "David Seal's published base-4 representative cycle. The central run initially has two 2s and gains three 2s every six steps.",
+      "seed_decimal": 1399131680273900,
+      "pattern": {
+        "status": "empirical_pattern",
+        "start_step": 0,
+        "period": 6,
+        "fit_cycles": 3,
+        "checked_full_cycles": 20,
+        "validation_cycles": 17,
+        "checked_through_step": 120,
+        "parameter": "m >= 0; phase j occurs at start_step + period*m + j",
+        "phases": [
+          {
+            "phase": 0,
+            "digits_most_first": [
+              1,
+              0,
+              3,
+              2,
+              0,
+              2,
+              0,
+              2,
+              3,
+              2,
+              3,
+              0,
+              2,
+              3,
+              1,
+              3,
+              2,
+              3,
+              0
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 1,
+            "digits_most_first": [
+              2,
+              0,
+              2,
+              3,
+              2,
+              1,
+              3,
+              2,
+              3,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2,
+              0,
+              3,
+              1,
+              3,
+              1
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              2,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 2,
+            "digits_most_first": [
+              1,
+              0,
+              2,
+              0,
+              3,
+              0,
+              2,
+              1,
+              2,
+              3,
+              2,
+              1,
+              3,
+              1,
+              0,
+              1,
+              3
+            ],
+            "initial_lengths": [
+              1,
+              3,
+              1,
+              2,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              3,
+              1,
+              1,
+              1,
+              3
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 3,
+            "digits_most_first": [
+              1,
+              0,
+              3,
+              1,
+              2,
+              0,
+              2,
+              3,
+              2,
+              1,
+              0,
+              2,
+              0,
+              2,
+              3,
+              1,
+              2,
+              0
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              6,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              3
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 4,
+            "digits_most_first": [
+              1,
+              0,
+              2,
+              0,
+              1,
+              2,
+              3,
+              1,
+              2,
+              3,
+              1,
+              2,
+              3,
+              2,
+              0,
+              1,
+              3,
+              0,
+              1
+            ],
+            "initial_lengths": [
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              7,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 5,
+            "digits_most_first": [
+              2,
+              1,
+              3,
+              0,
+              1,
+              0,
+              2,
+              1,
+              3,
+              2,
+              1,
+              3,
+              2,
+              1,
+              3,
+              0,
+              3,
+              1,
+              2
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              7,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "proof_obligations": [
+          "Prove every phase transition for every integer m >= 0.",
+          "Prove every phase is non-palindromic for every m >= 0.",
+          "Verify the finite prefix enters the family without a palindrome."
+        ]
+      },
+      "steps_completed": 120,
+      "certificate": {
+        "status": "proved_by_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "seed_and_infinite_affine_family",
+        "seed_prefix_verified": true,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "6545860/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "4197395034275840/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "10512595/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "3133585322147840/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "17058455/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "7330980356423680/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "17058455/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "7330980356423680/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "32740070/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "6287879097548800/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "49798525/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "13618859453972480/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "49798525/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "13618859453972480/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-52279805/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "53436145656135680/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-2481280/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "67055005110108160/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-2481280/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "67055005110108160/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4881875/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "2210447868559360/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "2400595/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "69265452978667520/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 4,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "2400595/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "69265452978667520/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-609905/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "65059047908311040/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1790690/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "134324500886978560/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 5,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1790690/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "134324500886978560/3"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4755170/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "134308781306675200/3"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "6545860/3"
+              },
+              {
+                "power": 3,
+                "coefficient": "268633282193653760/3"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 4,
+        "period": 6,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+        "seed_decimal": 1399131680273900,
+        "entry_step": 0
+      }
+    },
+    {
+      "base": 11,
+      "digits": "1246277AA170352495681825A5026571A506181864A514317100872542",
+      "source": "https://www.mathpages.com/home/dseal.htm",
+      "expected_period": 6,
+      "description": "David Seal's published base-11 family at n=1. The variable A and 0 blocks each grow by one digit every six steps.",
+      "seed_decimal": 278990395700585787562691796741068742340875885787006076961480,
+      "pattern": {
+        "status": "empirical_pattern",
+        "start_step": 0,
+        "period": 6,
+        "fit_cycles": 3,
+        "checked_full_cycles": 20,
+        "validation_cycles": 17,
+        "checked_through_step": 120,
+        "parameter": "m >= 0; phase j occurs at start_step + period*m + j",
+        "phases": [
+          {
+            "phase": 0,
+            "digits_most_first": [
+              1,
+              2,
+              4,
+              6,
+              2,
+              7,
+              10,
+              1,
+              7,
+              0,
+              3,
+              5,
+              2,
+              4,
+              9,
+              5,
+              6,
+              8,
+              1,
+              8,
+              2,
+              5,
+              10,
+              5,
+              0,
+              2,
+              6,
+              5,
+              7,
+              1,
+              10,
+              5,
+              0,
+              6,
+              1,
+              8,
+              1,
+              8,
+              6,
+              4,
+              10,
+              5,
+              1,
+              4,
+              3,
+              1,
+              7,
+              1,
+              0,
+              8,
+              7,
+              2,
+              5,
+              4,
+              2
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 1,
+            "digits_most_first": [
+              3,
+              6,
+              9,
+              8,
+              10,
+              4,
+              8,
+              0,
+              8,
+              3,
+              7,
+              6,
+              8,
+              4,
+              3,
+              1,
+              3,
+              9,
+              8,
+              6,
+              5,
+              4,
+              1,
+              10,
+              1,
+              0,
+              9,
+              2,
+              5,
+              4,
+              5,
+              8,
+              9,
+              10,
+              4,
+              1,
+              3,
+              7,
+              6,
+              7,
+              3,
+              8,
+              9,
+              0,
+              10,
+              8,
+              4,
+              9,
+              8,
+              9,
+              6,
+              3
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 2,
+            "digits_most_first": [
+              7,
+              2,
+              8,
+              6,
+              8,
+              9,
+              5,
+              10,
+              1,
+              7,
+              5,
+              7,
+              4,
+              2,
+              4,
+              7,
+              6,
+              2,
+              8,
+              9,
+              8,
+              6,
+              0,
+              9,
+              4,
+              8,
+              1,
+              2,
+              8,
+              3,
+              9,
+              10,
+              1,
+              6,
+              8,
+              7,
+              2,
+              6,
+              8,
+              5,
+              2,
+              3,
+              7,
+              6,
+              1,
+              0,
+              5,
+              9,
+              6,
+              8,
+              1,
+              6
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 3,
+            "digits_most_first": [
+              1,
+              2,
+              4,
+              6,
+              2,
+              7,
+              10,
+              3,
+              1,
+              3,
+              7,
+              4,
+              10,
+              5,
+              1,
+              5,
+              7,
+              6,
+              1,
+              2,
+              9,
+              7,
+              8,
+              5,
+              3,
+              4,
+              5,
+              8,
+              2,
+              6,
+              7,
+              4,
+              5,
+              2,
+              4,
+              9,
+              4,
+              8,
+              4,
+              1,
+              2,
+              3,
+              0,
+              8,
+              7,
+              2,
+              5,
+              4,
+              2
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 4,
+            "digits_most_first": [
+              3,
+              6,
+              9,
+              8,
+              10,
+              4,
+              8,
+              0,
+              2,
+              5,
+              4,
+              6,
+              1,
+              3,
+              7,
+              6,
+              10,
+              2,
+              3,
+              1,
+              8,
+              4,
+              0,
+              7,
+              5,
+              2,
+              9,
+              6,
+              10,
+              3,
+              5,
+              6,
+              10,
+              3,
+              9,
+              2,
+              3,
+              1,
+              9,
+              6,
+              8,
+              4,
+              3,
+              1,
+              0,
+              5,
+              4,
+              6,
+              2,
+              10,
+              8,
+              4,
+              9,
+              8,
+              9,
+              6,
+              3
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 5,
+            "digits_most_first": [
+              7,
+              2,
+              8,
+              6,
+              8,
+              9,
+              5,
+              10,
+              5,
+              0,
+              9,
+              0,
+              1,
+              2,
+              6,
+              8,
+              5,
+              2,
+              8,
+              3,
+              6,
+              4,
+              6,
+              8,
+              0,
+              2,
+              10,
+              6,
+              9,
+              2,
+              8,
+              6,
+              0,
+              2,
+              10,
+              8,
+              6,
+              3,
+              6,
+              4,
+              9,
+              2,
+              4,
+              7,
+              6,
+              2,
+              0,
+              9,
+              0,
+              5,
+              0,
+              5,
+              9,
+              6,
+              8,
+              1,
+              6
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "proof_obligations": [
+          "Prove every phase transition for every integer m >= 0.",
+          "Prove every phase is non-palindromic for every m >= 0.",
+          "Verify the finite prefix enters the family without a palindrome."
+        ]
+      },
+      "steps_completed": 120,
+      "certificate": {
+        "status": "proved_by_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "seed_and_infinite_affine_family",
+        "seed_prefix_verified": true,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1394208"
+              },
+              {
+                "power": 1,
+                "coefficient": "-908180823475152757630640898676189431837210842818668"
+              },
+              {
+                "power": 2,
+                "coefficient": "278990396608766611037844554371709641017065317624216918385940"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-5921112"
+              },
+              {
+                "power": 1,
+                "coefficient": "1757837113563298047496415230539072711386657508430944"
+              },
+              {
+                "power": 2,
+                "coefficient": "550626584979008373643432671435812106293249233390873040889408"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-4526904"
+              },
+              {
+                "power": 1,
+                "coefficient": "849656290088145289865774331862883279549446665612276"
+              },
+              {
+                "power": 2,
+                "coefficient": "829616981587774984681277225807521747310314551015089959275348"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-4526904"
+              },
+              {
+                "power": 1,
+                "coefficient": "849656290088145289865774331862883279549446665612276"
+              },
+              {
+                "power": 2,
+                "coefficient": "829616981587774984681277225807521747310314551015089959275348"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "14974908"
+              },
+              {
+                "power": 1,
+                "coefficient": "-10792412421216020112597175176540958452066259463451696"
+              },
+              {
+                "power": 2,
+                "coefficient": "829601485995194864899498345830051020012082605372743644914028"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "10448004"
+              },
+              {
+                "power": 1,
+                "coefficient": "-9942756131127874822731400844678075172516812797839420"
+              },
+              {
+                "power": 2,
+                "coefficient": "1659218467582969849580775571637572767322397156387833604189376"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "10448004"
+              },
+              {
+                "power": 1,
+                "coefficient": "-9942756131127874822731400844678075172516812797839420"
+              },
+              {
+                "power": 2,
+                "coefficient": "1659218467582969849580775571637572767322397156387833604189376"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-9053796"
+              },
+              {
+                "power": 1,
+                "coefficient": "1708059438218502948082638281653798924101240108997032"
+              },
+              {
+                "power": 2,
+                "coefficient": "1409675895113462871835514526451233283865321337478552498055964"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1394208"
+              },
+              {
+                "power": 1,
+                "coefficient": "-8234696692909371874648762563024276248415572688842388"
+              },
+              {
+                "power": 2,
+                "coefficient": "3068894362696432721416290098088806051187718493866386102245340"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1394208"
+              },
+              {
+                "power": 1,
+                "coefficient": "-8234696692909371874648762563024276248415572688842388"
+              },
+              {
+                "power": 2,
+                "coefficient": "3068894362696432721416290098088806051187718493866386102245340"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-5921112"
+              },
+              {
+                "power": 1,
+                "coefficient": "37490699343377435365848350112723063321612634684373424"
+              },
+              {
+                "power": 2,
+                "coefficient": "6056892434769092110077759385793933169225741567299603449783488"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-4526904"
+              },
+              {
+                "power": 1,
+                "coefficient": "29256002650468063491199587549698787073197061995531036"
+              },
+              {
+                "power": 2,
+                "coefficient": "9125786797465524831494049483882739220413460061165989552028828"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 4,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-4526904"
+              },
+              {
+                "power": 1,
+                "coefficient": "29256002650468063491199587549698787073197061995531036"
+              },
+              {
+                "power": 2,
+                "coefficient": "9125786797465524831494049483882739220413460061165989552028828"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "14974908"
+              },
+              {
+                "power": 1,
+                "coefficient": "-98816366832738600292474593579924557633043389559684576"
+              },
+              {
+                "power": 2,
+                "coefficient": "9125616345947143513894481804130561220132908659100180094054308"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "10448004"
+              },
+              {
+                "power": 1,
+                "coefficient": "-69560364182270536801275006030225770559846327564153540"
+              },
+              {
+                "power": 2,
+                "coefficient": "18251403143412668345388531288013300440546368720266169646083136"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 5,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "10448004"
+              },
+              {
+                "power": 1,
+                "coefficient": "-69560364182270536801275006030225770559846327564153540"
+              },
+              {
+                "power": 2,
+                "coefficient": "18251403143412668345388531288013300440546368720266169646083136"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-9053796"
+              },
+              {
+                "power": 1,
+                "coefficient": "59570375124043856467337956144787686809637008293148192"
+              },
+              {
+                "power": 2,
+                "coefficient": "15506434846248091590190659790963566122518534712264077478615604"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1394208"
+              },
+              {
+                "power": 1,
+                "coefficient": "-9989989058226680333937049885438083750209319271005348"
+              },
+              {
+                "power": 2,
+                "coefficient": "33757837989660759935579191078976866563064903432530247124698740"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 11,
+        "period": 6,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+        "seed_decimal": 278990395700585787562691796741068742340875885787006076961480,
+        "entry_step": 0
+      }
+    },
+    {
+      "base": 17,
+      "digits": "10023AB83E3B983CFGEC556G4G010000FGCG10FG505GF020CGFGGGG11G4F655DDGGB299B3D38BB320G",
+      "source": "https://www.mathpages.com/home/dseal.htm",
+      "expected_period": 6,
+      "description": "David Seal's published base-17 family at n=2. The variable 0 and G blocks each grow by one digit every six steps.",
+      "seed_decimal": 4640430220045991637667258578414610397988725636019843762336954443178018788381242235133824954058581472,
+      "pattern": {
+        "status": "empirical_pattern",
+        "start_step": 0,
+        "period": 6,
+        "fit_cycles": 3,
+        "checked_full_cycles": 20,
+        "validation_cycles": 17,
+        "checked_through_step": 120,
+        "parameter": "m >= 0; phase j occurs at start_step + period*m + j",
+        "phases": [
+          {
+            "phase": 0,
+            "digits_most_first": [
+              1,
+              0,
+              2,
+              3,
+              10,
+              11,
+              8,
+              3,
+              14,
+              3,
+              11,
+              9,
+              8,
+              3,
+              12,
+              15,
+              16,
+              14,
+              12,
+              5,
+              6,
+              16,
+              4,
+              16,
+              0,
+              1,
+              0,
+              15,
+              16,
+              12,
+              16,
+              1,
+              0,
+              15,
+              16,
+              5,
+              0,
+              5,
+              16,
+              15,
+              0,
+              2,
+              0,
+              12,
+              16,
+              15,
+              16,
+              1,
+              16,
+              4,
+              15,
+              6,
+              5,
+              13,
+              16,
+              11,
+              2,
+              9,
+              11,
+              3,
+              13,
+              3,
+              8,
+              11,
+              3,
+              2,
+              0,
+              16
+            ],
+            "initial_lengths": [
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              2,
+              1,
+              1,
+              1,
+              1,
+              2,
+              2,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 1,
+            "digits_most_first": [
+              1,
+              0,
+              2,
+              5,
+              15,
+              5,
+              2,
+              12,
+              0,
+              15,
+              4,
+              1,
+              10,
+              15,
+              12,
+              15,
+              13,
+              11,
+              0,
+              10,
+              12,
+              5,
+              4,
+              0,
+              2,
+              0,
+              16,
+              15,
+              11,
+              13,
+              1,
+              16,
+              15,
+              4,
+              5,
+              6,
+              5,
+              14,
+              15,
+              2,
+              1,
+              13,
+              12,
+              14,
+              16,
+              0,
+              2,
+              1,
+              4,
+              11,
+              1,
+              11,
+              13,
+              15,
+              11,
+              14,
+              11,
+              2,
+              3,
+              15,
+              0,
+              16,
+              12,
+              3,
+              4,
+              14,
+              5,
+              2,
+              1,
+              0
+            ],
+            "initial_lengths": [
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              4,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              4,
+              1,
+              1,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 2,
+            "digits_most_first": [
+              1,
+              2,
+              8,
+              3,
+              2,
+              8,
+              15,
+              11,
+              0,
+              16,
+              1,
+              6,
+              13,
+              8,
+              10,
+              11,
+              12,
+              7,
+              12,
+              4,
+              16,
+              9,
+              8,
+              5,
+              2,
+              1,
+              0,
+              16,
+              14,
+              11,
+              7,
+              14,
+              4,
+              0,
+              14,
+              3,
+              10,
+              11,
+              4,
+              13,
+              16,
+              3,
+              15,
+              8,
+              11,
+              14,
+              15,
+              16,
+              0,
+              2,
+              5,
+              8,
+              10,
+              0,
+              4,
+              11,
+              13,
+              8,
+              12,
+              11,
+              10,
+              7,
+              12,
+              7,
+              1,
+              15,
+              1,
+              11,
+              14,
+              9,
+              3,
+              2,
+              7,
+              2,
+              1
+            ],
+            "initial_lengths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 3,
+            "digits_most_first": [
+              2,
+              4,
+              15,
+              5,
+              6,
+              1,
+              13,
+              5,
+              2,
+              14,
+              2,
+              14,
+              8,
+              16,
+              4,
+              6,
+              7,
+              16,
+              9,
+              6,
+              9,
+              0,
+              2,
+              16,
+              10,
+              4,
+              2,
+              0,
+              15,
+              12,
+              5,
+              16,
+              12,
+              8,
+              0,
+              10,
+              8,
+              5,
+              4,
+              8,
+              10,
+              16,
+              8,
+              12,
+              16,
+              6,
+              12,
+              14,
+              16,
+              1,
+              4,
+              11,
+              0,
+              2,
+              16,
+              9,
+              7,
+              8,
+              16,
+              8,
+              6,
+              3,
+              16,
+              8,
+              13,
+              3,
+              14,
+              2,
+              6,
+              13,
+              0,
+              5,
+              15,
+              4,
+              2
+            ],
+            "initial_lengths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 4,
+            "digits_most_first": [
+              4,
+              9,
+              13,
+              10,
+              11,
+              2,
+              9,
+              11,
+              5,
+              11,
+              6,
+              11,
+              0,
+              15,
+              7,
+              12,
+              16,
+              0,
+              14,
+              1,
+              16,
+              5,
+              0,
+              4,
+              8,
+              4,
+              0,
+              13,
+              7,
+              12,
+              16,
+              8,
+              0,
+              3,
+              16,
+              9,
+              8,
+              10,
+              0,
+              4,
+              0,
+              8,
+              15,
+              12,
+              8,
+              12,
+              16,
+              3,
+              8,
+              9,
+              4,
+              16,
+              5,
+              0,
+              1,
+              14,
+              1,
+              15,
+              12,
+              8,
+              16,
+              0,
+              10,
+              6,
+              11,
+              4,
+              12,
+              9,
+              1,
+              11,
+              13,
+              8,
+              4
+            ],
+            "initial_lengths": [
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              2
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 5,
+            "digits_most_first": [
+              8,
+              9,
+              1,
+              10,
+              5,
+              4,
+              2,
+              6,
+              10,
+              5,
+              13,
+              4,
+              1,
+              14,
+              16,
+              8,
+              15,
+              14,
+              2,
+              11,
+              2,
+              16,
+              10,
+              16,
+              9,
+              0,
+              16,
+              8,
+              0,
+              8,
+              16,
+              8,
+              14,
+              16,
+              0,
+              8,
+              0,
+              3,
+              0,
+              2,
+              16,
+              7,
+              0,
+              1,
+              0,
+              15,
+              7,
+              16,
+              8,
+              16,
+              8,
+              0,
+              8,
+              16,
+              10,
+              16,
+              3,
+              11,
+              2,
+              15,
+              7,
+              16,
+              14,
+              1,
+              4,
+              13,
+              5,
+              10,
+              7,
+              1,
+              4,
+              6,
+              5,
+              10,
+              0,
+              8
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "proof_obligations": [
+          "Prove every phase transition for every integer m >= 0.",
+          "Prove every phase is non-palindromic for every m >= 0.",
+          "Verify the finite prefix enters the family without a palindrome."
+        ]
+      },
+      "steps_completed": 120,
+      "certificate": {
+        "status": "proved_by_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "seed_and_infinite_affine_family",
+        "seed_prefix_verified": true,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-1558310925024108832520059160417586"
+              },
+              {
+                "power": 1,
+                "coefficient": "31313823109880998095561885092366575431478690217118324235568850"
+              },
+              {
+                "power": 2,
+                "coefficient": "4640430220045991637667258578414610397957411812909962764241392558087210523874787653749226688983430208"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "1761726052791773762442390864224352"
+              },
+              {
+                "power": 1,
+                "coefficient": "-33875448310435609983363044872699906413166814990109565990232736"
+              },
+              {
+                "power": 2,
+                "coefficient": "74249028725326567378692616316872534167770306618908360951785626776065485195980554067629909142499089824"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "203415127767664929922331703806766"
+              },
+              {
+                "power": 1,
+                "coefficient": "-2561625200554611887801159780333330981688124772991241754663886"
+              },
+              {
+                "power": 2,
+                "coefficient": "78889458945372559016359874895287144565727718431818323716027019334152695719855341721379135831482520032"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "203415127767664929922331703806766"
+              },
+              {
+                "power": 1,
+                "coefficient": "-2561625200554611887801159780333330981688124772991241754663886"
+              },
+              {
+                "power": 2,
+                "coefficient": "78889458945372559016359874895287144565727718431818323716027019334152695719855341721379135831482520032"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-478608594531734870716244955787503378"
+              },
+              {
+                "power": 1,
+                "coefficient": "9548852108213303545991305561905129997234104853961551529970803076"
+              },
+              {
+                "power": 2,
+                "coefficient": "5277727542679307980718333274913422724553758684716476062378301936746898139572598275711342945574626574"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-478405179403967205786322624083696612"
+              },
+              {
+                "power": 1,
+                "coefficient": "9546290483012748934103504402124796666252416729188560288216139190"
+              },
+              {
+                "power": 2,
+                "coefficient": "84167186488051866997078208170200567290281477116534799778405321270899593859427939997090478777057146606"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-478405179403967205786322624083696612"
+              },
+              {
+                "power": 1,
+                "coefficient": "9546290483012748934103504402124796666252416729188560288216139190"
+              },
+              {
+                "power": 2,
+                "coefficient": "84167186488051866997078208170200567290281477116534799778405321270899593859427939997090478777057146606"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "31914484008899629735882883149909614"
+              },
+              {
+                "power": 1,
+                "coefficient": "-643430602405841541579704857920903337706630836216985314423761084"
+              },
+              {
+                "power": 2,
+                "coefficient": "84150251381653795107841841996463186026377443637210700161885123806687824402836265111813765553681384078"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-446490695395067576050439740933786998"
+              },
+              {
+                "power": 1,
+                "coefficient": "8902859880606907392523799544203893328545785892971574973792378106"
+              },
+              {
+                "power": 2,
+                "coefficient": "168317437869705662104920050166663753316658920753745499940290445077587418262264205108904244330738530684"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-446490695395067576050439740933786998"
+              },
+              {
+                "power": 1,
+                "coefficient": "8902859880606907392523799544203893328545785892971574973792378106"
+              },
+              {
+                "power": 2,
+                "coefficient": "168317437869705662104920050166663753316658920753745499940290445077587418262264205108904244330738530684"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "63828610943047717630169291932446876"
+              },
+              {
+                "power": 1,
+                "coefficient": "-1285023976376360275632109687412211800916633540619961747430122136"
+              },
+              {
+                "power": 2,
+                "coefficient": "168317379079223803175505047910497493747048443199311660595201269362920998653041799807128216054720305148"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-382662084452019858420270449001340122"
+              },
+              {
+                "power": 1,
+                "coefficient": "7617835904230547116891689856791681527629152352351613226362255970"
+              },
+              {
+                "power": 2,
+                "coefficient": "336634816948929465280425098077161247063707363953057160535491714440508416915306004916032460385458835832"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 4,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-382662084452019858420270449001340122"
+              },
+              {
+                "power": 1,
+                "coefficient": "7617835904230547116891689856791681527629152352351613226362255970"
+              },
+              {
+                "power": 2,
+                "coefficient": "336634816948929465280425098077161247063707363953057160535491714440508416915306004916032460385458835832"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "127554067079629640125141216958170200"
+              },
+              {
+                "power": 1,
+                "coefficient": "-2538822244388764257491755661584219980071404789355096473533219408"
+              },
+              {
+                "power": 2,
+                "coefficient": "336362914226417848694161649688965871865393943361412462171412139674795950699764782069150771465580807960"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-255108017372390218295129232043169922"
+              },
+              {
+                "power": 1,
+                "coefficient": "5079013659841782859399934195207461547557747562996516752829036562"
+              },
+              {
+                "power": 2,
+                "coefficient": "672997731175347313974586747766127118929101307314469622706903854115304367615070786985183231851039643792"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 5,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-255108017372390218295129232043169922"
+              },
+              {
+                "power": 1,
+                "coefficient": "5079013659841782859399934195207461547557747562996516752829036562"
+              },
+              {
+                "power": 2,
+                "coefficient": "672997731175347313974586747766127118929101307314469622706903854115304367615070786985183231851039643792"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "253549706447366109462609172882752336"
+              },
+              {
+                "power": 1,
+                "coefficient": "-4546678666973805891775382148637229765222609829305505240824366112"
+              },
+              {
+                "power": 2,
+                "coefficient": "668086602417944269311250981395695286080590706616509616158858595171899473784742844948343281265171686320"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-1558310925024108832520059160417586"
+              },
+              {
+                "power": 1,
+                "coefficient": "532334992867976967624552046570231782335137733691011512004670450"
+              },
+              {
+                "power": 2,
+                "coefficient": "1341084333593291583285837729161822405009692013930979238865762449287203841399813631933526513116211330112"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 17,
+        "period": 6,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+        "seed_decimal": 4640430220045991637667258578414610397988725636019843762336954443178018788381242235133824954058581472,
+        "entry_step": 0
+      }
+    },
+    {
+      "base": 26,
+      "digits": "1N5ELA6CPPP6E7000D59ME5N",
+      "source": "https://www.mathpages.com/home/dseal.htm",
+      "expected_period": 4,
+      "description": "David Seal's published base-26 family at n=2. The variable P and 0 blocks each grow by one digit every four steps. L denotes the digit twenty-one.",
+      "seed_decimal": 662986055423373525216285347155185,
+      "pattern": {
+        "status": "empirical_pattern",
+        "start_step": 0,
+        "period": 4,
+        "fit_cycles": 3,
+        "checked_full_cycles": 30,
+        "validation_cycles": 27,
+        "checked_through_step": 120,
+        "parameter": "m >= 0; phase j occurs at start_step + period*m + j",
+        "phases": [
+          {
+            "phase": 0,
+            "digits_most_first": [
+              1,
+              23,
+              5,
+              14,
+              21,
+              10,
+              6,
+              12,
+              25,
+              6,
+              14,
+              7,
+              0,
+              13,
+              5,
+              9,
+              22,
+              14,
+              5,
+              23
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 1,
+            "digits_most_first": [
+              25,
+              2,
+              20,
+              11,
+              4,
+              15,
+              19,
+              13,
+              0,
+              6,
+              20,
+              21,
+              6,
+              25,
+              12,
+              19,
+              16,
+              5,
+              10,
+              20,
+              2,
+              24
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 2,
+            "digits_most_first": [
+              1,
+              23,
+              5,
+              14,
+              21,
+              10,
+              6,
+              12,
+              25,
+              13,
+              16,
+              15,
+              13,
+              0,
+              13,
+              5,
+              9,
+              22,
+              14,
+              5,
+              23
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              1,
+              3,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "phase": 3,
+            "digits_most_first": [
+              25,
+              2,
+              20,
+              11,
+              4,
+              15,
+              19,
+              13,
+              0,
+              13,
+              3,
+              7,
+              3,
+              12,
+              25,
+              12,
+              19,
+              16,
+              5,
+              10,
+              20,
+              2,
+              24
+            ],
+            "initial_lengths": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "growth_per_cycle": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "proof_obligations": [
+          "Prove every phase transition for every integer m >= 0.",
+          "Prove every phase is non-palindromic for every m >= 0.",
+          "Verify the finite prefix enters the family without a palindrome."
+        ]
+      },
+      "steps_completed": 120,
+      "certificate": {
+        "status": "proved_by_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "seed_and_infinite_affine_family",
+        "seed_prefix_verified": true,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-1856206140746241024"
+              },
+              {
+                "power": 2,
+                "coefficient": "662986055423375381422422013575168"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "18729767917098620928"
+              },
+              {
+                "power": 2,
+                "coefficient": "8130970803672664769216501318025216"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "16873561776352379904"
+              },
+              {
+                "power": 2,
+                "coefficient": "8793956859096040150638923331600384"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "16873561776352379904"
+              },
+              {
+                "power": 2,
+                "coefficient": "8793956859096040150638923331600384"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "-47544795481865730048"
+              },
+              {
+                "power": 2,
+                "coefficient": "8443680581911719766344049021353984"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-30671233705513350144"
+              },
+              {
+                "power": 2,
+                "coefficient": "17237637441007759916982972352954368"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-30671233705513350144"
+              },
+              {
+                "power": 2,
+                "coefficient": "17237637441007759916982972352954368"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "877425212370323755008"
+              },
+              {
+                "power": 2,
+                "coefficient": "211405240895489283999629034268655616"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "846753978664810404864"
+              },
+              {
+                "power": 2,
+                "coefficient": "228642878336497043916612006621609984"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "846753978664810404864"
+              },
+              {
+                "power": 2,
+                "coefficient": "228642878336497043916612006621609984"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "-895015338324212671488"
+              },
+              {
+                "power": 2,
+                "coefficient": "219535695129704713924945274555203584"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-48261359659402266624"
+              },
+              {
+                "power": 2,
+                "coefficient": "448178573466201757841557281176813568"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 26,
+        "period": 4,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0.",
+        "seed_decimal": 662986055423373525216285347155185,
+        "entry_step": 0
+      }
+    }
+  ],
+  "note": "Published constructions, not new discoveries."
+}

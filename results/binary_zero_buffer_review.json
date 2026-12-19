@@ -1,0 +1,723 @@
+{
+  "schema": 1,
+  "status": "independent_binary_zero_buffer_review_passed",
+  "conceptual_findings": "No defect found in the stated conditional theorem.",
+  "all_index_algebra": {
+    "method": "disjoint affine intervals of set bits; exact geometric sums",
+    "domain": "every integer r>=4",
+    "word_identities": 4,
+    "literal_reversal_identities": 2,
+    "sharper_nonoverflow_maxima": [
+      "225/256",
+      "405/512"
+    ],
+    "overflow_minima": [
+      "45/32",
+      "93/64"
+    ]
+  },
+  "precision": {
+    "prefix_guards": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "prefix_nonoverflows": 2,
+    "all_index_pair_source_length": "13+j, from U_(8+k) and V_(8+k)",
+    "first_step_guard": "m>=16+2j",
+    "second_step_guard": "m>=17+2j",
+    "final_second_overflow_reason": "binary endpoint parity, without full coupling",
+    "boundary_controls": [
+      {
+        "m": 16,
+        "q": 1,
+        "full_final_pair_coupling_available": false
+      },
+      {
+        "m": 17,
+        "q": 1,
+        "full_final_pair_coupling_available": true
+      },
+      {
+        "m": 18,
+        "q": 2,
+        "full_final_pair_coupling_available": false
+      },
+      {
+        "m": 19,
+        "q": 2,
+        "full_final_pair_coupling_available": true
+      },
+      {
+        "m": 20,
+        "q": 3,
+        "full_final_pair_coupling_available": false
+      },
+      {
+        "m": 33,
+        "q": 9,
+        "full_final_pair_coupling_available": true
+      },
+      {
+        "m": 34,
+        "q": 10,
+        "full_final_pair_coupling_available": false
+      },
+      {
+        "m": 65,
+        "q": 25,
+        "full_final_pair_coupling_available": true
+      }
+    ],
+    "r_three_negative_word": "0111"
+  },
+  "selected_carries": {
+    "widths": [
+      2,
+      3,
+      9,
+      16,
+      31
+    ],
+    "incoming_carry_cases": 68,
+    "zero_guard_failure_reproduced": true,
+    "nonoverflow_precision_loss_reproduced": true
+  },
+  "selected_integers": {
+    "cases": 66,
+    "additions": 1188,
+    "rows": [
+      {
+        "buffer_width": 16,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 16,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 17,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "11011101111101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 18,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 19,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "1101110111110101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 20,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "110111011111010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 0,
+        "middle": "0",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 1,
+        "middle": "0",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 1,
+        "middle": "1",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": [
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 17,
+        "middle": "0",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 17,
+        "middle": "43690",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 17,
+        "middle": "87380",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 17,
+        "middle": "131071",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 64,
+        "middle": "0",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": [
+          1,
+          3,
+          7,
+          9
+        ]
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 64,
+        "middle": "6148914691236517205",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 64,
+        "middle": "12297829382473034410",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      },
+      {
+        "buffer_width": 33,
+        "middle_width": 64,
+        "middle": "18446744073709551615",
+        "overflow_word": "110111011111010101010101010101",
+        "palindrome_steps": []
+      }
+    ],
+    "scope": "selected controls, including long interiors and boundary widths"
+  },
+  "frozen_record_controls": {
+    "saved_invariant_witness_arithmetic_checked": 5,
+    "full_owner_exhaustive_sweeps_rerun": false,
+    "saved_graph_membership_recomputed": false,
+    "new_graph_search": false
+  },
+  "existing_source_bindings_checked": 8,
+  "scope": "A conditional zero-buffer theorem. Neither growing buffers, full normalized-language exclusion, nor Lychrel existence is proved.",
+  "source_sha256": {
+    "docs/binary-three-cluster-normal-form.md": "a12dd35c0e7c4a69c14bb0eb4a95696fe8fc64735d354ea4e8a8c2eeede6f41a",
+    "docs/binary-zero-buffer-barrier-review.md": "f2fa9a4d5ffc9b252df000b00176f5ef80ab18047284f917fa701c761cdabc79",
+    "docs/binary-zero-buffer-barrier.md": "5965d347c744a4dfec59767330ee5f88cd868059acbfc1056ebcbc15038398de",
+    "lychrelf/binary_zero_buffer.py": "0ae5e0129f16c80de6ab5990730d18ff3e9f6cc6586ad105bb9a705ca9de449d",
+    "results/binary_three_cluster_product_probe.json.gz": "c4997ec30fd7ca4dfc48da4b395a7fd501622359e89e5460601bf713e8a8f063",
+    "results/binary_zero_buffer_certificate.json": "9e7a2052fa95ff97aa095214a725b002fb215183fd1c3769d4550c44d3150bd0",
+    "results/binary_zero_buffer_validation.json": "a2c389497d36b0194a94b3ace903ad8fd75c41381d0227ee4d52b8c5e1bc50a2",
+    "scripts/certify_binary_zero_buffer.py": "afd2241908784e0c319b22c384ff1b1a2bdce2983e17018ca83010827015b7ab",
+    "scripts/review_binary_zero_buffer.py": "515a364943c29e05d72b0bdca2b14fb675b2d8c8ca82a831924989a5ede19b6f",
+    "scripts/validate_binary_zero_buffer.py": "bff5f051eaf45808dac79bbed1a9d050f89a2d21d48dcfc1fa8b500c1ff1cfa1",
+    "tests/test_binary_zero_buffer.py": "5a6680423ed7ab38cc321d76cd5586004e7171b974899992da5e9dd5b8253778"
+  }
+}

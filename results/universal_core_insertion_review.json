@@ -1,0 +1,114 @@
+{
+  "status": "independent_word_domain_and_formal_algebra_review_passed",
+  "issues_found": [],
+  "formal_value_reversal_identities_checked": 16,
+  "formal_width_identities_checked": 8,
+  "word_tables": [
+    {
+      "insertion": "I",
+      "phase": 0,
+      "tokens": "W 0 !F M F 0 !F M W",
+      "width_affine_in_source_width": [
+        5,
+        7
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "I",
+      "phase": 1,
+      "tokens": "Z !Y Y !Y Z",
+      "width_affine_in_source_width": [
+        5,
+        8
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "I",
+      "phase": 2,
+      "tokens": "F 0 !W M M W 0 0 !W M F",
+      "width_affine_in_source_width": [
+        5,
+        8
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "I",
+      "phase": 3,
+      "tokens": "Y !Z 0 Z M !Z Y",
+      "width_affine_in_source_width": [
+        5,
+        9
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "II",
+      "phase": 0,
+      "tokens": "W 0 0 !W M F 0 !W M M W",
+      "width_affine_in_source_width": [
+        5,
+        7
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "II",
+      "phase": 1,
+      "tokens": "Z M !Z Y !Z 0 Z",
+      "width_affine_in_source_width": [
+        5,
+        8
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "II",
+      "phase": 2,
+      "tokens": "F 0 !F M W 0 !F M F",
+      "width_affine_in_source_width": [
+        5,
+        8
+      ],
+      "value_and_reversal_identities_verified": true
+    },
+    {
+      "insertion": "II",
+      "phase": 3,
+      "tokens": "Y !Y Z !Y Y",
+      "width_affine_in_source_width": [
+        5,
+        9
+      ],
+      "value_and_reversal_identities_verified": true
+    }
+  ],
+  "independent_residual_audit": {
+    "identities_checked": 8,
+    "embedding_radix": 16,
+    "maximum_tracked_degrees": [
+      9,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "method": "Explicit value/reversal tables in a ten-variable sparse univariate embedding; all intermediate multidegrees stay below 16."
+  },
+  "embedding_review": "The map x_i -> T^(16^i) is injective on every intermediate support because each coordinate degree is tracked conservatively and asserted below 16 at every operation. No radix carries or term collisions can identify distinct multivariate monomials.",
+  "domain_review": "All source words and their fixed-width digitwise complements have digits in 0..b-1. Literal concatenations therefore lie in their declared width intervals in every integer base b>=2. The exact identities identify each raw arithmetic result with the next such word, so the intermediate width conditions follow without an unproved inequality. Leading zeros are retained.",
+  "scope_review": "This proves preservation of the exact two-core-map return. A core is a fixed-width internal word; the construction alone does not prove that its standalone canonical integer is Lychrel. Ordinary nonpalindromic shells require the separately established shell construction and its hypotheses. No new accepting base or distinct-orbit claim follows.",
+  "sources_sha256": {
+    "scripts/review_universal_core_insertions.py": "74911c4a83308745bb8755909c6643605198b346d4d314da5ff81419844d9941",
+    "scripts/validate_universal_core_insertions.py": "c385a7005103f60ccc552443df0de0a6a61c675016c8d00aa6cb04af14a9a19a",
+    "scripts/certify_universal_core_insertions.py": "fc30d6ff36d8274537141a804d48d8c39a8b2cefa95af30897ef3e3e80f5bfdc",
+    "results/universal_core_insertions.json": "d4cf16c0f9824e760880fa44507c35d61724c8acf4114932faa6a90d2670a452"
+  }
+}

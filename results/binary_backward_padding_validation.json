@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "preserved_non_overview_bindings": 901,
+  "imports_new_producer_arithmetic": false,
+  "preimage_equivalences": [
+    {
+      "nfa": 15,
+      "subset": 8,
+      "reduced": 5,
+      "equivalence_product_states": 9,
+      "complete": true
+    },
+    {
+      "nfa": 8,
+      "subset": 8,
+      "reduced": 7,
+      "equivalence_product_states": 9,
+      "complete": true
+    },
+    {
+      "nfa": 24,
+      "subset": 16,
+      "reduced": 13,
+      "equivalence_product_states": 17,
+      "complete": true
+    },
+    {
+      "nfa": 24,
+      "subset": 33,
+      "reduced": 28,
+      "equivalence_product_states": 34,
+      "complete": true
+    },
+    {
+      "nfa": 95,
+      "subset": 67,
+      "reduced": 48,
+      "equivalence_product_states": 68,
+      "complete": true
+    },
+    {
+      "nfa": 100,
+      "subset": 134,
+      "reduced": 111,
+      "equivalence_product_states": 135,
+      "complete": true
+    },
+    {
+      "nfa": 280,
+      "subset": 205,
+      "reduced": 132,
+      "equivalence_product_states": 206,
+      "complete": true
+    },
+    {
+      "nfa": 210,
+      "subset": 294,
+      "reduced": 251,
+      "equivalence_product_states": 295,
+      "complete": true
+    },
+    {
+      "nfa": 723,
+      "subset": 513,
+      "reduced": 382,
+      "equivalence_product_states": 514,
+      "complete": true
+    },
+    {
+      "nfa": 3,
+      "subset": 2,
+      "reduced": 1,
+      "equivalence_product_states": 3,
+      "complete": true
+    }
+  ],
+  "short_gap_intersections_with_I": [
+    {
+      "states": 15,
+      "complete_edges": 15,
+      "accepting_states": 0,
+      "empty": true
+    },
+    {
+      "states": 17,
+      "complete_edges": 17,
+      "accepting_states": 0,
+      "empty": true
+    },
+    {
+      "states": 18,
+      "complete_edges": 19,
+      "accepting_states": 0,
+      "empty": true
+    }
+  ],
+  "whole_integer_controls": {
+    "whole_integer_additions": 32,
+    "sharpness_gaps": [
+      0,
+      1,
+      2
+    ],
+    "nonvacuous_three_wait_control": [
+      73,
+      7
+    ]
+  },
+  "universal_three_wait_recovery_padding_proved": true,
+  "arbitrary_finite_wait_padding_after_I_proved": true,
+  "arbitrary_wait_infinite_return_exclusion_asserted": false,
+  "certificate_sha256": "944c2aae2459477838e9bb4c4fff555af334ec926a2c224791c26a3eae4d34b5"
+}

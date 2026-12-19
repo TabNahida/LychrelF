@@ -1,0 +1,25 @@
+{
+  "status": "auxiliary_even_stationarity_independently_verified",
+  "checkpoint": "results/center_padding_checkpoint_verification.json",
+  "checkpoint_sha256": "d16b0745cce38d2dfbd1b7d871aa47380bc08061bb2de1f874d6f41889623e62",
+  "preserved_non_overview_bindings": 1127,
+  "imports_producer_arithmetic": false,
+  "symbolic_coordinate_checks": {
+    "unbounded_affine_identities_checked": 5,
+    "frozen_all_parameter_live_state_and_edge_lemmas_used": true,
+    "finite_base_cutoff_used_as_proof": false
+  },
+  "complete_graphs": 75,
+  "states": 8336,
+  "edges": 8313,
+  "positive_rays": 58,
+  "exact_root_paddings": 32,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "padding_controls": {
+    "literal_controls": 8164,
+    "trace_digest_recomputed": true
+  },
+  "certificate": "results/auxiliary_even_stationarity_certificate.json.gz",
+  "certificate_sha256": "22c4063f103d96d01c70de3cd1a4e9d05543a88fec925f3afb4ff8cc7593bbc1"
+}

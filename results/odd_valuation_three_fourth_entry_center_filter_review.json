@@ -1,0 +1,1166 @@
+{
+  "status": "fourth_entry_center_filter_independently_reviewed",
+  "baseline_sha256": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+  "preserved_direct_bindings": 2300,
+  "symbolic_residual_coordinates": {
+    "parameterization": "m=2h+1, T=4k+c, h>=1; c in {1,3}",
+    "cases": [
+      {
+        "T_modulo_four": 1,
+        "a": 0,
+        "e": 0,
+        "f": 1,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            2,
+            -4,
+            -1
+          ]
+        ],
+        "z": [
+          3,
+          1,
+          2
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          -1
+        ],
+        "P1_pending": [
+          0,
+          0,
+          2
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          0,
+          8,
+          3
+        ],
+        "residual_high": [
+          0,
+          8,
+          2
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 0,
+        "e": 0,
+        "f": 1,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            -2,
+            4,
+            0
+          ]
+        ],
+        "z": [
+          3,
+          1,
+          2
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          -1
+        ],
+        "P1_pending": [
+          0,
+          0,
+          2
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          -4,
+          8,
+          0
+        ],
+        "residual_high": [
+          -4,
+          8,
+          0
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 0,
+        "e": 1,
+        "f": 1,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            2,
+            -4,
+            -1
+          ]
+        ],
+        "z": [
+          3,
+          1,
+          2
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          0
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          0,
+          8,
+          3
+        ],
+        "residual_high": [
+          0,
+          8,
+          2
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 0,
+        "e": 1,
+        "f": 1,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            -2,
+            4,
+            0
+          ]
+        ],
+        "z": [
+          3,
+          1,
+          2
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          0
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          -4,
+          8,
+          0
+        ],
+        "residual_high": [
+          -4,
+          8,
+          0
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 1,
+        "e": 0,
+        "f": 1,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            2,
+            -4,
+            -1
+          ]
+        ],
+        "z": [
+          1,
+          1,
+          0
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          -1
+        ],
+        "P1_pending": [
+          0,
+          0,
+          2
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          0,
+          8,
+          3
+        ],
+        "residual_high": [
+          0,
+          8,
+          2
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 1,
+        "e": 0,
+        "f": 1,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            -2,
+            4,
+            0
+          ]
+        ],
+        "z": [
+          1,
+          1,
+          0
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          -1
+        ],
+        "P1_pending": [
+          0,
+          0,
+          2
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          -4,
+          8,
+          0
+        ],
+        "residual_high": [
+          -4,
+          8,
+          0
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 1,
+        "e": 1,
+        "f": 1,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            2,
+            -4,
+            -1
+          ]
+        ],
+        "z": [
+          1,
+          1,
+          0
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          0
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          0,
+          8,
+          3
+        ],
+        "residual_high": [
+          0,
+          8,
+          2
+        ]
+      },
+      {
+        "T_modulo_four": 1,
+        "a": 1,
+        "e": 1,
+        "f": 1,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            -2,
+            4,
+            0
+          ]
+        ],
+        "z": [
+          1,
+          1,
+          0
+        ],
+        "u": [
+          2,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          0
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          1
+        ],
+        "residual_low": [
+          -4,
+          8,
+          0
+        ],
+        "residual_high": [
+          -4,
+          8,
+          0
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 0,
+        "e": 0,
+        "f": 0,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -4,
+            -3
+          ]
+        ],
+        "z": [
+          2,
+          1,
+          2
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          2
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          0,
+          8,
+          7
+        ],
+        "residual_high": [
+          0,
+          8,
+          6
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 0,
+        "e": 0,
+        "f": 0,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            4,
+            2
+          ]
+        ],
+        "z": [
+          2,
+          1,
+          2
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          2
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          -4,
+          8,
+          4
+        ],
+        "residual_high": [
+          -4,
+          8,
+          4
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 0,
+        "e": 1,
+        "f": 0,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -4,
+            -3
+          ]
+        ],
+        "z": [
+          2,
+          1,
+          2
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          3
+        ],
+        "P1_pending": [
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          0,
+          8,
+          7
+        ],
+        "residual_high": [
+          0,
+          8,
+          6
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 0,
+        "e": 1,
+        "f": 0,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            4,
+            2
+          ]
+        ],
+        "z": [
+          2,
+          1,
+          2
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          3
+        ],
+        "P1_pending": [
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          -4,
+          8,
+          4
+        ],
+        "residual_high": [
+          -4,
+          8,
+          4
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 1,
+        "e": 0,
+        "f": 0,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -4,
+            -3
+          ]
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          2
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          0,
+          8,
+          7
+        ],
+        "residual_high": [
+          0,
+          8,
+          6
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 1,
+        "e": 0,
+        "f": 0,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            4,
+            2
+          ]
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          2
+        ],
+        "P1_pending": [
+          0,
+          0,
+          1
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          -4,
+          8,
+          4
+        ],
+        "residual_high": [
+          -4,
+          8,
+          4
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 1,
+        "e": 1,
+        "f": 0,
+        "final_carry": 0,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            2,
+            -4,
+            -3
+          ]
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          3
+        ],
+        "P1_pending": [
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          0,
+          8,
+          7
+        ],
+        "residual_high": [
+          0,
+          8,
+          6
+        ]
+      },
+      {
+        "T_modulo_four": 3,
+        "a": 1,
+        "e": 1,
+        "f": 0,
+        "final_carry": 1,
+        "domain_nonnegative": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            -1,
+            -1
+          ],
+          [
+            -2,
+            4,
+            2
+          ]
+        ],
+        "z": [
+          0,
+          1,
+          0
+        ],
+        "u": [
+          0,
+          2,
+          1
+        ],
+        "P1_low": [
+          0,
+          4,
+          3
+        ],
+        "P1_pending": [
+          0,
+          0,
+          0
+        ],
+        "T": [
+          0,
+          4,
+          3
+        ],
+        "residual_low": [
+          -4,
+          8,
+          4
+        ],
+        "residual_high": [
+          -4,
+          8,
+          4
+        ]
+      }
+    ],
+    "exact_integer_digit_inequalities": 224
+  },
+  "finite_controls": [
+    {
+      "m": 3,
+      "choices": 56,
+      "accepted": 10,
+      "residual_count": 3
+    },
+    {
+      "m": 7,
+      "choices": 120,
+      "accepted": 26,
+      "residual_count": 7
+    },
+    {
+      "m": 9,
+      "choices": 152,
+      "accepted": 34,
+      "residual_count": 9
+    },
+    {
+      "m": 17,
+      "choices": 280,
+      "accepted": 66,
+      "residual_count": 17
+    },
+    {
+      "m": 33,
+      "choices": 536,
+      "accepted": 130,
+      "residual_count": 33
+    },
+    {
+      "m": 1753,
+      "choices": 28056,
+      "accepted": 7010,
+      "residual_count": 1753
+    }
+  ],
+  "reflection_controls": {
+    "complete_bit_digit_cases": 416,
+    "final_pending_equals_actual_low": true
+  },
+  "frozen_witness_control": {
+    "last_raw_columns": [
+      [
+        [
+          1,
+          1,
+          1,
+          0,
+          1751
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        3507,
+        1753
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          1,
+          2637
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          871
+        ],
+        2188,
+        3507
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          1362
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          826
+        ],
+        412,
+        2188
+      ]
+    ],
+    "source_middle_digit": 206,
+    "residual": [
+      3468,
+      3468,
+      1
+    ],
+    "full_prefix_and_literal_replay_imported": true,
+    "new_full_prefix_or_literal_replay": false
+  },
+  "terminal_gate_and_language_equivalence_mathematically_reviewed": true,
+  "local_arithmetic_scope": "all odd m>=3",
+  "temporal_scope": "only where the three stated prefix exclusions hold",
+  "base_224691_fourth_predecessor_extinction_assumed": false,
+  "arbitrary_local_tuple_root_reachability_asserted": false,
+  "universal_odd_base_termination_asserted": false,
+  "historical_producer_or_test_suite_rerun": false,
+  "source_sha256": {
+    "results/valuation_three_uniform_checkpoint_verification.json": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "scripts/review_odd_valuation_three_fourth_entry_center_filter.py": "f4fc0917616b81747d35c74fad7dca0d0152c34283611d7f327c9589c57d3ff8",
+    "docs/odd-valuation-three-fourth-entry-center-filter.md": "fce48c5c56d72ee5fddb511cc22266e420cc5a8e180adca17848b2ee652d03b0",
+    "scripts/verify_odd_valuation_three_fourth_entry_center_filter.py": "e232402d747c9a12f451f7b2724c6cab1745f725aa557485e2809111818e359b",
+    "results/odd_valuation_three_fourth_entry_center_filter.json": "87f2d86242e6e4fdb89d0296a1efed95d7318510c4ea87be583f78f55be00948",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-finite-entry.md": "9ba9b960728de6a0f5624d9a81fba34f955968aebfe18a54006895bfc0745dec",
+    "docs/odd-valuation-three-four-row-cutoff-review.md": "6db14b92c348670513d5f7f9c87ff6d997f51ded002fc56f687e042dde0fe6b4",
+    "results/odd_higher_valuation_short_entry_certificate.json.gz": "62c83d110e22bfae01d935c0ede01cbe7cb6eeecceead1e61d2b5c237bcbf3a8",
+    "results/odd_higher_valuation_short_entry_validation.json": "307bcc01134314182fd8142150157a68cb3b4a0f4a1feec9657e829d72053992",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c"
+  }
+}

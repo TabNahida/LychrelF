@@ -1,0 +1,701 @@
+{
+  "status": "repeated_core_image_audit_passed",
+  "proof_document": "docs/repeated-core-image-languages.md",
+  "source_sha256": {
+    "results/repeated_core_images.json": "f8355ab06e629303d837d59d0408d5ad3d8a081f9ea2fe98ec1fe771ec53fa7a",
+    "results/repeated_core_image_graphs.json.gz": "5ff5c862cd50bd83d05e659bc4f51c19b87e70f2d9db629378da678bf06335e8"
+  },
+  "raw_scalar_images": {
+    "complete_output_comparisons": 434437,
+    "source_words_checked": 57810,
+    "scopes": [
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 2,
+        "raw_image_size": 0
+      },
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 4,
+        "raw_image_size": 0
+      },
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 8,
+        "raw_image_size": 1
+      },
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 16,
+        "raw_image_size": 2
+      },
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 32,
+        "raw_image_size": 2
+      },
+      {
+        "base": 2,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 64,
+        "raw_image_size": 6
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 3,
+        "raw_image_size": 0
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 9,
+        "raw_image_size": 0
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 27,
+        "raw_image_size": 0
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 81,
+        "raw_image_size": 1
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 243,
+        "raw_image_size": 1
+      },
+      {
+        "base": 3,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 729,
+        "raw_image_size": 5
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 4,
+        "raw_image_size": 0
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 16,
+        "raw_image_size": 1
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 64,
+        "raw_image_size": 2
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 256,
+        "raw_image_size": 9
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 1024,
+        "raw_image_size": 8
+      },
+      {
+        "base": 4,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 4096,
+        "raw_image_size": 43
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 5,
+        "raw_image_size": 0
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 25,
+        "raw_image_size": 0
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 125,
+        "raw_image_size": 1
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 625,
+        "raw_image_size": 3
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 3125,
+        "raw_image_size": 6
+      },
+      {
+        "base": 5,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 15625,
+        "raw_image_size": 19
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 6,
+        "raw_image_size": 0
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 36,
+        "raw_image_size": 1
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 216,
+        "raw_image_size": 3
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 1296,
+        "raw_image_size": 19
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 7776,
+        "raw_image_size": 18
+      },
+      {
+        "base": 6,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 46656,
+        "raw_image_size": 133
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 7,
+        "raw_image_size": 0
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 49,
+        "raw_image_size": 1
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 343,
+        "raw_image_size": 1
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 2401,
+        "raw_image_size": 11
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 16807,
+        "raw_image_size": 11
+      },
+      {
+        "base": 7,
+        "depth": 2,
+        "output_width": 6,
+        "all_outputs": 117649,
+        "raw_image_size": 94
+      },
+      {
+        "base": 8,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 8,
+        "raw_image_size": 0
+      },
+      {
+        "base": 8,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 64,
+        "raw_image_size": 2
+      },
+      {
+        "base": 8,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 512,
+        "raw_image_size": 4
+      },
+      {
+        "base": 8,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 4096,
+        "raw_image_size": 34
+      },
+      {
+        "base": 8,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 32768,
+        "raw_image_size": 32
+      },
+      {
+        "base": 9,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 9,
+        "raw_image_size": 0
+      },
+      {
+        "base": 9,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 81,
+        "raw_image_size": 1
+      },
+      {
+        "base": 9,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 729,
+        "raw_image_size": 2
+      },
+      {
+        "base": 9,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 6561,
+        "raw_image_size": 11
+      },
+      {
+        "base": 9,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 59049,
+        "raw_image_size": 20
+      },
+      {
+        "base": 10,
+        "depth": 2,
+        "output_width": 1,
+        "all_outputs": 10,
+        "raw_image_size": 0
+      },
+      {
+        "base": 10,
+        "depth": 2,
+        "output_width": 2,
+        "all_outputs": 100,
+        "raw_image_size": 2
+      },
+      {
+        "base": 10,
+        "depth": 2,
+        "output_width": 3,
+        "all_outputs": 1000,
+        "raw_image_size": 5
+      },
+      {
+        "base": 10,
+        "depth": 2,
+        "output_width": 4,
+        "all_outputs": 10000,
+        "raw_image_size": 52
+      },
+      {
+        "base": 10,
+        "depth": 2,
+        "output_width": 5,
+        "all_outputs": 100000,
+        "raw_image_size": 50
+      }
+    ]
+  },
+  "complete_padding_graphs": {
+    "complete_graphs": [
+      {
+        "base": 2,
+        "depth": 2,
+        "states": 17,
+        "edges": 28,
+        "padding_bound": 7,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 2,
+        "depth": 3,
+        "states": 859,
+        "edges": 1371,
+        "padding_bound": 31,
+        "extra_raw_scalar_comparisons": 14,
+        "extra_scalar_sources": 7,
+        "raw_scopes": [
+          {
+            "base": 2,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 2,
+            "raw_image_size": 0
+          },
+          {
+            "base": 2,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 4,
+            "raw_image_size": 0
+          },
+          {
+            "base": 2,
+            "depth": 3,
+            "output_width": 3,
+            "all_outputs": 8,
+            "raw_image_size": 1
+          }
+        ]
+      },
+      {
+        "base": 14,
+        "depth": 2,
+        "states": 5,
+        "edges": 8,
+        "padding_bound": 3,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 14,
+        "depth": 3,
+        "states": 7431,
+        "edges": 11769,
+        "padding_bound": 99,
+        "extra_raw_scalar_comparisons": 210,
+        "extra_scalar_sources": 15,
+        "raw_scopes": [
+          {
+            "base": 14,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 14,
+            "raw_image_size": 0
+          },
+          {
+            "base": 14,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 196,
+            "raw_image_size": 0
+          }
+        ]
+      },
+      {
+        "base": 20,
+        "depth": 2,
+        "states": 5,
+        "edges": 8,
+        "padding_bound": 3,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 20,
+        "depth": 3,
+        "states": 1941,
+        "edges": 3050,
+        "padding_bound": 45,
+        "extra_raw_scalar_comparisons": 420,
+        "extra_scalar_sources": 21,
+        "raw_scopes": [
+          {
+            "base": 20,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 20,
+            "raw_image_size": 0
+          },
+          {
+            "base": 20,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 400,
+            "raw_image_size": 0
+          }
+        ]
+      },
+      {
+        "base": 24,
+        "depth": 2,
+        "states": 5,
+        "edges": 8,
+        "padding_bound": 3,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 24,
+        "depth": 3,
+        "states": 1939,
+        "edges": 3047,
+        "padding_bound": 45,
+        "extra_raw_scalar_comparisons": 600,
+        "extra_scalar_sources": 25,
+        "raw_scopes": [
+          {
+            "base": 24,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 24,
+            "raw_image_size": 0
+          },
+          {
+            "base": 24,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 576,
+            "raw_image_size": 0
+          }
+        ]
+      },
+      {
+        "base": 26,
+        "depth": 2,
+        "states": 5,
+        "edges": 8,
+        "padding_bound": 3,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 26,
+        "depth": 3,
+        "states": 8391,
+        "edges": 13209,
+        "padding_bound": 135,
+        "extra_raw_scalar_comparisons": 702,
+        "extra_scalar_sources": 27,
+        "raw_scopes": [
+          {
+            "base": 26,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 26,
+            "raw_image_size": 0
+          },
+          {
+            "base": 26,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 676,
+            "raw_image_size": 0
+          }
+        ]
+      },
+      {
+        "base": 36,
+        "depth": 2,
+        "states": 5,
+        "edges": 8,
+        "padding_bound": 3,
+        "extra_raw_scalar_comparisons": 0,
+        "extra_scalar_sources": 0,
+        "raw_scopes": []
+      },
+      {
+        "base": 36,
+        "depth": 3,
+        "states": 1941,
+        "edges": 3050,
+        "padding_bound": 45,
+        "extra_raw_scalar_comparisons": 1332,
+        "extra_scalar_sources": 37,
+        "raw_scopes": [
+          {
+            "base": 36,
+            "depth": 3,
+            "output_width": 1,
+            "all_outputs": 36,
+            "raw_image_size": 0
+          },
+          {
+            "base": 36,
+            "depth": 3,
+            "output_width": 2,
+            "all_outputs": 1296,
+            "raw_image_size": 0
+          }
+        ]
+      }
+    ],
+    "validation_method": "All forward column transitions are independently enumerated; depth-three edges use the previously audited depth-two recognizer. BFS reachability and all stored shortest depths are recomputed."
+  },
+  "containment_padding_and_width_two": {
+    "complete_containment_comparisons": 28803,
+    "E_invariance_comparisons": 28803,
+    "width_two_classifications": 2500,
+    "five_state_graph_bases": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ],
+    "uniform_1321_obstruction_bases": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100
+    ]
+  },
+  "scope": "Scalar arithmetic audits raw image transducers. Complete padding graphs and the documented finite-closure proof justify normalized membership at each audited depth. No capped graph is used to decide membership."
+}

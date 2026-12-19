@@ -1,0 +1,71 @@
+{
+  "archived_historical_raw_suites_rerun": false,
+  "cases": [
+    [
+      6661,
+      13,
+      136,
+      144
+    ],
+    [
+      8389,
+      14,
+      176,
+      184
+    ],
+    [
+      9829,
+      33,
+      616,
+      608
+    ],
+    [
+      11701,
+      25,
+      688,
+      672
+    ],
+    [
+      20101,
+      14,
+      120,
+      128
+    ],
+    [
+      23269,
+      14,
+      120,
+      128
+    ],
+    [
+      57781,
+      18,
+      168,
+      176
+    ],
+    [
+      82021,
+      16,
+      144,
+      152
+    ],
+    [
+      484069,
+      23,
+      272,
+      280
+    ]
+  ],
+  "edges": 2440,
+  "imports_authored_raw_inverter": false,
+  "source_output_pairs": 2472,
+  "source_sha256": {
+    "docs/odd-pulse-budgeted-finite-bridge.md": "9cc1940bd974ffb8899f852d60e00905eccce7328fcbe2633b7a030d58980cc6",
+    "docs/odd-pulse-residual-arithmetic-bridge-review.md": "7320c878b4997f82e55bbdc8eaa77b275c93867b759ab1e42cab8ed633ded365",
+    "results/odd_pulse_budgeted_finite_bridge.json": "79cdd1c8924930016801f91357765cdf8b97ef35f7e1d42f74e65794d33c9612",
+    "scripts/odd-pulse-residual-arithmetic-bridge-review.py": "255a4524f92b14fc0c85db7eda1a1047b49c9a26443380c528ae320cbd1b0afa",
+    "scripts/validate_odd_pulse_budgeted_finite_bridge.py": "aa26b65c1482a0433980703916b2e3f871f392e07ab18fe8da5152e38a6ebbe4"
+  },
+  "sources": 12,
+  "status": "independent_saved_frontier_and_budget_audit_passed"
+}

@@ -1,0 +1,551 @@
+{
+  "scope": "Selected fixed-gap discovery controls; no completed exclusion and no extrapolation to other gaps.",
+  "runs": [
+    {
+      "overflow": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "schedule_period": 20,
+      "status": "candidate_cap",
+      "maximum_width": 28,
+      "candidate_cap": 50000,
+      "time_cap_seconds": 10,
+      "cap_check_semantics": "Before each complete layer; a layer may exceed the time cap.",
+      "unexpanded_frontier": {
+        "width": 26,
+        "candidate_states": 62468
+      },
+      "elapsed_seconds": 1.1978554620873183,
+      "double_gap": 4,
+      "complete_layer_statistics": [
+        {
+          "width": 1,
+          "candidate_states": 40,
+          "edges": 48,
+          "retained_states": 20
+        },
+        {
+          "width": 2,
+          "candidate_states": 80,
+          "edges": 120,
+          "retained_states": 43
+        },
+        {
+          "width": 3,
+          "candidate_states": 172,
+          "edges": 252,
+          "retained_states": 70
+        },
+        {
+          "width": 4,
+          "candidate_states": 280,
+          "edges": 456,
+          "retained_states": 82
+        },
+        {
+          "width": 5,
+          "candidate_states": 328,
+          "edges": 540,
+          "retained_states": 167
+        },
+        {
+          "width": 6,
+          "candidate_states": 668,
+          "edges": 1152,
+          "retained_states": 303
+        },
+        {
+          "width": 7,
+          "candidate_states": 1212,
+          "edges": 2080,
+          "retained_states": 492
+        },
+        {
+          "width": 8,
+          "candidate_states": 1968,
+          "edges": 3440,
+          "retained_states": 313
+        },
+        {
+          "width": 9,
+          "candidate_states": 1252,
+          "edges": 2072,
+          "retained_states": 437
+        },
+        {
+          "width": 10,
+          "candidate_states": 1748,
+          "edges": 2924,
+          "retained_states": 399
+        },
+        {
+          "width": 11,
+          "candidate_states": 1596,
+          "edges": 2736,
+          "retained_states": 484
+        },
+        {
+          "width": 12,
+          "candidate_states": 1936,
+          "edges": 3420,
+          "retained_states": 787
+        },
+        {
+          "width": 13,
+          "candidate_states": 3148,
+          "edges": 5564,
+          "retained_states": 1225
+        },
+        {
+          "width": 14,
+          "candidate_states": 4900,
+          "edges": 8684,
+          "retained_states": 1671
+        },
+        {
+          "width": 15,
+          "candidate_states": 6684,
+          "edges": 11900,
+          "retained_states": 1878
+        },
+        {
+          "width": 16,
+          "candidate_states": 7512,
+          "edges": 13164,
+          "retained_states": 2359
+        },
+        {
+          "width": 17,
+          "candidate_states": 9436,
+          "edges": 16500,
+          "retained_states": 2676
+        },
+        {
+          "width": 18,
+          "candidate_states": 10704,
+          "edges": 18576,
+          "retained_states": 1512
+        },
+        {
+          "width": 19,
+          "candidate_states": 6048,
+          "edges": 10604,
+          "retained_states": 2298
+        },
+        {
+          "width": 20,
+          "candidate_states": 9192,
+          "edges": 16208,
+          "retained_states": 2937
+        },
+        {
+          "width": 21,
+          "candidate_states": 11748,
+          "edges": 20860,
+          "retained_states": 4170
+        },
+        {
+          "width": 22,
+          "candidate_states": 16680,
+          "edges": 30088,
+          "retained_states": 6246
+        },
+        {
+          "width": 23,
+          "candidate_states": 24984,
+          "edges": 44828,
+          "retained_states": 8926
+        },
+        {
+          "width": 24,
+          "candidate_states": 35704,
+          "edges": 63564,
+          "retained_states": 11977
+        },
+        {
+          "width": 25,
+          "candidate_states": 47908,
+          "edges": 85008,
+          "retained_states": 15617
+        }
+      ]
+    },
+    {
+      "overflow": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "schedule_period": 22,
+      "status": "width_cap",
+      "maximum_width": 28,
+      "candidate_cap": 50000,
+      "time_cap_seconds": 10,
+      "cap_check_semantics": "Before each complete layer; a layer may exceed the time cap.",
+      "unexpanded_frontier": {
+        "width": 29,
+        "candidate_states": 8176
+      },
+      "elapsed_seconds": 1.6251749170478433,
+      "double_gap": 5,
+      "complete_layer_statistics": [
+        {
+          "width": 1,
+          "candidate_states": 44,
+          "edges": 52,
+          "retained_states": 22
+        },
+        {
+          "width": 2,
+          "candidate_states": 88,
+          "edges": 132,
+          "retained_states": 45
+        },
+        {
+          "width": 3,
+          "candidate_states": 180,
+          "edges": 260,
+          "retained_states": 75
+        },
+        {
+          "width": 4,
+          "candidate_states": 300,
+          "edges": 484,
+          "retained_states": 92
+        },
+        {
+          "width": 5,
+          "candidate_states": 368,
+          "edges": 600,
+          "retained_states": 180
+        },
+        {
+          "width": 6,
+          "candidate_states": 720,
+          "edges": 1252,
+          "retained_states": 336
+        },
+        {
+          "width": 7,
+          "candidate_states": 1344,
+          "edges": 2324,
+          "retained_states": 300
+        },
+        {
+          "width": 8,
+          "candidate_states": 1200,
+          "edges": 1952,
+          "retained_states": 169
+        },
+        {
+          "width": 9,
+          "candidate_states": 676,
+          "edges": 1104,
+          "retained_states": 244
+        },
+        {
+          "width": 10,
+          "candidate_states": 976,
+          "edges": 1664,
+          "retained_states": 396
+        },
+        {
+          "width": 11,
+          "candidate_states": 1584,
+          "edges": 2756,
+          "retained_states": 669
+        },
+        {
+          "width": 12,
+          "candidate_states": 2676,
+          "edges": 4780,
+          "retained_states": 1177
+        },
+        {
+          "width": 13,
+          "candidate_states": 4708,
+          "edges": 8492,
+          "retained_states": 1995
+        },
+        {
+          "width": 14,
+          "candidate_states": 7980,
+          "edges": 14316,
+          "retained_states": 3305
+        },
+        {
+          "width": 15,
+          "candidate_states": 13220,
+          "edges": 23592,
+          "retained_states": 4994
+        },
+        {
+          "width": 16,
+          "candidate_states": 19976,
+          "edges": 35656,
+          "retained_states": 6045
+        },
+        {
+          "width": 17,
+          "candidate_states": 24180,
+          "edges": 42528,
+          "retained_states": 6650
+        },
+        {
+          "width": 18,
+          "candidate_states": 26600,
+          "edges": 46040,
+          "retained_states": 8161
+        },
+        {
+          "width": 19,
+          "candidate_states": 32644,
+          "edges": 56096,
+          "retained_states": 5496
+        },
+        {
+          "width": 20,
+          "candidate_states": 21984,
+          "edges": 37800,
+          "retained_states": 4840
+        },
+        {
+          "width": 21,
+          "candidate_states": 19360,
+          "edges": 33000,
+          "retained_states": 3573
+        },
+        {
+          "width": 22,
+          "candidate_states": 14292,
+          "edges": 24652,
+          "retained_states": 2636
+        },
+        {
+          "width": 23,
+          "candidate_states": 10544,
+          "edges": 18000,
+          "retained_states": 2723
+        },
+        {
+          "width": 24,
+          "candidate_states": 10892,
+          "edges": 18692,
+          "retained_states": 2895
+        },
+        {
+          "width": 25,
+          "candidate_states": 11580,
+          "edges": 19852,
+          "retained_states": 3365
+        },
+        {
+          "width": 26,
+          "candidate_states": 13460,
+          "edges": 22744,
+          "retained_states": 3679
+        },
+        {
+          "width": 27,
+          "candidate_states": 14716,
+          "edges": 24712,
+          "retained_states": 2725
+        },
+        {
+          "width": 28,
+          "candidate_states": 10900,
+          "edges": 18280,
+          "retained_states": 2044
+        }
+      ]
+    },
+    {
+      "overflow": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "schedule_period": 24,
+      "status": "candidate_cap",
+      "maximum_width": 28,
+      "candidate_cap": 50000,
+      "time_cap_seconds": 10,
+      "cap_check_semantics": "Before each complete layer; a layer may exceed the time cap.",
+      "unexpanded_frontier": {
+        "width": 19,
+        "candidate_states": 67604
+      },
+      "elapsed_seconds": 0.8446556400740519,
+      "double_gap": 6,
+      "complete_layer_statistics": [
+        {
+          "width": 1,
+          "candidate_states": 48,
+          "edges": 56,
+          "retained_states": 24
+        },
+        {
+          "width": 2,
+          "candidate_states": 96,
+          "edges": 144,
+          "retained_states": 47
+        },
+        {
+          "width": 3,
+          "candidate_states": 188,
+          "edges": 268,
+          "retained_states": 80
+        },
+        {
+          "width": 4,
+          "candidate_states": 320,
+          "edges": 512,
+          "retained_states": 102
+        },
+        {
+          "width": 5,
+          "candidate_states": 408,
+          "edges": 660,
+          "retained_states": 193
+        },
+        {
+          "width": 6,
+          "candidate_states": 772,
+          "edges": 1352,
+          "retained_states": 374
+        },
+        {
+          "width": 7,
+          "candidate_states": 1496,
+          "edges": 2620,
+          "retained_states": 355
+        },
+        {
+          "width": 8,
+          "candidate_states": 1420,
+          "edges": 2340,
+          "retained_states": 201
+        },
+        {
+          "width": 9,
+          "candidate_states": 804,
+          "edges": 1328,
+          "retained_states": 316
+        },
+        {
+          "width": 10,
+          "candidate_states": 1264,
+          "edges": 2168,
+          "retained_states": 537
+        },
+        {
+          "width": 11,
+          "candidate_states": 2148,
+          "edges": 3744,
+          "retained_states": 889
+        },
+        {
+          "width": 12,
+          "candidate_states": 3556,
+          "edges": 6312,
+          "retained_states": 1604
+        },
+        {
+          "width": 13,
+          "candidate_states": 6416,
+          "edges": 11560,
+          "retained_states": 2783
+        },
+        {
+          "width": 14,
+          "candidate_states": 11132,
+          "edges": 20176,
+          "retained_states": 3614
+        },
+        {
+          "width": 15,
+          "candidate_states": 14456,
+          "edges": 26180,
+          "retained_states": 5736
+        },
+        {
+          "width": 16,
+          "candidate_states": 22944,
+          "edges": 42060,
+          "retained_states": 7795
+        },
+        {
+          "width": 17,
+          "candidate_states": 31180,
+          "edges": 57124,
+          "retained_states": 12339
+        },
+        {
+          "width": 18,
+          "candidate_states": 49356,
+          "edges": 90432,
+          "retained_states": 16901
+        }
+      ]
+    }
+  ]
+}

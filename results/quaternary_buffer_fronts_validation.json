@@ -1,0 +1,93 @@
+{
+  "status": "quaternary_buffer_family_termination_independently_verified",
+  "checkpoint": "results/even_core_checkpoint_verification.json",
+  "checkpoint_sha256": "f0aba0f28fafe3c203de7f72b7cd9360e683ca54aa65e53a78fcb56862ec18e5",
+  "preserved_non_overview_bindings": 1040,
+  "certificate": "results/quaternary_buffer_fronts_certificate.json.gz",
+  "certificate_sha256": "aa39f4fba99b973f81864bd573b8693e44042295591cd44fc7593fb79425f9b7",
+  "source_hashes": {
+    "lychrelf/quaternary_buffer_fronts.py": "8f1ff5a170fe24952f7351e3c23009cb8287071fba8454666068c270d62f790a",
+    "scripts/certify_quaternary_buffer_fronts.py": "05108efdf13509700a672bdf7bedf469ba59ad981973d41d23854f92326c098f",
+    "scripts/validate_quaternary_buffer_fronts.py": "aa5adc5db310a5d3bceac261ed41bfe11589baf2980b1bfb524857cf3d52a251",
+    "tests/test_quaternary_buffer_fronts.py": "5318385d45f3786263cae22f45d136ca1cd8118cfc5692581b8d1915deea136a",
+    "docs/quaternary-buffer-fronts.md": "1c34ba8e1254cb00f04fd66e862997b2b65dd8e1061db6de4aef8c9c39f917ec",
+    "lychrelf/stationary_plateau_buffers.py": "97f806d4231556c6bb73d666c854e0e1697d3bc813c0a8b18751b1386d645e5d",
+    "lychrelf/radial_plateau.py": "68fb17851f777410838b59e27499b58f87050e3163092840d56b1cb904867154",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "docs/stationary-plateau-buffers.md": "fa4845f2c7a7e34937b490a54ed4814a414356fd24650f55fef3d447bbd51820",
+    "docs/one-digit-plateaus.md": "e0b04e30e18299b68bf59b0f5c4fa749e37d6f387a7959f56c9e884070396ebe",
+    "results/stationary_plateau_buffers_certificate.json.gz": "5cc9e9ae9c49d739d016daa6b91b504ef44576ec40e4ff312da47d5722a1b840",
+    "results/stationary_plateau_buffers_validation.json": "312456ce1a99b1aaadba5f261e331f611dbd6f7d028c98b70667df3a0c466822",
+    "results/even_core_checkpoint_verification.json": "f0aba0f28fafe3c203de7f72b7cd9360e683ca54aa65e53a78fcb56862ec18e5"
+  },
+  "boundary_profiles": {
+    "initial_profiles_checked": 3,
+    "repeated_profiles_checked": 3,
+    "states_and_last_outputs_per_profile": 4
+  },
+  "front_graph": {
+    "states": 199,
+    "edges": 362,
+    "zero_decrease_edges": 196,
+    "maximum_zero_decrease_path": 2,
+    "small_positive_prefix_representatives_checked": 199
+  },
+  "terminal_graph": {
+    "states": 60,
+    "edges": 52,
+    "maximum_successful_maps": 1
+  },
+  "initialization": {
+    "repetitions": 7,
+    "successful_maps_replayed": 52,
+    "final_width": 95,
+    "final_defect_prefix": [
+      3,
+      3,
+      1,
+      1
+    ]
+  },
+  "finite_controls": {
+    "literal_padding_identity_controls": 2000,
+    "finite_seed_lifetimes": [
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        19
+      ],
+      [
+        3,
+        26
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        5,
+        39
+      ],
+      [
+        6,
+        46
+      ],
+      [
+        7,
+        53
+      ],
+      [
+        8,
+        59
+      ]
+    ],
+    "exact_lifetime_fit_extrapolated": false
+  },
+  "imports_new_producer_arithmetic": false,
+  "lifetime_upper_bound_for_k_at_least_7": "9*k-10",
+  "all_explicit_family_seeds_eventually_exit": true,
+  "all_finite_quaternary_plateaus_classified": false
+}

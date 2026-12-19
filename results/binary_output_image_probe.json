@@ -1,0 +1,432 @@
+{
+  "schema": "binary-output-image-probe-v1",
+  "maximum_source_image_width": 26,
+  "maximum_original_input_width": 24,
+  "rows": [
+    {
+      "source_width": 3,
+      "image_words": 1,
+      "distinct_four_wait_outputs": 1,
+      "counterexamples": []
+    },
+    {
+      "source_width": 4,
+      "image_words": 1,
+      "distinct_four_wait_outputs": 1,
+      "counterexamples": []
+    },
+    {
+      "source_width": 5,
+      "image_words": 1,
+      "distinct_four_wait_outputs": 1,
+      "counterexamples": []
+    },
+    {
+      "source_width": 6,
+      "image_words": 1,
+      "distinct_four_wait_outputs": 1,
+      "counterexamples": []
+    },
+    {
+      "source_width": 7,
+      "image_words": 3,
+      "distinct_four_wait_outputs": 2,
+      "counterexamples": []
+    },
+    {
+      "source_width": 8,
+      "image_words": 3,
+      "distinct_four_wait_outputs": 2,
+      "counterexamples": []
+    },
+    {
+      "source_width": 9,
+      "image_words": 7,
+      "distinct_four_wait_outputs": 2,
+      "counterexamples": []
+    },
+    {
+      "source_width": 10,
+      "image_words": 6,
+      "distinct_four_wait_outputs": 3,
+      "counterexamples": []
+    },
+    {
+      "source_width": 11,
+      "image_words": 16,
+      "distinct_four_wait_outputs": 7,
+      "counterexamples": []
+    },
+    {
+      "source_width": 12,
+      "image_words": 15,
+      "distinct_four_wait_outputs": 6,
+      "counterexamples": []
+    },
+    {
+      "source_width": 13,
+      "image_words": 38,
+      "distinct_four_wait_outputs": 11,
+      "counterexamples": []
+    },
+    {
+      "source_width": 14,
+      "image_words": 38,
+      "distinct_four_wait_outputs": 11,
+      "counterexamples": []
+    },
+    {
+      "source_width": 15,
+      "image_words": 94,
+      "distinct_four_wait_outputs": 22,
+      "counterexamples": []
+    },
+    {
+      "source_width": 16,
+      "image_words": 91,
+      "distinct_four_wait_outputs": 28,
+      "counterexamples": []
+    },
+    {
+      "source_width": 17,
+      "image_words": 232,
+      "distinct_four_wait_outputs": 50,
+      "counterexamples": []
+    },
+    {
+      "source_width": 18,
+      "image_words": 220,
+      "distinct_four_wait_outputs": 57,
+      "counterexamples": []
+    },
+    {
+      "source_width": 19,
+      "image_words": 563,
+      "distinct_four_wait_outputs": 108,
+      "counterexamples": []
+    },
+    {
+      "source_width": 20,
+      "image_words": 527,
+      "distinct_four_wait_outputs": 117,
+      "counterexamples": []
+    },
+    {
+      "source_width": 21,
+      "image_words": 1375,
+      "distinct_four_wait_outputs": 206,
+      "counterexamples": []
+    },
+    {
+      "source_width": 22,
+      "image_words": 1277,
+      "distinct_four_wait_outputs": 238,
+      "counterexamples": []
+    },
+    {
+      "source_width": 23,
+      "image_words": 3362,
+      "distinct_four_wait_outputs": 413,
+      "counterexamples": [
+        {
+          "source": [
+            5029793,
+            23
+          ],
+          "after_four": [
+            120842372,
+            27
+          ],
+          "waiting_outcome": {
+            "status": "proved_infinite_wait",
+            "cycle_start": 5,
+            "trace": [
+              {
+                "step": 0,
+                "middle": [
+                  5029793,
+                  23
+                ],
+                "normalized": [
+                  5029793,
+                  23,
+                  0
+                ]
+              },
+              {
+                "step": 1,
+                "middle": [
+                  12451123,
+                  24
+                ],
+                "normalized": [
+                  12451123,
+                  24,
+                  0
+                ]
+              },
+              {
+                "step": 2,
+                "middle": [
+                  26868290,
+                  25
+                ],
+                "normalized": [
+                  5045537,
+                  23,
+                  1
+                ]
+              },
+              {
+                "step": 3,
+                "middle": [
+                  58455142,
+                  26
+                ],
+                "normalized": [
+                  12450355,
+                  24,
+                  1
+                ]
+              },
+              {
+                "step": 4,
+                "middle": [
+                  120842372,
+                  27
+                ],
+                "normalized": [
+                  5044769,
+                  23,
+                  2
+                ]
+              },
+              {
+                "step": 5,
+                "middle": [
+                  251121868,
+                  28
+                ],
+                "normalized": [
+                  12448819,
+                  24,
+                  2
+                ]
+              },
+              {
+                "step": 6,
+                "middle": [
+                  510107912,
+                  29
+                ],
+                "normalized": [
+                  5043233,
+                  23,
+                  3
+                ]
+              },
+              {
+                "step": 7,
+                "middle": [
+                  1039114648,
+                  30
+                ],
+                "normalized": [
+                  12448819,
+                  24,
+                  3
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_width": 24,
+      "image_words": 3079,
+      "distinct_four_wait_outputs": 509,
+      "counterexamples": []
+    },
+    {
+      "source_width": 25,
+      "image_words": 8166,
+      "distinct_four_wait_outputs": 884,
+      "counterexamples": [
+        {
+          "source": [
+            20117921,
+            25
+          ],
+          "after_four": [
+            483390596,
+            29
+          ],
+          "waiting_outcome": {
+            "status": "proved_infinite_wait",
+            "cycle_start": 9,
+            "trace": [
+              {
+                "step": 0,
+                "middle": [
+                  20117921,
+                  25
+                ],
+                "normalized": [
+                  20117921,
+                  25,
+                  0
+                ]
+              },
+              {
+                "step": 1,
+                "middle": [
+                  49705267,
+                  26
+                ],
+                "normalized": [
+                  49705267,
+                  26,
+                  0
+                ]
+              },
+              {
+                "step": 2,
+                "middle": [
+                  107347778,
+                  27
+                ],
+                "normalized": [
+                  20119457,
+                  25,
+                  1
+                ]
+              },
+              {
+                "step": 3,
+                "middle": [
+                  233831014,
+                  28
+                ],
+                "normalized": [
+                  49806643,
+                  26,
+                  1
+                ]
+              },
+              {
+                "step": 4,
+                "middle": [
+                  483390596,
+                  29
+                ],
+                "normalized": [
+                  20184353,
+                  25,
+                  2
+                ]
+              },
+              {
+                "step": 5,
+                "middle": [
+                  1004529868,
+                  30
+                ],
+                "normalized": [
+                  49805875,
+                  26,
+                  2
+                ]
+              },
+              {
+                "step": 6,
+                "middle": [
+                  2040516872,
+                  31
+                ],
+                "normalized": [
+                  20183585,
+                  25,
+                  3
+                ]
+              },
+              {
+                "step": 7,
+                "middle": [
+                  4156531096,
+                  32
+                ],
+                "normalized": [
+                  49804339,
+                  26,
+                  3
+                ]
+              },
+              {
+                "step": 8,
+                "middle": [
+                  8375976464,
+                  33
+                ],
+                "normalized": [
+                  20182049,
+                  25,
+                  4
+                ]
+              },
+              {
+                "step": 9,
+                "middle": [
+                  16902947632,
+                  34
+                ],
+                "normalized": [
+                  49801267,
+                  26,
+                  4
+                ]
+              },
+              {
+                "step": 10,
+                "middle": [
+                  33931723808,
+                  35
+                ],
+                "normalized": [
+                  20178977,
+                  25,
+                  5
+                ]
+              },
+              {
+                "step": 11,
+                "middle": [
+                  68165633632,
+                  36
+                ],
+                "normalized": [
+                  49801267,
+                  26,
+                  5
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "source_width": 26,
+      "image_words": 7444,
+      "distinct_four_wait_outputs": 1039,
+      "counterexamples": []
+    }
+  ],
+  "all_width_closure_asserted": false,
+  "source_hashes": {
+    "scripts/explore_binary_output_images.py": "86c05a76ddf94d96aab0ffe8f17a6415ee7212c2d192c7875d8d829499b9a2bd",
+    "lychrelf/binary_output_language.py": "1f6f87ec989a43de450db159ae34ce250d2126cd94a345323c7f886506ebe372",
+    "lychrelf/binary_variable_returns.py": "e99fb02fa9dfbdf64487c5e640f1189c477dcb6bc7153606546db950b1b08143",
+    "lychrelf/binary_waiting_loops.py": "1a353bec57f3a4b88d63471d7d51aab52a92433dd55a399dcc61525bbe979e56"
+  }
+}

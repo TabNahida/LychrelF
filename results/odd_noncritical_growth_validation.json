@@ -1,0 +1,26 @@
+{
+  "status": "odd_noncritical_growth_independently_verified",
+  "checkpoint": "results/transport_checkpoint_verification.json",
+  "checkpoint_sha256": "26e9af7d4f08a2276aa75f7a023d6abef7d872e0b1493084646c12920d7d12d6",
+  "preserved_non_overview_bindings": 1212,
+  "imports_producer_arithmetic": false,
+  "independent_elimination_order": "split k and eliminate h; producer splits h and eliminates k",
+  "symbolic_counts": {
+    "local_cases": 5120,
+    "feasible_local_cases": 338,
+    "invariant_violations_checked": 15232,
+    "preimage_symbol_violations_checked": 2048,
+    "central_closure_cases": 80
+  },
+  "finite_controls": {
+    "bases": 284,
+    "image_layer_states": 211885,
+    "image_layer_edges": 463367
+  },
+  "all_noncritical_positive_odd_bases_growth_obstruction_proved": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "finite_base_sampling_used_as_proof": false,
+  "logical_reduction_to_stripping_is_written_proof": true,
+  "certificate": "results/odd_noncritical_growth_certificate.json.gz",
+  "certificate_sha256": "890ae2bbfec8ecc1753b5c29f605e7a720495b24b2d9cf096cebe105a2a5478a"
+}

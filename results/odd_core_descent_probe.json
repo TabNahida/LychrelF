@@ -1,0 +1,232 @@
+{
+  "schema": "odd-core-descent-probe-v1",
+  "state_cap": 20000,
+  "incomplete_batches_used_as_empty_languages": false,
+  "batches": [
+    {
+      "base": 3,
+      "guards": 9,
+      "reverse_source_itinerary": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "state_cap_incomplete",
+      "first_incomplete_phase": 5,
+      "reason": [
+        "head cap",
+        20005
+      ],
+      "completed_stages": [
+        {
+          "original_last_digit": 2,
+          "lower_counts": [
+            14,
+            12,
+            11
+          ],
+          "upper_counts": [
+            21,
+            20,
+            19
+          ],
+          "head_unminimized": 53,
+          "head_reduced": 47
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            39,
+            24,
+            21
+          ],
+          "upper_counts": [
+            54,
+            64,
+            61
+          ],
+          "head_unminimized": 179,
+          "head_reduced": 123
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            85,
+            58,
+            51
+          ],
+          "upper_counts": [
+            141,
+            176,
+            163
+          ],
+          "head_unminimized": 485,
+          "head_reduced": 334
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            71,
+            55,
+            51
+          ],
+          "upper_counts": [
+            144,
+            173,
+            164
+          ],
+          "head_unminimized": 488,
+          "head_reduced": 355
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            513,
+            365,
+            306
+          ],
+          "upper_counts": [
+            975,
+            1297,
+            1191
+          ],
+          "head_unminimized": 3569,
+          "head_reduced": 2590
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "guards": 6,
+      "reverse_source_itinerary": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "state_cap_incomplete",
+      "first_incomplete_phase": 6,
+      "reason": [
+        "subset cap",
+        18541,
+        20000
+      ],
+      "completed_stages": [
+        {
+          "original_last_digit": 3,
+          "lower_counts": [
+            11,
+            9,
+            8
+          ],
+          "upper_counts": [
+            15,
+            14,
+            13
+          ],
+          "head_unminimized": 57,
+          "head_reduced": 48
+        },
+        {
+          "original_last_digit": 2,
+          "lower_counts": [
+            24,
+            15,
+            12
+          ],
+          "upper_counts": [
+            18,
+            17,
+            16
+          ],
+          "head_unminimized": 72,
+          "head_reduced": 52
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            39,
+            27,
+            25
+          ],
+          "upper_counts": [
+            33,
+            36,
+            34
+          ],
+          "head_unminimized": 162,
+          "head_reduced": 111
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            64,
+            43,
+            40
+          ],
+          "upper_counts": [
+            65,
+            78,
+            72
+          ],
+          "head_unminimized": 352,
+          "head_reduced": 257
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            144,
+            102,
+            93
+          ],
+          "upper_counts": [
+            227,
+            292,
+            270
+          ],
+          "head_unminimized": 1342,
+          "head_reduced": 962
+        },
+        {
+          "original_last_digit": 1,
+          "lower_counts": [
+            991,
+            636,
+            569
+          ],
+          "upper_counts": [
+            1710,
+            2185,
+            2058
+          ],
+          "head_unminimized": 10282,
+          "head_reduced": 7242
+        }
+      ]
+    }
+  ],
+  "source_hashes": {
+    "scripts/probe_odd_core_descent.py": "5b24e24dfd2002c4b801d716777a7b8bdc7af339579516c44cba39958cda56a5",
+    "lychrelf/odd_core_descent.py": "e3695a7198b846f2b4f607ead43a4b5b200655928358b37a95a2352ebbde8543",
+    "lychrelf/plateau_backward_languages.py": "353d87a4a625e3fb26589b780bec2eace83b88ca764684c38ba7c539bc494ab6"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "independent_polynomial_reversal_and_drift_audit_passed",
+  "integral_polynomials_checked": 25740,
+  "additional_supported_rational_polynomials_checked": 300,
+  "polynomials_checked": 26040,
+  "direct_integer_reversal_checks": 78120,
+  "positive_cone_checks": 8001,
+  "negative_cone_checks": 5358,
+  "integral_grid": {
+    "bases": [
+      2,
+      12
+    ],
+    "degrees": [
+      1,
+      4
+    ],
+    "head_choices": [
+      1,
+      2,
+      7
+    ],
+    "lower_coefficient_range": [
+      -2,
+      2
+    ]
+  },
+  "seed": 20261019,
+  "source_sha256": "ccfc52eecf262d08374ab0277b216a0d2b88e3b77b176b2843d5f6ffa0d0d9dc",
+  "proof_document": "docs/polynomial-drift-review.md",
+  "scope": "Finite arithmetic checks; the all-degree/all-base drift assertion is proved in the review document."
+}

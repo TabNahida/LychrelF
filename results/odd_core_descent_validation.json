@@ -1,0 +1,801 @@
+{
+  "status": "odd_core_descent_independently_verified",
+  "preserved_non_overview_bindings": 1003,
+  "plateau_bounds": [
+    {
+      "base": 3,
+      "graph_counts": [
+        [
+          1,
+          5,
+          8,
+          2
+        ],
+        [
+          2,
+          24,
+          40,
+          3
+        ],
+        [
+          3,
+          118,
+          197,
+          2
+        ],
+        [
+          4,
+          577,
+          965,
+          1
+        ],
+        [
+          5,
+          3,
+          0,
+          0
+        ]
+      ],
+      "all_width_plateau_bound": 9,
+      "short_input_replay": {
+        "inputs": 29524,
+        "maximum_successful_plateaus": 7
+      }
+    },
+    {
+      "base": 5,
+      "graph_counts": [
+        [
+          1,
+          9,
+          18,
+          3
+        ],
+        [
+          2,
+          80,
+          152,
+          1
+        ],
+        [
+          3,
+          5,
+          0,
+          0
+        ]
+      ],
+      "all_width_plateau_bound": 8,
+      "short_input_replay": {
+        "inputs": 3906,
+        "maximum_successful_plateaus": 6
+      }
+    }
+  ],
+  "guard_implications": [
+    {
+      "base": 3,
+      "kind": "fewer_guards",
+      "guards": 3,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 7,
+            "complete_edges": 91,
+            "nonempty_nfa_subsets": 6
+          },
+          {
+            "product_states": 9,
+            "complete_edges": 117,
+            "nonempty_nfa_subsets": 8
+          },
+          {
+            "product_states": 18,
+            "complete_edges": 234,
+            "nonempty_nfa_subsets": 17
+          }
+        ],
+        [
+          {
+            "product_states": 4,
+            "complete_edges": 52,
+            "nonempty_nfa_subsets": 3
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 728
+    },
+    {
+      "base": 3,
+      "kind": "fewer_guards",
+      "guards": 5,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 9,
+            "complete_edges": 117,
+            "nonempty_nfa_subsets": 8
+          },
+          {
+            "product_states": 13,
+            "complete_edges": 169,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 30,
+            "complete_edges": 390,
+            "nonempty_nfa_subsets": 29
+          }
+        ],
+        [
+          {
+            "product_states": 13,
+            "complete_edges": 169,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 16,
+            "complete_edges": 208,
+            "nonempty_nfa_subsets": 15
+          },
+          {
+            "product_states": 36,
+            "complete_edges": 468,
+            "nonempty_nfa_subsets": 35
+          }
+        ],
+        [
+          {
+            "product_states": 5,
+            "complete_edges": 65,
+            "nonempty_nfa_subsets": 4
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 1092
+    },
+    {
+      "base": 3,
+      "kind": "fewer_guards",
+      "guards": 6,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 10,
+            "complete_edges": 130,
+            "nonempty_nfa_subsets": 9
+          },
+          {
+            "product_states": 15,
+            "complete_edges": 195,
+            "nonempty_nfa_subsets": 14
+          },
+          {
+            "product_states": 36,
+            "complete_edges": 468,
+            "nonempty_nfa_subsets": 35
+          }
+        ],
+        [
+          {
+            "product_states": 16,
+            "complete_edges": 208,
+            "nonempty_nfa_subsets": 15
+          },
+          {
+            "product_states": 21,
+            "complete_edges": 273,
+            "nonempty_nfa_subsets": 20
+          },
+          {
+            "product_states": 51,
+            "complete_edges": 663,
+            "nonempty_nfa_subsets": 50
+          }
+        ],
+        [
+          {
+            "product_states": 21,
+            "complete_edges": 273,
+            "nonempty_nfa_subsets": 20
+          },
+          {
+            "product_states": 44,
+            "complete_edges": 572,
+            "nonempty_nfa_subsets": 43
+          },
+          {
+            "product_states": 117,
+            "complete_edges": 1521,
+            "nonempty_nfa_subsets": 116
+          }
+        ],
+        [
+          {
+            "product_states": 44,
+            "complete_edges": 572,
+            "nonempty_nfa_subsets": 43
+          },
+          {
+            "product_states": 139,
+            "complete_edges": 1807,
+            "nonempty_nfa_subsets": 138
+          },
+          {
+            "product_states": 387,
+            "complete_edges": 5031,
+            "nonempty_nfa_subsets": 386
+          }
+        ],
+        [
+          {
+            "product_states": 15,
+            "complete_edges": 195,
+            "nonempty_nfa_subsets": 14
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 26,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 1820
+    },
+    {
+      "base": 5,
+      "kind": "fewer_guards",
+      "guards": 3,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 7,
+            "complete_edges": 217,
+            "nonempty_nfa_subsets": 6
+          },
+          {
+            "product_states": 9,
+            "complete_edges": 279,
+            "nonempty_nfa_subsets": 8
+          },
+          {
+            "product_states": 28,
+            "complete_edges": 868,
+            "nonempty_nfa_subsets": 27
+          }
+        ],
+        [
+          {
+            "product_states": 4,
+            "complete_edges": 124,
+            "nonempty_nfa_subsets": 3
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 1562
+    },
+    {
+      "base": 5,
+      "kind": "fewer_guards",
+      "guards": 5,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 9,
+            "complete_edges": 279,
+            "nonempty_nfa_subsets": 8
+          },
+          {
+            "product_states": 13,
+            "complete_edges": 403,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 48,
+            "complete_edges": 1488,
+            "nonempty_nfa_subsets": 47
+          }
+        ],
+        [
+          {
+            "product_states": 13,
+            "complete_edges": 403,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 14,
+            "complete_edges": 434,
+            "nonempty_nfa_subsets": 13
+          },
+          {
+            "product_states": 53,
+            "complete_edges": 1643,
+            "nonempty_nfa_subsets": 52
+          }
+        ],
+        [
+          {
+            "product_states": 13,
+            "complete_edges": 403,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 14,
+            "complete_edges": 434,
+            "nonempty_nfa_subsets": 13
+          },
+          {
+            "product_states": 48,
+            "complete_edges": 1488,
+            "nonempty_nfa_subsets": 47
+          }
+        ],
+        [
+          {
+            "product_states": 13,
+            "complete_edges": 403,
+            "nonempty_nfa_subsets": 12
+          },
+          {
+            "product_states": 25,
+            "complete_edges": 775,
+            "nonempty_nfa_subsets": 24
+          },
+          {
+            "product_states": 103,
+            "complete_edges": 3193,
+            "nonempty_nfa_subsets": 102
+          }
+        ],
+        [
+          {
+            "product_states": 3,
+            "complete_edges": 93,
+            "nonempty_nfa_subsets": 2
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 3905
+    },
+    {
+      "base": 5,
+      "kind": "exact_five_then_one",
+      "guards": 5,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 10,
+            "complete_edges": 310,
+            "nonempty_nfa_subsets": 9
+          },
+          {
+            "product_states": 15,
+            "complete_edges": 465,
+            "nonempty_nfa_subsets": 14
+          },
+          {
+            "product_states": 53,
+            "complete_edges": 1643,
+            "nonempty_nfa_subsets": 52
+          }
+        ],
+        [
+          {
+            "product_states": 17,
+            "complete_edges": 527,
+            "nonempty_nfa_subsets": 16
+          },
+          {
+            "product_states": 23,
+            "complete_edges": 713,
+            "nonempty_nfa_subsets": 22
+          },
+          {
+            "product_states": 88,
+            "complete_edges": 2728,
+            "nonempty_nfa_subsets": 87
+          }
+        ],
+        [
+          {
+            "product_states": 45,
+            "complete_edges": 1395,
+            "nonempty_nfa_subsets": 44
+          },
+          {
+            "product_states": 134,
+            "complete_edges": 4154,
+            "nonempty_nfa_subsets": 133
+          },
+          {
+            "product_states": 603,
+            "complete_edges": 18693,
+            "nonempty_nfa_subsets": 602
+          }
+        ],
+        [
+          {
+            "product_states": 5,
+            "complete_edges": 155,
+            "nonempty_nfa_subsets": 4
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          },
+          {
+            "product_states": 2,
+            "complete_edges": 62,
+            "nonempty_nfa_subsets": 1
+          }
+        ]
+      ],
+      "integer_core_language_checks": 3124
+    },
+    {
+      "base": 3,
+      "kind": "image_endpoint_two_guards",
+      "guards": 2,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 6,
+            "complete_edges": 78,
+            "nonempty_nfa_subsets": 5
+          },
+          {
+            "product_states": 7,
+            "complete_edges": 91,
+            "nonempty_nfa_subsets": 6
+          },
+          {
+            "product_states": 12,
+            "complete_edges": 156,
+            "nonempty_nfa_subsets": 11
+          }
+        ]
+      ],
+      "integer_core_language_checks": 364
+    },
+    {
+      "base": 5,
+      "kind": "image_endpoint_two_guards",
+      "guards": 2,
+      "complete_inverse_equivalences": [
+        [
+          {
+            "product_states": 6,
+            "complete_edges": 186,
+            "nonempty_nfa_subsets": 5
+          },
+          {
+            "product_states": 7,
+            "complete_edges": 217,
+            "nonempty_nfa_subsets": 6
+          },
+          {
+            "product_states": 18,
+            "complete_edges": 558,
+            "nonempty_nfa_subsets": 17
+          }
+        ]
+      ],
+      "integer_core_language_checks": 781
+    }
+  ],
+  "finite_lifetime_controls": [
+    {
+      "base": 3,
+      "maximum_initial_width": 8,
+      "inputs": 9841,
+      "maximum_successful_steps": 8,
+      "lifetime_histogram": {
+        "0": 5046,
+        "1": 2683,
+        "2": 1117,
+        "3": 537,
+        "4": 215,
+        "5": 90,
+        "6": 103,
+        "7": 33,
+        "8": 17
+      }
+    },
+    {
+      "base": 5,
+      "maximum_initial_width": 6,
+      "inputs": 19531,
+      "maximum_successful_steps": 8,
+      "lifetime_histogram": {
+        "0": 9797,
+        "1": 4924,
+        "2": 2544,
+        "3": 776,
+        "4": 639,
+        "5": 414,
+        "6": 268,
+        "7": 162,
+        "8": 7
+      }
+    }
+  ],
+  "return_to_one_witnesses": [
+    {
+      "base": 3,
+      "trace": [
+        [
+          61279,
+          11
+        ],
+        [
+          312989,
+          12,
+          0
+        ],
+        [
+          7,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "base": 5,
+      "trace": [
+        [
+          79171,
+          8
+        ],
+        [
+          537707,
+          9,
+          0
+        ],
+        [
+          6581383,
+          10,
+          0
+        ],
+        [
+          491,
+          5,
+          3
+        ]
+      ]
+    }
+  ],
+  "descent_arithmetic": {
+    "completed_blocks": [
+      {
+        "base": 3,
+        "plateau_steps": 0,
+        "guards": 3,
+        "block_steps": 2,
+        "maximum_width_change": -4
+      },
+      {
+        "base": 3,
+        "plateau_steps": 1,
+        "guards": 5,
+        "block_steps": 3,
+        "maximum_width_change": -7
+      },
+      {
+        "base": 3,
+        "plateau_steps": 2,
+        "guards": 5,
+        "block_steps": 4,
+        "maximum_width_change": -6
+      },
+      {
+        "base": 3,
+        "plateau_steps": 3,
+        "guards": 6,
+        "block_steps": 5,
+        "maximum_width_change": -7
+      },
+      {
+        "base": 3,
+        "plateau_steps": 4,
+        "guards": 6,
+        "block_steps": 6,
+        "maximum_width_change": -6
+      },
+      {
+        "base": 3,
+        "plateau_steps": 5,
+        "guards": 6,
+        "block_steps": 7,
+        "maximum_width_change": -5
+      },
+      {
+        "base": 3,
+        "plateau_steps": 6,
+        "guards": 6,
+        "block_steps": 8,
+        "maximum_width_change": -4
+      },
+      {
+        "base": 3,
+        "plateau_steps": 7,
+        "guards": 6,
+        "block_steps": 9,
+        "maximum_width_change": -3
+      },
+      {
+        "base": 3,
+        "plateau_steps": 8,
+        "guards": 6,
+        "block_steps": 10,
+        "maximum_width_change": -2
+      },
+      {
+        "base": 3,
+        "plateau_steps": 9,
+        "guards": 6,
+        "block_steps": 11,
+        "maximum_width_change": -1
+      },
+      {
+        "base": 5,
+        "plateau_steps": 0,
+        "guards": 3,
+        "block_steps": 3,
+        "maximum_width_change": -3
+      },
+      {
+        "base": 5,
+        "plateau_steps": 1,
+        "guards": 3,
+        "block_steps": 4,
+        "maximum_width_change": -2
+      },
+      {
+        "base": 5,
+        "plateau_steps": 2,
+        "guards": 5,
+        "block_steps": 5,
+        "maximum_width_change": -5
+      },
+      {
+        "base": 5,
+        "plateau_steps": 3,
+        "guards": 5,
+        "block_steps": 6,
+        "maximum_width_change": -4
+      },
+      {
+        "base": 5,
+        "plateau_steps": 4,
+        "guards": 5,
+        "block_steps": 7,
+        "maximum_width_change": -3
+      },
+      {
+        "base": 5,
+        "plateau_steps": 5,
+        "guards": 5,
+        "block_steps": 8,
+        "maximum_width_change": -2
+      },
+      {
+        "base": 5,
+        "plateau_steps": 6,
+        "guards": 5,
+        "block_steps": 9,
+        "maximum_width_change": -1
+      },
+      {
+        "base": 5,
+        "plateau_steps": 7,
+        "first_absorption_output_last": 1,
+        "guards": 6,
+        "block_steps": 10,
+        "maximum_width_change": -2
+      },
+      {
+        "base": 5,
+        "plateau_steps": 7,
+        "first_absorption_output_last": 2,
+        "guards": 5,
+        "block_steps": 12,
+        "maximum_width_change": -2
+      },
+      {
+        "base": 5,
+        "plateau_steps": 7,
+        "first_absorption_output_last": 3,
+        "guards": 5,
+        "block_steps": 11,
+        "maximum_width_change": -3
+      },
+      {
+        "base": 5,
+        "plateau_steps": 8,
+        "first_absorption_output_last": 1,
+        "guards": 6,
+        "block_steps": 11,
+        "maximum_width_change": -1
+      },
+      {
+        "base": 5,
+        "plateau_steps": 8,
+        "first_absorption_output_last": 2,
+        "guards": 5,
+        "block_steps": 13,
+        "maximum_width_change": -1
+      },
+      {
+        "base": 5,
+        "plateau_steps": 8,
+        "first_absorption_output_last": 3,
+        "guards": 5,
+        "block_steps": 12,
+        "maximum_width_change": -2
+      }
+    ],
+    "terminal_unfinished_success_bounds": {
+      "3": 10,
+      "5": 12
+    },
+    "image_lifetime_formula": "K*(image_width-1)+(K-1)=K*image_width-1",
+    "arbitrary_input_formula": "1+K*(initial_width+1)-1=K*(initial_width+1)"
+  },
+  "all_width_core_termination_bases": [
+    3,
+    5
+  ],
+  "successful_step_bound_coefficients": {
+    "3": 11,
+    "5": 13
+  },
+  "ordinary_reverse_add_termination_asserted": false,
+  "imports_new_producer_arithmetic": false,
+  "certificate": "results/odd_core_descent_certificate.json.gz",
+  "certificate_sha256": "e0dc682a84f79d0da440e70a64e43c81f400d7b1c8f90ecd539355d5c7bb6bb0"
+}

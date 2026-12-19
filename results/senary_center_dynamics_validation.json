@@ -1,0 +1,95 @@
+{
+  "status": "senary_center_dynamics_independently_verified",
+  "schema": "senary-center-dynamics-v1",
+  "preserved_non_overview_bindings": 1068,
+  "imports_new_producer_arithmetic": false,
+  "block_constants": [
+    {
+      "phase": 0,
+      "both_overflow_branches_verified": true,
+      "radial_polynomial_mod35": 0
+    },
+    {
+      "phase": 1,
+      "both_overflow_branches_verified": true,
+      "radial_polynomial_mod35": 0
+    },
+    {
+      "phase": 2,
+      "both_overflow_branches_verified": true,
+      "radial_polynomial_mod35": 0
+    }
+  ],
+  "boundary_profiles": {
+    "phases": 3,
+    "residual_profiles_per_phase": 4,
+    "all_paths_rebuilt": true
+  },
+  "terminal_prefix_graphs": [
+    {
+      "start": [
+        3,
+        6,
+        5,
+        4
+      ],
+      "states": 15,
+      "edges": 16,
+      "maximum_successful_maps": 3
+    },
+    {
+      "start": [
+        3,
+        6,
+        5,
+        2
+      ],
+      "states": 23,
+      "edges": 26,
+      "maximum_successful_maps": 3
+    }
+  ],
+  "context_failure_witness": {
+    "actual_inward_mismatch_shift": 1,
+    "remaining_known_pairs": 3,
+    "four_pair_context_incomplete": true
+  },
+  "modular_filter": {
+    "modulus": 35,
+    "affine_residues_checked": 35,
+    "odd_center_cycle_required_divisor": 7,
+    "even_center_radial_mod7_filter_asserted": false
+  },
+  "controls_replayed": true,
+  "padding_controls": {
+    "exhaustive_cases": 167961,
+    "random_cases": 3000,
+    "all_replayed_independently": true
+  },
+  "handoff_controls": {
+    "all_three_handoffs_replayed": true,
+    "first_overflow_examples_replayed": 3
+  },
+  "growth_search": {
+    "declared_maximum_center_width": 8,
+    "replayed_maximum_center_width": 8,
+    "declared_inputs": 74667,
+    "replayed_inputs": 74667,
+    "unreplayed_larger_control_inputs": 0,
+    "all_declared_results_replayed": true,
+    "replayed_growth_edges": 0,
+    "larger_widths_or_other_durations_excluded": false,
+    "independent_arithmetic": "literal_integers"
+  },
+  "two_branch_identity_proved": true,
+  "growth_cycle_sufficient_for_infinite_compressed_plateau": true,
+  "growth_cycle_found": false,
+  "canonical_family_termination_proved": false,
+  "failed_abstractions_used_as_proof": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "certificate": "results/senary_center_dynamics_certificate.json.gz",
+  "certificate_sha256": "883de0e2eb8c3d97a52ff0facac772cd3992dd55bed516090c7c175402594d39",
+  "checkpoint": "results/radial_checkpoint_verification.json",
+  "checkpoint_sha256": "1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c"
+}

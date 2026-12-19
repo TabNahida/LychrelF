@@ -1,0 +1,311 @@
+{
+  "status": "independent_adaptive_memory_and_general_budget_review_passed",
+  "blocking_findings": [],
+  "summary": {
+    "primitive_characters": 4,
+    "primitive_frequency_identities": 44,
+    "exact_gauss_norm_identities": 4,
+    "exact_primitive_inversion_identities": 44,
+    "even_time_frequency_vanishing_identities": 23,
+    "odd_only_prefix_reconstructions": 49,
+    "unit_gap_controls": 4,
+    "affine_budget_margin_checks": 24
+  },
+  "primitive_fourier_controls": [
+    {
+      "conductor": 9,
+      "character_power": 1,
+      "parity": "odd",
+      "unit_frequency_identities": 6,
+      "nonunit_frequency_vanishing_identities": 3,
+      "inversion_identities": 9,
+      "gauss_norm_squared": 9
+    },
+    {
+      "conductor": 9,
+      "character_power": 2,
+      "parity": "even",
+      "unit_frequency_identities": 6,
+      "nonunit_frequency_vanishing_identities": 3,
+      "inversion_identities": 9,
+      "gauss_norm_squared": 9
+    },
+    {
+      "conductor": 13,
+      "character_power": 1,
+      "parity": "odd",
+      "unit_frequency_identities": 12,
+      "nonunit_frequency_vanishing_identities": 1,
+      "inversion_identities": 13,
+      "gauss_norm_squared": 13
+    },
+    {
+      "conductor": 13,
+      "character_power": 2,
+      "parity": "even",
+      "unit_frequency_identities": 12,
+      "nonunit_frequency_vanishing_identities": 1,
+      "inversion_identities": 13,
+      "gauss_norm_squared": 13
+    }
+  ],
+  "odd_time_controls": [
+    {
+      "modulus": 13,
+      "time_period": 6,
+      "even_frequency_vanishing_identities": 3,
+      "odd_only_prefix_reconstructions": 7
+    },
+    {
+      "modulus": 29,
+      "time_period": 14,
+      "even_frequency_vanishing_identities": 7,
+      "odd_only_prefix_reconstructions": 15
+    },
+    {
+      "modulus": 53,
+      "time_period": 26,
+      "even_frequency_vanishing_identities": 13,
+      "odd_only_prefix_reconstructions": 27
+    }
+  ],
+  "unit_gap_controls": [
+    {
+      "N": 6661,
+      "gap": 12,
+      "gcd": 1,
+      "unit_start_count": 356,
+      "gcd_sensitive_bound": 356,
+      "uniform_bound": 356
+    },
+    {
+      "N": 29341,
+      "gap": 12,
+      "gcd": 13,
+      "unit_start_count": 312,
+      "gcd_sensitive_bound": 338,
+      "uniform_bound": 356
+    },
+    {
+      "N": 29341,
+      "gap": 36,
+      "gcd": 481,
+      "unit_start_count": 864,
+      "gcd_sensitive_bound": 962,
+      "uniform_bound": 1028
+    },
+    {
+      "N": 29341,
+      "gap": 60,
+      "gcd": 793,
+      "unit_start_count": 1440,
+      "gcd_sensitive_bound": 1586,
+      "uniform_bound": 1700
+    }
+  ],
+  "rational_cutoff_controls": {
+    "cutoff": 1073741824,
+    "K": 185,
+    "V_K": 485392,
+    "formal_memory_coefficient_upper_bound": "2222367/100000000",
+    "budget_difference_coefficient": "6106623/3100000000",
+    "budget_difference_constant": "23298935/12",
+    "strict_cutoff_margin": "25220858289079/145312500",
+    "adjacent_integer_optimization_differences": [
+      "-37456/51615",
+      "4324988/52173"
+    ],
+    "pi_lower_rational": "326120486919033086912119962142000742587271297298896128/104326219460917277964091790659689347988584942875383375",
+    "pi_upper_rational": "147916/45045",
+    "exponential_log_two_certificate": "22519007287396598929/11250000000000000000",
+    "log_twelve_lower_certificate": "799/324"
+  },
+  "general_budget_controls": {
+    "affine_budget_margin_checks": [
+      {
+        "branch": "1281_to_2112",
+        "condition": "core_32",
+        "slope_after_budget_substitution": "0",
+        "minimum_margin_on_branch": "0"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "core_16",
+        "slope_after_budget_substitution": "1/2",
+        "minimum_margin_on_branch": "1105/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "local",
+        "slope_after_budget_substitution": "-1/8",
+        "minimum_margin_on_branch": "0"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_sufficient",
+        "slope_after_budget_substitution": "5/2",
+        "minimum_margin_on_branch": "6447/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_0",
+        "slope_after_budget_substitution": "25/2",
+        "minimum_margin_on_branch": "32031/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_1",
+        "slope_after_budget_substitution": "5/2",
+        "minimum_margin_on_branch": "6703/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_2",
+        "slope_after_budget_substitution": "9/2",
+        "minimum_margin_on_branch": "11583/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_3",
+        "slope_after_budget_substitution": "21/2",
+        "minimum_margin_on_branch": "27151/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_4",
+        "slope_after_budget_substitution": "25/2",
+        "minimum_margin_on_branch": "32287/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_5",
+        "slope_after_budget_substitution": "5/2",
+        "minimum_margin_on_branch": "6447/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_6",
+        "slope_after_budget_substitution": "9/2",
+        "minimum_margin_on_branch": "11839/2"
+      },
+      {
+        "branch": "1281_to_2112",
+        "condition": "terminal_endpoint_7",
+        "slope_after_budget_substitution": "21/2",
+        "minimum_margin_on_branch": "26895/2"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "core_32",
+        "slope_after_budget_substitution": "1/9",
+        "minimum_margin_on_branch": "0"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "core_16",
+        "slope_after_budget_substitution": "5/9",
+        "minimum_margin_on_branch": "968"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "local",
+        "slope_after_budget_substitution": "0",
+        "minimum_margin_on_branch": "0"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_sufficient",
+        "slope_after_budget_substitution": "23/9",
+        "minimum_margin_on_branch": "5301"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_0",
+        "slope_after_budget_substitution": "113/9",
+        "minimum_margin_on_branch": "26403"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_1",
+        "slope_after_budget_substitution": "23/9",
+        "minimum_margin_on_branch": "5429"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_2",
+        "slope_after_budget_substitution": "41/9",
+        "minimum_margin_on_branch": "9531"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_3",
+        "slope_after_budget_substitution": "95/9",
+        "minimum_margin_on_branch": "22301"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_4",
+        "slope_after_budget_substitution": "113/9",
+        "minimum_margin_on_branch": "26531"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_5",
+        "slope_after_budget_substitution": "23/9",
+        "minimum_margin_on_branch": "5301"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_6",
+        "slope_after_budget_substitution": "41/9",
+        "minimum_margin_on_branch": "9659"
+      },
+      {
+        "branch": "2112_and_above",
+        "condition": "terminal_endpoint_7",
+        "slope_after_budget_substitution": "95/9",
+        "minimum_margin_on_branch": "22173"
+      }
+    ],
+    "budget_switch_modulus": 2112,
+    "P_minus_4_coefficients": [
+      25,
+      9,
+      57,
+      41
+    ],
+    "P_minus_6_core_coefficients": [
+      41,
+      89,
+      169,
+      217
+    ]
+  },
+  "author_source_bindings_checked": 16,
+  "baseline_sha256": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+  "preserved_non_overview_direct_bindings": 2189,
+  "preserved_unique_non_overview_paths": 2173,
+  "all_history_unit_gap_argument_reviewed": true,
+  "primitive_normalization_and_odd_support_reviewed": true,
+  "all_real_moduli_above_cutoff_certified_by_monotonicity": true,
+  "generic_budget_requires_actual_seed_congruence": true,
+  "raw_frontiers_replayed": false,
+  "historical_suites_or_broad_base_scans_run": false,
+  "proof_assistant_formalization_asserted": false,
+  "source_sha256": {
+    "docs/odd-pulse-budget-memory-review.md": "4a15110cec6b5a94440985d58a0d43ee4ddb7015c0645dcfbd8248b5bbc8ec7a",
+    "scripts/odd-pulse-budget-memory-review.py": "574ea8697b6b569199e45455c03691b1598ae644fb8c9fa696cdfbbbd8e2a69d",
+    "results/balanced_pulse_checkpoint_verification.json": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+    "docs/odd-pulse-adaptive-memory-bound.md": "e08f2bd63357fbab4e2e660e991754b668bc510b1d07c5d665d1163a81f5934f",
+    "scripts/validate_odd_pulse_adaptive_memory_bound.py": "df17bd1a38b11db25e01afd5d28ee47292cadc5c04460a47ca55d0659b120d65",
+    "results/odd_pulse_adaptive_memory_bound.json": "7bfc354bbb5c85ea5d58f509a2c726802d4f29ae562467e7f0d4ae742e3e91c3",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-robust-interval-union.md": "f6779da90c2a6d240ad33ff1e62f67e828b1b73bfa1bd84fff68072d246c2ec8"
+  }
+}

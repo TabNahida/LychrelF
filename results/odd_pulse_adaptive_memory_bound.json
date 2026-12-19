@@ -1,0 +1,1005 @@
+{
+  "status": "adaptive_memory_unit_gap_and_odd_frequency_cutoff_verified",
+  "theorems": {
+    "unit_gap_mass": "V_K=14K^2+34K-48; E<=1+V_K+floor(n/(K+1)) for nonrepeating unit arcs with n<ord_N(2)",
+    "uniform_gap_growth": "O(n^(2/3))",
+    "formal_memory": "(32/pi^2)*sqrt(N)*(1+ln N)*(1+ln(P/2)/2)+3",
+    "all_history_memory": "|s_t|<(N-105)/36 for qualifying N>=2^30",
+    "uniform_auxiliary_extinction": "every qualifying reference N>=2^30, either relative root parity, by J-1",
+    "balanced_cover_composition_has_no_length_lower_bound": true
+  },
+  "rational_certificates": {
+    "pi_lower_alternating_terms": 64,
+    "pi_lower_rational": "326120486919033086912119962142000742587271297298896128/104326219460917277964091790659689347988584942875383375",
+    "pi_upper_alternating_terms": 7,
+    "pi_upper_rational": "147916/45045",
+    "pi_lower_simplification": "25/8",
+    "pi_upper_simplification": "10/3",
+    "exponential_lower_for_log2_terms": 7,
+    "exponential_lower_at_347_over_500": "22519007287396598929/11250000000000000000",
+    "log2_lower": "56/81",
+    "log2_upper": "347/500",
+    "log3_lower": "13/12",
+    "log12_lower": "799/324",
+    "log12_lower_simplification": "49/20",
+    "log12_upper": "3",
+    "exp3_four_term_lower": "13",
+    "memory_multiplier_upper": "2048/625",
+    "monotonicity_log_derivative_upper": "-319/798"
+  },
+  "unit_gap_controls": {
+    "selected_controls": [
+      {
+        "N": 13,
+        "k": 4,
+        "coefficient_mod_N": 8,
+        "gcd": 1,
+        "right_side_height": 66,
+        "admissible_nonzero_integer_right_sides": 132,
+        "unrestricted_solution_sum_bound": 132,
+        "unit_candidate_coordinates": 12,
+        "zero_unit_solutions": 0,
+        "uniform_bound": 132,
+        "candidate_coordinate_sha256": "43408eb4bb07abc24e8706701c02f5ae6e3066d1203b280507e603cc62087d4e"
+      },
+      {
+        "N": 169,
+        "k": 12,
+        "coefficient_mod_N": 156,
+        "gcd": 13,
+        "right_side_height": 178,
+        "admissible_nonzero_integer_right_sides": 26,
+        "unrestricted_solution_sum_bound": 338,
+        "unit_candidate_coordinates": 156,
+        "zero_unit_solutions": 0,
+        "uniform_bound": 356,
+        "candidate_coordinate_sha256": "36c51c7ea025c6ed1333b95a4fbbc0119e43ba8a744487ad86c9b9e107174405"
+      },
+      {
+        "N": 481,
+        "k": 12,
+        "coefficient_mod_N": 26,
+        "gcd": 13,
+        "right_side_height": 178,
+        "admissible_nonzero_integer_right_sides": 26,
+        "unrestricted_solution_sum_bound": 338,
+        "unit_candidate_coordinates": 312,
+        "zero_unit_solutions": 0,
+        "uniform_bound": 356,
+        "candidate_coordinate_sha256": "92f8759c8fc655c80dc3f2fa3a3ec15ce5adbbb75043b79ab3d3dc0b923886c7"
+      },
+      {
+        "N": 1417,
+        "k": 12,
+        "coefficient_mod_N": 793,
+        "gcd": 13,
+        "right_side_height": 178,
+        "admissible_nonzero_integer_right_sides": 26,
+        "unrestricted_solution_sum_bound": 338,
+        "unit_candidate_coordinates": 312,
+        "zero_unit_solutions": 0,
+        "uniform_bound": 356,
+        "candidate_coordinate_sha256": "10037bee9e868963267218bc8798864378e3c74801b4f3b2ce698c5a710ed10e"
+      },
+      {
+        "N": 58097,
+        "k": 36,
+        "coefficient_mod_N": 26923,
+        "gcd": 1417,
+        "right_side_height": 514,
+        "admissible_nonzero_integer_right_sides": 0,
+        "unrestricted_solution_sum_bound": 0,
+        "unit_candidate_coordinates": 0,
+        "zero_unit_solutions": 0,
+        "uniform_bound": 1028,
+        "candidate_coordinate_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    ],
+    "negative_controls": {
+      "complete_order_return": {
+        "N": 65537,
+        "k": 32,
+        "gcd": 65537,
+        "zero_right_side_unit_solutions": 65536,
+        "inapplicable_uniform_bound": 916,
+        "excluded_by_actual_gap_k_below_order": true
+      },
+      "nonunit_zero_right_side": {
+        "N": 169,
+        "k": 12,
+        "w": 13,
+        "excluded_by_unit_reference_hypothesis": true
+      }
+    }
+  },
+  "odd_frequency_controls": [
+    {
+      "N": 13,
+      "P": 6,
+      "prime_divisors_of_P": [
+        2,
+        3
+      ],
+      "antipodal_half_period": 3,
+      "zero_even_frequencies_by_polynomial_factor": 3,
+      "odd_frequency_count": 3,
+      "odd_harmonic_sum": "23/15",
+      "parity_sequence_sha256": "94f84b4226517bca10869323ad4fcc45f463ff34d9b656d2b7e0ec12bf4be124",
+      "full_pulse_qualification_asserted": false
+    },
+    {
+      "N": 37,
+      "P": 18,
+      "prime_divisors_of_P": [
+        2,
+        3
+      ],
+      "antipodal_half_period": 9,
+      "zero_even_frequencies_by_polynomial_factor": 9,
+      "odd_frequency_count": 9,
+      "odd_harmonic_sum": "1593269/765765",
+      "parity_sequence_sha256": "1a9a9fbd4489aa30a077f02674d419aa5045f7693eea8b7ab0421f4ff2175f15",
+      "full_pulse_qualification_asserted": false
+    },
+    {
+      "N": 169,
+      "P": 78,
+      "prime_divisors_of_P": [
+        2,
+        3,
+        13
+      ],
+      "antipodal_half_period": 39,
+      "zero_even_frequencies_by_polynomial_factor": 39,
+      "odd_frequency_count": 39,
+      "odd_harmonic_sum": "1640791669937677803334857936583/583174972216520118520259858775",
+      "parity_sequence_sha256": "2b9f6a1714a3f9f2db396ac0a88e087b3867ffcc03a07e5783243666445148e3",
+      "full_pulse_qualification_asserted": false
+    },
+    {
+      "N": 6661,
+      "P": 1110,
+      "prime_divisors_of_P": [
+        2,
+        3,
+        5,
+        37
+      ],
+      "antipodal_half_period": 555,
+      "zero_even_frequencies_by_polynomial_factor": 555,
+      "odd_frequency_count": 555,
+      "odd_harmonic_sum": "156873118020835734988575642876783424696854353079052098377511789124980260606730776356394991536989484463826702733076123365107706405790513475934896119365530934451241420780629853814377598648153321942976878339919145331202856660492899929298090850976663411754535469728261187873678219816747563734131079337146396883223165115718449690134991924702637415595938462321988884400392865064599895883658287241593582599459071872822044936572533402389775621599930582350568695580888430469340505673049893504217/37880719468621235968794290637393662028047714286226228896830690136123755387490938577700716459551098671748651601860503988144060710422728882235969857137925417316068510389496819926407216923164016155462512689338544001157262870516587340144889400133112460111541026116927954938085705990749833913499431781035407797695508389075537995666688252283458969532445074461549946772687122665542408479084204878103252016631616599694180033795377115140214105638134279616116816621570647615713373647641230660625",
+      "parity_sequence_sha256": "996c73fa3ddf63d9e050cda9fa92ecf72cd12d3bf0d0d11ce5444d31afe575e5",
+      "full_pulse_qualification_asserted": false
+    }
+  ],
+  "exact_constants": {
+    "cutoff": 1073741824,
+    "power_of_two": 30,
+    "sqrt_cutoff": 32768,
+    "gap_K": 185,
+    "gap_mass": 485392,
+    "gap_mass_terms": [
+      {
+        "k": 2,
+        "unit_gap_coordinate_bound": 76
+      },
+      {
+        "k": 3,
+        "unit_gap_coordinate_bound": 104
+      },
+      {
+        "k": 4,
+        "unit_gap_coordinate_bound": 132
+      },
+      {
+        "k": 5,
+        "unit_gap_coordinate_bound": 160
+      },
+      {
+        "k": 6,
+        "unit_gap_coordinate_bound": 188
+      },
+      {
+        "k": 7,
+        "unit_gap_coordinate_bound": 216
+      },
+      {
+        "k": 8,
+        "unit_gap_coordinate_bound": 244
+      },
+      {
+        "k": 9,
+        "unit_gap_coordinate_bound": 272
+      },
+      {
+        "k": 10,
+        "unit_gap_coordinate_bound": 300
+      },
+      {
+        "k": 11,
+        "unit_gap_coordinate_bound": 328
+      },
+      {
+        "k": 12,
+        "unit_gap_coordinate_bound": 356
+      },
+      {
+        "k": 13,
+        "unit_gap_coordinate_bound": 384
+      },
+      {
+        "k": 14,
+        "unit_gap_coordinate_bound": 412
+      },
+      {
+        "k": 15,
+        "unit_gap_coordinate_bound": 440
+      },
+      {
+        "k": 16,
+        "unit_gap_coordinate_bound": 468
+      },
+      {
+        "k": 17,
+        "unit_gap_coordinate_bound": 496
+      },
+      {
+        "k": 18,
+        "unit_gap_coordinate_bound": 524
+      },
+      {
+        "k": 19,
+        "unit_gap_coordinate_bound": 552
+      },
+      {
+        "k": 20,
+        "unit_gap_coordinate_bound": 580
+      },
+      {
+        "k": 21,
+        "unit_gap_coordinate_bound": 608
+      },
+      {
+        "k": 22,
+        "unit_gap_coordinate_bound": 636
+      },
+      {
+        "k": 23,
+        "unit_gap_coordinate_bound": 664
+      },
+      {
+        "k": 24,
+        "unit_gap_coordinate_bound": 692
+      },
+      {
+        "k": 25,
+        "unit_gap_coordinate_bound": 720
+      },
+      {
+        "k": 26,
+        "unit_gap_coordinate_bound": 748
+      },
+      {
+        "k": 27,
+        "unit_gap_coordinate_bound": 776
+      },
+      {
+        "k": 28,
+        "unit_gap_coordinate_bound": 804
+      },
+      {
+        "k": 29,
+        "unit_gap_coordinate_bound": 832
+      },
+      {
+        "k": 30,
+        "unit_gap_coordinate_bound": 860
+      },
+      {
+        "k": 31,
+        "unit_gap_coordinate_bound": 888
+      },
+      {
+        "k": 32,
+        "unit_gap_coordinate_bound": 916
+      },
+      {
+        "k": 33,
+        "unit_gap_coordinate_bound": 944
+      },
+      {
+        "k": 34,
+        "unit_gap_coordinate_bound": 972
+      },
+      {
+        "k": 35,
+        "unit_gap_coordinate_bound": 1000
+      },
+      {
+        "k": 36,
+        "unit_gap_coordinate_bound": 1028
+      },
+      {
+        "k": 37,
+        "unit_gap_coordinate_bound": 1056
+      },
+      {
+        "k": 38,
+        "unit_gap_coordinate_bound": 1084
+      },
+      {
+        "k": 39,
+        "unit_gap_coordinate_bound": 1112
+      },
+      {
+        "k": 40,
+        "unit_gap_coordinate_bound": 1140
+      },
+      {
+        "k": 41,
+        "unit_gap_coordinate_bound": 1168
+      },
+      {
+        "k": 42,
+        "unit_gap_coordinate_bound": 1196
+      },
+      {
+        "k": 43,
+        "unit_gap_coordinate_bound": 1224
+      },
+      {
+        "k": 44,
+        "unit_gap_coordinate_bound": 1252
+      },
+      {
+        "k": 45,
+        "unit_gap_coordinate_bound": 1280
+      },
+      {
+        "k": 46,
+        "unit_gap_coordinate_bound": 1308
+      },
+      {
+        "k": 47,
+        "unit_gap_coordinate_bound": 1336
+      },
+      {
+        "k": 48,
+        "unit_gap_coordinate_bound": 1364
+      },
+      {
+        "k": 49,
+        "unit_gap_coordinate_bound": 1392
+      },
+      {
+        "k": 50,
+        "unit_gap_coordinate_bound": 1420
+      },
+      {
+        "k": 51,
+        "unit_gap_coordinate_bound": 1448
+      },
+      {
+        "k": 52,
+        "unit_gap_coordinate_bound": 1476
+      },
+      {
+        "k": 53,
+        "unit_gap_coordinate_bound": 1504
+      },
+      {
+        "k": 54,
+        "unit_gap_coordinate_bound": 1532
+      },
+      {
+        "k": 55,
+        "unit_gap_coordinate_bound": 1560
+      },
+      {
+        "k": 56,
+        "unit_gap_coordinate_bound": 1588
+      },
+      {
+        "k": 57,
+        "unit_gap_coordinate_bound": 1616
+      },
+      {
+        "k": 58,
+        "unit_gap_coordinate_bound": 1644
+      },
+      {
+        "k": 59,
+        "unit_gap_coordinate_bound": 1672
+      },
+      {
+        "k": 60,
+        "unit_gap_coordinate_bound": 1700
+      },
+      {
+        "k": 61,
+        "unit_gap_coordinate_bound": 1728
+      },
+      {
+        "k": 62,
+        "unit_gap_coordinate_bound": 1756
+      },
+      {
+        "k": 63,
+        "unit_gap_coordinate_bound": 1784
+      },
+      {
+        "k": 64,
+        "unit_gap_coordinate_bound": 1812
+      },
+      {
+        "k": 65,
+        "unit_gap_coordinate_bound": 1840
+      },
+      {
+        "k": 66,
+        "unit_gap_coordinate_bound": 1868
+      },
+      {
+        "k": 67,
+        "unit_gap_coordinate_bound": 1896
+      },
+      {
+        "k": 68,
+        "unit_gap_coordinate_bound": 1924
+      },
+      {
+        "k": 69,
+        "unit_gap_coordinate_bound": 1952
+      },
+      {
+        "k": 70,
+        "unit_gap_coordinate_bound": 1980
+      },
+      {
+        "k": 71,
+        "unit_gap_coordinate_bound": 2008
+      },
+      {
+        "k": 72,
+        "unit_gap_coordinate_bound": 2036
+      },
+      {
+        "k": 73,
+        "unit_gap_coordinate_bound": 2064
+      },
+      {
+        "k": 74,
+        "unit_gap_coordinate_bound": 2092
+      },
+      {
+        "k": 75,
+        "unit_gap_coordinate_bound": 2120
+      },
+      {
+        "k": 76,
+        "unit_gap_coordinate_bound": 2148
+      },
+      {
+        "k": 77,
+        "unit_gap_coordinate_bound": 2176
+      },
+      {
+        "k": 78,
+        "unit_gap_coordinate_bound": 2204
+      },
+      {
+        "k": 79,
+        "unit_gap_coordinate_bound": 2232
+      },
+      {
+        "k": 80,
+        "unit_gap_coordinate_bound": 2260
+      },
+      {
+        "k": 81,
+        "unit_gap_coordinate_bound": 2288
+      },
+      {
+        "k": 82,
+        "unit_gap_coordinate_bound": 2316
+      },
+      {
+        "k": 83,
+        "unit_gap_coordinate_bound": 2344
+      },
+      {
+        "k": 84,
+        "unit_gap_coordinate_bound": 2372
+      },
+      {
+        "k": 85,
+        "unit_gap_coordinate_bound": 2400
+      },
+      {
+        "k": 86,
+        "unit_gap_coordinate_bound": 2428
+      },
+      {
+        "k": 87,
+        "unit_gap_coordinate_bound": 2456
+      },
+      {
+        "k": 88,
+        "unit_gap_coordinate_bound": 2484
+      },
+      {
+        "k": 89,
+        "unit_gap_coordinate_bound": 2512
+      },
+      {
+        "k": 90,
+        "unit_gap_coordinate_bound": 2540
+      },
+      {
+        "k": 91,
+        "unit_gap_coordinate_bound": 2568
+      },
+      {
+        "k": 92,
+        "unit_gap_coordinate_bound": 2596
+      },
+      {
+        "k": 93,
+        "unit_gap_coordinate_bound": 2624
+      },
+      {
+        "k": 94,
+        "unit_gap_coordinate_bound": 2652
+      },
+      {
+        "k": 95,
+        "unit_gap_coordinate_bound": 2680
+      },
+      {
+        "k": 96,
+        "unit_gap_coordinate_bound": 2708
+      },
+      {
+        "k": 97,
+        "unit_gap_coordinate_bound": 2736
+      },
+      {
+        "k": 98,
+        "unit_gap_coordinate_bound": 2764
+      },
+      {
+        "k": 99,
+        "unit_gap_coordinate_bound": 2792
+      },
+      {
+        "k": 100,
+        "unit_gap_coordinate_bound": 2820
+      },
+      {
+        "k": 101,
+        "unit_gap_coordinate_bound": 2848
+      },
+      {
+        "k": 102,
+        "unit_gap_coordinate_bound": 2876
+      },
+      {
+        "k": 103,
+        "unit_gap_coordinate_bound": 2904
+      },
+      {
+        "k": 104,
+        "unit_gap_coordinate_bound": 2932
+      },
+      {
+        "k": 105,
+        "unit_gap_coordinate_bound": 2960
+      },
+      {
+        "k": 106,
+        "unit_gap_coordinate_bound": 2988
+      },
+      {
+        "k": 107,
+        "unit_gap_coordinate_bound": 3016
+      },
+      {
+        "k": 108,
+        "unit_gap_coordinate_bound": 3044
+      },
+      {
+        "k": 109,
+        "unit_gap_coordinate_bound": 3072
+      },
+      {
+        "k": 110,
+        "unit_gap_coordinate_bound": 3100
+      },
+      {
+        "k": 111,
+        "unit_gap_coordinate_bound": 3128
+      },
+      {
+        "k": 112,
+        "unit_gap_coordinate_bound": 3156
+      },
+      {
+        "k": 113,
+        "unit_gap_coordinate_bound": 3184
+      },
+      {
+        "k": 114,
+        "unit_gap_coordinate_bound": 3212
+      },
+      {
+        "k": 115,
+        "unit_gap_coordinate_bound": 3240
+      },
+      {
+        "k": 116,
+        "unit_gap_coordinate_bound": 3268
+      },
+      {
+        "k": 117,
+        "unit_gap_coordinate_bound": 3296
+      },
+      {
+        "k": 118,
+        "unit_gap_coordinate_bound": 3324
+      },
+      {
+        "k": 119,
+        "unit_gap_coordinate_bound": 3352
+      },
+      {
+        "k": 120,
+        "unit_gap_coordinate_bound": 3380
+      },
+      {
+        "k": 121,
+        "unit_gap_coordinate_bound": 3408
+      },
+      {
+        "k": 122,
+        "unit_gap_coordinate_bound": 3436
+      },
+      {
+        "k": 123,
+        "unit_gap_coordinate_bound": 3464
+      },
+      {
+        "k": 124,
+        "unit_gap_coordinate_bound": 3492
+      },
+      {
+        "k": 125,
+        "unit_gap_coordinate_bound": 3520
+      },
+      {
+        "k": 126,
+        "unit_gap_coordinate_bound": 3548
+      },
+      {
+        "k": 127,
+        "unit_gap_coordinate_bound": 3576
+      },
+      {
+        "k": 128,
+        "unit_gap_coordinate_bound": 3604
+      },
+      {
+        "k": 129,
+        "unit_gap_coordinate_bound": 3632
+      },
+      {
+        "k": 130,
+        "unit_gap_coordinate_bound": 3660
+      },
+      {
+        "k": 131,
+        "unit_gap_coordinate_bound": 3688
+      },
+      {
+        "k": 132,
+        "unit_gap_coordinate_bound": 3716
+      },
+      {
+        "k": 133,
+        "unit_gap_coordinate_bound": 3744
+      },
+      {
+        "k": 134,
+        "unit_gap_coordinate_bound": 3772
+      },
+      {
+        "k": 135,
+        "unit_gap_coordinate_bound": 3800
+      },
+      {
+        "k": 136,
+        "unit_gap_coordinate_bound": 3828
+      },
+      {
+        "k": 137,
+        "unit_gap_coordinate_bound": 3856
+      },
+      {
+        "k": 138,
+        "unit_gap_coordinate_bound": 3884
+      },
+      {
+        "k": 139,
+        "unit_gap_coordinate_bound": 3912
+      },
+      {
+        "k": 140,
+        "unit_gap_coordinate_bound": 3940
+      },
+      {
+        "k": 141,
+        "unit_gap_coordinate_bound": 3968
+      },
+      {
+        "k": 142,
+        "unit_gap_coordinate_bound": 3996
+      },
+      {
+        "k": 143,
+        "unit_gap_coordinate_bound": 4024
+      },
+      {
+        "k": 144,
+        "unit_gap_coordinate_bound": 4052
+      },
+      {
+        "k": 145,
+        "unit_gap_coordinate_bound": 4080
+      },
+      {
+        "k": 146,
+        "unit_gap_coordinate_bound": 4108
+      },
+      {
+        "k": 147,
+        "unit_gap_coordinate_bound": 4136
+      },
+      {
+        "k": 148,
+        "unit_gap_coordinate_bound": 4164
+      },
+      {
+        "k": 149,
+        "unit_gap_coordinate_bound": 4192
+      },
+      {
+        "k": 150,
+        "unit_gap_coordinate_bound": 4220
+      },
+      {
+        "k": 151,
+        "unit_gap_coordinate_bound": 4248
+      },
+      {
+        "k": 152,
+        "unit_gap_coordinate_bound": 4276
+      },
+      {
+        "k": 153,
+        "unit_gap_coordinate_bound": 4304
+      },
+      {
+        "k": 154,
+        "unit_gap_coordinate_bound": 4332
+      },
+      {
+        "k": 155,
+        "unit_gap_coordinate_bound": 4360
+      },
+      {
+        "k": 156,
+        "unit_gap_coordinate_bound": 4388
+      },
+      {
+        "k": 157,
+        "unit_gap_coordinate_bound": 4416
+      },
+      {
+        "k": 158,
+        "unit_gap_coordinate_bound": 4444
+      },
+      {
+        "k": 159,
+        "unit_gap_coordinate_bound": 4472
+      },
+      {
+        "k": 160,
+        "unit_gap_coordinate_bound": 4500
+      },
+      {
+        "k": 161,
+        "unit_gap_coordinate_bound": 4528
+      },
+      {
+        "k": 162,
+        "unit_gap_coordinate_bound": 4556
+      },
+      {
+        "k": 163,
+        "unit_gap_coordinate_bound": 4584
+      },
+      {
+        "k": 164,
+        "unit_gap_coordinate_bound": 4612
+      },
+      {
+        "k": 165,
+        "unit_gap_coordinate_bound": 4640
+      },
+      {
+        "k": 166,
+        "unit_gap_coordinate_bound": 4668
+      },
+      {
+        "k": 167,
+        "unit_gap_coordinate_bound": 4696
+      },
+      {
+        "k": 168,
+        "unit_gap_coordinate_bound": 4724
+      },
+      {
+        "k": 169,
+        "unit_gap_coordinate_bound": 4752
+      },
+      {
+        "k": 170,
+        "unit_gap_coordinate_bound": 4780
+      },
+      {
+        "k": 171,
+        "unit_gap_coordinate_bound": 4808
+      },
+      {
+        "k": 172,
+        "unit_gap_coordinate_bound": 4836
+      },
+      {
+        "k": 173,
+        "unit_gap_coordinate_bound": 4864
+      },
+      {
+        "k": 174,
+        "unit_gap_coordinate_bound": 4892
+      },
+      {
+        "k": 175,
+        "unit_gap_coordinate_bound": 4920
+      },
+      {
+        "k": 176,
+        "unit_gap_coordinate_bound": 4948
+      },
+      {
+        "k": 177,
+        "unit_gap_coordinate_bound": 4976
+      },
+      {
+        "k": 178,
+        "unit_gap_coordinate_bound": 5004
+      },
+      {
+        "k": 179,
+        "unit_gap_coordinate_bound": 5032
+      },
+      {
+        "k": 180,
+        "unit_gap_coordinate_bound": 5060
+      },
+      {
+        "k": 181,
+        "unit_gap_coordinate_bound": 5088
+      },
+      {
+        "k": 182,
+        "unit_gap_coordinate_bound": 5116
+      },
+      {
+        "k": 183,
+        "unit_gap_coordinate_bound": 5144
+      },
+      {
+        "k": 184,
+        "unit_gap_coordinate_bound": 5172
+      },
+      {
+        "k": 185,
+        "unit_gap_coordinate_bound": 5200
+      }
+    ],
+    "gap_K_is_exact_integer_minimizer_at_cutoff": true,
+    "left_discrete_difference": "-37456/51615",
+    "right_discrete_difference": "4324988/52173",
+    "formal_memory_coefficient": "2222367/100000000",
+    "long_gap_coefficient": "1/279",
+    "memory_margin_coefficient": "6106623/3100000000",
+    "memory_margin_constant": "23298935/12",
+    "memory_margin_at_cutoff": "25220858289079/145312500",
+    "memory_budget_at_cutoff": "1073741719/36",
+    "core_and_terminal_margins_at_cutoff": {
+      "first_core": "1073739712/9",
+      "second_core": "5368707272/9",
+      "local_size": "0",
+      "late_three_column": "24696061085/9"
+    },
+    "cutoff_improvement_factor_from_2_power_44": 16384
+  },
+  "predecessor_report_checks": [
+    {
+      "path": "results/odd_pulse_conductor_refinement.json",
+      "sha256": "005666ee534a74b6930c5c395db92cfa42d7f20877123e0674d82c3de706dfa9",
+      "source_bindings_checked": 12,
+      "historical_entry_point_rerun": false
+    },
+    {
+      "path": "results/odd_pulse_balanced_orbit_cover.json",
+      "sha256": "3822e9422b8e62f98770933994907bbf687193c80ef1a2bdc7b1a34d9927da59",
+      "source_bindings_checked": 11,
+      "historical_entry_point_rerun": false
+    },
+    {
+      "path": "results/odd_pulse_balanced_orbit_cover_independent_review.json",
+      "sha256": "ff7515eb010638a496687f6d4bbe30ff17d188e58dd4bf35f1047074bb9b5507",
+      "source_bindings_checked": 7,
+      "historical_entry_point_rerun": false
+    },
+    {
+      "path": "results/odd-pulse-same-orbit-arithmetic-balanced-review.json",
+      "sha256": "cab65cbb2091885a32afa3169bd4d6ee25f6954b938488e62be3aa58d0b123b9",
+      "source_bindings_checked": 9,
+      "historical_entry_point_rerun": false
+    }
+  ],
+  "summary": {
+    "selected_unit_congruences": 5,
+    "negative_controls": 2,
+    "selected_antipodal_orbits": 4,
+    "new_gap_terms": 184,
+    "predecessor_reports": 4,
+    "predecessor_source_bindings_checked": 39
+  },
+  "all_previous_boundary_histories_allowed": true,
+  "finite_controls_used_as_unbounded_proof": false,
+  "floating_point_arithmetic_used": false,
+  "numerical_trigonometry_used": false,
+  "discovery_solver_used": false,
+  "new_raw_scan_or_tail_replay_performed": false,
+  "broad_modulus_scan_performed": false,
+  "historical_test_suites_rerun": false,
+  "all_odd_bases_settled": false,
+  "earlier_local_window_unreachability_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "independent_review_of_this_proof_recorded": false,
+  "baseline": "results/balanced_pulse_checkpoint_verification.json",
+  "baseline_sha256": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+  "preserved_non_overview_direct_bindings": 2189,
+  "preserved_unique_non_overview_paths": 2173,
+  "source_sha256": {
+    "docs/odd-pulse-adaptive-memory-bound.md": "e08f2bd63357fbab4e2e660e991754b668bc510b1d07c5d665d1163a81f5934f",
+    "scripts/validate_odd_pulse_adaptive_memory_bound.py": "df17bd1a38b11db25e01afd5d28ee47292cadc5c04460a47ca55d0659b120d65",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-conductor-refinement-review.md": "2eb5142ef43d0d8eca7aa04e90f03410f475f512667b070162ef1b6b4835e76b",
+    "results/odd_pulse_conductor_refinement.json": "005666ee534a74b6930c5c395db92cfa42d7f20877123e0674d82c3de706dfa9",
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "docs/odd-pulse-balanced-orbit-cover-review.md": "875d69b223072cdd616c830a1a404fdc43b883ea22659a87d240e1ae5e05aaf4",
+    "docs/odd-pulse-same-orbit-arithmetic-balanced-review.md": "25246b2b89675d59977b653164c02289dab413f77aa6b54f0d2fc34499aac3df",
+    "results/odd_pulse_balanced_orbit_cover_certificate.json": "257ff27c0b1eefd5d2b49b28bd169b0d87dc54a9a4d6233b32167d3244d75df2",
+    "results/odd_pulse_balanced_orbit_cover.json": "3822e9422b8e62f98770933994907bbf687193c80ef1a2bdc7b1a34d9927da59",
+    "results/odd_pulse_balanced_orbit_cover_independent_review.json": "ff7515eb010638a496687f6d4bbe30ff17d188e58dd4bf35f1047074bb9b5507",
+    "results/odd-pulse-same-orbit-arithmetic-balanced-review.json": "cab65cbb2091885a32afa3169bd4d6ee25f6954b938488e62be3aa58d0b123b9",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

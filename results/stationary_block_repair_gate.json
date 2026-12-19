@@ -1,0 +1,970 @@
+{
+  "theorem_scope": "all stationary-positive odd bases, all positive genuine-pair prefix lengths, all retained finite tails",
+  "genuine_pair_width_guard": "n>=2*j",
+  "boundary_first_carry_required": true,
+  "boundary_second_carry_only_when_last_column_critical_and_unchanged": true,
+  "exact_finite_center_iff": true,
+  "local_reference_controls": [
+    {
+      "base": 5,
+      "root_length": 8,
+      "local_carry_checks": 64
+    },
+    {
+      "base": 9,
+      "root_length": 4,
+      "local_carry_checks": 32
+    },
+    {
+      "base": 13,
+      "root_length": 5,
+      "local_carry_checks": 40
+    },
+    {
+      "base": 19,
+      "root_length": 3,
+      "local_carry_checks": 24
+    },
+    {
+      "base": 49,
+      "root_length": 6,
+      "local_carry_checks": 48
+    },
+    {
+      "base": 51,
+      "root_length": 36,
+      "local_carry_checks": 288
+    },
+    {
+      "base": 147,
+      "root_length": 42,
+      "local_carry_checks": 336
+    },
+    {
+      "base": 515,
+      "root_length": 120,
+      "local_carry_checks": 960
+    }
+  ],
+  "complete_small_controls": [
+    {
+      "base": 5,
+      "max_source_width": 6,
+      "complete_radial_profiles": 1274,
+      "genuine_cut_checks": 3213,
+      "matching_cut_successes": 170
+    },
+    {
+      "base": 9,
+      "max_source_width": 5,
+      "complete_radial_profiles": 3069,
+      "genuine_cut_checks": 5950,
+      "matching_cut_successes": 200
+    },
+    {
+      "base": 19,
+      "max_source_width": 4,
+      "complete_radial_profiles": 2128,
+      "genuine_cut_checks": 3478,
+      "matching_cut_successes": 54
+    }
+  ],
+  "targeted_critical_controls": [
+    {
+      "base": 5,
+      "critical_phases": [
+        1,
+        5
+      ],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "actual_tail_summaries": 12,
+      "integer_cases": 4584,
+      "matching_cases": 1048,
+      "last_column_critical_cases": 432
+    },
+    {
+      "base": 9,
+      "critical_phases": [],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "actual_tail_summaries": 12,
+      "integer_cases": 552,
+      "matching_cases": 270,
+      "last_column_critical_cases": 0
+    },
+    {
+      "base": 19,
+      "critical_phases": [],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "actual_tail_summaries": 16,
+      "integer_cases": 480,
+      "matching_cases": 226,
+      "last_column_critical_cases": 0
+    },
+    {
+      "base": 51,
+      "critical_phases": [
+        9,
+        27
+      ],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        28,
+        29,
+        30,
+        36,
+        37
+      ],
+      "actual_tail_summaries": 16,
+      "integer_cases": 65248,
+      "matching_cases": 12690,
+      "last_column_critical_cases": 4608
+    },
+    {
+      "base": 147,
+      "critical_phases": [
+        9
+      ],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        12,
+        42,
+        43
+      ],
+      "actual_tail_summaries": 16,
+      "integer_cases": 7904,
+      "matching_cases": 2410,
+      "last_column_critical_cases": 512
+    },
+    {
+      "base": 515,
+      "critical_phases": [
+        13
+      ],
+      "prefix_lengths": [
+        1,
+        2,
+        3,
+        14,
+        15,
+        16,
+        120,
+        121
+      ],
+      "actual_tail_summaries": 16,
+      "integer_cases": 7904,
+      "matching_cases": 2410,
+      "last_column_critical_cases": 512
+    }
+  ],
+  "uniform_actual_image_two_pair_jump": {
+    "scope": "b=16*t+3, integer t>=3; stationary matching claims require stationary positivity",
+    "predecessor_affine_digits_low_first": [
+      [
+        8,
+        -1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        -8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "source_affine_digits_low_first": [
+      [
+        16,
+        0
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        -17
+      ],
+      [
+        8,
+        22
+      ],
+      [
+        8,
+        -17
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        16,
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "target_affine_digits_low_first": [
+      [
+        16,
+        -1
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        16,
+        -16
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        16,
+        -17
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        16,
+        -1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "first_map": {
+      "first_digits": [
+        [
+          8,
+          -1
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          -8
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          4,
+          -9
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "first_carries": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "second_carries": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "second_map": {
+      "first_digits": [
+        [
+          16,
+          0
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          16,
+          -7
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          16,
+          -7
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          16,
+          1
+        ]
+      ],
+      "first_carries": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "second_carries": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    "digit_range_inequalities": [
+      {
+        "digit": [
+          0,
+          0
+        ],
+        "complement": [
+          16,
+          2
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          0
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          50
+        ]
+      },
+      {
+        "digit": [
+          0,
+          1
+        ],
+        "complement": [
+          16,
+          1
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          1
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          49
+        ]
+      },
+      {
+        "digit": [
+          0,
+          2
+        ],
+        "complement": [
+          16,
+          0
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          2
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          48
+        ]
+      },
+      {
+        "digit": [
+          0,
+          3
+        ],
+        "complement": [
+          16,
+          -1
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          3
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          47
+        ]
+      },
+      {
+        "digit": [
+          0,
+          5
+        ],
+        "complement": [
+          16,
+          -3
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          5
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          45
+        ]
+      },
+      {
+        "digit": [
+          0,
+          6
+        ],
+        "complement": [
+          16,
+          -4
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          6
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          44
+        ]
+      },
+      {
+        "digit": [
+          0,
+          8
+        ],
+        "complement": [
+          16,
+          -6
+        ],
+        "digit_slope_and_at_t3": [
+          0,
+          8
+        ],
+        "complement_slope_and_at_t3": [
+          16,
+          42
+        ]
+      },
+      {
+        "digit": [
+          2,
+          5
+        ],
+        "complement": [
+          14,
+          -3
+        ],
+        "digit_slope_and_at_t3": [
+          2,
+          11
+        ],
+        "complement_slope_and_at_t3": [
+          14,
+          39
+        ]
+      },
+      {
+        "digit": [
+          4,
+          -9
+        ],
+        "complement": [
+          12,
+          11
+        ],
+        "digit_slope_and_at_t3": [
+          4,
+          3
+        ],
+        "complement_slope_and_at_t3": [
+          12,
+          47
+        ]
+      },
+      {
+        "digit": [
+          4,
+          -8
+        ],
+        "complement": [
+          12,
+          10
+        ],
+        "digit_slope_and_at_t3": [
+          4,
+          4
+        ],
+        "complement_slope_and_at_t3": [
+          12,
+          46
+        ]
+      },
+      {
+        "digit": [
+          4,
+          4
+        ],
+        "complement": [
+          12,
+          -2
+        ],
+        "digit_slope_and_at_t3": [
+          4,
+          16
+        ],
+        "complement_slope_and_at_t3": [
+          12,
+          34
+        ]
+      },
+      {
+        "digit": [
+          4,
+          5
+        ],
+        "complement": [
+          12,
+          -3
+        ],
+        "digit_slope_and_at_t3": [
+          4,
+          17
+        ],
+        "complement_slope_and_at_t3": [
+          12,
+          33
+        ]
+      },
+      {
+        "digit": [
+          4,
+          11
+        ],
+        "complement": [
+          12,
+          -9
+        ],
+        "digit_slope_and_at_t3": [
+          4,
+          23
+        ],
+        "complement_slope_and_at_t3": [
+          12,
+          27
+        ]
+      },
+      {
+        "digit": [
+          8,
+          -17
+        ],
+        "complement": [
+          8,
+          19
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          7
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          43
+        ]
+      },
+      {
+        "digit": [
+          8,
+          -1
+        ],
+        "complement": [
+          8,
+          3
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          23
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          27
+        ]
+      },
+      {
+        "digit": [
+          8,
+          0
+        ],
+        "complement": [
+          8,
+          2
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          24
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          26
+        ]
+      },
+      {
+        "digit": [
+          8,
+          5
+        ],
+        "complement": [
+          8,
+          -3
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          29
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          21
+        ]
+      },
+      {
+        "digit": [
+          8,
+          9
+        ],
+        "complement": [
+          8,
+          -7
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          33
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          17
+        ]
+      },
+      {
+        "digit": [
+          8,
+          22
+        ],
+        "complement": [
+          8,
+          -20
+        ],
+        "digit_slope_and_at_t3": [
+          8,
+          46
+        ],
+        "complement_slope_and_at_t3": [
+          8,
+          4
+        ]
+      },
+      {
+        "digit": [
+          16,
+          -17
+        ],
+        "complement": [
+          0,
+          19
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          31
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          19
+        ]
+      },
+      {
+        "digit": [
+          16,
+          -16
+        ],
+        "complement": [
+          0,
+          18
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          32
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          18
+        ]
+      },
+      {
+        "digit": [
+          16,
+          -7
+        ],
+        "complement": [
+          0,
+          9
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          41
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          9
+        ]
+      },
+      {
+        "digit": [
+          16,
+          -1
+        ],
+        "complement": [
+          0,
+          3
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          47
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          3
+        ]
+      },
+      {
+        "digit": [
+          16,
+          0
+        ],
+        "complement": [
+          0,
+          2
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          48
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          2
+        ]
+      },
+      {
+        "digit": [
+          16,
+          1
+        ],
+        "complement": [
+          0,
+          1
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          49
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          1
+        ]
+      },
+      {
+        "digit": [
+          16,
+          2
+        ],
+        "complement": [
+          0,
+          0
+        ],
+        "digit_slope_and_at_t3": [
+          16,
+          50
+        ],
+        "complement_slope_and_at_t3": [
+          0,
+          0
+        ]
+      }
+    ],
+    "independent_integer_controls": [
+      {
+        "t": 3,
+        "base": 51,
+        "widths": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "t": 9,
+        "base": 147,
+        "widths": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "t": 32,
+        "base": 515,
+        "widths": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "t": 1000000000000000000,
+        "base": 16000000000000000003,
+        "widths": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "stationary_root_controls": [
+      {
+        "base": 51,
+        "stationary_first_four": [
+          48,
+          55,
+          40,
+          69
+        ],
+        "source_matching_prefix": 1,
+        "target_matching_prefix": 3
+      },
+      {
+        "base": 147,
+        "stationary_first_four": [
+          144,
+          151,
+          136,
+          166
+        ],
+        "source_matching_prefix": 1,
+        "target_matching_prefix": 3
+      },
+      {
+        "base": 515,
+        "stationary_first_four": [
+          512,
+          519,
+          504,
+          534
+        ],
+        "source_matching_prefix": 1,
+        "target_matching_prefix": 3
+      }
+    ],
+    "retained_widths": [
+      7,
+      8,
+      9
+    ],
+    "exact_matching_prefix_lengths_source_target": [
+      1,
+      3
+    ],
+    "short_K3_or_K4_ancestry_claimed": false
+  },
+  "modular_and_two_symbol_prefix_ceiling": "E(Q(C))<=P(C)+[n odd and P(C)=floor(n/2)]; P is either prefix notion",
+  "limits": [
+    "No unit-growth or P<=E+1 invariant.",
+    "Uniform width7 predecessor is not asserted to descend from K3 or K4.",
+    "No invariant preventing critical-cut crossings, short-kernel return exclusion, or ordinary Lychrel claim."
+  ],
+  "source_sha256": {
+    "scripts/verify_stationary_block_repair_gate.py": "19119c600b3b1ea7a37c76e9dac8d087b595bf99425b7cb867781cf580841b7c",
+    "docs/stationary-block-repair-gate.md": "d7f2f1c58fc285db43de65414255a42b0430b8fe6afcb70282fa6389440ea8e4",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea",
+    "docs/stationary-defect-repair-gate.md": "f484e836522e5713c2b08576bee9384dc38166aa47a8fc515625897f8aadff42",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "scripts/verify_stationary_defect_repair_gate.py": "0b5e359b47bf4b8e89407d99042836e588cc105b6ef28f97b9f01e811f7f1422"
+  }
+}

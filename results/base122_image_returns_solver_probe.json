@@ -1,0 +1,1907 @@
+{
+  "schema": "base122-image-return-probe-v1",
+  "records": [
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "27a224494f2616ff5ff4955b70b2f19c414b989bcb2b767d03befc16bf0c1c2b",
+      "query_bytes": 68940,
+      "status": "unsat",
+      "elapsed_seconds": 1.234983015106991,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "29859b86fadf0ff23931e0d0f48978011dc4f1b74d7a7c890c4439e8c71ddf0c",
+      "query_bytes": 78950,
+      "status": "unsat",
+      "elapsed_seconds": 1.5860318501945585,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "0494dd0cfdf95f84c937796b947eae38c1eef8cc31255a1061884c6cadb91eea",
+      "query_bytes": 98969,
+      "status": "unsat",
+      "elapsed_seconds": 2.278711969964206,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "0e57b1a77016ad22920411e9c5e9e728d31a4599fa3b77b73f6d3c0294aac5e0",
+      "query_bytes": 137788,
+      "status": "unsat",
+      "elapsed_seconds": 1.7441230050753802,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "37064ac16af997e48ef2dd9c831079c66f80f3be9585822cd674b7749aa98716",
+      "query_bytes": 157808,
+      "status": "unsat",
+      "elapsed_seconds": 7.030245447065681,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "96d51e5af6141afecd9389d857a5f12cb872c8ce31e59df68fa89df0189bb974",
+      "query_bytes": 197846,
+      "status": "unknown",
+      "elapsed_seconds": 10.022687643999234,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1,
+        2
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "a9eedd571e66859ea0155397958083bc4fd87a1e0e4cc7416e87d98152401676",
+      "query_bytes": 229039,
+      "status": "unsat",
+      "elapsed_seconds": 1.765919408062473,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        2
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "d6ff33d434df99689b7d2c61f6bbc1471fa874e51cb631bc1addd98363802bba",
+      "query_bytes": 257549,
+      "status": "unknown",
+      "elapsed_seconds": 10.030829917872325,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 10,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 11,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "94427e58402e70a1bf2122942b0ceb1e8c84384b002893cf1389c4c6dc5aed19",
+      "query_bytes": 788652,
+      "status": "unknown",
+      "elapsed_seconds": 10.121936541981995,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 110,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "22230c2345e8e0ea38cba233c8bf11a296766ef70ed945045a0075751da7f242",
+      "query_bytes": 8892162,
+      "status": "unknown",
+      "elapsed_seconds": 11.062243805034086,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "cycle",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "1e439178a641ef8b1950fcc7a79b38c42efaa5c8a7e4b398152b7bc3832ca2c1",
+      "query_bytes": 80821,
+      "status": "sat",
+      "elapsed_seconds": 0.8253042181022465,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 467020636536952995807,
+            "width": 10,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                21
+              ],
+              null
+            ],
+            "preimage": 41932617978582067146256201686319519,
+            "preimage_width": 17,
+            "preimage_output": [
+              33120526843716206712471132160675415995,
+              18
+            ]
+          },
+          {
+            "center": 331761007601030001123,
+            "width": 10,
+            "radial": [
+              [
+                176,
+                171,
+                112,
+                40,
+                92
+              ],
+              null
+            ],
+            "preimage": 41932617493790952802590039298924079,
+            "preimage_width": 17,
+            "preimage_output": [
+              33120527004465164350118104253923496211,
+              18
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                467020636536952995807,
+                10
+              ],
+              [
+                81603484203328297448716,
+                11
+              ],
+              [
+                9955625072360117453076316,
+                12
+              ],
+              [
+                1214586258839084451319568236,
+                13
+              ],
+              [
+                148179523575527225434626030412,
+                14
+              ],
+              [
+                18077901876913324746605073602956,
+                15
+              ],
+              [
+                2205504028990416280371833123355004,
+                16
+              ],
+              [
+                269071491535200924507612124511924620,
+                17
+              ],
+              [
+                32826721967673628888368248559259701772,
+                18
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "b7162eb418f627d6eb7a9b584f419e43704a557d9a705dabae93cbfe03bcdbaa",
+      "query_bytes": 92320,
+      "status": "sat",
+      "elapsed_seconds": 0.6962300802115351,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 6951135154146154694503279,
+            "width": 12,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                50,
+                94
+              ],
+              null
+            ],
+            "preimage": 641774900481640278668803105209102002655,
+            "preimage_width": 19,
+            "preimage_output": [
+              492930657829427275010197643940459673405205,
+              20
+            ]
+          },
+          {
+            "center": 4634059512814076066070845,
+            "width": 12,
+            "radial": [
+              [
+                173,
+                90,
+                82,
+                148,
+                165,
+                146
+              ],
+              null
+            ],
+            "preimage": 2796386290736378202567730367613976368103,
+            "preimage_width": 19,
+            "preimage_output": [
+              488592640720458888789710437236905531045824,
+              20
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                6951135154146154694503279,
+                12
+              ],
+              [
+                1214586258858526447179316588,
+                13
+              ],
+              [
+                148179523582718502104188926124,
+                14
+              ],
+              [
+                18077901876610987677703978873564,
+                15
+              ],
+              [
+                2205504028888025009114723065757596,
+                16
+              ],
+              [
+                269071491538645498863957448202950156,
+                17
+              ],
+              [
+                32826721966837311091520493218081237884,
+                18
+              ],
+              [
+                4004860079849021602871584497564543523420,
+                19
+              ],
+              [
+                488592929767441386452871197009950187383612,
+                20
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "386064d99b6b05ad7f96c758a949cf22bab6aaeb220487d73da357220c7c9b5d",
+      "query_bytes": 115316,
+      "status": "sat",
+      "elapsed_seconds": 4.027123366016895,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 1539908993835864826771375524680735,
+            "width": 16,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                39,
+                142,
+                114,
+                96
+              ],
+              null
+            ],
+            "preimage": 619457103356743773553527863169602099456958477463,
+            "preimage_width": 23,
+            "preimage_output": [
+              108247492399670140941157730632492524966085237986178,
+              24
+            ]
+          },
+          {
+            "center": 217170462152226243468815666678437,
+            "width": 16,
+            "radial": [
+              [
+                132,
+                36,
+                125,
+                120,
+                24,
+                90,
+                116,
+                149
+              ],
+              null
+            ],
+            "preimage": 142174345268187073091506522008725151923564029887,
+            "preimage_width": 23,
+            "preimage_output": [
+              109200632728912947523876786454081093045765645185133,
+              24
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                1539908993835864826771375524680735,
+                16
+              ],
+              [
+                269071491537019284041800080266269948,
+                17
+              ],
+              [
+                32826721967258835571997026901939714620,
+                18
+              ],
+              [
+                4004860080068938103064676120963657530076,
+                19
+              ],
+              [
+                488592929752825185689002876354283763306364,
+                20
+              ],
+              [
+                59608337428861529317346626130584492866418780,
+                21
+              ],
+              [
+                7272217166560571182669506934626375444656688460,
+                22
+              ],
+              [
+                887210494332589278347609448557078861165213190124,
+                23
+              ],
+              [
+                108239680305682333998328457595074816259320507135068,
+                24
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 3,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "4b01b078f040b74b22be566218141b80df0a90c28e48a40c8524c4c18f166f63",
+      "query_bytes": 149281,
+      "status": "unsat",
+      "elapsed_seconds": 2.453447536099702,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 3,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "74ddfc0653cfa03998118b92b2810568216ace4cbb818f167860a40fcdcdcaae",
+      "query_bytes": 170722,
+      "status": "unsat",
+      "elapsed_seconds": 4.409068450797349,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 3,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "48433f2b4a90475887f05a202b54cf97b997e5113989bb559503d5d930c75e69",
+      "query_bytes": 213601,
+      "status": "unsat",
+      "elapsed_seconds": 7.422040373086929,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 3,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "12b8ce5e10a02e1321149857cde8d0bd191f9efc78d3261275e98745d00d22e9",
+      "query_bytes": 270463,
+      "status": "unknown",
+      "elapsed_seconds": 10.03703286102973,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1,
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 3,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "f03f6455aa40061d0c910fee7936999d1570b4f8ac52894e8f77951796016631",
+      "query_bytes": 330322,
+      "status": "unknown",
+      "elapsed_seconds": 10.625753847882152,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "88f192521a9027f5667d249dd7b9859b963fcdff1d931c39fc54e8e4f42c21ac",
+      "query_bytes": 232037,
+      "status": "unknown",
+      "elapsed_seconds": 10.37024213699624,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 20,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "pinned_radials": {},
+      "query_sha256": "98fddf60a93325fc1a8ba431bf5dc0cc9d0317686d35156d13474e01e67147ca",
+      "query_bytes": 138314,
+      "status": "sat",
+      "elapsed_seconds": 2.5520302809309214,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 341141361329941900688651300200306062319791,
+            "width": 20,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                8,
+                142,
+                98,
+                128,
+                136,
+                205
+              ],
+              null
+            ],
+            "preimage": 30630286735343796618509380030788644744337221037602793907,
+            "preimage_width": 27,
+            "preimage_output": [
+              24193338506904223717992603168687406066728963144977829748087,
+              28
+            ]
+          },
+          {
+            "center": 401424086457792802924558456155495013308935,
+            "width": 20,
+            "radial": [
+              [
+                212,
+                216,
+                199,
+                100,
+                110,
+                171,
+                198,
+                124,
+                25,
+                34
+              ],
+              null
+            ],
+            "preimage": 137230414475114337500810606940654989456293269545378477463,
+            "preimage_width": 27,
+            "preimage_output": [
+              23980441211759440545031900655040966243693651917616956234330,
+              28
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                341141361329941900688651300200306062319791,
+                20
+              ],
+              [
+                59608337432494698802993501115134384783229980,
+                21
+              ],
+              [
+                7272217166256868963024286290529142398235398812,
+                22
+              ],
+              [
+                887210494335903149169347620155359934697363639804,
+                23
+              ],
+              [
+                108239680304866830379696441693078359200253540988444,
+                24
+              ],
+              [
+                13205240997134220093864563629455074557990264354015276,
+                25
+              ],
+              [
+                1611039401664477734896256346707040326914000400389265980,
+                26
+              ],
+              [
+                196546806999727691765209233244910623413539219023246345084,
+                27
+              ],
+              [
+                23978710454764247280968782654841793858993732844159147840780,
+                28
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "open",
+      "forbid_initial_half_prefix": false
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "a8be0ed3b5eac5e4bb2dfc6802686c722f3608305f1ea941b52cd703745b5dbb",
+      "query_bytes": 80995,
+      "status": "unsat",
+      "elapsed_seconds": 1.0712096649222076,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "7a162125478aaa6ea3b6c6b68d0d8c63e758daa37940b5e0e13ea498ac686ce8",
+      "query_bytes": 92496,
+      "status": "unsat",
+      "elapsed_seconds": 1.1034245588816702,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "bf1d18cecd806f96635c44936d008eb26bc7bc04798de512c230be66b5f33694",
+      "query_bytes": 115494,
+      "status": "unsat",
+      "elapsed_seconds": 1.6170406329911202,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 20,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "3df2433a88442130f8e8518965f48ddff89013592ea18c721f14948fada75f68",
+      "query_bytes": 138492,
+      "status": "unsat",
+      "elapsed_seconds": 1.2415542860981077,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 24,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "d4aa631de1f1fa354bcca0d6e5cab76a6c877091c4de6a32f8b072f8dfa2a2b6",
+      "query_bytes": 161490,
+      "status": "unsat",
+      "elapsed_seconds": 1.7504526060074568,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 10,
+      "half_blocks": [
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "539d023ce439470355e633563e58d7bd08eb155805a53c3d797705bce3752766",
+      "query_bytes": 172246,
+      "status": "unsat",
+      "elapsed_seconds": 5.104374942136928,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "c03b0d39b07efe34352ff756a779d64102110dbcd9db6ffc62f0a487f17b8a05",
+      "query_bytes": 192237,
+      "status": "unsat",
+      "elapsed_seconds": 7.680253370897844,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 16,
+      "half_blocks": [
+        2
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": true,
+      "pinned_radials": {},
+      "query_sha256": "d04c769b64d7a0980216cc1b92c1c3903fd10ab20f7d8e36754fd6ac91368828",
+      "query_bytes": 232215,
+      "status": "unknown",
+      "elapsed_seconds": 10.046969521790743,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "nonprefix"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 24,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "a7bb29f9749e211d4e31f57044dafa4ab02de5ad4864c51581886ca4b15de1a9",
+      "query_bytes": 139009,
+      "status": "unknown",
+      "elapsed_seconds": 10.016375409904867,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 32,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "ac07082de335669e0989dc05349b0f9b6d730920b5e22f9e4120661b4dfddace",
+      "query_bytes": 179049,
+      "status": "unknown",
+      "elapsed_seconds": 10.302506576059386,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 48,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "fc99a70bba609fc1220b1f00c8cef5f1c37001d6882423e625940918deed14c3",
+      "query_bytes": 259129,
+      "status": "unknown",
+      "elapsed_seconds": 10.033880904084072,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 64,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "3d7d8d926b2335b34120fff06e2b25c4499e12d790529939c8365455bfa3e016",
+      "query_bytes": 339209,
+      "status": "unknown",
+      "elapsed_seconds": 10.039180517895147,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 24,
+      "half_blocks": [
+        1,
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "b9ec64fb95e528df50e7c478d953eed0691fe85f22823467b401578b3bc0172a",
+      "query_bytes": 277926,
+      "status": "unknown",
+      "elapsed_seconds": 10.035428931936622,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 24,
+      "half_blocks": [
+        1,
+        2
+      ],
+      "cycle": true,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "be68414a6da05c0723001c6333b2326c09b209c612618b3a02c4f9522be5b230",
+      "query_bytes": 428607,
+      "status": "unknown",
+      "elapsed_seconds": 10.06405513198115,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "cycle": true,
+      "vertex_count": 9,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 11,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "d169ad9dea1f3ca7e42d25f65dfe6dc577f5fcc7979efab7d6745bc97516a12e",
+      "query_bytes": 809537,
+      "status": "unknown",
+      "elapsed_seconds": 10.871172520099208,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 12,
+      "half_blocks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "cycle": true,
+      "vertex_count": 109,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "c91fc6a0a73e27994677adf3542ffe5c460e41c6a83dc1200b0b43266b047ff8",
+      "query_bytes": 8914647,
+      "status": "unknown",
+      "elapsed_seconds": 20.41501443600282,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 11,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "b1782e0ee783e5dedd6701bdbfbebfac19d14e1a0955714ba689c0e7a0cf06d4",
+      "query_bytes": 86596,
+      "status": "sat",
+      "elapsed_seconds": 2.9302547939587384,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 56976517659096872999455,
+            "width": 11,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                89
+              ],
+              80
+            ],
+            "preimage": 22919847584220892744916937091878739423,
+            "preimage_width": 18,
+            "preimage_output": [
+              4005151515666618798063994961490216838822,
+              19
+            ]
+          },
+          {
+            "center": 69863340334327657676863,
+            "width": 11,
+            "radial": [
+              [
+                216,
+                199,
+                168,
+                165,
+                165
+              ],
+              73
+            ],
+            "preimage": 22919847526914155460270315620112564655,
+            "preimage_width": 18,
+            "preimage_output": [
+              4005151535061932993062337121199762098478,
+              19
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                56976517659096872999455,
+                11
+              ],
+              [
+                9955625072353414293764668,
+                12
+              ],
+              [
+                1214586258840733428510233644,
+                13
+              ],
+              [
+                148179523575170654117628110524,
+                14
+              ],
+              [
+                18077901877019052575975979661564,
+                15
+              ],
+              [
+                2205504028965880184502401039928028,
+                16
+              ],
+              [
+                269071491541326645021827849904292444,
+                17
+              ],
+              [
+                32826721966199492833019479873376116252,
+                18
+              ],
+              [
+                4004860080001924367711847677723830778284,
+                19
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 13,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "fdfa7f85feba3b2ca38facf04e21f787cc35bfbef46f90aa0e9ea149842c7e95",
+      "query_bytes": 98095,
+      "status": "sat",
+      "elapsed_seconds": 2.253208148991689,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 848038488809225716974145039,
+            "width": 13,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                114,
+                130
+              ],
+              25
+            ],
+            "preimage": 341159128912920723352189878388255405382215,
+            "preimage_width": 20,
+            "preimage_output": [
+              59608302165014348963512500365967038348740432,
+              21
+            ]
+          },
+          {
+            "center": 173955612557914461484584493,
+            "width": 13,
+            "radial": [
+              [
+                137,
+                30,
+                68,
+                154,
+                133,
+                133
+              ],
+              91
+            ],
+            "preimage": 76143396899331962823698863960412290437059,
+            "preimage_width": 20,
+            "preimage_output": [
+              60141878273549546136341941896072120653676919,
+              21
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                848038488809225716974145039,
+                13
+              ],
+              [
+                148179523574478760716639115612,
+                14
+              ],
+              [
+                18077901877183271348793741914764,
+                15
+              ],
+              [
+                2205504028923285136387505889849100,
+                16
+              ],
+              [
+                269071491529882385064185204484371164,
+                17
+              ],
+              [
+                32826721966361962203976961879906730940,
+                18
+              ],
+              [
+                4004860079964631287982986137144998573228,
+                19
+              ],
+              [
+                488592929738676444329203937729249273565052,
+                20
+              ],
+              [
+                59608337432342602483722515262816304030445116,
+                21
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 17,
+      "half_blocks": [
+        1
+      ],
+      "cycle": false,
+      "vertex_count": 2,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": null,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "a998e56d97107eda2f6a250796bd47c21f32194031a9d05869ab812cdcfba7f9",
+      "query_bytes": 121093,
+      "status": "sat",
+      "elapsed_seconds": 1.516251305816695,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "witness": {
+        "vertices": [
+          {
+            "center": 187868897249463078554621617985268079,
+            "width": 17,
+            "radial": [
+              [
+                199,
+                109,
+                129,
+                116,
+                56,
+                158,
+                205,
+                179
+              ],
+              85
+            ],
+            "preimage": 75574224954232459233291188821472568554399762080887,
+            "preimage_width": 24,
+            "preimage_output": [
+              13205241062087645773378865312662875073710901191884548,
+              25
+            ]
+          },
+          {
+            "center": 237124631982506592965810427298478527,
+            "width": 17,
+            "radial": [
+              [
+                219,
+                176,
+                105,
+                138,
+                195,
+                174,
+                157,
+                155
+              ],
+              79
+            ],
+            "preimage": 75573734403761408013991733019995727268837910080407,
+            "preimage_width": 24,
+            "preimage_output": [
+              13206194136708536387295466145726527063107692611938394,
+              25
+            ]
+          }
+        ],
+        "edges": [
+          {
+            "source_vertex": 0,
+            "target_vertex": 1,
+            "half_blocks": 1,
+            "literal_orbit": [
+              [
+                187868897249463078554621617985268079,
+                17
+              ],
+              [
+                32826721967143801570887705894465240700,
+                18
+              ],
+              [
+                4004860080095910236266296014996902064620,
+                19
+              ],
+              [
+                488592929746029545308661387057216906440204,
+                20
+              ],
+              [
+                59608337430474518098331561160642093385620268,
+                21
+              ],
+              [
+                7272217166746627642160631854797251538795930348,
+                22
+              ],
+              [
+                887210494287696085369318483312814517035126690716,
+                23
+              ],
+              [
+                108239680307979196789695212099729219749159674483964,
+                24
+              ],
+              [
+                13205240997440067309630147576359174979521726540198044,
+                25
+              ]
+            ]
+          }
+        ],
+        "is_cycle": false,
+        "all_vertices_in_L": true,
+        "literal_replay_passed": true
+      },
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 13,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "b76facbb4d2c699973fe29956452ec44e1e5b8204f8fcb3ffc6461e32bfa45d7",
+      "query_bytes": 84589,
+      "status": "unsat",
+      "elapsed_seconds": 1.7304515140131116,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    },
+    {
+      "schema": "base122-image-return-query-v1",
+      "width": 17,
+      "half_blocks": [
+        1
+      ],
+      "cycle": true,
+      "vertex_count": 1,
+      "timeout_ms": 10000,
+      "residue_filters": true,
+      "cycle_modulus": 121,
+      "all_vertices_require_literal_U_preimages": true,
+      "forbid_initial_half_prefix": false,
+      "pinned_radials": {},
+      "query_sha256": "5857a5c8e63d2ed1bbbc61f67305ec58e3cb7d7c9bf601ca152f164719c08cbb",
+      "query_bytes": 104787,
+      "status": "unsat",
+      "elapsed_seconds": 4.5688085032161325,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "solver_unsat_used_as_proof": false,
+      "unsat_independently_certified": false,
+      "category": "extended"
+    }
+  ],
+  "solver_unsat_used_as_proof": false,
+  "unsat_independently_certified": false
+}

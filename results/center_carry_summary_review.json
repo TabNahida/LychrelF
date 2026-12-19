@@ -1,0 +1,90 @@
+{
+  "status": "independent_spatial_API_review_and_temporal_obstruction_passed",
+  "spatial_controls": {
+    "bases": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "widths_inclusive": [
+      0,
+      5
+    ],
+    "complete_words": 21400,
+    "every_cut_checks": 63640,
+    "defined_cut_checks": 32053,
+    "undefined_cut_checks": 31587,
+    "additional_large_base_long_window_cases": 500,
+    "maximum_additional_radius": 64,
+    "reference": "whole integers, fixed-width reversal, integer division"
+  },
+  "temporal_counterexample": {
+    "parameter_pairs": 527,
+    "literal_input_words": 1054,
+    "complete_t_range": [
+      1,
+      64
+    ],
+    "complete_radius_range": [
+      1,
+      8
+    ],
+    "large_t_values": [
+      1000000,
+      1000000000000000000,
+      1000000000000000000000000000000
+    ],
+    "extra_radii": [
+      1,
+      2,
+      5,
+      16,
+      64
+    ],
+    "common_input_center_interface": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "differing_output_center_interfaces": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "proof_scope": "all integers t>=1 and every radius p>=1"
+  },
+  "stationary_retention_iff_review": {
+    "status": "written_mathematical_and_source_audit_passed",
+    "premise": "frozen carry-strength stationary buffer lemma",
+    "actual_inner_second_carry_before_Delta_zero": "delta, not assumed d",
+    "sign_obstruction_valid_for": "all b>=3; positive odd roots have b>=5",
+    "all_p_pairs_retained_iff": "epsilon_a=c and, only when U*=b-1, eta_a,d=e",
+    "broad_stationary_phase_checker_replayed": false
+  },
+  "finite_summary_classifier_replayed": false,
+  "historical_producers_replayed": false,
+  "source_sha256": {
+    "docs/center-carry-summary-review.md": "ebe40afc3f52e3d5d5934f6a174b5b917a40b6b3096380efdfd496b05cf11de6",
+    "scripts/review_center_carry_summary.py": "0963363c4ae4090920def2028513356d670306537aae679880b997535e5f6864",
+    "docs/center-carry-summary.md": "516726c76c4cceb6e2b490d05ab5d5aa5c90e3fce56d7b651dd7a321714b75a3",
+    "lychrelf/center_carry_summary.py": "934b2d0808dcf11d235b110eef87843d990508a400b486a943ffbbcbc30ff3b3",
+    "tests/test_center_carry_summary.py": "40d4d41fc00049bdd59975c9a18f149c2de7a1440609a799c7b5e1aadb9b7319"
+  }
+}

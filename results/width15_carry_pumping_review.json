@@ -1,0 +1,58 @@
+{
+  "status": "independent_conceptual_review_and_exact_algebra_controls_passed",
+  "conceptual_defects_found": [],
+  "owner_files_modified": false,
+  "norm_controls": {
+    "certificates": 25,
+    "bounded_to_base_two_forms": 16,
+    "unbounded_forms": 9,
+    "divisor_orientations": 2
+  },
+  "recurrence_controls": {
+    "all_index_operator_identities": 2,
+    "exact_terms_per_sequence": 33,
+    "integer_center_indices": {
+      "27026": [
+        0
+      ],
+      "51326": [
+        0
+      ]
+    },
+    "wronskian_multiplier": 16,
+    "norm_multiplier": 16
+  },
+  "conic_controls": {
+    "conic_coefficients": [
+      38,
+      -29,
+      8,
+      586320,
+      -281280,
+      1758438400
+    ],
+    "complete_mod149_orbit": 25,
+    "integer_base_numerator_targets": [
+      -1,
+      -2305
+    ]
+  },
+  "quantifier_review": {
+    "all_repetition_conclusions": 245307,
+    "unresolved_templates": 15,
+    "finite_repetition_budget": 32,
+    "arbitrary_excursions_classified": false,
+    "target_recurrence_equations_solved": false
+  },
+  "sources_and_artifacts_sha256": {
+    "docs/width15-carry-pumping.md": "3c4437223485b9e3f803876b5d7966dca3a18ed53cd5c25dc7b66dd449a31a47",
+    "scripts/probe_width15_carry_pumping.py": "36422f1995f5ab2d90bdea4d230f399536a21f2ffd5df07880db58134f8d709a",
+    "scripts/validate_width15_carry_pumping.py": "447203b7047ab191037efa36acdbab69480b57aadfdeed056e04121a03355a0d",
+    "results/width15_carry_pumping.json": "48a4d81e53a569427b5dc7f5bef381ad1ec67da01021cff06944dd20f19bd704",
+    "results/width15_carry_pumping_audit.json.gz": "da88b60609914de23f01e96227ae40636812fd54f630e553d41b3891ee2dbd86",
+    "results/width15_carry_pumping_validation.json": "fc97d8249aafb9131a3e31648b7e79ca6729f4203854a2bf897783bb646ec6d7",
+    "docs/width15-carry-pumping-review.md": "ad251b3b87c4f8b0ac222af62a19d5087fc94d56c081f0f0e41dbd95f91ed877",
+    "scripts/review_width15_carry_pumping.py": "6db83f96f60b913203cf0aade05311284036bacd208c0eaa354e8deaed67530e"
+  },
+  "scope": "Independent proof review and exact algebra controls. The frozen full inventory validator is not rerun or replaced."
+}

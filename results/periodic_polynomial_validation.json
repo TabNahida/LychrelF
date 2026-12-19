@@ -1,0 +1,44 @@
+{
+  "status": "independent_periodic_polynomial_certificate_audit_passed",
+  "proof_document": "docs/periodic-polynomial-orbits.md",
+  "source_sha256": "cdce3bf8bac8a8f9e539fcdbb805262ec987d3d76b5d2efef37a45474b7cadb0",
+  "candidate_count": 7804,
+  "exact_scaled_returns": 4,
+  "scalar_phase_reversals_at_three_parameters": 132,
+  "certified_seed_entries_checked": 4,
+  "seed_records": [
+    {
+      "certificate_index": 0,
+      "seed_decimal": "55933608",
+      "original_parameter": 5,
+      "base": 4,
+      "verified_prefix_and_cycle_steps": 14,
+      "proved_future": "Exact entry into the known power-of-two family."
+    },
+    {
+      "certificate_index": 1,
+      "seed_decimal": "61519188",
+      "original_parameter": 5,
+      "base": 4,
+      "verified_prefix_and_cycle_steps": 14,
+      "proved_future": "Exact entry into the known power-of-two family."
+    },
+    {
+      "certificate_index": 2,
+      "seed_decimal": "876936120",
+      "original_parameter": 3,
+      "base": 4,
+      "verified_prefix_and_cycle_steps": 26,
+      "proved_future": "Exact entry into the known power-of-two family."
+    },
+    {
+      "certificate_index": 3,
+      "seed_decimal": "1055838480",
+      "original_parameter": 3,
+      "base": 4,
+      "verified_prefix_and_cycle_steps": 26,
+      "proved_future": "Exact entry into the known power-of-two family."
+    }
+  ],
+  "scope": "All positive certificates and recorded outcome counts; finite unresolved trajectories are not exclusions."
+}

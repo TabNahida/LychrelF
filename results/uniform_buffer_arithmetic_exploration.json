@@ -1,0 +1,328 @@
+{
+  "status": "bounded_discovery_observations_only",
+  "period_one_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 10,
+      "output_width": 11,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 1,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.0050928620621562,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "5340d7e4d53d316622b2476e7ece177fb4c0767b01d6aa35836029de8a4484c4"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 10,
+      "output_width": 11,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 1,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.009740528999827802,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "85e04f0f40aca6fa21ba55b0626af6bab04560b39ea98840fea96fcd11b83705"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 12,
+      "output_width": 13,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 2,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.011257680947892368,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "ffb842270c12376ddb27ee17c6d4ca0f3885c459633c0191621f1cc3873d969b"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 12,
+      "output_width": 13,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 2,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.01781097101047635,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "f910f1dca9bb779d6512f6a89915225835a5af4f4de505fc376d12d7559a6def"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 14,
+      "output_width": 15,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 3,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.0182710369117558,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "3c60924a1ba549125b965e48597baf8955e47a450d7e1d2fd48c82fa0ba8e8cd"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 14,
+      "output_width": 15,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 3,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.02057862002402544,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "a17850aca7c6c7f1d302decc8050ebe1286df63a0f7ba8e75219e2f45ae71287"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 16,
+      "output_width": 17,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 4,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.021176773007027805,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "4ae97ddb579d203376d3c6596f4db94e074e203bacc39ef23ad2ae5fe920bf59"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 16,
+      "output_width": 17,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 4,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.021698752068914473,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "038c49e57ec98876433c7f24619a311beda653f4758f2412c518e6b05a23bc75"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 18,
+      "output_width": 19,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 5,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.027702833991497755,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "a41518ec8a346d2c06e6104a44581bb3771f6e810c8d96df17ad99ea5b29c9e3"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 18,
+      "output_width": 19,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 5,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.030584877007640898,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "823033fe353ea1fceed294cea83c569ad83e0e2e4b7ddce8f6f6f690192e3ee9"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 20,
+      "output_width": 21,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 6,
+        "center_digit": 0,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.03155908198095858,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "3ffc7bd858f4ac65c8eeb9c9021acc0ff883dcd3f088a0c16bb5b53ba2854bcf"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "input_width": 20,
+      "output_width": 21,
+      "decision_depth": 1,
+      "drive_requested": 1,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 3000,
+      "buffer_period_constraint": {
+        "outer": 6,
+        "center_digit": 1633,
+        "center_length": 7,
+        "period": 1
+      },
+      "status": "unsat",
+      "elapsed_seconds": 0.04081268096342683,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "82399de459248e7fe1f05d1a4370b73cb340b4f5d31123573bf88ff12b045a5c"
+    }
+  ],
+  "solver_limit_ms": 3000,
+  "process_limit_seconds_per_query": 5,
+  "negative_solver_responses_are_theorems": false,
+  "one_flank_predecessor_control": {
+    "target_initial_raw_word": "[1,0,0,852,22^37,1633,476,892]",
+    "predecessor_compressed_word": "[min(s,1633),822^40,s-min(s,1633)]",
+    "radial_targets_compared": 3267,
+    "sum_range": [
+      0,
+      3266
+    ],
+    "matches": 0,
+    "scope": "Complete single-radial-coordinate constant-center family only; not general nonmembership."
+  },
+  "initial_forward_probe": {
+    "cap": 128,
+    "initial_center_length": 388,
+    "completed_maps": 128,
+    "exit_input_step": null,
+    "stable_states": [
+      [
+        7,
+        402,
+        1,
+        2045
+      ],
+      [
+        8,
+        403,
+        1,
+        2453
+      ],
+      [
+        9,
+        404,
+        1,
+        1636
+      ],
+      [
+        10,
+        405,
+        1,
+        1635
+      ],
+      [
+        11,
+        406,
+        3,
+        2146
+      ],
+      [
+        12,
+        407,
+        1,
+        1630
+      ]
+    ]
+  },
+  "limits": "No actual021 trajectory extension. No arbitrary-depth ancestry or infinite buffer trajectory is inferred."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "independent_supported_denominator_and_origin_review_passed",
+  "script": "scripts/review_periodic_supported_denominators.py",
+  "seed": 128620261019,
+  "bases": [
+    6,
+    10,
+    12
+  ],
+  "word_widths": [
+    1,
+    2,
+    3
+  ],
+  "degrees": [
+    1,
+    2,
+    4
+  ],
+  "input_inverse_origin_shifts": [
+    1,
+    3
+  ],
+  "cases": 54,
+  "single_reversal_boundary_checks": 162,
+  "common_domain_orbit_phase_checks": 322,
+  "scope": "Focused review of supported denominator normalization, rational carries, and translated common domains; no new search or infinite-cycle claim."
+}

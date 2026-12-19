@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "imports_owner_arithmetic": false,
+  "language": {
+    "macro_edges_checked": 216,
+    "core_states": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "operation_tables_checked": 7,
+    "arbitrary_gap_closure": "bitset Warshall",
+    "actual_nonpalindromic_controls": 3,
+    "full_integer_additions_checked": 78
+  },
+  "fixed_gap_two_probe": {
+    "completed_layers_checked": 13,
+    "graph_counts": [
+      [
+        1,
+        4,
+        12,
+        3
+      ],
+      [
+        2,
+        12,
+        36,
+        4
+      ],
+      [
+        3,
+        16,
+        84,
+        7
+      ],
+      [
+        4,
+        28,
+        360,
+        15
+      ],
+      [
+        5,
+        60,
+        976,
+        22
+      ],
+      [
+        6,
+        88,
+        2451,
+        34
+      ],
+      [
+        7,
+        136,
+        5264,
+        53
+      ],
+      [
+        8,
+        212,
+        9735,
+        53
+      ],
+      [
+        9,
+        212,
+        15183,
+        99
+      ],
+      [
+        10,
+        396,
+        32804,
+        152
+      ],
+      [
+        11,
+        608,
+        55736,
+        230
+      ],
+      [
+        12,
+        920,
+        89584,
+        216
+      ],
+      [
+        13,
+        864,
+        89202,
+        292
+      ]
+    ],
+    "frontier": {
+      "width": 14,
+      "candidate_states": 1168
+    },
+    "uniform_bound_asserted": false,
+    "recurrence_check": "independent nonreflexive bitset Warshall"
+  },
+  "source_bindings_checked": 12,
+  "certificate_sha256": "c5adb43f2c3f3a2378157c84351b6e536cebbf9d20b8730d8083052565a800eb"
+}

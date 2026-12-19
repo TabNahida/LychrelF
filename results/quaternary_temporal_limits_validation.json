@@ -1,0 +1,22 @@
+{
+  "status": "quaternary_temporal_limits_independently_verified",
+  "checkpoint": "results/rigidity_checkpoint_verification.json",
+  "checkpoint_sha256": "7b7c56b30e906365ada7fe64fa5b09a3396b37a4327a355915a6d30965230273",
+  "preserved_non_overview_bindings": 1248,
+  "imports_producer_arithmetic": false,
+  "complete_local_edges": 56,
+  "classes": 5,
+  "live_limit_classes": 3,
+  "finite_prefix_controls": {
+    "prefix_relations": 5,
+    "vertices": 19607,
+    "edges": 23811
+  },
+  "all_depth_temporal_induction_is_written_proof": true,
+  "every_infinite_P_orbit_has_coordinatewise_stationary_limit": true,
+  "bounded_heads_excluded_for_all_infinite_complementary_Q_orbits": true,
+  "ordinary_lychrel_existence_or_nonexistence_asserted": false,
+  "unbounded_head_lengths_excluded": false,
+  "certificate": "results/quaternary_temporal_limits_certificate.json.gz",
+  "certificate_sha256": "c4275aca6977d42fbafdd8ded0993488bfce989c76edcb94cdd085501104b726"
+}

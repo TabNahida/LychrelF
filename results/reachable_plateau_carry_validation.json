@@ -1,0 +1,335 @@
+{
+  "status": "reachable_plateau_carry_audit_passed",
+  "proof_document": "docs/reachable-plateau-carries.md",
+  "source_sha256": {
+    "results/reachable_plateau_carries.json.gz": "4b7de635b660186f52fc93ed56513a737748bf7f54e794d6a51389c5403b76f1",
+    "results/reachable_plateau_carries.json": "c94f3b8019f0c99f834839f890702aaaf6e71bea8d3d0009634d044e5f28786a",
+    "lychrelf/radial_plateau.py": "68fb17851f777410838b59e27499b58f87050e3163092840d56b1cb904867154",
+    "scripts/probe_reachable_plateau_carries.py": "35cf198b79e2d7d7c457b5f34b0539e15ff1bd6b70682a56c143c9243c0bcba1",
+    "scripts/validate_reachable_plateau_carries.py": "665027ae9fedef2cbe2b26b4b9b526ae5ea232d942d6d8160c1851a0c7c01616",
+    "scripts/validate_short_absorption_cores.py": "452e3bc105109fdf5c17f363c4b56a9ad8178e1497f9e615988f5bd3bc3c1bd5"
+  },
+  "small_quotients": {
+    "complete_input_word_comparisons": 90515,
+    "distinct_quotient_classes": 6569,
+    "entering_carry_comparisons": 39126,
+    "scopes": [
+      {
+        "base": 3,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 3,
+        "width": 1,
+        "all_input_words": 3,
+        "distinct_opposite_sum_classes": 3
+      },
+      {
+        "base": 3,
+        "width": 2,
+        "all_input_words": 9,
+        "distinct_opposite_sum_classes": 5
+      },
+      {
+        "base": 3,
+        "width": 3,
+        "all_input_words": 27,
+        "distinct_opposite_sum_classes": 15
+      },
+      {
+        "base": 3,
+        "width": 4,
+        "all_input_words": 81,
+        "distinct_opposite_sum_classes": 25
+      },
+      {
+        "base": 3,
+        "width": 5,
+        "all_input_words": 243,
+        "distinct_opposite_sum_classes": 75
+      },
+      {
+        "base": 4,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 4,
+        "width": 1,
+        "all_input_words": 4,
+        "distinct_opposite_sum_classes": 4
+      },
+      {
+        "base": 4,
+        "width": 2,
+        "all_input_words": 16,
+        "distinct_opposite_sum_classes": 7
+      },
+      {
+        "base": 4,
+        "width": 3,
+        "all_input_words": 64,
+        "distinct_opposite_sum_classes": 28
+      },
+      {
+        "base": 4,
+        "width": 4,
+        "all_input_words": 256,
+        "distinct_opposite_sum_classes": 49
+      },
+      {
+        "base": 4,
+        "width": 5,
+        "all_input_words": 1024,
+        "distinct_opposite_sum_classes": 196
+      },
+      {
+        "base": 5,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 5,
+        "width": 1,
+        "all_input_words": 5,
+        "distinct_opposite_sum_classes": 5
+      },
+      {
+        "base": 5,
+        "width": 2,
+        "all_input_words": 25,
+        "distinct_opposite_sum_classes": 9
+      },
+      {
+        "base": 5,
+        "width": 3,
+        "all_input_words": 125,
+        "distinct_opposite_sum_classes": 45
+      },
+      {
+        "base": 5,
+        "width": 4,
+        "all_input_words": 625,
+        "distinct_opposite_sum_classes": 81
+      },
+      {
+        "base": 5,
+        "width": 5,
+        "all_input_words": 3125,
+        "distinct_opposite_sum_classes": 405
+      },
+      {
+        "base": 6,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 6,
+        "width": 1,
+        "all_input_words": 6,
+        "distinct_opposite_sum_classes": 6
+      },
+      {
+        "base": 6,
+        "width": 2,
+        "all_input_words": 36,
+        "distinct_opposite_sum_classes": 11
+      },
+      {
+        "base": 6,
+        "width": 3,
+        "all_input_words": 216,
+        "distinct_opposite_sum_classes": 66
+      },
+      {
+        "base": 6,
+        "width": 4,
+        "all_input_words": 1296,
+        "distinct_opposite_sum_classes": 121
+      },
+      {
+        "base": 6,
+        "width": 5,
+        "all_input_words": 7776,
+        "distinct_opposite_sum_classes": 726
+      },
+      {
+        "base": 7,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 7,
+        "width": 1,
+        "all_input_words": 7,
+        "distinct_opposite_sum_classes": 7
+      },
+      {
+        "base": 7,
+        "width": 2,
+        "all_input_words": 49,
+        "distinct_opposite_sum_classes": 13
+      },
+      {
+        "base": 7,
+        "width": 3,
+        "all_input_words": 343,
+        "distinct_opposite_sum_classes": 91
+      },
+      {
+        "base": 7,
+        "width": 4,
+        "all_input_words": 2401,
+        "distinct_opposite_sum_classes": 169
+      },
+      {
+        "base": 7,
+        "width": 5,
+        "all_input_words": 16807,
+        "distinct_opposite_sum_classes": 1183
+      },
+      {
+        "base": 8,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 8,
+        "width": 1,
+        "all_input_words": 8,
+        "distinct_opposite_sum_classes": 8
+      },
+      {
+        "base": 8,
+        "width": 2,
+        "all_input_words": 64,
+        "distinct_opposite_sum_classes": 15
+      },
+      {
+        "base": 8,
+        "width": 3,
+        "all_input_words": 512,
+        "distinct_opposite_sum_classes": 120
+      },
+      {
+        "base": 8,
+        "width": 4,
+        "all_input_words": 4096,
+        "distinct_opposite_sum_classes": 225
+      },
+      {
+        "base": 8,
+        "width": 5,
+        "all_input_words": 32768,
+        "distinct_opposite_sum_classes": 1800
+      },
+      {
+        "base": 9,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 9,
+        "width": 1,
+        "all_input_words": 9,
+        "distinct_opposite_sum_classes": 9
+      },
+      {
+        "base": 9,
+        "width": 2,
+        "all_input_words": 81,
+        "distinct_opposite_sum_classes": 17
+      },
+      {
+        "base": 9,
+        "width": 3,
+        "all_input_words": 729,
+        "distinct_opposite_sum_classes": 153
+      },
+      {
+        "base": 9,
+        "width": 4,
+        "all_input_words": 6561,
+        "distinct_opposite_sum_classes": 289
+      },
+      {
+        "base": 10,
+        "width": 0,
+        "all_input_words": 1,
+        "distinct_opposite_sum_classes": 1
+      },
+      {
+        "base": 10,
+        "width": 1,
+        "all_input_words": 10,
+        "distinct_opposite_sum_classes": 10
+      },
+      {
+        "base": 10,
+        "width": 2,
+        "all_input_words": 100,
+        "distinct_opposite_sum_classes": 19
+      },
+      {
+        "base": 10,
+        "width": 3,
+        "all_input_words": 1000,
+        "distinct_opposite_sum_classes": 190
+      },
+      {
+        "base": 10,
+        "width": 4,
+        "all_input_words": 10000,
+        "distinct_opposite_sum_classes": 361
+      }
+    ]
+  },
+  "previous_outputs": {
+    "complete_previous_reverse_add_outputs": 50845,
+    "near_mirror_endpoint_relations": 45660,
+    "stable_boundary_laws": 1650,
+    "inner_forcing_updates": 1044,
+    "relaxed_forcing_self_loops": [
+      {
+        "base": 14,
+        "U": 6,
+        "deeper_carry": 1
+      },
+      {
+        "base": 14,
+        "U": 7,
+        "deeper_carry": 0
+      },
+      {
+        "base": 1634,
+        "U": 6,
+        "deeper_carry": 1
+      },
+      {
+        "base": 1634,
+        "U": 7,
+        "deeper_carry": 0
+      }
+    ]
+  },
+  "saved_orbits": {
+    "independent_full_orbit_maps": 19683,
+    "next_quotient_states": 19677,
+    "reachable_stable_phase_checks": 8031,
+    "finite_history_counterexamples": 5,
+    "base1634_map_cap": 8190,
+    "all_saved_terminal_words_match": true
+  },
+  "summaries": {
+    "summaries_recomputed": 7,
+    "projection_reports_recomputed": 56
+  }
+}

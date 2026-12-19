@@ -1,0 +1,75 @@
+{
+  "status": "complete_symbolic_reconstruction_and_integer_path_audit_passed",
+  "maximum_core_width": 15,
+  "base_cutoff": null,
+  "layers": [
+    {
+      "depth": 0,
+      "states_rebuilt": 4,
+      "edges_rebuilt": 46,
+      "next_states_rebuilt": 46,
+      "elapsed_seconds": 0.023823340074159205
+    },
+    {
+      "depth": 1,
+      "states_rebuilt": 46,
+      "edges_rebuilt": 252,
+      "next_states_rebuilt": 252,
+      "elapsed_seconds": 0.3021787430625409
+    },
+    {
+      "depth": 2,
+      "states_rebuilt": 252,
+      "edges_rebuilt": 1061,
+      "next_states_rebuilt": 1061,
+      "elapsed_seconds": 1.812876368057914
+    },
+    {
+      "depth": 3,
+      "states_rebuilt": 1061,
+      "edges_rebuilt": 4225,
+      "next_states_rebuilt": 4225,
+      "elapsed_seconds": 8.357015353976749
+    },
+    {
+      "depth": 4,
+      "states_rebuilt": 4225,
+      "edges_rebuilt": 16712,
+      "next_states_rebuilt": 16712,
+      "elapsed_seconds": 34.848315054085106
+    },
+    {
+      "depth": 5,
+      "states_rebuilt": 16712,
+      "edges_rebuilt": 66165,
+      "next_states_rebuilt": 66165,
+      "elapsed_seconds": 140.15339830704033
+    },
+    {
+      "depth": 6,
+      "states_rebuilt": 66165,
+      "edges_rebuilt": 263356,
+      "next_states_rebuilt": 263356,
+      "elapsed_seconds": 559.8011481980793
+    },
+    {
+      "depth": 7,
+      "states_rebuilt": 263356,
+      "edges_rebuilt": 0,
+      "next_states_rebuilt": 0,
+      "elapsed_seconds": 561.4700714320643
+    }
+  ],
+  "positive_paths": {
+    "accepted_paths": 180,
+    "numeric_path_edges": 1014,
+    "integer_four_half_step_returns": 180
+  },
+  "sources_sha256": {
+    "scripts/validate_parametric_core_layers.py": "b92c1c1e20e4aa7abb40d9a24cc7ebc2942b9702863d361b90a31a06853da9c1",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17"
+  },
+  "scope": "Every saved symbolic frontier and acceptance rebuilt using the original exhaustive 256-carry transition generator; no finite base sampling is used for completeness."
+}

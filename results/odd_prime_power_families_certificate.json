@@ -1,0 +1,3481 @@
+{
+  "schema": "odd-prime-power-families-v1",
+  "family": "N=1781^k, b=(N-7)/2, integer k>=1",
+  "root_length_formula": "204*1781^(k-1)",
+  "exactly_two_critical_sites": true,
+  "every_positive_valuation_has_infinitely_many_bases": true,
+  "actual_two_map_realization_imported": true,
+  "uniform_third_row_reset_asserted": false,
+  "uniform_first_entry_upper_bound_asserted": false,
+  "infinite_finite_center_orbit_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "large_root_words_materialized": false,
+  "prime_data": [
+    {
+      "prime": 13,
+      "order_mod_prime": 12,
+      "order_power_mod_prime_square": 40,
+      "ratio_log_mod_prime": 1
+    },
+    {
+      "prime": 137,
+      "order_mod_prime": 68,
+      "order_power_mod_prime_square": 13016,
+      "ratio_log_mod_prime": 13
+    }
+  ],
+  "positivity_mod_137": {
+    "two_power_68": 1,
+    "minus_one_power_68": 1,
+    "five_power_68": 136
+  },
+  "members": [
+    {
+      "k": 1,
+      "modulus": 1781,
+      "base": 887,
+      "root_length": 204,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 1,
+          "order": 12,
+          "exponent": 1,
+          "steps": []
+        },
+        {
+          "prime": 137,
+          "power": 1,
+          "order": 68,
+          "exponent": 13,
+          "steps": []
+        }
+      ],
+      "ratio_log": 13,
+      "critical_A_phase": 12,
+      "critical_D_phase": 114,
+      "valuation": 2,
+      "intermediate_count": 9,
+      "minimum_width_2L_count": 5,
+      "minimum_width_2L_plus_1_count": 4
+    },
+    {
+      "k": 2,
+      "modulus": 3171961,
+      "base": 1585977,
+      "root_length": 363324,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 2,
+          "order": 156,
+          "exponent": 37,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 2,
+          "order": 9316,
+          "exponent": 5249,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            }
+          ]
+        }
+      ],
+      "ratio_log": 51829,
+      "critical_A_phase": 51828,
+      "critical_D_phase": 233490,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 3,
+      "modulus": 5649262541,
+      "base": 2824631267,
+      "root_length": 647080044,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 3,
+          "order": 2028,
+          "exponent": 193,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 3,
+          "order": 1276292,
+          "exponent": 1057957,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            }
+          ]
+        }
+      ],
+      "ratio_log": 272908153,
+      "critical_A_phase": 272908152,
+      "critical_D_phase": 596448174,
+      "valuation": 3,
+      "intermediate_count": 16,
+      "minimum_width_2L_count": 8,
+      "minimum_width_2L_plus_1_count": 8
+    },
+    {
+      "k": 4,
+      "modulus": 10061336585521,
+      "base": 5030668292757,
+      "root_length": 1152449558364,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 4,
+          "order": 26364,
+          "exponent": 20473,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 4,
+          "order": 174852004,
+          "exponent": 54662221,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            }
+          ]
+        }
+      ],
+      "ratio_log": 666765353473,
+      "critical_A_phase": 666765353472,
+      "critical_D_phase": 90540574290,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 5,
+      "modulus": 17919240458812901,
+      "base": 8959620229406447,
+      "root_length": 2052512663446284,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 5,
+          "order": 342732,
+          "exponent": 20473,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 5,
+          "order": 23954724548,
+          "exponent": 14917082561,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            }
+          ]
+        }
+      ],
+      "ratio_log": 545775406459645,
+      "critical_A_phase": 545775406459644,
+      "critical_D_phase": 1572031738182786,
+      "valuation": 2,
+      "intermediate_count": 9,
+      "minimum_width_2L_count": 5,
+      "minimum_width_2L_plus_1_count": 4
+    },
+    {
+      "k": 6,
+      "modulus": 31914167257145776681,
+      "base": 15957083628572888337,
+      "root_length": 3655525053597831804,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 6,
+          "order": 4455516,
+          "exponent": 1391401,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 6,
+          "order": 3281797263076,
+          "exponent": 2889484028321,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            }
+          ]
+        }
+      ],
+      "ratio_log": 3091629846556563349,
+      "critical_A_phase": 3091629846556563348,
+      "critical_D_phase": 1263867319757647446,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 7,
+      "modulus": 56839131884976628268861,
+      "base": 28419565942488314134427,
+      "root_length": 6510490120457738442924,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 7,
+          "order": 57921708,
+          "exponent": 50402077,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 7,
+          "order": 449606225041412,
+          "exponent": 16016673080625,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            }
+          ]
+        }
+      ],
+      "ratio_log": 2737424369937734752741,
+      "critical_A_phase": 2737424369937734752740,
+      "critical_D_phase": 5992669430166603974202,
+      "valuation": 5,
+      "intermediate_count": 36,
+      "minimum_width_2L_count": 18,
+      "minimum_width_2L_plus_1_count": 18
+    },
+    {
+      "k": 8,
+      "modulus": 101230493887143374946841441,
+      "base": 50615246943571687473420717,
+      "root_length": 11595182904535232166847644,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 8,
+          "order": 752982204,
+          "exponent": 397932325,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 8,
+          "order": 61596052830673444,
+          "exponent": 34635696001269349,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            }
+          ]
+        }
+      ],
+      "ratio_log": 9540605450840524553636401,
+      "critical_A_phase": 9540605450840524553636400,
+      "critical_D_phase": 3743013998572908470212578,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 9,
+      "modulus": 180291509613002350780324606421,
+      "base": 90145754806501175390162303207,
+      "root_length": 20651020752977248489155653964,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 9,
+          "order": 9788768652,
+          "exponent": 9433718773,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 9,
+          "order": 8438659237802261828,
+          "exponent": 5393492292269858977,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            }
+          ]
+        }
+      ],
+      "ratio_log": 4531661938219581069624217561,
+      "critical_A_phase": 4531661938219581069624217560,
+      "critical_D_phase": 14857172314708205314202044542,
+      "valuation": 2,
+      "intermediate_count": 9,
+      "minimum_width_2L_count": 5,
+      "minimum_width_2L_plus_1_count": 4
+    },
+    {
+      "k": 10,
+      "modulus": 321099178620757186739758124035801,
+      "base": 160549589310378593369879062017897,
+      "root_length": 36779467961052479559186219709884,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 10,
+          "order": 127253992476,
+          "exponent": 19222487425,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 10,
+          "order": 1156096315578909870436,
+          "exponent": 106657403145897000913,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            }
+          ]
+        }
+      ],
+      "ratio_log": 13468997192879385595999110602089,
+      "critical_A_phase": 13468997192879385595999110602088,
+      "critical_D_phase": 31858731173405625375592220457030,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 11,
+      "modulus": 571877637123568549583509218907761581,
+      "base": 285938818561784274791754609453880787,
+      "root_length": 65504232438634466094910657303303404,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 11,
+          "order": 1654301902188,
+          "exponent": 273730472377,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 11,
+          "order": 158385195234310652249732,
+          "exponent": 113404096329879064303641,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            }
+          ]
+        }
+      ],
+      "ratio_log": 33519564309711688264014645266306413,
+      "critical_A_phase": 33519564309711688264014645266306412,
+      "critical_D_phase": 767448090394455216559316614654710,
+      "valuation": 3,
+      "intermediate_count": 16,
+      "minimum_width_2L_count": 8,
+      "minimum_width_2L_plus_1_count": 8
+    },
+    {
+      "k": 12,
+      "modulus": 1018514071717075586808229918874723375761,
+      "base": 509257035858537793404114959437361687877,
+      "root_length": 116663037973207984115035880657183362524,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 12,
+          "order": 21505924728444,
+          "exponent": 13508145689881,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 12,
+          "order": 21698771747100559358213284,
+          "exponent": 19119627524447157334271481,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            }
+          ]
+        }
+      ],
+      "ratio_log": 35340300848733688913420858931746841169,
+      "critical_A_phase": 35340300848733688913420858931746841168,
+      "critical_D_phase": 93671819835337680970938799260338522430,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 13,
+      "modulus": 1813973561728111620105457485515882332230341,
+      "base": 906986780864055810052728742757941166115167,
+      "root_length": 207776870630283419708878903450443568655244,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 13,
+          "order": 279577021469772,
+          "exponent": 35014070418325,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 13,
+          "order": 2972731729352776632075219908,
+          "exponent": 2427683291452609246095946005,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            }
+          ]
+        }
+      ],
+      "ratio_log": 139097681564912650754036190602294314969777,
+      "critical_A_phase": 139097681564912650754036190602294314969776,
+      "critical_D_phase": 35209246249770940899596738877072530642154,
+      "valuation": 2,
+      "intermediate_count": 9,
+      "minimum_width_2L_count": 5,
+      "minimum_width_2L_plus_1_count": 4
+    },
+    {
+      "k": 14,
+      "modulus": 3230686913437766795407819781703786433702237321,
+      "base": 1615343456718883397703909890851893216851118657,
+      "root_length": 370050606592534770501513327045239995774989564,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 14,
+          "order": 3634501279107036,
+          "exponent": 2551207263646273,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 14,
+          "order": 407264246921330398594305127396,
+          "exponent": 284837197579966389293241837265,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            }
+          ]
+        }
+      ],
+      "ratio_log": 179034983294238937020098772061434206927134861,
+      "critical_A_phase": 179034983294238937020098772061434206927134860,
+      "critical_D_phase": 364060286590506322270855435584054204814629642,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 15,
+      "modulus": 5753853392832662662621327031214443638423684668701,
+      "base": 2876926696416331331310663515607221819211842334347,
+      "root_length": 659060130341304426263195235467572432475256413484,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 15,
+          "order": 47248516628391468,
+          "exponent": 35261718775609597,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 14,
+              "coefficient": 3,
+              "digit": 9
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 15,
+          "order": 55795201828222264607419802453252,
+          "exponent": 19833521049803825521819887952273,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            },
+            {
+              "level": 14,
+              "coefficient": 95,
+              "digit": 48
+            }
+          ]
+        }
+      ],
+      "ratio_log": 107493710895129322382458963615181032981674108421,
+      "critical_A_phase": 107493710895129322382458963615181032981674108420,
+      "critical_D_phase": 437023776065781535514056581348967249219302315162,
+      "valuation": 4,
+      "intermediate_count": 25,
+      "minimum_width_2L_count": 13,
+      "minimum_width_2L_plus_1_count": 12
+    },
+    {
+      "k": 16,
+      "modulus": 10247612892634972202128583442592924120032582394956481,
+      "base": 5123806446317486101064291721296462060016291197478237,
+      "root_length": 1173786092137863183174750714367746502238431672415004,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 16,
+          "order": 614230716169089084,
+          "exponent": 554995401687915745,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 14,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 15,
+              "coefficient": 3,
+              "digit": 11
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 16,
+          "order": 7643942650466450251216512936095524,
+          "exponent": 4874016080105140846367342701385197,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            },
+            {
+              "level": 14,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 15,
+              "coefficient": 95,
+              "digit": 87
+            }
+          ]
+        }
+      ],
+      "ratio_log": 539218680330082150005676161576089430797741420338333,
+      "critical_A_phase": 539218680330082150005676161576089430797741420338332,
+      "critical_D_phase": 1126111726399013741593051518759962681916957256545834,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 25,
+      "modulus": 1847557598342824917566815470187139828049986521380773795180722619771019611748164501,
+      "base": 923778799171412458783407735093569914024993260690386897590361309885509805874082247,
+      "root_length": 211623666514282023123880042626713377272429674543334000121767217536938798875140684,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 25,
+          "order": 6513609244492446153259144332,
+          "exponent": 2453489013326454174516526417,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 14,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 15,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 16,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 17,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 18,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 19,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 20,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 21,
+              "coefficient": 3,
+              "digit": 7
+            },
+            {
+              "level": 22,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 23,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 24,
+              "coefficient": 3,
+              "digit": 4
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 25,
+          "order": 129957851980893382587705617977447896170777025684698948,
+          "exponent": 120166965478123495881395650717577837674101912934956013,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            },
+            {
+              "level": 14,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 15,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 16,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 17,
+              "coefficient": 95,
+              "digit": 32
+            },
+            {
+              "level": 18,
+              "coefficient": 95,
+              "digit": 13
+            },
+            {
+              "level": 19,
+              "coefficient": 95,
+              "digit": 2
+            },
+            {
+              "level": 20,
+              "coefficient": 95,
+              "digit": 76
+            },
+            {
+              "level": 21,
+              "coefficient": 95,
+              "digit": 136
+            },
+            {
+              "level": 22,
+              "coefficient": 95,
+              "digit": 131
+            },
+            {
+              "level": 23,
+              "coefficient": 95,
+              "digit": 92
+            },
+            {
+              "level": 24,
+              "coefficient": 95,
+              "digit": 126
+            }
+          ]
+        }
+      ],
+      "ratio_log": 41434202228420472654506591995611201791482014972545061403803410298059315183034121,
+      "critical_A_phase": 41434202228420472654506591995611201791482014972545061403803410298059315183034120,
+      "critical_D_phase": 147246035485561484216446613308967890427696852244212061464687019066528714620604462,
+      "valuation": 2,
+      "intermediate_count": 9,
+      "minimum_width_2L_count": 5,
+      "minimum_width_2L_plus_1_count": 4
+    },
+    {
+      "k": 32,
+      "modulus": 105013569997298502313592192753502004868231766559157591071998785074582951710090393482904540118505883903361,
+      "base": 52506784998649251156796096376751002434115883279578795535999392537291475855045196741452270059252941951677,
+      "root_length": 12028505490987588136986416239031111169634632441363362481015020861996025911767793526396701956302751440924,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 32,
+          "order": 408719320409391413819366023521955644,
+          "exponent": 405798255715532322713714215207930669,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 14,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 15,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 16,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 17,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 18,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 19,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 20,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 21,
+              "coefficient": 3,
+              "digit": 7
+            },
+            {
+              "level": 22,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 23,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 24,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 25,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 26,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 27,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 28,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 29,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 30,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 31,
+              "coefficient": 3,
+              "digit": 12
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 32,
+          "order": 117718981123175710002046148773089311519128541135497295396156312328484,
+          "exponent": 41285679632920520766107786603444794656204583110058616513567225205749,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            },
+            {
+              "level": 14,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 15,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 16,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 17,
+              "coefficient": 95,
+              "digit": 32
+            },
+            {
+              "level": 18,
+              "coefficient": 95,
+              "digit": 13
+            },
+            {
+              "level": 19,
+              "coefficient": 95,
+              "digit": 2
+            },
+            {
+              "level": 20,
+              "coefficient": 95,
+              "digit": 76
+            },
+            {
+              "level": 21,
+              "coefficient": 95,
+              "digit": 136
+            },
+            {
+              "level": 22,
+              "coefficient": 95,
+              "digit": 131
+            },
+            {
+              "level": 23,
+              "coefficient": 95,
+              "digit": 92
+            },
+            {
+              "level": 24,
+              "coefficient": 95,
+              "digit": 126
+            },
+            {
+              "level": 25,
+              "coefficient": 95,
+              "digit": 106
+            },
+            {
+              "level": 26,
+              "coefficient": 95,
+              "digit": 53
+            },
+            {
+              "level": 27,
+              "coefficient": 95,
+              "digit": 100
+            },
+            {
+              "level": 28,
+              "coefficient": 95,
+              "digit": 22
+            },
+            {
+              "level": 29,
+              "coefficient": 95,
+              "digit": 75
+            },
+            {
+              "level": 30,
+              "coefficient": 95,
+              "digit": 6
+            },
+            {
+              "level": 31,
+              "coefficient": 95,
+              "digit": 48
+            }
+          ]
+        }
+      ],
+      "ratio_log": 3454730979695494628790158264163389703423490423328751726640701087116056233715156437325439131209035436805,
+      "critical_A_phase": 3454730979695494628790158264163389703423490423328751726640701087116056233715156437325439131209035436804,
+      "critical_D_phase": 9468983725189288697283366383678945288240806644010432967148211518114069189599053200523790109360411157266,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    },
+    {
+      "k": 64,
+      "modulus": 11027849883577512167214449460096417802002457825222028234161589703839521039478280072244678052352258030982407140030244341311284121117119895425163725183130662866414479187138611187631743081540837596875761587096321,
+      "base": 5513924941788756083607224730048208901001228912611014117080794851919760519739140036122339026176129015491203570015122170655642060558559947712581862591565331433207239593569305593815871540770418798437880793548157,
+      "root_length": 1263156303340714476199746035856074807191746994017570892627155698811489215077804118325611635418226074295570497791223944765582235097076057645554969083300760934726869036595326604310429864477445743830800316545564,
+      "local_logs": [
+        {
+          "prime": 13,
+          "power": 64,
+          "order": 180972439782240990766762855775599398853295335388414573159622428162075964,
+          "exponent": 71729938858795861970301234929240219028639418421391776410224777994913701,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 2,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 3,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 4,
+              "coefficient": 3,
+              "digit": 0
+            },
+            {
+              "level": 5,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 6,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 7,
+              "coefficient": 3,
+              "digit": 6
+            },
+            {
+              "level": 8,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 9,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 10,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 11,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 12,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 13,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 14,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 15,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 16,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 17,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 18,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 19,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 20,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 21,
+              "coefficient": 3,
+              "digit": 7
+            },
+            {
+              "level": 22,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 23,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 24,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 25,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 26,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 27,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 28,
+              "coefficient": 3,
+              "digit": 3
+            },
+            {
+              "level": 29,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 30,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 31,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 32,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 33,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 34,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 35,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 36,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 37,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 38,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 39,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 40,
+              "coefficient": 3,
+              "digit": 7
+            },
+            {
+              "level": 41,
+              "coefficient": 3,
+              "digit": 9
+            },
+            {
+              "level": 42,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 43,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 44,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 45,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 46,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 47,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 48,
+              "coefficient": 3,
+              "digit": 4
+            },
+            {
+              "level": 49,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 50,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 51,
+              "coefficient": 3,
+              "digit": 11
+            },
+            {
+              "level": 52,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 53,
+              "coefficient": 3,
+              "digit": 8
+            },
+            {
+              "level": 54,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 55,
+              "coefficient": 3,
+              "digit": 2
+            },
+            {
+              "level": 56,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 57,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 58,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 59,
+              "coefficient": 3,
+              "digit": 5
+            },
+            {
+              "level": 60,
+              "coefficient": 3,
+              "digit": 10
+            },
+            {
+              "level": 61,
+              "coefficient": 3,
+              "digit": 12
+            },
+            {
+              "level": 62,
+              "coefficient": 3,
+              "digit": 1
+            },
+            {
+              "level": 63,
+              "coefficient": 3,
+              "digit": 5
+            }
+          ]
+        },
+        {
+          "prime": 137,
+          "power": 64,
+          "order": 27919307599778942397001636448944961554780675704573873578577419921169172822581999683453599173300815800588121036641600379398248239981325604,
+          "exponent": 5694740006814859558910981569162465269051600886388579014312329844349551508593593190430448624805492102630751236933945382017883025055325733,
+          "steps": [
+            {
+              "level": 1,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 2,
+              "coefficient": 95,
+              "digit": 113
+            },
+            {
+              "level": 3,
+              "coefficient": 95,
+              "digit": 42
+            },
+            {
+              "level": 4,
+              "coefficient": 95,
+              "digit": 85
+            },
+            {
+              "level": 5,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 6,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 7,
+              "coefficient": 95,
+              "digit": 77
+            },
+            {
+              "level": 8,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 9,
+              "coefficient": 95,
+              "digit": 12
+            },
+            {
+              "level": 10,
+              "coefficient": 95,
+              "digit": 98
+            },
+            {
+              "level": 11,
+              "coefficient": 95,
+              "digit": 120
+            },
+            {
+              "level": 12,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 13,
+              "coefficient": 95,
+              "digit": 95
+            },
+            {
+              "level": 14,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 15,
+              "coefficient": 95,
+              "digit": 87
+            },
+            {
+              "level": 16,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 17,
+              "coefficient": 95,
+              "digit": 32
+            },
+            {
+              "level": 18,
+              "coefficient": 95,
+              "digit": 13
+            },
+            {
+              "level": 19,
+              "coefficient": 95,
+              "digit": 2
+            },
+            {
+              "level": 20,
+              "coefficient": 95,
+              "digit": 76
+            },
+            {
+              "level": 21,
+              "coefficient": 95,
+              "digit": 136
+            },
+            {
+              "level": 22,
+              "coefficient": 95,
+              "digit": 131
+            },
+            {
+              "level": 23,
+              "coefficient": 95,
+              "digit": 92
+            },
+            {
+              "level": 24,
+              "coefficient": 95,
+              "digit": 126
+            },
+            {
+              "level": 25,
+              "coefficient": 95,
+              "digit": 106
+            },
+            {
+              "level": 26,
+              "coefficient": 95,
+              "digit": 53
+            },
+            {
+              "level": 27,
+              "coefficient": 95,
+              "digit": 100
+            },
+            {
+              "level": 28,
+              "coefficient": 95,
+              "digit": 22
+            },
+            {
+              "level": 29,
+              "coefficient": 95,
+              "digit": 75
+            },
+            {
+              "level": 30,
+              "coefficient": 95,
+              "digit": 6
+            },
+            {
+              "level": 31,
+              "coefficient": 95,
+              "digit": 48
+            },
+            {
+              "level": 32,
+              "coefficient": 95,
+              "digit": 116
+            },
+            {
+              "level": 33,
+              "coefficient": 95,
+              "digit": 101
+            },
+            {
+              "level": 34,
+              "coefficient": 95,
+              "digit": 104
+            },
+            {
+              "level": 35,
+              "coefficient": 95,
+              "digit": 45
+            },
+            {
+              "level": 36,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 37,
+              "coefficient": 95,
+              "digit": 104
+            },
+            {
+              "level": 38,
+              "coefficient": 95,
+              "digit": 15
+            },
+            {
+              "level": 39,
+              "coefficient": 95,
+              "digit": 123
+            },
+            {
+              "level": 40,
+              "coefficient": 95,
+              "digit": 15
+            },
+            {
+              "level": 41,
+              "coefficient": 95,
+              "digit": 29
+            },
+            {
+              "level": 42,
+              "coefficient": 95,
+              "digit": 124
+            },
+            {
+              "level": 43,
+              "coefficient": 95,
+              "digit": 38
+            },
+            {
+              "level": 44,
+              "coefficient": 95,
+              "digit": 4
+            },
+            {
+              "level": 45,
+              "coefficient": 95,
+              "digit": 57
+            },
+            {
+              "level": 46,
+              "coefficient": 95,
+              "digit": 44
+            },
+            {
+              "level": 47,
+              "coefficient": 95,
+              "digit": 111
+            },
+            {
+              "level": 48,
+              "coefficient": 95,
+              "digit": 127
+            },
+            {
+              "level": 49,
+              "coefficient": 95,
+              "digit": 94
+            },
+            {
+              "level": 50,
+              "coefficient": 95,
+              "digit": 135
+            },
+            {
+              "level": 51,
+              "coefficient": 95,
+              "digit": 123
+            },
+            {
+              "level": 52,
+              "coefficient": 95,
+              "digit": 46
+            },
+            {
+              "level": 53,
+              "coefficient": 95,
+              "digit": 106
+            },
+            {
+              "level": 54,
+              "coefficient": 95,
+              "digit": 80
+            },
+            {
+              "level": 55,
+              "coefficient": 95,
+              "digit": 64
+            },
+            {
+              "level": 56,
+              "coefficient": 95,
+              "digit": 39
+            },
+            {
+              "level": 57,
+              "coefficient": 95,
+              "digit": 60
+            },
+            {
+              "level": 58,
+              "coefficient": 95,
+              "digit": 59
+            },
+            {
+              "level": 59,
+              "coefficient": 95,
+              "digit": 54
+            },
+            {
+              "level": 60,
+              "coefficient": 95,
+              "digit": 61
+            },
+            {
+              "level": 61,
+              "coefficient": 95,
+              "digit": 46
+            },
+            {
+              "level": 62,
+              "coefficient": 95,
+              "digit": 129
+            },
+            {
+              "level": 63,
+              "coefficient": 95,
+              "digit": 27
+            }
+          ]
+        }
+      ],
+      "ratio_log": 821847698840396389342416219909554897465895444995293618121119732615117898011720465126075309127360852459627353434041591927296186872290274661770613719761140014624233331430459296351963037025715471674061502141753,
+      "critical_A_phase": 821847698840396389342416219909554897465895444995293618121119732615117898011720465126075309127360852459627353434041591927296186872290274661770613719761140014624233331430459296351963037025715471674061502141752,
+      "critical_D_phase": 190269547170039151242543201981517493870021947986508171807541883209373290472818405963269491418247815311842104538429619544505069323752245838993129178110759547260798813132795994196748104786992599758661343868970,
+      "valuation": 1,
+      "intermediate_count": 4,
+      "minimum_width_2L_count": 4,
+      "minimum_width_2L_plus_1_count": 0
+    }
+  ],
+  "valuation_classes": [
+    {
+      "valuation": 1,
+      "exponent_residue": 0,
+      "exponent_modulus": 2,
+      "power_residue_mod_2_to_nu_plus_2": 1,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 2,
+      "exponent_residue": 1,
+      "exponent_modulus": 4,
+      "power_residue_mod_2_to_nu_plus_2": 5,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 3,
+      "exponent_residue": 3,
+      "exponent_modulus": 8,
+      "power_residue_mod_2_to_nu_plus_2": 13,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 4,
+      "exponent_residue": 15,
+      "exponent_modulus": 16,
+      "power_residue_mod_2_to_nu_plus_2": 29,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 5,
+      "exponent_residue": 7,
+      "exponent_modulus": 32,
+      "power_residue_mod_2_to_nu_plus_2": 61,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 6,
+      "exponent_residue": 55,
+      "exponent_modulus": 64,
+      "power_residue_mod_2_to_nu_plus_2": 125,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 7,
+      "exponent_residue": 23,
+      "exponent_modulus": 128,
+      "power_residue_mod_2_to_nu_plus_2": 253,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 8,
+      "exponent_residue": 87,
+      "exponent_modulus": 256,
+      "power_residue_mod_2_to_nu_plus_2": 509,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 9,
+      "exponent_residue": 215,
+      "exponent_modulus": 512,
+      "power_residue_mod_2_to_nu_plus_2": 1021,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 10,
+      "exponent_residue": 471,
+      "exponent_modulus": 1024,
+      "power_residue_mod_2_to_nu_plus_2": 2045,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 11,
+      "exponent_residue": 2007,
+      "exponent_modulus": 2048,
+      "power_residue_mod_2_to_nu_plus_2": 4093,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 12,
+      "exponent_residue": 983,
+      "exponent_modulus": 4096,
+      "power_residue_mod_2_to_nu_plus_2": 8189,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 13,
+      "exponent_residue": 7127,
+      "exponent_modulus": 8192,
+      "power_residue_mod_2_to_nu_plus_2": 16381,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 14,
+      "exponent_residue": 3031,
+      "exponent_modulus": 16384,
+      "power_residue_mod_2_to_nu_plus_2": 32765,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 15,
+      "exponent_residue": 11223,
+      "exponent_modulus": 32768,
+      "power_residue_mod_2_to_nu_plus_2": 65533,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 16,
+      "exponent_residue": 27607,
+      "exponent_modulus": 65536,
+      "power_residue_mod_2_to_nu_plus_2": 131069,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 17,
+      "exponent_residue": 60375,
+      "exponent_modulus": 131072,
+      "power_residue_mod_2_to_nu_plus_2": 262141,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 18,
+      "exponent_residue": 125911,
+      "exponent_modulus": 262144,
+      "power_residue_mod_2_to_nu_plus_2": 524285,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 19,
+      "exponent_residue": 256983,
+      "exponent_modulus": 524288,
+      "power_residue_mod_2_to_nu_plus_2": 1048573,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 20,
+      "exponent_residue": 1043415,
+      "exponent_modulus": 1048576,
+      "power_residue_mod_2_to_nu_plus_2": 2097149,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 21,
+      "exponent_residue": 1567703,
+      "exponent_modulus": 2097152,
+      "power_residue_mod_2_to_nu_plus_2": 4194301,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 22,
+      "exponent_residue": 519127,
+      "exponent_modulus": 4194304,
+      "power_residue_mod_2_to_nu_plus_2": 8388605,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 23,
+      "exponent_residue": 6810583,
+      "exponent_modulus": 8388608,
+      "power_residue_mod_2_to_nu_plus_2": 16777213,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 24,
+      "exponent_residue": 11004887,
+      "exponent_modulus": 16777216,
+      "power_residue_mod_2_to_nu_plus_2": 33554429,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 25,
+      "exponent_residue": 19393495,
+      "exponent_modulus": 33554432,
+      "power_residue_mod_2_to_nu_plus_2": 67108861,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 26,
+      "exponent_residue": 2616279,
+      "exponent_modulus": 67108864,
+      "power_residue_mod_2_to_nu_plus_2": 134217725,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 27,
+      "exponent_residue": 36170711,
+      "exponent_modulus": 134217728,
+      "power_residue_mod_2_to_nu_plus_2": 268435453,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 28,
+      "exponent_residue": 237497303,
+      "exponent_modulus": 268435456,
+      "power_residue_mod_2_to_nu_plus_2": 536870909,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 29,
+      "exponent_residue": 371715031,
+      "exponent_modulus": 536870912,
+      "power_residue_mod_2_to_nu_plus_2": 1073741821,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 30,
+      "exponent_residue": 640150487,
+      "exponent_modulus": 1073741824,
+      "power_residue_mod_2_to_nu_plus_2": 2147483645,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 31,
+      "exponent_residue": 1177021399,
+      "exponent_modulus": 2147483648,
+      "power_residue_mod_2_to_nu_plus_2": 4294967293,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 32,
+      "exponent_residue": 103279575,
+      "exponent_modulus": 4294967296,
+      "power_residue_mod_2_to_nu_plus_2": 8589934589,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 33,
+      "exponent_residue": 6545730519,
+      "exponent_modulus": 8589934592,
+      "power_residue_mod_2_to_nu_plus_2": 17179869181,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 34,
+      "exponent_residue": 10840697815,
+      "exponent_modulus": 17179869184,
+      "power_residue_mod_2_to_nu_plus_2": 34359738365,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 35,
+      "exponent_residue": 19430632407,
+      "exponent_modulus": 34359738368,
+      "power_residue_mod_2_to_nu_plus_2": 68719476733,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 36,
+      "exponent_residue": 2250763223,
+      "exponent_modulus": 68719476736,
+      "power_residue_mod_2_to_nu_plus_2": 137438953469,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 37,
+      "exponent_residue": 36610501591,
+      "exponent_modulus": 137438953472,
+      "power_residue_mod_2_to_nu_plus_2": 274877906941,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 38,
+      "exponent_residue": 242768931799,
+      "exponent_modulus": 274877906944,
+      "power_residue_mod_2_to_nu_plus_2": 549755813885,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 39,
+      "exponent_residue": 380207885271,
+      "exponent_modulus": 549755813888,
+      "power_residue_mod_2_to_nu_plus_2": 1099511627773,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 40,
+      "exponent_residue": 105329978327,
+      "exponent_modulus": 1099511627776,
+      "power_residue_mod_2_to_nu_plus_2": 2199023255549,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 41,
+      "exponent_residue": 1754597419991,
+      "exponent_modulus": 2199023255552,
+      "power_residue_mod_2_to_nu_plus_2": 4398046511101,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 42,
+      "exponent_residue": 655085792215,
+      "exponent_modulus": 4398046511104,
+      "power_residue_mod_2_to_nu_plus_2": 8796093022205,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 43,
+      "exponent_residue": 2854109047767,
+      "exponent_modulus": 8796093022208,
+      "power_residue_mod_2_to_nu_plus_2": 17592186044413,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 44,
+      "exponent_residue": 16048248581079,
+      "exponent_modulus": 17592186044416,
+      "power_residue_mod_2_to_nu_plus_2": 35184372088829,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 45,
+      "exponent_residue": 24844341603287,
+      "exponent_modulus": 35184372088832,
+      "power_residue_mod_2_to_nu_plus_2": 70368744177661,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 46,
+      "exponent_residue": 7252155558871,
+      "exponent_modulus": 70368744177664,
+      "power_residue_mod_2_to_nu_plus_2": 140737488355325,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 47,
+      "exponent_residue": 42436527647703,
+      "exponent_modulus": 140737488355328,
+      "power_residue_mod_2_to_nu_plus_2": 281474976710653,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 48,
+      "exponent_residue": 253542760180695,
+      "exponent_modulus": 281474976710656,
+      "power_residue_mod_2_to_nu_plus_2": 562949953421309,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 49,
+      "exponent_residue": 112805271825367,
+      "exponent_modulus": 562949953421312,
+      "power_residue_mod_2_to_nu_plus_2": 1125899906842621,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 50,
+      "exponent_residue": 957230201957335,
+      "exponent_modulus": 1125899906842624,
+      "power_residue_mod_2_to_nu_plus_2": 2251799813685245,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 51,
+      "exponent_residue": 1520180155378647,
+      "exponent_modulus": 2251799813685248,
+      "power_residue_mod_2_to_nu_plus_2": 4503599627370493,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 52,
+      "exponent_residue": 2646080062221271,
+      "exponent_modulus": 4503599627370496,
+      "power_residue_mod_2_to_nu_plus_2": 9007199254740989,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 53,
+      "exponent_residue": 4897879875906519,
+      "exponent_modulus": 9007199254740992,
+      "power_residue_mod_2_to_nu_plus_2": 18014398509481981,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 54,
+      "exponent_residue": 394280248536023,
+      "exponent_modulus": 18014398509481984,
+      "power_residue_mod_2_to_nu_plus_2": 36028797018963965,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 55,
+      "exponent_residue": 9401479503277015,
+      "exponent_modulus": 36028797018963968,
+      "power_residue_mod_2_to_nu_plus_2": 72057594037927933,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 56,
+      "exponent_residue": 63444675031722967,
+      "exponent_modulus": 72057594037927936,
+      "power_residue_mod_2_to_nu_plus_2": 144115188075855869,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 57,
+      "exponent_residue": 99473472050686935,
+      "exponent_modulus": 144115188075855872,
+      "power_residue_mod_2_to_nu_plus_2": 288230376151711741,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 58,
+      "exponent_residue": 27415878012758999,
+      "exponent_modulus": 288230376151711744,
+      "power_residue_mod_2_to_nu_plus_2": 576460752303423485,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 59,
+      "exponent_residue": 459761442240326615,
+      "exponent_modulus": 576460752303423488,
+      "power_residue_mod_2_to_nu_plus_2": 1152921504606846973,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 60,
+      "exponent_residue": 171531066088614871,
+      "exponent_modulus": 1152921504606846976,
+      "power_residue_mod_2_to_nu_plus_2": 2305843009213693949,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 61,
+      "exponent_residue": 747991818392038359,
+      "exponent_modulus": 2305843009213693952,
+      "power_residue_mod_2_to_nu_plus_2": 4611686018427387901,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 62,
+      "exponent_residue": 4206756332212579287,
+      "exponent_modulus": 4611686018427387904,
+      "power_residue_mod_2_to_nu_plus_2": 9223372036854775805,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 63,
+      "exponent_residue": 6512599341426273239,
+      "exponent_modulus": 9223372036854775808,
+      "power_residue_mod_2_to_nu_plus_2": 18446744073709551613,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 64,
+      "exponent_residue": 11124285359853661143,
+      "exponent_modulus": 18446744073709551616,
+      "power_residue_mod_2_to_nu_plus_2": 36893488147419103229,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 128,
+      "exponent_residue": 205332991572373449539315926403687902167,
+      "exponent_modulus": 340282366920938463463374607431768211456,
+      "power_residue_mod_2_to_nu_plus_2": 680564733841876926926749214863536422909,
+      "positive_exponents_only": true
+    },
+    {
+      "valuation": 256,
+      "exponent_residue": 88572002530158886232671976066767665986015134359256479640318354919664946506711,
+      "exponent_modulus": 115792089237316195423570985008687907853269984665640564039457584007913129639936,
+      "power_residue_mod_2_to_nu_plus_2": 231584178474632390847141970017375815706539969331281128078915168015826259279869,
+      "positive_exponents_only": true
+    }
+  ],
+  "checkpoint": "results/spatial_reset_checkpoint_verification.json",
+  "checkpoint_sha256": "eab7582a57cd3d67a8d9478443d307d19bf8fb244c279df3481cc3f0eaa849ac",
+  "preserved_non_overview_bindings": 3650,
+  "source_hashes": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-interval-pulses.md": "0e38e2fe44cbe2b3535854394cbb3168b7f0a4a2daf6b5814ef1e69bd96f14c9",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "lychrelf/odd_prime_power_families.py": "6ecc7109aca425c81416120c74c117a6edfa52217c1c7a3de5c69c515af3ca50",
+    "results/odd_interval_centers_certificate.json.gz": "c512e947cbffd293ff9d22b97f1c245dee0b0306b6fc346e37e07f923f4c9962",
+    "results/odd_interval_centers_validation.json": "bf4fa3a5a0fd734a6f3ad852e11e326a381e0e82ed8897274bf4304843a38871",
+    "scripts/certify_odd_prime_power_families.py": "83830d8951cb946df833e8465c5052848c30c81e3583d18c2316194d3d66bafc",
+    "scripts/validate_odd_prime_power_families.py": "1e431ab4bcf2e289b3181254972ca976f7cac0d1c8f9137bb6ae19dec43455a7",
+    "tests/test_odd_prime_power_families.py": "baa3b9112683cbcb1b647660b860b9702d1ee467276cf362766c7a04474f8d36"
+  }
+}

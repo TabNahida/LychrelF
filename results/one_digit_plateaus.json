@@ -1,0 +1,140 @@
+{
+  "proof_document": "docs/one-digit-plateaus.md",
+  "certificate": "results/one_digit_plateau_certificates.json.gz",
+  "certificate_sha256": "66abc5ed5dcc11a632a28f5e29c83949b95d6b1ba91caa01367fe897e76c4772",
+  "scope": "Exact finite Q021 prefixes only. Base 1634 retains the previously explored 8190-map cap. Plateau exit is not itself termination. Pump families have two normalized predecessors but are not shown Q021-reachable.",
+  "rows": [
+    {
+      "base": 14,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 55,
+      "terminal_width": 58,
+      "first_carry_output_step": 2,
+      "decisive_depth_histogram": {
+        "0": 54,
+        "1": 1
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 736,
+        "second_addition_carry_columns": 808
+      },
+      "coefficient_identity_checks": 54
+    },
+    {
+      "base": 26,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 5,
+      "terminal_width": 8,
+      "first_carry_output_step": 3,
+      "decisive_depth_histogram": {
+        "0": 4,
+        "1": 1
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 10,
+        "second_addition_carry_columns": 3
+      },
+      "coefficient_identity_checks": 4
+    },
+    {
+      "base": 170,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 544,
+      "terminal_width": 547,
+      "first_carry_output_step": 4,
+      "decisive_depth_histogram": {
+        "0": 544
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 73526,
+        "second_addition_carry_columns": 74182
+      },
+      "coefficient_identity_checks": 72
+    },
+    {
+      "base": 326,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 4542,
+      "terminal_width": 4545,
+      "first_carry_output_step": 5,
+      "decisive_depth_histogram": {
+        "0": 4541,
+        "1": 1
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 5157064,
+        "second_addition_carry_columns": 5158968
+      },
+      "coefficient_identity_checks": 134
+    },
+    {
+      "base": 1010,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 3758,
+      "terminal_width": 3761,
+      "first_carry_output_step": 6,
+      "decisive_depth_histogram": {
+        "0": 3757,
+        "1": 1
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 3531921,
+        "second_addition_carry_columns": 3532297
+      },
+      "coefficient_identity_checks": 122
+    },
+    {
+      "base": 1106,
+      "maximum_steps": 8190,
+      "status": "plateau_exit_last_digit_two",
+      "maps_completed": 2589,
+      "terminal_width": 2592,
+      "first_carry_output_step": 6,
+      "decisive_depth_histogram": {
+        "0": 2588,
+        "1": 1
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 1676178,
+        "second_addition_carry_columns": 1676448
+      },
+      "coefficient_identity_checks": 104
+    },
+    {
+      "base": 1634,
+      "maximum_steps": 8190,
+      "status": "unresolved_step_limit",
+      "maps_completed": 8190,
+      "terminal_width": 8193,
+      "first_carry_output_step": 6,
+      "decisive_depth_histogram": {
+        "0": 8190
+      },
+      "carry_column_counts": {
+        "first_addition_carry_columns": 16773236,
+        "second_addition_carry_columns": 16770783
+      },
+      "coefficient_identity_checks": 192
+    }
+  ],
+  "full_records": "results/one_digit_plateaus.json.gz",
+  "pump_certificates": [
+    {
+      "base": 14,
+      "prefix_pairs": 17,
+      "loop_pairs": 30,
+      "raw_path_edges": 50
+    },
+    {
+      "base": 1634,
+      "prefix_pairs": 1637,
+      "loop_pairs": 3270,
+      "raw_path_edges": 4910
+    }
+  ]
+}

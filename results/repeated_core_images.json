@@ -1,0 +1,432 @@
+{
+  "status": "complete_through_depth_three_for_selected_bases",
+  "proof_document": "docs/repeated-core-image-languages.md",
+  "complete_closures": [
+    {
+      "base": 2,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 17,
+      "padding_states_expanded": 17,
+      "padding_edges": 28,
+      "maximum_shortest_padding_depth": 7,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 9.934394620358944e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 2,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 859,
+      "padding_states_expanded": 859,
+      "padding_edges": 1371,
+      "maximum_shortest_padding_depth": 31,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.05606318102218211,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 14,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": 3,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 4.5699067413806915e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 14,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 7431,
+      "padding_states_expanded": 7431,
+      "padding_edges": 11769,
+      "maximum_shortest_padding_depth": 99,
+      "maximum_padding_states_requested": 20000,
+      "maximum_padding_seconds_requested": 10,
+      "elapsed_padding_seconds": 1.72696568001993,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 20,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": 3,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 6.587000098079443e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 20,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1941,
+      "padding_states_expanded": 1941,
+      "padding_edges": 3050,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.40217331191524863,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 24,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": 3,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 5.1965005695819855e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 24,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1939,
+      "padding_states_expanded": 1939,
+      "padding_edges": 3047,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.3978710330557078,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 26,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": 3,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 5.807692650705576e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 26,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 8391,
+      "padding_states_expanded": 8391,
+      "padding_edges": 13209,
+      "maximum_shortest_padding_depth": 135,
+      "maximum_padding_states_requested": 20000,
+      "maximum_padding_seconds_requested": 10,
+      "elapsed_padding_seconds": 1.8968483669450507,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 36,
+      "predecessor_depth": 2,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": 3,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 6.280001252889633e-05,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 36,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1941,
+      "padding_states_expanded": 1941,
+      "padding_edges": 3050,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.40160473505966365,
+      "budget_scope": "checked between complete raw-state expansions"
+    }
+  ],
+  "capped_explorations": [
+    {
+      "base": 2,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 859,
+      "padding_states_expanded": 859,
+      "padding_edges": 1371,
+      "maximum_shortest_padding_depth": 31,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.05606318102218211,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 2,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 852,
+      "padding_states_expanded": 533,
+      "padding_edges": 858,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.0484241669764742,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 14,
+      "predecessor_depth": 3,
+      "complete_padding_closure": false,
+      "stop_reason": "state_limit",
+      "padding_states_discovered": 5002,
+      "padding_states_expanded": 4857,
+      "padding_edges": 7693,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 1.1495321920374408,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 14,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 2,
+      "padding_edges": 4,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.025797483045608,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 20,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1941,
+      "padding_states_expanded": 1941,
+      "padding_edges": 3050,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.40217331191524863,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 20,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 9,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.655261636013165,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 24,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1939,
+      "padding_states_expanded": 1939,
+      "padding_edges": 3047,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.3978710330557078,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 24,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 9,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.355303233023733,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 26,
+      "predecessor_depth": 3,
+      "complete_padding_closure": false,
+      "stop_reason": "state_limit",
+      "padding_states_discovered": 5001,
+      "padding_states_expanded": 4984,
+      "padding_edges": 7798,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 1.1347019360400736,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 26,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 5,
+      "padding_states_expanded": 2,
+      "padding_edges": 4,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.3370850259670988,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 36,
+      "predecessor_depth": 3,
+      "complete_padding_closure": true,
+      "stop_reason": null,
+      "padding_states_discovered": 1941,
+      "padding_states_expanded": 1941,
+      "padding_edges": 3050,
+      "maximum_shortest_padding_depth": 45,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 0.40160473505966365,
+      "budget_scope": "checked between complete raw-state expansions"
+    },
+    {
+      "base": 36,
+      "predecessor_depth": 4,
+      "complete_padding_closure": false,
+      "stop_reason": "time_limit",
+      "padding_states_discovered": 9,
+      "padding_states_expanded": 5,
+      "padding_edges": 8,
+      "maximum_shortest_padding_depth": null,
+      "maximum_padding_states_requested": 5000,
+      "maximum_padding_seconds_requested": 2,
+      "elapsed_padding_seconds": 2.3404952640412375,
+      "budget_scope": "checked between complete raw-state expansions"
+    }
+  ],
+  "strict_third_image_witnesses": [
+    {
+      "base": 14,
+      "width": 2,
+      "value": 1,
+      "depth_one": true,
+      "depth_two": true,
+      "depth_three": false
+    },
+    {
+      "base": 20,
+      "width": 2,
+      "value": 1,
+      "depth_one": true,
+      "depth_two": true,
+      "depth_three": false
+    },
+    {
+      "base": 24,
+      "width": 2,
+      "value": 1,
+      "depth_one": true,
+      "depth_two": true,
+      "depth_three": false
+    },
+    {
+      "base": 36,
+      "width": 2,
+      "value": 1,
+      "depth_one": true,
+      "depth_two": true,
+      "depth_three": false
+    }
+  ],
+  "positive_controls": [
+    {
+      "base": 2,
+      "width": 2,
+      "value": 1,
+      "accepted_depths": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 2,
+      "width": 3,
+      "value": 5,
+      "accepted_depths": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 2,
+      "width": 8,
+      "value": 115,
+      "accepted_depths": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 26,
+      "width": 3,
+      "value": 4427,
+      "accepted_depths": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "base": 26,
+      "width": 4,
+      "value": 239707,
+      "accepted_depths": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "scope": "Every complete graph gives a sufficient padding bound at that fixed image depth. Capped graphs cannot decide membership. No uniform arbitrary-depth bound, image stabilization, or trajectory termination is inferred.",
+  "graph_certificate": "results/repeated_core_image_graphs.json.gz"
+}

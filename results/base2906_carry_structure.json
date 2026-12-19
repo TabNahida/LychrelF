@@ -1,0 +1,4993 @@
+{
+  "scope": "Exact fixed-carry traces, a specified finite carry catalogue, and bounded-position edits at width fifteen.",
+  "source_sha256": {
+    "results/parametric_core_bases_width11.json": "b3b3cb7ca61b95ffdd3b8c4dbdcb7e4e2cc21b6ba8476c3d1aae8eb461a64e29",
+    "results/extended_core_return_search.json": "95629bc91a7200d53e9953326aa0fdb18e9d8a1bf5ad53879500cab7e1b4b093",
+    "results/base2906_core_search.json": "96208c2279c8e38c69a41a581322078eb2e44cff6b53c0078d0d76a3de4c6daa"
+  },
+  "symbolic_traces": {
+    "1010": {
+      "path": [
+        "10001110",
+        "00011101",
+        "01101110",
+        "10011100",
+        "01101100",
+        "10011100",
+        "00111101",
+        "00111110"
+      ],
+      "states": [
+        {
+          "state": {
+            "low_digit": [
+              1,
+              2,
+              4
+            ],
+            "high_image_digit": [
+              1,
+              -2,
+              2
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 2,
+            "modulus": 4,
+            "minimum_base": 2,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              1,
+              -18,
+              16
+            ],
+            "high_image_digit": [
+              5,
+              6,
+              8
+            ],
+            "carries": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "domain": {
+            "residue": 2,
+            "modulus": 16,
+            "minimum_base": 18,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              57,
+              -34,
+              64
+            ],
+            "high_image_digit": [
+              29,
+              -74,
+              32
+            ],
+            "carries": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 50,
+            "modulus": 64,
+            "minimum_base": 50,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              97,
+              334,
+              256
+            ],
+            "high_image_digit": [
+              69,
+              70,
+              128
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 242,
+            "modulus": 256,
+            "minimum_base": 242,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              457,
+              -2818,
+              1024
+            ],
+            "high_image_digit": [
+              333,
+              -458,
+              512
+            ],
+            "carries": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 1010,
+            "modulus": 1024,
+            "minimum_base": 1010,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              3441,
+              6190,
+              4096
+            ],
+            "high_image_digit": [
+              1173,
+              -3034,
+              2048
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 1010,
+            "modulus": 4096,
+            "minimum_base": 1010,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              1369,
+              -39202,
+              16384
+            ],
+            "high_image_digit": [
+              6941,
+              18326,
+              8192
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "domain": {
+            "residue": 1010,
+            "modulus": 16384,
+            "minimum_base": 1010,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              50049,
+              -21234,
+              65536
+            ],
+            "high_image_digit": [
+              22757,
+              -145274,
+              32768
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 1010,
+            "modulus": 65536,
+            "minimum_base": 1010,
+            "maximum_base": null
+          }
+        }
+      ],
+      "center_equation": [
+        935,
+        -944350,
+        65536
+      ],
+      "odd_accepted_domain": {
+        "residue": 0,
+        "modulus": 1,
+        "minimum_base": 1010,
+        "maximum_base": 1010
+      },
+      "word_affines": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          -18,
+          16
+        ],
+        [
+          57,
+          -98,
+          64
+        ],
+        [
+          97,
+          334,
+          256
+        ],
+        [
+          457,
+          -2818,
+          1024
+        ],
+        [
+          3441,
+          10286,
+          4096
+        ],
+        [
+          1369,
+          -39202,
+          16384
+        ],
+        [
+          50049,
+          -21234,
+          65536
+        ],
+        [
+          1369,
+          -39202,
+          16384
+        ],
+        [
+          3441,
+          6190,
+          4096
+        ],
+        [
+          457,
+          -2818,
+          1024
+        ],
+        [
+          97,
+          334,
+          256
+        ],
+        [
+          57,
+          -34,
+          64
+        ],
+        [
+          1,
+          -18,
+          16
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "integer_witness": {
+        "base": 1010,
+        "width": 15,
+        "digits_most_first": [
+          253,
+          62,
+          898,
+          384,
+          448,
+          851,
+          82,
+          771,
+          82,
+          850,
+          448,
+          384,
+          899,
+          62,
+          253
+        ],
+        "value": "290888550050294814047933001940762182926196773",
+        "stages": [
+          {
+            "central_value": "292927356283571337795960601368279587077955637512",
+            "image_value": "585855860903262632782037516631509104906311294115"
+          },
+          {
+            "central_value": "592299114404243151743000140234065134902377729370364",
+            "image_value": "1183425650163562604965481654856114259804755458740730"
+          }
+        ]
+      }
+    },
+    "2906": {
+      "path": [
+        "10011110",
+        "00111100",
+        "01101100",
+        "11001000",
+        "11000000",
+        "11000001",
+        "10010110",
+        "00111001"
+      ],
+      "states": [
+        {
+          "state": {
+            "low_digit": [
+              1,
+              2,
+              4
+            ],
+            "high_image_digit": [
+              1,
+              0,
+              2
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 2,
+            "modulus": 4,
+            "minimum_base": 2,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              9,
+              -10,
+              16
+            ],
+            "high_image_digit": [
+              5,
+              -2,
+              8
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 10,
+            "modulus": 16,
+            "minimum_base": 10,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              17,
+              -58,
+              64
+            ],
+            "high_image_digit": [
+              21,
+              -66,
+              32
+            ],
+            "carries": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 26,
+            "modulus": 64,
+            "minimum_base": 26,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              249,
+              118,
+              256
+            ],
+            "high_image_digit": [
+              61,
+              14,
+              128
+            ],
+            "carries": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 90,
+            "modulus": 256,
+            "minimum_base": 90,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              33,
+              -1690,
+              1024
+            ],
+            "high_image_digit": [
+              5,
+              -194,
+              512
+            ],
+            "carries": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 858,
+            "modulus": 1024,
+            "minimum_base": 858,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              3977,
+              -2346,
+              4096
+            ],
+            "high_image_digit": [
+              13,
+              -914,
+              2048
+            ],
+            "carries": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "domain": {
+            "residue": 2906,
+            "modulus": 4096,
+            "minimum_base": 2906,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              8497,
+              -1594,
+              16384
+            ],
+            "high_image_digit": [
+              8021,
+              5406,
+              8192
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          "domain": {
+            "residue": 2906,
+            "modulus": 16384,
+            "minimum_base": 2906,
+            "maximum_base": null
+          }
+        },
+        {
+          "state": {
+            "low_digit": [
+              7961,
+              -65994,
+              65536
+            ],
+            "high_image_digit": [
+              9181,
+              -6834,
+              32768
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          "domain": {
+            "residue": 2906,
+            "modulus": 65536,
+            "minimum_base": 2906,
+            "maximum_base": null
+          }
+        }
+      ],
+      "center_equation": [
+        -49,
+        142394,
+        65536
+      ],
+      "odd_accepted_domain": {
+        "residue": 0,
+        "modulus": 1,
+        "minimum_base": 2906,
+        "maximum_base": 2906
+      },
+      "word_affines": [
+        [
+          1,
+          -2,
+          4
+        ],
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          249,
+          118,
+          256
+        ],
+        [
+          33,
+          -666,
+          1024
+        ],
+        [
+          3977,
+          -2346,
+          4096
+        ],
+        [
+          8497,
+          -1594,
+          16384
+        ],
+        [
+          7961,
+          -65994,
+          65536
+        ],
+        [
+          8497,
+          -1594,
+          16384
+        ],
+        [
+          3977,
+          -2346,
+          4096
+        ],
+        [
+          33,
+          -1690,
+          1024
+        ],
+        [
+          249,
+          118,
+          256
+        ],
+        [
+          17,
+          -58,
+          64
+        ],
+        [
+          9,
+          -10,
+          16
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "integer_witness": {
+        "base": 2906,
+        "width": 15,
+        "digits_most_first": [
+          726,
+          1634,
+          771,
+          2827,
+          93,
+          2821,
+          1507,
+          352,
+          1507,
+          2821,
+          92,
+          2827,
+          771,
+          1634,
+          727
+        ],
+        "value": "2225417221111531126408252434891423938230790768192015",
+        "stages": [
+          {
+            "central_value": "6469287861771220859658121254651905232878410205879975924",
+            "image_value": "12938578785428425902509753033087528380494197467641912859"
+          },
+          {
+            "central_value": "37586573602445033652199972454557685165964783175114544555102",
+            "image_value": "75147281175936391262691321019736342482079957262410511347270"
+          }
+        ]
+      }
+    }
+  },
+  "base2906_odd_prefixes": [
+    {
+      "depth": 1,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          -1,
+          26,
+          16
+        ],
+        "odd_accepted_domain": {
+          "residue": 0,
+          "modulus": 1,
+          "minimum_base": 26,
+          "maximum_base": 26
+        },
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "integer_witness": {
+          "base": 26,
+          "width": 3,
+          "digits_most_first": [
+            6,
+            14,
+            7
+          ],
+          "value": "4427",
+          "stages": [
+            {
+              "central_value": "119528",
+              "image_value": "239707"
+            },
+            {
+              "central_value": "5998238",
+              "image_value": "11539502"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "depth": 3,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          239,
+          506,
+          256
+        ],
+        "odd_accepted_domain": null,
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "depth": 4,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000",
+          "11000000"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                33,
+                -1690,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -194,
+                512
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 858,
+              "modulus": 1024,
+              "minimum_base": 858,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          7,
+          138,
+          1024
+        ],
+        "odd_accepted_domain": null,
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            33,
+            -1690,
+            1024
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "depth": 5,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000",
+          "11000000",
+          "11000001"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                33,
+                -1690,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -194,
+                512
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 858,
+              "modulus": 1024,
+              "minimum_base": 858,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3977,
+                -2346,
+                4096
+              ],
+              "high_image_digit": [
+                13,
+                -914,
+                2048
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 4096,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          -7969,
+          -4966,
+          4096
+        ],
+        "odd_accepted_domain": null,
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            33,
+            -666,
+            1024
+          ],
+          [
+            3977,
+            -2346,
+            4096
+          ],
+          [
+            33,
+            -1690,
+            1024
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "depth": 7,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000",
+          "11000000",
+          "11000001",
+          "10010110",
+          "00111001"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                33,
+                -1690,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -194,
+                512
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 858,
+              "modulus": 1024,
+              "minimum_base": 858,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3977,
+                -2346,
+                4096
+              ],
+              "high_image_digit": [
+                13,
+                -914,
+                2048
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 4096,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                8497,
+                -1594,
+                16384
+              ],
+              "high_image_digit": [
+                8021,
+                5406,
+                8192
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 16384,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                7961,
+                -65994,
+                65536
+              ],
+              "high_image_digit": [
+                9181,
+                -6834,
+                32768
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 65536,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          -49,
+          142394,
+          65536
+        ],
+        "odd_accepted_domain": {
+          "residue": 0,
+          "modulus": 1,
+          "minimum_base": 2906,
+          "maximum_base": 2906
+        },
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            33,
+            -666,
+            1024
+          ],
+          [
+            3977,
+            -2346,
+            4096
+          ],
+          [
+            8497,
+            -1594,
+            16384
+          ],
+          [
+            7961,
+            -65994,
+            65536
+          ],
+          [
+            8497,
+            -1594,
+            16384
+          ],
+          [
+            3977,
+            -2346,
+            4096
+          ],
+          [
+            33,
+            -1690,
+            1024
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "integer_witness": {
+          "base": 2906,
+          "width": 15,
+          "digits_most_first": [
+            726,
+            1634,
+            771,
+            2827,
+            93,
+            2821,
+            1507,
+            352,
+            1507,
+            2821,
+            92,
+            2827,
+            771,
+            1634,
+            727
+          ],
+          "value": "2225417221111531126408252434891423938230790768192015",
+          "stages": [
+            {
+              "central_value": "6469287861771220859658121254651905232878410205879975924",
+              "image_value": "12938578785428425902509753033087528380494197467641912859"
+            },
+            {
+              "central_value": "37586573602445033652199972454557685165964783175114544555102",
+              "image_value": "75147281175936391262691321019736342482079957262410511347270"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "catalogue": {
+    "vertices": [
+      "00000011",
+      "00001011",
+      "00001100",
+      "00001101",
+      "00011001",
+      "00011100",
+      "00011101",
+      "00011110",
+      "00100110",
+      "00101110",
+      "00110000",
+      "00110110",
+      "00110111",
+      "00111000",
+      "00111001",
+      "00111100",
+      "00111101",
+      "00111110",
+      "00111111",
+      "01000011",
+      "01100001",
+      "01100011",
+      "01100110",
+      "01101011",
+      "01101100",
+      "01101110",
+      "10000011",
+      "10001101",
+      "10001110",
+      "10001111",
+      "10010001",
+      "10010011",
+      "10010100",
+      "10010110",
+      "10011001",
+      "10011100",
+      "10011101",
+      "10011110",
+      "10110000",
+      "10110001",
+      "10111000",
+      "11000000",
+      "11000001",
+      "11000010",
+      "11000011",
+      "11001000",
+      "11001001",
+      "11010001",
+      "11010010",
+      "11010110",
+      "11011000",
+      "11011001",
+      "11100000",
+      "11100010",
+      "11100011",
+      "11100110",
+      "11111000"
+    ],
+    "edges": [
+      [
+        "00001011",
+        "00000011"
+      ],
+      [
+        "00001011",
+        "00001011"
+      ],
+      [
+        "00001100",
+        "00001100"
+      ],
+      [
+        "00001100",
+        "00011100"
+      ],
+      [
+        "00001101",
+        "00011110"
+      ],
+      [
+        "00011001",
+        "00110110"
+      ],
+      [
+        "00011001",
+        "00110111"
+      ],
+      [
+        "00011100",
+        "00111001"
+      ],
+      [
+        "00011100",
+        "00111101"
+      ],
+      [
+        "00011101",
+        "01101011"
+      ],
+      [
+        "00011101",
+        "01101110"
+      ],
+      [
+        "00011110",
+        "00111001"
+      ],
+      [
+        "00100110",
+        "00001101"
+      ],
+      [
+        "00101110",
+        "00011100"
+      ],
+      [
+        "00110110",
+        "00111000"
+      ],
+      [
+        "00110111",
+        "00111111"
+      ],
+      [
+        "00111001",
+        "00100110"
+      ],
+      [
+        "00111100",
+        "01101100"
+      ],
+      [
+        "00111101",
+        "00101110"
+      ],
+      [
+        "00111101",
+        "00111110"
+      ],
+      [
+        "01100001",
+        "10010011"
+      ],
+      [
+        "01100011",
+        "11010010"
+      ],
+      [
+        "01100110",
+        "01100110"
+      ],
+      [
+        "01100110",
+        "10001110"
+      ],
+      [
+        "01100110",
+        "10011110"
+      ],
+      [
+        "01100110",
+        "11100110"
+      ],
+      [
+        "01101011",
+        "10000011"
+      ],
+      [
+        "01101100",
+        "10011100"
+      ],
+      [
+        "01101100",
+        "10011101"
+      ],
+      [
+        "01101100",
+        "11001000"
+      ],
+      [
+        "01101100",
+        "11011001"
+      ],
+      [
+        "01101110",
+        "10011100"
+      ],
+      [
+        "10000011",
+        "01000011"
+      ],
+      [
+        "10001101",
+        "10001111"
+      ],
+      [
+        "10001110",
+        "00001100"
+      ],
+      [
+        "10001110",
+        "00001101"
+      ],
+      [
+        "10001110",
+        "00011100"
+      ],
+      [
+        "10001110",
+        "00011101"
+      ],
+      [
+        "10001110",
+        "10001101"
+      ],
+      [
+        "10001111",
+        "00001011"
+      ],
+      [
+        "10010001",
+        "01100011"
+      ],
+      [
+        "10010100",
+        "00111101"
+      ],
+      [
+        "10010110",
+        "00111001"
+      ],
+      [
+        "10011001",
+        "00011001"
+      ],
+      [
+        "10011001",
+        "01100001"
+      ],
+      [
+        "10011001",
+        "01100011"
+      ],
+      [
+        "10011100",
+        "00111101"
+      ],
+      [
+        "10011100",
+        "01101100"
+      ],
+      [
+        "10011101",
+        "00011001"
+      ],
+      [
+        "10011101",
+        "10011001"
+      ],
+      [
+        "10011110",
+        "00111001"
+      ],
+      [
+        "10011110",
+        "00111100"
+      ],
+      [
+        "10011110",
+        "01101100"
+      ],
+      [
+        "10110000",
+        "00110000"
+      ],
+      [
+        "10110001",
+        "00110110"
+      ],
+      [
+        "10111000",
+        "10110000"
+      ],
+      [
+        "11000000",
+        "11000001"
+      ],
+      [
+        "11000000",
+        "11010001"
+      ],
+      [
+        "11000001",
+        "10010110"
+      ],
+      [
+        "11001000",
+        "10010001"
+      ],
+      [
+        "11001000",
+        "11000000"
+      ],
+      [
+        "11001001",
+        "11000011"
+      ],
+      [
+        "11001001",
+        "11010110"
+      ],
+      [
+        "11010001",
+        "11100011"
+      ],
+      [
+        "11010010",
+        "11100000"
+      ],
+      [
+        "11010110",
+        "10011001"
+      ],
+      [
+        "11011000",
+        "10110001"
+      ],
+      [
+        "11011000",
+        "11100000"
+      ],
+      [
+        "11011000",
+        "11111000"
+      ],
+      [
+        "11011001",
+        "11100010"
+      ],
+      [
+        "11100000",
+        "10010001"
+      ],
+      [
+        "11100010",
+        "10010100"
+      ],
+      [
+        "11100011",
+        "11000010"
+      ],
+      [
+        "11100110",
+        "10011001"
+      ],
+      [
+        "11100110",
+        "11001000"
+      ],
+      [
+        "11100110",
+        "11001001"
+      ],
+      [
+        "11100110",
+        "11011000"
+      ],
+      [
+        "11111000",
+        "10111000"
+      ]
+    ],
+    "simple_cycles": [
+      [
+        "00001011"
+      ],
+      [
+        "00001100"
+      ],
+      [
+        "00001101",
+        "00011110",
+        "00111001",
+        "00100110"
+      ],
+      [
+        "00011100",
+        "00111101",
+        "00101110"
+      ],
+      [
+        "01100011",
+        "11010010",
+        "11100000",
+        "10010001"
+      ],
+      [
+        "01100110"
+      ],
+      [
+        "01101100",
+        "10011100"
+      ]
+    ],
+    "added_edges": {
+      "1010": [
+        [
+          "00011101",
+          "01101110"
+        ],
+        [
+          "01101110",
+          "10011100"
+        ],
+        [
+          "10011100",
+          "01101100"
+        ],
+        [
+          "01101100",
+          "10011100"
+        ],
+        [
+          "10011100",
+          "00111101"
+        ],
+        [
+          "00111101",
+          "00111110"
+        ]
+      ],
+      "2906": [
+        [
+          "00111100",
+          "01101100"
+        ],
+        [
+          "01101100",
+          "11001000"
+        ],
+        [
+          "11000000",
+          "11000001"
+        ],
+        [
+          "11000001",
+          "10010110"
+        ],
+        [
+          "10010110",
+          "00111001"
+        ]
+      ]
+    }
+  },
+  "base2906_closed_excursions": [
+    {
+      "insertion_depth": 2,
+      "loop": [
+        "10011100",
+        "01101100"
+      ],
+      "failed_first_traversal": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "10011100",
+          "01101100"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                182,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                78,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 256,
+              "minimum_base": 282,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              249,
+              182,
+              256
+            ],
+            "high_image_digit": [
+              61,
+              78,
+              128
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "next_carries": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "failed_expression": "z_low",
+          "restriction": "digit",
+          "affine_expression": [
+            1029,
+            -642,
+            1024
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 538,
+            "modulus": 1024,
+            "minimum_base": 538,
+            "maximum_base": null
+          }
+        }
+      }
+    },
+    {
+      "insertion_depth": 7,
+      "loop": [
+        "00100110",
+        "00001101",
+        "00011110",
+        "00111001"
+      ],
+      "failed_first_traversal": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000",
+          "11000000",
+          "11000001",
+          "10010110",
+          "00111001",
+          "00100110",
+          "00001101",
+          "00011110",
+          "00111001"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                33,
+                -1690,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -194,
+                512
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 858,
+              "modulus": 1024,
+              "minimum_base": 858,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3977,
+                -2346,
+                4096
+              ],
+              "high_image_digit": [
+                13,
+                -914,
+                2048
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 4096,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                8497,
+                -1594,
+                16384
+              ],
+              "high_image_digit": [
+                8021,
+                5406,
+                8192
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 16384,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                7961,
+                -65994,
+                65536
+              ],
+              "high_image_digit": [
+                9181,
+                -6834,
+                32768
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 65536,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                136001,
+                -36826,
+                262144
+              ],
+              "high_image_digit": [
+                36773,
+                -300802,
+                131072
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 133978,
+              "modulus": 262144,
+              "minimum_base": 133978,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              136001,
+              -36826,
+              262144
+            ],
+            "high_image_digit": [
+              36773,
+              -300802,
+              131072
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          "next_carries": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "failed_expression": "low_core_digit",
+          "restriction": "digit",
+          "affine_expression": [
+            -30807,
+            265110,
+            1048576
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 133978,
+            "modulus": 1048576,
+            "minimum_base": 133978,
+            "maximum_base": null
+          }
+        }
+      }
+    }
+  ],
+  "cross_splices": [
+    {
+      "prefix_base": 1010,
+      "prefix_depth": 4,
+      "suffix_base": 2906,
+      "suffix_depth": 2,
+      "trace": {
+        "path": [
+          "10001110",
+          "00011101",
+          "01101110",
+          "10011100",
+          "01101100",
+          "11001000",
+          "11000000",
+          "11000001",
+          "10010110",
+          "00111001"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                -2,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1,
+                -18,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                6,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 16,
+              "minimum_base": 18,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                57,
+                -34,
+                64
+              ],
+              "high_image_digit": [
+                29,
+                -74,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 50,
+              "modulus": 64,
+              "minimum_base": 50,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                97,
+                334,
+                256
+              ],
+              "high_image_digit": [
+                69,
+                70,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 242,
+              "modulus": 256,
+              "minimum_base": 242,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                457,
+                -2818,
+                1024
+              ],
+              "high_image_digit": [
+                333,
+                -458,
+                512
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 1024,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3441,
+                5166,
+                4096
+              ],
+              "high_image_digit": [
+                1173,
+                -4058,
+                2048
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2034,
+              "modulus": 4096,
+              "minimum_base": 2034,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              3441,
+              5166,
+              4096
+            ],
+            "high_image_digit": [
+              1173,
+              -4058,
+              2048
+            ],
+            "carries": [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "next_carries": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "failed_expression": "z_low",
+          "restriction": "digit",
+          "affine_expression": [
+            -1251,
+            17302,
+            16384
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 6130,
+            "modulus": 16384,
+            "minimum_base": 6130,
+            "maximum_base": null
+          }
+        }
+      }
+    },
+    {
+      "prefix_base": 2906,
+      "prefix_depth": 2,
+      "suffix_base": 1010,
+      "suffix_depth": 4,
+      "trace": {
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "10011100",
+          "00111101",
+          "00111110"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                182,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                78,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 256,
+              "minimum_base": 282,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              249,
+              182,
+              256
+            ],
+            "high_image_digit": [
+              61,
+              78,
+              128
+            ],
+            "carries": [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "next_carries": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "failed_expression": "z_low",
+          "restriction": "digit",
+          "affine_expression": [
+            1029,
+            -130,
+            1024
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 26,
+            "modulus": 1024,
+            "minimum_base": 1050,
+            "maximum_base": null
+          }
+        }
+      }
+    }
+  ],
+  "base1010_two_cycle_repetitions": [
+    {
+      "repetitions": 0,
+      "trace": {
+        "path": [
+          "10001110",
+          "00011101",
+          "01101110",
+          "10011100",
+          "00111101",
+          "00111110"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                -2,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1,
+                -18,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                6,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 16,
+              "minimum_base": 18,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                57,
+                -34,
+                64
+              ],
+              "high_image_digit": [
+                29,
+                -74,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 50,
+              "modulus": 64,
+              "minimum_base": 50,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                97,
+                334,
+                256
+              ],
+              "high_image_digit": [
+                69,
+                70,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 242,
+              "modulus": 256,
+              "minimum_base": 242,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                457,
+                -3330,
+                1024
+              ],
+              "high_image_digit": [
+                333,
+                54,
+                512
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 498,
+              "modulus": 1024,
+              "minimum_base": 498,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              457,
+              -3330,
+              1024
+            ],
+            "high_image_digit": [
+              333,
+              54,
+              512
+            ],
+            "carries": [
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "next_carries": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "failed_expression": "z_low",
+          "restriction": "digit",
+          "affine_expression": [
+            4245,
+            -7642,
+            4096
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 3570,
+            "modulus": 4096,
+            "minimum_base": 3570,
+            "maximum_base": null
+          }
+        }
+      }
+    },
+    {
+      "repetitions": 1,
+      "trace": {
+        "path": [
+          "10001110",
+          "00011101",
+          "01101110",
+          "10011100",
+          "01101100",
+          "10011100",
+          "00111101",
+          "00111110"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                -2,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1,
+                -18,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                6,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 16,
+              "minimum_base": 18,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                57,
+                -34,
+                64
+              ],
+              "high_image_digit": [
+                29,
+                -74,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 50,
+              "modulus": 64,
+              "minimum_base": 50,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                97,
+                334,
+                256
+              ],
+              "high_image_digit": [
+                69,
+                70,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 242,
+              "modulus": 256,
+              "minimum_base": 242,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                457,
+                -2818,
+                1024
+              ],
+              "high_image_digit": [
+                333,
+                -458,
+                512
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 1024,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3441,
+                6190,
+                4096
+              ],
+              "high_image_digit": [
+                1173,
+                -3034,
+                2048
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 4096,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1369,
+                -39202,
+                16384
+              ],
+              "high_image_digit": [
+                6941,
+                18326,
+                8192
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 16384,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                50049,
+                -21234,
+                65536
+              ],
+              "high_image_digit": [
+                22757,
+                -145274,
+                32768
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 65536,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          935,
+          -944350,
+          65536
+        ],
+        "odd_accepted_domain": {
+          "residue": 0,
+          "modulus": 1,
+          "minimum_base": 1010,
+          "maximum_base": 1010
+        },
+        "word_affines": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            -18,
+            16
+          ],
+          [
+            57,
+            -98,
+            64
+          ],
+          [
+            97,
+            334,
+            256
+          ],
+          [
+            457,
+            -2818,
+            1024
+          ],
+          [
+            3441,
+            10286,
+            4096
+          ],
+          [
+            1369,
+            -39202,
+            16384
+          ],
+          [
+            50049,
+            -21234,
+            65536
+          ],
+          [
+            1369,
+            -39202,
+            16384
+          ],
+          [
+            3441,
+            6190,
+            4096
+          ],
+          [
+            457,
+            -2818,
+            1024
+          ],
+          [
+            97,
+            334,
+            256
+          ],
+          [
+            57,
+            -34,
+            64
+          ],
+          [
+            1,
+            -18,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "integer_witness": {
+          "base": 1010,
+          "width": 15,
+          "digits_most_first": [
+            253,
+            62,
+            898,
+            384,
+            448,
+            851,
+            82,
+            771,
+            82,
+            850,
+            448,
+            384,
+            899,
+            62,
+            253
+          ],
+          "value": "290888550050294814047933001940762182926196773",
+          "stages": [
+            {
+              "central_value": "292927356283571337795960601368279587077955637512",
+              "image_value": "585855860903262632782037516631509104906311294115"
+            },
+            {
+              "central_value": "592299114404243151743000140234065134902377729370364",
+              "image_value": "1183425650163562604965481654856114259804755458740730"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "repetitions": 2,
+      "trace": {
+        "path": [
+          "10001110",
+          "00011101",
+          "01101110",
+          "10011100",
+          "01101100",
+          "10011100",
+          "01101100",
+          "10011100",
+          "00111101",
+          "00111110"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                -2,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1,
+                -18,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                6,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 16,
+              "minimum_base": 18,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                57,
+                -34,
+                64
+              ],
+              "high_image_digit": [
+                29,
+                -74,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 50,
+              "modulus": 64,
+              "minimum_base": 50,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                97,
+                334,
+                256
+              ],
+              "high_image_digit": [
+                69,
+                70,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 242,
+              "modulus": 256,
+              "minimum_base": 242,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                457,
+                -2818,
+                1024
+              ],
+              "high_image_digit": [
+                333,
+                -458,
+                512
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 1024,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3441,
+                6190,
+                4096
+              ],
+              "high_image_digit": [
+                1173,
+                -3034,
+                2048
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 1010,
+              "modulus": 4096,
+              "minimum_base": 1010,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1369,
+                -31010,
+                16384
+              ],
+              "high_image_digit": [
+                6941,
+                10134,
+                8192
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 9202,
+              "modulus": 16384,
+              "minimum_base": 9202,
+              "maximum_base": null
+            }
+          }
+        ],
+        "failure": {
+          "source": {
+            "low_digit": [
+              1369,
+              -31010,
+              16384
+            ],
+            "high_image_digit": [
+              6941,
+              10134,
+              8192
+            ],
+            "carries": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "next_carries": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "failed_expression": "low_core_digit",
+          "restriction": "digit",
+          "affine_expression": [
+            66433,
+            -13042,
+            65536
+          ],
+          "domain_before_failed_restriction": {
+            "residue": 25586,
+            "modulus": 65536,
+            "minimum_base": 25586,
+            "maximum_base": null
+          }
+        }
+      }
+    }
+  ],
+  "carry_edit_ball": {
+    "initial_carries": "10011110",
+    "width": 15,
+    "maximum_changed_positions": 5,
+    "base_cutoff": null,
+    "layers": [
+      {
+        "depth": 1,
+        "states": 16,
+        "frontier_sha256": "fbf24c988f007a8705f596d0b775c1ed4ec73c324f4a54c715a924f26cff252f"
+      },
+      {
+        "depth": 2,
+        "states": 71,
+        "frontier_sha256": "77a0c4a19c605c27e003d62dbeb3f428b28281d7510aeec3d36165fae3d67a29"
+      },
+      {
+        "depth": 3,
+        "states": 276,
+        "frontier_sha256": "fb0653c258b661d0e48ba1610b02cc02670f5ba744be7a8c11d55163e7faa0f7"
+      },
+      {
+        "depth": 4,
+        "states": 1066,
+        "frontier_sha256": "32c0f13a546ff536258eb229a531976cfe71beb19e12f8060125addc90847bb3"
+      },
+      {
+        "depth": 5,
+        "states": 4177,
+        "frontier_sha256": "235907c66f2eb5acf503eb15e6e24c07d3b8c6ff840d33f2b3a24d85883dd13a"
+      },
+      {
+        "depth": 6,
+        "states": 4421,
+        "frontier_sha256": "ec4fb3d5e531639df7f2775b9824fe5a2fb9d85a7e7b8f81b0ad81a850dac2aa"
+      },
+      {
+        "depth": 7,
+        "states": 4925,
+        "frontier_sha256": "0979ab3b7db56554ab07d46e7f4f6755563ef7bd7dcf5a70be87934ac0e4f1f5"
+      }
+    ],
+    "accepted": [
+      {
+        "changed_positions": 5,
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "10011101",
+          "10011001",
+          "10011001",
+          "01100001",
+          "11000011"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                -74,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                78,
+                128
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 256,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                1057,
+                -1882,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -130,
+                512
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 0,
+              "modulus": 1,
+              "minimum_base": 26,
+              "maximum_base": 26
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3977,
+                -1002,
+                4096
+              ],
+              "high_image_digit": [
+                13,
+                -338,
+                2048
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 0,
+              "modulus": 1,
+              "minimum_base": 26,
+              "maximum_base": 26
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                12593,
+                -32506,
+                16384
+              ],
+              "high_image_digit": [
+                3925,
+                -3746,
+                8192
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 0,
+              "modulus": 1,
+              "minimum_base": 26,
+              "maximum_base": 26
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                28441,
+                -18570,
+                65536
+              ],
+              "high_image_digit": [
+                13277,
+                -50290,
+                32768
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 0,
+              "modulus": 1,
+              "minimum_base": 26,
+              "maximum_base": 26
+            }
+          }
+        ],
+        "center_equation": [
+          12239,
+          -318214,
+          65536
+        ],
+        "odd_accepted_domain": {
+          "residue": 0,
+          "modulus": 1,
+          "minimum_base": 26,
+          "maximum_base": 26
+        },
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            6,
+            64
+          ],
+          [
+            -7,
+            182,
+            256
+          ],
+          [
+            33,
+            -858,
+            1024
+          ],
+          [
+            -119,
+            3094,
+            4096
+          ],
+          [
+            12593,
+            -16122,
+            16384
+          ],
+          [
+            28441,
+            -18570,
+            65536
+          ],
+          [
+            12593,
+            -32506,
+            16384
+          ],
+          [
+            3977,
+            -1002,
+            4096
+          ],
+          [
+            1057,
+            -1882,
+            1024
+          ],
+          [
+            249,
+            -74,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "integer_witness": {
+          "base": 26,
+          "width": 15,
+          "digits_most_first": [
+            6,
+            14,
+            7,
+            0,
+            0,
+            0,
+            19,
+            11,
+            18,
+            25,
+            25,
+            25,
+            6,
+            14,
+            7
+          ],
+          "value": "422463995203200518627",
+          "stages": [
+            {
+              "central_value": "11406527723889815145128",
+              "image_value": "22874988981619670880907"
+            },
+            {
+              "central_value": "572405687724461184367838",
+              "image_value": "1101202636361005064978702"
+            }
+          ]
+        }
+      },
+      {
+        "changed_positions": 0,
+        "path": [
+          "10011110",
+          "00111100",
+          "01101100",
+          "11001000",
+          "11000000",
+          "11000001",
+          "10010110",
+          "00111001"
+        ],
+        "states": [
+          {
+            "state": {
+              "low_digit": [
+                1,
+                2,
+                4
+              ],
+              "high_image_digit": [
+                1,
+                0,
+                2
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2,
+              "modulus": 4,
+              "minimum_base": 2,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                9,
+                -10,
+                16
+              ],
+              "high_image_digit": [
+                5,
+                -2,
+                8
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 10,
+              "modulus": 16,
+              "minimum_base": 10,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                17,
+                -58,
+                64
+              ],
+              "high_image_digit": [
+                21,
+                -66,
+                32
+              ],
+              "carries": [
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 26,
+              "modulus": 64,
+              "minimum_base": 26,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                249,
+                118,
+                256
+              ],
+              "high_image_digit": [
+                61,
+                14,
+                128
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 90,
+              "modulus": 256,
+              "minimum_base": 90,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                33,
+                -1690,
+                1024
+              ],
+              "high_image_digit": [
+                5,
+                -194,
+                512
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 858,
+              "modulus": 1024,
+              "minimum_base": 858,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                3977,
+                -2346,
+                4096
+              ],
+              "high_image_digit": [
+                13,
+                -914,
+                2048
+              ],
+              "carries": [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 4096,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                8497,
+                -1594,
+                16384
+              ],
+              "high_image_digit": [
+                8021,
+                5406,
+                8192
+              ],
+              "carries": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 16384,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          },
+          {
+            "state": {
+              "low_digit": [
+                7961,
+                -65994,
+                65536
+              ],
+              "high_image_digit": [
+                9181,
+                -6834,
+                32768
+              ],
+              "carries": [
+                0,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1
+              ]
+            },
+            "domain": {
+              "residue": 2906,
+              "modulus": 65536,
+              "minimum_base": 2906,
+              "maximum_base": null
+            }
+          }
+        ],
+        "center_equation": [
+          -49,
+          142394,
+          65536
+        ],
+        "odd_accepted_domain": {
+          "residue": 0,
+          "modulus": 1,
+          "minimum_base": 2906,
+          "maximum_base": 2906
+        },
+        "word_affines": [
+          [
+            1,
+            -2,
+            4
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            33,
+            -666,
+            1024
+          ],
+          [
+            3977,
+            -2346,
+            4096
+          ],
+          [
+            8497,
+            -1594,
+            16384
+          ],
+          [
+            7961,
+            -65994,
+            65536
+          ],
+          [
+            8497,
+            -1594,
+            16384
+          ],
+          [
+            3977,
+            -2346,
+            4096
+          ],
+          [
+            33,
+            -1690,
+            1024
+          ],
+          [
+            249,
+            118,
+            256
+          ],
+          [
+            17,
+            -58,
+            64
+          ],
+          [
+            9,
+            -10,
+            16
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "integer_witness": {
+          "base": 2906,
+          "width": 15,
+          "digits_most_first": [
+            726,
+            1634,
+            771,
+            2827,
+            93,
+            2821,
+            1507,
+            352,
+            1507,
+            2821,
+            92,
+            2827,
+            771,
+            1634,
+            727
+          ],
+          "value": "2225417221111531126408252434891423938230790768192015",
+          "stages": [
+            {
+              "central_value": "6469287861771220859658121254651905232878410205879975924",
+              "image_value": "12938578785428425902509753033087528380494197467641912859"
+            },
+            {
+              "central_value": "37586573602445033652199972454557685165964783175114544555102",
+              "image_value": "75147281175936391262691321019736342482079957262410511347270"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

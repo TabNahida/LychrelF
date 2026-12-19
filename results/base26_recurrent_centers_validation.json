@@ -1,0 +1,49 @@
+{
+  "status": "base26_recurrent_centers_independently_verified",
+  "checkpoint": "results/interface_checkpoint_verification.json",
+  "checkpoint_sha256": "1562310819206ba3f5e84a857aaf4f34bb99bd932b2ac24d7fc1b216abcd04bc",
+  "preserved_non_overview_bindings": 1389,
+  "graphs": {
+    "narrow": {
+      "labelled_edges": 103,
+      "symbol_edges": 53,
+      "cyclic_component_sizes": [
+        2
+      ],
+      "infinite_path_vertices": 2,
+      "maximum_finite_rank": 5,
+      "maximum_precycle_rank": 0
+    },
+    "broad": {
+      "labelled_edges": 204,
+      "symbol_edges": 105,
+      "cyclic_component_sizes": [
+        10
+      ],
+      "infinite_path_vertices": 17,
+      "maximum_finite_rank": 6,
+      "maximum_precycle_rank": 3
+    },
+    "stripped": {
+      "labelled_edges": 204,
+      "symbol_edges": 105,
+      "cyclic_component_sizes": [
+        24
+      ],
+      "infinite_path_vertices": 31,
+      "maximum_finite_rank": 4,
+      "maximum_precycle_rank": 1
+    }
+  },
+  "small_boundary_sources": 54,
+  "literal_stripping_controls": 2808,
+  "imports_producer_arithmetic": false,
+  "narrow_fixed_growth_returns_reduce_by_one_pair": true,
+  "actual_second_pair_rigidity_counterexample": true,
+  "broad_infinite_exterior_enters_ten_vertex_scc_within_three_maps": true,
+  "broad_exterior_rigidity_asserted": false,
+  "finite_center_infinite_orbit_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base26_recurrent_centers_certificate.json.gz",
+  "certificate_sha256": "9908d02131a3796e99547da727c0aebebe574fdeb4101e2d7bc34e62c805c5db"
+}

@@ -1,0 +1,49 @@
+{
+  "status": "exact_image_radius_five_graph_audit_passed",
+  "source_sha256": "705ff9f5554f6305f718892d70d7f095098883f667bd1c629908b2bf62c01e5a",
+  "proof_document": "docs/core-exact-image-language.md",
+  "complete_negative_graphs": [
+    {
+      "base": 14,
+      "radius": 5,
+      "complete_transition_sets": 3635,
+      "all_filtered_edges_audited": 1205723,
+      "independent_dead_edge_certificates": 1202089,
+      "independent_short_image_candidates": 19657,
+      "independent_short_scalar_checks": 1512
+    },
+    {
+      "base": 20,
+      "radius": 5,
+      "complete_transition_sets": 748,
+      "all_filtered_edges_audited": 300979,
+      "independent_dead_edge_certificates": 300232,
+      "independent_short_image_candidates": 89701,
+      "independent_short_scalar_checks": 3198
+    },
+    {
+      "base": 24,
+      "radius": 5,
+      "complete_transition_sets": 531,
+      "all_filtered_edges_audited": 214095,
+      "independent_dead_edge_certificates": 213565,
+      "independent_short_image_candidates": 156793,
+      "independent_short_scalar_checks": 4606
+    },
+    {
+      "base": 36,
+      "radius": 5,
+      "complete_transition_sets": 505,
+      "all_filtered_edges_audited": 186747,
+      "independent_dead_edge_certificates": 186243,
+      "independent_short_image_candidates": 539317,
+      "independent_short_scalar_checks": 51815
+    }
+  ],
+  "positive_controls": {
+    "accepted_count_comparisons": 36,
+    "direct_words_checked": 5300,
+    "positive_accepted_words_preserved": 9
+  },
+  "scope": "All-width fixed-radius exclusions with independently regenerated forward edges, dead-end certificates, center checks, and complete phase-selected short widths. No all-period exclusion."
+}

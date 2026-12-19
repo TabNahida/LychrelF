@@ -1,0 +1,36 @@
+{
+  "status": "independent_base2906_family_validation_passed",
+  "checks": {
+    "outer_identities": 4,
+    "core_half_steps": 4,
+    "outer_scalar_states": 1860,
+    "outer_modular_order": 2530,
+    "exact_value_and_reversal_coefficient_triples": 8,
+    "coefficient_return_identities": 4,
+    "ordinary_column_transitions": 16,
+    "sample_parameters": [
+      1,
+      2,
+      7,
+      25
+    ],
+    "seed_digits": 3740
+  },
+  "independent_minimum_width_graph": {
+    "base": 2906,
+    "states_verified": 232,
+    "edges_verified": 306,
+    "minimum_core_width": 15,
+    "complete_graph": false
+  },
+  "sources_sha256": {
+    "scripts/validate_base2906_family.py": "37bb28ed0fa9c78613f446cba7fe9d2e8e1113e2d6fa3db982285a452e44223f",
+    "scripts/validate_extended_core_search.py": "a2ff5a48af6bbd78593faaeee36f370f1146e2e8032c591894ef5574e57d2714",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "scripts/core_return_automaton.py": "d11be86fa87096cd3e30f6a3ef1529e8743e97b263b4132b0ca22d9a44d767a1",
+    "results/base2906_shell_family.json": "b4442b639545c134e83453f6c4676e4ec33b6fd605d55de402d8d0ac4b2dd408",
+    "results/base2906_core_search.json": "96208c2279c8e38c69a41a581322078eb2e44cff6b53c0078d0d76a3de4c6daa",
+    "docs/base2906-smt-family.md": "cb324ba389d119c410e9fd3c2af6f2f61c3188b49a3ca7c202ad9037bc0d5466"
+  },
+  "scope": "The four exact outer equations, four core half-steps, and polynomial coefficient identities prove the stated all-k family with the documented digit domains. Finite full-word checks audit implementation."
+}

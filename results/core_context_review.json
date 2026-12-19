@@ -1,0 +1,158 @@
+{
+  "status": "passed_after_documentation_clarifications",
+  "scope": "Independent conceptual review and exact sparse polynomial/scalar checks. Root owns the separate application-column validator and implementation tests.",
+  "source_and_proof_sha256": {
+    "docs/fixed-core-contexts.md": "174e051121ef276d40a27777a102dd4285053faebbac88763d57e927c5dd7c8b",
+    "lychrelf/core_contexts.py": "047d679d643f14263246237e5a48ee6d14387dae73388f9bde7bebc12b34db11",
+    "scripts/certify_core_contexts.py": "c3d90e2599210ef7dc3db2441494409f8f0d934dc03b68f0c15ed32b5921fcc0",
+    "results/core_contexts.json": "da6676ef52081ba175e2ce40f2ba7e837c1ec30d848b4f37806330709e1b1aba",
+    "docs/universal-core-wrappers.md": "e421298d159115602022863ebc42b4363d981ea9152a91b7276f1b4901830be8",
+    "results/run_core_lifts.json": "4ae6ebca735075a07819b59a5d166f0b4378b98620eb12e8eebc354015ef1b7d",
+    "docs/core-constructor-obstructions.md": "b5dfaab96080e41bfbba4c60dc57811de8c9dc9d75fa55e91018b650b19cc910",
+    "docs/raw-plateau-acceptance.md": "cca202a2dc38755b6a89f4883a21c71f032a1e191fdb7968588732aebdb20f49",
+    "lychrelf/raw_plateau_acceptance.py": "ebfc3b1a9c74dccdeeb12906ed0d0d6d50d47413cb98e7e19c93f58faacf7c3d",
+    "tests/test_raw_plateau_acceptance.py": "25dee31e141684c96d739823fe30cde494759a353ec770c1a8f84cc82e7e389b"
+  },
+  "formal_checks": {
+    "engine": "A separate sparse integer polynomial implementation; no symbolic package or production constructor imported.",
+    "wrapper_I_free_variables": [
+      "b",
+      "B=b^ell",
+      "s=b^r",
+      "w",
+      "reverse_w",
+      "reverse_z",
+      "reverse_f"
+    ],
+    "source_elimination": "z=w+b*reverse_w+b-1-B; f=z+reverse_z+1; y=f+b*reverse_f+b-1-b*B; reverse_y=(b-1)*b*B+b*w-y-1.",
+    "wrapper_I_transition_residuals": 8,
+    "wrapper_I_context_width_identities": 10,
+    "unrestricted_half_step_defect_identities": 2,
+    "semigroup_transition_identities": 4,
+    "raw_left_composition_division": "Identity checked after multiplication by b; the two source integral quotients give the integral composed quotient."
+  },
+  "scalar_checks": {
+    "complete_context_pairs": 377,
+    "complete_composition_pairs": 35,
+    "context_kind_counts": {
+      "padding": 13,
+      "wrapper_I": 213,
+      "wrapper_II": 150,
+      "base146_additional_branch": 1
+    },
+    "base146_displayed_pairs": 5,
+    "base146_displayed_core_transitions": 4
+  },
+  "wrapper_II_counterexample": {
+    "valid_source": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "extension": 0,
+    "half_width": 7,
+    "scalar_history": [
+      {
+        "phase": 0,
+        "a": 37,
+        "c": 45,
+        "raw_left_numerator": 90
+      },
+      {
+        "phase": 1,
+        "a": 45,
+        "c": 82,
+        "raw_left_numerator": null
+      },
+      {
+        "phase": 2,
+        "a": 82,
+        "c": 45,
+        "raw_left_numerator": 135
+      }
+    ],
+    "failure": "Second raw left numerator is 135, so integrality fails."
+  },
+  "mathematical_findings": [
+    "The defect expansions and four-transition closure have the stated signs and powers.",
+    "Legal concatenation targets imply every source-dependent intermediate is nonnegative and fits its required fixed width; leading zeros cause no exception.",
+    "The certificate requires n>=1,k>=1,b>=2. Empty L,R are allowed and represent padding, not identity.",
+    "Composition orders are left A_i A_i_prime and right B_i_prime B_i. Their widths add, all four update identities hold, and associativity follows from word concatenation.",
+    "Wrapper I has a formal all-source proof: all eight context equations vanish after exact substitution of the source equations; every displayed context has width 2ell+r+3.",
+    "Wrapper II is correctly treated as a finite tested subpopulation, with its failed universal claim explicitly rejected."
+  ],
+  "documentation_corrections": [
+    {
+      "section": "4",
+      "change": "Removed the undefined expression aa_p+c_p and stated the two segment values directly."
+    },
+    {
+      "section": "4",
+      "change": "Qualified padding=Phi^2 as an identity on returning cores, rather than arbitrary raw words."
+    }
+  ],
+  "remaining_issues": [],
+  "review_check_source_sha256": "378bd428d2dceda9eb57413d2ca0e6f78ca8ed3f2adfffb44a31f64a5c4ed56f",
+  "related_conceptual_reviews": {
+    "base146_constructor_obstruction": {
+      "proof_document": "docs/core-constructor-obstructions.md",
+      "sections_reviewed": "5, 6, and 7",
+      "status": "passed_no_correction",
+      "findings": [
+        "The endpoint map 37->73->0 and padding commutation give the stated unique Phi-root form; stripping is unambiguous because primitive and once-shifted endpoint classes do not begin with 145.",
+        "For an outer source Phi^(2q)(V), stripping q pairs leaves V 0^q H M^q V. For Phi^(2q+1)(V), using phase 2 then stripping one further pair leaves V 0^(q+1) H_prime M^(q+1) V.",
+        "All cited nonempty run constructions and both wrapper types have the two disjoint source copies in phases 0 and 2. Their positive separating width makes the surviving border proper.",
+        "In U_r the pair (36,82) occurs only initially, and the final digit 37 differs from the first digit 36. Thus every U_r is unbordered, primitive, and distinguished by width.",
+        "The no-finite-seed conclusion follows for exactly the listed operations; it does not rule out the new asymmetric context operation or the finite auxiliary grammar."
+      ],
+      "scope": "Conceptual review of the normal-form and obstruction proof, assuming the separately validated complete literal grammar; no repeat of that graph audit."
+    },
+    "raw_plateau_acceptance": {
+      "proof_document": "docs/raw-plateau-acceptance.md",
+      "sections_reviewed": "3 and 4, with center conventions checked against Section 5",
+      "status": "passed_no_correction",
+      "findings": [
+        "Every delayed predecessor digit must either be its single center or participate in a first opposite pair. Empty and one-digit output centers select these same two cases respectively.",
+        "Recursive child replacement preserves the entire remaining word language by induction in predecessor depth, including empty-center acceptance.",
+        "A branch is discarded only when neither necessary predecessor continuation can survive. Non-DEAD is used as a conservative possibility, never as a claim of coaccessibility.",
+        "The separate DEAD=False marker is never confused by identity checks with the valid initial None sentinel; the public step translates proven emptiness back to its existing None rejection contract."
+      ],
+      "tests_owned": "tests/test_raw_plateau_acceptance.py",
+      "test_result": {
+        "tests": 5,
+        "status": "passed",
+        "complete_scalar_targets": 29079,
+        "accepted_center_parities": [
+          0,
+          1
+        ],
+        "state_and_time_cap_controls": true,
+        "primary_graph": [
+          52,
+          50,
+          9,
+          10
+        ]
+      },
+      "scope": "Targeted tests and conceptual pruning proof. No changes to frozen production sources or previous certificates."
+    }
+  },
+  "review_check_source": "scripts/review_core_contexts.py"
+}

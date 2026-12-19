@@ -1,0 +1,54 @@
+{
+  "status": "independent_buffer_arithmetic_and_finite_control_audit_passed",
+  "checks": {
+    "small_arithmetic": {
+      "parameter_cases": 1256,
+      "complete_period_insertion_lengths_checked": 53560
+    },
+    "finite_forward_control": {
+      "integer_raw_maps": 128,
+      "nonseed_states_compared": 129,
+      "complete_first_phase_insertion_period_checked": 628705,
+      "common_successful_insertion_classes": 385,
+      "stable_phases_and_depths": [
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ],
+        [
+          11,
+          3
+        ],
+        [
+          12,
+          1
+        ]
+      ],
+      "arbitrary_depth_conclusion": false
+    },
+    "restricted_predecessor": {
+      "one_flank_candidates_checked": 3267,
+      "matches": 0,
+      "general_nonmembership_inferred": false
+    }
+  },
+  "sources_and_artifacts_sha256": {
+    "results/uniform_buffer_arithmetic.json": "84bc5ae24b7ac629f9161dbe99e613e3b8b022dc2d1ce8025b6ac9158f53b510",
+    "scripts/validate_uniform_buffer_arithmetic.py": "f048485ce8178eed75035eb12e51030d1765d0b2fef3d7fa0179547d1dedf73d",
+    "scripts/validate_raw_plateau_completion.py": "dcab4ff5123a35b093ed46009e42fac21b0f7cb564cf038a1e2bca2805b4f63a",
+    "docs/uniform-buffer-arithmetic.md": "082b2800b61007819c0dbade8bda38956534d997554efffc78a99009b2d9b580"
+  },
+  "scope": "Exact finite arithmetic and scalar witnesses audit the documented algebraic theorems; no arbitrary-depth or infinite-orbit inference."
+}

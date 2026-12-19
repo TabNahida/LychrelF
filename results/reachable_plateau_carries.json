@@ -1,0 +1,953 @@
+{
+  "proof_document": "docs/reachable-plateau-carries.md",
+  "source_sha256": "fe24494d10441866ec13e7b49366ff40ea4191a27c49531b2541dfe42328bfa9",
+  "source": "results/one_digit_plateaus.json.gz",
+  "reachable_history_counterexamples": [
+    {
+      "base": 1634,
+      "earlier_step": 5344,
+      "later_step": 5345,
+      "identical_endpoint_history_states": 2358,
+      "compressed_width_modulus": 1,
+      "earlier_drive": 1,
+      "later_drive": 0,
+      "constant_endpoint_pair": [
+        1630,
+        1
+      ]
+    },
+    {
+      "base": 1634,
+      "earlier_step": 5343,
+      "later_step": 5345,
+      "identical_endpoint_history_states": 2357,
+      "compressed_width_modulus": 2,
+      "earlier_drive": 1,
+      "later_drive": 0,
+      "constant_endpoint_pair": [
+        1630,
+        1
+      ]
+    },
+    {
+      "base": 1634,
+      "earlier_step": 5341,
+      "later_step": 5345,
+      "identical_endpoint_history_states": 2355,
+      "compressed_width_modulus": 4,
+      "earlier_drive": 1,
+      "later_drive": 0,
+      "constant_endpoint_pair": [
+        1630,
+        1
+      ]
+    },
+    {
+      "base": 1634,
+      "earlier_step": 5337,
+      "later_step": 5345,
+      "identical_endpoint_history_states": 2351,
+      "compressed_width_modulus": 8,
+      "earlier_drive": 1,
+      "later_drive": 0,
+      "constant_endpoint_pair": [
+        1630,
+        1
+      ]
+    },
+    {
+      "base": 1634,
+      "earlier_step": 5329,
+      "later_step": 5345,
+      "identical_endpoint_history_states": 2343,
+      "compressed_width_modulus": 16,
+      "earlier_drive": 1,
+      "later_drive": 0,
+      "constant_endpoint_pair": [
+        1630,
+        1
+      ]
+    }
+  ],
+  "scope": "Only the previously saved finite Q021 prefixes are analyzed. Opposite-sum quotient identities are all-width; observed drive restrictions and history lower bounds are finite-orbit statements. Relaxed inner forcing loops do not establish reachability or infinite continuation.",
+  "rows": [
+    {
+      "base": 14,
+      "maps_analyzed": 55,
+      "maximum_steps": 55,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 22,
+        "1": 32,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 52,
+        "2": 1
+      },
+      "longest_stable_boundary_runs": [
+        {
+          "start": 25,
+          "end": 33,
+          "length": 9,
+          "value": [
+            10,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 13,
+          "end": 18,
+          "length": 6,
+          "value": [
+            10,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 3,
+          "end": 4,
+          "length": 2,
+          "value": [
+            10,
+            1
+          ],
+          "last_drive": 0
+        }
+      ],
+      "stable_steps": 17,
+      "stable_exit_steps": [
+        4,
+        18,
+        33
+      ],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 17,
+          "repeats": 37,
+          "conflicts_against_first_occurrence": 9,
+          "first_conflicting_steps": [
+            3,
+            4
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 21,
+          "repeats": 32,
+          "conflicts_against_first_occurrence": 17,
+          "first_conflicting_steps": [
+            4,
+            14
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 30,
+          "repeats": 21,
+          "conflicts_against_first_occurrence": 7,
+          "first_conflicting_steps": [
+            4,
+            14
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 42,
+          "repeats": 5,
+          "conflicts_against_first_occurrence": 3,
+          "first_conflicting_steps": [
+            18,
+            30
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 39,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 23,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 42,
+          "repeats": 12,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 54,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 26,
+      "maps_analyzed": 5,
+      "maximum_steps": 5,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 2,
+        "1": 2,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 3
+      },
+      "longest_stable_boundary_runs": [],
+      "stable_steps": 0,
+      "stable_exit_steps": [],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 4,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 3,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 1,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 0,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 0,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 0,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 4,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 4,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 170,
+      "maps_analyzed": 544,
+      "maximum_steps": 544,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 289,
+        "1": 254,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 537,
+        "2": 5
+      },
+      "longest_stable_boundary_runs": [],
+      "stable_steps": 0,
+      "stable_exit_steps": [],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 205,
+          "repeats": 338,
+          "conflicts_against_first_occurrence": 111,
+          "first_conflicting_steps": [
+            4,
+            7
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 262,
+          "repeats": 280,
+          "conflicts_against_first_occurrence": 102,
+          "first_conflicting_steps": [
+            15,
+            32
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 374,
+          "repeats": 166,
+          "conflicts_against_first_occurrence": 60,
+          "first_conflicting_steps": [
+            23,
+            47
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 499,
+          "repeats": 37,
+          "conflicts_against_first_occurrence": 10,
+          "first_conflicting_steps": [
+            143,
+            169
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 525,
+          "repeats": 3,
+          "conflicts_against_first_occurrence": 2,
+          "first_conflicting_steps": [
+            123,
+            269
+          ]
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 512,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 538,
+          "repeats": 5,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 543,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 326,
+      "maps_analyzed": 4542,
+      "maximum_steps": 4542,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 1982,
+        "1": 2559,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 4523,
+        "2": 17
+      },
+      "longest_stable_boundary_runs": [
+        {
+          "start": 3218,
+          "end": 3391,
+          "length": 174,
+          "value": [
+            322,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 1607,
+          "end": 1748,
+          "length": 142,
+          "value": [
+            322,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 456,
+          "end": 594,
+          "length": 139,
+          "value": [
+            322,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 3877,
+          "end": 4006,
+          "length": 130,
+          "value": [
+            322,
+            1
+          ],
+          "last_drive": 0
+        }
+      ],
+      "stable_steps": 585,
+      "stable_exit_steps": [
+        594,
+        1748,
+        3391,
+        4006
+      ],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 539,
+          "repeats": 4002,
+          "conflicts_against_first_occurrence": 1028,
+          "first_conflicting_steps": [
+            21,
+            27
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 799,
+          "repeats": 3741,
+          "conflicts_against_first_occurrence": 953,
+          "first_conflicting_steps": [
+            21,
+            27
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 1459,
+          "repeats": 3079,
+          "conflicts_against_first_occurrence": 730,
+          "first_conflicting_steps": [
+            33,
+            88
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 2858,
+          "repeats": 1676,
+          "conflicts_against_first_occurrence": 342,
+          "first_conflicting_steps": [
+            27,
+            147
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 3887,
+          "repeats": 639,
+          "conflicts_against_first_occurrence": 31,
+          "first_conflicting_steps": [
+            79,
+            296
+          ]
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 4000,
+          "repeats": 510,
+          "conflicts_against_first_occurrence": 7,
+          "first_conflicting_steps": [
+            487,
+            594
+          ]
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 4100,
+          "repeats": 441,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 4534,
+          "repeats": 7,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 1010,
+      "maps_analyzed": 3758,
+      "maximum_steps": 3758,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 813,
+        "1": 2944,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 3752,
+        "2": 4
+      },
+      "longest_stable_boundary_runs": [
+        {
+          "start": 1856,
+          "end": 3698,
+          "length": 1843,
+          "value": [
+            1006,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 1132,
+          "end": 1387,
+          "length": 256,
+          "value": [
+            1006,
+            1
+          ],
+          "last_drive": 0
+        }
+      ],
+      "stable_steps": 2099,
+      "stable_exit_steps": [
+        1387,
+        3698
+      ],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 773,
+          "repeats": 2984,
+          "conflicts_against_first_occurrence": 296,
+          "first_conflicting_steps": [
+            5,
+            11
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 946,
+          "repeats": 2810,
+          "conflicts_against_first_occurrence": 234,
+          "first_conflicting_steps": [
+            11,
+            21
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 1237,
+          "repeats": 2517,
+          "conflicts_against_first_occurrence": 133,
+          "first_conflicting_steps": [
+            84,
+            127
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 1539,
+          "repeats": 2211,
+          "conflicts_against_first_occurrence": 38,
+          "first_conflicting_steps": [
+            42,
+            148
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 1655,
+          "repeats": 2087,
+          "conflicts_against_first_occurrence": 4,
+          "first_conflicting_steps": [
+            606,
+            1006
+          ]
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 1673,
+          "repeats": 2053,
+          "conflicts_against_first_occurrence": 3,
+          "first_conflicting_steps": [
+            1163,
+            1387
+          ]
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 2351,
+          "repeats": 1406,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 3319,
+          "repeats": 438,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 1106,
+      "maps_analyzed": 2589,
+      "maximum_steps": 2589,
+      "status": "plateau_exit",
+      "drive_counts": {
+        "0": 899,
+        "1": 1689,
+        "None": 1
+      },
+      "drive_decisive_depths": {
+        "None": 2,
+        "1": 2585,
+        "2": 2
+      },
+      "longest_stable_boundary_runs": [
+        {
+          "start": 950,
+          "end": 1637,
+          "length": 688,
+          "value": [
+            1102,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 572,
+          "end": 667,
+          "length": 96,
+          "value": [
+            1102,
+            1
+          ],
+          "last_drive": 0
+        }
+      ],
+      "stable_steps": 784,
+      "stable_exit_steps": [
+        667,
+        1637
+      ],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 862,
+          "repeats": 1726,
+          "conflicts_against_first_occurrence": 332,
+          "first_conflicting_steps": [
+            19,
+            60
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 1055,
+          "repeats": 1532,
+          "conflicts_against_first_occurrence": 268,
+          "first_conflicting_steps": [
+            19,
+            60
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 1358,
+          "repeats": 1227,
+          "conflicts_against_first_occurrence": 156,
+          "first_conflicting_steps": [
+            21,
+            71
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 1689,
+          "repeats": 892,
+          "conflicts_against_first_occurrence": 32,
+          "first_conflicting_steps": [
+            75,
+            292
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 1790,
+          "repeats": 783,
+          "conflicts_against_first_occurrence": 6,
+          "first_conflicting_steps": [
+            587,
+            667
+          ]
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 1815,
+          "repeats": 742,
+          "conflicts_against_first_occurrence": 3,
+          "first_conflicting_steps": [
+            603,
+            667
+          ]
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 2328,
+          "repeats": 260,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 2588,
+          "repeats": 0,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    },
+    {
+      "base": 1634,
+      "maps_analyzed": 8190,
+      "maximum_steps": 8190,
+      "status": "unresolved_saved_cap",
+      "drive_counts": {
+        "0": 1791,
+        "1": 6399
+      },
+      "drive_decisive_depths": {
+        "None": 1,
+        "1": 8184,
+        "2": 5
+      },
+      "longest_stable_boundary_runs": [
+        {
+          "start": 2987,
+          "end": 5345,
+          "length": 2359,
+          "value": [
+            1630,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 543,
+          "end": 1443,
+          "length": 901,
+          "value": [
+            1630,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 1794,
+          "end": 2512,
+          "length": 719,
+          "value": [
+            1630,
+            1
+          ],
+          "last_drive": 0
+        },
+        {
+          "start": 7879,
+          "end": 8189,
+          "length": 311,
+          "value": [
+            1630,
+            1
+          ],
+          "last_drive": 1
+        },
+        {
+          "start": 7218,
+          "end": 7473,
+          "length": 256,
+          "value": [
+            1630,
+            1
+          ],
+          "last_drive": 0
+        }
+      ],
+      "stable_steps": 4546,
+      "stable_exit_steps": [
+        1443,
+        2512,
+        5345,
+        7473
+      ],
+      "projection_checks": [
+        {
+          "history_states": 1,
+          "boundary_radius": 1,
+          "distinct_contexts": 1340,
+          "repeats": 6850,
+          "conflicts_against_first_occurrence": 653,
+          "first_conflicting_steps": [
+            8,
+            16
+          ]
+        },
+        {
+          "history_states": 2,
+          "boundary_radius": 1,
+          "distinct_contexts": 1665,
+          "repeats": 6524,
+          "conflicts_against_first_occurrence": 553,
+          "first_conflicting_steps": [
+            8,
+            16
+          ]
+        },
+        {
+          "history_states": 4,
+          "boundary_radius": 1,
+          "distinct_contexts": 2259,
+          "repeats": 5928,
+          "conflicts_against_first_occurrence": 379,
+          "first_conflicting_steps": [
+            19,
+            129
+          ]
+        },
+        {
+          "history_states": 8,
+          "boundary_radius": 1,
+          "distinct_contexts": 3070,
+          "repeats": 5113,
+          "conflicts_against_first_occurrence": 146,
+          "first_conflicting_steps": [
+            19,
+            129
+          ]
+        },
+        {
+          "history_states": 16,
+          "boundary_radius": 1,
+          "distinct_contexts": 3575,
+          "repeats": 4600,
+          "conflicts_against_first_occurrence": 23,
+          "first_conflicting_steps": [
+            80,
+            352
+          ]
+        },
+        {
+          "history_states": 32,
+          "boundary_radius": 1,
+          "distinct_contexts": 3704,
+          "repeats": 4455,
+          "conflicts_against_first_occurrence": 9,
+          "first_conflicting_steps": [
+            574,
+            1443
+          ]
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 2,
+          "distinct_contexts": 4840,
+          "repeats": 3350,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        },
+        {
+          "history_states": 1,
+          "boundary_radius": 3,
+          "distinct_contexts": 7738,
+          "repeats": 452,
+          "conflicts_against_first_occurrence": 0,
+          "first_conflicting_steps": null
+        }
+      ]
+    }
+  ],
+  "full_records": "results/reachable_plateau_carries.json.gz"
+}

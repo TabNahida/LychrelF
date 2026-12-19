@@ -1,0 +1,41 @@
+{
+  "status": "independent_short_block_growth_audit_passed",
+  "source_sha256": "970ad05a78852f4cf32a6248cab3eab8b533ee0958f2d79436901b8642d94ad2",
+  "imports_package_implementation": false,
+  "rows": [
+    {
+      "base": 2,
+      "local_width": 3,
+      "lower_mean": "1/2",
+      "upper_mean": "5/6"
+    },
+    {
+      "base": 2,
+      "local_width": 5,
+      "lower_mean": "1/2",
+      "upper_mean": "4/5"
+    },
+    {
+      "base": 3,
+      "local_width": 3,
+      "lower_mean": "6/11",
+      "upper_mean": "2/3"
+    },
+    {
+      "base": 3,
+      "local_width": 4,
+      "lower_mean": "5/9",
+      "upper_mean": "5/8"
+    },
+    {
+      "base": 4,
+      "local_width": 2,
+      "lower_mean": "1/3",
+      "upper_mean": "3/5"
+    }
+  ],
+  "complete_local_potential_inequalities": 22384,
+  "tight_exterior_witness_steps": 68,
+  "bulk_scalar_failure_witness_steps": 28,
+  "scope": "Complete finite-block inequalities and matching witness means; no claim that a witness is a realizable infinite numeral trajectory."
+}

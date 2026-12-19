@@ -1,0 +1,157 @@
+{
+  "status": "passed",
+  "complete_variable_lifts": [
+    [
+      1,
+      4,
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      4,
+      16,
+      4,
+      6
+    ],
+    [
+      3,
+      16,
+      84,
+      7,
+      18
+    ],
+    [
+      4,
+      28,
+      405,
+      15,
+      50
+    ],
+    [
+      5,
+      60,
+      1152,
+      24,
+      118
+    ],
+    [
+      6,
+      96,
+      3190,
+      39,
+      223
+    ],
+    [
+      7,
+      156,
+      7427,
+      59,
+      425
+    ],
+    [
+      8,
+      236,
+      14251,
+      70,
+      747
+    ]
+  ],
+  "finite_width_zero_gap_languages": [
+    [
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      6,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      17,
+      0,
+      4,
+      1
+    ],
+    [
+      4,
+      44,
+      0,
+      6,
+      1
+    ],
+    [
+      5,
+      98,
+      0,
+      8,
+      1
+    ],
+    [
+      6,
+      172,
+      0,
+      10,
+      1
+    ],
+    [
+      7,
+      282,
+      0,
+      12,
+      1
+    ],
+    [
+      8,
+      366,
+      1,
+      14,
+      1
+    ],
+    [
+      9,
+      474,
+      1,
+      16,
+      1
+    ],
+    [
+      10,
+      623,
+      1,
+      18,
+      1
+    ],
+    [
+      11,
+      704,
+      3,
+      20,
+      1
+    ],
+    [
+      12,
+      896,
+      5,
+      22,
+      1
+    ]
+  ],
+  "projection_samples_checked": 63,
+  "projected_raw_edges_checked": 6048,
+  "symbolic_residue_rows_checked": 7,
+  "actual_integer_gap_pair_cases_checked": 1533,
+  "caps_independently_reproduced": [
+    "variable lift r=9",
+    "zero-state closure r=13"
+  ],
+  "source_bindings_checked": 15,
+  "certificate_sha256": "ee8b0fb581ad8b40951b501627ce5e5aa46f66369b9f3895626bf5aa2c8483aa"
+}

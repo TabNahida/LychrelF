@@ -1,0 +1,27 @@
+{
+  "status": "quotient_outer_family_and_all_width_core_exclusion_verified",
+  "outer_controls": {
+    "outer_samples": 7,
+    "earlier_exponent_checks": 315,
+    "original_outer_equations": 28
+  },
+  "complete_core_graph": {
+    "symbolic_states": 48,
+    "all_carry_assignments_checked": 12288,
+    "complete_symbolic_edges": 48,
+    "odd_and_even_acceptances": 0
+  },
+  "base26_positive_control": [
+    6,
+    14,
+    7
+  ],
+  "sources_sha256": {
+    "results/quotient_outer_family.json": "8740fd021940ef689206bedf236fab2bfac9072e71792a52c5fd1b679c9d5aa2",
+    "results/quotient_core_obstruction.json": "cd23ce1c6f46f8706d01d4575c8ce08dfe34b744cb6e2cbebde8d9892fc3668d",
+    "scripts/validate_quotient_outer_family.py": "9cf884415b98cbe971d649ac759dfc188ba93e9f0a6f5cfb2c276ce24e610e63",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "docs/quotient-outer-family.md": "ceecd346e8cd505a28d4486f861980da8561c4125c283ef515dbd9e7b55f7f09"
+  },
+  "scope": "General outer-family theorem uses the documented size and divisibility proof. The complete symbolic graph excludes every width for b=26 modulo128, b>=154; base26 remains positive. Finite sample probes are not extrapolated."
+}

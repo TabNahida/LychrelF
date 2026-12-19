@@ -1,0 +1,109 @@
+{
+  "status": "independent_wrapper_concept_and_displayed_expansion_review_passed",
+  "issues_found": [],
+  "documentation_edits_required": false,
+  "displayed_phase_zero_expansions": {
+    "C_I": "Verified as an exact identity in twelve independent variables by positional segment sums, without source-equation substitution.",
+    "C_I_star": "Verified as an exact identity using left segment powers for the reversed value.",
+    "C_II": "Verified as an exact identity with independent outer and inner widths and run power.",
+    "identities_checked": 3
+  },
+  "conceptual_review": [
+    "The two source chains may have unrelated widths but must be valid in the same integer base b>=2.",
+    "All eight source defects vanish independently; the free twenty-variable residual identities impose no equality of source widths or any restriction on nonnegative run extension.",
+    "Literal digits, digitwise complements, and exact-width concatenation prove every partial-map domain once the sequential residual identities are imposed.",
+    "The shifted chain Phi(S)=(F,Y,MW0,0ZM) has the stated widths and closes to MF0 by the original four source equations.",
+    "Both specializations to the earlier insertion operators have width 5ell+7.",
+    "Shape validation in the public functions deliberately does not certify the source equations; this caller precondition is documented.",
+    "The result preserves internal core returns, with no standalone canonical-integer Lychrel claim, new accepting-base claim, unique history claim, or ordinary-orbit separation claim."
+  ],
+  "independent_formal_audit": {
+    "free_variables": [
+      "b",
+      "B",
+      "Q",
+      "u",
+      "w",
+      "rw",
+      "rz",
+      "rf",
+      "v",
+      "rv",
+      "rd",
+      "re"
+    ],
+    "identities": [
+      {
+        "kind": "I",
+        "phase": 0,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 1,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 2,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 3,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 0,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 1,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 2,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 3,
+        "residual_zero": true
+      }
+    ],
+    "radix": 16,
+    "maximum_tracked_degrees": [
+      9,
+      4,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "method": "Substitute both source chains, parse independent literal token templates, reverse the segment order, and compare exact univariate-encoded polynomials."
+  },
+  "existing_finite_audit_reviewed_without_rerunning": {
+    "constructed_chains_checked": 8154,
+    "column_transitions_checked": 32616,
+    "constructed_digits_checked": 1741596,
+    "source_chain_column_transitions_checked": 284,
+    "complete_requested_pair_and_extension_population_checked": true
+  },
+  "sources_sha256": {
+    "lychrelf/core_wrappers.py": "1a831efbbce4582ee826ac49af62e73a1dd2471b823ae8193e4a654d8637b41b",
+    "docs/universal-core-wrappers.md": "e421298d159115602022863ebc42b4363d981ea9152a91b7276f1b4901830be8",
+    "scripts/certify_core_wrappers.py": "8e03f0f628e12605f6b0d96aaf61b3a5af5825d6cb6bf1ff6a25f045ae669d39",
+    "scripts/validate_core_wrappers.py": "be80b1443b9862a686deb78f60813fb6a1f411b834f1034e723b83ac489cc649",
+    "results/core_wrappers.json": "66d07c9e1cdd4e1ef4e1a97a2cb346625584ab7067767e1987ef7192659aa19f",
+    "results/core_wrapper_validation.json": "8735f734ad27d6b3d735f2af49de4c5ed7bd7b1faa47ed2fdded164165492e98"
+  }
+}

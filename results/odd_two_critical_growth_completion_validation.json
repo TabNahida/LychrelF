@@ -1,0 +1,1104 @@
+{
+  "status": "odd_two_critical_growth_completion_independently_verified",
+  "mathematical_implication_from_complete_first_pulse_extinction_reviewed": true,
+  "independent_review_result": "PASS; no blocking mathematical or certificate finding",
+  "premise_E_is_required": true,
+  "unbounded_premise_E_established_by_this_checker": false,
+  "all_width_depth_bound": "S-depth>=d>=1 implies n>=2L+(2L-3)(d-1)",
+  "minimum_initial_width_for_any_S_occurrence": "2L",
+  "conditional_first_entry_maps": 3,
+  "loss_and_recovery_excluded": true,
+  "mixed_positive_S_block_growth_cycles_excluded": true,
+  "arbitrary_auxiliary_termination_asserted": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "finite_controls_used_as_unbounded_proof": false,
+  "imports_new_author_implementation": false,
+  "iterative_subset_and_DAG_traversal": true,
+  "recursive_predecessor_or_cardinality_methods_called": false,
+  "summary": {
+    "control_bases": 3,
+    "necessary_interval_exclusions": 24,
+    "necessary_pullbacks": 51,
+    "actual_short_width_horizons": 12,
+    "actual_finite_pullbacks": 30,
+    "certificate_nodes": 181033,
+    "iterative_subset_states": 585884,
+    "iterative_subset_transitions": 1290986,
+    "processed_pair_layers": 109455,
+    "mutation_rejections": 5,
+    "author_source_bindings_checked": 13
+  },
+  "mutation_rejections": [
+    "missing_fourth_horizon",
+    "missing_first_site_length_one_selection",
+    "changed_stationary_symbol",
+    "incorrect_short_source_width",
+    "incorrect_complete_language_count"
+  ],
+  "controls": [
+    {
+      "base": 887,
+      "L": 204,
+      "critical_sites": [
+        [
+          12,
+          -1
+        ],
+        [
+          114,
+          1
+        ]
+      ],
+      "first_critical_label": "A",
+      "relative_root_phase_parity": 0,
+      "first_pulse_prefix_equal_before_second_modification": true,
+      "necessary_exclusions": [
+        {
+          "interval_lengths": [
+            0,
+            1
+          ],
+          "depth": 3,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 502,
+          "word_count_bit_lengths": [
+            1,
+            202,
+            0,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 585,
+              "subset_transitions": 1156,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 1606,
+              "subset_transitions": 3736,
+              "processed_pair_layers": 143
+            },
+            {
+              "subset_states": 0,
+              "subset_transitions": 0,
+              "processed_pair_layers": 0
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            0,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 415,
+          "word_count_bit_lengths": [
+            1,
+            202,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 409,
+              "subset_transitions": 808,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 1353,
+              "subset_transitions": 3094,
+              "processed_pair_layers": 119
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 604,
+          "word_count_bit_lengths": [
+            1,
+            202,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 787,
+              "subset_transitions": 1558,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 295,
+              "subset_transitions": 676,
+              "processed_pair_layers": 41
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 608,
+          "word_count_bit_lengths": [
+            1,
+            201,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 789,
+              "subset_transitions": 1558,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 295,
+              "subset_transitions": 676,
+              "processed_pair_layers": 41
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 602,
+          "word_count_bit_lengths": [
+            1,
+            201,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 784,
+              "subset_transitions": 1550,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 295,
+              "subset_transitions": 676,
+              "processed_pair_layers": 41
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 415,
+          "word_count_bit_lengths": [
+            1,
+            202,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 409,
+              "subset_transitions": 808,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 100,
+              "subset_transitions": 190,
+              "processed_pair_layers": 17
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 503,
+          "word_count_bit_lengths": [
+            1,
+            201,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 586,
+              "subset_transitions": 1156,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 100,
+              "subset_transitions": 190,
+              "processed_pair_layers": 17
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 416,
+          "word_count_bit_lengths": [
+            1,
+            201,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 409,
+              "subset_transitions": 806,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 100,
+              "subset_transitions": 190,
+              "processed_pair_layers": 17
+            }
+          ]
+        }
+      ],
+      "short_source_horizons": [
+        {
+          "maps": 1,
+          "source_width": 407,
+          "target_width": 408,
+          "target_radial_words": 1,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 206,
+          "word_count_bit_lengths": [
+            1,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 407,
+              "subset_transitions": 806,
+              "processed_pair_layers": 203
+            }
+          ]
+        },
+        {
+          "maps": 2,
+          "source_width": 407,
+          "target_width": 409,
+          "target_radial_words": 887,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 415,
+          "word_count_bit_lengths": [
+            10,
+            203,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 409,
+              "subset_transitions": 810,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 2343,
+              "subset_transitions": 5402,
+              "processed_pair_layers": 203
+            }
+          ]
+        },
+        {
+          "maps": 3,
+          "source_width": 407,
+          "target_width": 410,
+          "target_radial_words": 1773,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 1031,
+          "word_count_bit_lengths": [
+            11,
+            212,
+            204,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 409,
+              "subset_transitions": 810,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 2351,
+              "subset_transitions": 5418,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 2705,
+              "subset_transitions": 6182,
+              "processed_pair_layers": 203
+            }
+          ]
+        },
+        {
+          "maps": 4,
+          "source_width": 407,
+          "target_width": 411,
+          "target_radial_words": 1572651,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 1842,
+          "word_count_bit_lengths": [
+            21,
+            213,
+            214,
+            204,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 1297,
+              "subset_transitions": 2584,
+              "processed_pair_layers": 205
+            },
+            {
+              "subset_states": 2351,
+              "subset_transitions": 5418,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 3057,
+              "subset_transitions": 7014,
+              "processed_pair_layers": 204
+            },
+            {
+              "subset_states": 2705,
+              "subset_transitions": 6182,
+              "processed_pair_layers": 203
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "base": 3327,
+      "L": 2220,
+      "critical_sites": [
+        [
+          449,
+          1
+        ],
+        [
+          1559,
+          -1
+        ]
+      ],
+      "first_critical_label": "D",
+      "relative_root_phase_parity": 1,
+      "first_pulse_prefix_equal_before_second_modification": true,
+      "necessary_exclusions": [
+        {
+          "interval_lengths": [
+            0,
+            1
+          ],
+          "depth": 3,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 5105,
+          "word_count_bit_lengths": [
+            1,
+            2218,
+            0,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5759,
+              "subset_transitions": 11504,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 15204,
+              "subset_transitions": 34920,
+              "processed_pair_layers": 1572
+            },
+            {
+              "subset_states": 0,
+              "subset_transitions": 0,
+              "processed_pair_layers": 0
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            0,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 4447,
+          "word_count_bit_lengths": [
+            1,
+            2218,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4441,
+              "subset_transitions": 8872,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 15143,
+              "subset_transitions": 34774,
+              "processed_pair_layers": 1564
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 6215,
+          "word_count_bit_lengths": [
+            1,
+            2218,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 7977,
+              "subset_transitions": 15938,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1787,
+              "subset_transitions": 3632,
+              "processed_pair_layers": 462
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 6219,
+          "word_count_bit_lengths": [
+            1,
+            2217,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 7979,
+              "subset_transitions": 15938,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1787,
+              "subset_transitions": 3632,
+              "processed_pair_layers": 462
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 6213,
+          "word_count_bit_lengths": [
+            1,
+            2217,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 7974,
+              "subset_transitions": 15930,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1787,
+              "subset_transitions": 3632,
+              "processed_pair_layers": 462
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 4447,
+          "word_count_bit_lengths": [
+            1,
+            2218,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4441,
+              "subset_transitions": 8872,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1778,
+              "subset_transitions": 3598,
+              "processed_pair_layers": 454
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 5106,
+          "word_count_bit_lengths": [
+            1,
+            2217,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5760,
+              "subset_transitions": 11504,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1778,
+              "subset_transitions": 3598,
+              "processed_pair_layers": 454
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 4448,
+          "word_count_bit_lengths": [
+            1,
+            2217,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4441,
+              "subset_transitions": 8870,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 1778,
+              "subset_transitions": 3598,
+              "processed_pair_layers": 454
+            }
+          ]
+        }
+      ],
+      "short_source_horizons": [
+        {
+          "maps": 1,
+          "source_width": 4439,
+          "target_width": 4440,
+          "target_radial_words": 1,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 2222,
+          "word_count_bit_lengths": [
+            1,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4439,
+              "subset_transitions": 8870,
+              "processed_pair_layers": 2219
+            }
+          ]
+        },
+        {
+          "maps": 2,
+          "source_width": 4439,
+          "target_width": 4441,
+          "target_radial_words": 3327,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 4447,
+          "word_count_bit_lengths": [
+            12,
+            2219,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4441,
+              "subset_transitions": 8874,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 22997,
+              "subset_transitions": 53162,
+              "processed_pair_layers": 2219
+            }
+          ]
+        },
+        {
+          "maps": 3,
+          "source_width": 4439,
+          "target_width": 4442,
+          "target_radial_words": 6653,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 10674,
+          "word_count_bit_lengths": [
+            13,
+            2230,
+            2220,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 4441,
+              "subset_transitions": 8874,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 23005,
+              "subset_transitions": 53178,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 23173,
+              "subset_transitions": 53490,
+              "processed_pair_layers": 2219
+            }
+          ]
+        },
+        {
+          "maps": 4,
+          "source_width": 4439,
+          "target_width": 4443,
+          "target_radial_words": 22134531,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 18238,
+          "word_count_bit_lengths": [
+            25,
+            2231,
+            2232,
+            2220,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 7769,
+              "subset_transitions": 15528,
+              "processed_pair_layers": 2221
+            },
+            {
+              "subset_states": 23005,
+              "subset_transitions": 53178,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 23333,
+              "subset_transitions": 53826,
+              "processed_pair_layers": 2220
+            },
+            {
+              "subset_states": 23173,
+              "subset_transitions": 53490,
+              "processed_pair_layers": 2219
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "base": 4191,
+      "L": 2796,
+      "critical_sites": [
+        [
+          789,
+          -1
+        ],
+        [
+          2187,
+          1
+        ]
+      ],
+      "first_critical_label": "A",
+      "relative_root_phase_parity": 1,
+      "first_pulse_prefix_equal_before_second_modification": true,
+      "necessary_exclusions": [
+        {
+          "interval_lengths": [
+            0,
+            1
+          ],
+          "depth": 3,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 6205,
+          "word_count_bit_lengths": [
+            1,
+            2794,
+            0,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 6807,
+              "subset_transitions": 13600,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 20106,
+              "subset_transitions": 46056,
+              "processed_pair_layers": 2201
+            },
+            {
+              "subset_states": 0,
+              "subset_transitions": 0,
+              "processed_pair_layers": 0
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            0,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 5599,
+          "word_count_bit_lengths": [
+            1,
+            2794,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5593,
+              "subset_transitions": 11176,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 20029,
+              "subset_transitions": 45862,
+              "processed_pair_layers": 2192
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 7603,
+          "word_count_bit_lengths": [
+            1,
+            2794,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 9601,
+              "subset_transitions": 19186,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3131,
+              "subset_transitions": 6356,
+              "processed_pair_layers": 803
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 7607,
+          "word_count_bit_lengths": [
+            1,
+            2793,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 9603,
+              "subset_transitions": 19186,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3131,
+              "subset_transitions": 6356,
+              "processed_pair_layers": 803
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            1,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 7601,
+          "word_count_bit_lengths": [
+            1,
+            2793,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 9598,
+              "subset_transitions": 19178,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3131,
+              "subset_transitions": 6356,
+              "processed_pair_layers": 803
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            0
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 5599,
+          "word_count_bit_lengths": [
+            1,
+            2794,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5593,
+              "subset_transitions": 11176,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3112,
+              "subset_transitions": 6302,
+              "processed_pair_layers": 794
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            1
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 6206,
+          "word_count_bit_lengths": [
+            1,
+            2793,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 6808,
+              "subset_transitions": 13600,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3112,
+              "subset_transitions": 6302,
+              "processed_pair_layers": 794
+            }
+          ]
+        },
+        {
+          "interval_lengths": [
+            2,
+            2
+          ],
+          "depth": 2,
+          "complete_predecessor_language_empty": true,
+          "certificate_nodes": 5600,
+          "word_count_bit_lengths": [
+            1,
+            2793,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5593,
+              "subset_transitions": 11174,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 3112,
+              "subset_transitions": 6302,
+              "processed_pair_layers": 794
+            }
+          ]
+        }
+      ],
+      "short_source_horizons": [
+        {
+          "maps": 1,
+          "source_width": 5591,
+          "target_width": 5592,
+          "target_radial_words": 1,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 2798,
+          "word_count_bit_lengths": [
+            1,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5591,
+              "subset_transitions": 11174,
+              "processed_pair_layers": 2795
+            }
+          ]
+        },
+        {
+          "maps": 2,
+          "source_width": 5591,
+          "target_width": 5593,
+          "target_radial_words": 4191,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 5599,
+          "word_count_bit_lengths": [
+            13,
+            2795,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5593,
+              "subset_transitions": 11178,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 27331,
+              "subset_transitions": 62922,
+              "processed_pair_layers": 2795
+            }
+          ]
+        },
+        {
+          "maps": 3,
+          "source_width": 5591,
+          "target_width": 5594,
+          "target_radial_words": 8381,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 13214,
+          "word_count_bit_lengths": [
+            14,
+            2806,
+            2796,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 5593,
+              "subset_transitions": 11178,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 27339,
+              "subset_transitions": 62938,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 27517,
+              "subset_transitions": 63270,
+              "processed_pair_layers": 2795
+            }
+          ]
+        },
+        {
+          "maps": 4,
+          "source_width": 5591,
+          "target_width": 5595,
+          "target_radial_words": 35124771,
+          "actual_source_language_empty": true,
+          "certificate_nodes": 22062,
+          "word_count_bit_lengths": [
+            26,
+            2807,
+            2808,
+            2796,
+            0
+          ],
+          "stages": [
+            {
+              "subset_states": 9785,
+              "subset_transitions": 19560,
+              "processed_pair_layers": 2797
+            },
+            {
+              "subset_states": 27339,
+              "subset_transitions": 62938,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 27693,
+              "subset_transitions": 63654,
+              "processed_pair_layers": 2796
+            },
+            {
+              "subset_states": 27517,
+              "subset_transitions": 63270,
+              "processed_pair_layers": 2795
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "certificate": "results/odd_two_critical_growth_completion_certificate.json.gz",
+  "certificate_sha256": "b80402479df7fcc258a87caaa026800f69c192346c2cc91e96904400a6f0d872",
+  "baseline": "results/residual_pulse_checkpoint_verification.json",
+  "baseline_sha256": "b035d91c37a3b8cd2e457e98cc16d70472c735df47beb8e5c591257bc2c0df84",
+  "preserved_non_overview_direct_bindings": 2216,
+  "preserved_unique_non_overview_paths": 2201,
+  "source_sha256": {
+    "docs/odd-two-critical-growth-completion-review.md": "27ab66ab69fc5f2e7a661ace8d8d9ae36039f5bed871364a113e691d901f00ed",
+    "scripts/validate_odd_two_critical_growth_completion.py": "0b0cb1b86eee57999b3b749fa8e4d2219bc61c0b3f83fdf59467efedf7e45875",
+    "docs/odd-two-critical-growth-completion.md": "659a9ebeabda111ac899f7c3b7125549d90f0dc39fb3d37fd8b510463476b436",
+    "scripts/certify_odd_two_critical_growth_completion.py": "1b0d8a4fe7421113e5482e493c457d4c704447172988e5287b29cfd705252585",
+    "results/odd_two_critical_growth_completion_certificate.json.gz": "b80402479df7fcc258a87caaa026800f69c192346c2cc91e96904400a6f0d872",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "scripts/validate_odd_finite_entry.py": "decab8a265fab04d4170666cf0a0bf234852e27c56d8a3e7f0967a4e521791ac",
+    "scripts/validate_critical_odd_growth.py": "ed4d5d4f47ec070302b3e25f2260c4596541139f7ad868372aeacb76b189a865",
+    "scripts/validate_odd_repeated_preimage_strips.py": "3322d118ef3574037d1a255b637fae6407f971bc70f57413472a3b5c1eeaf5a4",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-pulse-family-extinction.md": "cdcebbf99d90296f3dcbd3fb9e2506d0a1ce778dbbdea1b6b4075c6c301cefaf",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-single-critical-growth.md": "24ef2d2936ea50b4e7e9d3d5ca0ade1d539d27484686640e28ce8e29e2a4fcc6",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "positive_norm_six_edge_branch_independently_verified",
+  "numeric_pairs": 8083,
+  "layers": 48498,
+  "states": 194573,
+  "maximum_encountered_index": 6,
+  "positive_norm_acceptances": 4,
+  "bounded_domain_acceptances": 8,
+  "merged_histories": 0,
+  "duplicate_five_edge_cores": 3,
+  "imports_new_producer": false,
+  "all_six_edge_forms_classified": false,
+  "sources_sha256": {
+    "results/dyadic_six_numeric.json.gz": "384d1f2e8e26a3cdf4c42b5570169899e90ddce0da81f4e28c2b64c033272220",
+    "scripts/validate_dyadic_six_numeric.py": "f733c2efb4f342ce0e8257ef74917430413eb9a1fc2308f8343973ee4c30342b",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "results/suffix_six_support.json.gz": "bb5e95556b787abd28df9e8003486480cdd78af1cb01f96471b6c069d177e9ed",
+    "results/suffix_six_support_validation.json": "42756a3e94d15583b723737dd6d0f3fec7b2b7b97ebf76744df673ed4a6214a1",
+    "results/extension_checkpoint_verification.json": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+    "docs/dyadic-six-numeric.md": "5e738e589b942cc752d3797c3c9e4fba339fb17556897f58823bdf009e264f64",
+    "scripts/certify_dyadic_six_numeric.py": "bb0fc16fef81b19ab0047e2f329653416ac337cae25aeef395b338762123c13b",
+    "scripts/certify_dyadic_four_suffixes.py": "03ef8cb414cae7531f22429d503e9ea06b37933a495b5de92432f84077648b2b",
+    "scripts/certify_dyadic_suffix_nondegeneracy.py": "cacdee09116407d16a6159b175b4ecfbdeccd101f67dedb0908147bf3b0f72de",
+    "scripts/certify_dyadic_short_suffixes.py": "27fe3406f86dbef34445a053d87c2f5ff6e60f80b89dfbfea601a36c4863ae93",
+    "lychrelf/dyadic_chain_acceleration.py": "081998ea19d901d4401bae84fa5adfee82f47368d5742cfd82e262b441b11fe8",
+    "docs/dyadic-chain-acceleration.md": "ae0dc75b9983f5b193fd5c469d16579a53054b9c335f9b554c16697cd8f6cc49",
+    "results/dyadic_five_suffixes.json.gz": "8a637ee5cfb444f015e1dbcd9f2f617555c657eaca3a860a9a55434540c30226"
+  }
+}

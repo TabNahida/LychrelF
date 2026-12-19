@@ -1,0 +1,4380 @@
+{
+  "status": "verified_two_folded_core_loops_and_polynomial_instances",
+  "base": 26,
+  "source_graph": "results/core_return_automata_bases2_36.json",
+  "proof_document": "docs/base26-core-loops.md",
+  "initial_state": [
+    7,
+    13,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0
+  ],
+  "blocks": {
+    "A": "6E70C9ACP",
+    "B": "6E700JBIPP"
+  },
+  "loops": {
+    "A": [
+      {
+        "source": [
+          7,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "target": [
+          14,
+          16,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "low_w_digit": 14,
+        "high_w_digit": 6,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          14,
+          16,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": [
+          6,
+          15,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "low_w_digit": 6,
+        "high_w_digit": 14,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          6,
+          15,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": [
+          25,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "low_w_digit": 25,
+        "high_w_digit": 7,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          25,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "target": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "low_w_digit": 12,
+        "high_w_digit": 0,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          12,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "target": [
+          10,
+          19,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "low_w_digit": 10,
+        "high_w_digit": 12,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          10,
+          19,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "target": [
+          9,
+          11,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "low_w_digit": 9,
+        "high_w_digit": 9,
+        "even_center_accepting": true
+      },
+      {
+        "source": [
+          9,
+          11,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": [
+          12,
+          18,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "low_w_digit": 12,
+        "high_w_digit": 10,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          12,
+          18,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "target": [
+          0,
+          25,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "low_w_digit": 0,
+        "high_w_digit": 12,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          0,
+          25,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "target": [
+          7,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "low_w_digit": 7,
+        "high_w_digit": 25,
+        "even_center_accepting": false
+      }
+    ],
+    "B": [
+      {
+        "source": [
+          7,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "target": [
+          14,
+          16,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "low_w_digit": 14,
+        "high_w_digit": 6,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          14,
+          16,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": [
+          6,
+          15,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "low_w_digit": 6,
+        "high_w_digit": 14,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          6,
+          15,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "target": [
+          25,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "low_w_digit": 25,
+        "high_w_digit": 7,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          25,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "target": [
+          25,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "low_w_digit": 25,
+        "high_w_digit": 0,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          25,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "target": [
+          18,
+          12,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "low_w_digit": 18,
+        "high_w_digit": 0,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          18,
+          12,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "target": [
+          11,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "low_w_digit": 11,
+        "high_w_digit": 19,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          11,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "target": [
+          19,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "low_w_digit": 19,
+        "high_w_digit": 11,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          19,
+          10,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "target": [
+          0,
+          12,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "low_w_digit": 0,
+        "high_w_digit": 18,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          0,
+          12,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "target": [
+          0,
+          25,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "low_w_digit": 0,
+        "high_w_digit": 25,
+        "even_center_accepting": false
+      },
+      {
+        "source": [
+          0,
+          25,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "target": [
+          7,
+          13,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "low_w_digit": 7,
+        "high_w_digit": 25,
+        "even_center_accepting": false
+      }
+    ]
+  },
+  "uniform_family_geometric_sum_proofs": [
+    {
+      "block_symbol": "A",
+      "block_width": 9,
+      "phase_patterns": [
+        {
+          "block": "6E70C9ACP",
+          "tail": "6E7"
+        },
+        {
+          "block": "6KL6CMIMD",
+          "tail": "6KL6"
+        },
+        {
+          "block": "DGFD0JBIP",
+          "tail": "DGFD"
+        },
+        {
+          "block": "D373CJ54J",
+          "tail": "D373C"
+        }
+      ],
+      "coefficient_identity_checks": [
+        {
+          "step": 0,
+          "constant": "119528",
+          "S_n_coefficient": "648980404193057040",
+          "identity_verified": true
+        },
+        {
+          "step": 1,
+          "constant": "239707",
+          "S_n_coefficient": "1301490194604056080",
+          "identity_verified": true
+        },
+        {
+          "step": 2,
+          "constant": "5998238",
+          "S_n_coefficient": "32567459297708331360",
+          "identity_verified": true
+        },
+        {
+          "step": 3,
+          "constant": "11539502",
+          "S_n_coefficient": "62653771143993710720",
+          "identity_verified": true
+        }
+      ]
+    },
+    {
+      "block_symbol": "B",
+      "block_width": 10,
+      "phase_patterns": [
+        {
+          "block": "6E700JBIPP",
+          "tail": "6E7"
+        },
+        {
+          "block": "6KL6PJ54J0",
+          "tail": "6KL6"
+        },
+        {
+          "block": "DGFD0C9ACP",
+          "tail": "DGFD"
+        },
+        {
+          "block": "D373CCMIMD",
+          "tail": "D373C"
+        }
+      ],
+      "coefficient_identity_checks": [
+        {
+          "step": 0,
+          "constant": "119528",
+          "S_n_coefficient": "16873560356183388000",
+          "identity_verified": true
+        },
+        {
+          "step": 1,
+          "constant": "239707",
+          "S_n_coefficient": "33838743579238026000",
+          "identity_verified": true
+        },
+        {
+          "step": 2,
+          "constant": "5998238",
+          "S_n_coefficient": "846753907397477508000",
+          "identity_verified": true
+        },
+        {
+          "step": 3,
+          "constant": "11539502",
+          "S_n_coefficient": "1628997986688245316000",
+          "identity_verified": true
+        }
+      ]
+    }
+  ],
+  "core_language_subset": "Expand any palindrome over block symbols A,B, then append 6E7.",
+  "all_parameter_statement": "Every such core W satisfies F_(ell+1)(F_ell(W))=P W 0. With the established shell, T^4(A_k(W))=A_(k+1)(W) for every k>=1.",
+  "reference_positive_phase_invariants": [
+    "17315234352/3331811",
+    "181829818872/3331811"
+  ],
+  "accepted_paths_checked": 20,
+  "core_returns_checked": 20,
+  "full_shell_digit_transitions_checked": 240,
+  "polynomial_phase_arithmetic_checks": 96,
+  "polynomial_certificates": [
+    {
+      "block_symbols": "",
+      "core_word": "6E7",
+      "quadratic_middle_square_over_leading": "17315234352/3331811",
+      "reference_rescaled_tail_status": "reference_control",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "2146170920786432679379968",
+          "-105610272004224",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 12,
+        "minimum_original_parameter": 12,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "2146170920786432679379968",
+              "-105610272004224",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "26320995673826204231202816",
+              "1065644510531328",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "28467166594612636910582784",
+              "960034238527104",
+              "-106383366468"
+            ],
+            "minimum_parameter": 10,
+            "reversal_minimum_parameter": 10,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "2146170920786432679379968",
+                "-105610272004224",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "26320995673826204231202816",
+                "1065644510531328",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -105610272004224
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 2146170920786432679379967,
+              "high_block_width": 18,
+              "strict_q_lower_bound": "105610272004224",
+              "minimum_parameter": 10,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-24174824753039771551822848",
+                "-1171254782535552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "111477221219825/111477221214424",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "28467166594612636910582784",
+              "960034238527104",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "27333277345834612753296384",
+              "-2705097603656448",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "55800443940447249663879168",
+              "-1745063365129344",
+              "4079821041"
+            ],
+            "minimum_parameter": 11,
+            "reversal_minimum_parameter": 11,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "28467166594612636910582784",
+                "960034238527104",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "27333277345834612753296384",
+                "-2705097603656448",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                960034238527103
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 28467166594612636910582784,
+              "high_block_width": 18,
+              "strict_q_lower_bound": "960034238527103",
+              "minimum_parameter": 11,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "1133889248778024157286400",
+                "3665131842183552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "5228696560101/5228696543200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "55800443940447249663879168",
+              "-1745063365129344",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "684345887519481310011273216",
+              "49921780403409408",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "740146331459928559675152384",
+              "48176717038280064",
+              "-106383366468"
+            ],
+            "minimum_parameter": 11,
+            "reversal_minimum_parameter": 11,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "55800443940447249663879168",
+                "-1745063365129344",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "684345887519481310011273216",
+                "49921780403409408",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -1745063365129344
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 55800443940447249663879167,
+              "high_block_width": 19,
+              "strict_q_lower_bound": "1745063365129344",
+              "minimum_parameter": 11,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-628545443579034060347394048",
+                "-51666843768538752",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "222954442447175/222954442428848",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "740146331459928559675152384",
+              "48176717038280064",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "710665210991699931585705984",
+              "-50922584110389888",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "1450811542451628491260858368",
+              "-2745867072109824",
+              "4079821041"
+            ],
+            "minimum_parameter": 12,
+            "reversal_minimum_parameter": 12,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "740146331459928559675152384",
+                "48176717038280064",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "710665210991699931585705984",
+                "-50922584110389888",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                48176717038280063
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 740146331459928559675152384,
+              "high_block_width": 19,
+              "strict_q_lower_bound": "48176717038280063",
+              "minimum_parameter": 12,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "29481120468228628089446400",
+                "99099301148669952",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "297490701/297490700",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "1450811542451628491260858368",
+          "-2745867072109824",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "A",
+      "core_word": "6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "188773375713780457921563281951883/6690118373577184",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "11652642910121245703880489310597152768",
+          "-573410562932619531936895104",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 21,
+        "minimum_original_parameter": 21,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "11652642910121245703880489310597152768",
+              "-573410562932619531936895104",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "142909942845350755983749227165611196416",
+              "5785897977355968168595861248",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "154562585755472001687629716476208349184",
+              "5212487414423348636658966144",
+              "-106383366468"
+            ],
+            "minimum_parameter": 19,
+            "reversal_minimum_parameter": 19,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "11652642910121245703880489310597152768",
+                "-573410562932619531936895104",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "142909942845350755983749227165611196416",
+                "5785897977355968168595861248",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -573410562932619531936895104
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 11652642910121245703880489310597152767,
+              "high_block_width": 27,
+              "strict_q_lower_bound": "573410562932619531936895104",
+              "minimum_parameter": 19,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-131257299935229510279868737855014043648",
+                "-6359308540288587700532756352",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "605265982735061143051915625/605265982705736502556749824",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "154562585755472001687629716476208349184",
+              "5212487414423348636658966144",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "148406129907680386613263005599317622784",
+              "-14687314120645754593658635008",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "302968715663152388300892722075525971968",
+              "-9474826706222405956999668864",
+              "4079821041"
+            ],
+            "minimum_parameter": 20,
+            "reversal_minimum_parameter": 20,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "154562585755472001687629716476208349184",
+                "5212487414423348636658966144",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "148406129907680386613263005599317622784",
+                "-14687314120645754593658635008",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                5212487414423348636658966143
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 154562585755472001687629716476208349184,
+              "high_block_width": 27,
+              "strict_q_lower_bound": "5212487414423348636658966143",
+              "minimum_parameter": 20,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "6156455847791615074366710876890726400",
+                "19899801535069103230317601152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "28389227209317326567088901/28389227117553493715763200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "302968715663152388300892722075525971968",
+              "-9474826706222405956999668864",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "3715658513979119655577479906305891106816",
+              "271050477700070171971265868288",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "4018627229642272043878372628381417078784",
+              "261575650993847766014266199424",
+              "-106383366468"
+            ],
+            "minimum_parameter": 20,
+            "reversal_minimum_parameter": 20,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "302968715663152388300892722075525971968",
+                "-9474826706222405956999668864",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "3715658513979119655577479906305891106816",
+                "271050477700070171971265868288",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -9474826706222405956999668864
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 302968715663152388300892722075525971967,
+              "high_block_width": 28,
+              "strict_q_lower_bound": "9474826706222405956999668864",
+              "minimum_parameter": 20,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-3412689798315967267276587184230365134848",
+                "-280525304406292577928265537152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "1210531965510979514101856375/1210531965411473005113499648",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "4018627229642272043878372628381417078784",
+              "261575650993847766014266199424",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "3858559377599690051944838145582258192384",
+              "-276484325630095873844625472128",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "7877186607241962095823210773963675271168",
+              "-14908674636248107830359272704",
+              "4079821041"
+            ],
+            "minimum_parameter": 21,
+            "reversal_minimum_parameter": 21,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "4018627229642272043878372628381417078784",
+                "261575650993847766014266199424",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "3858559377599690051944838145582258192384",
+                "-276484325630095873844625472128",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                261575650993847766014266199423
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 4018627229642272043878372628381417078784,
+              "high_block_width": 28,
+              "strict_q_lower_bound": "261575650993847766014266199423",
+              "minimum_parameter": 21,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "160067852042581991933534482799158886400",
+                "538059976623943639858891671552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "1615226855540648762751/1615226850111145523200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "7877186607241962095823210773963675271168",
+          "-14908674636248107830359272704",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "B",
+      "core_word": "6E700JBIPP6E7",
+      "quadratic_middle_square_over_leading": "18230162206140690040912369651096509/24849011101858112",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "302968715663152388300892722075525971968",
+          "-14908694115204101356124932224",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 22,
+        "minimum_original_parameter": 22,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "302968715663152388300892722075525971968",
+              "-14908694115204101356124932224",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "3715658513979119655577479906305891106816",
+              "150433927889348981650919747328",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "4018627229642272043878372628381417078784",
+              "135525233774144880294794815104",
+              "-106383366468"
+            ],
+            "minimum_parameter": 20,
+            "reversal_minimum_parameter": 20,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "302968715663152388300892722075525971968",
+                "-14908694115204101356124932224",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "3715658513979119655577479906305891106816",
+                "150433927889348981650919747328",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -14908694115204101356124932224
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 302968715663152388300892722075525971967,
+              "high_block_width": 28,
+              "strict_q_lower_bound": "14908694115204101356124932224",
+              "minimum_parameter": 20,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-3412689798315967267276587184230365134848",
+                "-165342622004553083007044679552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "15736915551111592485928072825/15736915550349149066475495424",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "4018627229642272043878372628381417078784",
+              "135525233774144880294794815104",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "3858559377599690051944838145582258192384",
+              "-381870740026808953421565512448",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "7877186607241962095823210773963675271168",
+              "-246345506252664073126770697344",
+              "4079821041"
+            ],
+            "minimum_parameter": 21,
+            "reversal_minimum_parameter": 21,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "4018627229642272043878372628381417078784",
+                "135525233774144880294794815104",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "3858559377599690051944838145582258192384",
+                "-381870740026808953421565512448",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                135525233774144880294794815103
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 4018627229642272043878372628381417078784,
+              "high_block_width": 28,
+              "strict_q_lower_bound": "135525233774144880294794815103",
+              "minimum_parameter": 21,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "160067852042581991933534482799158886400",
+                "517395973800953833716360327552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "738119907442255719440432101/738119905056390836609843200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "7877186607241962095823210773963675271168",
+              "-246345506252664073126770697344",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "96607121363457111045014477563953168777216",
+              "7047312156255533775329330385408",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "104484307970699073140837688337916844048384",
+              "6800966650002869702202559688064",
+              "-106383366468"
+            ],
+            "minimum_parameter": 21,
+            "reversal_minimum_parameter": 21,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "7877186607241962095823210773963675271168",
+                "-246345506252664073126770697344",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "96607121363457111045014477563953168777216",
+                "7047312156255533775329330385408",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -246345506252664073126770697344
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 7877186607241962095823210773963675271167,
+              "high_block_width": 29,
+              "strict_q_lower_bound": "246345506252664073126770697344",
+              "minimum_parameter": 21,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-88729934756215148949191266789989493506048",
+                "-7293657662508197848456101082752",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "31473831103285467277240453175/31473831100698298132950990848",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "104484307970699073140837688337916844048384",
+              "6800966650002869702202559688064",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "100322543817591941350565791785138713001984",
+              "-7188592696998176337461807925888",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "204806851788291014491403480123055557050368",
+              "-387626046995306635259248237824",
+              "4079821041"
+            ],
+            "minimum_parameter": 22,
+            "reversal_minimum_parameter": 22,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "104484307970699073140837688337916844048384",
+                "6800966650002869702202559688064",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "100322543817591941350565791785138713001984",
+                "-7188592696998176337461807925888",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                6800966650002869702202559688063
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 104484307970699073140837688337916844048384,
+              "high_block_width": 29,
+              "strict_q_lower_bound": "6800966650002869702202559688063",
+              "minimum_parameter": 22,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "4161764153107131790271896552778131046400",
+                "13989559347001046039664367613952",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "41995898244056867375201/41995898102889783603200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "204806851788291014491403480123055557050368",
+          "-387626046995306635259248237824",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "AA",
+      "core_word": "6E70C9ACP6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "5564946654845450798029085383942353710195169037871789886603/36324022322122254077494083584",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "63268067550296906455439151391314282897326701805568",
+          "-3113334761006356923450795123505527033984",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 30,
+        "minimum_original_parameter": 30,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "63268067550296906455439151391314282897326701805568",
+              "-3113334761006356923450795123505527033984",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "775930060441081819030909274965482751772288945750016",
+              "31414554354234026289728523218159323623168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "839198127991378725486348426356797034669615647555584",
+              "28301219593227669366277728094653796589184",
+              "-106383366468"
+            ],
+            "minimum_parameter": 28,
+            "reversal_minimum_parameter": 28,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "63268067550296906455439151391314282897326701805568",
+                "-3113334761006356923450795123505527033984",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "775930060441081819030909274965482751772288945750016",
+                "31414554354234026289728523218159323623168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -3113334761006356923450795123505527033984
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 63268067550296906455439151391314282897326701805567,
+              "high_block_width": 36,
+              "strict_q_lower_bound": "3113334761006356923450795123505527033984",
+              "minimum_parameter": 28,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-712661992890784912575470123574168468874962243944448",
+                "-34527889115240383213179318341664850657152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "3286293880019038574904679706392963416425/3286293879859820331451528399629240500224",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "839198127991378725486348426356797034669615647555584",
+              "28301219593227669366277728094653796589184",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "805771628316340842355069509817374320660878599389184",
+              "-79744826052322278859834814644474461389568",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "1644969756307719567841417936174171355330494246944768",
+              "-51443606459094609493557086549820664800384",
+              "4079821041"
+            ],
+            "minimum_parameter": 29,
+            "reversal_minimum_parameter": 29,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "839198127991378725486348426356797034669615647555584",
+                "28301219593227669366277728094653796589184",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "805771628316340842355069509817374320660878599389184",
+                "-79744826052322278859834814644474461389568",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                28301219593227669366277728094653796589183
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 839198127991378725486348426356797034669615647555584,
+              "high_block_width": 36,
+              "strict_q_lower_bound": "28301219593227669366277728094653796589183",
+              "minimum_parameter": 29,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "33426499675037883131278916539422714008737048166400",
+                "108046045645549948226112542739128257978752",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "154139413576273986221430012253129597701/154139413078041918158218390843634483200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "1644969756307719567841417936174171355330494246944768",
+              "-51443606459094609493557086549820664800384",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "20174181571468127294803641149102551546079512589500416",
+              "1471669565860733245798687756839336786375168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "21819151327775846862645059085276722901410006836445184",
+              "1420225959401638636305130670289516121574784",
+              "-106383366468"
+            ],
+            "minimum_parameter": 29,
+            "reversal_minimum_parameter": 29,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "1644969756307719567841417936174171355330494246944768",
+                "-51443606459094609493557086549820664800384",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "20174181571468127294803641149102551546079512589500416",
+                "1471669565860733245798687756839336786375168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -51443606459094609493557086549820664800384
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 1644969756307719567841417936174171355330494246944767,
+              "high_block_width": 37,
+              "strict_q_lower_bound": "51443606459094609493557086549820664800384",
+              "minimum_parameter": 29,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-18529211815160407726962223212928380190749018342555648",
+                "-1523113172319827855292244843389157451175552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "6572587760259911619537398060448722835575/6572587759719640662903056799258481000448",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "21819151327775846862645059085276722901410006836445184",
+              "1420225959401638636305130670289516121574784",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "20950062336224861901231807255251732337182843584118784",
+              "-1501172663187803916314851343500659824458368",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "42769213664000708763876866340528455238592850420563968",
+              "-80946703786165280009720673211143702883584",
+              "4079821041"
+            ],
+            "minimum_parameter": 30,
+            "reversal_minimum_parameter": 30,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "21819151327775846862645059085276722901410006836445184",
+                "1420225959401638636305130670289516121574784",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "20950062336224861901231807255251732337182843584118784",
+                "-1501172663187803916314851343500659824458368",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                1420225959401638636305130670289516121574783
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 21819151327775846862645059085276722901410006836445184,
+              "high_block_width": 37,
+              "strict_q_lower_bound": "1420225959401638636305130670289516121574783",
+              "minimum_parameter": 30,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "869088991550984961413251830024990564227163252326400",
+                "2921398622589442552619982013790175946033152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "8769880154538788546870377090183551/8769880125059280732716112360243200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "42769213664000708763876866340528455238592850420563968",
+          "-80946703786165280009720673211143702883584",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "BB",
+      "core_word": "6E700JBIPP6E700JBIPP6E7",
+      "quadratic_middle_square_over_leading": "2543053707794536420872670587701563151701826855249438105435947563/24555039089754643756386000502784",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "42769213664000708763876866340528455238592850420563968",
+          "-2104617048227941246744057271547918809860224",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 32,
+        "minimum_original_parameter": 32,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "42769213664000708763876866340528455238592850420563968",
+              "-2104617048227941246744057271547918809860224",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "524528720858171309664894669876666340198067327327010816",
+              "21236320687868795249487263721532798832963328",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "567297934522172018428771536217194795436660177747574784",
+              "19131703639640854002743206449984880023103104",
+              "-106383366468"
+            ],
+            "minimum_parameter": 30,
+            "reversal_minimum_parameter": 30,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "42769213664000708763876866340528455238592850420563968",
+                "-2104617048227941246744057271547918809860224",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "524528720858171309664894669876666340198067327327010816",
+                "21236320687868795249487263721532798832963328",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -2104617048227941246744057271547918809860224
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 42769213664000708763876866340528455238592850420563967,
+              "high_block_width": 38,
+              "strict_q_lower_bound": "2104617048227941246744057271547918809860224",
+              "minimum_parameter": 30,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-481759507194170600901017803536137884959474476906446848",
+                "-23340937736096736496231320993080717642823552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "2221534662892870467185382271739369713800825/2221534662785238544061233198149366578151424",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "567297934522172018428771536217194795436660177747574784",
+              "19131703639640854002743206449984880023103104",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "544701620741846409432026988636545040766753933187088384",
+              "-53907583284590018710236900216198643191368448",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "1111999555264018427860798524853739836203414110934663168",
+              "-34775879644949164707493693766213763168265344",
+              "4079821041"
+            ],
+            "minimum_parameter": 31,
+            "reversal_minimum_parameter": 31,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "567297934522172018428771536217194795436660177747574784",
+                "19131703639640854002743206449984880023103104",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "544701620741846409432026988636545040766753933187088384",
+                "-53907583284590018710236900216198643191368448",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                19131703639640854002743206449984880023103103
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 567297934522172018428771536217194795436660177747574784,
+              "high_block_width": 38,
+              "strict_q_lower_bound": "19131703639640854002743206449984880023103103",
+              "minimum_parameter": 31,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "22596313780325608996744547580649754669906244560486400",
+                "73039286924230872712980106666183523214471552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "104198243577561952805532098187827552304101/104198243240756336674955632210296910643200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "1111999555264018427860798524853739836203414110934663168",
+              "-34775879644949164707493693766213763168265344",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "13637746742312454051287261416793324845149750510502281216",
+              "994848589261324408142646735399213761201361408",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "14749746297576472479148059941647064681353164621436944384",
+              "960072709616375243435153041632999998033096064",
+              "-106383366468"
+            ],
+            "minimum_parameter": 31,
+            "reversal_minimum_parameter": 31,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "1111999555264018427860798524853739836203414110934663168",
+                "-34775879644949164707493693766213763168265344",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "13637746742312454051287261416793324845149750510502281216",
+                "994848589261324408142646735399213761201361408",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -34775879644949164707493693766213763168265344
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 1111999555264018427860798524853739836203414110934663167,
+              "high_block_width": 39,
+              "strict_q_lower_bound": "34775879644949164707493693766213763168265344",
+              "minimum_parameter": 31,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-12525747187048435623426462891939585008946336399567618048",
+                "-1029624468906273572850140429165427524369626752",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "4443069325935700242185839858932317208709175/4443069325570477088122466396298733156302848",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "14749746297576472479148059941647064681353164621436944384",
+              "960072709616375243435153041632999998033096064",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "14162242139288006645232701704550171059935602262864297984",
+              "-1014792752870301715850498530693245887089461888",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "28911988436864479124380761646197235741288766884301242368",
+              "-54720043253926472415345489060245889056365824",
+              "4079821041"
+            ],
+            "minimum_parameter": 32,
+            "reversal_minimum_parameter": 32,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "14749746297576472479148059941647064681353164621436944384",
+                "960072709616375243435153041632999998033096064",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "14162242139288006645232701704550171059935602262864297984",
+                "-1014792752870301715850498530693245887089461888",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                960072709616375243435153041632999998033096063
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 14749746297576472479148059941647064681353164621436944384,
+              "high_block_width": 39,
+              "strict_q_lower_bound": "960072709616375243435153041632999998033096063",
+              "minimum_parameter": 32,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "587504158288465833915358237096893621417562358572646400",
+                "1974865462486676959285651572326245885122557952",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "5928438984468220993266299989222447201/5928438964540073775316091955524403200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "28911988436864479124380761646197235741288766884301242368",
+          "-54720043253926472415345489060245889056365824",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "AAA",
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "164051901674049803962026314887710647089663909570659892053706183505988331215954627723/197221412833169125065795943822201647529984",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "343514205526039137520918596284848328002890563928731557841338368",
+          "-16903862538767880623999060932384901872915220303220864",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 39,
+        "minimum_original_parameter": 39,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "343514205526039137520918596284848328002890563928731557841338368",
+              "-16903862538767880623999060932384901872915220303220864",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "4212915117792923777717748159483569376159515015158208351610863616",
+              "170565438439705165662562120093256669608450457961017088",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "4556429323318962915238666755768417704162405579086939909452201984",
+              "153661575900937285038563059160871767735535237657796224",
+              "-106383366468"
+            ],
+            "minimum_parameter": 37,
+            "reversal_minimum_parameter": 37,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "343514205526039137520918596284848328002890563928731557841338368",
+                "-16903862538767880623999060932384901872915220303220864",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "4212915117792923777717748159483569376159515015158208351610863616",
+                "170565438439705165662562120093256669608450457961017088",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -16903862538767880623999060932384901872915220303220864
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 343514205526039137520918596284848328002890563928731557841338367,
+              "high_block_width": 45,
+              "strict_q_lower_bound": "16903862538767880623999060932384901872915220303220864",
+              "minimum_parameter": 37,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-3869400912266884640196829563198721048156624451229476793769525248",
+                "-187469300978473046286561181025641571481365678264237952",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "17842944711759683479367418614379522376238406530597225/17842944710895207440778437168005106850350906552090624",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "4556429323318962915238666755768417704162405579086939909452201984",
+              "153661575900937285038563059160871767735535237657796224",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "4374940020358054660305216747637638823912749083060080594422595584",
+              "-432974826430384983737881316751797859188644189221520128",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "8931369343677017575543883503406056528075154662147020503874797568",
+              "-279313250529447698699318257590926091453108951563723904",
+              "4079821041"
+            ],
+            "minimum_parameter": 38,
+            "reversal_minimum_parameter": 38,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "4556429323318962915238666755768417704162405579086939909452201984",
+                "153661575900937285038563059160871767735535237657796224",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "4374940020358054660305216747637638823912749083060080594422595584",
+                "-432974826430384983737881316751797859188644189221520128",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                153661575900937285038563059160871767735535237657796223
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 4556429323318962915238666755768417704162405579086939909452201984,
+              "high_block_width": 45,
+              "strict_q_lower_bound": "153661575900937285038563059160871767735535237657796223",
+              "minimum_parameter": 38,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "181489302960908254933450008130778880249656496026859315029606400",
+                "586636402331322268776444375912669626924179426879316352",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "836900513087582809375418984500067909687085504586501/836900510382429962842390651135176098885416465203200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "8931369343677017575543883503406056528075154662147020503874797568",
+              "-279313250529447698699318257590926091453108951563723904",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "109535793062616018220661452146572803780147390394113417141882454016",
+              "7990435322077863890120928871232255326106677469105730048",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "118467162406293035796205335649978860308222545056260437645757251584",
+              "7711122071548416191421610613641329234653568517542006144",
+              "-106383366468"
+            ],
+            "minimum_parameter": 38,
+            "reversal_minimum_parameter": 38,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "8931369343677017575543883503406056528075154662147020503874797568",
+                "-279313250529447698699318257590926091453108951563723904",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "109535793062616018220661452146572803780147390394113417141882454016",
+                "7990435322077863890120928871232255326106677469105730048",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -279313250529447698699318257590926091453108951563723904
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 8931369343677017575543883503406056528075154662147020503874797567,
+              "high_block_width": 46,
+              "strict_q_lower_bound": "279313250529447698699318257590926091453108951563723904",
+              "minimum_parameter": 38,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-100604423718939000645117568643166747252072235731966396638007656448",
+                "-8269748572607311588820247128823181417559786420669453952",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "35685889424723818028246913168424907473155000296134775/35685889421790414881556874336010213700701813104181248",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "118467162406293035796205335649978860308222545056260437645757251584",
+              "7711122071548416191421610613641329234653568517542006144",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "113748440529309421167935635438578609421731476159562095454987485184",
+              "-8150622497556381087645586197883336683349364245425748608",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "232215602935602456964140971088557469729954021215822533100744736768",
+              "-439500426007964896223975584242007448695795727883742464",
+              "4079821041"
+            ],
+            "minimum_parameter": 39,
+            "reversal_minimum_parameter": 39,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "118467162406293035796205335649978860308222545056260437645757251584",
+                "7711122071548416191421610613641329234653568517542006144",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "113748440529309421167935635438578609421731476159562095454987485184",
+                "-8150622497556381087645586197883336683349364245425748608",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                7711122071548416191421610613641329234653568517542006143
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 118467162406293035796205335649978860308222545056260437645757251584,
+              "high_block_width": 46,
+              "strict_q_lower_bound": "7711122071548416191421610613641329234653568517542006143",
+              "minimum_parameter": 39,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "4718721876983614628269700211400250886491068896698342190769766400",
+                "15861744569104797279067196811524665918002932762967754752",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "47616096563246963839726845422144015889619284351/47616096403187867708374524984932641038086963200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "232215602935602456964140971088557469729954021215822533100744736768",
+          "-439500426007964896223975584242007448695795727883742464",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "BBB",
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "quadratic_middle_square_over_leading": "50678352937443882583955815168550738968548780144773374446693846082567362874065686549266219563/3466363551955780542156429508619016156986998784",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "6037605676325663881067665248302494212978804551611385860619363155968",
+          "-297102676160919632136516113570691014283922932906326788224",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 42,
+        "minimum_original_parameter": 42,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "6037605676325663881067665248302494212978804551611385860619363155968",
+              "-297102676160919632136516113570691014283922932906326788224",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "74046196110328428317167141651083215355379635906420669987912538914816",
+              "2997869713870141832276879223996664567127715179264250179328",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "80083801786654092198234806899385709568358440458032055848531902070784",
+              "2700767037709222200140363110425973552843792246357923391104",
+              "-106383366468"
+            ],
+            "minimum_parameter": 40,
+            "reversal_minimum_parameter": 40,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "6037605676325663881067665248302494212978804551611385860619363155968",
+                "-297102676160919632136516113570691014283922932906326788224",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "74046196110328428317167141651083215355379635906420669987912538914816",
+                "2997869713870141832276879223996664567127715179264250179328",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -297102676160919632136516113570691014283922932906326788224
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 6037605676325663881067665248302494212978804551611385860619363155967,
+              "high_block_width": 48,
+              "strict_q_lower_bound": "297102676160919632136516113570691014283922932906326788224",
+              "minimum_parameter": 40,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-68008590434002764436099476402780721142400831354809284127293175758848",
+                "-3294972390031061464413395337567355581411638112170576967552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "313607596253888251966145376133663746808226299913531528825/313607596238694165979121811664857758001767533559544807424",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "80083801786654092198234806899385709568358440458032055848531902070784",
+              "2700767037709222200140363110425973552843792246357923391104",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "76893945797813168709524489556479139969090477883863976527571539984384",
+              "-7609976965978052343472078030145379285785738531978481224448",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "156977747584467260907759296455864849537448918341896032376103442055168",
+              "-4909209928268830143331714919719405732941946285620557833344",
+              "4079821041"
+            ],
+            "minimum_parameter": 41,
+            "reversal_minimum_parameter": 41,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "80083801786654092198234806899385709568358440458032055848531902070784",
+                "2700767037709222200140363110425973552843792246357923391104",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "76893945797813168709524489556479139969090477883863976527571539984384",
+                "-7609976965978052343472078030145379285785738531978481224448",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                2700767037709222200140363110425973552843792246357923391103
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 80083801786654092198234806899385709568358440458032055848531902070784,
+              "high_block_width": 48,
+              "strict_q_lower_bound": "2700767037709222200140363110425973552843792246357923391103",
+              "minimum_parameter": 41,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "3189855988840923488710317342906569599267962574168079320960362086400",
+                "10310744003687274543612441140571352838629530778336404615552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "14709363418027459655817184706697720105300509370032176101/14709363370481589026917858084351855114010079792411443200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "156977747584467260907759296455864849537448918341896032376103442055168",
+              "-4909209928268830143331714919719405732941946285620557833344",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "1925201098868539136246345682928163599239870533566937419685726011785216",
+              "140439885960879554407298881742150624747877196810612016337408",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "2082178846453006397154104979384028448777319451908833452061829453840384",
+              "135530676032610724263967166822431219014935250524991458504064",
+              "-106383366468"
+            ],
+            "minimum_parameter": 41,
+            "reversal_minimum_parameter": 41,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "156977747584467260907759296455864849537448918341896032376103442055168",
+                "-4909209928268830143331714919719405732941946285620557833344",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "1925201098868539136246345682928163599239870533566937419685726011785216",
+                "140439885960879554407298881742150624747877196810612016337408",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -4909209928268830143331714919719405732941946285620557833344
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 156977747584467260907759296455864849537448918341896032376103442055167,
+              "high_block_width": 49,
+              "strict_q_lower_bound": "4909209928268830143331714919719405732941946285620557833344",
+              "minimum_parameter": 41,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-1768223351284071875338586386472298749702421615225041387309622569730048",
+                "-145349095889148384550630596661870030480819143096232574170752",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "627215192528945823882735544459100325641744622936440965175/627215192477388331958243623329715516003535067119089614848",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "2082178846453006397154104979384028448777319451908833452061829453840384",
+              "135530676032610724263967166822431219014935250524991458504064",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "1999242590743142386447636728468457639196352424980463389716860039593984",
+              "-143255345612794634699516585775269185386317246780555954997888",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "4081421437196148783601741707852486087973671876889296841778689493434368",
+              "-7724669580183910435549418952837966371381996255564496493824",
+              "4079821041"
+            ],
+            "minimum_parameter": 42,
+            "reversal_minimum_parameter": 42,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "2082178846453006397154104979384028448777319451908833452061829453840384",
+                "135530676032610724263967166822431219014935250524991458504064",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "1999242590743142386447636728468457639196352424980463389716860039593984",
+                "-143255345612794634699516585775269185386317246780555954997888",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                135530676032610724263967166822431219014935250524991458504063
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 2082178846453006397154104979384028448777319451908833452061829453840384,
+              "high_block_width": 49,
+              "strict_q_lower_bound": "135530676032610724263967166822431219014935250524991458504063",
+              "minimum_parameter": 42,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "82936255709864010706468250915570809580967026928370062344969414246400",
+                "278786021645405358963483752597700404401252497305547413501952",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "836900513195628627353326490573426201914256745519201/836900510382429962842390651135176098885416465203200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "4081421437196148783601741707852486087973671876889296841778689493434368",
+          "-7724669580183910435549418952837966371381996255564496493824",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "ABA",
+      "core_word": "6E70C9ACP6E700JBIPP6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "110899085531657667531703139618444411699351393173624358920735717660652246053413773118603/5127756733662397251710694539377242835779584",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "8931369343677017575543883503406056528075154662147020503874797568",
+          "-439500426007964896329736647471487134880875137759481984",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 40,
+        "minimum_original_parameter": 40,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "8931369343677017575543883503406056528075154662147020503874797568",
+              "-439500426007964896329736647471487134880875137759481984",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "109535793062616018220661452146572803780147390394113417141882454016",
+              "4434701399432334310378323068327636883047875285010919168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "118467162406293035796205335649978860308222545056260437645757251584",
+              "3995200973424369414048586420856149748167000147251437184",
+              "-106383366468"
+            ],
+            "minimum_parameter": 38,
+            "reversal_minimum_parameter": 38,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "8931369343677017575543883503406056528075154662147020503874797568",
+                "-439500426007964896329736647471487134880875137759481984",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "109535793062616018220661452146572803780147390394113417141882454016",
+                "4434701399432334310378323068327636883047875285010919168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -439500426007964896329736647471487134880875137759481984
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 8931369343677017575543883503406056528075154662147020503874797567,
+              "high_block_width": 46,
+              "strict_q_lower_bound": "439500426007964896329736647471487134880875137759481984",
+              "minimum_parameter": 38,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-100604423718939000645117568643166747252072235731966396638007656448",
+                "-4874201825440299206708059715799124017928750422770401152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "463916562505751770463552883988888728658745299021144425/463916562483275393460239366368132778109123570354356224",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "118467162406293035796205335649978860308222545056260437645757251584",
+              "3995200973424369414048586420856149748167000147251437184",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "113748440529309421167935635438578609421731476159562095454987485184",
+              "-11257345487190009580295422703169837249500795070561485568",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "232215602935602456964140971088557469729954021215822533100744736768",
+              "-7262144513765640166246836282313687501333794923310048384",
+              "4079821041"
+            ],
+            "minimum_parameter": 39,
+            "reversal_minimum_parameter": 39,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "118467162406293035796205335649978860308222545056260437645757251584",
+                "3995200973424369414048586420856149748167000147251437184",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "113748440529309421167935635438578609421731476159562095454987485184",
+                "-11257345487190009580295422703169837249500795070561485568",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                3995200973424369414048586420856149748167000147251437183
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 118467162406293035796205335649978860308222545056260437645757251584,
+              "high_block_width": 46,
+              "strict_q_lower_bound": "3995200973424369414048586420856149748167000147251437183",
+              "minimum_parameter": 39,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "4718721876983614628269700211400250886491068896698342190769766400",
+                "15252546460614378994344009124025986997667795217812922752",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "21759413340277153043760893625390990475321895551869701/21759413269943179033902156929514578571020828095283200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "232215602935602456964140971088557469729954021215822533100744736768",
+              "-7262144513765640166246836282313687501333794923310048384",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "2847930619628016473737197755810892898283832150246948845688943804416",
+              "207751318374024461141711053295653369161776172582025671168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "3080146222563618930701338726899450368013786171462771378789688541184",
+              "200489173860258820975464217013339681660442377658715622784",
+              "-106383366468"
+            ],
+            "minimum_parameter": 39,
+            "reversal_minimum_parameter": 39,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "232215602935602456964140971088557469729954021215822533100744736768",
+                "-7262144513765640166246836282313687501333794923310048384",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "2847930619628016473737197755810892898283832150246948845688943804416",
+                "207751318374024461141711053295653369161776172582025671168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -7262144513765640166246836282313687501333794923310048384
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 232215602935602456964140971088557469729954021215822533100744736767,
+              "high_block_width": 47,
+              "strict_q_lower_bound": "7262144513765640166246836282313687501333794923310048384",
+              "minimum_parameter": 39,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-2615715016692414016773056784722335428553878129031126312588199067648",
+                "-215013462887790101307957889577967056663109967505335719552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "927833125042819268734419742378562154254724971929491575/927833124966550786920478732736265556218247140708712448",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "3080146222563618930701338726899450368013786171462771378789688541184",
+              "200489173860258820975464217013339681660442377658715622784",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "2957459453762044950366326521403043844965018380148614481829674614784",
+              "-211916184936465908280037369847598347167345131240462154368",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "6037605676325663881067665248302494212978804551611385860619363155968",
+              "-11427011076207087304573152834258665506902753581746531584",
+              "4079821041"
+            ],
+            "minimum_parameter": 40,
+            "reversal_minimum_parameter": 40,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "3080146222563618930701338726899450368013786171462771378789688541184",
+                "200489173860258820975464217013339681660442377658715622784",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "2957459453762044950366326521403043844965018380148614481829674614784",
+                "-211916184936465908280037369847598347167345131240462154368",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                200489173860258820975464217013339681660442377658715622783
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 3080146222563618930701338726899450368013786171462771378789688541184,
+              "high_block_width": 47,
+              "strict_q_lower_bound": "200489173860258820975464217013339681660442377658715622783",
+              "minimum_parameter": 40,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "122686768801573980335012205496406523048767791314156896960013926400",
+                "412405358796724729255501586860938028827787508899177777152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "1238018510644421059832897980973266794863803655551/1238018506482884560417737649608248666990261043200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "6037605676325663881067665248302494212978804551611385860619363155968",
+          "-11427011076207087304573152834258665506902753581746531584",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "BAB",
+      "core_word": "6E700JBIPP6E70C9ACP6E700JBIPP6E7",
+      "quadratic_middle_square_over_leading": "74967977718112252341742195162765088177351538355079154845613613960539958543188384976355883/133321675075222328544478058023808313730269184",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "232215602935602456964140971088557469729954021215822533100744736768",
+          "-11427026006189216620529474074104808823731181015142271104",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 41,
+        "minimum_original_parameter": 41,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "232215602935602456964140971088557469729954021215822533100744736768",
+              "-11427026006189216620529474074104808823731181015142271104",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "2847930619628016473737197755810892898283832150246948845688943804416",
+              "115302681302697762776728262207815462645235698581588373248",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "3080146222563618930701338726899450368013786171462771378789688541184",
+              "103875655296508546156198788133710653821504517566446102144",
+              "-106383366468"
+            ],
+            "minimum_parameter": 39,
+            "reversal_minimum_parameter": 39,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "232215602935602456964140971088557469729954021215822533100744736768",
+                "-11427026006189216620529474074104808823731181015142271104",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "2847930619628016473737197755810892898283832150246948845688943804416",
+                "115302681302697762776728262207815462645235698581588373248",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -11427026006189216620529474074104808823731181015142271104
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 232215602935602456964140971088557469729954021215822533100744736767,
+              "high_block_width": 47,
+              "strict_q_lower_bound": "11427026006189216620529474074104808823731181015142271104",
+              "minimum_parameter": 39,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-2615715016692414016773056784722335428553878129031126312588199067648",
+                "-126729707308886979397257736281920271468966879596730644352",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "12061830625149548152544052928202815268824467466081621625/12061830624565160229966223525571452230837212829213261824",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "3080146222563618930701338726899450368013786171462771378789688541184",
+              "103875655296508546156198788133710653821504517566446102144",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "2957459453762044950366326521403043844965018380148614481829674614784",
+              "-292691421768386628591969415768738199706181718527640587008",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "6037605676325663881067665248302494212978804551611385860619363155968",
+              "-188815766471878082435770627635027545884677200961194484864",
+              "4079821041"
+            ],
+            "minimum_parameter": 40,
+            "reversal_minimum_parameter": 40,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "3080146222563618930701338726899450368013786171462771378789688541184",
+                "103875655296508546156198788133710653821504517566446102144",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "2957459453762044950366326521403043844965018380148614481829674614784",
+                "-292691421768386628591969415768738199706181718527640587008",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                103875655296508546156198788133710653821504517566446102143
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 3080146222563618930701338726899450368013786171462771378789688541184,
+              "high_block_width": 47,
+              "strict_q_lower_bound": "103875655296508546156198788133710653821504517566446102143",
+              "minimum_parameter": 40,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "122686768801573980335012205496406523048767791314156896960013926400",
+                "396567077064895174748168203902448853527686236094086689152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "565744746847209986762199411767676933072720792468732901/565744745018522654881456080167379042846541530477363200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "6037605676325663881067665248302494212978804551611385860619363155968",
+              "-188815766471878082435770627635027545884677200961194484864",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "74046196110328428317167141651083215355379635906420669987912538914816",
+              "5401534075418444400282159318208332121210071649788664140288",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "80083801786654092198234806899385709568358440458032055848531902070784",
+              "5212718308946566317846388690573304575325394448827469655424",
+              "-106383366468"
+            ],
+            "minimum_parameter": 40,
+            "reversal_minimum_parameter": 40,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "6037605676325663881067665248302494212978804551611385860619363155968",
+                "-188815766471878082435770627635027545884677200961194484864",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "74046196110328428317167141651083215355379635906420669987912538914816",
+                "5401534075418444400282159318208332121210071649788664140288",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -188815766471878082435770627635027545884677200961194484864
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 6037605676325663881067665248302494212978804551611385860619363155967,
+              "high_block_width": 48,
+              "strict_q_lower_bound": "188815766471878082435770627635027545884677200961194484864",
+              "minimum_parameter": 40,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-68008590434002764436099476402780721142400831354809284127293175758848",
+                "-5590349841890322482717929945843359667094748850749858625152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "24123661251113300918566751709965882580114405831971768375/24123661249130320459932447051142904461674425658426523648",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "80083801786654092198234806899385709568358440458032055848531902070784",
+              "5212718308946566317846388690573304575325394448827469655424",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "76893945797813168709524489556479139969090477883863976527571539984384",
+              "-5509820985107485949980155016500029604742405155221168704128",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "156977747584467260907759296455864849537448918341896032376103442055168",
+              "-297102676160919632133766325926725029417010706393699048704",
+              "4079821041"
+            ],
+            "minimum_parameter": 41,
+            "reversal_minimum_parameter": 41,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "80083801786654092198234806899385709568358440458032055848531902070784",
+                "5212718308946566317846388690573304575325394448827469655424",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "76893945797813168709524489556479139969090477883863976527571539984384",
+                "-5509820985107485949980155016500029604742405155221168704128",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                5212718308946566317846388690573304575325394448827469655423
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 80083801786654092198234806899385709568358440458032055848531902070784,
+              "high_block_width": 48,
+              "strict_q_lower_bound": "5212718308946566317846388690573304575325394448827469655423",
+              "minimum_parameter": 41,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "3189855988840923488710317342906569599267962574168079320960362086400",
+                "10722539294054052267826543707073334180067799604048638359552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "32188481276754947205897172714365023845737710588001/32188481168554998570861178889814465341746787123200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "156977747584467260907759296455864849537448918341896032376103442055168",
+          "-297102676160919632133766325926725029417010706393699048704",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "ABBA",
+      "core_word": "6E70C9ACP6E700JBIPP6E700JBIPP6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "2210013488817437518236674778466122650194067670133713684974760875676663040257452978338409463210389453516911468350603/723870525308162514373384995289975235596711348658801475584",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "1260815470454483565697788114632816033395591115418633599972413085127324695789568",
+          "-62042998677965881620225156742927051700399921954109988235205703929984",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 50,
+        "minimum_original_parameter": 50,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "1260815470454483565697788114632816033395591115418633599972413085127324695789568",
+              "-62042998677965881620225156742927051700399921954109988235205703929984",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "15462849776738714720757649698956093873367578016425477544586996903404393795158016",
+              "626033916647824745220437080905049371794307278375910876753467722215168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "16723665247193198286455437813588909906763169131844111144559409988531718490947584",
+              "563990917969858863600211924162122320093907356421800888518262018285184",
+              "-106383366468"
+            ],
+            "minimum_parameter": 48,
+            "reversal_minimum_parameter": 48,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "1260815470454483565697788114632816033395591115418633599972413085127324695789568",
+                "-62042998677965881620225156742927051700399921954109988235205703929984",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "15462849776738714720757649698956093873367578016425477544586996903404393795158016",
+                "626033916647824745220437080905049371794307278375910876753467722215168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -62042998677965881620225156742927051700399921954109988235205703929984
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 1260815470454483565697788114632816033395591115418633599972413085127324695789567,
+              "high_block_width": 56,
+              "strict_q_lower_bound": "62042998677965881620225156742927051700399921954109988235205703929984",
+              "minimum_parameter": 48,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-14202034306284231155059861584323277839971986901006843944614583818277069099368448",
+                "-688076915325790626840662237647976423494707200330020864988673426145152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "65489753754434846171204632789977763232122497205004547089833110872425/65489753751261921308836532832307361100089689452779310641097132212224",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "16723665247193198286455437813588909906763169131844111144559409988531718490947584",
+              "563990917969858863600211924162122320093907356421800888518262018285184",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "16057536984623374421687053166864306961522199869040362454723330224778723599581184",
+              "-1589166767193252730510733764338638430749580645519196714213686885581568",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "32781202231816572708142490980453216868285369000884473599282740213310442090528768",
+              "-1025175849223393866910521840176516110655673289097395825695424867296384",
+              "4079821041"
+            ],
+            "minimum_parameter": 49,
+            "reversal_minimum_parameter": 49,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "16723665247193198286455437813588909906763169131844111144559409988531718490947584",
+                "563990917969858863600211924162122320093907356421800888518262018285184",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "16057536984623374421687053166864306961522199869040362454723330224778723599581184",
+                "-1589166767193252730510733764338638430749580645519196714213686885581568",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                563990917969858863600211924162122320093907356421800888518262018285183
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 16723665247193198286455437813588909906763169131844111144559409988531718490947584,
+              "high_block_width": 56,
+              "strict_q_lower_bound": "563990917969858863600211924162122320093907356421800888518262018285183",
+              "minimum_parameter": 49,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "666128262569823864768384646724602945240969262803748689836079763752994891366400",
+                "2153157685163111594110945688500760750843488001940997602731948903866752",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "3071713184368250640675058374820781997957353366979609789029942141701/3071713174439407803943268552428548502998778775124817123887756083200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "32781202231816572708142490980453216868285369000884473599282740213310442090528768",
+              "-1025175849223393866910521840176516110655673289097395825695424867296384",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "402034094195206582739698892172858440707557028427062416159261919488514238674108416",
+              "29327650233020882032262339046064161976533986667469371650779172288967168",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "434815296427023155447841383153311657575842397427946889758544659701824680764637184",
+              "28302474383797488165351817205887645865878313378371975825083747421670784",
+              "-106383366468"
+            ],
+            "minimum_parameter": 49,
+            "reversal_minimum_parameter": 49,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "32781202231816572708142490980453216868285369000884473599282740213310442090528768",
+                "-1025175849223393866910521840176516110655673289097395825695424867296384",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "402034094195206582739698892172858440707557028427062416159261919488514238674108416",
+                "29327650233020882032262339046064161976533986667469371650779172288967168",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -1025175849223393866910521840176516110655673289097395825695424867296384
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 32781202231816572708142490980453216868285369000884473599282740213310442090528767,
+              "high_block_width": 57,
+              "strict_q_lower_bound": "1025175849223393866910521840176516110655673289097395825695424867296384",
+              "minimum_parameter": 49,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-369252891963390010031556401192405223839271659426177942559979179275203796583579648",
+                "-30352826082244275899172860886240678087189659956566767476474597156263552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "130979507513290442685239444070850243189416839924138006423964000147575/130979507502523842617673065664614722200179378905558621282194264424448",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "434815296427023155447841383153311657575842397427946889758544659701824680764637184",
+              "28302474383797488165351817205887645865878313378371975825083747421670784",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "417495961600207734963863382338471980999577196595049423822806585844246813589110784",
+              "-29915592349424601087477671281203749210088711349178835519199095723850368",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "852311258027230890411704765491783638575419594022996313581351245546071494353747968",
+              "-1613117965627112922125854075316103344210397970806859694115348302179584",
+              "4079821041"
+            ],
+            "minimum_parameter": 50,
+            "reversal_minimum_parameter": 50,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "434815296427023155447841383153311657575842397427946889758544659701824680764637184",
+                "28302474383797488165351817205887645865878313378371975825083747421670784",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "417495961600207734963863382338471980999577196595049423822806585844246813589110784",
+                "-29915592349424601087477671281203749210088711349178835519199095723850368",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                28302474383797488165351817205887645865878313378371975825083747421670783
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 434815296427023155447841383153311657575842397427946889758544659701824680764637184,
+              "high_block_width": 57,
+              "strict_q_lower_bound": "28302474383797488165351817205887645865878313378371975825083747421670783",
+              "minimum_parameter": 50,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "17319334826815420483978000814839676576265200832897465935738073857577867175526400",
+                "58218066733222089252829488487091395075967024727550811344282843145521152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "174767477512791081384240647794740897307273245587829605285127551/174767476925319060306285193014824106907076625803642303361843200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "852311258027230890411704765491783638575419594022996313581351245546071494353747968",
+          "-1613117965627112922125854075316103344210397970806859694115348302179584",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "AAAAAAAAAAAA",
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "quadratic_middle_square_over_leading": "2758440625317976091161238037097296272884582532201313335605680305058272917602361854356655453688354839316232932672088208437329414794397046002563389601297487334678266081181810726134821843110316554189480535037349769391476728623422719833905239716144702050353609909712555059675938364051467476148080712887921748470385803/808714539697413313481384800003297524128640834773856147708485455453678650105486822475494733927278086259795833948909430991133213574784429998349605892033347584",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "1408594171447855775933892524350741276330389819851781743677132224570056332525482224992707075953428243928445867519300055750959065307310610810052418355635015172719539140100586733568",
+          "-69314985709548154908595871291626541898851888033660502709730659047602467653360826246675963226416267870525228605083141506383602484478169105921556168109327225492293062784",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 120,
+        "minimum_original_parameter": 120,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "1408594171447855775933892524350741276330389819851781743677132224570056332525482224992707075953428243928445867519300055750959065307310610810052418355635015172719539140100586733568",
+              "-69314985709548154908595871291626541898851888033660502709730659047602467653360826246675963226416267870525228605083141506383602484478169105921556168109327225492293062784",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "17275232244443052702938178705425402775229982082652576361591105575550096506977441598803007553001662578961223035148533815600317879200716942308037980744583658873770279117624512086016",
+              "699410617004031581020117627049782782672709922581552343303739419323889212515200384068744764244843435290481887906996915058835937164458768289943096625191459723369119002368",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "18683826415890908478872071229776144051560371902504358105268237800120152839502923823795714628955090822889668902667833871351276944508027553118090399100218674046489818257725098819584",
+              "630095631294483426111521755758156240773858034547891840594008760276286744861839557822068801018427167419956659301913773552452334679980599184021540457082132497876825939584",
+              "-106383366468"
+            ],
+            "minimum_parameter": 118,
+            "reversal_minimum_parameter": 118,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "1408594171447855775933892524350741276330389819851781743677132224570056332525482224992707075953428243928445867519300055750959065307310610810052418355635015172719539140100586733568",
+                "-69314985709548154908595871291626541898851888033660502709730659047602467653360826246675963226416267870525228605083141506383602484478169105921556168109327225492293062784",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "17275232244443052702938178705425402775229982082652576361591105575550096506977441598803007553001662578961223035148533815600317879200716942308037980744583658873770279117624512086016",
+                "699410617004031581020117627049782782672709922581552343303739419323889212515200384068744764244843435290481887906996915058835937164458768289943096625191459723369119002368",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -69314985709548154908595871291626541898851888033660502709730659047602467653360826246675963226416267870525228605083141506383602484478169105921556168109327225492293062784
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 1408594171447855775933892524350741276330389819851781743677132224570056332525482224992707075953428243928445867519300055750959065307310610810052418355635015172719539140100586733567,
+              "high_block_width": 126,
+              "strict_q_lower_bound": "69314985709548154908595871291626541898851888033660502709730659047602467653360826246675963226416267870525228605083141506383602484478169105921556168109327225492293062784",
+              "minimum_parameter": 118,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-15866638072995196927004286181074661498899592262800794617913973350980040174451959373810300477048234335032777167629233759849358813893406331497985562388948643701050739977523925352448",
+                "-768725602713579735928713498341409324571561810615212846013470078371491680168561210315420727471259703161007116512080056565219539648936937395864652793300786948861412065152",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "73165730901762834439471517400393741379220239196661772543555368844347466647245231639681240318177444485092173899237926063078785842184991322161937562762759015786260824425/73165730898218014779253806634981416113935772557414891192038446047483990656264305791330183342960346004224835053105356435236912530474764470929433490695034498327169204224",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "18683826415890908478872071229776144051560371902504358105268237800120152839502923823795714628955090822889668902667833871351276944508027553118090399100218674046489818257725098819584",
+              "630095631294483426111521755758156240773858034547891840594008760276286744861839557822068801018427167419956659301913773552452334679980599184021540457082132497876825939584",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "17939622041753341695409134403343129133029763413641967230337200038701311806159614026014669345834043519249923652833967578173658753482048327943272478146291720444218199384890156253184",
+              "-1775431138166589173746094404617083717915403430765197237310126964574125236717684762874542713370034723969847711747143508656663884866199173863605712584698329388620928615168",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "36623448457644250174281205633119273184590135316146325335605437838821464645662537849810383974789134342139592555501801449524935697990075881061362877246510394490708017642615255072768",
+              "-1145335506872105747634572648858927477141545396217305396716118204297838491855845205052473912351607556549891052445229735104211550186218574679584172127616196890744102675584",
+              "4079821041"
+            ],
+            "minimum_parameter": 119,
+            "reversal_minimum_parameter": 119,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "18683826415890908478872071229776144051560371902504358105268237800120152839502923823795714628955090822889668902667833871351276944508027553118090399100218674046489818257725098819584",
+                "630095631294483426111521755758156240773858034547891840594008760276286744861839557822068801018427167419956659301913773552452334679980599184021540457082132497876825939584",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "17939622041753341695409134403343129133029763413641967230337200038701311806159614026014669345834043519249923652833967578173658753482048327943272478146291720444218199384890156253184",
+                "-1775431138166589173746094404617083717915403430765197237310126964574125236717684762874542713370034723969847711747143508656663884866199173863605712584698329388620928615168",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                630095631294483426111521755758156240773858034547891840594008760276286744861839557822068801018427167419956659301913773552452334679980599184021540457082132497876825939583
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 18683826415890908478872071229776144051560371902504358105268237800120152839502923823795714628955090822889668902667833871351276944508027553118090399100218674046489818257725098819584,
+              "high_block_width": 126,
+              "strict_q_lower_bound": "630095631294483426111521755758156240773858034547891840594008760276286744861839557822068801018427167419956659301913773552452334679980599184021540457082132497876825939583",
+              "minimum_parameter": 119,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "744204374137566783462936826433014918530608488862390874931037761418841033343309797781045283121047303639745249833866293177618191025979225174817920953926953602271618872834942566400",
+                "2405526769461072599857616160375239958689261465313089077904135724850411981579524320696611514388461891389804371049057282209116219546179773047627253041780461886497754554752",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "3431745080270135740725405358625657390526495539563336912339116365807383335885851324555016400907285373740013702050211513525226618414172101961297988325154355562761085701/3431745069177544892358995958722214695127039339542348133723095716429261984402375830423516164907151309978523012759058167860847828595760660782578369587163030610981683200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "36623448457644250174281205633119273184590135316146325335605437838821464645662537849810383974789134342139592555501801449524935697990075881061362877246510394490708017642615255072768",
+              "-1145335506872105747634572648858927477141545396217305396716118204297838491855845205052473912351607556549891052445229735104211550186218574679584172127616196890744102675584",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "449156038355519370276392646341060472155979534148966985401368744964302509181413481568878196378043227052991798913861879205608264859218640500008987499359175130718027257058237314236416",
+              "32765109683817061527691596317126825506754737911496651701619405305984641313232200189561521819284342788439520750580727413057851329752547861203019382783634249988486760083968",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "485779486813163620450673851974179745340569669465113310736974182803123973827076019418688580352832361395131391469363680655133200557208716381070350376605685525208735274700852569309184",
+              "31619774176944955780057023668267898029613192515279346304903287101686802821376354984509047906932735231889629698135497677953639779566329286523435210656018053097742657408384",
+              "-106383366468"
+            ],
+            "minimum_parameter": 119,
+            "reversal_minimum_parameter": 119,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "36623448457644250174281205633119273184590135316146325335605437838821464645662537849810383974789134342139592555501801449524935697990075881061362877246510394490708017642615255072768",
+                "-1145335506872105747634572648858927477141545396217305396716118204297838491855845205052473912351607556549891052445229735104211550186218574679584172127616196890744102675584",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "449156038355519370276392646341060472155979534148966985401368744964302509181413481568878196378043227052991798913861879205608264859218640500008987499359175130718027257058237314236416",
+                "32765109683817061527691596317126825506754737911496651701619405305984641313232200189561521819284342788439520750580727413057851329752547861203019382783634249988486760083968",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -1145335506872105747634572648858927477141545396217305396716118204297838491855845205052473912351607556549891052445229735104211550186218574679584172127616196890744102675584
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 36623448457644250174281205633119273184590135316146325335605437838821464645662537849810383974789134342139592555501801449524935697990075881061362877246510394490708017642615255072767,
+              "high_block_width": 127,
+              "strict_q_lower_bound": "1145335506872105747634572648858927477141545396217305396716118204297838491855845205052473912351607556549891052445229735104211550186218574679584172127616196890744102675584",
+              "minimum_parameter": 119,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-412532589897875120102111440707941198971389398832820660065763307125481044535750943719067812403254092710852206358360077756083329161228564618947624622112664736227319239415622059163648",
+                "-33910445190689167275326168965985752983896283307713957098335523510282479805088045394613995731635950344989411803025957148162062879938766435882603554911250446879230862759552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "146331461808464570179140477787975197562082426170855863802710250413654578663962125718421095149147715111725359575101921372469282975012274975293340348414642959506190227575/146331461796436029558507613269962832227871545114829782384076892094967981312528611582660366685920692008449670106210712870473825060949528941858866981390068996654338408448",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "485779486813163620450673851974179745340569669465113310736974182803123973827076019418688580352832361395131391469363680655133200557208716381070350376605685525208735274700852569309184",
+              "31619774176944955780057023668267898029613192515279346304903287101686802821376354984509047906932735231889629698135497677953639779566329286523435210656018053097742657408384",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "466430173085586884080637494486921357458773848754691147988767201006234106960149964676381402991685131500498014973683157032515127590533256526525084431803584731549673184007144062582784",
+              "-33421963805393207807680516321850188118983341604154519375356284236924466980363736466922622950819558196523285641867659357119613444162761683277395671026860560960542277040768",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "952209659898750504531311346461101102799343518219804458725741383809358080787225984095069983344517492895629406443046837687648328147741972907595434808409270256758408458707996631891968",
+              "-1802189628448252027623492653582290089370149088875173070452997135237664158987381482413575043886822964633655943732161679165973664596432396753960460370842507862799619632384",
+              "4079821041"
+            ],
+            "minimum_parameter": 120,
+            "reversal_minimum_parameter": 120,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "485779486813163620450673851974179745340569669465113310736974182803123973827076019418688580352832361395131391469363680655133200557208716381070350376605685525208735274700852569309184",
+                "31619774176944955780057023668267898029613192515279346304903287101686802821376354984509047906932735231889629698135497677953639779566329286523435210656018053097742657408384",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "466430173085586884080637494486921357458773848754691147988767201006234106960149964676381402991685131500498014973683157032515127590533256526525084431803584731549673184007144062582784",
+                "-33421963805393207807680516321850188118983341604154519375356284236924466980363736466922622950819558196523285641867659357119613444162761683277395671026860560960542277040768",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                31619774176944955780057023668267898029613192515279346304903287101686802821376354984509047906932735231889629698135497677953639779566329286523435210656018053097742657408383
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 485779486813163620450673851974179745340569669465113310736974182803123973827076019418688580352832361395131391469363680655133200557208716381070350376605685525208735274700852569309184,
+              "high_block_width": 127,
+              "strict_q_lower_bound": "31619774176944955780057023668267898029613192515279346304903287101686802821376354984509047906932735231889629698135497677953639779566329286523435210656018053097742657408383",
+              "minimum_parameter": 120,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "19349313727576736370036357487258387881795820710422162748206981796889866866926054742307177361147229894633376495680523622618072966675459854545265944802100793659062090693708506726400",
+                "65041737982338163587737539990118086148596534119433865680259571338611269801740091451431670857752293428412915340003157035073253223729090969800830881682878614058284934449152",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "195251768361014002734766520876775109462747405457454178311072009937213597698618035261887619609544581102952666736341146751957363034379586692610166960034757446791551/195251767704685075805586934383375892986290358417293362182697753551960741033362302595784943383429182406606907872044729623398260616508913335376557213652880667443200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "952209659898750504531311346461101102799343518219804458725741383809358080787225984095069983344517492895629406443046837687648328147741972907595434808409270256758408458707996631891968",
+          "-1802189628448252027623492653582290089370149088875173070452997135237664158987381482413575043886822964633655943732161679165973664596432396753960460370842507862799619632384",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    },
+    {
+      "block_symbols": "BBBBBBBBBBBB",
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "quadratic_middle_square_over_leading": "25120317630561387473697338505005927108916724220197021772344613021892026554102381536442877782328218651607719050152353025479123097814378190438568465079983944170726557059625398079901707835599415911375386404075469424204115010588941038323626011259014399217412033931893336924919877439001789873507699436142036091474491064730402052068970677403411578667563/77174784760456704795852099734316309244487717502289159745624163081857129767997053747134948277088989914992651080391193061086952953501567543833684985515834712509288797945462784",
+      "reference_rescaled_tail_status": "excluded_by_constant_and_middle_square_over_leading_invariant",
+      "report": {
+        "status": "verified_polynomial_family",
+        "base": 26,
+        "degree": 2,
+        "method": "exact_multiblock_polynomial_reversal",
+        "scope": "polynomial_family_only",
+        "specific_seed_verified": false,
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "input_coefficients": [
+          "134420672140995541600475568969102255488848086516793237466743270898037116467331150675651797954544364086466602942313964089434002487228379176793010257638093066595704002219017222910769483752006483968",
+          "-6614665409673434296798645101264378240959483298356033822331061633712573729892762548518665352279094471230935793063568123617962895218827277062469866079438096840551374808041947231419140224",
+          "4079821041"
+        ],
+        "input_minimum_parameter": 1,
+        "coefficient_order": [
+          2,
+          1,
+          0
+        ],
+        "parameter": "original q = base**parameter_origin_shift * Q; Q=base**k",
+        "parameter_origin_shift": 0,
+        "minimum_parameter": 132,
+        "minimum_original_parameter": 132,
+        "requested_max_steps": 4,
+        "transitions_derived": 4,
+        "origin_shift_events": [],
+        "phases": [
+          {
+            "step": 0,
+            "coefficients": [
+              "134420672140995541600475568969102255488848086516793237466743270898037116467331150675651797954544364086466602942313964089434002487228379176793010257638093066595704002219017222910769483752006483968",
+              "-6614665409673434296798645101264378240959483298356033822331061633712573729892762548518665352279094471230935793063568123617962895218827277062469866079438096840551374808041947231419140224",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "1648557389175450583302811546962993402002443364036854517787486282904290394835824221071574600451956359189112505592209764471841186796259612857203822057252754610706249137661535999055036187309366050816",
+              "66744283004384509516362509296946929519660987532077105139496584944689090982942577337619551419095421420182378823643477945500348392413382421940404357113673116785358225475807245780685123328",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "1782978061316446124903287115932095657491291450553647755254229553802327511303155371747226398406500723275579108534523728561275189283487992033996832314890847677301953139880553221965805671061372534784",
+              "60129617594711075219563864195682551278701504233721071317165523310976517253049814789100886066816326948951443030579909821882385497194555144877934491034235019944806850667765298549265983104",
+              "-106383366468"
+            ],
+            "minimum_parameter": 130,
+            "reversal_minimum_parameter": 130,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "134420672140995541600475568969102255488848086516793237466743270898037116467331150675651797954544364086466602942313964089434002487228379176793010257638093066595704002219017222910769483752006483968",
+                "-6614665409673434296798645101264378240959483298356033822331061633712573729892762548518665352279094471230935793063568123617962895218827277062469866079438096840551374808041947231419140224",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "1648557389175450583302811546962993402002443364036854517787486282904290394835824221071574600451956359189112505592209764471841186796259612857203822057252754610706249137661535999055036187309366050816",
+                "66744283004384509516362509296946929519660987532077105139496584944689090982942577337619551419095421420182378823643477945500348392413382421940404357113673116785358225475807245780685123328",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -6614665409673434296798645101264378240959483298356033822331061633712573729892762548518665352279094471230935793063568123617962895218827277062469866079438096840551374808041947231419140224
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 134420672140995541600475568969102255488848086516793237466743270898037116467331150675651797954544364086466602942313964089434002487228379176793010257638093066595704002219017222910769483752006483967,
+              "high_block_width": 138,
+              "strict_q_lower_bound": "6614665409673434296798645101264378240959483298356033822331061633712573729892762548518665352279094471230935793063568123617962895218827277062469866079438096840551374808041947231419140224",
+              "minimum_parameter": 130,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-1514136717034455041702335977993891146513595277520061280320743012006253278368493070395922802497411995102645902649895800382407184309031233680410811799614661544110545135442518776144266703557359566848",
+                "-73358948414057943813161154398211307760620470830433138961827646578401664712835339886138216771374515891413314616707046069118311287632209699002874223193111213625909600283849193012104263552",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "6982129363344627109339479165532160645783034821308901408050667514366873241917718604342812145735643164322695685354531351170377534552843057666641956894522952206338562331103081829331080825/6982129363006347440140091767738968049672208960038039035341194556924956511398863824332027134844053417430903624178442773802367978769688316492896655900539151129711682842636789115124711424",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 1,
+            "coefficients": [
+              "1782978061316446124903287115932095657491291450553647755254229553802327511303155371747226398406500723275579108534523728561275189283487992033996832314890847677301953139880553221965805671061372534784",
+              "60129617594711075219563864195682551278701504233721071317165523310976517253049814789100886066816326948951443030579909821882385497194555144877934491034235019944806850667765298549265983104",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "1711959414349437956709077677264562985218758798882976418881095489546637516847454545819720348411652742972552567965639337764008875384449866562621434383699572054186350917813894573714200906490796048384",
+              "-169427795318822216464612523599942205703754814504503420738722100244210769418238850164726553602319146682001423167710367092423961303818586148002564906519324065685909341592433777750969928448",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "3494937475665884081612364793196658642710050249436624174135325043348965028150609917566946746818153466248131676500163066325284064667937858596618266698590419731488304057694447795680006577552168583168",
+              "-109298177724111141245048659404259654425053310270782349421556576933234252165189035375625667535502819733049980137130457270541575806624031003124630415485089045741102490924668479201703945344",
+              "4079821041"
+            ],
+            "minimum_parameter": 131,
+            "reversal_minimum_parameter": 131,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "1782978061316446124903287115932095657491291450553647755254229553802327511303155371747226398406500723275579108534523728561275189283487992033996832314890847677301953139880553221965805671061372534784",
+                "60129617594711075219563864195682551278701504233721071317165523310976517253049814789100886066816326948951443030579909821882385497194555144877934491034235019944806850667765298549265983104",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "1711959414349437956709077677264562985218758798882976418881095489546637516847454545819720348411652742972552567965639337764008875384449866562621434383699572054186350917813894573714200906490796048384",
+                "-169427795318822216464612523599942205703754814504503420738722100244210769418238850164726553602319146682001423167710367092423961303818586148002564906519324065685909341592433777750969928448",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                60129617594711075219563864195682551278701504233721071317165523310976517253049814789100886066816326948951443030579909821882385497194555144877934491034235019944806850667765298549265983103
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 1782978061316446124903287115932095657491291450553647755254229553802327511303155371747226398406500723275579108534523728561275189283487992033996832314890847677301953139880553221965805671061372534784,
+              "high_block_width": 138,
+              "strict_q_lower_bound": "60129617594711075219563864195682551278701504233721071317165523310976517253049814789100886066816326948951443030579909821882385497194555144877934491034235019944806850667765298549265983103",
+              "minimum_parameter": 131,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "71018646967008168194209438667532672272532651670671336373134064255689994455700825927506049994847980303026540568884390797266313899038125471375397931191275623115602222066658648251604764570576486400",
+                "229557412913533291684176387795624756982456318738224492055887623555187286671288664953827439669135473630952866198290276914306346801013141292880499397553559085630716192260199076300235911552",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "327487852539042123765629500040453387384721278871056267682752253957326749907307905087154378211589015061689727640320505445562586100495050642088370989242155876724971321211399478911024101/327487851480485432571619796262866261506352850554291786815727174578353474125200029330391284510652464012221550277411220850722833778499442314469535199699437491968279924327708835918643200",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 2,
+            "coefficients": [
+              "3494937475665884081612364793196658642710050249436624174135325043348965028150609917566946746818153466248131676500163066325284064667937858596618266698590419731488304057694447795680006577552168583168",
+              "-109298177724111141245048659404259654425053310270782349421556576933234252165189035375625667535502819733049980137130457270541575806624031003124630415485089045741102490924668479201703945344",
+              "4079821041"
+            ],
+            "reverse_coefficients": [
+              "42862492118561715165873100221037828452063527464958217462474643355511550265731429747860939611750865338916925145397453876267870856702749934287299373488571619878362477579199935975430940870043517321216",
+              "3126740114924975911417320938175492666492478220153495708492607212170778897158590369033246075474449001345475037590155310737884045854116867533652593533780221037129956234723795524561831121408",
+              "-110463187509"
+            ],
+            "successor_coefficients": [
+              "46357429594227599247485465014234487094773577714394841636609968398860515293882039665427886358569018805165056821897616942593154921370687792883917640187162039609850781636894383771110947447595685904384",
+              "3017441937200864770172272278771233012067424909882713359071050635237544644993401333657620407938946181612425057453024853467342470047492836530527963118295131991388853743799127045360127176064",
+              "-106383366468"
+            ],
+            "minimum_parameter": 131,
+            "reversal_minimum_parameter": 131,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "3494937475665884081612364793196658642710050249436624174135325043348965028150609917566946746818153466248131676500163066325284064667937858596618266698590419731488304057694447795680006577552168583168",
+                "-109298177724111141245048659404259654425053310270782349421556576933234252165189035375625667535502819733049980137130457270541575806624031003124630415485089045741102490924668479201703945344",
+                "4079821041"
+              ],
+              "reverse_coefficients": [
+                "42862492118561715165873100221037828452063527464958217462474643355511550265731429747860939611750865338916925145397453876267870856702749934287299373488571619878362477579199935975430940870043517321216",
+                "3126740114924975911417320938175492666492478220153495708492607212170778897158590369033246075474449001345475037590155310737884045854116867533652593533780221037129956234723795524561831121408",
+                "-110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                4079821041,
+                -109298177724111141245048659404259654425053310270782349421556576933234252165189035375625667535502819733049980137130457270541575806624031003124630415485089045741102490924668479201703945344
+              ],
+              "borrow_bits_low_first": [
+                0,
+                0,
+                1
+              ],
+              "high_block": 3494937475665884081612364793196658642710050249436624174135325043348965028150609917566946746818153466248131676500163066325284064667937858596618266698590419731488304057694447795680006577552168583167,
+              "high_block_width": 139,
+              "strict_q_lower_bound": "109298177724111141245048659404259654425053310270782349421556576933234252165189035375625667535502819733049980137130457270541575806624031003124630415485089045741102490924668479201703945344",
+              "minimum_parameter": 131,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "-39367554642895831084260735427841169809353477215521593288339318312162585237580819830293992864932711872668793468897290809942586792034812075690681106789981200146874173521505488179750934292491348738048",
+                "-3236038292649087052662369597579752320917531530424278057914163789104013149323779404408871743009951821078525017727285768008425621660740898536777223949265310082871058725648464003763535066752",
+                "114543008550"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "13964258727160565922201526405197588146913961626706534412960950656349081310192478908293318645657402389626827264126960599895702654232188508840492465905270326390388153758801026216411269175/13964258726012694880280183535477936099344417920076078070682389113849913022797727648664054269688106834861807248356885547604735957539376632985793311801078302259423365685273578230249422848",
+              "minimum_parameter": 1
+            }
+          },
+          {
+            "step": 3,
+            "coefficients": [
+              "46357429594227599247485465014234487094773577714394841636609968398860515293882039665427886358569018805165056821897616942593154921370687792883917640187162039609850781636894383771110947447595685904384",
+              "3017441937200864770172272278771233012067424909882713359071050635237544644993401333657620407938946181612425057453024853467342470047492836530527963118295131991388853743799127045360127176064",
+              "-106383366468"
+            ],
+            "reverse_coefficients": [
+              "44510944773085386874436019608878637615687728770957386890908482728212575438033818191312729058702971317286366767106622781864230759995696530628157293976188873408845123863161258916569223568760697257984",
+              "-3189423237852374061889037051404106846332371475639970238451658237714071561970613159919105707098202637864429388072677624681409505323182345734152179636360522509243189488808217673377024821888",
+              "110463187509"
+            ],
+            "successor_coefficients": [
+              "90868374367312986121921484623113124710461306485352228527518451127073090731915857856740615417271990122451423589004239724457385681366384323512074934163350913018695905500055642687680171016356383162368",
+              "-171981300651509291716764772632873834264946565757256879380607602476526916977211826261485299159256456252004330619652771214067035275689509203624216518065390517854335745009090628016897645824",
+              "4079821041"
+            ],
+            "minimum_parameter": 132,
+            "reversal_minimum_parameter": 132,
+            "additional_shift_since_derivation": 0,
+            "derivation": {
+              "input_coefficients": [
+                "46357429594227599247485465014234487094773577714394841636609968398860515293882039665427886358569018805165056821897616942593154921370687792883917640187162039609850781636894383771110947447595685904384",
+                "3017441937200864770172272278771233012067424909882713359071050635237544644993401333657620407938946181612425057453024853467342470047492836530527963118295131991388853743799127045360127176064",
+                "-106383366468"
+              ],
+              "reverse_coefficients": [
+                "44510944773085386874436019608878637615687728770957386890908482728212575438033818191312729058702971317286366767106622781864230759995696530628157293976188873408845123863161258916569223568760697257984",
+                "-3189423237852374061889037051404106846332371475639970238451658237714071561970613159919105707098202637864429388072677624681409505323182345734152179636360522509243189488808217673377024821888",
+                "110463187509"
+              ],
+              "adjusted_low_coefficients_low_first": [
+                -106383366468,
+                3017441937200864770172272278771233012067424909882713359071050635237544644993401333657620407938946181612425057453024853467342470047492836530527963118295131991388853743799127045360127176063
+              ],
+              "borrow_bits_low_first": [
+                0,
+                1,
+                0
+              ],
+              "high_block": 46357429594227599247485465014234487094773577714394841636609968398860515293882039665427886358569018805165056821897616942593154921370687792883917640187162039609850781636894383771110947447595685904384,
+              "high_block_width": 139,
+              "strict_q_lower_bound": "3017441937200864770172272278771233012067424909882713359071050635237544644993401333657620407938946181612425057453024853467342470047492836530527963118295131991388853743799127045360127176063",
+              "minimum_parameter": 132,
+              "identity": "exact_fixed_width_multiblock_reversal",
+              "parameter_origin_shift": 0
+            },
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "strict_cauchy_root_bound",
+              "difference_coefficients": [
+                "1846484821142212373049445405355849479085848943437454745701485670647939855848221474115157299866047487878690054790994160728924161374991262255760346210973166201005657773733124854541723878834988646400",
+                "6206865175053238832061309330175339858399796385522683597522708872951616206964014493576726115037148819476854445525702478148751975370675182264680142754655654500632043232607344718737151997952",
+                "-216846553977"
+              ],
+              "polynomial_degree": 2,
+              "root_modulus_upper_bound": "18632672541040012136862071337420000902997100491644391568334282929373903108916985356171511326361949921908646406610742860828402974507780707451272003143056053538049876472427013167201/18632672478407227615590566469211780923210790313739860424199315804412464390373237899999504125549184342980288477321985710669255449391183563636182020920541505005022754001348932403200",
+              "minimum_parameter": 1
+            }
+          }
+        ],
+        "final_coefficients": [
+          "90868374367312986121921484623113124710461306485352228527518451127073090731915857856740615417271990122451423589004239724457385681366384323512074934163350913018695905500055642687680171016356383162368",
+          "-171981300651509291716764772632873834264946565757256879380607602476526916977211826261485299159256456252004330619652771214067035275689509203624216518065390517854335745009090628016897645824",
+          "4079821041"
+        ],
+        "cycle": {
+          "start_step": 0,
+          "return_step": 4,
+          "period": 4,
+          "parameter_growth": 1
+        },
+        "palindromic_phase": null,
+        "proof_document": "docs/multi-front-coefficient-orbits.md",
+        "limitations": [
+          "Only the stated fixed common parameter domain is certified.",
+          "A separately supplied scalar seed and its entry path are not checked.",
+          "Denominators not dividing a power of the base are unsupported.",
+          "A finite exact prefix without scaled closure is not an infinite proof."
+        ],
+        "period": 4,
+        "parameter_growth_per_cycle": 1
+      }
+    }
+  ],
+  "arithmetic_samples": [
+    {
+      "block_symbols": "",
+      "width": 3,
+      "core_word": "6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "A",
+      "width": 12,
+      "core_word": "6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "B",
+      "width": 13,
+      "core_word": "6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AA",
+      "width": 21,
+      "core_word": "6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BB",
+      "width": 23,
+      "core_word": "6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAA",
+      "width": 30,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBB",
+      "width": 33,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "ABA",
+      "width": 31,
+      "core_word": "6E70C9ACP6E700JBIPP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BAB",
+      "width": 32,
+      "core_word": "6E700JBIPP6E70C9ACP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "ABBA",
+      "width": 41,
+      "core_word": "6E70C9ACP6E700JBIPP6E700JBIPP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAAAAAAAAAAA",
+      "width": 111,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBBBBBBBBBBB",
+      "width": 123,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAAA",
+      "width": 39,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAAAAAA",
+      "width": 66,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAAAAAAAAAAAAAAAAAAAAAAAA",
+      "width": 228,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "width": 903,
+      "core_word": "6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E70C9ACP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBBB",
+      "width": 43,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBBBBBB",
+      "width": 73,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBBBBBBBBBBBBBBBBBBBBBBBB",
+      "width": 253,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    },
+    {
+      "block_symbols": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+      "width": 1003,
+      "core_word": "6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E700JBIPP6E7",
+      "direct_return_and_shell_checks": true
+    }
+  ],
+  "limitations": [
+    "This is a subset of the complete accepted core language.",
+    "Failure of exact parameter-rescaled tail equivalence does not establish numerical orbit disjointness or mathematical novelty.",
+    "The polynomial verifier may impose a more conservative k bound than the direct shell proof."
+  ]
+}

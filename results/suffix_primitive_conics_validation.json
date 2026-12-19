@@ -1,0 +1,35 @@
+{
+  "status": "universal_primitive_suffix_conics_independently_verified",
+  "imports_new_arithmetic_or_producer": false,
+  "finite_controls": 645,
+  "complete_frozen_band_forms": 537699,
+  "frozen_band_checks": [
+    {
+      "length": 5,
+      "parity": "odd",
+      "forms": 438106,
+      "maximum_odd_constant": 564668875,
+      "ordered_constants_digest": "1f8480988e8a2aa78937f824969371086eb8b2aa43d873a92bb87d6babdcbeb5"
+    },
+    {
+      "length": 5,
+      "parity": "even",
+      "forms": 99593,
+      "maximum_odd_constant": 99046375,
+      "ordered_constants_digest": "933817940112645d8f0509c9611ebc58a2cce0e6cae0e7b5aaee4061f2c7d46c"
+    }
+  ],
+  "proof_scope": "Integer matrix, Bezout, content, and quadratic identities plus induction; finite controls do not establish infinite behavior.",
+  "sources_sha256": {
+    "results/suffix_primitive_conics.json": "e7be289711cdeb9ddf7ef976e1265a4de06b05a1345af13c8b183b0e73652ffa",
+    "scripts/validate_suffix_primitive_conics.py": "fb1111cdebd4c5192bfc6248d833adfda5b9c50ac61e0aa583118b5209026ca7",
+    "results/suffix_band_compression.json.gz": "09324a8322dc6a567d386fd7bd7bc82037adcc00ac12ad788c6611e342e326eb",
+    "results/frontier_checkpoint_verification.json": "9ba53290d8cd0243bb136b26055c046fcad92251ef6ee878e71df782b5f73454",
+    "docs/suffix-primitive-conics.md": "8d0a4f287efead1e4bad691504fea95f2baa902e867b608a838166afe0b77335",
+    "lychrelf/suffix_primitive_conics.py": "e1c888ba8ae4850e42570afac44ae3730ae3810790fcb5abc056577ae70bdf52",
+    "scripts/certify_suffix_primitive_conics.py": "050151773e103a9618aa81905c8734a5994cf56c65b4f7482e37f2013ec9466c",
+    "tests/test_suffix_primitive_conics.py": "8e5ff43e48b07625dc46750b2350a195357ec1b4a23bf0f902b95d17bde056ae",
+    "docs/dyadic-suffix-nondegeneracy.md": "b0e57111497d657448619011de3114ace29c2a28e88bdfc89b0264ee79721f3b",
+    "docs/suffix-band-compression.md": "25f758a8678654c0cd5eacb2f7455e953eb51d7e6c523e3c3b81840d099504e1"
+  }
+}

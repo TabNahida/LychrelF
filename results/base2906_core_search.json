@@ -1,0 +1,283 @@
+{
+  "status": "completed_with_explicit_per_base_status",
+  "minimum_base": 2906,
+  "maximum_base": 2906,
+  "necessary_congruence": "base == 2 mod 12 for a compatible four-step shell",
+  "selection": "All bases in range satisfying the congruence and exact outer arithmetic criterion.",
+  "state_cap_per_base": 100000,
+  "core_width_cap": null,
+  "proof_document": "docs/core-return-recurrence.md",
+  "sources_sha256": {
+    "lychrelf/core_return_recurrence.py": "839d18bcb0ecaa9113de3415fb09c94df3cae0483f6a7b26f9c1936fcfbfece1",
+    "scripts/search_core_return_bases.py": "6ec702641acdddae58a0e4d31999790267f4293c7ae3ccf5eda6f70a1c366f4e",
+    "scripts/probe_outer_bases.py": "30ad0f757f687051cfda5c2c7c4e913f76277406375ae0fd0c882a817c42debb",
+    "scripts/probe_core_base_arithmetic.py": "077ce114eae5831f82e96e1bb2a2b8d2d2bca87ec77470aaaaa267c62e34de6e"
+  },
+  "outer_rejected_bases": [],
+  "rows": [
+    {
+      "base": 2906,
+      "status": "exact_core_return_found",
+      "state_cap": 100000,
+      "complete_reachable_graph": false,
+      "processed_states": 232,
+      "discovered_states": 306,
+      "processed_edges": 306,
+      "maximum_processed_fold_depth": 7,
+      "processed_graph_sha256": "63b95f3a6bc373d7ce92e4940a69d98e0c13dbb3390be3dc335453de05232d2d",
+      "core": {
+        "width": 15,
+        "digits_most_first": [
+          726,
+          1634,
+          771,
+          2827,
+          93,
+          2821,
+          1507,
+          352,
+          1507,
+          2821,
+          92,
+          2827,
+          771,
+          1634,
+          727
+        ],
+        "value": "2225417221111531126408252434891423938230790768192015",
+        "center": "odd",
+        "original_core_equations_verified": true,
+        "stages": [
+          {
+            "z_digits": [
+              726,
+              2360,
+              2406,
+              693,
+              14,
+              9,
+              1422,
+              1859,
+              1860,
+              1423,
+              9,
+              14,
+              692,
+              2405,
+              2361,
+              726
+            ],
+            "image_digits": [
+              1453,
+              1816,
+              1905,
+              1385,
+              28,
+              18,
+              2846,
+              814,
+              813,
+              2845,
+              18,
+              28,
+              1386,
+              1906,
+              1815,
+              1453
+            ]
+          },
+          {
+            "z_digits": [
+              1453,
+              363,
+              817,
+              385,
+              1413,
+              46,
+              2864,
+              753,
+              1629,
+              753,
+              2863,
+              46,
+              1414,
+              386,
+              817,
+              363,
+              1452
+            ],
+            "image_digits": [
+              2905,
+              726,
+              1634,
+              771,
+              2827,
+              93,
+              2821,
+              1507,
+              352,
+              1507,
+              2821,
+              92,
+              2827,
+              771,
+              1634,
+              727,
+              0
+            ]
+          }
+        ],
+        "initial_state": [
+          727,
+          1453,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "folded_path": [
+          [
+            [
+              1634,
+              1816,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            1634,
+            726,
+            false
+          ],
+          [
+            [
+              771,
+              1905,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            771,
+            1634,
+            false
+          ],
+          [
+            [
+              2827,
+              1385,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            2827,
+            771,
+            false
+          ],
+          [
+            [
+              92,
+              28,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            92,
+            2827,
+            false
+          ],
+          [
+            [
+              2821,
+              18,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            2821,
+            93,
+            false
+          ],
+          [
+            [
+              1507,
+              2846,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            1507,
+            2821,
+            false
+          ],
+          [
+            [
+              352,
+              814,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            352,
+            1507,
+            false
+          ]
+        ]
+      },
+      "minimum_core_width_certified": true,
+      "outer_arithmetic_certificate": {
+        "base": 2906,
+        "outer_shell_exists": true,
+        "modulus": 5819,
+        "order_minus_two": 2530,
+        "log_three": 668,
+        "log_minus_one": null,
+        "minimum_prefix_width": 1862,
+        "reason": "arithmetic_criterion_satisfied"
+      }
+    }
+  ],
+  "limitations": [
+    "A capped search is not a rejecting certificate.",
+    "The core equation is only one return architecture.",
+    "A full Lychrel construction also requires the shell identities and nonpalindromicity."
+  ],
+  "elapsed_seconds": 0.002
+}

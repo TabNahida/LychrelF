@@ -1,0 +1,155 @@
+{
+  "status": "quotient_outer_family_conceptual_and_symbolic_review_passed",
+  "conceptual_defects_found": [],
+  "author_files_modified": false,
+  "initialization_all_base_audit": {
+    "outer_carry_assignments": 64,
+    "legal_boundary_classes": 4,
+    "exact_parameter_domain": "Every integer k>=0, b=154+128*k",
+    "method": "Derive x from the outer g equation; intersect exact affine digit inequalities and integrality over the full k half-line."
+  },
+  "independent_center_root_audit": {
+    "odd_center_affines": [
+      [
+        3,
+        2,
+        8
+      ],
+      [
+        -5,
+        10,
+        8
+      ],
+      [
+        -1,
+        26,
+        16
+      ],
+      [
+        -17,
+        42,
+        16
+      ],
+      [
+        -85,
+        -30,
+        32
+      ],
+      [
+        -117,
+        2,
+        32
+      ],
+      [
+        51,
+        -46,
+        32
+      ],
+      [
+        19,
+        -14,
+        32
+      ],
+      [
+        -181,
+        -414,
+        128
+      ],
+      [
+        -309,
+        -286,
+        128
+      ],
+      [
+        -273,
+        58,
+        256
+      ],
+      [
+        -529,
+        314,
+        256
+      ]
+    ],
+    "even_center_affines": [
+      [
+        -3,
+        -2,
+        16
+      ],
+      [
+        1,
+        -26,
+        32
+      ],
+      [
+        181,
+        414,
+        256
+      ]
+    ],
+    "all_roots_strictly_below_154": true,
+    "scope": "No center root throughout the entire b>=154 half-line, even before extra digit constraints."
+  },
+  "graph_shape_audit": {
+    "shortest_depth_layers": [
+      {
+        "depth": 0,
+        "states": 4,
+        "edges": 16
+      },
+      {
+        "depth": 1,
+        "states": 12,
+        "edges": 16
+      },
+      {
+        "depth": 2,
+        "states": 16,
+        "edges": 16
+      },
+      {
+        "depth": 3,
+        "states": 16,
+        "edges": 0
+      }
+    ],
+    "domain_partition_counts": [
+      40,
+      4,
+      4
+    ],
+    "dead_states": 37
+  },
+  "read_only_complete_graph_checker_replay": {
+    "symbolic_states": 48,
+    "all_carry_assignments_checked": 12288,
+    "complete_symbolic_edges": 48,
+    "odd_and_even_acceptances": 0
+  },
+  "outer_sample_checker_replay": {
+    "outer_samples": 7,
+    "earlier_exponent_checks": 315,
+    "original_outer_equations": 28
+  },
+  "all_index_outer_proof": "Reviewed the modular identities, monotone early-exponent bound, seven late-exponent remainders, and the forbidden-minus-one condition. It does not assume a prime modulus or extrapolate samples.",
+  "sources_and_artifacts_sha256": {
+    "docs/quotient-outer-family.md": "ceecd346e8cd505a28d4486f861980da8561c4125c283ef515dbd9e7b55f7f09",
+    "lychrelf/quotient_outer_bases.py": "907945234b0606ea9e435d717a2dfda81d0bb1873d05566fa57fd41de6efeb69",
+    "scripts/probe_quotient_outer_family.py": "9ca8bb753067ff4cf666a2eb5beb6f65dbf61b87d007134732e22b1008c83929",
+    "scripts/probe_quotient_core_domains.py": "71ca828d95bfbff788863f9099abeac7394b6a3e7f123265e9266633d2058fe4",
+    "scripts/certify_quotient_core_obstruction.py": "5b5f14ceb7b2dc9c02ff0baf68cd8befdb319f3b7ebc3d4cda5eb90b22f64c93",
+    "scripts/validate_quotient_outer_family.py": "9cf884415b98cbe971d649ac759dfc188ba93e9f0a6f5cfb2c276ce24e610e63",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "tests/test_quotient_outer_family.py": "ebe76f2fd93663659de231c4f4f2589bc3a0609f999a26e24eae5ab742f53810",
+    "results/quotient_outer_family.json": "8740fd021940ef689206bedf236fab2bfac9072e71792a52c5fd1b679c9d5aa2",
+    "results/quotient_core_domain_exploration.json": "8a817253668a43445023ee49e07369f6f34d947c5d5c001d59242f40120368f8",
+    "results/quotient_core_obstruction.json": "cd23ce1c6f46f8706d01d4575c8ce08dfe34b744cb6e2cbebde8d9892fc3668d",
+    "results/quotient_outer_family_validation.json": "ca89c18e613b2b2d5d15e5af8e17ebd3a74dce7ba682d6862e01ac553bc4e439",
+    "docs/outer-base-arithmetic.md": "f178bfacec85514e62585b11eace3cad3a91c34fe85ca5238b70030b0c419836",
+    "docs/core-return-automaton.md": "ff42d39d51db5b9c10d096f02ade171fc14bfd108734732989d2277d4cf03dfa",
+    "docs/quotient-outer-family-review.md": "166c1ab0a35d9341f18a1614be88c7eb56c36c291458ae4082c6d4c62af30d24",
+    "scripts/review_quotient_outer_family.py": "d26e5c845bf63186baf726693d017e7dcaa39d625ae5c0beb0c7f4d20e48c765"
+  },
+  "scope": "The full progression and every core width are covered for the specified four-half-step core equation. Other return equations and Lychrel existence in these bases are not classified."
+}

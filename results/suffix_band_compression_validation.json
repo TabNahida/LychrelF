@@ -1,0 +1,239 @@
+{
+  "status": "independent_full_band_support_checks_passed",
+  "imports_packing_module_or_producer": false,
+  "mod5_local_carry_controls": {
+    "edge_pairs": 65536,
+    "odd_centers": 64,
+    "even_centers": 1024
+  },
+  "batches": [
+    {
+      "parity": "odd",
+      "exhaustive_support_size": 438106,
+      "exact_d_column_totals": 265,
+      "word_multiplicity": 1050956596,
+      "independent_individual_multiplicity_samples": [
+        [
+          0,
+          -2506,
+          -15509,
+          1
+        ],
+        [
+          27381,
+          -2442,
+          2442,
+          6193
+        ],
+        [
+          54763,
+          -2374,
+          -7751,
+          388
+        ],
+        [
+          82144,
+          -2310,
+          5760,
+          1937
+        ],
+        [
+          109526,
+          -2242,
+          -3863,
+          3944
+        ],
+        [
+          136907,
+          -2178,
+          9888,
+          71
+        ],
+        [
+          164289,
+          -2110,
+          -1190,
+          6128
+        ],
+        [
+          191670,
+          -2046,
+          13806,
+          2
+        ],
+        [
+          219052,
+          -1978,
+          1393,
+          6910
+        ],
+        [
+          246434,
+          -1910,
+          -8800,
+          63
+        ],
+        [
+          273815,
+          -1846,
+          4471,
+          2976
+        ],
+        [
+          301197,
+          -1778,
+          -5587,
+          1456
+        ],
+        [
+          328578,
+          -1714,
+          8074,
+          786
+        ],
+        [
+          355960,
+          -1646,
+          -4204,
+          2136
+        ],
+        [
+          383341,
+          -1582,
+          9727,
+          67
+        ],
+        [
+          410723,
+          -1514,
+          -511,
+          7004
+        ],
+        [
+          438105,
+          -1450,
+          14200,
+          1
+        ]
+      ]
+    },
+    {
+      "parity": "even",
+      "exhaustive_support_size": 99593,
+      "exact_d_column_totals": 133,
+      "word_multiplicity": 71774797,
+      "independent_individual_multiplicity_samples": [
+        [
+          0,
+          346,
+          -6901,
+          1
+        ],
+        [
+          6224,
+          378,
+          -2508,
+          695
+        ],
+        [
+          12449,
+          410,
+          1075,
+          1024
+        ],
+        [
+          18673,
+          442,
+          4943,
+          1
+        ],
+        [
+          24898,
+          478,
+          -2443,
+          746
+        ],
+        [
+          31122,
+          510,
+          1290,
+          1098
+        ],
+        [
+          37347,
+          546,
+          -5706,
+          3
+        ],
+        [
+          43571,
+          578,
+          -1793,
+          1441
+        ],
+        [
+          49796,
+          610,
+          2075,
+          468
+        ],
+        [
+          56020,
+          646,
+          -5566,
+          2
+        ],
+        [
+          62245,
+          678,
+          -1998,
+          1252
+        ],
+        [
+          68469,
+          710,
+          1405,
+          1397
+        ],
+        [
+          74694,
+          742,
+          4658,
+          19
+        ],
+        [
+          80918,
+          778,
+          -3343,
+          154
+        ],
+        [
+          87143,
+          810,
+          -525,
+          2084
+        ],
+        [
+          93367,
+          842,
+          2638,
+          335
+        ],
+        [
+          99592,
+          874,
+          6236,
+          1
+        ]
+      ]
+    }
+  ],
+  "complete_four_edge_even_multiplicities_checked": 115076,
+  "five_edge_support_validation": "Exhaustive; independently reconstructed using OR bitsets in reverse signed-variable order.",
+  "five_edge_multiplicity_validation": "Every d-column total and seventeen individual MITM samples per parity. Individual five-edge multiplicities are not all recomputed independently; the exact no-carry packing proof supplies the general guarantee.",
+  "sources_sha256": {
+    "results/suffix_band_compression.json.gz": "09324a8322dc6a567d386fd7bd7bc82037adcc00ac12ad788c6611e342e326eb",
+    "scripts/validate_suffix_band_compression.py": "f8373ee0b164d8b2560bfbcbadbe9095500c2933e7aedfe457cde81f6fc4c6f8",
+    "tests/test_suffix_band_compression.py": "f12fdc92718bdc49e5205fd6cd56b9547d515e88de3ce1177e42a18b83f278bb"
+  }
+}

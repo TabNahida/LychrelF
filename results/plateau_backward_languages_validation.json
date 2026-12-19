@@ -1,0 +1,274 @@
+{
+  "status": "independent_plateau_backward_validation_passed",
+  "all_base_six_state_detector_proved": true,
+  "no_finite_boundary_decides_next_exit_proved": true,
+  "proof_scope": "All-base quantifiers follow from the documented residual configurations and algebraic family, with finite complete-language and arithmetic controls here.",
+  "stage_equivalence_checks": 36,
+  "direct_inputs": 16458,
+  "first_exit_witnesses": 22,
+  "boundary_pairs": 40,
+  "bases": [
+    {
+      "base": 3,
+      "stages": [
+        {
+          "nfa": 11,
+          "subset": 14,
+          "reduced": 10,
+          "equivalence_product_states": 15
+        },
+        {
+          "nfa": 73,
+          "subset": 46,
+          "reduced": 41,
+          "equivalence_product_states": 47
+        },
+        {
+          "nfa": 112,
+          "subset": 139,
+          "reduced": 129,
+          "equivalence_product_states": 140
+        },
+        {
+          "nfa": 534,
+          "subset": 350,
+          "reduced": 272,
+          "equivalence_product_states": 351
+        },
+        {
+          "nfa": 930,
+          "subset": 1249,
+          "reduced": 1152,
+          "equivalence_product_states": 1250
+        }
+      ]
+    },
+    {
+      "base": 4,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        },
+        {
+          "nfa": 137,
+          "subset": 82,
+          "reduced": 55,
+          "equivalence_product_states": 83
+        },
+        {
+          "nfa": 178,
+          "subset": 219,
+          "reduced": 205,
+          "equivalence_product_states": 220
+        },
+        {
+          "nfa": 1065,
+          "subset": 658,
+          "reduced": 430,
+          "equivalence_product_states": 659
+        },
+        {
+          "nfa": 1471,
+          "subset": 1911,
+          "reduced": 1762,
+          "equivalence_product_states": 1912
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "stages": [
+        {
+          "nfa": 11,
+          "subset": 14,
+          "reduced": 10,
+          "equivalence_product_states": 15
+        },
+        {
+          "nfa": 76,
+          "subset": 45,
+          "reduced": 34,
+          "equivalence_product_states": 46
+        },
+        {
+          "nfa": 70,
+          "subset": 83,
+          "reduced": 72,
+          "equivalence_product_states": 84
+        },
+        {
+          "nfa": 410,
+          "subset": 247,
+          "reduced": 184,
+          "equivalence_product_states": 248
+        },
+        {
+          "nfa": 469,
+          "subset": 580,
+          "reduced": 537,
+          "equivalence_product_states": 581
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        },
+        {
+          "nfa": 185,
+          "subset": 106,
+          "reduced": 71,
+          "equivalence_product_states": 107
+        },
+        {
+          "nfa": 244,
+          "subset": 298,
+          "reduced": 283,
+          "equivalence_product_states": 299
+        },
+        {
+          "nfa": 1377,
+          "subset": 802,
+          "reduced": 466,
+          "equivalence_product_states": 803
+        },
+        {
+          "nfa": 1719,
+          "subset": 2185,
+          "reduced": 2086,
+          "equivalence_product_states": 2186
+        }
+      ]
+    },
+    {
+      "base": 10,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        },
+        {
+          "nfa": 281,
+          "subset": 154,
+          "reduced": 103,
+          "equivalence_product_states": 155
+        },
+        {
+          "nfa": 372,
+          "subset": 440,
+          "reduced": 425,
+          "equivalence_product_states": 441
+        },
+        {
+          "nfa": 540,
+          "subset": 300,
+          "reduced": 211,
+          "equivalence_product_states": 301
+        },
+        {
+          "nfa": 757,
+          "subset": 874,
+          "reduced": 833,
+          "equivalence_product_states": 875
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        },
+        {
+          "nfa": 377,
+          "subset": 202,
+          "reduced": 135,
+          "equivalence_product_states": 203
+        },
+        {
+          "nfa": 500,
+          "subset": 584,
+          "reduced": 569,
+          "equivalence_product_states": 585
+        },
+        {
+          "nfa": 6313,
+          "subset": 3384,
+          "reduced": 2077,
+          "equivalence_product_states": 3385
+        },
+        {
+          "nfa": 7964,
+          "subset": 9274,
+          "reduced": 9057,
+          "equivalence_product_states": 9275
+        }
+      ]
+    },
+    {
+      "base": 26,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        },
+        {
+          "nfa": 665,
+          "subset": 346,
+          "reduced": 231,
+          "equivalence_product_states": 347
+        },
+        {
+          "nfa": 884,
+          "subset": 1016,
+          "reduced": 1001,
+          "equivalence_product_states": 1017
+        },
+        {
+          "nfa": 926,
+          "subset": 482,
+          "reduced": 326,
+          "equivalence_product_states": 483
+        },
+        {
+          "nfa": 1232,
+          "subset": 1403,
+          "reduced": 1378,
+          "equivalence_product_states": 1404
+        }
+      ]
+    },
+    {
+      "base": 1634,
+      "stages": [
+        {
+          "nfa": 17,
+          "subset": 22,
+          "reduced": 17,
+          "equivalence_product_states": 23
+        }
+      ]
+    }
+  ],
+  "infinite_plateau_asserted": false,
+  "certificate": "results/plateau_backward_languages_certificate.json.gz",
+  "certificate_sha256": "01d2fb2f42aba0e02277608d12f2117b7f230cb54f42c363594f33de38bbd21f",
+  "source_hashes": {
+    "scripts/validate_plateau_backward_languages.py": "653938b8313f61f37e15220208f618edce7527bfa41af642bf1d0d2b2519e066"
+  }
+}

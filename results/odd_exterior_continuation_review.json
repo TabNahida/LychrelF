@@ -1,0 +1,177 @@
+{
+  "status": "independent_startup_and_counterexample_reconstruction_passed",
+  "startup": {
+    "complete_small_kernel_states": 8480,
+    "complete_m_range": "9,17,...,257",
+    "large_m_startup_and_false_positive_controls": [
+      257,
+      1753,
+      800000001,
+      800000000000000000000000000000000001
+    ]
+  },
+  "generic_quotient_obstructions": {
+    "higher_modulus_pairs": 48,
+    "same_window_and_full_residue_pairs": 32
+  },
+  "frozen_actual_stationary_shells": [
+    {
+      "base": 147,
+      "L": 42,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 515,
+      "L": 120,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 2211,
+      "L": 714,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 2291,
+      "L": 264,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 2691,
+      "L": 632,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 2963,
+      "L": 696,
+      "h_mod_b_squared_minus_one": 0
+    },
+    {
+      "base": 3507,
+      "L": 696,
+      "h_mod_b_squared_minus_one": 0
+    }
+  ],
+  "temporal_counterexamples": [
+    {
+      "base": 515,
+      "W": 225,
+      "seed": 120345653,
+      "retained_initial_width": 4,
+      "all_240_maps_defined": true,
+      "selected_prefix_events": [
+        [
+          154,
+          5
+        ],
+        [
+          155,
+          5
+        ],
+        [
+          156,
+          5
+        ],
+        [
+          157,
+          5
+        ],
+        [
+          158,
+          5
+        ],
+        [
+          159,
+          5
+        ],
+        [
+          160,
+          4
+        ],
+        [
+          162,
+          4
+        ],
+        [
+          163,
+          4
+        ],
+        [
+          239,
+          0
+        ],
+        [
+          240,
+          0
+        ]
+      ]
+    },
+    {
+      "base": 515,
+      "W": 147,
+      "seed": 78809717,
+      "retained_initial_width": 4,
+      "all_240_maps_defined": true,
+      "selected_prefix_events": [
+        [
+          154,
+          4
+        ],
+        [
+          155,
+          4
+        ],
+        [
+          156,
+          4
+        ],
+        [
+          157,
+          4
+        ],
+        [
+          158,
+          4
+        ],
+        [
+          159,
+          4
+        ],
+        [
+          160,
+          4
+        ],
+        [
+          162,
+          5
+        ],
+        [
+          163,
+          4
+        ],
+        [
+          239,
+          2
+        ],
+        [
+          240,
+          2
+        ]
+      ]
+    }
+  ],
+  "complete_exploratory_sample_replayed": false,
+  "new_universal_graph_exclusion_asserted": false,
+  "source_sha256": {
+    "scripts/review_odd_exterior_continuation.py": "f319b720e22af0372e8325dfc98879a4c3f5bcc82f5c3c9025a4c111b08b1dfb",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "docs/odd-kernel-head-provenance.md": "9c71db9a7baf8cb93928307543d759048fa34a0ba47f69d1f1c13460c29c2da4",
+    "scripts/verify_odd_kernel_head_provenance.py": "62def9fc3a3226b1ca0de192c945536f3ace6db8fa50755a6ee07aa1b4cf390b",
+    "results/odd_kernel_head_provenance.json": "d0aca36489300f29e4cfa87fdaa3bcc19293968828ea61eee16375a9c8fcfcea",
+    "docs/odd-center-return-higher-modulus-obstructions.md": "e4cbb4de7ae8b8c0168145facef88e311d7240c6548b465467d1fa213d1ce892",
+    "scripts/verify_odd_center_return_higher_modulus_obstructions.py": "239bc395614b9dc807ec6f86a145e3f7b90199c3a8f876b8038a89aabbc03cd8",
+    "results/odd_center_return_higher_modulus_obstructions.json": "ac59156fe32adf718c07ba1ba949658973e93d2957306206622827810492e92a",
+    "docs/valthree-prefix-dynamics-exploration.md": "fb03a57af84b86e02a3e1584831c374cca1fa630812d3681b724787abdb7847a",
+    "results/valthree_prefix_dynamics_exploration.json": "caaa1af7cc8379fa097d4829577fe19351e44af264eb8a4938155d4e3465584b",
+    "results/valthree_mixed_center_census.json": "627a973fdeb4763af3b35e880a0f9381165ced84c297a103757146279600ed1c"
+  }
+}

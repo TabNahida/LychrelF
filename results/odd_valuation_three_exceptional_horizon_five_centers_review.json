@@ -1,0 +1,120 @@
+{
+  "status": "exceptional_horizon_five_centers_independently_reviewed",
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_non_overview_direct_bindings": 2346,
+  "preserved_unique_non_overview_paths": 2331,
+  "author_report": "results/odd_valuation_three_exceptional_horizon_five_centers.json",
+  "author_report_sha256": "dceb79b7e1f104975a941939fb7e972ca1779efab3bf6a95605a6ae166e6def9",
+  "source_bindings_checked": 43,
+  "blocking_findings": [],
+  "mathematical_corrections_required": false,
+  "base": 224691,
+  "source_width": 148307,
+  "first_entry_horizon_excluded": 5,
+  "complete_terminal_stacks_compared": 448,
+  "complete_preceding_stacks_used": 384,
+  "complete_last_edges_reconstructed": 1152,
+  "terminal_gate_counts": {
+    "initial_terminal_stacks": 448,
+    "empty_center_accepted": 64,
+    "one_digit_center_accepted": 16
+  },
+  "last_edge_gate_counts": {
+    "raw_final_edges": 1152,
+    "empty_center_accepted": 128,
+    "outer_reflection_accepted": 160,
+    "reflected_and_empty_center_accepted": 32,
+    "one_digit_center_accepted": 32,
+    "reflected_and_one_digit_center_accepted": 8
+  },
+  "one_digit_first_addition_survivors": 32,
+  "two_digit_obstruction_stacks": 16,
+  "forced_centers": [
+    [],
+    [
+      56063
+    ],
+    [
+      224252,
+      168506
+    ]
+  ],
+  "forced_pair_sum": 392758,
+  "required_first_high_carry": 0,
+  "actual_first_high_carry": 1,
+  "independent_bit_carry_constraint_solver": true,
+  "independent_direct_input_inverse_solver": true,
+  "author_numerical_helpers_imported": false,
+  "inherited_full_product_replayed": false,
+  "finite_control_comparisons": 48768,
+  "finite_controls": [
+    {
+      "base": 3,
+      "widths": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "comparisons": 1920,
+      "accepted": 480
+    },
+    {
+      "base": 5,
+      "widths": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "comparisons": 7488,
+      "accepted": 1872
+    },
+    {
+      "base": 9,
+      "widths": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "comparisons": 39360,
+      "accepted": 9840
+    }
+  ],
+  "mutation_controls_rejected": [
+    "omitted_terminal_record",
+    "changed_terminal_pending",
+    "ignored_two_digit_carry_mismatch",
+    "omitted_last_edge",
+    "wrong_source_width_scope",
+    "ignored_empty_first_carry",
+    "ignored_empty_second_carry"
+  ],
+  "author_commitment_controls_distinguished_from_gate_checks": true,
+  "reviewer_authored_inherited_prefix_product_and_horizon_four_package": true,
+  "reviewer_authored_this_horizon_five_package": false,
+  "actual_width_2L_fifth_entry_witness_reviewed_here": false,
+  "minimum_entry_width_asserted_by_this_review_alone": false,
+  "arbitrary_width_fifth_entry_excluded": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "historical_producers_or_test_suites_rerun": false,
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers.md": "1a77033b0de75de689d9bdd27294e39065af22958373e772061a88dd95fed07d",
+    "scripts/certify_odd_valuation_three_exceptional_horizon_five_centers.py": "bdc6083084cc30b41303b63b3015ee6f445668c1d90dcdbbef02c4ee4a6cfc5a",
+    "results/odd_valuation_three_exceptional_horizon_five_centers.json": "dceb79b7e1f104975a941939fb7e972ca1779efab3bf6a95605a6ae166e6def9",
+    "results/odd_valuation_three_exceptional_depth_certificate.json.gz": "bd1c12180d843ac00da65846169d51e8b63a39d25f0c83f7cecbb4079b2ed326",
+    "results/odd_valuation_three_exceptional_depth_validation.json": "77fed722078cbf1d9352cb17043545f58026301d2c94e37c796e185b3715d106",
+    "results/odd_valuation_three_exceptional_depth_review.json": "4d8e3685f853b658721f3abd725a6b11dca724d2b3568af67a1a346ead41d496",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers-review.md": "e4245793073d7470468ffd7c7773b0e675f062cc0a344d4507d97801e6db5e0f",
+    "scripts/review_odd_valuation_three_exceptional_horizon_five_centers.py": "5f14e79a172cb65ad4dc242bc68cd9f88c68321000e25cb30d32ab3f55d6b341",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "docs/odd-valuation-three-fourth-entry-center-filter.md": "fce48c5c56d72ee5fddb511cc22266e420cc5a8e180adca17848b2ee652d03b0",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-stationary-preimages.md": "72321629faa78de141c82d49c3e061b860c00a83cd4c022fd594631cf6bc9dea"
+  }
+}

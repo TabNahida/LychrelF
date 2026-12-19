@@ -1,0 +1,28 @@
+{
+  "status": "five_critical_growth_independently_verified",
+  "checkpoint": "results/transport_checkpoint_verification.json",
+  "checkpoint_sha256": "26e9af7d4f08a2276aa75f7a023d6abef7d872e0b1493084646c12920d7d12d6",
+  "preserved_non_overview_bindings": 1212,
+  "imports_producer_arithmetic": false,
+  "complete_basin_vertices": 9565,
+  "complete_basin_edges": 12922,
+  "maximum_rank": 14,
+  "only_cycle_is_stationary_self_loop": true,
+  "complete_boundary": {
+    "complete_boundary_sources": 3129,
+    "maximum_successful_maps": 23,
+    "sources_hitting_S": 240,
+    "total_S_appearances": 912,
+    "maximum_S_depth": 1,
+    "all_boundary_orbits_replayed_to_failure": true
+  },
+  "literal_old_bound_counterexample_replayed": true,
+  "uniform_depth_bound": "1+max(0,floor((n-14)/2))",
+  "all_finite_seed_S_growth_cycles_excluded": true,
+  "all_width_induction_is_written_mathematics_not_proof_assistant_formalization": true,
+  "arbitrary_Q_orbit_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "certificate": "results/five_critical_growth_certificate.json.gz",
+  "certificate_sha256": "0b3c8b8995fc7d211db3168cb9c82f112ebb60f5eb64e1611ddd11b85e85d601"
+}

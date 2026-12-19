@@ -1,0 +1,240 @@
+{
+  "schema": "odd-pulse-finite-cover-scan-v1",
+  "status": "finite_sufficient_window_scan_completed",
+  "lower_inclusive": 24037,
+  "upper_exclusive": 1048576,
+  "modulus_stride": 16,
+  "modulus_residue": 5,
+  "even_phase_lower": 2,
+  "even_phase_upper": 3998,
+  "moduli_tested": 64034,
+  "covered_moduli": 64024,
+  "cover_failures": 10,
+  "tested_even_phase_points": 700096,
+  "maximum_first_hit_phase": 84,
+  "maximum_certified_extinction_phase": 88,
+  "size_guard_failures": 7,
+  "phase_horizon_failures": 3,
+  "witness_stream_fnv1a64_decimal": "5471148918865652733",
+  "first_hit_phase_histogram": {
+    "12": 252,
+    "14": 3176,
+    "16": 13253,
+    "18": 9475,
+    "20": 10630,
+    "22": 7790,
+    "24": 5549,
+    "26": 3976,
+    "28": 2847,
+    "30": 2018,
+    "32": 1431,
+    "34": 1042,
+    "36": 754,
+    "38": 493,
+    "40": 380,
+    "42": 274,
+    "44": 208,
+    "46": 135,
+    "48": 92,
+    "50": 70,
+    "52": 65,
+    "54": 31,
+    "56": 31,
+    "58": 23,
+    "60": 11,
+    "62": 4,
+    "64": 4,
+    "66": 3,
+    "68": 5,
+    "72": 1,
+    "84": 1
+  },
+  "interval_counts": {
+    "C": 15053,
+    "A": 14665,
+    "-C": 27349,
+    "-A": 6957
+  },
+  "failure_last_tested_phase_histogram": {
+    "234": 1,
+    "346": 1,
+    "1048": 1,
+    "1284": 1,
+    "1366": 1,
+    "2232": 1,
+    "3748": 1,
+    "3998": 3
+  },
+  "successive_delay_records": [
+    {
+      "N": 24037,
+      "phase": 12,
+      "memory": 33,
+      "coordinate": 20965,
+      "region": "-C",
+      "extinction_by": 16
+    },
+    {
+      "N": 28069,
+      "phase": 26,
+      "memory": 81,
+      "coordinate": 24138,
+      "region": "-C",
+      "extinction_by": 30
+    },
+    {
+      "N": 28101,
+      "phase": 34,
+      "memory": 105,
+      "coordinate": 24834,
+      "region": "-C",
+      "extinction_by": 38
+    },
+    {
+      "N": 28133,
+      "phase": 38,
+      "memory": 121,
+      "coordinate": 24994,
+      "region": "-C",
+      "extinction_by": 42
+    },
+    {
+      "N": 28485,
+      "phase": 46,
+      "memory": 145,
+      "coordinate": 3147,
+      "region": "C",
+      "extinction_by": 50
+    },
+    {
+      "N": 29109,
+      "phase": 54,
+      "memory": 173,
+      "coordinate": 19425,
+      "region": "A",
+      "extinction_by": 58
+    },
+    {
+      "N": 41221,
+      "phase": 58,
+      "memory": 185,
+      "coordinate": 33881,
+      "region": "-C",
+      "extinction_by": 62
+    },
+    {
+      "N": 157237,
+      "phase": 68,
+      "memory": 221,
+      "coordinate": 105289,
+      "region": "A",
+      "extinction_by": 72
+    },
+    {
+      "N": 206501,
+      "phase": 72,
+      "memory": 233,
+      "coordinate": 24913,
+      "region": "C",
+      "extinction_by": 76
+    },
+    {
+      "N": 972245,
+      "phase": 84,
+      "memory": 273,
+      "coordinate": 336578,
+      "region": "-A",
+      "extinction_by": 88
+    }
+  ],
+  "failures": [
+    {
+      "N": 28197,
+      "last_tested_phase": 234,
+      "first_untested_phase": 236,
+      "memory_at_first_untested_phase": 781,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 41605,
+      "last_tested_phase": 346,
+      "first_untested_phase": 348,
+      "memory_at_first_untested_phase": 1153,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 125829,
+      "last_tested_phase": 1048,
+      "first_untested_phase": 1050,
+      "memory_at_first_untested_phase": 3493,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 153957,
+      "last_tested_phase": 1284,
+      "first_untested_phase": 1286,
+      "memory_at_first_untested_phase": 4281,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 163845,
+      "last_tested_phase": 1366,
+      "first_untested_phase": 1368,
+      "memory_at_first_untested_phase": 4553,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 267813,
+      "last_tested_phase": 2232,
+      "first_untested_phase": 2234,
+      "memory_at_first_untested_phase": 7441,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 449829,
+      "last_tested_phase": 3748,
+      "first_untested_phase": 3750,
+      "memory_at_first_untested_phase": 12493,
+      "reason": "local_size_guard_exhausted"
+    },
+    {
+      "N": 617093,
+      "last_tested_phase": 3998,
+      "first_untested_phase": 4000,
+      "memory_at_first_untested_phase": 13325,
+      "reason": "phase_horizon_exhausted"
+    },
+    {
+      "N": 652805,
+      "last_tested_phase": 3998,
+      "first_untested_phase": 4000,
+      "memory_at_first_untested_phase": 13325,
+      "reason": "phase_horizon_exhausted"
+    },
+    {
+      "N": 791845,
+      "last_tested_phase": 3998,
+      "first_untested_phase": 4000,
+      "memory_at_first_untested_phase": 13325,
+      "reason": "phase_horizon_exhausted"
+    }
+  ],
+  "raw_pulse_replay_performed": false,
+  "order_or_qualifying_root_classification_performed": false,
+  "cover_failure_interpreted_as_survival": false,
+  "floating_point_arithmetic_used": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "benchmark_observation": {
+    "elapsed_seconds_reported_to_two_decimals": "0.00",
+    "maximum_resident_set_kib": 3716,
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "compile_flags": [
+      "-O3",
+      "-std=c++17",
+      "-Wall",
+      "-Wextra",
+      "-Wconversion"
+    ],
+    "mathematical_conclusions_depend_on_timing": false
+  }
+}

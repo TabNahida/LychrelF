@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "member_controls": 19,
+  "valuation_classes": 66,
+  "literal_root_controls": [
+    {
+      "base": 887,
+      "length": 204,
+      "A": 12,
+      "D": 114
+    }
+  ],
+  "independent_enumeration_of_prime_power_log_lifts": true,
+  "imports_new_producer_arithmetic": false,
+  "unbounded_family_proof": "docs/odd-prime-power-families.md",
+  "preserved_non_overview_bindings": 3650,
+  "certificate": "results/odd_prime_power_families_certificate.json",
+  "certificate_sha256": "a8b7f975f82edf37bb7289a8a0b7148ffa67aa3e338e0655094a1431648b7250",
+  "source_hashes": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-interval-pulses.md": "0e38e2fe44cbe2b3535854394cbb3168b7f0a4a2daf6b5814ef1e69bd96f14c9",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "lychrelf/odd_prime_power_families.py": "6ecc7109aca425c81416120c74c117a6edfa52217c1c7a3de5c69c515af3ca50",
+    "results/odd_interval_centers_certificate.json.gz": "c512e947cbffd293ff9d22b97f1c245dee0b0306b6fc346e37e07f923f4c9962",
+    "results/odd_interval_centers_validation.json": "bf4fa3a5a0fd734a6f3ad852e11e326a381e0e82ed8897274bf4304843a38871",
+    "scripts/certify_odd_prime_power_families.py": "83830d8951cb946df833e8465c5052848c30c81e3583d18c2316194d3d66bafc",
+    "scripts/validate_odd_prime_power_families.py": "1e431ab4bcf2e289b3181254972ca976f7cac0d1c8f9137bb6ae19dec43455a7",
+    "tests/test_odd_prime_power_families.py": "baa3b9112683cbcb1b647660b860b9702d1ee467276cf362766c7a04474f8d36"
+  }
+}

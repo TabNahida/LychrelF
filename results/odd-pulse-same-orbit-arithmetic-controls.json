@@ -1,0 +1,679 @@
+{
+  "status": "same_orbit_arithmetic_exact_controls_passed",
+  "baseline": "results/short_orbit_pulse_checkpoint_verification.json",
+  "baseline_sha256": "f29d549c844fd99ff49e829c715bba5ad60acd1ebf3360076b24649a3ec9061e",
+  "preserved_direct_bindings": 2156,
+  "preserved_distinct_paths": 2145,
+  "local_order_controls": [
+    {
+      "modulus": "3",
+      "order": "1",
+      "prime_divisors_of_order": [],
+      "proper_order_residues": []
+    },
+    {
+      "modulus": "3",
+      "order": "1",
+      "prime_divisors_of_order": [],
+      "proper_order_residues": []
+    },
+    {
+      "modulus": "9",
+      "order": "3",
+      "prime_divisors_of_order": [
+        3
+      ],
+      "proper_order_residues": [
+        "7"
+      ]
+    },
+    {
+      "modulus": "27",
+      "order": "9",
+      "prime_divisors_of_order": [
+        3
+      ],
+      "proper_order_residues": [
+        "19"
+      ]
+    },
+    {
+      "modulus": "7",
+      "order": "6",
+      "prime_divisors_of_order": [
+        2,
+        3
+      ],
+      "proper_order_residues": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "modulus": "7",
+      "order": "6",
+      "prime_divisors_of_order": [
+        2,
+        3
+      ],
+      "proper_order_residues": [
+        "6",
+        "4"
+      ]
+    },
+    {
+      "modulus": "49",
+      "order": "42",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        7
+      ],
+      "proper_order_residues": [
+        "48",
+        "18",
+        "15"
+      ]
+    },
+    {
+      "modulus": "343",
+      "order": "294",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        7
+      ],
+      "proper_order_residues": [
+        "342",
+        "18",
+        "99"
+      ]
+    },
+    {
+      "modulus": "13",
+      "order": "12",
+      "prime_divisors_of_order": [
+        2,
+        3
+      ],
+      "proper_order_residues": [
+        "12",
+        "3"
+      ]
+    },
+    {
+      "modulus": "13",
+      "order": "12",
+      "prime_divisors_of_order": [
+        2,
+        3
+      ],
+      "proper_order_residues": [
+        "12",
+        "3"
+      ]
+    },
+    {
+      "modulus": "169",
+      "order": "156",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        13
+      ],
+      "proper_order_residues": [
+        "168",
+        "146",
+        "40"
+      ]
+    },
+    {
+      "modulus": "2197",
+      "order": "2028",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        13
+      ],
+      "proper_order_residues": [
+        "2196",
+        "1160",
+        "508"
+      ]
+    },
+    {
+      "modulus": "1093",
+      "order": "364",
+      "prime_divisors_of_order": [
+        2,
+        7,
+        13
+      ],
+      "proper_order_residues": [
+        "1092",
+        "27",
+        "121"
+      ]
+    },
+    {
+      "modulus": "1194649",
+      "order": "364",
+      "prime_divisors_of_order": [
+        2,
+        7,
+        13
+      ],
+      "proper_order_residues": [
+        "1194648",
+        "145396",
+        "834080"
+      ]
+    },
+    {
+      "modulus": "1427186233201",
+      "order": "434852236",
+      "prime_divisors_of_order": [
+        2,
+        7,
+        13,
+        1093
+      ],
+      "proper_order_residues": [
+        "1427186233200",
+        "654140957187",
+        "286967470370",
+        "1163424459088"
+      ]
+    },
+    {
+      "modulus": "1559914552888693",
+      "order": "475293493948",
+      "prime_divisors_of_order": [
+        2,
+        7,
+        13,
+        1093
+      ],
+      "proper_order_residues": [
+        "1559914552888692",
+        "1534879341648262",
+        "97335631328038",
+        "1271622933782092"
+      ]
+    },
+    {
+      "modulus": "6661",
+      "order": "2220",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        37
+      ],
+      "proper_order_residues": [
+        "6660",
+        "5312",
+        "2144",
+        "3468"
+      ]
+    },
+    {
+      "modulus": "6661",
+      "order": "2220",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        37
+      ],
+      "proper_order_residues": [
+        "6660",
+        "5312",
+        "2144",
+        "3468"
+      ]
+    },
+    {
+      "modulus": "44368921",
+      "order": "14787420",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        37,
+        6661
+      ],
+      "proper_order_residues": [
+        "44368920",
+        "6859481",
+        "36138069",
+        "29052089",
+        "11663412"
+      ]
+    },
+    {
+      "modulus": "295541382781",
+      "order": "98499004620",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        37,
+        6661
+      ],
+      "proper_order_residues": [
+        "295541382780",
+        "61724028592",
+        "210566668214",
+        "187399005472",
+        "77689980672"
+      ]
+    },
+    {
+      "modulus": "8389",
+      "order": "2796",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        233
+      ],
+      "proper_order_residues": [
+        "8388",
+        "7697",
+        "4096"
+      ]
+    },
+    {
+      "modulus": "8389",
+      "order": "2796",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        233
+      ],
+      "proper_order_residues": [
+        "8388",
+        "7697",
+        "4096"
+      ]
+    },
+    {
+      "modulus": "70375321",
+      "order": "23455644",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        233,
+        8389
+      ],
+      "proper_order_residues": [
+        "70375320",
+        "61062839",
+        "18023668",
+        "65845262"
+      ]
+    },
+    {
+      "modulus": "590378567869",
+      "order": "196769397516",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        233,
+        8389
+      ],
+      "proper_order_residues": [
+        "590378567868",
+        "270161544837",
+        "68493211001",
+        "552375894530"
+      ]
+    },
+    {
+      "modulus": "11701",
+      "order": "2340",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        13
+      ],
+      "proper_order_residues": [
+        "11700",
+        "4057",
+        "8079",
+        "364"
+      ]
+    },
+    {
+      "modulus": "11701",
+      "order": "2340",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        13
+      ],
+      "proper_order_residues": [
+        "11700",
+        "4057",
+        "8079",
+        "364"
+      ]
+    },
+    {
+      "modulus": "136913401",
+      "order": "27380340",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        13,
+        11701
+      ],
+      "proper_order_residues": [
+        "136913400",
+        "36394167",
+        "86267851",
+        "49401986",
+        "88131933"
+      ]
+    },
+    {
+      "modulus": "1602023705101",
+      "order": "320377358340",
+      "prime_divisors_of_order": [
+        2,
+        3,
+        5,
+        13,
+        11701
+      ],
+      "proper_order_residues": [
+        "1602023705100",
+        "1591243940589",
+        "1247230437560",
+        "1116304360339",
+        "1031231736333"
+      ]
+    }
+  ],
+  "mixed_order_controls": [
+    {
+      "support": {
+        "3": 2,
+        "7": 2
+      },
+      "N": "441",
+      "W": "21",
+      "D": "6",
+      "M": "21",
+      "L": "42",
+      "absorption_factor": 3,
+      "qualifying_pulse_asserted": false
+    },
+    {
+      "support": {
+        "13": 2,
+        "1093": 4
+      },
+      "N": "241194473410969",
+      "W": "15530437",
+      "D": "1092",
+      "M": "15530437",
+      "L": "1304556708",
+      "absorption_factor": 13,
+      "qualifying_pulse_asserted": false
+    },
+    {
+      "support": {
+        "6661": 2,
+        "8389": 3
+      },
+      "N": "26194460037872799349",
+      "W": "55879129",
+      "D": "517260",
+      "M": "468770013181",
+      "L": "242475977018004060",
+      "absorption_factor": 1,
+      "qualifying_pulse_asserted": false
+    },
+    {
+      "support": {
+        "8389": 2,
+        "11701": 3
+      },
+      "N": "112742932496092212421",
+      "W": "98159689",
+      "D": "545220",
+      "M": "1148566520989",
+      "L": "626221438573622580",
+      "absorption_factor": 1,
+      "qualifying_pulse_asserted": false
+    }
+  ],
+  "terminal_residue_classes": [
+    {
+      "N_mod_256": 5,
+      "a64": 25,
+      "a256": 153,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 21,
+      "a64": 9,
+      "a256": 73,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 37,
+      "a64": 57,
+      "a256": 249,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 53,
+      "a64": 41,
+      "a256": 169,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": true
+    },
+    {
+      "N_mod_256": 69,
+      "a64": 25,
+      "a256": 89,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": true
+    },
+    {
+      "N_mod_256": 85,
+      "a64": 9,
+      "a256": 9,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 101,
+      "a64": 57,
+      "a256": 185,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 117,
+      "a64": 41,
+      "a256": 105,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 133,
+      "a64": 25,
+      "a256": 25,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 149,
+      "a64": 9,
+      "a256": 201,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 165,
+      "a64": 57,
+      "a256": 121,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 181,
+      "a64": 41,
+      "a256": 41,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": true
+    },
+    {
+      "N_mod_256": 197,
+      "a64": 25,
+      "a256": 217,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": true
+    },
+    {
+      "N_mod_256": 213,
+      "a64": 9,
+      "a256": 137,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 229,
+      "a64": 57,
+      "a256": 57,
+      "P_minus_4_core_hit": false,
+      "P_minus_6_core_hit": false
+    },
+    {
+      "N_mod_256": 245,
+      "a64": 41,
+      "a256": 233,
+      "P_minus_4_core_hit": true,
+      "P_minus_6_core_hit": false
+    }
+  ],
+  "qualifying_11701_control": {
+    "modulus": "11701",
+    "order": "2340",
+    "prime_divisors_of_order": [
+      2,
+      3,
+      5,
+      13
+    ],
+    "proper_order_residues": [
+      "11700",
+      "4057",
+      "8079",
+      "364"
+    ],
+    "ratio_exponent": 1606,
+    "five_to_L": 2063,
+    "both_terminal_phases_in_core": true
+  },
+  "P_minus_6_three_column_margin_controls": [
+    {
+      "a256": 41,
+      "lower_N_coefficient": 13,
+      "lower_constant": 161,
+      "upper_N_coefficient": 3,
+      "upper_constant": 15,
+      "memory_coefficient": 16
+    },
+    {
+      "a256": 89,
+      "lower_N_coefficient": 5,
+      "lower_constant": 137,
+      "upper_N_coefficient": 11,
+      "upper_constant": 39,
+      "memory_coefficient": 16
+    },
+    {
+      "a256": 169,
+      "lower_N_coefficient": 13,
+      "lower_constant": 33,
+      "upper_N_coefficient": 3,
+      "upper_constant": 143,
+      "memory_coefficient": 16
+    },
+    {
+      "a256": 217,
+      "lower_N_coefficient": 5,
+      "lower_constant": 9,
+      "upper_N_coefficient": 11,
+      "upper_constant": 167,
+      "memory_coefficient": 16
+    }
+  ],
+  "four_column_core_inclusion": {
+    "core_inclusion_requirements": [
+      [
+        32,
+        328
+      ],
+      [
+        16,
+        -4
+      ],
+      [
+        16,
+        252
+      ],
+      [
+        32,
+        72
+      ],
+      [
+        32,
+        72
+      ],
+      [
+        16,
+        252
+      ],
+      [
+        16,
+        -4
+      ],
+      [
+        32,
+        328
+      ]
+    ],
+    "combined_sufficient_short_orbit_bound": "N>=60L+328",
+    "long_short_split_margin_at_N_2pow44": "16561393893048"
+  },
+  "weighted_squareful_eventual_extinction_proved": true,
+  "varying_prime_support_with_bounded_absorption_allowed": true,
+  "fixed_cofactor_varying_prime_eventual_extinction_proved": true,
+  "P_minus_6_hit_is_usable_under_stated_margin": true,
+  "independent_balanced_cover_certificate_verified_in_this_script": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "broad_scan_performed": false,
+  "new_raw_tail_replay_performed": false,
+  "inherited_suites_rerun": false,
+  "source_sha256": {
+    "docs/odd-pulse-same-orbit-arithmetic-bounds.md": "7f11a943cc89303ed9da845a9cc63b6b49f4ff775c21d1d7ff84b7a7a7d92a79",
+    "scripts/odd-pulse-same-orbit-arithmetic-controls.py": "087807c65dd461f6db2a2add2302463c9124a1dd63495e4fa048795f7af1e880",
+    "results/short_orbit_pulse_checkpoint_verification.json": "f29d549c844fd99ff49e829c715bba5ad60acd1ebf3360076b24649a3ec9061e",
+    "docs/odd-pulse-antipodal-cutoff.md": "3350792910ea56f51c7011e1732e4f3a541a335582f162435fd35f75d43a1547",
+    "docs/odd-pulse-fixed-support-extinction.md": "6e1cf4d053e23bd743acbe45701f74bda3a24cec2dc1614456d26ef79d98421f",
+    "docs/odd-pulse-short-orbit-symbolic-obstructions.md": "f4db66412274b9b72c1d357e26050aa36fc68fd9f1a5035d97e3b84addb94cd0",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-robust-interval-union.md": "f6779da90c2a6d240ad33ff1e62f67e828b1b73bfa1bd84fff68072d246c2ec8"
+  }
+}

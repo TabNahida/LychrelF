@@ -1,0 +1,537 @@
+{
+  "status": "bounded_completion_exploration_recorded",
+  "scope": "Discovery attempts only; unknown and interrupted queries have no absence implication. Finite-width unsat solver responses are not used by the independent positive-witness theorem.",
+  "initial_uncompressed_integer_encoding": {
+    "description": "All W, intermediate Z, and both carry arrays encoded as bounded Int variables using the original F formula.",
+    "requested_solver_timeout_ms": 2000,
+    "completed_queries": [
+      {
+        "base": 1634,
+        "raw_predecessor_depth": 11,
+        "input_width": 1,
+        "output_width": 12,
+        "status": "unsat",
+        "elapsed_seconds": 0.016014189925044775
+      }
+    ],
+    "interrupted_query": {
+      "input_width": 2,
+      "status": "manually_interrupted_without_result",
+      "note": "The timeout in this evaluator call did not return promptly. An independent repeated input-width-two subprocess was stopped by an external eight-second cap. Later production discovery therefore uses QF_BV plus an independent process cap."
+    },
+    "independent_process_cap_seconds": 8
+  },
+  "compressed_bitvector_width_sweep": {
+    "parameters": {
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "decision_depth": 3,
+      "drive_requested": null,
+      "solver_timeout_ms": 3000,
+      "process_cap_seconds": 6,
+      "maximum_input_width_planned": 21,
+      "stop_on_first_sat": true
+    },
+    "rows": [
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 2,
+        "output_width": 13,
+        "timeout_ms": 3000,
+        "status": "unsat",
+        "elapsed": 0.3643027360085398
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 3,
+        "output_width": 14,
+        "timeout_ms": 3000,
+        "status": "unsat",
+        "elapsed": 0.8384279430611059
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 4,
+        "output_width": 15,
+        "timeout_ms": 3000,
+        "status": "unknown",
+        "elapsed": 3.0582250260049477
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 5,
+        "output_width": 16,
+        "timeout_ms": 3000,
+        "status": "unknown",
+        "elapsed": 3.0107562040211633
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 6,
+        "output_width": 17,
+        "timeout_ms": 3000,
+        "status": "unknown",
+        "elapsed": 3.0712822229834273
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 7,
+        "output_width": 18,
+        "timeout_ms": 3000,
+        "status": "unknown",
+        "elapsed": 3.0116023730952293
+      },
+      {
+        "base": 1634,
+        "depth": 11,
+        "input_width": 8,
+        "output_width": 19,
+        "timeout_ms": 3000,
+        "status": "sat",
+        "elapsed": 2.699818920926191,
+        "chain": [
+          [
+            1,
+            595,
+            577,
+            65,
+            1277,
+            321,
+            1184,
+            641
+          ],
+          [
+            1,
+            840,
+            255,
+            774,
+            206,
+            775,
+            254,
+            840,
+            1
+          ],
+          [
+            1,
+            49,
+            557,
+            423,
+            329,
+            329,
+            423,
+            557,
+            50,
+            1
+          ],
+          [
+            1,
+            101,
+            1214,
+            326,
+            1505,
+            1316,
+            1504,
+            326,
+            1215,
+            101,
+            0
+          ],
+          [
+            1,
+            203,
+            996,
+            1450,
+            396,
+            740,
+            741,
+            396,
+            1449,
+            997,
+            204,
+            0
+          ],
+          [
+            1,
+            407,
+            767,
+            1628,
+            423,
+            639,
+            1331,
+            640,
+            424,
+            1627,
+            767,
+            408,
+            0
+          ],
+          [
+            1,
+            815,
+            717,
+            1524,
+            833,
+            494,
+            676,
+            675,
+            494,
+            834,
+            1523,
+            717,
+            816,
+            0
+          ],
+          [
+            1,
+            1631,
+            1433,
+            1216,
+            1445,
+            1023,
+            707,
+            1067,
+            707,
+            1024,
+            1446,
+            1215,
+            1433,
+            1632,
+            0
+          ],
+          [
+            1,
+            1630,
+            1230,
+            399,
+            421,
+            39,
+            197,
+            282,
+            282,
+            196,
+            38,
+            421,
+            399,
+            1230,
+            1631,
+            1
+          ],
+          [
+            1,
+            1630,
+            821,
+            1626,
+            7,
+            921,
+            470,
+            956,
+            1128,
+            956,
+            470,
+            920,
+            6,
+            1626,
+            821,
+            1631,
+            1
+          ],
+          [
+            1,
+            1630,
+            4,
+            1628,
+            1633,
+            221,
+            1147,
+            1220,
+            902,
+            901,
+            1219,
+            1147,
+            222,
+            0,
+            1628,
+            3,
+            1631,
+            1
+          ],
+          [
+            1,
+            1630,
+            3,
+            1630,
+            1621,
+            444,
+            1105,
+            1468,
+            976,
+            338,
+            976,
+            1467,
+            1105,
+            444,
+            1620,
+            1631,
+            3,
+            1630,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "first_matched_opposite_drive_query": {
+    "base": 1634,
+    "depth": 11,
+    "input_width": 8,
+    "output_width": 19,
+    "timeout_ms": 15000,
+    "status": "sat",
+    "elapsed": 1.0864844539901242,
+    "chain": [
+      [
+        1,
+        804,
+        16,
+        1089,
+        1621,
+        1573,
+        256,
+        72
+      ],
+      [
+        1,
+        119,
+        546,
+        423,
+        1585,
+        424,
+        546,
+        119,
+        1
+      ],
+      [
+        1,
+        241,
+        1330,
+        305,
+        752,
+        751,
+        305,
+        1331,
+        241,
+        0
+      ],
+      [
+        1,
+        483,
+        1509,
+        5,
+        481,
+        1371,
+        482,
+        5,
+        1509,
+        484,
+        0
+      ],
+      [
+        1,
+        968,
+        718,
+        1395,
+        974,
+        439,
+        439,
+        973,
+        1395,
+        719,
+        968,
+        0
+      ],
+      [
+        1,
+        304,
+        106,
+        962,
+        1471,
+        1191,
+        123,
+        1192,
+        1472,
+        962,
+        105,
+        304,
+        1
+      ],
+      [
+        1,
+        611,
+        820,
+        501,
+        1600,
+        425,
+        998,
+        998,
+        426,
+        1600,
+        501,
+        821,
+        611,
+        0
+      ],
+      [
+        1,
+        1223,
+        1228,
+        1012,
+        936,
+        783,
+        1216,
+        725,
+        1216,
+        784,
+        935,
+        1011,
+        1229,
+        1224,
+        0
+      ],
+      [
+        1,
+        814,
+        4,
+        1217,
+        628,
+        170,
+        734,
+        616,
+        616,
+        734,
+        170,
+        628,
+        1216,
+        3,
+        815,
+        1
+      ],
+      [
+        1,
+        1631,
+        4,
+        808,
+        421,
+        1597,
+        174,
+        1067,
+        831,
+        1067,
+        175,
+        1598,
+        420,
+        807,
+        5,
+        1632,
+        0
+      ],
+      [
+        1,
+        1630,
+        5,
+        1627,
+        823,
+        768,
+        277,
+        852,
+        530,
+        529,
+        852,
+        278,
+        767,
+        823,
+        1628,
+        4,
+        1630,
+        1
+      ],
+      [
+        1,
+        1630,
+        3,
+        1630,
+        1,
+        1550,
+        455,
+        627,
+        1131,
+        483,
+        1131,
+        627,
+        455,
+        1550,
+        1,
+        1631,
+        3,
+        1630,
+        1
+      ]
+    ]
+  },
+  "unconstrained_drive_one_boundary_attempt": {
+    "base": 1634,
+    "raw_predecessor_depth": 11,
+    "input_width": 8,
+    "output_width": 19,
+    "requested_opposite_drive": 0,
+    "solver_timeout_ms": 15000,
+    "process_cap_seconds": 22,
+    "fixed_final_digits": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1630
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1632
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        1631
+      ],
+      [
+        -3,
+        1
+      ],
+      [
+        -4,
+        1632
+      ]
+    ],
+    "status": "unsat",
+    "elapsed_seconds": 0.7501480630598962,
+    "note": "An unconstrained drive-one model selected this different boundary. Its width-19 opposite-drive query was unsat, so canonical discovery instead fixed the already witnessed shared boundary. This does not classify larger widths."
+  },
+  "additional_failed_control": {
+    "description": "An attempted full pruned folded-recognizer acceptance check on the first explicit eleven-predecessor word did not finish within the initial ten-second tool wait. Full folded-state construction is unnecessary for checking an explicit scalar chain, so no result from this control is used.",
+    "scope": "No rejection, acceptance, or coaccessibility inference from the incomplete check."
+  },
+  "base1634_seed_orbit_maps_added": 0
+}

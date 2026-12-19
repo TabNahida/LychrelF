@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "status": "independent_binary_buffer_return_review_passed",
+  "conceptual_findings": "No defect found in the all-width local construction or its stated quantifier limits.",
+  "projection": {
+    "widths": [
+      1,
+      2,
+      7,
+      13,
+      33
+    ],
+    "selected_cases": 80,
+    "both_tail_carries_checked": true,
+    "zero_carry_negative_control": {
+      "width": 2,
+      "shadow_source": [
+        6,
+        5
+      ],
+      "selected_carry": 1,
+      "overflows_by_carry": [
+        0,
+        1
+      ]
+    }
+  },
+  "one_bit_lift_projection": {
+    "widths": [
+      2,
+      3,
+      8,
+      17
+    ],
+    "selected_step_cases": 100,
+    "induced_carry": "floor((inner_low_bit+inner_high_bit+carry)/2)"
+  },
+  "selected_returns": {
+    "walks": 10,
+    "raw_steps": 1966,
+    "records": [
+      {
+        "width": 7,
+        "inserted_loops": 2,
+        "gap": 8,
+        "raw_steps": 28,
+        "carry_zero_count": 12,
+        "carry_one_count": 16,
+        "carry_word_sha256": "cc3793f051d0674c8527289d726e3e1ee379792cc86007317ab5ca87b632c5df"
+      },
+      {
+        "width": 7,
+        "inserted_loops": 5,
+        "gap": 11,
+        "raw_steps": 34,
+        "carry_zero_count": 15,
+        "carry_one_count": 19,
+        "carry_word_sha256": "7de84b0cc16c3df85a39e6bfce8efb20b066582687da221a44cdb91b2997b3dd"
+      },
+      {
+        "width": 8,
+        "inserted_loops": 2,
+        "gap": 10,
+        "raw_steps": 32,
+        "carry_zero_count": 22,
+        "carry_one_count": 10,
+        "carry_word_sha256": "507c67a5896e9950b2a1af142472e3cd3f559ef21f97228b32569210cd2225f0"
+      },
+      {
+        "width": 8,
+        "inserted_loops": 5,
+        "gap": 13,
+        "raw_steps": 38,
+        "carry_zero_count": 25,
+        "carry_one_count": 13,
+        "carry_word_sha256": "176272f265d22b49ff631623322d3bd0f10f141e7b93611eb88a0a25305848e9"
+      },
+      {
+        "width": 33,
+        "inserted_loops": 2,
+        "gap": 60,
+        "raw_steps": 132,
+        "carry_zero_count": 92,
+        "carry_one_count": 40,
+        "carry_word_sha256": "5e42689d27df803cd116fc16fb402099676b5cc7a9225fac8e63b7cafc37404a"
+      },
+      {
+        "width": 33,
+        "inserted_loops": 5,
+        "gap": 63,
+        "raw_steps": 138,
+        "carry_zero_count": 95,
+        "carry_one_count": 43,
+        "carry_word_sha256": "2decd0336f47b3b727cb840d7240e73f6656be03abf72e2c574be3728a660ae0"
+      },
+      {
+        "width": 65,
+        "inserted_loops": 2,
+        "gap": 124,
+        "raw_steps": 260,
+        "carry_zero_count": 188,
+        "carry_one_count": 72,
+        "carry_word_sha256": "251eef0c358b2bee2b5a15d8dd54c6e147954e5edea5f2525880e98776ee28f6"
+      },
+      {
+        "width": 65,
+        "inserted_loops": 5,
+        "gap": 127,
+        "raw_steps": 266,
+        "carry_zero_count": 191,
+        "carry_one_count": 75,
+        "carry_word_sha256": "5712a054ad1d92a3fbb6e4590221ccecf1327269df4e7694a6c33b2426f384dd"
+      },
+      {
+        "width": 129,
+        "inserted_loops": 2,
+        "gap": 252,
+        "raw_steps": 516,
+        "carry_zero_count": 380,
+        "carry_one_count": 136,
+        "carry_word_sha256": "a6d5834914e798dae611d37ab7abdc21110d2212e5813947b06f9030e558f69d"
+      },
+      {
+        "width": 129,
+        "inserted_loops": 5,
+        "gap": 255,
+        "raw_steps": 522,
+        "carry_zero_count": 383,
+        "carry_one_count": 139,
+        "carry_word_sha256": "e7a1f98cddcf383388568bc2448f1a2fd52a47de9fdca795e22e3fa89b0106f5"
+      }
+    ]
+  },
+  "depth_cycle": {
+    "raw_steps_replayed": 26,
+    "retained_vertices_and_edges_verified": true,
+    "exact_repeated_depth": 8,
+    "gap": 7,
+    "full_bounded_discovery_and_shortest_paths_rerun": false
+  },
+  "scope": "All-width nonemptiness for arbitrary-gap independent-carry exterior graphs only; no actual integer trajectory, recurrent infinite lift, fixed-gap survival, or Lychrel existence follows.",
+  "source_sha256": {
+    "docs/binary-buffer-return-review.md": "eafd983393bd15de0a1ee6a826b87b75b0451a0f52249cf3c4001821eabf5a79",
+    "docs/binary-buffer-return.md": "74833163d84525e0ce660a5a75bdd4cfc57477cfcd898be4c2add70a3d9f1ad9",
+    "docs/binary-three-cluster-normal-form.md": "a12dd35c0e7c4a69c14bb0eb4a95696fe8fc64735d354ea4e8a8c2eeede6f41a",
+    "docs/binary-zero-buffer-barrier-review.md": "f2fa9a4d5ffc9b252df000b00176f5ef80ab18047284f917fa701c761cdabc79",
+    "docs/binary-zero-buffer-barrier.md": "5965d347c744a4dfec59767330ee5f88cd868059acbfc1056ebcbc15038398de",
+    "lychrelf/binary_buffer_return.py": "0833b7e85d18db2f641e216d72705d323f96fd58cf65b2a2545e3ceeb5e7e67f",
+    "lychrelf/binary_zero_buffer.py": "0ae5e0129f16c80de6ab5990730d18ff3e9f6cc6586ad105bb9a705ca9de449d",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "results/binary_buffer_return_certificate.json": "7f808eb1b55d9e9fb0b14869a571907f77b84e11e2f500832dfd55fb0a34c742",
+    "results/binary_buffer_return_validation.json": "e83304d8c5eda0909a3677d266815cd7ac0ffd4ba90bc5ca04aaa4bf611140a0",
+    "results/binary_three_cluster_product_probe.json.gz": "c4997ec30fd7ca4dfc48da4b395a7fd501622359e89e5460601bf713e8a8f063",
+    "results/binary_zero_buffer_certificate.json": "9e7a2052fa95ff97aa095214a725b002fb215183fd1c3769d4550c44d3150bd0",
+    "results/binary_zero_buffer_review.json": "896ba5f007a0523c9f3b867b46f58104fa474e78b9d392555045a2aa63d2df5b",
+    "results/binary_zero_buffer_validation.json": "a2c389497d36b0194a94b3ace903ad8fd75c41381d0227ee4d52b8c5e1bc50a2",
+    "scripts/certify_binary_buffer_return.py": "55c1a8fc68d64a9135347176c337efbca5573ab83ef7411747dac2b177c9d3ea",
+    "scripts/certify_binary_zero_buffer.py": "afd2241908784e0c319b22c384ff1b1a2bdce2983e17018ca83010827015b7ab",
+    "scripts/review_binary_buffer_return.py": "c36cb1891f1401d7b6933db15ca5c8f846c7724925bf905015e5ae03985ee606",
+    "scripts/review_binary_zero_buffer.py": "515a364943c29e05d72b0bdca2b14fb675b2d8c8ca82a831924989a5ede19b6f",
+    "scripts/validate_binary_buffer_return.py": "b327648d3066fcf78a47926d1eedaf817424ab903266ae90237e589cc33d2428",
+    "scripts/validate_binary_zero_buffer.py": "bff5f051eaf45808dac79bbed1a9d050f89a2d21d48dcfc1fa8b500c1ff1cfa1",
+    "tests/test_binary_buffer_return.py": "5ffb7e8662ed4b157c0d9d8c2f7b91a124c367c6208850ad90b26d238722cd57",
+    "tests/test_binary_zero_buffer.py": "5a6680423ed7ab38cc321d76cd5586004e7171b974899992da5e9dd5b8253778"
+  }
+}

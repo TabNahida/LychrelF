@@ -1,0 +1,153 @@
+{
+  "status": "all_offset_projection_factor_removal_and_twelve_exclusions_independently_verified",
+  "checkpoint": "results/sieve_checkpoint_verification.json",
+  "checkpoint_sha256": "778d7dca9fe6db16a0a3b8ff04b1aa53cb51e4700bf88f330d4c79373eaf7509",
+  "preserved_non_overview_bindings": 704,
+  "verification_method": "Degree-bounded conic interpolation with exact rational Gaussian determinants; original joint recurrences; complete modular orbit replay.",
+  "all_offset_factorization_checks": [
+    {
+      "direction": "terminal",
+      "projected_identities": 4,
+      "interpolation_points_per_identity": 15,
+      "boundary_points_per_identity": 2,
+      "polynomial_degree_bound": 14
+    },
+    {
+      "direction": "early",
+      "projected_identities": 4,
+      "interpolation_points_per_identity": 29,
+      "boundary_points_per_identity": 2,
+      "polynomial_degree_bound": 28
+    }
+  ],
+  "all_offset_quartic_recurrence_operator_verified": true,
+  "projection_gcd_prime_support_and_exact_five_valuation_verified": true,
+  "positive_quadratic_forms_and_uniform_bounds_verified": true,
+  "quadratic_sequence_operator_recurrence_verified": true,
+  "complete_lines": 12,
+  "signed_divisor_targets": 300,
+  "complete_excluding_orbits": 51,
+  "complete_excluding_states": 915,
+  "actual_scanned_prime_orbits_replayed": 129,
+  "line_summaries": [
+    {
+      "direction": "terminal",
+      "offset": 3,
+      "signed_targets": 32,
+      "complete_excluding_orbits": 4,
+      "complete_excluding_states": 43,
+      "actual_scanned_primes": 10,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "terminal",
+      "offset": 4,
+      "signed_targets": 32,
+      "complete_excluding_orbits": 5,
+      "complete_excluding_states": 66,
+      "actual_scanned_primes": 14,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "terminal",
+      "offset": 5,
+      "signed_targets": 12,
+      "complete_excluding_orbits": 2,
+      "complete_excluding_states": 17,
+      "actual_scanned_primes": 7,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "terminal",
+      "offset": 6,
+      "signed_targets": 24,
+      "complete_excluding_orbits": 5,
+      "complete_excluding_states": 130,
+      "actual_scanned_primes": 13,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "terminal",
+      "offset": 7,
+      "signed_targets": 56,
+      "complete_excluding_orbits": 6,
+      "complete_excluding_states": 235,
+      "actual_scanned_primes": 11,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "terminal",
+      "offset": 8,
+      "signed_targets": 14,
+      "complete_excluding_orbits": 4,
+      "complete_excluding_states": 49,
+      "actual_scanned_primes": 8,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 3,
+      "signed_targets": 14,
+      "complete_excluding_orbits": 4,
+      "complete_excluding_states": 43,
+      "actual_scanned_primes": 10,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 4,
+      "signed_targets": 16,
+      "complete_excluding_orbits": 2,
+      "complete_excluding_states": 17,
+      "actual_scanned_primes": 7,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 5,
+      "signed_targets": 6,
+      "complete_excluding_orbits": 4,
+      "complete_excluding_states": 105,
+      "actual_scanned_primes": 13,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 6,
+      "signed_targets": 24,
+      "complete_excluding_orbits": 6,
+      "complete_excluding_states": 87,
+      "actual_scanned_primes": 14,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 7,
+      "signed_targets": 14,
+      "complete_excluding_orbits": 3,
+      "complete_excluding_states": 38,
+      "actual_scanned_primes": 7,
+      "all_k_excluded": true
+    },
+    {
+      "direction": "early",
+      "offset": 8,
+      "signed_targets": 56,
+      "complete_excluding_orbits": 6,
+      "complete_excluding_states": 85,
+      "actual_scanned_primes": 15,
+      "all_k_excluded": true
+    }
+  ],
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_offset_resultants.json": "08906b7fed690dba97e9cbc7d913fa949654cb03dec2ed043ee77572a4ef9fb7",
+    "results/sieve_checkpoint_verification.json": "778d7dca9fe6db16a0a3b8ff04b1aa53cb51e4700bf88f330d4c79373eaf7509",
+    "scripts/joint_offset_resultants_validate.py": "14f86874b887ca240ea79c21591400a28634fb47a250436c9c2e5e98b4e0a556",
+    "results/joint_core_insertions.json": "9160165b989b2fac87589afb86b9385c2f19cde71de44ae2a178ebe334708abf",
+    "results/joint_core_offsets.json": "528ac18f8bf77308786d0f923e78bc2975eba45b3a09b9042cb0a208fc46876e",
+    "results/joint_core_offsets_validation.json": "8563cbb64c873c3caeea2284a07c7d9edd756272ade5e09911e6d793ee70bf9c",
+    "docs/joint-offset-resultants.md": "8b8ee7e3611efb6bade50fd5af9c852cc107f4b99249c608aea8fa25d0cd4f23",
+    "scripts/joint_offset_resultants.py": "3a2ff1aae465a1100ea95ab34978e884bf1eb918eca1e831a9107e5f5fed5167"
+  }
+}

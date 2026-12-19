@@ -1,0 +1,63 @@
+{
+  "status": "targeted_core_base_hypotheses_checked",
+  "doubling_hypothesis": "The three accepted bases 26, 50, 98 do not extend to every b = 3 * 2**r + 2.",
+  "all_width_counterexamples": [
+    {
+      "base": 194,
+      "core_return_exists": false,
+      "reachable_state_count": 84,
+      "edge_count": 84,
+      "odd_center_accepting_state_count": 0,
+      "even_center_accepting_edge_count": 0,
+      "symbolic_small_graph_verified": false,
+      "necessary_base_congruence_satisfied": true
+    },
+    {
+      "base": 386,
+      "core_return_exists": false,
+      "reachable_state_count": 188,
+      "edge_count": 188,
+      "odd_center_accepting_state_count": 0,
+      "even_center_accepting_edge_count": 0,
+      "symbolic_small_graph_verified": false,
+      "necessary_base_congruence_satisfied": true
+    }
+  ],
+  "new_short_core_outer_checks": [
+    {
+      "base": 482,
+      "outer_shell_exists": false,
+      "modulus": 971,
+      "order_minus_two": 97,
+      "log_three": null,
+      "log_minus_one": null,
+      "reason": "three_absent_from_subgroup"
+    },
+    {
+      "base": 1286,
+      "outer_shell_exists": true,
+      "modulus": 2579,
+      "order_minus_two": 1289,
+      "log_three": 85,
+      "log_minus_one": null,
+      "minimum_prefix_width": 1204,
+      "reason": "arithmetic_criterion_satisfied"
+    },
+    {
+      "base": 34706,
+      "outer_shell_exists": false,
+      "modulus": 69419,
+      "order_minus_two": 4830,
+      "log_three": null,
+      "log_minus_one": null,
+      "reason": "three_absent_from_subgroup"
+    }
+  ],
+  "modulus_eight_counterexample": {
+    "base": 1286,
+    "base_modulo_eight": 6,
+    "core_width": 7,
+    "source": "results/parametric_core_bases_width11.json"
+  },
+  "scope": "The width-11 symbolic classification remains separate from these two complete numeric graph decisions and the all-base outer criterion."
+}

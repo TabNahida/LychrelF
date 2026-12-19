@@ -1,0 +1,822 @@
+{
+  "status": "stationary_boundary_predicate_matches_exact_exterior_and_integer_Q",
+  "sources": {
+    "lychrelf/center_carry_summary.py": "934b2d0808dcf11d235b110eef87843d990508a400b486a943ffbbcbc30ff3b3",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "scripts/verify_stationary_carry_boundary.py": "e4a0ef879e40c62863812016a69bda277be9bc55793391e6a670e5e63549807d",
+    "docs/center-carry-summary.md": "516726c76c4cceb6e2b490d05ab5d5aa5c90e3fce56d7b651dd7a321714b75a3"
+  },
+  "bases": [
+    {
+      "base": 5,
+      "root_pairs": 8,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        2,
+        6
+      ],
+      "ordinary_checks": 72,
+      "critical_checks": 24
+    },
+    {
+      "base": 9,
+      "root_pairs": 4,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 48,
+      "critical_checks": 0
+    },
+    {
+      "base": 13,
+      "root_pairs": 5,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 60,
+      "critical_checks": 0
+    },
+    {
+      "base": 19,
+      "root_pairs": 3,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 48,
+      "critical_checks": 0
+    },
+    {
+      "base": 25,
+      "root_pairs": 9,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 108,
+      "critical_checks": 0
+    },
+    {
+      "base": 29,
+      "root_pairs": 12,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 144,
+      "critical_checks": 0
+    },
+    {
+      "base": 33,
+      "root_pairs": 18,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 216,
+      "critical_checks": 0
+    },
+    {
+      "base": 39,
+      "root_pairs": 8,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 128,
+      "critical_checks": 0
+    },
+    {
+      "base": 41,
+      "root_pairs": 22,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 264,
+      "critical_checks": 0
+    },
+    {
+      "base": 43,
+      "root_pairs": 10,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 160,
+      "critical_checks": 0
+    },
+    {
+      "base": 45,
+      "root_pairs": 48,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 576,
+      "critical_checks": 0
+    },
+    {
+      "base": 49,
+      "root_pairs": 6,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 72,
+      "critical_checks": 0
+    },
+    {
+      "base": 51,
+      "root_pairs": 36,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        10,
+        28
+      ],
+      "ordinary_checks": 544,
+      "critical_checks": 32
+    },
+    {
+      "base": 53,
+      "root_pairs": 28,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 336,
+      "critical_checks": 0
+    },
+    {
+      "base": 55,
+      "root_pairs": 12,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 192,
+      "critical_checks": 0
+    },
+    {
+      "base": 59,
+      "root_pairs": 20,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 320,
+      "critical_checks": 0
+    },
+    {
+      "base": 61,
+      "root_pairs": 7,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 84,
+      "critical_checks": 0
+    },
+    {
+      "base": 65,
+      "root_pairs": 68,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        13,
+        47
+      ],
+      "ordinary_checks": 792,
+      "critical_checks": 24
+    },
+    {
+      "base": 69,
+      "root_pairs": 28,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 336,
+      "critical_checks": 0
+    },
+    {
+      "base": 73,
+      "root_pairs": 24,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 288,
+      "critical_checks": 0
+    },
+    {
+      "base": 75,
+      "root_pairs": 52,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        5,
+        31
+      ],
+      "ordinary_checks": 800,
+      "critical_checks": 32
+    },
+    {
+      "base": 79,
+      "root_pairs": 5,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 80,
+      "critical_checks": 0
+    },
+    {
+      "base": 85,
+      "root_pairs": 29,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 348,
+      "critical_checks": 0
+    },
+    {
+      "base": 89,
+      "root_pairs": 36,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 432,
+      "critical_checks": 0
+    },
+    {
+      "base": 91,
+      "root_pairs": 18,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 288,
+      "critical_checks": 0
+    },
+    {
+      "base": 93,
+      "root_pairs": 96,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1152,
+      "critical_checks": 0
+    },
+    {
+      "base": 99,
+      "root_pairs": 20,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 320,
+      "critical_checks": 0
+    },
+    {
+      "base": 105,
+      "root_pairs": 30,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 360,
+      "critical_checks": 0
+    },
+    {
+      "base": 107,
+      "root_pairs": 24,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 384,
+      "critical_checks": 0
+    },
+    {
+      "base": 109,
+      "root_pairs": 12,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 144,
+      "critical_checks": 0
+    },
+    {
+      "base": 111,
+      "root_pairs": 76,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 1216,
+      "critical_checks": 0
+    },
+    {
+      "base": 113,
+      "root_pairs": 58,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        9,
+        38
+      ],
+      "ordinary_checks": 672,
+      "critical_checks": 24
+    },
+    {
+      "base": 117,
+      "root_pairs": 24,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 288,
+      "critical_checks": 0
+    },
+    {
+      "base": 119,
+      "root_pairs": 42,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 672,
+      "critical_checks": 0
+    },
+    {
+      "base": 125,
+      "root_pairs": 16,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 192,
+      "critical_checks": 0
+    },
+    {
+      "base": 129,
+      "root_pairs": 52,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 624,
+      "critical_checks": 0
+    },
+    {
+      "base": 133,
+      "root_pairs": 12,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 144,
+      "critical_checks": 0
+    },
+    {
+      "base": 135,
+      "root_pairs": 92,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 1472,
+      "critical_checks": 0
+    },
+    {
+      "base": 137,
+      "root_pairs": 35,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 420,
+      "critical_checks": 0
+    },
+    {
+      "base": 139,
+      "root_pairs": 9,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 144,
+      "critical_checks": 0
+    },
+    {
+      "base": 141,
+      "root_pairs": 136,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        26,
+        94
+      ],
+      "ordinary_checks": 1608,
+      "critical_checks": 24
+    },
+    {
+      "base": 145,
+      "root_pairs": 45,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 540,
+      "critical_checks": 0
+    },
+    {
+      "base": 147,
+      "root_pairs": 42,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        10
+      ],
+      "ordinary_checks": 656,
+      "critical_checks": 16
+    },
+    {
+      "base": 149,
+      "root_pairs": 60,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 720,
+      "critical_checks": 0
+    },
+    {
+      "base": 153,
+      "root_pairs": 156,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1872,
+      "critical_checks": 0
+    },
+    {
+      "base": 159,
+      "root_pairs": 12,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 192,
+      "critical_checks": 0
+    },
+    {
+      "base": 165,
+      "root_pairs": 42,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 504,
+      "critical_checks": 0
+    },
+    {
+      "base": 167,
+      "root_pairs": 10,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 160,
+      "critical_checks": 0
+    },
+    {
+      "base": 169,
+      "root_pairs": 22,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 264,
+      "critical_checks": 0
+    },
+    {
+      "base": 173,
+      "root_pairs": 88,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        11,
+        55
+      ],
+      "ordinary_checks": 1032,
+      "critical_checks": 24
+    },
+    {
+      "base": 175,
+      "root_pairs": 24,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 384,
+      "critical_checks": 0
+    },
+    {
+      "base": 179,
+      "root_pairs": 18,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 288,
+      "critical_checks": 0
+    },
+    {
+      "base": 185,
+      "root_pairs": 84,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        25,
+        67
+      ],
+      "ordinary_checks": 984,
+      "critical_checks": 24
+    },
+    {
+      "base": 187,
+      "root_pairs": 14,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 224,
+      "critical_checks": 0
+    },
+    {
+      "base": 189,
+      "root_pairs": 30,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 360,
+      "critical_checks": 0
+    },
+    {
+      "base": 193,
+      "root_pairs": 65,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 780,
+      "critical_checks": 0
+    },
+    {
+      "base": 195,
+      "root_pairs": 44,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 704,
+      "critical_checks": 0
+    },
+    {
+      "base": 199,
+      "root_pairs": 27,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 432,
+      "critical_checks": 0
+    },
+    {
+      "base": 205,
+      "root_pairs": 69,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 828,
+      "critical_checks": 0
+    },
+    {
+      "base": 209,
+      "root_pairs": 8,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 96,
+      "critical_checks": 0
+    },
+    {
+      "base": 211,
+      "root_pairs": 60,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 960,
+      "critical_checks": 0
+    },
+    {
+      "base": 213,
+      "root_pairs": 72,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 864,
+      "critical_checks": 0
+    },
+    {
+      "base": 217,
+      "root_pairs": 42,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 504,
+      "critical_checks": 0
+    },
+    {
+      "base": 219,
+      "root_pairs": 22,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 352,
+      "critical_checks": 0
+    },
+    {
+      "base": 223,
+      "root_pairs": 30,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 480,
+      "critical_checks": 0
+    },
+    {
+      "base": 225,
+      "root_pairs": 76,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 912,
+      "critical_checks": 0
+    },
+    {
+      "base": 229,
+      "root_pairs": 10,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 120,
+      "critical_checks": 0
+    },
+    {
+      "base": 231,
+      "root_pairs": 66,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 1056,
+      "critical_checks": 0
+    },
+    {
+      "base": 233,
+      "root_pairs": 35,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        24
+      ],
+      "ordinary_checks": 408,
+      "critical_checks": 12
+    },
+    {
+      "base": 237,
+      "root_pairs": 36,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 432,
+      "critical_checks": 0
+    },
+    {
+      "base": 239,
+      "root_pairs": 48,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 768,
+      "critical_checks": 0
+    },
+    {
+      "base": 243,
+      "root_pairs": 56,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 896,
+      "critical_checks": 0
+    },
+    {
+      "base": 245,
+      "root_pairs": 210,
+      "realizable_tables": 12,
+      "critical_cuts": [
+        58,
+        163
+      ],
+      "ordinary_checks": 2496,
+      "critical_checks": 24
+    },
+    {
+      "base": 249,
+      "root_pairs": 100,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1200,
+      "critical_checks": 0
+    },
+    {
+      "base": 253,
+      "root_pairs": 9,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 108,
+      "critical_checks": 0
+    },
+    {
+      "base": 259,
+      "root_pairs": 12,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 192,
+      "critical_checks": 0
+    },
+    {
+      "base": 263,
+      "root_pairs": 60,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 960,
+      "critical_checks": 0
+    },
+    {
+      "base": 265,
+      "root_pairs": 89,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1068,
+      "critical_checks": 0
+    },
+    {
+      "base": 269,
+      "root_pairs": 36,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 432,
+      "critical_checks": 0
+    },
+    {
+      "base": 271,
+      "root_pairs": 60,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 960,
+      "critical_checks": 0
+    },
+    {
+      "base": 273,
+      "root_pairs": 78,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 936,
+      "critical_checks": 0
+    },
+    {
+      "base": 277,
+      "root_pairs": 40,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 480,
+      "critical_checks": 0
+    },
+    {
+      "base": 279,
+      "root_pairs": 28,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 448,
+      "critical_checks": 0
+    },
+    {
+      "base": 285,
+      "root_pairs": 144,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1728,
+      "critical_checks": 0
+    },
+    {
+      "base": 289,
+      "root_pairs": 12,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 144,
+      "critical_checks": 0
+    },
+    {
+      "base": 291,
+      "root_pairs": 90,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 1440,
+      "critical_checks": 0
+    },
+    {
+      "base": 293,
+      "root_pairs": 148,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 1776,
+      "critical_checks": 0
+    },
+    {
+      "base": 297,
+      "root_pairs": 50,
+      "realizable_tables": 12,
+      "critical_cuts": [],
+      "ordinary_checks": 600,
+      "critical_checks": 0
+    },
+    {
+      "base": 299,
+      "root_pairs": 55,
+      "realizable_tables": 16,
+      "critical_cuts": [],
+      "ordinary_checks": 880,
+      "critical_checks": 0
+    },
+    {
+      "base": 515,
+      "root_pairs": 120,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        14
+      ],
+      "ordinary_checks": 1904,
+      "critical_checks": 16
+    },
+    {
+      "base": 2211,
+      "root_pairs": 714,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        388
+      ],
+      "ordinary_checks": 11408,
+      "critical_checks": 16
+    },
+    {
+      "base": 2291,
+      "root_pairs": 264,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        187
+      ],
+      "ordinary_checks": 4208,
+      "critical_checks": 16
+    },
+    {
+      "base": 2691,
+      "root_pairs": 632,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        322
+      ],
+      "ordinary_checks": 10096,
+      "critical_checks": 16
+    },
+    {
+      "base": 2963,
+      "root_pairs": 696,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        582
+      ],
+      "ordinary_checks": 11120,
+      "critical_checks": 16
+    },
+    {
+      "base": 3507,
+      "root_pairs": 696,
+      "realizable_tables": 16,
+      "critical_cuts": [
+        682
+      ],
+      "ordinary_checks": 11120,
+      "critical_checks": 16
+    }
+  ],
+  "base_count": 95,
+  "all_phase_table_checks": 101380,
+  "critical_phase_table_checks": 356,
+  "independent_complete_integer_words": 500,
+  "universal_scope_comes_from_written_carry_proof": true,
+  "one_pair_buffer_theorem_counted_as_new": false,
+  "temporal_summary_closure_asserted": false,
+  "return_horizon_exclusion_proved": false
+}

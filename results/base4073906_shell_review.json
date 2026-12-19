@@ -1,0 +1,52 @@
+{
+  "status": "independent_conceptual_review_and_exact_family_controls_passed",
+  "conceptual_defects_found": [],
+  "owner_files_modified": false,
+  "modular_controls": {
+    "exact_order": 3896772,
+    "log_three": 3104802,
+    "prime_divisor_checks": {
+      "2": 7085059,
+      "3": 2274126,
+      "11": 7085061,
+      "53": 5106875,
+      "557": 6901910
+    },
+    "shortest_outer_width": 791970,
+    "minus_one_absent": true
+  },
+  "complete_seed_digits_checked": 1583958,
+  "outer_scalar_states": 791968,
+  "outer_integer_equations": 4,
+  "core_half_steps": 4,
+  "symbolic_controls": {
+    "literal_polynomials_independently_reconstructed": 8,
+    "all_parameter_identities": 4,
+    "domain": "Every integer k>=1, including the empty-run boundary."
+  },
+  "nonpalindrome_endpoints": [
+    [
+      1,
+      4073903
+    ],
+    [
+      4073905,
+      4073904
+    ]
+  ],
+  "minimum_core_width_dependency": 17,
+  "sources_and_artifacts_sha256": {
+    "results/base4073906_shell_family.json": "f3fc8cedcdb0ea8a6e2eb697698f3a417b34aa910d60b7718aa89207dbde0198",
+    "results/base4073906_shell_validation.json": "ce83af6aeb28831ae116cbe789c56293fc578ea2196374282f069fe52e98e2a0",
+    "results/base4073906_seed_digits.txt.gz": "3638ff7a4c6f9e10f359fc47ce4056cafaa5ef01b68eb837cdcbc4fe996da9c2",
+    "docs/base4073906-shell-family.md": "5008d9dfde3b6dc708a49ac865298e362eb35a08c468adca31391425757cd26c",
+    "scripts/certify_base4073906_shell.py": "54f39ba98541472d5c98363966df7c5db61904989d2b0aa3c50958c3a5241df9",
+    "scripts/validate_base4073906_shell.py": "50f03d9c19d11a22420119937f0d312f01cd022c3692ec4a214e72c7d73a5304",
+    "docs/outer-base-arithmetic.md": "f178bfacec85514e62585b11eace3cad3a91c34fe85ca5238b70030b0c419836",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619",
+    "results/terminal_core_layers_validation.json": "e935b3117187fe6ea475fe4be52a218c603771113501a8d098502e84b60688f3",
+    "docs/base4073906-shell-review.md": "8c874f8bd22ee81bf3db32f028b16decde24bfc7d68c0ccc5bc286212b03f9fd",
+    "scripts/review_base4073906_shell.py": "fd3591614ee4d5f8eb64a4d253d1a9ccd58139efa2947b529d12132b161b9b0b"
+  },
+  "scope": "Every family parameter k>=1 and every ordinary addition. The core minimum is architecture-specific; no globally minimal seed or decimal-base conclusion is asserted."
+}

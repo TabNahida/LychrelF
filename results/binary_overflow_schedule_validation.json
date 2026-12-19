@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "schedules": 126,
+  "maximum_primitive_period": 18,
+  "candidate_states_checked": 166042,
+  "candidate_edges_checked": 270033,
+  "positive_control_states_checked": 132,
+  "positive_control_edges_checked": 156,
+  "coverage_method": "All binary words through the requested period; parity tested over two repeated periods.",
+  "scc_method": "Independent forward/reverse connectivity checks and strict condensation ranks.",
+  "certificate_sha256": "b6f790c42a409ae4ad546a7d780631fad13d1a9431e0ac92f872c82f3a426964",
+  "validator_sha256": "a2d925d5ea4b1ba86042bc557e16befde4e9d64475cf1803cb67a0ef339ddcdb"
+}

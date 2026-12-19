@@ -1,0 +1,44 @@
+{
+  "small_chain_raw_maps": 11,
+  "expanded_chain_raw_maps": 11,
+  "additional_output_maps": 2,
+  "protected_phase_words_checked": 24,
+  "residue_classes_checked": 385,
+  "minimum_insertion": 1574,
+  "first_matched_output_width": 1629,
+  "first_decisive_inner_depth": 3,
+  "drive": 1,
+  "matched_mod_1633": 402,
+  "family_width_increment": 628705,
+  "saved_seed_step_compared": 1626,
+  "scope": "Finite scalar certificate plus arithmetic premises of the documented all-width inflation proof; no seed trajectory extension.",
+  "small_scalar_controls": {
+    "bases": [
+      4,
+      6,
+      10,
+      14
+    ],
+    "flank_widths_exhausted": [
+      0,
+      1
+    ],
+    "center_lengths_checked": [
+      4,
+      5,
+      6,
+      9
+    ],
+    "configurations": 4058,
+    "integer_raw_maps": 16232,
+    "exiting_maps": 8116,
+    "scope": "Complete stated finite controls; the all-width assertion follows from the documented carry proof."
+  },
+  "status": "independent_uniform_buffer_chain_residue_family_verified",
+  "sources_and_artifacts_sha256": {
+    "results/uniform_plateau_buffers.json": "9d14b731054fb212d042bb20768f66faf837343014f05ebb26f9c27a048ddf97",
+    "scripts/validate_uniform_plateau_buffers.py": "65b84149eefd02080d205326c2b9b3f4cd583e92ac465cf5e0b64bc044bd5822",
+    "scripts/validate_raw_plateau_completion.py": "dcab4ff5123a35b093ed46009e42fac21b0f7cb564cf038a1e2bca2805b4f63a",
+    "docs/uniform-plateau-buffers.md": "285d3b41b82bdd8b1840479abaa347279d4f246275c5f9274c0cb6fae804b3e8"
+  }
+}

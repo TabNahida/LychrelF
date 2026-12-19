@@ -1,0 +1,88 @@
+{
+  "status": "independent_two_source_wrapper_audit_passed",
+  "formal_algebra": {
+    "free_variables": [
+      "b",
+      "B",
+      "Q",
+      "u",
+      "w",
+      "rw",
+      "rz",
+      "rf",
+      "v",
+      "rv",
+      "rd",
+      "re"
+    ],
+    "identities": [
+      {
+        "kind": "I",
+        "phase": 0,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 1,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 2,
+        "residual_zero": true
+      },
+      {
+        "kind": "I",
+        "phase": 3,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 0,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 1,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 2,
+        "residual_zero": true
+      },
+      {
+        "kind": "II",
+        "phase": 3,
+        "residual_zero": true
+      }
+    ],
+    "radix": 16,
+    "maximum_tracked_degrees": [
+      9,
+      4,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "method": "Substitute both source chains, parse independent literal token templates, reverse the segment order, and compare exact univariate-encoded polynomials."
+  },
+  "constructed_chains_checked": 8154,
+  "column_transitions_checked": 32616,
+  "constructed_digits_checked": 1741596,
+  "source_chain_column_transitions_checked": 284,
+  "complete_requested_pair_and_extension_population_checked": true,
+  "sources_sha256": {
+    "results/core_wrappers.json": "66d07c9e1cdd4e1ef4e1a97a2cb346625584ab7067767e1987ef7192659aa19f",
+    "results/run_core_lifts.json": "4ae6ebca735075a07819b59a5d166f0b4378b98620eb12e8eebc354015ef1b7d",
+    "scripts/validate_core_wrappers.py": "be80b1443b9862a686deb78f60813fb6a1f411b834f1034e723b83ac489cc649",
+    "scripts/validate_universal_core_insertions.py": "c385a7005103f60ccc552443df0de0a6a61c675016c8d00aa6cb04af14a9a19a"
+  }
+}

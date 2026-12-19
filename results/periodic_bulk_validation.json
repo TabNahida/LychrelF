@@ -1,0 +1,57 @@
+{
+  "status": "independent_periodic_bulk_and_candidate_selection_audit_passed",
+  "source_sha256": {
+    "periodic_bulk_analysis.json": "56b3cc97d1336737aa8e2db0c521b2bb9ac20e4a121ca5a66f9205632c98104f",
+    "three_digit_interior_probe.json": "7157723356b4a102d7ea6355be0b092187a943214a82e946cf3d7a45dafaeffd"
+  },
+  "complete_cyclic_carry_words_checked": 43769,
+  "two_digit_complete_states_checked": 243847,
+  "two_digit_complete_edges_checked": 496664,
+  "three_digit_graphs_checked": [
+    {
+      "base": 2,
+      "complete_states": 64,
+      "complete_edges": 176,
+      "recurrent_states": 34,
+      "joint_recurrent_states": 50
+    },
+    {
+      "base": 3,
+      "complete_states": 729,
+      "complete_edges": 1620,
+      "recurrent_states": 64,
+      "joint_recurrent_states": 134
+    },
+    {
+      "base": 4,
+      "complete_states": 4096,
+      "complete_edges": 8576,
+      "recurrent_states": 366,
+      "joint_recurrent_states": 1122
+    },
+    {
+      "base": 5,
+      "complete_states": 15625,
+      "complete_edges": 32000,
+      "recurrent_states": 190,
+      "joint_recurrent_states": 464
+    },
+    {
+      "base": 6,
+      "complete_states": 46656,
+      "complete_edges": 94608,
+      "recurrent_states": 1370,
+      "joint_recurrent_states": 7138
+    },
+    {
+      "base": 7,
+      "complete_states": 117649,
+      "complete_edges": 237356,
+      "recurrent_states": 876,
+      "joint_recurrent_states": 3870
+    }
+  ],
+  "exact_joint_selected_templates_checked": 9852,
+  "proof_document": "docs/periodic-bulk-dynamics.md",
+  "scope": "Independent cyclic column equations, Tarjan components, joint endpoint constraints, and exact bounded search-input selection. No new infinite numeric orbit is asserted."
+}

@@ -1,0 +1,255 @@
+{
+  "certificate": "results/binary_three_cluster_certificate.json.gz",
+  "certificate_sha256": "65160ad4ff42e6f8f56cb2015fdf0066597f3ca9ae2d7594e539de58317bbe80",
+  "source_sha256": {
+    "lychrelf/binary_three_cluster_lift.py": "a77a619564b7e33e3f61b748d5524c74238d7ea66d0cddcff68d646ea445664e",
+    "lychrelf/binary_mixed_pulses.py": "89841820f69da39d73b567083d27261339d2579718a421084148e9dba5b02b3a",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "lychrelf/binary_overflow_schedule.py": "991d0268ecb59c20948642d0561e4dffe197c6dc99cf31237cf6f7bbcf12ea63",
+    "scripts/certify_binary_three_clusters.py": "73df93ca3b56bfba196cfe82a93b4ced6142a9f00af3096ffa753da9c60bda69",
+    "scripts/validate_binary_three_clusters.py": "6958b8555f1aee087ea8de7c115b5a5f0985b55a52782e46d4107bcfd1e8079b",
+    "scripts/validate_binary_mixed_pulses.py": "060a0de57de28d7eb14fbeaea9c8c420b111dff2990d082e19d6ffd55849fb31",
+    "docs/binary-three-cluster-normal-form.md": "a12dd35c0e7c4a69c14bb0eb4a95696fe8fc64735d354ea4e8a8c2eeede6f41a"
+  },
+  "certificate_bytes": 2405816,
+  "validation": {
+    "status": "independent_three_cluster_normal_form_validation_passed",
+    "macro_product_boundary_equalities": 13,
+    "unrestricted_product_layers": [
+      {
+        "width": 3,
+        "candidate_states": 112,
+        "graph_edges": 208,
+        "pair_evaluations": 32,
+        "retained_states": 31,
+        "retained_boundary_states": 14,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 2
+      },
+      {
+        "width": 4,
+        "candidate_states": 124,
+        "graph_edges": 256,
+        "pair_evaluations": 52,
+        "retained_states": 42,
+        "retained_boundary_states": 16,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 5,
+        "candidate_states": 168,
+        "graph_edges": 366,
+        "pair_evaluations": 100,
+        "retained_states": 84,
+        "retained_boundary_states": 29,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 2
+      },
+      {
+        "width": 6,
+        "candidate_states": 336,
+        "graph_edges": 787,
+        "pair_evaluations": 244,
+        "retained_states": 143,
+        "retained_boundary_states": 42,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 7,
+        "candidate_states": 572,
+        "graph_edges": 1373,
+        "pair_evaluations": 488,
+        "retained_states": 285,
+        "retained_boundary_states": 71,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 8,
+        "candidate_states": 1140,
+        "graph_edges": 2817,
+        "pair_evaluations": 1000,
+        "retained_states": 438,
+        "retained_boundary_states": 101,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 9,
+        "candidate_states": 1752,
+        "graph_edges": 4374,
+        "pair_evaluations": 1576,
+        "retained_states": 436,
+        "retained_boundary_states": 104,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 10,
+        "candidate_states": 1744,
+        "graph_edges": 4067,
+        "pair_evaluations": 1484,
+        "retained_states": 462,
+        "retained_boundary_states": 95,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 11,
+        "candidate_states": 1848,
+        "graph_edges": 4666,
+        "pair_evaluations": 1576,
+        "retained_states": 714,
+        "retained_boundary_states": 126,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 2
+      },
+      {
+        "width": 12,
+        "candidate_states": 2856,
+        "graph_edges": 7529,
+        "pair_evaluations": 2448,
+        "retained_states": 1193,
+        "retained_boundary_states": 192,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 13,
+        "candidate_states": 4772,
+        "graph_edges": 12638,
+        "pair_evaluations": 4392,
+        "retained_states": 2091,
+        "retained_boundary_states": 299,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 14,
+        "candidate_states": 8364,
+        "graph_edges": 22668,
+        "pair_evaluations": 8076,
+        "retained_states": 3591,
+        "retained_boundary_states": 506,
+        "recurrent_cluster_components": 2,
+        "pure_gap_cyclic_states_discarded": 0
+      },
+      {
+        "width": 15,
+        "candidate_states": 14364,
+        "graph_edges": 39921,
+        "pair_evaluations": 14364,
+        "retained_states": 6666,
+        "retained_boundary_states": 946,
+        "recurrent_cluster_components": 1,
+        "pure_gap_cyclic_states_discarded": 0
+      }
+    ],
+    "product_totals": {
+      "candidate_states": 38152,
+      "graph_edges": 101670,
+      "pair_evaluations": 35832
+    },
+    "early_second_singleton_restriction": {
+      "width": 6,
+      "phases": [
+        {
+          "sources": 9,
+          "gap_one_edges": 18,
+          "gap_two_edges": 0,
+          "gap_three_edges": 6,
+          "gap_at_least_two_edges": 6
+        },
+        {
+          "sources": 13,
+          "gap_one_edges": 46,
+          "gap_two_edges": 0,
+          "gap_three_edges": 0,
+          "gap_at_least_two_edges": 0
+        },
+        {
+          "sources": 20,
+          "gap_one_edges": 8,
+          "gap_two_edges": 77,
+          "gap_three_edges": 121,
+          "gap_at_least_two_edges": 141
+        }
+      ]
+    },
+    "normal_form_gap_restrictions": {
+      "width": 14,
+      "phases": [
+        {
+          "sources": 119,
+          "gap_one_edges": 531,
+          "gap_two_edges": 0,
+          "gap_three_edges": 0,
+          "gap_at_least_two_edges": 0
+        },
+        {
+          "sources": 146,
+          "gap_one_edges": 779,
+          "gap_two_edges": 0,
+          "gap_three_edges": 0,
+          "gap_at_least_two_edges": 0
+        },
+        {
+          "sources": 241,
+          "gap_one_edges": 0,
+          "gap_two_edges": 0,
+          "gap_three_edges": 0,
+          "gap_at_least_two_edges": 14580
+        }
+      ]
+    },
+    "forced_boundary_prefixes": {
+      "width": 15,
+      "phases": [
+        {
+          "phase": 0,
+          "sources": 236,
+          "low_bits": 8,
+          "low_value": 6,
+          "high_bits": 8,
+          "high_value": 192
+        },
+        {
+          "phase": 1,
+          "sources": 286,
+          "low_bits": 7,
+          "low_value": 54,
+          "high_bits": 7,
+          "high_value": 108
+        },
+        {
+          "phase": 2,
+          "sources": 424,
+          "low_bits": 7,
+          "low_value": 126,
+          "high_bits": 7,
+          "high_value": 127
+        }
+      ],
+      "scope": "Longest common prefixes of the saved recurrent boundary sets, not all-width unique states."
+    },
+    "normalized_control_boundary_equalities": [
+      14,
+      15
+    ],
+    "normalized_control_last_layer": {
+      "width": 15,
+      "candidate_states": 14788,
+      "graph_edges": 41179,
+      "pair_evaluations": 14364,
+      "retained_states": 6837,
+      "retained_boundary_states": 946,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    "pure_gap_components_are_not_cluster_cycles_control": 2,
+    "conclusion": "Every hypothetical infinite (1,1,2) cluster tail eventually has singleton gaps one and double gaps at least four, with the stated fixed exterior prefixes.",
+    "scope": "A necessary-condition theorem for arbitrary gaps. The recurrent graph is nonempty; neither a full language exclusion nor an infinite compatible trajectory is certified."
+  }
+}

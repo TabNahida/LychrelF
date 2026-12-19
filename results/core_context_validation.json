@@ -1,0 +1,23 @@
+{
+  "status": "independent_fixed_context_audit_passed",
+  "counts": {
+    "contexts": 377,
+    "applications": 7203,
+    "composition_applications": 35,
+    "integer_transitions": 28952,
+    "rejected_wrapper_II_contexts": 63
+  },
+  "context_kinds": {
+    "padding": 13,
+    "wrapper_I": 213,
+    "wrapper_II": 150,
+    "base146_additional_branch": 1
+  },
+  "complete_requested_population_checked": true,
+  "sources_sha256": {
+    "results/core_contexts.json": "da6676ef52081ba175e2ce40f2ba7e837c1ec30d848b4f37806330709e1b1aba",
+    "results/run_core_lifts.json": "4ae6ebca735075a07819b59a5d166f0b4378b98620eb12e8eebc354015ef1b7d",
+    "scripts/validate_core_contexts.py": "2a783b1534dd590b1ca8e42919705f4f452dad18b08f7ba3803dd48bf7d6c156",
+    "scripts/validate_universal_core_insertions.py": "c385a7005103f60ccc552443df0de0a6a61c675016c8d00aa6cb04af14a9a19a"
+  }
+}

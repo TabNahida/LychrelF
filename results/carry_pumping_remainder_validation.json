@@ -1,0 +1,25 @@
+{
+  "status": "passed_all_index_resolution",
+  "source_sha256": {
+    "docs/carry-pumping-remainder.md": "6d73c838521524921895a99dc3a1933afe31193f7b411ae0224f8e179276df7a",
+    "scripts/certify_carry_pumping_remainder.py": "62c2b9bb1761b97472e24483afcc627903ab625f86f6b8da5b2ed0607f3a8f3a",
+    "scripts/validate_carry_pumping_remainder.py": "2de243e22180caf1eeeced964d08ffaf7b071a777d4ac7b962ef20be61923f61",
+    "results/carry_pumping_remainder.json": "b47bf23f9b70873fa776cf2767e1e3b59b6f2bb2bd67d7bf683b6107b6d7fb38",
+    "scripts/validate_base51326_self_loop.py": "a970abf6c7708fe7bddda08ebc8bf24af23c0bc87cd81c740a0af17cee7b518e",
+    "docs/base51326-self-loop.md": "27d8cbddd8a1e0d70a975c25b86ef97ef79729c50727887df97214eb3a1d0804"
+  },
+  "resolved_saved_templates": 12,
+  "independently_reconstructed_forms": 7,
+  "normalized_center_equations": 2,
+  "all_index_operator_identities": 7,
+  "independent_conic_expansions": 2,
+  "complete_modular_orbits": 3,
+  "shared_matrix_power_checked": true,
+  "nonzero_lifting_derivatives": {
+    "1106": 11,
+    "2": 8
+  },
+  "exploratory_closed_periods_replayed": 64,
+  "conclusion": "Both normalized equations have an integer center base only at index zero; all twelve controlled templates exclude every positive insertion count.",
+  "scope": "The frozen controlled single-simple-cycle catalogue only; no arbitrary mixed, nested, or edited carry paths are excluded."
+}

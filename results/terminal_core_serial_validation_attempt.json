@@ -1,0 +1,47 @@
+{
+  "status": "interrupted_before_complete_validation",
+  "exit_code": 130,
+  "completed_layer_controls": [
+    {
+      "depth": 0,
+      "states_rebuilt": 4,
+      "edges_rebuilt": 46,
+      "next_states_rebuilt": 46,
+      "elapsed_seconds": 0.02375379204750061
+    },
+    {
+      "depth": 1,
+      "states_rebuilt": 46,
+      "edges_rebuilt": 252,
+      "next_states_rebuilt": 252,
+      "elapsed_seconds": 0.3024466650094837
+    },
+    {
+      "depth": 2,
+      "states_rebuilt": 252,
+      "edges_rebuilt": 1061,
+      "next_states_rebuilt": 1061,
+      "elapsed_seconds": 1.8175205939915031
+    },
+    {
+      "depth": 3,
+      "states_rebuilt": 1061,
+      "edges_rebuilt": 4225,
+      "next_states_rebuilt": 4225,
+      "elapsed_seconds": 8.383855895022862
+    },
+    {
+      "depth": 4,
+      "states_rebuilt": 4225,
+      "edges_rebuilt": 16712,
+      "next_states_rebuilt": 16712,
+      "elapsed_seconds": 34.9078398370184
+    }
+  ],
+  "reason": "Replace serial exhaustive carry reconstruction with disjoint CPU worker partitions. No validation conclusion is claimed from this interrupted attempt.",
+  "sources_sha256": {
+    "results/terminal_core_serial_validator_source.txt": "b83504e4a0be1b656372e1dc909426b573ff1c450cdea5352ce40d6aef7a511d",
+    "results/terminal_core_serial_validation.log": "6ae1a861690ab05affe28c14ab12fd65c2977f32a90097ddfdf630db68e19c57",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619"
+  }
+}

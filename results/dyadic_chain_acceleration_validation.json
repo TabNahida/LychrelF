@@ -1,0 +1,80 @@
+{
+  "status": "independent_dyadic_chain_acceleration_validation_passed",
+  "algebra": {
+    "norm_invariance": true,
+    "full_initial_norm": true,
+    "dual_norms": 3,
+    "exact_squared_margins": 6,
+    "nonnegative_shifted_margins": [
+      [
+        "1",
+        "1/6",
+        "0"
+      ],
+      [
+        "7/15",
+        "41/30",
+        "11/15"
+      ],
+      [
+        "0",
+        "13/30",
+        "4/15"
+      ],
+      [
+        "28/15",
+        "37/30",
+        "1/5"
+      ],
+      [
+        "0",
+        "13/120",
+        "1/15"
+      ],
+      [
+        "7/15",
+        "25/24",
+        "8/15"
+      ]
+    ],
+    "exit_bound_margins": [
+      [
+        "7/60",
+        "1/30",
+        "0"
+      ],
+      [
+        "13/20",
+        "23/30",
+        "1/5"
+      ],
+      [
+        "11/60",
+        "19/30",
+        "1/5"
+      ]
+    ],
+    "size_bound_factorization": true
+  },
+  "domains": {
+    "exact_domains": 129,
+    "self_loop_edges": 128,
+    "boundary_edges": 1,
+    "last_root_exponent": 260
+  },
+  "numeric_bases": 4096,
+  "large_jump_controls": 14,
+  "direct_loop_attempts": 8190,
+  "all_exit_states": 142,
+  "all_exit_carry_assignments": 36352,
+  "all_exit_legal_edges": 563,
+  "all_index_center_factor_pairs": 4,
+  "only_center_base": 2,
+  "sources_sha256": {
+    "results/dyadic_chain_acceleration.json": "4b6894243e43d9a6f4518126b62d1913224385a346e0b55c41b35c5439552d33",
+    "scripts/validate_dyadic_chain_acceleration.py": "90fdff326175e3ba202520a03f86b9cca460513608283271633cc65f0ac407f7",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "docs/dyadic-chain-acceleration.md": "ae0dc75b9983f5b193fd5c469d16579a53054b9c335f9b554c16697cd8f6cc49"
+  },
+  "scope": "Independent exact polynomial margins, original column-domain replay, separate root lifting, and direct loop arithmetic. No new producer or acceleration-module function is imported; all-index claims use the documented invariant and integrality theorem."
+}

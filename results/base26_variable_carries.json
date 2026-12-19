@@ -1,0 +1,2896 @@
+{
+  "experiment": "variable_carries_fixed_layout",
+  "source": "results/known_examples.json",
+  "reference_base": 26,
+  "variables": [
+    {
+      "index": 0,
+      "phase": 0,
+      "run": 0,
+      "fixed_position_offset": 0,
+      "reference_digit": 1,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 1,
+      "phase": 0,
+      "run": 1,
+      "fixed_position_offset": 0,
+      "reference_digit": 23,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 2,
+      "phase": 0,
+      "run": 2,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 3,
+      "phase": 0,
+      "run": 3,
+      "fixed_position_offset": 0,
+      "reference_digit": 14,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 4,
+      "phase": 0,
+      "run": 4,
+      "fixed_position_offset": 0,
+      "reference_digit": 21,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 5,
+      "phase": 0,
+      "run": 5,
+      "fixed_position_offset": 0,
+      "reference_digit": 10,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 6,
+      "phase": 0,
+      "run": 6,
+      "fixed_position_offset": 0,
+      "reference_digit": 6,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 7,
+      "phase": 0,
+      "run": 7,
+      "fixed_position_offset": 0,
+      "reference_digit": 12,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 8,
+      "phase": 0,
+      "run": 8,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 3,
+      "growth": 1
+    },
+    {
+      "index": 9,
+      "phase": 0,
+      "run": 9,
+      "fixed_position_offset": 0,
+      "reference_digit": 6,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 10,
+      "phase": 0,
+      "run": 10,
+      "fixed_position_offset": 0,
+      "reference_digit": 14,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 11,
+      "phase": 0,
+      "run": 11,
+      "fixed_position_offset": 0,
+      "reference_digit": 7,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 12,
+      "phase": 0,
+      "run": 12,
+      "fixed_position_offset": 0,
+      "reference_digit": 0,
+      "initial_length": 3,
+      "growth": 1
+    },
+    {
+      "index": 13,
+      "phase": 0,
+      "run": 13,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 14,
+      "phase": 0,
+      "run": 14,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 15,
+      "phase": 0,
+      "run": 15,
+      "fixed_position_offset": 0,
+      "reference_digit": 9,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 16,
+      "phase": 0,
+      "run": 16,
+      "fixed_position_offset": 0,
+      "reference_digit": 22,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 17,
+      "phase": 0,
+      "run": 17,
+      "fixed_position_offset": 0,
+      "reference_digit": 14,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 18,
+      "phase": 0,
+      "run": 18,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 19,
+      "phase": 0,
+      "run": 19,
+      "fixed_position_offset": 0,
+      "reference_digit": 23,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 20,
+      "phase": 1,
+      "run": 0,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 21,
+      "phase": 1,
+      "run": 1,
+      "fixed_position_offset": 0,
+      "reference_digit": 2,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 22,
+      "phase": 1,
+      "run": 2,
+      "fixed_position_offset": 0,
+      "reference_digit": 20,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 23,
+      "phase": 1,
+      "run": 3,
+      "fixed_position_offset": 0,
+      "reference_digit": 11,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 24,
+      "phase": 1,
+      "run": 4,
+      "fixed_position_offset": 0,
+      "reference_digit": 4,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 25,
+      "phase": 1,
+      "run": 5,
+      "fixed_position_offset": 0,
+      "reference_digit": 15,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 26,
+      "phase": 1,
+      "run": 6,
+      "fixed_position_offset": 0,
+      "reference_digit": 19,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 27,
+      "phase": 1,
+      "run": 7,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 28,
+      "phase": 1,
+      "run": 8,
+      "fixed_position_offset": 0,
+      "reference_digit": 0,
+      "initial_length": 2,
+      "growth": 1
+    },
+    {
+      "index": 29,
+      "phase": 1,
+      "run": 9,
+      "fixed_position_offset": 0,
+      "reference_digit": 6,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 30,
+      "phase": 1,
+      "run": 10,
+      "fixed_position_offset": 0,
+      "reference_digit": 20,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 31,
+      "phase": 1,
+      "run": 11,
+      "fixed_position_offset": 0,
+      "reference_digit": 21,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 32,
+      "phase": 1,
+      "run": 12,
+      "fixed_position_offset": 0,
+      "reference_digit": 6,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 33,
+      "phase": 1,
+      "run": 13,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 2,
+      "growth": 1
+    },
+    {
+      "index": 34,
+      "phase": 1,
+      "run": 14,
+      "fixed_position_offset": 0,
+      "reference_digit": 12,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 35,
+      "phase": 1,
+      "run": 15,
+      "fixed_position_offset": 0,
+      "reference_digit": 19,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 36,
+      "phase": 1,
+      "run": 16,
+      "fixed_position_offset": 0,
+      "reference_digit": 16,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 37,
+      "phase": 1,
+      "run": 17,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 38,
+      "phase": 1,
+      "run": 18,
+      "fixed_position_offset": 0,
+      "reference_digit": 10,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 39,
+      "phase": 1,
+      "run": 19,
+      "fixed_position_offset": 0,
+      "reference_digit": 20,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 40,
+      "phase": 1,
+      "run": 20,
+      "fixed_position_offset": 0,
+      "reference_digit": 2,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 41,
+      "phase": 1,
+      "run": 21,
+      "fixed_position_offset": 0,
+      "reference_digit": 24,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 42,
+      "phase": 2,
+      "run": 0,
+      "fixed_position_offset": 0,
+      "reference_digit": 1,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 43,
+      "phase": 2,
+      "run": 1,
+      "fixed_position_offset": 0,
+      "reference_digit": 23,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 44,
+      "phase": 2,
+      "run": 2,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 45,
+      "phase": 2,
+      "run": 3,
+      "fixed_position_offset": 0,
+      "reference_digit": 14,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 46,
+      "phase": 2,
+      "run": 4,
+      "fixed_position_offset": 0,
+      "reference_digit": 21,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 47,
+      "phase": 2,
+      "run": 5,
+      "fixed_position_offset": 0,
+      "reference_digit": 10,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 48,
+      "phase": 2,
+      "run": 6,
+      "fixed_position_offset": 0,
+      "reference_digit": 6,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 49,
+      "phase": 2,
+      "run": 7,
+      "fixed_position_offset": 0,
+      "reference_digit": 12,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 50,
+      "phase": 2,
+      "run": 8,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 3,
+      "growth": 1
+    },
+    {
+      "index": 51,
+      "phase": 2,
+      "run": 9,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 52,
+      "phase": 2,
+      "run": 10,
+      "fixed_position_offset": 0,
+      "reference_digit": 16,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 53,
+      "phase": 2,
+      "run": 11,
+      "fixed_position_offset": 0,
+      "reference_digit": 15,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 54,
+      "phase": 2,
+      "run": 12,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 55,
+      "phase": 2,
+      "run": 13,
+      "fixed_position_offset": 0,
+      "reference_digit": 0,
+      "initial_length": 3,
+      "growth": 1
+    },
+    {
+      "index": 56,
+      "phase": 2,
+      "run": 14,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 57,
+      "phase": 2,
+      "run": 15,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 58,
+      "phase": 2,
+      "run": 16,
+      "fixed_position_offset": 0,
+      "reference_digit": 9,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 59,
+      "phase": 2,
+      "run": 17,
+      "fixed_position_offset": 0,
+      "reference_digit": 22,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 60,
+      "phase": 2,
+      "run": 18,
+      "fixed_position_offset": 0,
+      "reference_digit": 14,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 61,
+      "phase": 2,
+      "run": 19,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 62,
+      "phase": 2,
+      "run": 20,
+      "fixed_position_offset": 0,
+      "reference_digit": 23,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 63,
+      "phase": 3,
+      "run": 0,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 64,
+      "phase": 3,
+      "run": 1,
+      "fixed_position_offset": 0,
+      "reference_digit": 2,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 65,
+      "phase": 3,
+      "run": 2,
+      "fixed_position_offset": 0,
+      "reference_digit": 20,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 66,
+      "phase": 3,
+      "run": 3,
+      "fixed_position_offset": 0,
+      "reference_digit": 11,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 67,
+      "phase": 3,
+      "run": 4,
+      "fixed_position_offset": 0,
+      "reference_digit": 4,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 68,
+      "phase": 3,
+      "run": 5,
+      "fixed_position_offset": 0,
+      "reference_digit": 15,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 69,
+      "phase": 3,
+      "run": 6,
+      "fixed_position_offset": 0,
+      "reference_digit": 19,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 70,
+      "phase": 3,
+      "run": 7,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 71,
+      "phase": 3,
+      "run": 8,
+      "fixed_position_offset": 0,
+      "reference_digit": 0,
+      "initial_length": 2,
+      "growth": 1
+    },
+    {
+      "index": 72,
+      "phase": 3,
+      "run": 9,
+      "fixed_position_offset": 0,
+      "reference_digit": 13,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 73,
+      "phase": 3,
+      "run": 10,
+      "fixed_position_offset": 0,
+      "reference_digit": 3,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 74,
+      "phase": 3,
+      "run": 11,
+      "fixed_position_offset": 0,
+      "reference_digit": 7,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 75,
+      "phase": 3,
+      "run": 12,
+      "fixed_position_offset": 0,
+      "reference_digit": 3,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 76,
+      "phase": 3,
+      "run": 13,
+      "fixed_position_offset": 0,
+      "reference_digit": 12,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 77,
+      "phase": 3,
+      "run": 14,
+      "fixed_position_offset": 0,
+      "reference_digit": 25,
+      "initial_length": 2,
+      "growth": 1
+    },
+    {
+      "index": 78,
+      "phase": 3,
+      "run": 15,
+      "fixed_position_offset": 0,
+      "reference_digit": 12,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 79,
+      "phase": 3,
+      "run": 16,
+      "fixed_position_offset": 0,
+      "reference_digit": 19,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 80,
+      "phase": 3,
+      "run": 17,
+      "fixed_position_offset": 0,
+      "reference_digit": 16,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 81,
+      "phase": 3,
+      "run": 18,
+      "fixed_position_offset": 0,
+      "reference_digit": 5,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 82,
+      "phase": 3,
+      "run": 19,
+      "fixed_position_offset": 0,
+      "reference_digit": 10,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 83,
+      "phase": 3,
+      "run": 20,
+      "fixed_position_offset": 0,
+      "reference_digit": 20,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 84,
+      "phase": 3,
+      "run": 21,
+      "fixed_position_offset": 0,
+      "reference_digit": 2,
+      "initial_length": 1,
+      "growth": 0
+    },
+    {
+      "index": 85,
+      "phase": 3,
+      "run": 22,
+      "fixed_position_offset": 0,
+      "reference_digit": 24,
+      "initial_length": 1,
+      "growth": 0
+    }
+  ],
+  "carry_slots": [
+    {
+      "phase": 0,
+      "carry_index": 1,
+      "previous_equation": 0,
+      "next_equation": 1,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 2,
+      "previous_equation": 1,
+      "next_equation": 2,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 3,
+      "previous_equation": 2,
+      "next_equation": 3,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 4,
+      "previous_equation": 3,
+      "next_equation": 4,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 5,
+      "previous_equation": 4,
+      "next_equation": 5,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 6,
+      "previous_equation": 5,
+      "next_equation": 6,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 7,
+      "previous_equation": 6,
+      "next_equation": 7,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 8,
+      "previous_equation": 7,
+      "next_equation": 8,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 9,
+      "previous_equation": 8,
+      "next_equation": 9,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 10,
+      "previous_equation": 9,
+      "next_equation": 10,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 11,
+      "previous_equation": 10,
+      "next_equation": 11,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 12,
+      "previous_equation": 11,
+      "next_equation": 12,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 13,
+      "previous_equation": 12,
+      "next_equation": 13,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 14,
+      "previous_equation": 13,
+      "next_equation": 14,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 15,
+      "previous_equation": 14,
+      "next_equation": 15,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 16,
+      "previous_equation": 15,
+      "next_equation": 16,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 17,
+      "previous_equation": 16,
+      "next_equation": 17,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 18,
+      "previous_equation": 17,
+      "next_equation": 18,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 19,
+      "previous_equation": 18,
+      "next_equation": 19,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 20,
+      "previous_equation": 19,
+      "next_equation": 20,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 21,
+      "previous_equation": 20,
+      "next_equation": 21,
+      "reference_value": 1
+    },
+    {
+      "phase": 0,
+      "carry_index": 22,
+      "previous_equation": 21,
+      "next_equation": 22,
+      "reference_value": 0
+    },
+    {
+      "phase": 0,
+      "carry_index": 23,
+      "previous_equation": 22,
+      "next_equation": 23,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 1,
+      "previous_equation": 24,
+      "next_equation": 25,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 2,
+      "previous_equation": 25,
+      "next_equation": 26,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 3,
+      "previous_equation": 26,
+      "next_equation": 27,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 4,
+      "previous_equation": 27,
+      "next_equation": 28,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 5,
+      "previous_equation": 28,
+      "next_equation": 29,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 6,
+      "previous_equation": 29,
+      "next_equation": 30,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 7,
+      "previous_equation": 30,
+      "next_equation": 31,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 8,
+      "previous_equation": 31,
+      "next_equation": 32,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 9,
+      "previous_equation": 32,
+      "next_equation": 33,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 10,
+      "previous_equation": 33,
+      "next_equation": 34,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 11,
+      "previous_equation": 34,
+      "next_equation": 35,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 12,
+      "previous_equation": 35,
+      "next_equation": 36,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 13,
+      "previous_equation": 36,
+      "next_equation": 37,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 14,
+      "previous_equation": 37,
+      "next_equation": 38,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 15,
+      "previous_equation": 38,
+      "next_equation": 39,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 16,
+      "previous_equation": 39,
+      "next_equation": 40,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 17,
+      "previous_equation": 40,
+      "next_equation": 41,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 18,
+      "previous_equation": 41,
+      "next_equation": 42,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 19,
+      "previous_equation": 42,
+      "next_equation": 43,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 20,
+      "previous_equation": 43,
+      "next_equation": 44,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 21,
+      "previous_equation": 44,
+      "next_equation": 45,
+      "reference_value": 0
+    },
+    {
+      "phase": 1,
+      "carry_index": 22,
+      "previous_equation": 45,
+      "next_equation": 46,
+      "reference_value": 1
+    },
+    {
+      "phase": 1,
+      "carry_index": 23,
+      "previous_equation": 46,
+      "next_equation": 47,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 1,
+      "previous_equation": 49,
+      "next_equation": 50,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 2,
+      "previous_equation": 50,
+      "next_equation": 51,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 3,
+      "previous_equation": 51,
+      "next_equation": 52,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 4,
+      "previous_equation": 52,
+      "next_equation": 53,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 5,
+      "previous_equation": 53,
+      "next_equation": 54,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 6,
+      "previous_equation": 54,
+      "next_equation": 55,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 7,
+      "previous_equation": 55,
+      "next_equation": 56,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 8,
+      "previous_equation": 56,
+      "next_equation": 57,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 9,
+      "previous_equation": 57,
+      "next_equation": 58,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 10,
+      "previous_equation": 58,
+      "next_equation": 59,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 11,
+      "previous_equation": 59,
+      "next_equation": 60,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 12,
+      "previous_equation": 60,
+      "next_equation": 61,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 13,
+      "previous_equation": 61,
+      "next_equation": 62,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 14,
+      "previous_equation": 62,
+      "next_equation": 63,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 15,
+      "previous_equation": 63,
+      "next_equation": 64,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 16,
+      "previous_equation": 64,
+      "next_equation": 65,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 17,
+      "previous_equation": 65,
+      "next_equation": 66,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 18,
+      "previous_equation": 66,
+      "next_equation": 67,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 19,
+      "previous_equation": 67,
+      "next_equation": 68,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 20,
+      "previous_equation": 68,
+      "next_equation": 69,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 21,
+      "previous_equation": 69,
+      "next_equation": 70,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 22,
+      "previous_equation": 70,
+      "next_equation": 71,
+      "reference_value": 1
+    },
+    {
+      "phase": 2,
+      "carry_index": 23,
+      "previous_equation": 71,
+      "next_equation": 72,
+      "reference_value": 0
+    },
+    {
+      "phase": 2,
+      "carry_index": 24,
+      "previous_equation": 72,
+      "next_equation": 73,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 1,
+      "previous_equation": 74,
+      "next_equation": 75,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 2,
+      "previous_equation": 75,
+      "next_equation": 76,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 3,
+      "previous_equation": 76,
+      "next_equation": 77,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 4,
+      "previous_equation": 77,
+      "next_equation": 78,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 5,
+      "previous_equation": 78,
+      "next_equation": 79,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 6,
+      "previous_equation": 79,
+      "next_equation": 80,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 7,
+      "previous_equation": 80,
+      "next_equation": 81,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 8,
+      "previous_equation": 81,
+      "next_equation": 82,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 9,
+      "previous_equation": 82,
+      "next_equation": 83,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 10,
+      "previous_equation": 83,
+      "next_equation": 84,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 11,
+      "previous_equation": 84,
+      "next_equation": 85,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 12,
+      "previous_equation": 85,
+      "next_equation": 86,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 13,
+      "previous_equation": 86,
+      "next_equation": 87,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 14,
+      "previous_equation": 87,
+      "next_equation": 88,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 15,
+      "previous_equation": 88,
+      "next_equation": 89,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 16,
+      "previous_equation": 89,
+      "next_equation": 90,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 17,
+      "previous_equation": 90,
+      "next_equation": 91,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 18,
+      "previous_equation": 91,
+      "next_equation": 92,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 19,
+      "previous_equation": 92,
+      "next_equation": 93,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 20,
+      "previous_equation": 93,
+      "next_equation": 94,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 21,
+      "previous_equation": 94,
+      "next_equation": 95,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 22,
+      "previous_equation": 95,
+      "next_equation": 96,
+      "reference_value": 0
+    },
+    {
+      "phase": 3,
+      "carry_index": 23,
+      "previous_equation": 96,
+      "next_equation": 97,
+      "reference_value": 1
+    },
+    {
+      "phase": 3,
+      "carry_index": 24,
+      "previous_equation": 97,
+      "next_equation": 98,
+      "reference_value": 0
+    }
+  ],
+  "reports": [
+    {
+      "base": 2,
+      "reference_base": 26,
+      "status": "finite_columns_feasible",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 6752,
+      "node_limit_reached": false,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": true,
+      "digit_values": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "internal_carries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "digits_most_first": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            10,
+            1,
+            1,
+            10
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "phase": 1,
+          "digits_most_first": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "initial_lengths": [
+            2,
+            8,
+            1,
+            3,
+            8,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "digits_most_first": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            10,
+            1,
+            1,
+            11
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "phase": 3,
+          "digits_most_first": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "initial_lengths": [
+            2,
+            10,
+            1,
+            1,
+            9,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "scalar_replay_verified": true,
+      "certificate": {
+        "status": "verified_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "affine_family_only",
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-3072"
+              },
+              {
+                "power": 2,
+                "coefficient": "12582912"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "12288"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "9216"
+              },
+              {
+                "power": 2,
+                "coefficient": "12582912"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "unequal_mirror_lengths_for_every_parameter",
+              "mirror_length_equations": [
+                {
+                  "constant": 1,
+                  "slope": 0
+                }
+              ]
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "9216"
+              },
+              {
+                "power": 2,
+                "coefficient": "12582912"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "3"
+              },
+              {
+                "power": 1,
+                "coefficient": "-15360"
+              },
+              {
+                "power": 2,
+                "coefficient": "12582912"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-6144"
+              },
+              {
+                "power": 2,
+                "coefficient": "25165824"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-6144"
+              },
+              {
+                "power": 2,
+                "coefficient": "25165824"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "12288"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "6144"
+              },
+              {
+                "power": 2,
+                "coefficient": "25165824"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "unequal_mirror_lengths_for_every_parameter",
+              "mirror_length_equations": [
+                {
+                  "constant": 1,
+                  "slope": 0
+                }
+              ]
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-3"
+              },
+              {
+                "power": 1,
+                "coefficient": "6144"
+              },
+              {
+                "power": 2,
+                "coefficient": "25165824"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "3"
+              },
+              {
+                "power": 1,
+                "coefficient": "-12288"
+              },
+              {
+                "power": 2,
+                "coefficient": "25165824"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 1,
+                "coefficient": "-6144"
+              },
+              {
+                "power": 2,
+                "coefficient": "50331648"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 2,
+        "period": 4,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0."
+      },
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 3,
+      "reference_base": 26,
+      "status": "no_assignment_for_sampled_layout",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 17147,
+      "node_limit_reached": false,
+      "exhaustive_infeasibility": true,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 26,
+      "reference_base": 26,
+      "status": "finite_columns_feasible",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 19265,
+      "node_limit_reached": false,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": true,
+      "digit_values": [
+        1,
+        23,
+        5,
+        14,
+        21,
+        10,
+        6,
+        12,
+        25,
+        6,
+        14,
+        7,
+        0,
+        13,
+        5,
+        9,
+        22,
+        14,
+        5,
+        23,
+        25,
+        2,
+        20,
+        11,
+        4,
+        15,
+        19,
+        13,
+        0,
+        6,
+        20,
+        21,
+        6,
+        25,
+        12,
+        19,
+        16,
+        5,
+        10,
+        20,
+        2,
+        24,
+        1,
+        23,
+        5,
+        14,
+        21,
+        10,
+        6,
+        12,
+        25,
+        13,
+        16,
+        15,
+        13,
+        0,
+        13,
+        5,
+        9,
+        22,
+        14,
+        5,
+        23,
+        25,
+        2,
+        20,
+        11,
+        4,
+        15,
+        19,
+        13,
+        0,
+        13,
+        3,
+        7,
+        3,
+        12,
+        25,
+        12,
+        19,
+        16,
+        5,
+        10,
+        20,
+        2,
+        24
+      ],
+      "internal_carries": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "phases": [
+        {
+          "phase": 0,
+          "digits_most_first": [
+            1,
+            23,
+            5,
+            14,
+            21,
+            10,
+            6,
+            12,
+            25,
+            6,
+            14,
+            7,
+            0,
+            13,
+            5,
+            9,
+            22,
+            14,
+            5,
+            23
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 1,
+          "digits_most_first": [
+            25,
+            2,
+            20,
+            11,
+            4,
+            15,
+            19,
+            13,
+            0,
+            6,
+            20,
+            21,
+            6,
+            25,
+            12,
+            19,
+            16,
+            5,
+            10,
+            20,
+            2,
+            24
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 2,
+          "digits_most_first": [
+            1,
+            23,
+            5,
+            14,
+            21,
+            10,
+            6,
+            12,
+            25,
+            13,
+            16,
+            15,
+            13,
+            0,
+            13,
+            5,
+            9,
+            22,
+            14,
+            5,
+            23
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "phase": 3,
+          "digits_most_first": [
+            25,
+            2,
+            20,
+            11,
+            4,
+            15,
+            19,
+            13,
+            0,
+            13,
+            3,
+            7,
+            3,
+            12,
+            25,
+            12,
+            19,
+            16,
+            5,
+            10,
+            20,
+            2,
+            24
+          ],
+          "initial_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "growth_per_cycle": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "scalar_replay_verified": true,
+      "certificate": {
+        "status": "verified_symbolic_family",
+        "method": "exact_rational_polynomial_identity",
+        "scope": "affine_family_only",
+        "seed_prefix_verified": false,
+        "formal_proof_kernel": false,
+        "parameter": "integer m >= 0; q = base**m",
+        "phase_checks": [
+          {
+            "phase": 0,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-1856206140746241024"
+              },
+              {
+                "power": 2,
+                "coefficient": "662986055423375381422422013575168"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "18729767917098620928"
+              },
+              {
+                "power": 2,
+                "coefficient": "8130970803672664769216501318025216"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "16873561776352379904"
+              },
+              {
+                "power": 2,
+                "coefficient": "8793956859096040150638923331600384"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 1,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "16873561776352379904"
+              },
+              {
+                "power": 2,
+                "coefficient": "8793956859096040150638923331600384"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "-47544795481865730048"
+              },
+              {
+                "power": 2,
+                "coefficient": "8443680581911719766344049021353984"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-30671233705513350144"
+              },
+              {
+                "power": 2,
+                "coefficient": "17237637441007759916982972352954368"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 2,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-30671233705513350144"
+              },
+              {
+                "power": 2,
+                "coefficient": "17237637441007759916982972352954368"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "877425212370323755008"
+              },
+              {
+                "power": 2,
+                "coefficient": "211405240895489283999629034268655616"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "846753978664810404864"
+              },
+              {
+                "power": 2,
+                "coefficient": "228642878336497043916612006621609984"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          },
+          {
+            "phase": 3,
+            "nonpalindrome": {
+              "verified": true,
+              "reason": "asymmetric_run_digits"
+            },
+            "polynomial": [
+              {
+                "power": 0,
+                "coefficient": "-106383366468"
+              },
+              {
+                "power": 1,
+                "coefficient": "846753978664810404864"
+              },
+              {
+                "power": 2,
+                "coefficient": "228642878336497043916612006621609984"
+              }
+            ],
+            "reverse_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "110463187509"
+              },
+              {
+                "power": 1,
+                "coefficient": "-895015338324212671488"
+              },
+              {
+                "power": 2,
+                "coefficient": "219535695129704713924945274555203584"
+              }
+            ],
+            "successor_polynomial": [
+              {
+                "power": 0,
+                "coefficient": "4079821041"
+              },
+              {
+                "power": 1,
+                "coefficient": "-48261359659402266624"
+              },
+              {
+                "power": 2,
+                "coefficient": "448178573466201757841557281176813568"
+              }
+            ],
+            "transition_difference": [],
+            "transition_verified": true
+          }
+        ],
+        "base": 26,
+        "period": 4,
+        "reason": "All transitions are polynomial identities and all phases are nonpalindromic for every integer m >= 0."
+      },
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 10,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 14,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 20,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 24,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 4,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 8,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 11,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    },
+    {
+      "base": 17,
+      "reference_base": 26,
+      "status": "node_limit_reached",
+      "parameters_used": [
+        0
+      ],
+      "closing_target_parameter": 1,
+      "digit_unknown_count": 86,
+      "digit_matrix_rank": 86,
+      "internal_carry_count": 94,
+      "dependency_count": 14,
+      "interval_constraint_count": 100,
+      "congruence_count": 85,
+      "max_nodes": 20000,
+      "visited_nodes": 20000,
+      "node_limit_reached": true,
+      "exhaustive_infeasibility": false,
+      "scope": "specified phase layout at parameter zero, with every internal carry variable",
+      "all_parameter_family_verified": false,
+      "search_stops_at_first_feasible_assignment": true
+    }
+  ],
+  "limitations": [
+    "Only parameter-zero columns are required during search.",
+    "Positive candidates require the separate universal certificate.",
+    "Search stops at the first finite feasible assignment, even if its universal certificate fails.",
+    "A node limit is never an infeasibility result.",
+    "No other phase lengths, growth layout, or parameter origin are excluded."
+  ]
+}

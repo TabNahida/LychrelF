@@ -1,0 +1,136 @@
+{
+  "abstract_witness_asserted_actual_finite_center": false,
+  "abstract_witness_length": 101,
+  "all_exceptional_inner_columns_retained": true,
+  "all_period_periodic_limits_excluded": false,
+  "all_phase_symbols_and_target_rotations_retained": true,
+  "all_width_termination_asserted": false,
+  "aperiodic_limits_excluded": false,
+  "arbitrary_rank_return_radius": "4*(r+1)+101",
+  "base": 122,
+  "central_closure_used_in_graph": false,
+  "certificate": "results/base122_period_ten_certificate.json.gz",
+  "certificate_sha256": "36894f933cb844aaed3b67ca6c0c6986d03831e9258cde810c9d7a0c6fb2203c",
+  "checkpoint": "results/spatial_reset_checkpoint_verification.json",
+  "checkpoint_sha256": "eab7582a57cd3d67a8d9478443d307d19bf8fb244c279df3481cc3f0eaa849ac",
+  "combined_classified_periods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "complete_graph_bytes_independently_equal": true,
+  "complete_graph_required": true,
+  "completed_periods": [
+    10
+  ],
+  "finite_center_acceptance_inferred": false,
+  "finite_return_source_width_at_least_twice_radius": true,
+  "graph_artifact": "results/base122_period_ten_graph.bin.gz",
+  "graph_artifact_sha256": "709820597f3d9a954f20bd1501ce9b3fa96a9556e26cb05f2563bf671b42d117",
+  "graph_uncompressed_bytes": 8574304,
+  "image_language_filter_used_in_graph": false,
+  "imports_new_producer_arithmetic": false,
+  "labelled_edges": 180090,
+  "local_phase_columns_checked": 1800900,
+  "maximum_dead_rank": 100,
+  "maximum_dead_rank_by_primitive_row_period": [
+    [
+      1,
+      -1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      5,
+      100
+    ],
+    [
+      10,
+      90
+    ]
+  ],
+  "maximum_five_to_ten_rank_increase": 87,
+  "normalized_carry_quotient_imported": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "period_above_twelve_excluded": false,
+  "periodic_limit_exclusion_for_every_finite_seed": true,
+  "periodic_limit_scope": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "preserved_non_overview_bindings": 3650,
+  "previous_periods_imported_without_modification": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "rank_zero_bound_sharp_only_for_recorded_abstract_graph_filter": true,
+  "rank_zero_maximum_remaining_rank": 97,
+  "rank_zero_return_radius": 102,
+  "rank_zero_return_requires_exact_image_language_L": true,
+  "rank_zero_return_requires_padding_rank_zero": true,
+  "rank_zero_selected_state_count": 261,
+  "rank_zero_selected_states": 261,
+  "schema": "base122-period-ten-v1",
+  "search_cap_reached": false,
+  "search_state_cap": 10000000,
+  "state_counts_by_primitive_row_period": [
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      5,
+      1208
+    ],
+    [
+      10,
+      175370
+    ]
+  ],
+  "stationary_spatial_word": [
+    199,
+    109,
+    129,
+    116,
+    43,
+    133,
+    113,
+    126
+  ],
+  "status": "base122_period_ten_independently_verified",
+  "vertices": 176588
+}

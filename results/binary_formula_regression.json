@@ -1,0 +1,20 @@
+{
+  "status": "finite_checks_passed",
+  "base": 2,
+  "min_k": 2,
+  "max_k": 500,
+  "families_checked": 499,
+  "family_transitions_checked": 1996,
+  "seed": 22,
+  "seed_prefix": [
+    22,
+    35,
+    84,
+    105,
+    180
+  ],
+  "seed_transitions_checked": 4,
+  "is_proof": false,
+  "note": "Finite regression checks of a known construction; the README gives the proof for every k >= 2.",
+  "source": "https://radcliffe.dev/pdf/binary-reverse-add-22.pdf"
+}

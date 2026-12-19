@@ -1,0 +1,266 @@
+{
+  "status": "infinite_family_extinction_arithmetic_certified",
+  "family": {
+    "modulus": "1781^k",
+    "base": "(1781^k-7)/2",
+    "exponent_condition": "integer k>=1 and k=1 modulo 4",
+    "composite_seed_factors": [
+      13,
+      137
+    ],
+    "half_period": "102*1781^(k-1)",
+    "signed_root_parity": "even"
+  },
+  "local_arithmetic": [
+    {
+      "prime": 13,
+      "order": 12,
+      "logarithm": 1,
+      "lift_coefficient": 3,
+      "order_prime_factors": [
+        2,
+        3
+      ]
+    },
+    {
+      "prime": 137,
+      "order": 68,
+      "logarithm": 13,
+      "lift_coefficient": 95,
+      "order_prime_factors": [
+        2,
+        17
+      ]
+    }
+  ],
+  "unbounded_inequality": {
+    "parameter": "u=1781^(k-1)>=1",
+    "latest_visit": "P-4",
+    "all_history_memory_upper_bound": "340u-19",
+    "required_root_memory_lower_bound": "(1781u-33)/4",
+    "lower_minus_upper": "(421u+43)/4",
+    "minimum_margin": 116,
+    "extinction_boundary_at_most": "P-3=J-1"
+  },
+  "archived_arithmetic_controls": [
+    {
+      "base": 887,
+      "half_period": 102,
+      "signed_root_phase": 90,
+      "even_visit": true,
+      "root_memory_upper_bound": 293,
+      "root_memory_required_lower_bound": 437,
+      "whole_half_arc_criterion": true,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 1455,
+      "half_period": 486,
+      "signed_root_phase": 176,
+      "even_visit": true,
+      "root_memory_upper_bound": 581,
+      "root_memory_required_lower_bound": 721,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 1983,
+      "half_period": 238,
+      "signed_root_phase": 158,
+      "even_visit": true,
+      "root_memory_upper_bound": 521,
+      "root_memory_required_lower_bound": 985,
+      "whole_half_arc_criterion": true,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 2295,
+      "half_period": 766,
+      "signed_root_phase": 746,
+      "even_visit": true,
+      "root_memory_upper_bound": 2481,
+      "root_memory_required_lower_bound": 1141,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 2447,
+      "half_period": 546,
+      "signed_root_phase": 354,
+      "even_visit": true,
+      "root_memory_upper_bound": 1173,
+      "root_memory_required_lower_bound": 1217,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 2703,
+      "half_period": 902,
+      "signed_root_phase": 556,
+      "even_visit": true,
+      "root_memory_upper_bound": 1845,
+      "root_memory_required_lower_bound": 1345,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 2823,
+      "half_period": 942,
+      "signed_root_phase": 292,
+      "even_visit": true,
+      "root_memory_upper_bound": 965,
+      "root_memory_required_lower_bound": 1405,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 3327,
+      "half_period": 1110,
+      "signed_root_phase": 661,
+      "even_visit": false,
+      "root_memory_upper_bound": 2195,
+      "root_memory_required_lower_bound": 1657,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 3495,
+      "half_period": 1166,
+      "signed_root_phase": 174,
+      "even_visit": true,
+      "root_memory_upper_bound": 573,
+      "root_memory_required_lower_bound": 1741,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 4191,
+      "half_period": 1398,
+      "signed_root_phase": 609,
+      "even_visit": false,
+      "root_memory_upper_bound": 2023,
+      "root_memory_required_lower_bound": 2089,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 4247,
+      "half_period": 850,
+      "signed_root_phase": 354,
+      "even_visit": true,
+      "root_memory_upper_bound": 1173,
+      "root_memory_required_lower_bound": 2117,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 4727,
+      "half_period": 946,
+      "signed_root_phase": 268,
+      "even_visit": true,
+      "root_memory_upper_bound": 885,
+      "root_memory_required_lower_bound": 2357,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 4911,
+      "half_period": 702,
+      "signed_root_phase": 381,
+      "even_visit": false,
+      "root_memory_upper_bound": 1263,
+      "root_memory_required_lower_bound": 2449,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 5463,
+      "half_period": 1218,
+      "signed_root_phase": 984,
+      "even_visit": true,
+      "root_memory_upper_bound": 3273,
+      "root_memory_required_lower_bound": 2725,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 5847,
+      "half_period": 1170,
+      "signed_root_phase": 735,
+      "even_visit": false,
+      "root_memory_upper_bound": 2443,
+      "root_memory_required_lower_bound": 2917,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    },
+    {
+      "base": 5927,
+      "half_period": 714,
+      "signed_root_phase": 662,
+      "even_visit": true,
+      "root_memory_upper_bound": 2201,
+      "root_memory_required_lower_bound": 2957,
+      "whole_half_arc_criterion": true,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 6015,
+      "half_period": 354,
+      "signed_root_phase": 294,
+      "even_visit": true,
+      "root_memory_upper_bound": 973,
+      "root_memory_required_lower_bound": 3001,
+      "whole_half_arc_criterion": true,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 7743,
+      "half_period": 2582,
+      "signed_root_phase": 1030,
+      "even_visit": true,
+      "root_memory_upper_bound": 3425,
+      "root_memory_required_lower_bound": 3865,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": true
+    },
+    {
+      "base": 10047,
+      "half_period": 3350,
+      "signed_root_phase": 29,
+      "even_visit": false,
+      "root_memory_upper_bound": 91,
+      "root_memory_required_lower_bound": 5017,
+      "whole_half_arc_criterion": false,
+      "visit_specific_criterion": false
+    }
+  ],
+  "summary": {
+    "archived_controls_checked": 19,
+    "whole_half_arc_criterion_passes": 4,
+    "visit_specific_criterion_passes": 11
+  },
+  "family_uniform_tail_extinction_proved": true,
+  "family_third_normalized_reset_proved": true,
+  "family_fourth_avoiding_prefix_chain_excluded": true,
+  "prior_exceptional_histories_allowed": true,
+  "all_exponent_statement_is_finite_extrapolation": false,
+  "new_raw_tail_replay_performed": false,
+  "large_root_words_enumerated": false,
+  "actual_root_to_seed_equality_required": false,
+  "all_qualifying_odd_bases_extinction_proved": false,
+  "unrestricted_all_width_entry_bound_proved": false,
+  "arbitrary_auxiliary_termination_proved": false,
+  "ordinary_lychrel_existence_proved": false,
+  "proof_assistant_formalization": false,
+  "source_sha256": {
+    "scripts/certify_odd_pulse_family_extinction.py": "28c75e057c9c8d6c0e5d6e2eb0bd287d4a62595795859063143f916c1d41fa15",
+    "docs/odd-pulse-family-extinction.md": "cdcebbf99d90296f3dcbd3fb9e2506d0a1ce778dbbdea1b6b4075c6c301cefaf",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a",
+    "results/odd_pulse_critical_root_cocycle.json": "1dc13cd24766aab3ceed2feeddfcf908b180f3c4fe7566f60b9f6ccfe6e80362"
+  }
+}

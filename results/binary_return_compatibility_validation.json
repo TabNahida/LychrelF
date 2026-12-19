@@ -1,0 +1,176 @@
+{
+  "status": "independent_binary_return_compatibility_validation_passed",
+  "exact_middle_formula": {
+    "cases": 21142,
+    "empty_middle_cases": 682,
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "middle_widths": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "carry_growth_signatures": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "isolated_resets": {
+    "families": 2,
+    "sample_widths": [
+      3,
+      7,
+      8,
+      19,
+      40,
+      128
+    ],
+    "integer_realizations": 12,
+    "raw_steps": 48,
+    "middle_1111_has_no_palindrome_in_reset_recovery": true,
+    "middle_11_has_a_palindrome_at_step_three": true
+  },
+  "whole_return": {
+    "compatible": true,
+    "raw_steps": 24,
+    "palindrome_steps": []
+  },
+  "same_walk_second_application": {
+    "compatible": false,
+    "failure_step": 21,
+    "palindrome_steps_before_failure": []
+  },
+  "short_history_counterexamples": [
+    {
+      "previous_shadow_pairs": 1,
+      "raw_steps": 4
+    },
+    {
+      "previous_shadow_pairs": 2,
+      "raw_steps": 6
+    }
+  ],
+  "minimum_middle_search": {
+    "minimum_middle_width": 14,
+    "first_middle_value": 1260,
+    "complete_shorter_widths": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "candidates_checked": 17644
+  },
+  "actual_trajectory": {
+    "raw_steps": 4096,
+    "palindromes_found": 0,
+    "complete_initial_normalized_segments": 18,
+    "first_normalized_prefix_failure_pair": 511,
+    "equal_depth_return": [
+      12,
+      34,
+      15,
+      15
+    ],
+    "decreasing_depth_return": [
+      84,
+      106,
+      17,
+      15
+    ],
+    "scope": "Finite arithmetic counterexamples to per-return monotonicity; eventual monotonicity and infinite nonpalindromicity remain unproved."
+  },
+  "preliminary_larger_search_replayed": false,
+  "scope": "An exact finite-middle equivalence and finite actual realizations. No infinite recurrent trajectory or Lychrel number is certified.",
+  "source_sha256": {
+    "results/binary_return_compatibility_certificate.json": "dba2285a2d1d473665c0eaafc51ed198af039602d8edc06d86443bbf40e19cab",
+    "scripts/validate_binary_return_compatibility.py": "dd41f80847c93b0554028e57e39bceccf65066952c6ee389c43c2adec3b8a747"
+  }
+}

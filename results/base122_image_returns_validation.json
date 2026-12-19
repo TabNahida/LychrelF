@@ -1,0 +1,460 @@
+{
+  "status": "base122_image_returns_verified",
+  "queries_bound": 41,
+  "query_status_counts": {
+    "unsat": 18,
+    "unknown": 16,
+    "sat": 7
+  },
+  "finite_witnesses": [
+    {
+      "width": 10,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        54,
+        11
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            12321,
+            2
+          ],
+          [
+            1657291,
+            3
+          ],
+          [
+            204202558,
+            4
+          ],
+          [
+            24862380637,
+            5
+          ],
+          [
+            3046035036319,
+            6
+          ],
+          [
+            368460980164411,
+            7
+          ],
+          [
+            44920683798767980,
+            8
+          ],
+          [
+            5487680604289013563,
+            9
+          ],
+          [
+            667785707112440341939,
+            10
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 10
+    },
+    {
+      "width": 12,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        84,
+        35
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            129341959,
+            4
+          ],
+          [
+            24774619645,
+            5
+          ],
+          [
+            3013573679017,
+            6
+          ],
+          [
+            369825726936118,
+            7
+          ],
+          [
+            45382877063414698,
+            8
+          ],
+          [
+            5472131827058971507,
+            9
+          ],
+          [
+            671560838020197025612,
+            10
+          ],
+          [
+            82404979680902508698302,
+            11
+          ],
+          [
+            9936672327345967670524432,
+            12
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 11
+    },
+    {
+      "width": 16,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        80,
+        14
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            32986423756315133,
+            8
+          ],
+          [
+            5479472545935118900,
+            9
+          ],
+          [
+            669658080359627085856,
+            10
+          ],
+          [
+            81412278604668264316726,
+            11
+          ],
+          [
+            10002649724294392113718540,
+            12
+          ],
+          [
+            1224761166419570297508138718,
+            13
+          ],
+          [
+            148339921255830744799196036671,
+            14
+          ],
+          [
+            18042401536876036877836500118453,
+            15
+          ],
+          [
+            2214234481741443161934052548042526,
+            16
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 12
+    },
+    {
+      "width": 20,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        62,
+        16
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            10070302579574340434514357,
+            12
+          ],
+          [
+            1208361072495847665814306018,
+            13
+          ],
+          [
+            149710830305546561285610770554,
+            14
+          ],
+          [
+            18027442754209195930804639280548,
+            15
+          ],
+          [
+            2217915657638559197996779150651330,
+            16
+          ],
+          [
+            270854442609998852959816084132095217,
+            17
+          ],
+          [
+            32980581711168350817665178711000333856,
+            18
+          ],
+          [
+            4038701342115690664335589244524959649228,
+            19
+          ],
+          [
+            489121796461368232228072963173812200076419,
+            20
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 19
+    },
+    {
+      "width": 11,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        62,
+        4
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            481411,
+            3
+          ],
+          [
+            204232816,
+            4
+          ],
+          [
+            24854937169,
+            5
+          ],
+          [
+            3047644595992,
+            6
+          ],
+          [
+            367983725706868,
+            7
+          ],
+          [
+            45031439511753526,
+            8
+          ],
+          [
+            5460029157754383934,
+            9
+          ],
+          [
+            674439943822171303234,
+            10
+          ],
+          [
+            81714777994886003903833,
+            11
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 36
+    },
+    {
+      "width": 13,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        83,
+        33
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            1552176841,
+            5
+          ],
+          [
+            3050767796494,
+            6
+          ],
+          [
+            367242443664043,
+            7
+          ],
+          [
+            45223713170477539,
+            8
+          ],
+          [
+            5511688442831589814,
+            9
+          ],
+          [
+            673706558563389072136,
+            10
+          ],
+          [
+            81883118616669386096809,
+            11
+          ],
+          [
+            10066517013756074770919692,
+            12
+          ],
+          [
+            1209047633893919232270246112,
+            13
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 37
+    },
+    {
+      "width": 17,
+      "half_blocks": [
+        1
+      ],
+      "is_cycle": false,
+      "vertices": 2,
+      "literal_maps_replayed": 10,
+      "vertex_successful_lifetimes": [
+        57,
+        7
+      ],
+      "vertex_U_padding_depths": [
+        1,
+        0
+      ],
+      "peeled_source_eight_map_orbits": [
+        [
+          [
+            3190009696364919757,
+            9
+          ],
+          [
+            670177342791525051676,
+            10
+          ],
+          [
+            81290526641381870707477,
+            11
+          ],
+          [
+            10033325182995047644940275,
+            12
+          ],
+          [
+            1217480149772653837946122945,
+            13
+          ],
+          [
+            147500064094521777903600474373,
+            14
+          ],
+          [
+            18245049000554349038706072541546,
+            15
+          ],
+          [
+            2203866464048590690456090305220660,
+            16
+          ],
+          [
+            269473851067358070310245987498332314,
+            17
+          ]
+        ]
+      ],
+      "edge_rank_inequality_slacks": [
+        0
+      ],
+      "record_index": 38
+    }
+  ],
+  "all_sat_vertices_have_literal_U_preimages": true,
+  "independent_whole_integer_replay": true,
+  "padding_rank_dependency": {
+    "certificate": "results/base122_padding_rank_certificate.json.gz",
+    "certificate_sha256": "72a74538dc4a6d0e36218d6f4119ecf8b098242199497ee6a5a71d97f3421368",
+    "validation_report": "results/base122_padding_rank_validation.json",
+    "validation_report_sha256": "eb2342160f8ef68d51856ab757b7e9ae8bd98b56e3e2812ff6255b367e544d06",
+    "all_positive_half_block_return_cycles_excluded": true,
+    "exceptional_modular_block_counts_included": true,
+    "rank_certificate_source_bindings_rechecked": true,
+    "full_rank_reconstruction_rerun": false
+  },
+  "finite_witness_rank_inequalities_checked": true,
+  "query_regeneration_shares_producer_encoding": true,
+  "solver_unsat_used_as_proof": false,
+  "positive_cycle_found": false,
+  "infinite_seed_found": false,
+  "certificate": "results/base122_image_returns_certificate.json.gz",
+  "certificate_sha256": "e99bb8343db37b33578d1a117cd5a9823bd47992fcabc88006d2154b62ce999d",
+  "checkpoint": "results/twisted_checkpoint_verification.json",
+  "checkpoint_sha256": "83b132e6af0fcdf259f4bfb4500fb5f7ab0198a1486ae650afd2a4094440fdb3",
+  "preserved_non_overview_bindings": 3214
+}

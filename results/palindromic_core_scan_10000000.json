@@ -1,0 +1,984 @@
+{
+  "status": "complete_finite_base_all_width_palindromic_search",
+  "proof_document": "docs/palindromic-core-positive-search.md",
+  "minimum_base": 2,
+  "maximum_base": 10000000,
+  "base_residue": 2,
+  "base_modulus": 12,
+  "core_width_cutoff": null,
+  "per_base_state_limit": 10000,
+  "complete_base_count": 833334,
+  "incomplete_bases": [],
+  "total_reachable_states": 14166827,
+  "total_edges": 11666825,
+  "state_count_histogram": {
+    "11": 208334,
+    "13": 260416,
+    "14": 1,
+    "17": 104167,
+    "19": 26042,
+    "21": 55338,
+    "23": 70801,
+    "25": 15260,
+    "27": 30566,
+    "29": 11675,
+    "31": 16833,
+    "33": 6296,
+    "35": 7067,
+    "37": 3786,
+    "39": 4851,
+    "41": 3112,
+    "43": 1128,
+    "45": 1430,
+    "47": 1400,
+    "49": 1104,
+    "51": 651,
+    "53": 673,
+    "55": 475,
+    "57": 302,
+    "59": 333,
+    "61": 216,
+    "63": 245,
+    "65": 191,
+    "67": 110,
+    "69": 119,
+    "71": 52,
+    "73": 79,
+    "75": 49,
+    "77": 40,
+    "79": 31,
+    "81": 36,
+    "83": 18,
+    "85": 15,
+    "87": 16,
+    "89": 7,
+    "91": 15,
+    "93": 14,
+    "95": 7,
+    "97": 9,
+    "99": 3,
+    "101": 2,
+    "103": 3,
+    "105": 2,
+    "107": 4,
+    "111": 1,
+    "113": 2,
+    "115": 1,
+    "117": 2,
+    "121": 1,
+    "125": 1,
+    "127": 1,
+    "131": 1
+  },
+  "maximum_shortest_depth_histogram": {
+    "2": 468750,
+    "3": 156252,
+    "4": 91145,
+    "5": 61850,
+    "6": 28886,
+    "7": 12870,
+    "8": 6597,
+    "9": 3531,
+    "10": 1707,
+    "11": 878,
+    "12": 443,
+    "13": 222,
+    "14": 101,
+    "15": 56,
+    "16": 24,
+    "17": 9,
+    "18": 5,
+    "19": 4,
+    "20": 4
+  },
+  "successive_state_count_records": [
+    {
+      "base": 2,
+      "complete": true,
+      "reachable_states": 11,
+      "edges": 8,
+      "maximum_shortest_state_depth": 3,
+      "accepting_states": 1
+    },
+    {
+      "base": 14,
+      "complete": true,
+      "reachable_states": 14,
+      "edges": 11,
+      "maximum_shortest_state_depth": 2,
+      "accepting_states": 0
+    },
+    {
+      "base": 50,
+      "complete": true,
+      "reachable_states": 45,
+      "edges": 42,
+      "maximum_shortest_state_depth": 7,
+      "accepting_states": 1
+    },
+    {
+      "base": 434,
+      "complete": true,
+      "reachable_states": 57,
+      "edges": 54,
+      "maximum_shortest_state_depth": 7,
+      "accepting_states": 0
+    },
+    {
+      "base": 5810,
+      "complete": true,
+      "reachable_states": 71,
+      "edges": 68,
+      "maximum_shortest_state_depth": 12,
+      "accepting_states": 0
+    },
+    {
+      "base": 16898,
+      "complete": true,
+      "reachable_states": 81,
+      "edges": 78,
+      "maximum_shortest_state_depth": 14,
+      "accepting_states": 0
+    },
+    {
+      "base": 305726,
+      "complete": true,
+      "reachable_states": 95,
+      "edges": 92,
+      "maximum_shortest_state_depth": 14,
+      "accepting_states": 0
+    },
+    {
+      "base": 426674,
+      "complete": true,
+      "reachable_states": 107,
+      "edges": 104,
+      "maximum_shortest_state_depth": 16,
+      "accepting_states": 0
+    },
+    {
+      "base": 1425842,
+      "complete": true,
+      "reachable_states": 121,
+      "edges": 118,
+      "maximum_shortest_state_depth": 15,
+      "accepting_states": 0
+    },
+    {
+      "base": 2500550,
+      "complete": true,
+      "reachable_states": 125,
+      "edges": 122,
+      "maximum_shortest_state_depth": 16,
+      "accepting_states": 0
+    },
+    {
+      "base": 3844670,
+      "complete": true,
+      "reachable_states": 131,
+      "edges": 128,
+      "maximum_shortest_state_depth": 20,
+      "accepting_states": 0
+    }
+  ],
+  "completed_blocks": [
+    {
+      "bases": 10000,
+      "states": 170083,
+      "edges": 140083,
+      "last_base": 119990
+    },
+    {
+      "bases": 10000,
+      "states": 170048,
+      "edges": 140048,
+      "last_base": 239990
+    },
+    {
+      "bases": 10000,
+      "states": 169990,
+      "edges": 139990,
+      "last_base": 359990
+    },
+    {
+      "bases": 10000,
+      "states": 169938,
+      "edges": 139938,
+      "last_base": 479990
+    },
+    {
+      "bases": 10000,
+      "states": 169952,
+      "edges": 139952,
+      "last_base": 599990
+    },
+    {
+      "bases": 10000,
+      "states": 169966,
+      "edges": 139966,
+      "last_base": 719990
+    },
+    {
+      "bases": 10000,
+      "states": 169980,
+      "edges": 139980,
+      "last_base": 839990
+    },
+    {
+      "bases": 10000,
+      "states": 169980,
+      "edges": 139980,
+      "last_base": 959990
+    },
+    {
+      "bases": 10000,
+      "states": 169982,
+      "edges": 139982,
+      "last_base": 1079990
+    },
+    {
+      "bases": 10000,
+      "states": 170012,
+      "edges": 140012,
+      "last_base": 1199990
+    },
+    {
+      "bases": 10000,
+      "states": 169828,
+      "edges": 139828,
+      "last_base": 1319990
+    },
+    {
+      "bases": 10000,
+      "states": 170222,
+      "edges": 140222,
+      "last_base": 1439990
+    },
+    {
+      "bases": 10000,
+      "states": 170058,
+      "edges": 140058,
+      "last_base": 1559990
+    },
+    {
+      "bases": 10000,
+      "states": 169970,
+      "edges": 139970,
+      "last_base": 1679990
+    },
+    {
+      "bases": 10000,
+      "states": 170050,
+      "edges": 140050,
+      "last_base": 1799990
+    },
+    {
+      "bases": 10000,
+      "states": 169996,
+      "edges": 139996,
+      "last_base": 1919990
+    },
+    {
+      "bases": 10000,
+      "states": 169986,
+      "edges": 139986,
+      "last_base": 2039990
+    },
+    {
+      "bases": 10000,
+      "states": 170030,
+      "edges": 140030,
+      "last_base": 2159990
+    },
+    {
+      "bases": 10000,
+      "states": 169926,
+      "edges": 139926,
+      "last_base": 2279990
+    },
+    {
+      "bases": 10000,
+      "states": 170024,
+      "edges": 140024,
+      "last_base": 2399990
+    },
+    {
+      "bases": 10000,
+      "states": 170040,
+      "edges": 140040,
+      "last_base": 2519990
+    },
+    {
+      "bases": 10000,
+      "states": 169976,
+      "edges": 139976,
+      "last_base": 2639990
+    },
+    {
+      "bases": 10000,
+      "states": 170168,
+      "edges": 140168,
+      "last_base": 2759990
+    },
+    {
+      "bases": 10000,
+      "states": 169840,
+      "edges": 139840,
+      "last_base": 2879990
+    },
+    {
+      "bases": 10000,
+      "states": 170166,
+      "edges": 140166,
+      "last_base": 2999990
+    },
+    {
+      "bases": 10000,
+      "states": 169962,
+      "edges": 139962,
+      "last_base": 3119990
+    },
+    {
+      "bases": 10000,
+      "states": 170006,
+      "edges": 140006,
+      "last_base": 3239990
+    },
+    {
+      "bases": 10000,
+      "states": 169990,
+      "edges": 139990,
+      "last_base": 3359990
+    },
+    {
+      "bases": 10000,
+      "states": 170068,
+      "edges": 140068,
+      "last_base": 3479990
+    },
+    {
+      "bases": 10000,
+      "states": 169960,
+      "edges": 139960,
+      "last_base": 3599990
+    },
+    {
+      "bases": 10000,
+      "states": 170070,
+      "edges": 140070,
+      "last_base": 3719990
+    },
+    {
+      "bases": 10000,
+      "states": 169918,
+      "edges": 139918,
+      "last_base": 3839990
+    },
+    {
+      "bases": 10000,
+      "states": 170074,
+      "edges": 140074,
+      "last_base": 3959990
+    },
+    {
+      "bases": 10000,
+      "states": 169796,
+      "edges": 139796,
+      "last_base": 4079990
+    },
+    {
+      "bases": 10000,
+      "states": 170120,
+      "edges": 140120,
+      "last_base": 4199990
+    },
+    {
+      "bases": 10000,
+      "states": 169988,
+      "edges": 139988,
+      "last_base": 4319990
+    },
+    {
+      "bases": 10000,
+      "states": 169838,
+      "edges": 139838,
+      "last_base": 4439990
+    },
+    {
+      "bases": 10000,
+      "states": 170168,
+      "edges": 140168,
+      "last_base": 4559990
+    },
+    {
+      "bases": 10000,
+      "states": 170044,
+      "edges": 140044,
+      "last_base": 4679990
+    },
+    {
+      "bases": 10000,
+      "states": 169902,
+      "edges": 139902,
+      "last_base": 4799990
+    },
+    {
+      "bases": 10000,
+      "states": 170034,
+      "edges": 140034,
+      "last_base": 4919990
+    },
+    {
+      "bases": 10000,
+      "states": 170030,
+      "edges": 140030,
+      "last_base": 5039990
+    },
+    {
+      "bases": 10000,
+      "states": 169948,
+      "edges": 139948,
+      "last_base": 5159990
+    },
+    {
+      "bases": 10000,
+      "states": 170014,
+      "edges": 140014,
+      "last_base": 5279990
+    },
+    {
+      "bases": 10000,
+      "states": 169936,
+      "edges": 139936,
+      "last_base": 5399990
+    },
+    {
+      "bases": 10000,
+      "states": 170010,
+      "edges": 140010,
+      "last_base": 5519990
+    },
+    {
+      "bases": 10000,
+      "states": 169898,
+      "edges": 139898,
+      "last_base": 5639990
+    },
+    {
+      "bases": 10000,
+      "states": 170076,
+      "edges": 140076,
+      "last_base": 5759990
+    },
+    {
+      "bases": 10000,
+      "states": 170204,
+      "edges": 140204,
+      "last_base": 5879990
+    },
+    {
+      "bases": 10000,
+      "states": 169926,
+      "edges": 139926,
+      "last_base": 5999990
+    },
+    {
+      "bases": 10000,
+      "states": 170046,
+      "edges": 140046,
+      "last_base": 6119990
+    },
+    {
+      "bases": 10000,
+      "states": 169954,
+      "edges": 139954,
+      "last_base": 6239990
+    },
+    {
+      "bases": 10000,
+      "states": 170044,
+      "edges": 140044,
+      "last_base": 6359990
+    },
+    {
+      "bases": 10000,
+      "states": 169988,
+      "edges": 139988,
+      "last_base": 6479990
+    },
+    {
+      "bases": 10000,
+      "states": 170006,
+      "edges": 140006,
+      "last_base": 6599990
+    },
+    {
+      "bases": 10000,
+      "states": 170022,
+      "edges": 140022,
+      "last_base": 6719990
+    },
+    {
+      "bases": 10000,
+      "states": 170000,
+      "edges": 140000,
+      "last_base": 6839990
+    },
+    {
+      "bases": 10000,
+      "states": 169884,
+      "edges": 139884,
+      "last_base": 6959990
+    },
+    {
+      "bases": 10000,
+      "states": 169922,
+      "edges": 139922,
+      "last_base": 7079990
+    },
+    {
+      "bases": 10000,
+      "states": 169884,
+      "edges": 139884,
+      "last_base": 7199990
+    },
+    {
+      "bases": 10000,
+      "states": 170078,
+      "edges": 140078,
+      "last_base": 7319990
+    },
+    {
+      "bases": 10000,
+      "states": 170100,
+      "edges": 140100,
+      "last_base": 7439990
+    },
+    {
+      "bases": 10000,
+      "states": 169856,
+      "edges": 139856,
+      "last_base": 7559990
+    },
+    {
+      "bases": 10000,
+      "states": 170014,
+      "edges": 140014,
+      "last_base": 7679990
+    },
+    {
+      "bases": 10000,
+      "states": 170132,
+      "edges": 140132,
+      "last_base": 7799990
+    },
+    {
+      "bases": 10000,
+      "states": 169992,
+      "edges": 139992,
+      "last_base": 7919990
+    },
+    {
+      "bases": 10000,
+      "states": 169984,
+      "edges": 139984,
+      "last_base": 8039990
+    },
+    {
+      "bases": 10000,
+      "states": 170000,
+      "edges": 140000,
+      "last_base": 8159990
+    },
+    {
+      "bases": 10000,
+      "states": 169972,
+      "edges": 139972,
+      "last_base": 8279990
+    },
+    {
+      "bases": 10000,
+      "states": 169892,
+      "edges": 139892,
+      "last_base": 8399990
+    },
+    {
+      "bases": 10000,
+      "states": 169994,
+      "edges": 139994,
+      "last_base": 8519990
+    },
+    {
+      "bases": 10000,
+      "states": 170090,
+      "edges": 140090,
+      "last_base": 8639990
+    },
+    {
+      "bases": 10000,
+      "states": 169866,
+      "edges": 139866,
+      "last_base": 8759990
+    },
+    {
+      "bases": 10000,
+      "states": 170036,
+      "edges": 140036,
+      "last_base": 8879990
+    },
+    {
+      "bases": 10000,
+      "states": 170156,
+      "edges": 140156,
+      "last_base": 8999990
+    },
+    {
+      "bases": 10000,
+      "states": 169914,
+      "edges": 139914,
+      "last_base": 9119990
+    },
+    {
+      "bases": 10000,
+      "states": 170118,
+      "edges": 140118,
+      "last_base": 9239990
+    },
+    {
+      "bases": 10000,
+      "states": 170076,
+      "edges": 140076,
+      "last_base": 9359990
+    },
+    {
+      "bases": 10000,
+      "states": 170024,
+      "edges": 140024,
+      "last_base": 9479990
+    },
+    {
+      "bases": 10000,
+      "states": 170096,
+      "edges": 140096,
+      "last_base": 9599990
+    },
+    {
+      "bases": 10000,
+      "states": 169970,
+      "edges": 139970,
+      "last_base": 9719990
+    },
+    {
+      "bases": 10000,
+      "states": 169950,
+      "edges": 139950,
+      "last_base": 9839990
+    },
+    {
+      "bases": 10000,
+      "states": 169850,
+      "edges": 139850,
+      "last_base": 9959990
+    },
+    {
+      "bases": 3334,
+      "states": 56726,
+      "edges": 46724,
+      "last_base": 9999998
+    }
+  ],
+  "per_base_summary_sha256": "f9f3016b16afa2e3b25e6cdd417263de450eece8421b066318cb12da1f734871",
+  "summary_digest_format": "UTF-8 lines base,states,edges,maximum_shortest_depth,accepting_states followed by newline, in increasing base order; complete bases only.",
+  "accepting_bases": [
+    2,
+    50,
+    1286
+  ],
+  "outer_compatible_accepting_bases": [
+    2,
+    50,
+    1286
+  ],
+  "positive_graphs": [
+    {
+      "base": 2,
+      "complete": true,
+      "reachable_states": 11,
+      "edges": 8,
+      "maximum_shortest_state_depth": 3,
+      "accepting_states": 1,
+      "shortest_core": {
+        "width": 3,
+        "digits_most_first": [
+          1,
+          0,
+          1
+        ],
+        "value": "5",
+        "first_z": "8",
+        "first_image": "10",
+        "second_z": "5",
+        "second_image": "26",
+        "center": "odd",
+        "initial_state": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "path": [
+          {
+            "target": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            "low_w_digit": 0,
+            "high_w_digit": 1,
+            "even_center_accepting": false
+          }
+        ],
+        "original_core_equations_verified": true,
+        "word": "101"
+      },
+      "outer_criterion": {
+        "base": 2,
+        "outer_shell_exists": true,
+        "modulus": 11,
+        "order_minus_two": 5,
+        "log_three": 3,
+        "log_minus_one": null,
+        "minimum_prefix_width": 2,
+        "reason": "arithmetic_criterion_satisfied"
+      }
+    },
+    {
+      "base": 50,
+      "complete": true,
+      "reachable_states": 45,
+      "edges": 42,
+      "maximum_shortest_state_depth": 7,
+      "accepting_states": 1,
+      "shortest_core": {
+        "width": 7,
+        "digits_most_first": [
+          13,
+          2,
+          20,
+          12,
+          20,
+          2,
+          13
+        ],
+        "value": "203876550113",
+        "first_z": "9616454055812",
+        "first_image": "19248533111575",
+        "second_z": "981659257565324",
+        "second_image": "1924256327505650",
+        "center": "odd",
+        "initial_state": [
+          13,
+          24,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "path": [
+          {
+            "target": [
+              2,
+              31,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "low_w_digit": 2,
+            "high_w_digit": 13,
+            "even_center_accepting": false
+          },
+          {
+            "target": [
+              20,
+              45,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "low_w_digit": 20,
+            "high_w_digit": 2,
+            "even_center_accepting": false
+          },
+          {
+            "target": [
+              12,
+              15,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "low_w_digit": 12,
+            "high_w_digit": 20,
+            "even_center_accepting": false
+          }
+        ],
+        "original_core_equations_verified": true
+      },
+      "outer_criterion": {
+        "base": 50,
+        "outer_shell_exists": true,
+        "modulus": 107,
+        "order_minus_two": 53,
+        "log_three": 17,
+        "log_minus_one": null,
+        "minimum_prefix_width": 36,
+        "reason": "arithmetic_criterion_satisfied"
+      }
+    },
+    {
+      "base": 1286,
+      "complete": true,
+      "reachable_states": 37,
+      "edges": 34,
+      "maximum_shortest_state_depth": 7,
+      "accepting_states": 1,
+      "shortest_core": {
+        "width": 7,
+        "digits_most_first": [
+          322,
+          722,
+          20,
+          528,
+          20,
+          722,
+          322
+        ],
+        "value": "1459009988066586642686",
+        "first_z": "1871929019168681649534071",
+        "first_image": "3743862561537575597169193",
+        "second_z": "4810864853971803763873612160",
+        "second_image": "9614255074357265529787175156",
+        "center": "odd",
+        "initial_state": [
+          322,
+          643,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "path": [
+          {
+            "target": [
+              722,
+              804,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "low_w_digit": 722,
+            "high_w_digit": 322,
+            "even_center_accepting": false
+          },
+          {
+            "target": [
+              20,
+              198,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "low_w_digit": 20,
+            "high_w_digit": 722,
+            "even_center_accepting": false
+          },
+          {
+            "target": [
+              528,
+              1096,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "low_w_digit": 528,
+            "high_w_digit": 20,
+            "even_center_accepting": false
+          }
+        ],
+        "original_core_equations_verified": true
+      },
+      "outer_criterion": {
+        "base": 1286,
+        "outer_shell_exists": true,
+        "modulus": 2579,
+        "order_minus_two": 1289,
+        "log_three": 85,
+        "log_minus_one": null,
+        "minimum_prefix_width": 1204,
+        "reason": "arithmetic_criterion_satisfied"
+      }
+    }
+  ],
+  "elapsed_seconds": 22.684179,
+  "outer_test_order": "Exact core graphs first; arithmetic_criterion only for accepting bases. Reversing these conjunction tests cannot lose a compatible positive.",
+  "limitations": [
+    "This is a finite-base search of palindromic two-core-map returns, not an unrestricted Lychrel-number search.",
+    "No conclusion is drawn for bases beyond the stated bound or outside the stated residue class.",
+    "A shortest core and outer criterion are recorded; a full family certificate remains a separate step for any new positive."
+  ],
+  "novelty_claimed": false,
+  "aggregate_rooted_forest_edge_defect": 0,
+  "all_complete_graphs_are_three_disjoint_rooted_trees": true,
+  "forest_test_justification": "Each complete graph has three distinct source roots and every other state is reachable from them, so edges >= states - 3. Equality in the aggregate forces equality in every graph, hence every non-root has one incoming edge and no reachable cycle or merger exists."
+}

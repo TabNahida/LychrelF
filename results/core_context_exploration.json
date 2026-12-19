@@ -1,0 +1,43 @@
+{
+  "status": "finite_estimate_only_no_base_width_theorem",
+  "formula_source": "docs/parametric-core-base-classification.md equations (8)-(9)",
+  "independent_bit_order": [
+    "h_L",
+    "h_R_next",
+    "c_L",
+    "c_R_next",
+    "d_L",
+    "e_L",
+    "e_R_next",
+    "d_R_next"
+  ],
+  "bit_assignments": 256,
+  "quadratic_form": "Q(x,y)=4x^2-2xy+4y^2",
+  "maximum_Q_of_translation": "40",
+  "maximizers": [
+    {
+      "bits": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "C": -12,
+      "D": -8
+    }
+  ],
+  "sources_sha256": {
+    "scripts/probe_core_context_alternatives.py": "ff5e6327dd603bc3fd22de48ed04d3d94a874e477c4829282975c00448bba8fa",
+    "docs/parametric-core-base-classification.md": "5d27937ea7963ec8d05d90d40238ecd6d25c7a16066c453a5ae375d476168352"
+  },
+  "limits": [
+    "Bits are independent, so this is an upper bound for feasible carry transitions.",
+    "Q is preserved by the linear part, not by full affine transitions.",
+    "No center-denominator lower bound or resulting quantitative accepting-base bound was proved here.",
+    "Work shifted to the fixed-context construction because it produced an exact closure theorem."
+  ]
+}

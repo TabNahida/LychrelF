@@ -1,0 +1,601 @@
+{
+  "status": "actual_fifth_entry_independent_mathematical_and_full_carry_review_passed",
+  "blocking_findings": [],
+  "baseline": "results/valuation_three_five_row_checkpoint_verification.json",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_non_overview_direct_bindings": 2346,
+  "preserved_unique_non_overview_paths": 2331,
+  "certificate": "results/odd_valuation_three_actual_fifth_entry_certificate.json",
+  "certificate_sha256": "ea27cf6cc4633e74a78e6873eae62f4913cbb054eaf241542bffe25535dbac39",
+  "producer_or_author_validator_imported": false,
+  "producer_or_author_validator_rerun": false,
+  "independently_reconstructed_reference_pairs": 74154,
+  "independent_complete_literal_maps": 5,
+  "independent_full_digit_words": 6,
+  "independent_addition_digit_columns": 1483100,
+  "all_modified_witness_raw_boundary_states_compared": 296620,
+  "center_gate_counts": [
+    448,
+    112,
+    32,
+    16,
+    2
+  ],
+  "accepted_terminal_paths": [
+    {
+      "terminal_stack": [
+        [
+          1,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          56160
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          112236
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          210162
+        ]
+      ],
+      "center_trace": [
+        [],
+        [
+          210162
+        ],
+        [
+          166577,
+          112236
+        ],
+        [
+          108246,
+          108245,
+          56160
+        ],
+        [
+          104122,
+          208290,
+          104123,
+          2
+        ],
+        [
+          208250,
+          175445,
+          175445,
+          208249,
+          0
+        ]
+      ],
+      "P1_to_S_terminal_row": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "terminal_stack": [
+        [
+          1,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          56160
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          112236
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          210162
+        ]
+      ],
+      "center_trace": [
+        [],
+        [
+          210162
+        ],
+        [
+          166577,
+          112236
+        ],
+        [
+          108246,
+          108245,
+          56160
+        ],
+        [
+          104122,
+          208290,
+          104123,
+          2
+        ],
+        [
+          208250,
+          175445,
+          175445,
+          208249,
+          0
+        ]
+      ],
+      "P1_to_S_terminal_row": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "modified_last_column_forward_checks": [
+    {
+      "source": [
+        1,
+        1,
+        1,
+        0,
+        112343
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "input": 224691,
+      "output": 112345,
+      "first_digits": [
+        1,
+        0
+      ],
+      "second_low": 2
+    },
+    {
+      "source": [
+        0,
+        0,
+        0,
+        1,
+        168531
+      ],
+      "target": [
+        0,
+        1,
+        1,
+        0,
+        56160
+      ],
+      "input": 140425,
+      "output": 224691,
+      "first_digits": [
+        140425,
+        140426
+      ],
+      "second_low": 56160
+    },
+    {
+      "source": [
+        0,
+        1,
+        1,
+        0,
+        28189
+      ],
+      "target": [
+        1,
+        1,
+        0,
+        1,
+        112236
+      ],
+      "input": 280808,
+      "output": 140425,
+      "first_digits": [
+        56117,
+        56118
+      ],
+      "second_low": 112236
+    },
+    {
+      "source": [
+        0,
+        0,
+        0,
+        0,
+        70646
+      ],
+      "target": [
+        0,
+        0,
+        0,
+        0,
+        210162
+      ],
+      "input": 105081,
+      "output": 280808,
+      "first_digits": [
+        105081,
+        105081
+      ],
+      "second_low": 210162
+    }
+  ],
+  "literal_states": [
+    {
+      "time": 0,
+      "retained_width": 148308,
+      "digits_low_first_sha256": "83a3cb51638749837da8f55d7357fbb16fd37d820f93500b24f73a69314f4467",
+      "radial_prefix_sha256": "382abcfd8a960d2e60c46b530208a3b360f94ce9af6723527812602629b62e44",
+      "center_digits_low_first": [],
+      "has_S_prefix": false,
+      "leading_digit": 112344,
+      "mismatch_count": 25,
+      "first_mismatch": [
+        74129,
+        7021,
+        119366
+      ]
+    },
+    {
+      "time": 1,
+      "retained_width": 148309,
+      "digits_low_first_sha256": "7ec9c35e22b652b3266303b8002e6697a2a061afc4aad3797de13143c968aa3f",
+      "radial_prefix_sha256": "03bbefeb3170922836c01ebb4272fd3ffcb198b478ed6cab2c42450c812a3ae2",
+      "center_digits_low_first": [
+        210162
+      ],
+      "has_S_prefix": false,
+      "leading_digit": 1,
+      "mismatch_count": 23,
+      "first_mismatch": [
+        74131,
+        280863,
+        252777
+      ]
+    },
+    {
+      "time": 2,
+      "retained_width": 148310,
+      "digits_low_first_sha256": "5231793f0379f69536faab91cc950dfc9302ec5d14eafbb4147d9ad4d0ec79fe",
+      "radial_prefix_sha256": "fbaf38f0984bfa66e0d3892a1963795fbfd9035f163f65d40c4a37773a2c4277",
+      "center_digits_low_first": [
+        166577,
+        112236
+      ],
+      "has_S_prefix": false,
+      "leading_digit": 1,
+      "mismatch_count": 23,
+      "first_mismatch": [
+        74131,
+        308949,
+        252777
+      ]
+    },
+    {
+      "time": 3,
+      "retained_width": 148311,
+      "digits_low_first_sha256": "02677535cab863c5e0ee1f0e1bbda54e668e9bacae73a8dd2bde220e71fef7db",
+      "radial_prefix_sha256": "2163729c5a1340800aa67a586d09300e98deb11f3468f5bbdf6528ade862890f",
+      "center_digits_low_first": [
+        108246,
+        108245,
+        56160
+      ],
+      "has_S_prefix": false,
+      "leading_digit": 1,
+      "mismatch_count": 21,
+      "first_mismatch": [
+        74131,
+        365122,
+        252777
+      ]
+    },
+    {
+      "time": 4,
+      "retained_width": 148312,
+      "digits_low_first_sha256": "dc43bf3eae704aa325b21a1cb6078ec78829aa8f97c0ca181f4a4570e522c2ae",
+      "radial_prefix_sha256": "b8f983a87df8225b90e67e9ee77bbda6bec011495120ed0243e513d8d0a6dae8",
+      "center_digits_low_first": [
+        104122,
+        208290,
+        104123,
+        2
+      ],
+      "has_S_prefix": false,
+      "leading_digit": 1,
+      "mismatch_count": 2,
+      "first_mismatch": [
+        74132,
+        56172,
+        168517
+      ]
+    },
+    {
+      "time": 5,
+      "retained_width": 148313,
+      "digits_low_first_sha256": "a03c8b78f1244d07a445ba0e7efebf137a8bc79c9fb799c8c01fb0d12ab926cb",
+      "radial_prefix_sha256": "d929d661304f2cbb1df2ab712a468e385b0ce0b5bedbe19768f4751d85ebd981",
+      "center_digits_low_first": [
+        208250,
+        175445,
+        175445,
+        208249,
+        0
+      ],
+      "has_S_prefix": true,
+      "leading_digit": 1,
+      "mismatch_count": 0,
+      "first_mismatch": null
+    }
+  ],
+  "literal_maps_with_center_carry_traces": [
+    {
+      "map": 1,
+      "source_width": 148308,
+      "first_overflow": 0,
+      "second_overflow": 1,
+      "first_sum_sha256": "87cf3de3385ea39527dd664bb1a3e47f49e5b905599e6e2f8ad8429455022fc1",
+      "digit_addition_columns": 296616,
+      "first_carry_word_sha256": "4109b608c6ccd3201c55e815118725ad452c879794fc2c0bf7ec3a4271709b62",
+      "second_carry_word_sha256": "931de6c4a91e8b55ee10227216066d6a2f143c70f094c3ae575c076945275423",
+      "actual_terminal_row": [
+        0,
+        0,
+        0,
+        0,
+        210162
+      ],
+      "first_center_digits": [],
+      "first_center_carries": [
+        0
+      ],
+      "second_center_digits": [],
+      "second_center_carries": [
+        0
+      ],
+      "target_center_digits": [
+        210162
+      ]
+    },
+    {
+      "map": 2,
+      "source_width": 148309,
+      "first_overflow": 0,
+      "second_overflow": 1,
+      "first_sum_sha256": "d6bbeb8c9a0a7f95bcb7c7c191766214e155f648923d9bde23c5cc50c2c701d7",
+      "digit_addition_columns": 296618,
+      "first_carry_word_sha256": "8cfc50a0b56a6b45580d293b2a3444c79dd1f0c8537c86a624f0b262ee9cb88e",
+      "second_carry_word_sha256": "c6599bda3d4eb765bed9e203993b543b8c5637c43c6be0efe17b0d1152eed2b8",
+      "actual_terminal_row": [
+        1,
+        1,
+        0,
+        1,
+        112236
+      ],
+      "first_center_digits": [
+        195634
+      ],
+      "first_center_carries": [
+        1,
+        1
+      ],
+      "second_center_digits": [
+        166577
+      ],
+      "second_center_carries": [
+        0,
+        1
+      ],
+      "target_center_digits": [
+        166577,
+        112236
+      ]
+    },
+    {
+      "map": 3,
+      "source_width": 148310,
+      "first_overflow": 0,
+      "second_overflow": 1,
+      "first_sum_sha256": "2402d6ea46d74e2aa510be728bb01e52a3358588ca55c04d06052e72e900e884",
+      "digit_addition_columns": 296620,
+      "first_carry_word_sha256": "4a7751e0c0121a5cbbda20b5e4ce8190c3d8773ba16d8e85cc2dc6360325f603",
+      "second_carry_word_sha256": "3eaa71ab385c15e5ca3f35498d9321dea2baecd18fec9ac85265317d6f98f66c",
+      "actual_terminal_row": [
+        0,
+        1,
+        1,
+        0,
+        56160
+      ],
+      "first_center_digits": [
+        54122,
+        54123
+      ],
+      "first_center_carries": [
+        0,
+        1,
+        1
+      ],
+      "second_center_digits": [
+        108246,
+        108245
+      ],
+      "second_center_carries": [
+        1,
+        0,
+        0
+      ],
+      "target_center_digits": [
+        108246,
+        108245,
+        56160
+      ]
+    },
+    {
+      "map": 4,
+      "source_width": 148311,
+      "first_overflow": 0,
+      "second_overflow": 1,
+      "first_sum_sha256": "00a3a77290e2fff6d038a357c43e6aa849909828de730db2d1412069e3d9a783",
+      "digit_addition_columns": 296622,
+      "first_carry_word_sha256": "212460c8ea7bd739513fb18546c7993e34e84d9f76c9636b130e1122d8fdc266",
+      "second_carry_word_sha256": "5b0dad185ace40d20cf6948197738a0eb7a0c411748c80c0f5227e8310cd191d",
+      "actual_terminal_row": [
+        1,
+        0,
+        0,
+        1,
+        2
+      ],
+      "first_center_digits": [
+        164407,
+        216490,
+        164406
+      ],
+      "first_center_carries": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "second_center_digits": [
+        104122,
+        208290,
+        104123
+      ],
+      "second_center_carries": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "target_center_digits": [
+        104122,
+        208290,
+        104123,
+        2
+      ]
+    },
+    {
+      "map": 5,
+      "source_width": 148312,
+      "first_overflow": 0,
+      "second_overflow": 1,
+      "first_sum_sha256": "9993dcf3d731e92ecccbe267b5a546eb75ef49a492492a9ac2a15725b913696c",
+      "digit_addition_columns": 296624,
+      "first_carry_word_sha256": "1d5dea140ad04c75b3fe25459f1c778813e85c5bd28e684c8a455920e7f89549",
+      "second_carry_word_sha256": "bcc0593f50ccc3ab285251be58d8179568ac57b5ee156dcf889b9d1d4a719ca2",
+      "actual_terminal_row": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "first_center_digits": [
+        104124,
+        87722,
+        87723,
+        104125
+      ],
+      "first_center_carries": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "second_center_digits": [
+        208250,
+        175445,
+        175445,
+        208249
+      ],
+      "second_center_carries": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "target_center_digits": [
+        208250,
+        175445,
+        175445,
+        208249,
+        0
+      ]
+    }
+  ],
+  "actual_first_entry_time": 5,
+  "initial_retained_and_canonical_width": 148308,
+  "initial_source_leading_digit": 112344,
+  "stationary_mismatch_counts": [
+    25,
+    23,
+    23,
+    21,
+    2,
+    0
+  ],
+  "actual_Q_conditional_bound_five_sharp": true,
+  "fixed_source_recipe_determines_one_finite_integer": true,
+  "minimum_width_claim_requires_separate_short_boundary_exclusions": true,
+  "separate_all_width_growth_theorem_reviewed_here": false,
+  "negative_controls": [
+    "old_row_three_high_second_carry_fails",
+    "old_row_one_high_second_carry_fails",
+    "changed_source_recipe_rejected"
+  ],
+  "infinite_Q_orbit_asserted": false,
+  "ordinary_lychrel_construction_asserted": false,
+  "historical_full_products_or_test_suites_rerun": false,
+  "proof_assistant_formalization_asserted": false,
+  "source_sha256": {
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "results/odd_valuation_three_actual_fifth_entry_certificate.json": "ea27cf6cc4633e74a78e6873eae62f4913cbb054eaf241542bffe25535dbac39",
+    "results/odd_valuation_three_actual_fifth_entry_validation.json": "c8aa6988bfdd2e8f99e350d4c14861616ecc2871ebecc7179759cd762c5195c3",
+    "results/odd_valuation_three_exceptional_depth_certificate.json.gz": "bd1c12180d843ac00da65846169d51e8b63a39d25f0c83f7cecbb4079b2ed326",
+    "docs/odd-valuation-three-actual-fifth-entry-review.md": "98ba378557a24e4b1d12349ee0f75f1e07864a1d23bfa9cb0b7c255eb687fb05",
+    "scripts/review_odd_valuation_three_actual_fifth_entry.py": "71a0a36126e8180a1fb80f6402e3b1c399560314bdf5ef3cd2e4f76aa17e8bdc",
+    "docs/odd-valuation-three-actual-fifth-entry.md": "87ec79a9eca8f2d4655d99e0724a879dd7e63f02da615b4fd9edac73eb335172",
+    "scripts/certify_odd_valuation_three_actual_fifth_entry.py": "63377010451184dfadfbd9aa8c2fa592cd49b8e33b12849db7c1814f190ca490",
+    "scripts/validate_odd_valuation_three_actual_fifth_entry.py": "bddeecbb273a3eeb220ef039d789323502f469c35d7925ba90f13078b6aff3b7",
+    "docs/odd-valuation-three-exceptional-depth-review.md": "b47a49fd6feb864570bc270ede0207162bbe20a6afbd4d149e7c2da2e24ba282",
+    "results/odd_valuation_three_exceptional_depth_review.json": "4d8e3685f853b658721f3abd725a6b11dca724d2b3568af67a1a346ead41d496",
+    "docs/odd-valuation-three-five-row-research-continuation.md": "34fdac1c63108adb7ff35222d20999ee51390b3de7bfd9604023f9a3bafd6a8e",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  }
+}

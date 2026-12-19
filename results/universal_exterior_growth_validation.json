@@ -1,0 +1,408 @@
+{
+  "status": "independent_exact_cycle_mean_and_witness_audit_passed",
+  "source_sha256": "162b3e09a98243f9d53ffa98b9a71aa89270d4851bb61bddcab05bdc59bcc569",
+  "imports_package_implementation": false,
+  "means": [
+    {
+      "base": 2,
+      "states_after_one_step": 2,
+      "minimum_cycle_mean": "1/2",
+      "maximum_cycle_mean": "1"
+    },
+    {
+      "base": 3,
+      "states_after_one_step": 5,
+      "minimum_cycle_mean": "1/2",
+      "maximum_cycle_mean": "2/3"
+    },
+    {
+      "base": 4,
+      "states_after_one_step": 8,
+      "minimum_cycle_mean": "1/3",
+      "maximum_cycle_mean": "2/3"
+    },
+    {
+      "base": 5,
+      "states_after_one_step": 11,
+      "minimum_cycle_mean": "1/3",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 6,
+      "states_after_one_step": 14,
+      "minimum_cycle_mean": "1/3",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 7,
+      "states_after_one_step": 17,
+      "minimum_cycle_mean": "1/3",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 8,
+      "states_after_one_step": 20,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 9,
+      "states_after_one_step": 23,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 10,
+      "states_after_one_step": 26,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 11,
+      "states_after_one_step": 29,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 12,
+      "states_after_one_step": 32,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 13,
+      "states_after_one_step": 35,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 14,
+      "states_after_one_step": 38,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 15,
+      "states_after_one_step": 41,
+      "minimum_cycle_mean": "1/4",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 16,
+      "states_after_one_step": 44,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 17,
+      "states_after_one_step": 47,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 18,
+      "states_after_one_step": 50,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 19,
+      "states_after_one_step": 53,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 20,
+      "states_after_one_step": 56,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 21,
+      "states_after_one_step": 59,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 22,
+      "states_after_one_step": 62,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 23,
+      "states_after_one_step": 65,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 24,
+      "states_after_one_step": 68,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 25,
+      "states_after_one_step": 71,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 26,
+      "states_after_one_step": 74,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 27,
+      "states_after_one_step": 77,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 28,
+      "states_after_one_step": 80,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 29,
+      "states_after_one_step": 83,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 30,
+      "states_after_one_step": 86,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 31,
+      "states_after_one_step": 89,
+      "minimum_cycle_mean": "1/5",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 32,
+      "states_after_one_step": 92,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 33,
+      "states_after_one_step": 95,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 34,
+      "states_after_one_step": 98,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 35,
+      "states_after_one_step": 101,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 36,
+      "states_after_one_step": 104,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 37,
+      "states_after_one_step": 107,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 38,
+      "states_after_one_step": 110,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 39,
+      "states_after_one_step": 113,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 40,
+      "states_after_one_step": 116,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 41,
+      "states_after_one_step": 119,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 42,
+      "states_after_one_step": 122,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 43,
+      "states_after_one_step": 125,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 44,
+      "states_after_one_step": 128,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 45,
+      "states_after_one_step": 131,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 46,
+      "states_after_one_step": 134,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 47,
+      "states_after_one_step": 137,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 48,
+      "states_after_one_step": 140,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 49,
+      "states_after_one_step": 143,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 50,
+      "states_after_one_step": 146,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 51,
+      "states_after_one_step": 149,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 52,
+      "states_after_one_step": 152,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 53,
+      "states_after_one_step": 155,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 54,
+      "states_after_one_step": 158,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 55,
+      "states_after_one_step": 161,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 56,
+      "states_after_one_step": 164,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 57,
+      "states_after_one_step": 167,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 58,
+      "states_after_one_step": 170,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 59,
+      "states_after_one_step": 173,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 60,
+      "states_after_one_step": 176,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 61,
+      "states_after_one_step": 179,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 62,
+      "states_after_one_step": 182,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 63,
+      "states_after_one_step": 185,
+      "minimum_cycle_mean": "1/6",
+      "maximum_cycle_mean": "1/2"
+    },
+    {
+      "base": 64,
+      "states_after_one_step": 188,
+      "minimum_cycle_mean": "1/7",
+      "maximum_cycle_mean": "1/2"
+    }
+  ],
+  "compact_graph_edges": 11970,
+  "full_endpoint_edges": 174720,
+  "witness_steps": 3038,
+  "binary_unliftable_pattern_repetitions_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "unit_bulk_period_bound_rows_checked": 31,
+  "scope": "Exact cycle means in bases 2--64 and all recorded tight walks; universal proof is separate."
+}

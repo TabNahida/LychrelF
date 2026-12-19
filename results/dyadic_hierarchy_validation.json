@@ -1,0 +1,36 @@
+{
+  "status": "independent_exact_domain_and_structural_identity_checks_passed",
+  "algebra": {
+    "real_norm_invariance": true,
+    "dual_bounds_checked": 3,
+    "cubic_operator_identities": 2,
+    "quadratic_elimination_identity": true,
+    "2adic_eigenfunctional_identity": true
+  },
+  "exact_domains": {
+    "boundary_prefix_edges": 1,
+    "exact_self_loop_edges": 64,
+    "saved_domains_checked": 65,
+    "root_exponent_through": 132
+  },
+  "numeric_controls": {
+    "bases_checked": 256,
+    "maximum_base": 4096,
+    "repetition_cap": 64,
+    "base_phase_membership_checks": 16640,
+    "first_failed_repetition_counts": {
+      "1": 192,
+      "2": 48,
+      "3": 12,
+      "4": 3,
+      "5": 1
+    }
+  },
+  "sources_and_artifacts_sha256": {
+    "results/dyadic_hierarchy.json": "b985b5686693e968e2a1a7b9c34d2f702ee85670be3bd49779c2b222f95d7db3",
+    "scripts/validate_dyadic_hierarchy.py": "4afd1c490ab659e6c3773412f71616ff0939acfdc90bd0f41605c3ec344e25cc",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "docs/dyadic-hierarchy.md": "a1cb26b9096139a11b9d94385c045bffa0e4655bd3a3bcaa2062e6d0117d5228"
+  },
+  "scope": "Finite certificate controls support the separately documented all-index hierarchy and graph-closure obstruction. No new global core rejection or density bound is inferred."
+}

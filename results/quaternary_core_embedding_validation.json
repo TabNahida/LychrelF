@@ -1,0 +1,73 @@
+{
+  "schema": "quaternary-core-embedding-validation-v1",
+  "status": "quaternary_core_embedding_independently_verified",
+  "checkpoint": "results/radial_checkpoint_verification.json",
+  "checkpoint_sha256": "1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c",
+  "preserved_non_overview_bindings": 1068,
+  "certificate": "results/quaternary_core_embedding_certificate.json.gz",
+  "certificate_sha256": "2b20f182ae1686d47a5eb8161ed320a560fc9ef97ad3cc704f559b93dd684639",
+  "source_hashes": {
+    "lychrelf/quaternary_core_embedding.py": "ab3743ff23b26f6d4a36d3841c5c7a7508181ced133063e56847f4116012ab1b",
+    "scripts/certify_quaternary_core_embedding.py": "ce36cfd129aa29c4615f8304cc4fa13df5dd3e311156aef0660a1f9b959f67ed",
+    "scripts/validate_quaternary_core_embedding.py": "b57964e83d00be395967fe1273a96ef8667861825d827bf2fee8c96198688746",
+    "tests/test_quaternary_core_embedding.py": "b74fc64aec5b1e9d06d706f40c0018fecb1b21fdd27e67e7663dea94393852ad",
+    "docs/quaternary-core-embedding.md": "46f6f4dd239119ecb0211844366d9318d6147fa24c8be516e64e5ea4f60f546e",
+    "docs/long-core-returns.md": "065dc72c6ddcabdf46269e9131a7618d101a20b14f5dba6c9fbfec5c101e01cd",
+    "docs/one-digit-plateaus.md": "e0b04e30e18299b68bf59b0f5c4fa749e37d6f387a7959f56c9e884070396ebe",
+    "lychrelf/radial_plateau.py": "68fb17851f777410838b59e27499b58f87050e3163092840d56b1cb904867154",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "results/radial_checkpoint_verification.json": "1363f8e2cb4f50c86231f18a652fef903e4bab55baff5f2fb8620a7505d7903c"
+  },
+  "ordinary_lychrel_existence_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "short_graph": {
+    "states": 15,
+    "edges": 32,
+    "cyclic_vertices": [
+      [
+        5,
+        1
+      ]
+    ],
+    "self_loops": 1,
+    "maximum_off_loop_rank": 5,
+    "critical_off_loop_rank": 5,
+    "complete_reachability_checked": true,
+    "per_digit_arithmetic_reconstruction": true
+  },
+  "long_graph": {
+    "states": 52,
+    "edges": 118,
+    "cyclic_vertices": [
+      [
+        23,
+        1
+      ]
+    ],
+    "self_loops": 1,
+    "maximum_off_loop_rank": 6,
+    "critical_off_loop_rank": 5,
+    "complete_reachability_checked": true,
+    "per_digit_arithmetic_reconstruction": true
+  },
+  "scalar_controls": {
+    "all_graph_center_inputs_widths_zero_through_three": 5695,
+    "successful_graph_transition_controls": 3180,
+    "scalar_inputs_widths_zero_through_seven": 21845,
+    "stationary_exit_formula_controls": 10965,
+    "defined_core_embedding_controls_per_embedding": 12005,
+    "compression_identity_controls": 10880,
+    "E_padding_domain_controls": 21845
+  },
+  "orbit_controls": {
+    "inputs_per_embedding": 5461,
+    "embeddings_checked": 2,
+    "maximum_core_lifetime": 10,
+    "T_zero_and_empty_word_checked": true,
+    "full_lifetimes_replayed": 10922
+  },
+  "imports_new_producer_arithmetic": false,
+  "indefinite_survival_reduction_verified": true,
+  "infinite_finite_seed_orbit_existence_proved": false,
+  "universal_termination_proved": false
+}

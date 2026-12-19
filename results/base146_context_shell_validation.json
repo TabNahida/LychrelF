@@ -1,0 +1,16 @@
+{
+  "status": "independent_base146_context_shell_family_checks_passed",
+  "sources_sha256": {
+    "scripts/validate_base146_context_shells.py": "cef34f213aced31f45deb68d7872d4d561c1a49a752ef7d9236c6102917ef61b",
+    "results/base146_context_shell_families.json": "e3021d9e890b759bab8c4f3daabc39296c467e822138cf13184e7051a90e78c9"
+  },
+  "outer_identities_checked": 4,
+  "context_update_identities_checked": 8,
+  "context_closure_checked": true,
+  "source_core_transitions_checked": 4,
+  "sample_core_column_transitions_checked": 20,
+  "ordinary_column_transitions_checked": 60,
+  "shell_value_and_reversal_polynomial_checks": 120,
+  "first_seed_digits": 180,
+  "scope": "Finite context/shell identities underwrite the documented all-parameter theorem; sampled full-word transitions independently audit implementation."
+}

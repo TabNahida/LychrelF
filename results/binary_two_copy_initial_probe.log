@@ -1,0 +1,31 @@
+initial comparisons passed
+period 16 necklaces 10
+{"p": 16, "g": 12, "word": "0101010111111111", "sym": 1, "initial": 256, "states": 283, "expanded": 283, "edges": 27, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 2, "seconds": 0.0037662519607692957}
+{"p": 16, "g": 12, "word": "0101011101111111", "sym": 1, "initial": 256, "states": 481, "expanded": 481, "edges": 225, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 2, "seconds": 0.0034732200438156724}
+{"p": 16, "g": 12, "word": "0101011111011111", "sym": 1, "initial": 256, "states": 1402, "expanded": 1402, "edges": 1146, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 4, "seconds": 0.00822057796176523}
+{"p": 16, "g": 12, "word": "0101011111110111", "sym": 1, "initial": 256, "states": 337, "expanded": 337, "edges": 81, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 2, "seconds": 0.0017214510589838028}
+{"p": 16, "g": 12, "word": "0101110101111111", "sym": 1, "initial": 256, "states": 337, "expanded": 337, "edges": 81, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 2, "seconds": 0.0016979339998215437}
+{"p": 16, "g": 12, "word": "0101110111011111", "sym": 1, "initial": 256, "states": 13062, "expanded": 13062, "edges": 12806, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 7, "seconds": 0.07469310099259019}
+{"p": 16, "g": 12, "word": "0101110111110111", "sym": 1, "initial": 256, "states": 1635, "expanded": 1635, "edges": 1379, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 4, "seconds": 0.009043733007274568}
+{"p": 16, "g": 12, "word": "0101111101011111", "sym": 2, "initial": 136, "states": 1263, "expanded": 1263, "edges": 1127, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 6, "seconds": 0.00774024601560086}
+{"p": 16, "g": 12, "word": "0101111101110111", "sym": 1, "initial": 256, "states": 583, "expanded": 583, "edges": 327, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 3, "seconds": 0.003204401000402868}
+{"p": 16, "g": 12, "word": "0111011101110111", "sym": 4, "initial": 70, "states": 3660, "expanded": 3660, "edges": 3590, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 6, "seconds": 0.029416762990877032}
+period 18 necklaces 10
+{"p": 18, "g": 12, "word": "010101010101111111", "sym": 1, "initial": 512, "states": 539, "expanded": 539, "edges": 27, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 2, "seconds": 0.002776243956759572}
+{"p": 18, "g": 12, "word": "010101010111011111", "sym": 1, "initial": 512, "states": 50203, "expanded": 25974, "edges": 49691, "remaining": 24229, "status": "state_cap", "cyclic": null, "maxdepth": null, "seconds": 0.22555824799928814}
+{"p": 18, "g": 12, "word": "010101010111110111", "sym": 1, "initial": 512, "states": 907, "expanded": 907, "edges": 395, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 5, "seconds": 0.005500253988429904}
+{"p": 18, "g": 12, "word": "010101011101011111", "sym": 1, "initial": 512, "states": 1875, "expanded": 1875, "edges": 1363, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 4, "seconds": 0.012634464888833463}
+{"p": 18, "g": 12, "word": "010101011101110111", "sym": 1, "initial": 512, "states": 547, "expanded": 547, "edges": 35, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 3, "seconds": 0.0027579679153859615}
+{"p": 18, "g": 12, "word": "010101011111010111", "sym": 1, "initial": 512, "states": 1539, "expanded": 1539, "edges": 1027, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 5, "seconds": 0.009431269951164722}
+{"p": 18, "g": 12, "word": "010101110101011111", "sym": 1, "initial": 512, "states": 2531, "expanded": 2531, "edges": 2019, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 5, "seconds": 0.015716228052042425}
+{"p": 18, "g": 12, "word": "010101110101110111", "sym": 1, "initial": 512, "states": 547, "expanded": 547, "edges": 35, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 3, "seconds": 0.002753139939159155}
+{"p": 18, "g": 12, "word": "010101110111010111", "sym": 1, "initial": 512, "states": 547, "expanded": 547, "edges": 35, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 3, "seconds": 0.0027667739195749164}
+{"p": 18, "g": 12, "word": "010111010111010111", "sym": 3, "initial": 176, "states": 367, "expanded": 367, "edges": 191, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 4, "seconds": 0.002613190095871687}
+period 20 necklaces 5
+{"p": 20, "g": 12, "word": "01010101010101011111", "sym": 1, "initial": 1024, "states": 6734, "expanded": 6734, "edges": 5710, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 5, "seconds": 0.04498418001458049}
+{"p": 20, "g": 12, "word": "01010101010101110111", "sym": 1, "initial": 1024, "states": 1037, "expanded": 1037, "edges": 13, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 3, "seconds": 0.005003927042707801}
+{"p": 20, "g": 12, "word": "01010101010111010111", "sym": 1, "initial": 1024, "states": 3021, "expanded": 3021, "edges": 1997, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 4, "seconds": 0.020119282067753375}
+{"p": 20, "g": 12, "word": "01010101011101010111", "sym": 1, "initial": 1024, "states": 9997, "expanded": 9997, "edges": 9677, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 6, "seconds": 0.07372875092551112}
+{"p": 20, "g": 12, "word": "01010101110101010111", "sym": 2, "initial": 528, "states": 9125, "expanded": 9125, "edges": 9261, "remaining": 0, "status": "complete", "cyclic": false, "maxdepth": 8, "seconds": 0.06789876392576844}
+period 22 necklaces 1
+{"p": 22, "g": 12, "word": "0101010101010101010111", "sym": 1, "initial": 2048, "states": 51373, "expanded": 22439, "edges": 60269, "remaining": 28934, "status": "state_cap", "cyclic": null, "maxdepth": null, "seconds": 0.17127787205390632}

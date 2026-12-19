@@ -1,0 +1,110 @@
+{
+  "all_width_growth_bound_asserted": false,
+  "author_source_bindings_checked": 11,
+  "baseline": "results/complete_pulse_checkpoint_verification.json",
+  "baseline_sha256": "25aca0abeb31ec09960bd6fbce0030bcc8f7b2dc361d99b606bebe0c3c4adba5",
+  "certificate": "results/odd_valuation_three_local_windows_certificate.json.gz",
+  "certificate_sha256": "4046bc10cbeee83ed8c0374e5647b8962a9b1c36a939cd5ba88a13c764b2d6cf",
+  "complete_layers": 28,
+  "complete_product_cases": 4,
+  "finite_base_sampling_used_as_unbounded_proof": false,
+  "historical_producers_or_tests_rerun": false,
+  "imports_new_producer_arithmetic": false,
+  "inner_row_deletion_is_written_interior_lifting_proof": true,
+  "length_one_inner_row_deletion_exact_on_interior_tail": true,
+  "length_one_seed_summary": [
+    {
+      "depth": 2,
+      "normalized_states": 2,
+      "raw_states": 8
+    },
+    {
+      "depth": 3,
+      "normalized_states": 6,
+      "raw_states": 48
+    }
+  ],
+  "mutation_rejections": [
+    "missing_case",
+    "missing_state",
+    "finite_parameter_cap",
+    "changed_reference",
+    "false_uniform_entry_scope",
+    "corrupted_survivor",
+    "omitted_P1_seed"
+  ],
+  "ordinary_lychrel_existence_asserted": false,
+  "preserved_non_overview_direct_bindings": 2242,
+  "preserved_unique_non_overview_paths": 2229,
+  "short_separation_divisors": [
+    1,
+    5,
+    7,
+    17,
+    31,
+    65,
+    127
+  ],
+  "source_sha256": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-higher-valuation-entries.md": "36fe62f2f081ac1e444863e66c523a3ac13f13a99e9ad2780b656ab765ea27a3",
+    "docs/odd-interval-pulses.md": "0e38e2fe44cbe2b3535854394cbb3168b7f0a4a2daf6b5814ef1e69bd96f14c9",
+    "docs/odd-noncritical-growth.md": "ff0eb50bfc5daab5c7a80b90b66d15a9fa0493d525470d400b72f3f2d325fa60",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-single-critical-depth.md": "933ba8cf66c6ab9ec9fa805fd4c610f35e8a4b67952a9d77db2da2592e7865ef",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "results/complete_pulse_checkpoint_verification.json": "25aca0abeb31ec09960bd6fbce0030bcc8f7b2dc361d99b606bebe0c3c4adba5",
+    "results/odd_valuation_three_local_windows_certificate.json.gz": "4046bc10cbeee83ed8c0374e5647b8962a9b1c36a939cd5ba88a13c764b2d6cf",
+    "scripts/certify_odd_valuation_three_local_windows.py": "17ae8869f5c3a0010c6a20791ee7e14101c72790da1e7aebb87f350ed4ed9510",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "scripts/validate_odd_valuation_three_local_windows.py": "e115dd30cb45dc2d90450700fbe135362012045227586a366dbd64628734f62f"
+  },
+  "state_domain_counts": [
+    [
+      8,
+      16,
+      24,
+      28,
+      28,
+      26,
+      38,
+      24,
+      0
+    ],
+    [
+      16,
+      64,
+      144,
+      280,
+      80,
+      48,
+      0
+    ],
+    [
+      8,
+      16,
+      24,
+      4,
+      8,
+      8
+    ],
+    [
+      16,
+      64,
+      144,
+      40,
+      72,
+      48
+    ]
+  ],
+  "state_domain_records": 1276,
+  "status": "valuation_three_local_windows_exact_reconstruction_passed",
+  "symbolic_parameter_domain": "m=8*t+1; every integer t>=3, with no upper bound",
+  "terminal_digit_gaps_verified": [
+    "m-17>0",
+    "(m-1)/2>0"
+  ],
+  "uniform_entry_bound_asserted": false,
+  "universal_two_row_P3_survivor_columns": 16
+}

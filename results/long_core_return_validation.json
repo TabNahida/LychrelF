@@ -1,0 +1,70 @@
+{
+  "status": "independent_long_core_graph_validation_passed",
+  "source": "results/long_core_return_automata_radius2.json",
+  "radius": 2,
+  "rows": [
+    {
+      "base": 2,
+      "inverse_transition_sets_checked": 2836,
+      "independent_center_checks": 2836,
+      "scalar_cores_checked": 24,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 19
+    },
+    {
+      "base": 14,
+      "inverse_transition_sets_checked": 4975,
+      "independent_center_checks": 4975,
+      "scalar_cores_checked": 41160,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 0
+    },
+    {
+      "base": 20,
+      "inverse_transition_sets_checked": 1110,
+      "independent_center_checks": 1110,
+      "scalar_cores_checked": 168000,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 0
+    },
+    {
+      "base": 24,
+      "inverse_transition_sets_checked": 1324,
+      "independent_center_checks": 1324,
+      "scalar_cores_checked": 345600,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 0
+    },
+    {
+      "base": 26,
+      "inverse_transition_sets_checked": 34626,
+      "independent_center_checks": 34626,
+      "scalar_cores_checked": 474552,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 4
+    },
+    {
+      "base": 36,
+      "inverse_transition_sets_checked": 1982,
+      "independent_center_checks": 1982,
+      "scalar_cores_checked": 1726272,
+      "accepted_count_comparisons": 2,
+      "integer_witness_checks": 0
+    }
+  ],
+  "all_width_language_containment": [
+    {
+      "base": 2,
+      "product_states_exhausted": 2948,
+      "short_cores_checked": 7,
+      "conclusion": "every_eight_step_core_return_already_has_a_four_step_return"
+    },
+    {
+      "base": 26,
+      "product_states_exhausted": 34626,
+      "short_cores_checked": 703,
+      "conclusion": "every_eight_step_core_return_already_has_a_four_step_return"
+    }
+  ],
+  "scope": "fixed radius and the listed bases only; all core widths"
+}

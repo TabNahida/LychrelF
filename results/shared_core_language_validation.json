@@ -1,0 +1,69 @@
+{
+  "status": "independently_verified",
+  "source": "results/shared_core_languages.json.gz",
+  "source_sha256": "711eb92d921270b012e1add1f8e53eb8050769c93669d3c09ed417e647448de8",
+  "validator_sources_sha256": {
+    "scripts/validate_shared_core_languages.py": "cef7de7f464894bfe03059311d25dfc8e53fd7e89fa64500a1dd2db3b3fb1a86",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc"
+  },
+  "summaries": [
+    {
+      "base": 26,
+      "states_checked": 80,
+      "edges_checked": 86,
+      "count_coefficients_checked": 83,
+      "polynomial_identities_checked": 18,
+      "literal_core_words_checked": 2,
+      "minimum_core_width": 3,
+      "first_shared_formula_failure": null
+    },
+    {
+      "base": 50,
+      "states_checked": 1814,
+      "edges_checked": 2012,
+      "count_coefficients_checked": 101,
+      "polynomial_identities_checked": 0,
+      "literal_core_words_checked": 2,
+      "minimum_core_width": 7,
+      "first_shared_formula_failure": 17
+    },
+    {
+      "base": 1010,
+      "states_checked": 3276,
+      "edges_checked": 3282,
+      "count_coefficients_checked": 101,
+      "polynomial_identities_checked": 66,
+      "literal_core_words_checked": 2,
+      "minimum_core_width": 15,
+      "first_shared_formula_failure": null
+    },
+    {
+      "base": 1106,
+      "states_checked": 2376,
+      "edges_checked": 2382,
+      "count_coefficients_checked": 101,
+      "polynomial_identities_checked": 54,
+      "literal_core_words_checked": 2,
+      "minimum_core_width": 12,
+      "first_shared_formula_failure": null
+    },
+    {
+      "base": 1286,
+      "states_checked": 8532,
+      "edges_checked": 8642,
+      "count_coefficients_checked": 101,
+      "polynomial_identities_checked": 0,
+      "literal_core_words_checked": 12,
+      "minimum_core_width": 7,
+      "first_shared_formula_failure": 33
+    }
+  ],
+  "totals": {
+    "states_checked": 16078,
+    "edges_checked": 16404,
+    "count_coefficients_checked": 487,
+    "polynomial_identities_checked": 138,
+    "literal_core_words_checked": 20
+  },
+  "method": "Independent 256-carry transitions, complete graph reconstruction, outside-in counts, exact polynomial balances, and integer word equations."
+}

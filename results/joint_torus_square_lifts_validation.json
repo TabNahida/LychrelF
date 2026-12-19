@@ -1,0 +1,73 @@
+{
+  "status": "both_square_field_arithmetic_galois_counts_and_modular_witnesses_independently_verified",
+  "checkpoint": "results/guard_checkpoint_verification.json",
+  "checkpoint_sha256": "cd8bdb5f31f13395dd0383ea4e4a3b375356f410870701a67b03ce12314beae2",
+  "preserved_non_overview_bindings": 864,
+  "original_u_quadratic_basis_reconstruction_verified": true,
+  "trace_discriminant_and_relative_norm_identities_verified": true,
+  "five_squareclass_independence_cases_checked": 31,
+  "further_squareclass_independence_obstructions_checked": 3,
+  "relative_norms_replayed_in_four_monomial_extension_basis": true,
+  "exceptional_prime_support_for_integrality_units_and_ramification_verified": true,
+  "degree_tower_over_K": [
+    1,
+    32,
+    128
+  ],
+  "degree_over_Q": 256,
+  "group_elements_verified": 256,
+  "group_products_verified": 65536,
+  "faithful_permutation_action_establishes_associativity": true,
+  "generator_edges_verified": 1536,
+  "conjugacy_classes_verified": 46,
+  "commutator_subgroup_order": 16,
+  "exact_filter_density": [
+    213,
+    256
+  ],
+  "additional_rejected_density": [
+    13,
+    256
+  ],
+  "density_basis": "The documented Chebotarev deduction uses exact square-class independence and the conjugacy-invariant group count, not finite sampling.",
+  "recursive_nonleaf_primality_certificates_replayed": 54,
+  "inherited_controls_unchanged": true,
+  "finite_control_counts": {
+    "inherited_small_controls": {
+      "primes": 84,
+      "old_rejected": 67,
+      "both_square_rejected": 72,
+      "newly_rejected_primes": [
+        67,
+        113,
+        127,
+        349,
+        367
+      ]
+    },
+    "inherited_large_controls": {
+      "primes": 25,
+      "old_rejected": 9,
+      "both_square_rejected": 10,
+      "newly_rejected_primes": [
+        32938729
+      ]
+    }
+  },
+  "split_branches_replayed": 132,
+  "m_sign_matrices_replayed": 152,
+  "explicit_norm_one_matrix_square_roots_verified": 147,
+  "new_complete_offset_exclusions": 0,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_torus_square_lifts.json": "454acebad184895bac0ecd555fd6b074ea7d1882bf05cde37df28b8d2e6dd25d",
+    "scripts/joint_torus_square_lifts_validate.py": "e94ab1e82302b090dbf61768e5fdf01c1e9732c004bbbd725ddb5b8cc66ce4d7",
+    "results/guard_checkpoint_verification.json": "cd8bdb5f31f13395dd0383ea4e4a3b375356f410870701a67b03ce12314beae2",
+    "results/joint_galois_characters.json": "0f4cecc4a711dfb5da45820f2b894baa743a5d4ad767f81f2b22ae9bcaa06350",
+    "results/joint_galois_characters_validation.json": "3ddf69ce18dd9facda8c636c6dab6ebbd4ff3cba7ddee24ddbec38d1eca63d1c",
+    "results/joint_torus_annihilators.json": "b5211e692aa928bf20cb98204736b47d811bd4f947741f37bb55ae06ede9d1d9",
+    "results/joint_torus_annihilators_validation.json": "ccc50bf6c3bc0195674a9de18f3593f0f8f2406e80a6f51d89bc60721ec7b569",
+    "scripts/joint_torus_square_lifts.py": "26fed1180965e71f4f3da85a42f72c066dce8be2b0905d0d7b98164dee722a2b",
+    "docs/joint-torus-square-lifts.md": "9217ef5ff822dea130feb656fcd3d01b927d5178fa2a9693b743ebccd73b7728"
+  }
+}

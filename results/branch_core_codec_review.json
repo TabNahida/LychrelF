@@ -1,0 +1,30 @@
+{
+  "status": "independent_conceptual_review_passed",
+  "review_document": "docs/branch-core-codec-review.md",
+  "sources_sha256": {
+    "docs/branch-core-codecs.md": "ea8a565a2764bc66164a49b04ede45ae73a06cb1fdd7ec6c97fd707f7dee87b5",
+    "docs/branch-core-literal-tables.md": "fc7a2ce4900fa4ecba76f6d49b5592c084fb87dbaae9c6070013a5343cdde918",
+    "docs/branch-core-codec-review.md": "cdf6b85212184fe75c17d29b0021c75e67409859ecaa3ebbb8efe6010d3211c5",
+    "lychrelf/branch_core_codec.py": "2a98bfcdc605b727d88a8749f46940e150b64d436ce1a186e549bad6fb107b33",
+    "scripts/certify_branch_core_codecs.py": "15391581aadb13de8d5fd6db4b5b19fa23b8136c4655b1fb1f83f025d24504e6",
+    "scripts/validate_branch_core_codecs.py": "c7710c1599d553bd6578d3b0c51f37ff029a76511e15007cd8a9ede212f64e11",
+    "tests/test_branch_core_codecs.py": "9166b10993b8cb844f634e58cb8faec35137c723cf45588a237adf4abff533ab",
+    "results/branch_core_codecs.json": "83a0113610042b3bb0af4466323b8c96f75655bcd7d129542f18a050dd7fded5",
+    "results/branch_core_codec_validation.json": "3576abfb8b1667edfd018f79a10bc48b66cd6f96db21fd273ca0969d9a9837f0",
+    "results/core_constructor_obstructions.json.gz": "9efa9b225a1d6c94390e00fc9a2872954cdb03d203cd69887f2aaa953d910e8b"
+  },
+  "validator_replayed": "python3 scripts/validate_branch_core_codecs.py",
+  "checked": {
+    "complete_reachable_states": 29078,
+    "useful_states": 1176,
+    "useful_edges": 1282,
+    "codes_through_width_60": 6798,
+    "longer_codes": 90
+  },
+  "conclusions": [
+    "Complete path coverage with every intermediate center preserves every finite accepted word.",
+    "Unique positional carries and a unique kept-vertex decomposition imply bijective codes.",
+    "Positive reciprocal coefficients disprove the stated unrestricted weighted alphabet model."
+  ],
+  "limits": "Explicit mathematics and exact arithmetic; no proof-assistant verification, minimal-state claim, or classification of all ordinary Lychrel numbers."
+}

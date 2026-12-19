@@ -1,0 +1,31 @@
+{
+  "status": "independent_arbitrary_boundary_component_exclusions_passed",
+  "source_sha256": "449907983904583afef7d0b8071660f58d705547d7e4229282ed5dd3819d887e",
+  "imports_package_implementation": false,
+  "complete_bulk_states": 184819,
+  "complete_bulk_edges": 374336,
+  "cyclic_sum_words": 4752,
+  "exterior_candidate_states": 13465,
+  "exterior_candidate_edges": 26830,
+  "product_vertices": 89064,
+  "strict_product_rank_inequalities": 114690,
+  "excluded_components": 16,
+  "excluded_bulk_states": 198,
+  "alternating_overflow_checks": [
+    {
+      "base": 3,
+      "local_width": 3,
+      "vertices": 972,
+      "rank_inequalities": 756,
+      "maximum_alternating_steps": 7
+    },
+    {
+      "base": 4,
+      "local_width": 2,
+      "vertices": 384,
+      "rank_inequalities": 294,
+      "maximum_alternating_steps": 11
+    }
+  ],
+  "scope": "All listed local product edges verified; no interface or total-boundary-width assumption."
+}

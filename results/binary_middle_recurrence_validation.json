@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "graph_counts": [
+    [
+      1,
+      4,
+      2,
+      1
+    ],
+    [
+      2,
+      4,
+      16,
+      4
+    ],
+    [
+      3,
+      16,
+      80,
+      7
+    ],
+    [
+      4,
+      28,
+      357,
+      14
+    ],
+    [
+      5,
+      56,
+      173,
+      6
+    ],
+    [
+      6,
+      24,
+      112,
+      10
+    ],
+    [
+      7,
+      40,
+      190,
+      10
+    ],
+    [
+      8,
+      40,
+      180,
+      8
+    ],
+    [
+      9,
+      32,
+      42,
+      6
+    ],
+    [
+      10,
+      24,
+      0,
+      0
+    ]
+  ],
+  "candidate_states_checked": 268,
+  "return_edges_checked": 1152,
+  "phase_reachable_states_checked_with_multiplicity": 162629,
+  "actual_witness_additions": 24,
+  "maximum_returns_after_disjointness": 27,
+  "maximum_consecutive_prescribed_returns": 29,
+  "source_bindings_checked": 10,
+  "certificate_sha256": "ac5071f4032781d14a07ee466c7786458c9562d8061da3a25c989f1ceeb98974"
+}

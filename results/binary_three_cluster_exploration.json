@@ -1,0 +1,133 @@
+{
+  "status": "capped_three_cluster_exploration_recorded_without_exclusion",
+  "source_sha256": {
+    "lychrelf/binary_mixed_pulses.py": "89841820f69da39d73b567083d27261339d2579718a421084148e9dba5b02b3a",
+    "lychrelf/binary_three_cluster_lift.py": "a77a619564b7e33e3f61b748d5524c74238d7ea66d0cddcff68d646ea445664e",
+    "lychrelf/binary_overflow_schedule.py": "991d0268ecb59c20948642d0561e4dffe197c6dc99cf31237cf6f7bbcf12ea63",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "scripts/validate_binary_mixed_pulses.py": "060a0de57de28d7eb14fbeaea9c8c420b111dff2990d082e19d6ffd55849fb31",
+    "scripts/validate_binary_three_clusters.py": "6958b8555f1aee087ea8de7c115b5a5f0985b55a52782e46d4107bcfd1e8079b",
+    "scripts/summarize_binary_three_cluster_exploration.py": "d4c3487767a1fa58d5951a8eca96f0fbe634bc8209c621b84ce033f51c1fddfa",
+    "docs/binary-three-cluster-normal-form.md": "a12dd35c0e7c4a69c14bb0eb4a95696fe8fc64735d354ea4e8a8c2eeede6f41a"
+  },
+  "artifact_sha256": {
+    "results/binary_three_cluster_initial_probe.json": "23bfb02eb061a61d83d260cd41825f317c5f2f5905b8ab98530bbee0e88f5abd",
+    "results/binary_three_cluster_initial_probe.json.gz": "ed181bbedd7685dd80607ff2b6fe5ad2c59f9462a8e934d7973291921f3b945d",
+    "results/binary_three_cluster_gap_exploration.json": "716dad2fb83336fc4184feaa1475c911c35b0d64ee5f469229c55f31e88d74d8",
+    "results/binary_three_cluster_specialized_probe.json": "3c3f08b0788c27c1fe6d18a9c522f8e71c37fa540275adde0b65e67e267b2670",
+    "results/binary_three_cluster_specialized_probe.json.gz": "c7cae51a9c7f65dfc0873e197c9b4c6a73b1486232ef4a337d5d3e90fe6b8f00",
+    "results/binary_three_cluster_specialized_probe_source.txt": "cc044ae5fef4a5bfc6f13858f6fdda098daab590834a45fffa4da6153a61c1f2",
+    "results/binary_three_cluster_product_probe.json": "d0f29ff47d398a58f9a1a15b1b134d20681509445bb64468c6938eaf9eb0c009",
+    "results/binary_three_cluster_product_probe.json.gz": "c4997ec30fd7ca4dfc48da4b395a7fd501622359e89e5460601bf713e8a8f063",
+    "results/binary_three_cluster_fixed_gap_probe.json": "4e92eaa4e8369803fd144ddd24405909f32b39f81ebbd874b722bccf602f831e",
+    "results/binary_three_cluster_fixed_gap_probe.json.gz": "ee56435fbf3ccc32a51c2e10c9bfb75200c4a974177aa71b782dcbb9c8dd4cd0",
+    "results/binary_three_cluster_certificate.json.gz": "65160ad4ff42e6f8f56cb2015fdf0066597f3ca9ae2d7594e539de58317bbe80"
+  },
+  "initial_macro_frontier": {
+    "width": 16,
+    "cap": "macro_edges",
+    "candidate_states": 3784,
+    "pair_states_completed": 16118,
+    "pair_evaluations_completed": 18121,
+    "macro_edges_so_far": 200000,
+    "closure_visits_completed": 1115638,
+    "elapsed_seconds": 0.7359506159555167
+  },
+  "normalized_supermacro_frontier": {
+    "width": 18,
+    "cap": "macro_edges",
+    "candidate_states": 3116,
+    "pair_states_completed": 43616,
+    "pair_evaluations_completed": 44704,
+    "macro_edges_so_far": 1000000,
+    "closure_visits_completed": 6746175,
+    "elapsed_seconds": 4.635454965988174
+  },
+  "sparse_product_frontier": {
+    "width": 20,
+    "cap": "candidate_states",
+    "candidate_states": 283728,
+    "pair_evaluations_completed": 0,
+    "graph_edges_so_far": 0,
+    "elapsed_seconds": 0.053600778919644654
+  },
+  "checked_macro_prefix_layers": 13,
+  "checked_product_prefix_layers": 13,
+  "checked_exploratory_gap_layers": 13,
+  "fixed_gap_controls": [
+    {
+      "double_gap": 4,
+      "status": "candidate_cap",
+      "complete_width": 25,
+      "retained_states_at_complete_width": 15617,
+      "frontier": {
+        "width": 26,
+        "candidate_states": 62468
+      }
+    },
+    {
+      "double_gap": 5,
+      "status": "width_cap",
+      "complete_width": 28,
+      "retained_states_at_complete_width": 2044,
+      "frontier": {
+        "width": 29,
+        "candidate_states": 8176
+      }
+    },
+    {
+      "double_gap": 6,
+      "status": "candidate_cap",
+      "complete_width": 18,
+      "retained_states_at_complete_width": 16901,
+      "frontier": {
+        "width": 19,
+        "candidate_states": 67604
+      }
+    }
+  ],
+  "failed_local_generalization": {
+    "relation": "(A union D) D A^{>=2} D^2",
+    "layers": [
+      {
+        "width": 3,
+        "all_even_low_states": 16,
+        "pair_image_states": 11,
+        "surviving_segment_endpoints": 3
+      },
+      {
+        "width": 4,
+        "all_even_low_states": 64,
+        "pair_image_states": 31,
+        "surviving_segment_endpoints": 6
+      },
+      {
+        "width": 5,
+        "all_even_low_states": 256,
+        "pair_image_states": 87,
+        "surviving_segment_endpoints": 14
+      },
+      {
+        "width": 6,
+        "all_even_low_states": 1024,
+        "pair_image_states": 241,
+        "surviving_segment_endpoints": 14
+      },
+      {
+        "width": 7,
+        "all_even_low_states": 4096,
+        "pair_image_states": 670,
+        "surviving_segment_endpoints": 19
+      },
+      {
+        "width": 8,
+        "all_even_low_states": 16384,
+        "pair_image_states": 1870,
+        "surviving_segment_endpoints": 18
+      }
+    ],
+    "scope": "Nonempty local segment controls; no claim that these segments belong to an infinite trajectory. They do not supply an order-independent last-singleton gap theorem."
+  },
+  "historical_supermacro_source_scope": "A mechanical exploratory adaptation of the frozen macro generator. Its inherited docstrings describe the original generator; the inserted prefix [D,A,D,A,D,D] and explicit macro_prefix metadata specify the experiment. It is not imported by the theorem producer or validator.",
+  "scope": "Preserve incomplete attempts separately, bind their bytes and sources, and check their shared theorem prefixes. Product widths 16-19 and selected fixed-gap runs are discovery evidence, not premises of the normal-form proof. No larger-width or arbitrary-cluster-count extrapolation is made."
+}

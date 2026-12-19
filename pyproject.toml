@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lychrelf"
+version = "0.1.0"
+description = "Exact reverse-and-add experiments and structural proof baselines"
+requires-python = ">=3.10"
+
+[project.scripts]
+lychrelf = "lychrelf.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lychrelf*"]

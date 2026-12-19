@@ -1,0 +1,2743 @@
+{
+  "initial_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 12,
+      "input_width": 7,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          242
+        ],
+        [
+          5,
+          1624
+        ],
+        [
+          6,
+          1397
+        ],
+        [
+          7,
+          860
+        ],
+        [
+          8,
+          107
+        ],
+        [
+          9,
+          188
+        ],
+        [
+          10,
+          107
+        ],
+        [
+          11,
+          859
+        ],
+        [
+          12,
+          1398
+        ],
+        [
+          13,
+          1624
+        ],
+        [
+          14,
+          241
+        ],
+        [
+          15,
+          1631
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          1630
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "solver_timeout_ms": 5000,
+      "status": "unsat",
+      "elapsed_seconds": 2.9539219740545377,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "581912528e4b9b7086b9a242c4b857e3a26ef3757276d72d70b7e68ed2549996",
+      "process_cap_seconds": 8,
+      "label": "old_witness_P12_0"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 12,
+      "input_width": 7,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1550
+        ],
+        [
+          6,
+          455
+        ],
+        [
+          7,
+          627
+        ],
+        [
+          8,
+          1131
+        ],
+        [
+          9,
+          483
+        ],
+        [
+          10,
+          1131
+        ],
+        [
+          11,
+          627
+        ],
+        [
+          12,
+          455
+        ],
+        [
+          13,
+          1550
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          15,
+          1631
+        ],
+        [
+          16,
+          3
+        ],
+        [
+          17,
+          1630
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      "solver_timeout_ms": 5000,
+      "status": "unsat",
+      "elapsed_seconds": 2.3098869199166074,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "a4c4ade9e10df613d24ebcdb1200b9f69248e3fc239dee4165514b734cdd148b",
+      "process_cap_seconds": 8,
+      "label": "old_witness_P12_1"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "decision_depth": 8,
+      "drive_requested": null,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 5000,
+      "status": "unsat",
+      "elapsed_seconds": 4.367605824954808,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "96be67bee1483b6f5261a5c54b26ad5083872bba243dddecbf2c370e45db2ce5",
+      "process_cap_seconds": 8,
+      "label": "depth8_P11_8"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 10,
+      "output_width": 21,
+      "decision_depth": 8,
+      "drive_requested": null,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 5000,
+      "status": "unknown",
+      "elapsed_seconds": 5.014396855956875,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "75f2659c5091fd3635b49732842d904184064a2de959bc8f25d253745d9de960",
+      "process_cap_seconds": 8,
+      "label": "depth8_P11_10"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 14,
+      "output_width": 25,
+      "decision_depth": 8,
+      "drive_requested": null,
+      "fixed_final_digits": [],
+      "solver_timeout_ms": 5000,
+      "status": "unknown",
+      "elapsed_seconds": 5.019066212931648,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "f2832bb6da6c44b004a76dfbd67dc32d4b2f4336e5580f7e684d8e8dfca981d0",
+      "process_cap_seconds": 8,
+      "label": "depth8_P11_14"
+    }
+  ],
+  "deep_targeted_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 11,
+      "output_width": 22,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "status": "unsat",
+      "elapsed_seconds": 5.083017274038866,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "b4287a74eec5d0db415223984a7d145d6457095e3cae1c4935b4f3f8d5f50af3",
+      "process_cap_seconds": 11
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 12,
+      "output_width": 23,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "status": "unsat",
+      "elapsed_seconds": 6.1679407430347055,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "5eb19ec1f165180ad5d1de96be242f41c2e803c105a15ada1ff1564775314913",
+      "process_cap_seconds": 11
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 14,
+      "output_width": 25,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "status": "unsat",
+      "elapsed_seconds": 7.157508981996216,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "ad535cbe4918816b406112528f440a7359941a7b17ce7187f07d506cf957a962",
+      "process_cap_seconds": 11
+    }
+  ],
+  "deep_larger_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 15,
+      "output_width": 26,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "status": "unsat",
+      "elapsed_seconds": 8.650597400031984,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "eb82a7718b366ca8a55f5266cbbb9e1d6d8c14f97079cfbb59b44756909ebf02",
+      "process_cap_seconds": 13
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 17,
+      "output_width": 28,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "status": "unknown",
+      "elapsed_seconds": 10.027165750041604,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "23e89c95dc2c6e0e1ac74ac9e8213464f62de28397eacfc2955b94e207896025",
+      "process_cap_seconds": 13
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 19,
+      "output_width": 30,
+      "decision_depth": 8,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1630
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          1630
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1630
+        ],
+        [
+          -5,
+          3
+        ],
+        [
+          -6,
+          1630
+        ],
+        [
+          -7,
+          3
+        ],
+        [
+          -8,
+          1630
+        ],
+        [
+          -9,
+          2
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "status": "unknown",
+      "elapsed_seconds": 10.262483750004321,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "5f93573ee44e44fb46d0270abdcded02f0234c3b6c853dfbf048a4c163dde959",
+      "process_cap_seconds": 13
+    }
+  ],
+  "stronger_history_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 12,
+      "input_width": 8,
+      "output_width": 20,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "status": "sat",
+      "elapsed_seconds": 1.9547685959842056,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "chain_least_first": [
+        [
+          1,
+          206,
+          1621,
+          1545,
+          16,
+          1334,
+          1201,
+          1060
+        ],
+        [
+          1,
+          900,
+          744,
+          858,
+          67,
+          857,
+          744,
+          901,
+          1
+        ],
+        [
+          1,
+          170,
+          23,
+          1571,
+          215,
+          215,
+          1572,
+          23,
+          170,
+          1
+        ],
+        [
+          1,
+          343,
+          386,
+          1555,
+          307,
+          862,
+          306,
+          1555,
+          387,
+          343,
+          0
+        ],
+        [
+          1,
+          687,
+          1459,
+          617,
+          457,
+          703,
+          704,
+          458,
+          617,
+          1459,
+          687,
+          0
+        ],
+        [
+          1,
+          1376,
+          1025,
+          885,
+          515,
+          689,
+          1183,
+          689,
+          516,
+          886,
+          1025,
+          1376,
+          0
+        ],
+        [
+          1,
+          1120,
+          1536,
+          553,
+          1169,
+          778,
+          478,
+          477,
+          777,
+          1170,
+          554,
+          1535,
+          1120,
+          1
+        ],
+        [
+          1,
+          610,
+          412,
+          911,
+          180,
+          629,
+          877,
+          275,
+          878,
+          630,
+          180,
+          910,
+          411,
+          611,
+          1
+        ],
+        [
+          1,
+          1223,
+          412,
+          1011,
+          547,
+          1619,
+          1380,
+          673,
+          673,
+          1381,
+          1619,
+          546,
+          1011,
+          413,
+          1224,
+          0
+        ],
+        [
+          1,
+          814,
+          5,
+          1215,
+          1484,
+          1064,
+          1098,
+          842,
+          1060,
+          842,
+          1098,
+          1064,
+          1483,
+          1216,
+          5,
+          814,
+          1
+        ],
+        [
+          1,
+          1631,
+          4,
+          808,
+          500,
+          195,
+          1059,
+          614,
+          538,
+          538,
+          614,
+          1058,
+          194,
+          500,
+          808,
+          5,
+          1632,
+          0
+        ],
+        [
+          1,
+          1630,
+          5,
+          1627,
+          982,
+          1391,
+          873,
+          77,
+          671,
+          519,
+          672,
+          77,
+          873,
+          1391,
+          982,
+          1628,
+          4,
+          1630,
+          1
+        ],
+        [
+          1,
+          1630,
+          3,
+          1630,
+          320,
+          1481,
+          1261,
+          267,
+          1497,
+          748,
+          749,
+          1497,
+          267,
+          1262,
+          1480,
+          319,
+          1631,
+          3,
+          1630,
+          1
+        ]
+      ],
+      "formula_sha256": "ebc655f5a9fb4361542042d2c2faf96b5634a08dc0af744a5f0b74d00d4363ec",
+      "process_cap_seconds": 11
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 16,
+      "input_width": 8,
+      "output_width": 24,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "status": "unknown",
+      "elapsed_seconds": 8.019257549080066,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "1b91a2edae7f07a4f3f731ac609ee647537280d495159babc20996d52abdc181",
+      "process_cap_seconds": 11
+    }
+  ],
+  "P12_opposite_drive_query": {
+    "bit_width": 12,
+    "base": 1634,
+    "raw_predecessor_depth": 12,
+    "input_width": 8,
+    "output_width": 20,
+    "decision_depth": 3,
+    "drive_requested": 0,
+    "fixed_final_digits": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1630
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1630
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        1630
+      ],
+      [
+        -3,
+        3
+      ],
+      [
+        -4,
+        1631
+      ]
+    ],
+    "solver_timeout_ms": 8000,
+    "status": "unknown",
+    "elapsed_seconds": 8.013465586933307,
+    "solver_library": "libz3.so.4",
+    "solver_version": "4.8.12.0",
+    "formula_sha256": "79afad723463197c7279ee33b95c5b54489e62bd5b7fbfb142acf3fb23285b9c",
+    "process_cap_seconds": 11
+  },
+  "modular_urem_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 5,
+        "residue": 1097,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 10.121778731001541,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "e45ed48bb8c10d28f3fd87f6bbd4de5329f5111de9edd0e31a5adee2cd242d1b"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 5,
+        "residue": 1097,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 10.014753208030015,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "83ed38fc7a5ddfcefe51d6aeb7c2a4741e43de8d5cbf89381d3b91c0a41a2e68"
+    }
+  ],
+  "modular_disjunction_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 5,
+        "residue": 1097,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 8.013283660984598,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "04fd137fc07e6b6400fdbf1127ce73220b1269fb459870c5d6f2808ba7c053a3"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 8,
+      "output_width": 19,
+      "decision_depth": 3,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 8000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 5,
+        "residue": 1097,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 8.11783895699773,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "067a707e25274691d97b4903c749788facbe0bd917e54ec1e2f141f70dd54ee4"
+    }
+  ],
+  "modular_wider_queries": [
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 10,
+      "output_width": 21,
+      "decision_depth": 3,
+      "drive_requested": 1,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 7,
+        "residue": 1232,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 10.014573359978385,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "3dede01fb0687097a16297da002a55b5464913789f4dfdc532d758145cbd17ff"
+    },
+    {
+      "bit_width": 12,
+      "base": 1634,
+      "raw_predecessor_depth": 11,
+      "input_width": 10,
+      "output_width": 21,
+      "decision_depth": 3,
+      "drive_requested": 0,
+      "fixed_final_digits": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1630
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1630
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          -2,
+          1630
+        ],
+        [
+          -3,
+          3
+        ],
+        [
+          -4,
+          1631
+        ]
+      ],
+      "solver_timeout_ms": 10000,
+      "seed_modulus_constraint": {
+        "modulus": 1633,
+        "input_step": 7,
+        "residue": 1232,
+        "sum_bit_width": 14
+      },
+      "status": "unknown",
+      "elapsed_seconds": 10.014156545046717,
+      "solver_library": "libz3.so.4",
+      "solver_version": "4.8.12.0",
+      "formula_sha256": "6a74cd6d1ddbd64227e004312d5809f0c08f13740be2dadbfa239c432c9518c1"
+    }
+  ],
+  "deep_centers": [
+    {
+      "state_id": 36,
+      "accepted_centers": [],
+      "elapsed": 0.0024142370093613863
+    },
+    {
+      "state_id": 37,
+      "accepted_centers": [],
+      "elapsed": 0.0016333450330421329
+    },
+    {
+      "state_id": 38,
+      "accepted_centers": [],
+      "elapsed": 0.017702967044897377
+    },
+    {
+      "state_id": 39,
+      "accepted_centers": [],
+      "elapsed": 0.004380080965347588
+    },
+    {
+      "state_id": 40,
+      "accepted_centers": [],
+      "elapsed": 0.004591781063936651
+    },
+    {
+      "state_id": 41,
+      "accepted_centers": [],
+      "elapsed": 0.006594437058083713
+    }
+  ],
+  "deep_one_pair_centers": {
+    "accepted": [],
+    "pairs_checked": 1636,
+    "elapsed": 0.6601525290170684
+  },
+  "critical_prefixes": [
+    {
+      "state_id": 24,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1632
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "state_id": 25,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1632
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "state_id": 26,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "state_id": 27,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "state_id": 28,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "state_id": 29,
+      "critical_edges": 5,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "state_id": 30,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1631
+        ]
+      ]
+    },
+    {
+      "state_id": 31,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1632
+        ]
+      ]
+    },
+    {
+      "state_id": 32,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ]
+      ]
+    },
+    {
+      "state_id": 33,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ]
+      ]
+    },
+    {
+      "state_id": 34,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1632,
+          1631
+        ]
+      ]
+    },
+    {
+      "state_id": 35,
+      "critical_edges": 6,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          1632,
+          1632
+        ]
+      ]
+    },
+    {
+      "state_id": 36,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1632
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "state_id": 37,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1631,
+          1632
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "state_id": 38,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "state_id": 39,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "state_id": 40,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "state_id": 41,
+      "critical_edges": 7,
+      "pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1630
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1630,
+          1631
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "partial_drive_exit_scan": [
+    {
+      "state_id": 41,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 0.3039056099951267
+    },
+    {
+      "state_id": 40,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 1,
+      "elapsed_seconds": 0.20575533504597843
+    },
+    {
+      "state_id": 39,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 3,
+      "elapsed_seconds": 0.2999402709538117
+    },
+    {
+      "state_id": 38,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 1636,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": [
+          33,
+          850
+        ],
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 0.42806885903701186
+    },
+    {
+      "state_id": 37,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 0.038215792970731854
+    },
+    {
+      "state_id": 36,
+      "critical_edges": 7,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 1,
+      "elapsed_seconds": 0.007466543931514025
+    },
+    {
+      "state_id": 35,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 53
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": [
+          1607,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1632,
+      "elapsed_seconds": 1.0245325020514429
+    },
+    {
+      "state_id": 34,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 1
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": [
+          1633,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1631,
+      "elapsed_seconds": 0.0142034359741956
+    },
+    {
+      "state_id": 33,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 3,
+        "critical": 2,
+        "high": 3208
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          1
+        ],
+        "critical": [
+          2,
+          2
+        ],
+        "high": [
+          3,
+          1606
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1631,
+      "elapsed_seconds": 1.969725298928097
+    },
+    {
+      "state_id": 32,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 5,
+        "critical": 2,
+        "high": 3260
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          2
+        ],
+        "critical": [
+          3,
+          3
+        ],
+        "high": [
+          4,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1630,
+      "elapsed_seconds": 0.9002508219564334
+    },
+    {
+      "state_id": 31,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 2,
+        "critical": 2,
+        "high": 3263
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          0
+        ],
+        "critical": [
+          1,
+          1
+        ],
+        "high": [
+          2,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1632,
+      "elapsed_seconds": 1.0177563180914149
+    },
+    {
+      "state_id": 30,
+      "critical_edges": 6,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 51
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": [
+          1608,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1631,
+      "elapsed_seconds": 0.021941171027719975
+    },
+    {
+      "state_id": 29,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 51,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          25
+        ],
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 0.26471806096378714
+    },
+    {
+      "state_id": 28,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 3263,
+        "critical": 2,
+        "high": 2
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          1631
+        ],
+        "critical": [
+          1632,
+          1632
+        ],
+        "high": [
+          1633,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1,
+      "elapsed_seconds": 3.3948110550409183
+    },
+    {
+      "state_id": 27,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 3260,
+        "critical": 2,
+        "high": 5
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          1629
+        ],
+        "critical": [
+          1630,
+          1630
+        ],
+        "high": [
+          1631,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 3,
+      "elapsed_seconds": 2.3748735050903633
+    },
+    {
+      "state_id": 26,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 3216,
+        "critical": 2,
+        "high": 3
+      },
+      "low_digit_ranges": {
+        "low": [
+          23,
+          1630
+        ],
+        "critical": [
+          1631,
+          1631
+        ],
+        "high": [
+          1632,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 3.201673020957969
+    },
+    {
+      "state_id": 25,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 1,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          0
+        ],
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 2,
+      "elapsed_seconds": 0.4193655679700896
+    },
+    {
+      "state_id": 24,
+      "critical_edges": 5,
+      "pair_counts": {
+        "low": 45,
+        "critical": 0,
+        "high": 0
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          22
+        ],
+        "critical": null,
+        "high": null
+      },
+      "accepted_centers": [],
+      "previous_high": 1,
+      "elapsed_seconds": 0.04871948400977999
+    },
+    {
+      "state_id": 23,
+      "critical_edges": 4,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 37
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": [
+          1615,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1632,
+      "elapsed_seconds": 3.452575315022841
+    },
+    {
+      "state_id": 22,
+      "critical_edges": 4,
+      "pair_counts": {
+        "low": 0,
+        "critical": 0,
+        "high": 1
+      },
+      "low_digit_ranges": {
+        "low": null,
+        "critical": null,
+        "high": [
+          1633,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1631,
+      "elapsed_seconds": 0.015579254948534071
+    },
+    {
+      "state_id": 21,
+      "critical_edges": 4,
+      "pair_counts": {
+        "low": 3,
+        "critical": 2,
+        "high": 3224
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          1
+        ],
+        "critical": [
+          2,
+          2
+        ],
+        "high": [
+          3,
+          1614
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1631,
+      "elapsed_seconds": 4.94125900301151
+    },
+    {
+      "state_id": 20,
+      "critical_edges": 4,
+      "pair_counts": {
+        "low": 5,
+        "critical": 2,
+        "high": 3260
+      },
+      "low_digit_ranges": {
+        "low": [
+          0,
+          2
+        ],
+        "critical": [
+          3,
+          3
+        ],
+        "high": [
+          4,
+          1633
+        ]
+      },
+      "accepted_centers": [],
+      "previous_high": 1630,
+      "elapsed_seconds": 3.2730061640031636
+    }
+  ],
+  "radial_slice": {
+    "tried": 8167,
+    "matches": [],
+    "elapsed_seconds": 0.15335970593150705
+  },
+  "status": "focused_raw_history_exploration_recorded",
+  "scope": "SAT chains are independently checkable. UNSAT responses are solver observations at fixed widths, UNKNOWN has no absence implication, and no all-width theorem uses these solver negatives.",
+  "partial_drive_exit_scan_limits": {
+    "process_cap_seconds": 30,
+    "requested_descending_state_ids": [
+      41,
+      6
+    ],
+    "complete": false,
+    "last_completed_state_id": 20
+  },
+  "radial_slice_definition": {
+    "base": 1634,
+    "input_width": 8,
+    "raw_predecessor_depth": 11,
+    "fixed_radial_coordinates": [
+      697,
+      420,
+      2024
+    ],
+    "one_coordinate_varied_at_a_time": true,
+    "ranges": {
+      "first": [
+        0,
+        1632
+      ],
+      "second": [
+        0,
+        3266
+      ],
+      "third": [
+        0,
+        3266
+      ]
+    },
+    "center_digit": "(1097 - first - second - third) mod 1633",
+    "target": "stable endpoints and first noncritical inner depth exactly three",
+    "timed_or_complete": "complete on the three stated one-dimensional slices; intersections are counted repeatedly"
+  },
+  "solver_query_process_caps": {
+    "initial_queries": 8,
+    "deep_targeted_queries": 11,
+    "deep_larger_queries": 13,
+    "stronger_history_queries": 11,
+    "P12_opposite_drive_query": 11,
+    "modular_urem_queries": 13,
+    "modular_disjunction_queries": 11,
+    "modular_wider_queries": 13
+  },
+  "note": "The optional modular query builder is preserved in lychrelf/raw_plateau_history.py. The exact seed control is regenerated separately by the main probe."
+}

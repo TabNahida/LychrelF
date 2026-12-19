@@ -1,0 +1,101 @@
+{
+  "status": "inverse_lift_and_unique_normal_form_checks_passed",
+  "proof_document": "docs/core-lift-normal-form.md",
+  "bases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "source_widths": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "lift_repetitions": [
+    1,
+    2,
+    3
+  ],
+  "source_words_checked": 3471,
+  "inverse_and_domain_equivalences_checked": 10413,
+  "status_counts": {
+    "second_image_domain_failure": 2391,
+    "first_central_domain_failure": 771,
+    "first_image_domain_failure": 4440,
+    "exact_return": 6,
+    "return_equality_failure": 2805
+  },
+  "return_defect_scaling_checks": 5202,
+  "primitive_normal_form_checks": 10413,
+  "composition_checks": 3471,
+  "returning_examples": [
+    {
+      "base": 2,
+      "source_core": [
+        0,
+        1
+      ],
+      "source_normal_form": {
+        "primitive_core": [
+          0,
+          1
+        ],
+        "odd_alternating_exponent": 1,
+        "lift_repetitions": 0
+      },
+      "one_block_lift": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "base": 2,
+      "source_core": [
+        1,
+        0,
+        1
+      ],
+      "source_normal_form": {
+        "primitive_core": [
+          1,
+          0,
+          1
+        ],
+        "odd_alternating_exponent": 1,
+        "lift_repetitions": 0
+      },
+      "one_block_lift": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "scope": "Finite implementation audit; the all-base, all-width converse and unique-root theorem use the proof document.",
+  "novelty_claimed": false
+}

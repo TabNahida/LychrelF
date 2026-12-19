@@ -1,0 +1,245 @@
+{
+  "status": "passed",
+  "preserved_non_overview_bindings": 968,
+  "imports_new_producer_arithmetic": false,
+  "P1_invariants": {
+    "image": {
+      "operation": "P",
+      "alpha": 1,
+      "nfa_states": 10,
+      "nonempty_subsets": 7,
+      "minimal_dfa_states": 7,
+      "equivalence_product_states": 8,
+      "explicit_terminal_symbols_checked": [
+        4,
+        5,
+        6
+      ]
+    },
+    "E_normal_complement_product": {
+      "states": 8,
+      "complete_edges": 24,
+      "accepting_states": 0,
+      "empty": true
+    },
+    "nonoverflow_preimage": {
+      "nfa": 5,
+      "subset": 4,
+      "reduced": 3,
+      "equivalence_product_states": 5,
+      "complete": true
+    },
+    "first_carry_failure_product": {
+      "states": 1,
+      "complete_edges": 1,
+      "accepting_states": 0,
+      "empty": true
+    },
+    "E_padding_and_stripping_closure": true
+  },
+  "four_guard_backward_equivalences": [
+    {
+      "nfa": 17,
+      "subset": 9,
+      "reduced": 6,
+      "equivalence_product_states": 10,
+      "complete": true
+    },
+    {
+      "nfa": 9,
+      "subset": 9,
+      "reduced": 8,
+      "equivalence_product_states": 10,
+      "complete": true
+    },
+    {
+      "nfa": 25,
+      "subset": 17,
+      "reduced": 14,
+      "equivalence_product_states": 18,
+      "complete": true
+    },
+    {
+      "nfa": 28,
+      "subset": 37,
+      "reduced": 32,
+      "equivalence_product_states": 38,
+      "complete": true
+    },
+    {
+      "nfa": 101,
+      "subset": 72,
+      "reduced": 51,
+      "equivalence_product_states": 73,
+      "complete": true
+    },
+    {
+      "nfa": 118,
+      "subset": 154,
+      "reduced": 127,
+      "equivalence_product_states": 155,
+      "complete": true
+    },
+    {
+      "nfa": 338,
+      "subset": 246,
+      "reduced": 165,
+      "equivalence_product_states": 247,
+      "complete": true
+    },
+    {
+      "nfa": 312,
+      "subset": 438,
+      "reduced": 375,
+      "equivalence_product_states": 439,
+      "complete": true
+    },
+    {
+      "nfa": 1132,
+      "subset": 808,
+      "reduced": 617,
+      "equivalence_product_states": 809,
+      "complete": true
+    },
+    {
+      "nfa": 829,
+      "subset": 1155,
+      "reduced": 1029,
+      "equivalence_product_states": 1156,
+      "complete": true
+    },
+    {
+      "nfa": 15,
+      "subset": 10,
+      "reduced": 1,
+      "equivalence_product_states": 11,
+      "complete": true
+    }
+  ],
+  "ten_guard_prefix": {
+    "radius": 10,
+    "boundary_counts": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        11
+      ],
+      [
+        11,
+        16
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        17,
+        24
+      ],
+      [
+        24,
+        26
+      ],
+      [
+        26,
+        42
+      ],
+      [
+        42,
+        35
+      ],
+      [
+        35,
+        56
+      ],
+      [
+        56,
+        48
+      ]
+    ],
+    "labeled_edges_checked": 574,
+    "carry_word": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "all_central_choices_succeed": true,
+    "whole_exterior_arithmetic": true
+  },
+  "finite_controls": {
+    "whole_integer_additions": 146,
+    "unrestricted_three_wait_counterexample_guards": 3,
+    "P1_image_three_and_four_wait_sharp_controls": true,
+    "nine_guard_failure_phase": 18,
+    "nine_guard_recovery_image_counterexample": true,
+    "nonpalindromic_sixteen_wait_control": true,
+    "next_prefix_completed": true
+  },
+  "guard_bound_for_g_at_least_3": "p(initial waiting middle) + max(4, floor(g/2)+2)",
+  "next_prefix_guaranteed_from_wait_count": 16,
+  "zero_stripped_output_width_increment_bound": 13,
+  "arbitrary_completed_return_exclusion_asserted": false,
+  "infinite_completed_return_orbit_asserted": false,
+  "certificate": "results/binary_long_gap_reinjection_certificate.json.gz",
+  "certificate_sha256": "71dec45839f161a28509f5387e3e2620fe88f27d272f1e80ef85a11af85ac184"
+}

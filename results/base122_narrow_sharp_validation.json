@@ -1,0 +1,48 @@
+{
+  "status": "base122_narrow_sharp_independently_verified",
+  "checkpoint": "results/entry_checkpoint_verification.json",
+  "checkpoint_sha256": "c4ef5fce7d7a50c4eea17a3922cbeb9cc162b4e0a29446c228b8e4ade7b4f979",
+  "preserved_non_overview_bindings": 3350,
+  "minimum_width": 8,
+  "maximum_consecutive_narrow_maps": 24,
+  "requires_exact_image_language_L": true,
+  "requires_rank_zero": true,
+  "bound_sharp": true,
+  "exclusions": {
+    "starting_heads": 2,
+    "frontier_sizes": [
+      [
+        1,
+        1,
+        2,
+        3,
+        5,
+        10,
+        20,
+        40,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        5,
+        10,
+        20,
+        40,
+        0
+      ]
+    ],
+    "word_occurrences": 163,
+    "complete_endpoint_occurrences": 652
+  },
+  "literal_maps_replayed": 70,
+  "literal_states_replayed": 71,
+  "sharp_initial_narrow_run": 24,
+  "full_broad_lifetime": 70,
+  "new_producer_arithmetic_imported": false,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_narrow_sharp_certificate.json.gz",
+  "certificate_sha256": "62cff883be2c6b1dca84a8893fee36227856a38c2ec1732c0c9a0d810d823f3b"
+}

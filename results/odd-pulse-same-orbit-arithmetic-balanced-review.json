@@ -1,0 +1,66 @@
+{
+  "status": "punctured_balanced_cover_independent_exact_review_passed",
+  "certificate": "results/odd_pulse_balanced_orbit_cover_certificate.json",
+  "certificate_sha256": "257ff27c0b1eefd5d2b49b28bd169b0d87dc54a9a4d6233b32167d3244d75df2",
+  "graph_review": {
+    "endpoint_count": 1953,
+    "safe_atoms": 1024,
+    "complete_safe_graph_edges": 2160,
+    "component_states": 386,
+    "component_edges": 852,
+    "minimum_integer_edge_cost": 0,
+    "atom_zero": [
+      "0",
+      "1/1280"
+    ],
+    "strict_exit_edges": [
+      {
+        "target_atom": 1,
+        "integer_cost": 1
+      },
+      {
+        "target_atom": 2,
+        "integer_cost": 1
+      },
+      {
+        "target_atom": 3,
+        "integer_cost": 1
+      },
+      {
+        "target_atom": 5,
+        "integer_cost": 1
+      }
+    ],
+    "endpoint_denominator_primes": [
+      2,
+      3,
+      5
+    ],
+    "bin_labels_constant_on_entire_atoms": true,
+    "independent_forward_backward_component_computation": true,
+    "certificate_producer_imported": false,
+    "solver_imported": false,
+    "altered_exit_potential_rejected": true
+  },
+  "terminal_composition_review": "All half-orbit phases accounted for.",
+  "short_odd_root_bound": "N>=max(1281,60L+328)",
+  "all_large_qualifying_odd_root_bound": "N>=2^44",
+  "first_pulse_extinct_by_J_minus_1": true,
+  "all_earlier_boundary_histories_included": true,
+  "ordinary_lychrel_existence_asserted": false,
+  "unrestricted_odd_base_extinction_asserted": false,
+  "broad_scan_performed": false,
+  "new_raw_tail_replay_performed": false,
+  "inherited_suites_rerun": false,
+  "source_sha256": {
+    "docs/odd-pulse-same-orbit-arithmetic-balanced-review.md": "25246b2b89675d59977b653164c02289dab413f77aa6b54f0d2fc34499aac3df",
+    "scripts/odd-pulse-same-orbit-arithmetic-balanced-review.py": "50226f09f6914fcf7654d5eef4ab6d782cbd6c94abd99953793d670d2f93645d",
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "docs/odd-pulse-same-orbit-arithmetic-bounds.md": "7f11a943cc89303ed9da845a9cc63b6b49f4ff775c21d1d7ff84b7a7a7d92a79",
+    "results/odd-pulse-same-orbit-arithmetic-controls.json": "1187ea53e8c0ee34e66f1ad89b0aa1f5469128bcf9a8c99295484d66c405cb35",
+    "docs/odd-pulse-antipodal-cutoff.md": "3350792910ea56f51c7011e1732e4f3a541a335582f162435fd35f75d43a1547",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "docs/odd-pulse-robust-interval-union.md": "f6779da90c2a6d240ad33ff1e62f67e828b1b73bfa1bd84fff68072d246c2ec8",
+    "results/odd_pulse_balanced_orbit_cover_certificate.json": "257ff27c0b1eefd5d2b49b28bd169b0d87dc54a9a4d6233b32167d3244d75df2"
+  }
+}

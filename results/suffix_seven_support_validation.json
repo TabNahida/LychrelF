@@ -1,0 +1,3166 @@
+{
+  "status": "complete_seven_edge_support_independently_verified",
+  "imports_new_producer_or_support_module": false,
+  "checkpoint": "results/resolution_checkpoint_verification.json",
+  "checkpoint_sha256": "a4c3fbd3b4ea9b0b521c777ee9eeafef507928d35541f44f866bc3ea7464a2ec",
+  "method": "Raw symbolic affine inputs; reverse signed, transposed prefix-x-lattice support; exact full bit-matrix equality; independent integer scalar counts.",
+  "all_support_bits_compared": true,
+  "bit_transpose_controls": {
+    "single_point_tiles": 4096,
+    "dense_tiles": 16
+  },
+  "batches": [
+    {
+      "parity": "odd",
+      "complete_support_size": 167820093,
+      "d_columns": 4231,
+      "word_multiplicity": 58598883294059,
+      "global_scalar_columns": 353700,
+      "transposed_peak_packed_bytes": 21293236,
+      "canonical_union_bytes": 24457007,
+      "transposed_union_bytes": 25034873,
+      "partitions": [
+        {
+          "mask": 0,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -60466,
+            -2339
+          ],
+          "complete_support_size": 39660800,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21232290,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 368,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22315
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 720,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 173192
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1104,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 272179
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1480,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 373933
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1472,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 403026
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1481,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 435190
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1460,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 441125
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1429,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 429140
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1340,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 399818
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2598,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3056556
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3889,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4616931
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5034,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5916317
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5138,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6307370
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4866,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5902125
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4696,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5572194
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4557,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5292995
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4253,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4641317
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8107,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8349182
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7945,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7737563
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 13946,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21232290
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13352,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17861026
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13345,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16517073
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 13114,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13504629
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11753,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4832203
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22822,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5731343
+            }
+          ]
+        },
+        {
+          "mask": 1,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -27894,
+            27894
+          ],
+          "complete_support_size": 39781689,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21293236,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 371,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22654
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 734,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 176297
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1129,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 277018
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1513,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 380527
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1491,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 408233
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1492,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 439261
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1470,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 444578
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1435,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 431782
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1343,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 401676
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2606,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3070155
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3895,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4636002
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5044,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5940417
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5148,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6331097
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4878,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5921488
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4699,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5589981
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4567,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5308766
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4262,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4655186
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8132,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8374420
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7973,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7759414
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 13996,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21293236
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13398,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17908475
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13363,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16563776
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 13132,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13537588
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11783,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4843855
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22874,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5745833
+            }
+          ]
+        },
+        {
+          "mask": 2,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -27894,
+            24429
+          ],
+          "complete_support_size": 39781689,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21293236,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 371,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22654
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 734,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 176297
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1129,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 277018
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1513,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 380527
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1491,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 408233
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1492,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 439261
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1470,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 444578
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1435,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 431782
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1343,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 401676
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2606,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3070155
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3895,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4636002
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5044,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5940417
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5148,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6331097
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4878,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5921488
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4699,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5589981
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4567,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5308766
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4262,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4655186
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8132,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8374420
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7973,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7759414
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 13996,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21293236
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13398,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17908475
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13363,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16563776
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 13132,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13537588
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11783,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4843855
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22874,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5745833
+            }
+          ]
+        },
+        {
+          "mask": 3,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            4678,
+            54662
+          ],
+          "complete_support_size": 39739740,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21276134,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 371,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22574
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 728,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 175604
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1118,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 275981
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1503,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 378959
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1487,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 407043
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1489,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 438293
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1466,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 443669
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1435,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 431146
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1340,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 401229
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2605,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3067012
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3891,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4631961
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5039,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5934824
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5143,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6325613
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4872,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5916965
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4686,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5585612
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4561,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5304957
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4256,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4651414
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8130,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8367724
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7977,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7753812
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 13995,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21276134
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13397,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17895827
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13344,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16548339
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 13113,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13532053
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11765,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4842750
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22850,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5744042
+            }
+          ]
+        },
+        {
+          "mask": 4,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -51110,
+            -25555
+          ],
+          "complete_support_size": 39720307,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21245990,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 370,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22448
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 726,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 174493
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1115,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 274258
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1493,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 376646
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1482,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 405185
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1487,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 436899
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1465,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 442523
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1432,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 430205
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1342,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 400623
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2607,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3062267
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3887,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4625013
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5028,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5926971
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5132,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6318048
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4867,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5910633
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4669,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5580379
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4569,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5299415
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4269,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4645661
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8145,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8356985
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7997,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7743887
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 14005,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21245990
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13427,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17869625
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13221,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16537492
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 12990,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13527657
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11771,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4836932
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22758,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5735543
+            }
+          ]
+        },
+        {
+          "mask": 5,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -18538,
+            4678
+          ],
+          "complete_support_size": 39768258,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21283430,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 371,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22673
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 732,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 176447
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1125,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 277264
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1514,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 380962
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1495,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 408507
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1493,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 439509
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1468,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 444630
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1436,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 431935
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1347,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 401777
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2611,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3070793
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3888,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4637528
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5030,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5941889
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5134,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6332679
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4868,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5922508
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4670,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5590963
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4570,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5309166
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4271,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4654215
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8146,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8372507
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7995,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7757572
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 14008,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21283430
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13430,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17899087
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13229,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16557817
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 12998,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13547335
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11789,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4843813
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22782,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5742781
+            }
+          ]
+        },
+        {
+          "mask": 6,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            -18538,
+            1213
+          ],
+          "complete_support_size": 39768258,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21283430,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 371,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22673
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 732,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 176447
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1125,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 277264
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1514,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 380962
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1495,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 408507
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1493,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 439509
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1468,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 444630
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1436,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 431935
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1347,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 401777
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2611,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3070793
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3888,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4637528
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5030,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5941889
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5134,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6332679
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4868,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5922508
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4670,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5590963
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4570,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5309166
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4271,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4654215
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8146,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8372507
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7995,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7757572
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 14008,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21283430
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13430,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17899087
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13229,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16557817
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 12998,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13547335
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11789,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4843813
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22782,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5742781
+            }
+          ]
+        },
+        {
+          "mask": 7,
+          "conditioned_baseline": [
+            -39589,
+            60466,
+            14034,
+            31446
+          ],
+          "complete_support_size": 39727316,
+          "final_x_lattice_step": 2,
+          "peak_packed_frontier_bytes": 21248553,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 1,
+              "x_lattice_step": 4096,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 4,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 6,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 10
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 7,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 92
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 22,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 146
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 30,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 216
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 38,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 290
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 394
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 52,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 472
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 54,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 544
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 61,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 650
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 122,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 5044
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 190,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7964
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 258,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 11434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 282,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13514
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 306,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16476
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 324,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18438
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 338,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 20100
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 370,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22479
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 726,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 174719
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 1115,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 274609
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 1495,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 377153
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 1482,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 405609
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1487,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 437191
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 1464,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 442788
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 1433,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 430468
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 1343,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 400760
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2607,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 3063338
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 3885,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4626710
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 5028,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5928695
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 5132,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 6319661
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4865,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5911850
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 4670,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5581391
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 4566,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5300319
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 4269,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4646254
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 8144,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8358432
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7986,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7745254
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 13990,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 2,
+              "packed_support_bytes": 21248553
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 13422,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 17872587
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 13212,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 16540505
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 12981,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13530334
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 11774,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4837680
+            },
+            {
+              "stage": 47,
+              "retained_y_rows": 22745,
+              "x_lattice_step": 2,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5735527
+            }
+          ]
+        }
+      ],
+      "arithmetic_bounds": {
+        "Q_constant_A": 8388608,
+        "absolute_Q_interval_bound": 12430619410,
+        "trial_factor_limit": 111492,
+        "r_range": [
+          -2115,
+          2115
+        ],
+        "u_range": [
+          -26637,
+          24960
+        ],
+        "e_range": [
+          -365321,
+          395070
+        ]
+      }
+    },
+    {
+      "parity": "even",
+      "complete_support_size": 37639011,
+      "d_columns": 2115,
+      "word_multiplicity": 3672700489419,
+      "global_scalar_columns": 165660,
+      "transposed_peak_packed_bytes": 18946742,
+      "canonical_union_bytes": 5535262,
+      "transposed_union_bytes": 5626804,
+      "partitions": [
+        {
+          "mask": 0,
+          "conditioned_baseline": [
+            30233,
+            4678,
+            -4678,
+            8143
+          ],
+          "complete_support_size": 37639011,
+          "final_x_lattice_step": 1,
+          "peak_packed_frontier_bytes": 18946742,
+          "stages": [
+            {
+              "stage": 1,
+              "retained_y_rows": 2,
+              "x_lattice_step": 7168,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 2,
+              "retained_y_rows": 2,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 7,
+              "packed_support_bytes": 2
+            },
+            {
+              "stage": 3,
+              "retained_y_rows": 3,
+              "x_lattice_step": 1024,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3
+            },
+            {
+              "stage": 4,
+              "retained_y_rows": 6,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 8
+            },
+            {
+              "stage": 5,
+              "retained_y_rows": 10,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 14
+            },
+            {
+              "stage": 6,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 22
+            },
+            {
+              "stage": 7,
+              "retained_y_rows": 14,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 36
+            },
+            {
+              "stage": 8,
+              "retained_y_rows": 16,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 54
+            },
+            {
+              "stage": 9,
+              "retained_y_rows": 18,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 68
+            },
+            {
+              "stage": 10,
+              "retained_y_rows": 20,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 78
+            },
+            {
+              "stage": 11,
+              "retained_y_rows": 23,
+              "x_lattice_step": 256,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 99
+            },
+            {
+              "stage": 12,
+              "retained_y_rows": 46,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 730
+            },
+            {
+              "stage": 13,
+              "retained_y_rows": 72,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1224
+            },
+            {
+              "stage": 14,
+              "retained_y_rows": 98,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1730
+            },
+            {
+              "stage": 15,
+              "retained_y_rows": 106,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 2136
+            },
+            {
+              "stage": 16,
+              "retained_y_rows": 120,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 2700
+            },
+            {
+              "stage": 17,
+              "retained_y_rows": 130,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3066
+            },
+            {
+              "stage": 18,
+              "retained_y_rows": 136,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 3434
+            },
+            {
+              "stage": 19,
+              "retained_y_rows": 141,
+              "x_lattice_step": 64,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 4004
+            },
+            {
+              "stage": 20,
+              "retained_y_rows": 282,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 31642
+            },
+            {
+              "stage": 21,
+              "retained_y_rows": 428,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 49832
+            },
+            {
+              "stage": 22,
+              "retained_y_rows": 574,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 68024
+            },
+            {
+              "stage": 23,
+              "retained_y_rows": 630,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 78108
+            },
+            {
+              "stage": 24,
+              "retained_y_rows": 684,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 89048
+            },
+            {
+              "stage": 25,
+              "retained_y_rows": 722,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 97130
+            },
+            {
+              "stage": 26,
+              "retained_y_rows": 732,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 103358
+            },
+            {
+              "stage": 27,
+              "retained_y_rows": 745,
+              "x_lattice_step": 16,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 113660
+            },
+            {
+              "stage": 28,
+              "retained_y_rows": 1423,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 853623
+            },
+            {
+              "stage": 29,
+              "retained_y_rows": 2075,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1246849
+            },
+            {
+              "stage": 30,
+              "retained_y_rows": 2707,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1642145
+            },
+            {
+              "stage": 31,
+              "retained_y_rows": 2594,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1542683
+            },
+            {
+              "stage": 32,
+              "retained_y_rows": 2509,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1491282
+            },
+            {
+              "stage": 33,
+              "retained_y_rows": 2545,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1552266
+            },
+            {
+              "stage": 34,
+              "retained_y_rows": 2532,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1559625
+            },
+            {
+              "stage": 35,
+              "retained_y_rows": 2504,
+              "x_lattice_step": 4,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 1548353
+            },
+            {
+              "stage": 36,
+              "retained_y_rows": 4539,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 4,
+              "packed_support_bytes": 10364620
+            },
+            {
+              "stage": 37,
+              "retained_y_rows": 6552,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 14471886
+            },
+            {
+              "stage": 38,
+              "retained_y_rows": 8642,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 18946742
+            },
+            {
+              "stage": 39,
+              "retained_y_rows": 7763,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 15098161
+            },
+            {
+              "stage": 40,
+              "retained_y_rows": 7686,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 14315204
+            },
+            {
+              "stage": 41,
+              "retained_y_rows": 7638,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 13740522
+            },
+            {
+              "stage": 42,
+              "retained_y_rows": 7315,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 12041420
+            },
+            {
+              "stage": 43,
+              "retained_y_rows": 6675,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 8234387
+            },
+            {
+              "stage": 44,
+              "retained_y_rows": 12985,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 14655917
+            },
+            {
+              "stage": 45,
+              "retained_y_rows": 11765,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 7081437
+            },
+            {
+              "stage": 46,
+              "retained_y_rows": 21825,
+              "x_lattice_step": 1,
+              "bit_expansion_factor": 1,
+              "packed_support_bytes": 5477803
+            }
+          ]
+        }
+      ],
+      "arithmetic_bounds": {
+        "Q_constant_A": 2097152,
+        "absolute_Q_interval_bound": 2555071795,
+        "trial_factor_limit": 50547,
+        "r_range": [
+          -1057,
+          1057
+        ],
+        "u_range": [
+          -12249,
+          11130
+        ],
+        "e_range": [
+          -175445,
+          169324
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "support_size": 205459104,
+    "word_multiplicity": 62271583783478,
+    "all_word_assignments": 1196268651020288
+  },
+  "packed_frontier_cap_bytes": 33554432,
+  "scope": "Complete seven-edge nonpositive support and all band word totals; no integer-center or digit classification.",
+  "sources_sha256": {
+    "results/suffix_seven_support.json.gz": "c56365686b45ec2a2f6428227283fe4d70181986915c16ca5e03a5ba2505bec9",
+    "results/resolution_checkpoint_verification.json": "a4c3fbd3b4ea9b0b521c777ee9eeafef507928d35541f44f866bc3ea7464a2ec",
+    "scripts/validate_suffix_seven_support.py": "82b8d74b2cfb8774dccfc1a7bf90f071778efd291028591ea743b2a2d72c5e27",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "docs/suffix-seven-support.md": "6016d68b98f575bccd952ac7479f6e32e4d4895f7a5255994b50a9eb5dafa701"
+  }
+}

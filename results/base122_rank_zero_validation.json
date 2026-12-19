@@ -1,0 +1,45 @@
+{
+  "status": "base122_rank_zero_independently_verified",
+  "coarse_graph": {
+    "vertices": 492,
+    "labelled_endpoints": 2034,
+    "edges": 725,
+    "expansions": 2,
+    "cyclic_components": 1,
+    "cyclic_vertices": 159,
+    "infinite_path_vertices": 474,
+    "maximum_first_entry_maps": 20,
+    "branch_maxima": [
+      null,
+      26,
+      null,
+      7
+    ]
+  },
+  "refined_graph": {
+    "vertices": 738,
+    "labelled_endpoints": 3510,
+    "edges": 1247,
+    "expansions": 6,
+    "cyclic_components": 1,
+    "cyclic_vertices": 404,
+    "infinite_path_vertices": 720,
+    "maximum_first_entry_maps": 20,
+    "branch_maxima": [
+      10,
+      26,
+      10,
+      7
+    ]
+  },
+  "sharp_seven_narrow_literal_trace_verified": true,
+  "new_producer_arithmetic_imported": false,
+  "necessary_prefix_quotient_only": true,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_rank_zero_certificate.json.gz",
+  "certificate_sha256": "366988b791d847a0c6dd22f160a8f04913664ef6a9506406df5d6c97e26d12b3",
+  "checkpoint": "results/ancestry_checkpoint_verification.json",
+  "checkpoint_sha256": "0d8aa378323b3cd5f47762c8a2a0854c0653da2178a663cf9d7feb7c6ea40aed",
+  "preserved_non_overview_bindings": 3292
+}

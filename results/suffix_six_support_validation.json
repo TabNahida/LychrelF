@@ -1,0 +1,46 @@
+{
+  "status": "complete_six_edge_support_independently_verified",
+  "imports_six_edge_producer_or_support_module": false,
+  "checkpoint": "results/frontier_checkpoint_verification.json",
+  "checkpoint_sha256": "9ba53290d8cd0243bb136b26055c046fcad92251ef6ee878e71df782b5f73454",
+  "method": "Transposed signed Boolean fibres in reverse original order, complete point containment and equal cardinality, independent scalar integer word counts, and exact supporting-halfplane envelope checks.",
+  "batches": [
+    {
+      "parity": "odd",
+      "complete_support_size": 8752356,
+      "complete_d_column_word_counts": 1057,
+      "word_multiplicity": 248073274489,
+      "transposed_peak_packed_bytes": 3936432,
+      "positive_norm_columns_checked": 81187,
+      "convex_norm_base_bound": 106009,
+      "complete_reachable_d_columns": 74674,
+      "exact_extrema_positive_columns_checked": 73617,
+      "exact_extrema_norm_base_bound": 96963
+    },
+    {
+      "parity": "even",
+      "complete_support_size": 1966651,
+      "complete_d_column_word_counts": 529,
+      "word_multiplicity": 15914205417,
+      "transposed_peak_packed_bytes": 896841,
+      "positive_norm_columns_checked": 36633,
+      "convex_norm_base_bound": 15348,
+      "complete_reachable_d_columns": 33754,
+      "exact_extrema_positive_columns_checked": 33225,
+      "exact_extrema_norm_base_bound": 14529
+    }
+  ],
+  "totals": {
+    "support_size": 10719007,
+    "word_multiplicity": 263987479906,
+    "all_word_assignments": 4672924418048
+  },
+  "scope": "Every supported form and every d-column word total is checked. Individual form multiplicities and integer-center acceptance are not claimed.",
+  "sources_sha256": {
+    "results/suffix_six_support.json.gz": "bb5e95556b787abd28df9e8003486480cdd78af1cb01f96471b6c069d177e9ed",
+    "results/frontier_checkpoint_verification.json": "9ba53290d8cd0243bb136b26055c046fcad92251ef6ee878e71df782b5f73454",
+    "scripts/validate_suffix_six_support.py": "253255288610ec3a9ad6b25746d149313a7dc379490af3c3c7cfdef9ede437ee",
+    "scripts/validate_dyadic_four_suffixes.py": "12919ee1f246e21f0fd64b123c5a21a940fa34471cc9897c17b38336439c160f",
+    "scripts/validate_dyadic_five_suffixes.py": "ed27a78af30ab3d51cf030fa3d4e091e97ee42bf1e9ba7a86f019870afceb004"
+  }
+}

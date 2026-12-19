@@ -1,0 +1,107 @@
+{
+  "status": "independent_residual_arithmetic_and_family_review_passed",
+  "classification": {
+    "counts": {
+      "gcd_pairs": 2002,
+      "nontrivial": 527,
+      "divisors": 1680,
+      "congruence": 335,
+      "exact_order": 101,
+      "odd_root": 60,
+      "positive": 9
+    },
+    "prime_certificates_checked": 184,
+    "accepted_moduli": [
+      6661,
+      8389,
+      9829,
+      11701,
+      20101,
+      23269,
+      57781,
+      82021,
+      484069
+    ],
+    "minimum_qualifying_odd_root_order": 1284
+  },
+  "finite_windows": [
+    {
+      "N": 6661,
+      "t": 10,
+      "radial_lower": 729,
+      "radial_upper": 1194
+    },
+    {
+      "N": 8389,
+      "t": 12,
+      "radial_lower": 919,
+      "radial_upper": 1504
+    },
+    {
+      "N": 9829,
+      "t": 30,
+      "radial_lower": 1080,
+      "radial_upper": 1761
+    },
+    {
+      "N": 11701,
+      "t": 22,
+      "radial_lower": 1283,
+      "radial_upper": 2098
+    },
+    {
+      "N": 20101,
+      "t": 12,
+      "radial_lower": 2200,
+      "radial_upper": 3608
+    },
+    {
+      "N": 23269,
+      "t": 12,
+      "radial_lower": 2546,
+      "radial_upper": 4178
+    },
+    {
+      "N": 57781,
+      "t": 16,
+      "radial_lower": 6322,
+      "radial_upper": 10379
+    },
+    {
+      "N": 82021,
+      "t": 14,
+      "radial_lower": 8973,
+      "radial_upper": 14734
+    },
+    {
+      "N": 484069,
+      "t": 20,
+      "radial_lower": 52948,
+      "radial_upper": 86977
+    }
+  ],
+  "family": {
+    "local_prime_certificates": 2,
+    "subcutoff_windows": 2,
+    "odd_part_CRT_counterexample_checked": true
+  },
+  "author_source_bindings_checked": 10,
+  "authored_classifier_imported": false,
+  "historical_suites_or_broad_modulus_scan_rerun": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "source_sha256": {
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-four-column-paired-endpoints.md": "8303631cca9f25a07195ca5d32d7ed8da51104ecbda366831adccc7742e5d01b",
+    "docs/odd-pulse-local-phase-arithmetic.md": "6245642af9487ff27094db6090292b21e122d84527804ca6e4c9b3cef0ea86b2",
+    "docs/odd-pulse-residual-arithmetic.md": "81b0d3c0b43ee4b69565f615265931f1883623f56569fafe3d94b708cd28c6cc",
+    "docs/odd-pulse-short-memory-fatal-words.md": "2b1916e552035908ab0bbab419c498709e164ac4c28122031d7ce9722fb7650c",
+    "results/balanced_pulse_checkpoint_verification.json": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+    "results/odd_pulse_balanced_orbit_cover.json": "3822e9422b8e62f98770933994907bbf687193c80ef1a2bdc7b1a34d9927da59",
+    "scripts/odd-pulse-residual-arithmetic-controls.py": "0ffac29be90ced1d8862e76759c2e4cceea421c4721a80882ba3bdbb388a430a",
+    "results/odd-pulse-residual-arithmetic-controls.json": "db141284d9fabfe3a565745352537cd5d25f8c4adb3a89976d2ad718b0e69eb0",
+    "docs/odd-pulse-residual-arithmetic-review.md": "eee646a1d58507768eb83a558487ccf5d0756bb838fe42d3fb382829f1cddf67",
+    "scripts/review_odd_pulse_residual_arithmetic.py": "3f23f71c007534fac6010828532092447d3514403888458f0e154c4a8948b621"
+  }
+}

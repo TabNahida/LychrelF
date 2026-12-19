@@ -1,0 +1,37 @@
+{
+  "status": "base767_sharp_delay_independently_verified",
+  "checkpoint": "results/structure_checkpoint_verification.json",
+  "checkpoint_sha256": "d00bbeb7ad1c6141a5f30bfbfe732e7a8e75446b03598ed45eff84874b951203",
+  "preserved_non_overview_bindings": 1315,
+  "family": {
+    "complete_prefix_layers": 67,
+    "terminal_prefix_stacks": 8,
+    "unary_layer_sizes": [
+      8,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "unary_fixed_point_begins_at_pair_count": 4
+  },
+  "minimal_width": {
+    "source_width": 132,
+    "first_entry_counts_at_times_zero_through_three": [
+      1,
+      46116860184273879039,
+      23058430092136939520,
+      0
+    ],
+    "certificate_nodes": 772
+  },
+  "literal_controls": 10,
+  "imports_producer_arithmetic": false,
+  "arbitrarily_large_widths_first_enter_S_at_time_three": true,
+  "minimum_width_realizing_first_S_entry_at_time_three": 133,
+  "infinite_Q_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base767_sharp_delay_certificate.json.gz",
+  "certificate_sha256": "56d1d50015f5ca9ac71261bdb0655ff7d6643f78d98bcffe2af426453f084ef6"
+}

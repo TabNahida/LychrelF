@@ -1,0 +1,1104 @@
+{
+  "experiment": "core_return_for_additional_outer_family_bases",
+  "bases": [
+    92,
+    380,
+    1532
+  ],
+  "family_formula": "b_m=3*2**(2*m-1)-4",
+  "family_indices_checked": [
+    3,
+    4,
+    5
+  ],
+  "all_family_indices_checked": false,
+  "extrapolation_to_other_family_members": false,
+  "core_width_bound": null,
+  "rows": [
+    {
+      "base": 92,
+      "status": "no_four_step_core_return_at_any_width",
+      "scope": "all fixed core widths ell >= 1 for two defined core-map applications and exact (b-1) W 0 return",
+      "state_fields": [
+        "previous_low_w",
+        "previous_high_f",
+        "c_low",
+        "c_high",
+        "d_low",
+        "d_high",
+        "e_low",
+        "e_high",
+        "h_low",
+        "h_high"
+      ],
+      "state_bound": 2166784,
+      "initial_states": [
+        [
+          0,
+          91,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          23,
+          45,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          23,
+          46,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          46,
+          91,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "reachable_state_count": 8,
+      "edge_count": 8,
+      "coaccessible_state_count": 0,
+      "odd_center_accepting_state_count": 0,
+      "even_center_accepting_edge_count": 0,
+      "states": [
+        {
+          "state": [
+            0,
+            91,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                0,
+                91,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 0,
+              "high_w_digit": 91,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                23,
+                45,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 23,
+              "high_w_digit": 91,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                23,
+                46,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 23,
+              "high_w_digit": 91,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                46,
+                91,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 46,
+              "high_w_digit": 91,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            23,
+            45,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            23,
+            46,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            46,
+            91,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                57,
+                22,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 57,
+              "high_w_digit": 45,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                57,
+                23,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 57,
+              "high_w_digit": 45,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                56,
+                22,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 56,
+              "high_w_digit": 46,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                56,
+                23,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 56,
+              "high_w_digit": 46,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            56,
+            22,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            56,
+            23,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            57,
+            22,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            57,
+            23,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        }
+      ],
+      "representative_accepting_witnesses": []
+    },
+    {
+      "base": 380,
+      "status": "no_four_step_core_return_at_any_width",
+      "scope": "all fixed core widths ell >= 1 for two defined core-map applications and exact (b-1) W 0 return",
+      "state_fields": [
+        "previous_low_w",
+        "previous_high_f",
+        "c_low",
+        "c_high",
+        "d_low",
+        "d_high",
+        "e_low",
+        "e_high",
+        "h_low",
+        "h_high"
+      ],
+      "state_bound": 36966400,
+      "initial_states": [
+        [
+          0,
+          379,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          95,
+          189,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          95,
+          190,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          190,
+          379,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "reachable_state_count": 8,
+      "edge_count": 8,
+      "coaccessible_state_count": 0,
+      "odd_center_accepting_state_count": 0,
+      "even_center_accepting_edge_count": 0,
+      "states": [
+        {
+          "state": [
+            0,
+            379,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                0,
+                379,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 0,
+              "high_w_digit": 379,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                95,
+                189,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 95,
+              "high_w_digit": 379,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                95,
+                190,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 95,
+              "high_w_digit": 379,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                190,
+                379,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 190,
+              "high_w_digit": 379,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            95,
+            189,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            95,
+            190,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            190,
+            379,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                237,
+                94,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 237,
+              "high_w_digit": 189,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                237,
+                95,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 237,
+              "high_w_digit": 189,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                236,
+                94,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 236,
+              "high_w_digit": 190,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                236,
+                95,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 236,
+              "high_w_digit": 190,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            236,
+            94,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            236,
+            95,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            237,
+            94,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            237,
+            95,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        }
+      ],
+      "representative_accepting_witnesses": []
+    },
+    {
+      "base": 1532,
+      "status": "no_four_step_core_return_at_any_width",
+      "scope": "all fixed core widths ell >= 1 for two defined core-map applications and exact (b-1) W 0 return",
+      "state_fields": [
+        "previous_low_w",
+        "previous_high_f",
+        "c_low",
+        "c_high",
+        "d_low",
+        "d_high",
+        "e_low",
+        "e_high",
+        "h_low",
+        "h_high"
+      ],
+      "state_bound": 600838144,
+      "initial_states": [
+        [
+          0,
+          1531,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          383,
+          765,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          383,
+          766,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          766,
+          1531,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      ],
+      "reachable_state_count": 8,
+      "edge_count": 8,
+      "coaccessible_state_count": 0,
+      "odd_center_accepting_state_count": 0,
+      "even_center_accepting_edge_count": 0,
+      "states": [
+        {
+          "state": [
+            0,
+            1531,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                0,
+                1531,
+                0,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 0,
+              "high_w_digit": 1531,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                383,
+                765,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 383,
+              "high_w_digit": 1531,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                383,
+                766,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 383,
+              "high_w_digit": 1531,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                766,
+                1531,
+                1,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              "low_w_digit": 766,
+              "high_w_digit": 1531,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            383,
+            765,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            383,
+            766,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            766,
+            1531,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": [
+            {
+              "target": [
+                957,
+                382,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 957,
+              "high_w_digit": 765,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                957,
+                383,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                0
+              ],
+              "low_w_digit": 957,
+              "high_w_digit": 765,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                956,
+                382,
+                1,
+                1,
+                0,
+                0,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 956,
+              "high_w_digit": 766,
+              "even_center_accepting": false
+            },
+            {
+              "target": [
+                956,
+                383,
+                1,
+                1,
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+              ],
+              "low_w_digit": 956,
+              "high_w_digit": 766,
+              "even_center_accepting": false
+            }
+          ]
+        },
+        {
+          "state": [
+            956,
+            382,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            956,
+            383,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            957,
+            382,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        },
+        {
+          "state": [
+            957,
+            383,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "odd_center_accepting": false,
+          "can_reach_acceptance": false,
+          "edges": []
+        }
+      ],
+      "representative_accepting_witnesses": []
+    }
+  ],
+  "scope": "the exact two-core-map return only; no longer-cycle exclusion",
+  "proof_document": "docs/selected-outer-family-core-returns.md",
+  "reproduction_command": "python3 scripts/probe_outer_family_core_returns.py",
+  "independent_validation": [
+    {
+      "base": 92,
+      "initial_state_set_reconstructed": true,
+      "transition_sets_reconstructed_by_256_carry_assignments": 8,
+      "reachable_graph_reconstructed": true,
+      "coaccessible_graph_reconstructed": true,
+      "accepting_state_or_edge_found": false
+    },
+    {
+      "base": 380,
+      "initial_state_set_reconstructed": true,
+      "transition_sets_reconstructed_by_256_carry_assignments": 8,
+      "reachable_graph_reconstructed": true,
+      "coaccessible_graph_reconstructed": true,
+      "accepting_state_or_edge_found": false
+    },
+    {
+      "base": 1532,
+      "initial_state_set_reconstructed": true,
+      "transition_sets_reconstructed_by_256_carry_assignments": 8,
+      "reachable_graph_reconstructed": true,
+      "coaccessible_graph_reconstructed": true,
+      "accepting_state_or_edge_found": false
+    }
+  ],
+  "limitations": [
+    "Only the three listed bases were checked; the infinite base family is not classified.",
+    "The all-width conclusion is supplied by the complete finite folded graph, not a core-width scan.",
+    "Other core return periods or transformations remain possible.",
+    "No Lychrel nonexistence statement follows from this restricted core obstruction."
+  ]
+}

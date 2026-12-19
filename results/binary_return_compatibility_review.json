@@ -1,0 +1,237 @@
+{
+  "status": "binary_return_compatibility_review_passed_with_shallow_depth_qualification",
+  "main_result_defect_found": false,
+  "qualification": "The literal low-block-equals-six characterization requires depth >= 3. All actual saved normalized-return endpoints satisfy this.",
+  "shallow_depth_examples": [
+    {
+      "integer": 14,
+      "formula_depth": 2,
+      "literal_low_six_disjoint_depth": null
+    },
+    {
+      "integer": 62,
+      "formula_depth": 2,
+      "literal_low_six_disjoint_depth": null
+    }
+  ],
+  "whole_return": {
+    "compatible": true,
+    "additions": 24,
+    "final": "13194577772550"
+  },
+  "immediate_repeat": {
+    "compatible": false,
+    "failure_step": 21,
+    "source_integer": "216997828148650365"
+  },
+  "new_reset_controls": {
+    "new_exterior_widths": [
+      4,
+      5,
+      6,
+      9,
+      15,
+      31,
+      63,
+      129,
+      257
+    ],
+    "families": 2,
+    "additions": 72
+  },
+  "minimum_search_candidates_replayed": 17644,
+  "actual_trajectory": {
+    "additions": 4096,
+    "palindromes": 0,
+    "final_bits": 2374,
+    "full_normalized_segment_words_checked": 18,
+    "mandatory_second_overflows_checked": 508,
+    "literal_disjoint_depth_checks": [
+      [
+        0,
+        9
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        34,
+        15
+      ],
+      [
+        34,
+        15
+      ],
+      [
+        59,
+        17
+      ],
+      [
+        59,
+        17
+      ],
+      [
+        84,
+        17
+      ],
+      [
+        84,
+        17
+      ],
+      [
+        106,
+        15
+      ],
+      [
+        106,
+        15
+      ],
+      [
+        131,
+        17
+      ],
+      [
+        131,
+        17
+      ],
+      [
+        163,
+        20
+      ],
+      [
+        163,
+        20
+      ],
+      [
+        195,
+        20
+      ],
+      [
+        195,
+        20
+      ],
+      [
+        211,
+        12
+      ],
+      [
+        211,
+        12
+      ],
+      [
+        231,
+        14
+      ],
+      [
+        231,
+        14
+      ],
+      [
+        248,
+        13
+      ],
+      [
+        248,
+        13
+      ],
+      [
+        268,
+        14
+      ],
+      [
+        268,
+        14
+      ],
+      [
+        290,
+        15
+      ],
+      [
+        290,
+        15
+      ],
+      [
+        383,
+        51
+      ],
+      [
+        383,
+        51
+      ],
+      [
+        448,
+        37
+      ],
+      [
+        448,
+        37
+      ],
+      [
+        475,
+        18
+      ],
+      [
+        475,
+        18
+      ],
+      [
+        496,
+        15
+      ],
+      [
+        496,
+        15
+      ],
+      [
+        508,
+        9
+      ]
+    ],
+    "counterexamples": [
+      {
+        "start_pair": 12,
+        "next_pair": 34,
+        "start_integer": "13194577772550",
+        "next_integer": "885473268151726571526",
+        "start_depth": 15,
+        "next_depth": 15,
+        "full_overflow_word": "11011101111101010101010101010101010101010101"
+      },
+      {
+        "start_pair": 84,
+        "next_pair": 106,
+        "start_integer": "255213113824729109536346965459506954246",
+        "next_integer": "17127538382408550615315932575945860840851177478",
+        "start_depth": 17,
+        "next_depth": 15,
+        "full_overflow_word": "11011101111101010101010101010101010101010101"
+      }
+    ],
+    "first_normalized_failure_addition": 1023
+  },
+  "historical_width8_to12_negative_searches_replayed": false,
+  "scope": "Exact finite-middle iff and uniform reset reviewed; actual returns and bounded search replayed. No infinite compatibility or Lychrel existence is inferred.",
+  "source_sha256": {
+    "docs/binary-buffer-return-review.md": "eafd983393bd15de0a1ee6a826b87b75b0451a0f52249cf3c4001821eabf5a79",
+    "docs/binary-buffer-return.md": "74833163d84525e0ce660a5a75bdd4cfc57477cfcd898be4c2add70a3d9f1ad9",
+    "docs/binary-return-compatibility-review.md": "55baafe9f780d6d0e9928ff8f553d82572fc6bb3b14c54ee008d94b2aa092d78",
+    "docs/binary-return-compatibility.md": "c379bebefc727a0e2e01ef78cf9f5ff486c36f2acd6cd245c4a6c28f54385fe9",
+    "lychrelf/binary_buffer_return.py": "0833b7e85d18db2f641e216d72705d323f96fd58cf65b2a2545e3ceeb5e7e67f",
+    "lychrelf/binary_return_compatibility.py": "70847aedbfdd4fb92a7d769805d21f361d9100282ac2e648b5d146926a22adab",
+    "lychrelf/binary_zero_buffer.py": "0ae5e0129f16c80de6ab5990730d18ff3e9f6cc6586ad105bb9a705ca9de449d",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "results/binary_buffer_return_certificate.json": "7f808eb1b55d9e9fb0b14869a571907f77b84e11e2f500832dfd55fb0a34c742",
+    "results/binary_buffer_return_review.json": "01bed830c043407fbc3cb2356165ad13b09db8f3dcf586c678b459e9423b4483",
+    "results/binary_return_compatibility_certificate.json": "dba2285a2d1d473665c0eaafc51ed198af039602d8edc06d86443bbf40e19cab",
+    "results/binary_return_compatibility_validation.json": "ba5be1df5f511f98ef52fdab7f4ebe82955dcd1c5681298a877d90d932f0813a",
+    "scripts/certify_binary_return_compatibility.py": "a5a1deb50b24bab119ad9b89998b6e66f4491172c7235e47ff08f789433a7f87",
+    "scripts/review_binary_return_compatibility.py": "56f9d3812999d902832477d97f2a16ccb5b81a9434ebf4a5ec7e259e5fcc6284",
+    "scripts/validate_binary_return_compatibility.py": "dd41f80847c93b0554028e57e39bceccf65066952c6ee389c43c2adec3b8a747",
+    "tests/test_binary_return_compatibility.py": "02511c2df2cd7db7537cae8812f12792ba15a83598512bd7af47d58983bc3feb"
+  }
+}

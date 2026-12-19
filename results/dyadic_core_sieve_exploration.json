@@ -1,0 +1,3237 @@
+{
+  "status": "bounded_full_domain_scan_with_explicit_per_class_status",
+  "rows": [
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 8,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 486,
+      "edge_count": 2005,
+      "accepted_bases": [
+        2,
+        26,
+        50,
+        146
+      ],
+      "pending_source_count": 1516,
+      "singleton_states": 19
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 8,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2015,
+      "expanded_sources": 528,
+      "edge_count": 2018,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1487,
+      "singleton_states": 45
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 16,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2001,
+      "expanded_sources": 479,
+      "edge_count": 2004,
+      "accepted_bases": [
+        2,
+        50,
+        146
+      ],
+      "pending_source_count": 1522,
+      "singleton_states": 17
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 16,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2010,
+      "expanded_sources": 549,
+      "edge_count": 2014,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1461,
+      "singleton_states": 64
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 10,
+        "modulus": 16,
+        "minimum_base": 10,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 524,
+      "edge_count": 2011,
+      "accepted_bases": [
+        26
+      ],
+      "pending_source_count": 1484,
+      "singleton_states": 6
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 14,
+        "modulus": 16,
+        "minimum_base": 14,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2011,
+      "expanded_sources": 509,
+      "edge_count": 2011,
+      "accepted_bases": [],
+      "pending_source_count": 1502,
+      "singleton_states": 3
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 32,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2009,
+      "expanded_sources": 512,
+      "edge_count": 2013,
+      "accepted_bases": [
+        2,
+        482
+      ],
+      "pending_source_count": 1497,
+      "singleton_states": 25
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 32,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2015,
+      "expanded_sources": 545,
+      "edge_count": 2021,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1470,
+      "singleton_states": 58
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 10,
+        "modulus": 32,
+        "minimum_base": 10,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 40,
+      "expanded_sources": 40,
+      "edge_count": 40,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 4
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 14,
+        "modulus": 32,
+        "minimum_base": 14,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 31,
+      "expanded_sources": 31,
+      "edge_count": 31,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 3
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 18,
+        "modulus": 32,
+        "minimum_base": 18,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 475,
+      "edge_count": 2002,
+      "accepted_bases": [
+        50,
+        146
+      ],
+      "pending_source_count": 1527,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 22,
+        "modulus": 32,
+        "minimum_base": 22,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 528,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1480,
+      "singleton_states": 26
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 26,
+        "modulus": 32,
+        "minimum_base": 26,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 501,
+      "edge_count": 2003,
+      "accepted_bases": [
+        26
+      ],
+      "pending_source_count": 1499,
+      "singleton_states": 2
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 30,
+        "modulus": 32,
+        "minimum_base": 30,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 495,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1517,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 64,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 526,
+      "edge_count": 2012,
+      "accepted_bases": [
+        2
+      ],
+      "pending_source_count": 1478,
+      "singleton_states": 35
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 64,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2006,
+      "expanded_sources": 519,
+      "edge_count": 2012,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1487,
+      "singleton_states": 32
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 10,
+        "modulus": 64,
+        "minimum_base": 10,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 36,
+      "expanded_sources": 36,
+      "edge_count": 36,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 4
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 14,
+        "modulus": 64,
+        "minimum_base": 14,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 27,
+      "expanded_sources": 27,
+      "edge_count": 27,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 3
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 18,
+        "modulus": 64,
+        "minimum_base": 18,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2006,
+      "expanded_sources": 509,
+      "edge_count": 2006,
+      "accepted_bases": [
+        146
+      ],
+      "pending_source_count": 1497,
+      "singleton_states": 6
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 22,
+        "modulus": 64,
+        "minimum_base": 22,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 56,
+      "expanded_sources": 56,
+      "edge_count": 56,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 24
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 26,
+        "modulus": 64,
+        "minimum_base": 26,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 525,
+      "edge_count": 2005,
+      "accepted_bases": [
+        26
+      ],
+      "pending_source_count": 1477,
+      "singleton_states": 6
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 30,
+        "modulus": 64,
+        "minimum_base": 30,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2010,
+      "expanded_sources": 510,
+      "edge_count": 2010,
+      "accepted_bases": [],
+      "pending_source_count": 1500,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 34,
+        "modulus": 64,
+        "minimum_base": 34,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 509,
+      "edge_count": 2002,
+      "accepted_bases": [
+        482
+      ],
+      "pending_source_count": 1493,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 38,
+        "modulus": 64,
+        "minimum_base": 38,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 82,
+      "expanded_sources": 82,
+      "edge_count": 91,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 50
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 42,
+        "modulus": 64,
+        "minimum_base": 42,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 46,
+        "modulus": 64,
+        "minimum_base": 46,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 50,
+        "modulus": 64,
+        "minimum_base": 50,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 487,
+      "edge_count": 2000,
+      "accepted_bases": [
+        50
+      ],
+      "pending_source_count": 1513,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 54,
+        "modulus": 64,
+        "minimum_base": 54,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 503,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1501,
+      "singleton_states": 2
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 58,
+        "modulus": 64,
+        "minimum_base": 58,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 498,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1504,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 62,
+        "modulus": 64,
+        "minimum_base": 62,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2010,
+      "expanded_sources": 506,
+      "edge_count": 2010,
+      "accepted_bases": [],
+      "pending_source_count": 1504,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 128,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2013,
+      "expanded_sources": 510,
+      "edge_count": 2021,
+      "accepted_bases": [
+        2
+      ],
+      "pending_source_count": 1503,
+      "singleton_states": 39
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 128,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 513,
+      "edge_count": 2018,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1499,
+      "singleton_states": 16
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 10,
+        "modulus": 128,
+        "minimum_base": 10,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 36,
+      "expanded_sources": 36,
+      "edge_count": 36,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 4
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 14,
+        "modulus": 128,
+        "minimum_base": 14,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 27,
+      "expanded_sources": 27,
+      "edge_count": 27,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 3
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 18,
+        "modulus": 128,
+        "minimum_base": 18,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 504,
+      "edge_count": 2000,
+      "accepted_bases": [
+        146
+      ],
+      "pending_source_count": 1496,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 22,
+        "modulus": 128,
+        "minimum_base": 22,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 52,
+      "expanded_sources": 52,
+      "edge_count": 52,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 24
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 26,
+        "modulus": 128,
+        "minimum_base": 26,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 128,
+      "expanded_sources": 128,
+      "edge_count": 137,
+      "accepted_bases": [
+        26
+      ],
+      "pending_source_count": 0,
+      "singleton_states": 80
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 30,
+        "modulus": 128,
+        "minimum_base": 30,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 526,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1474,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 34,
+        "modulus": 128,
+        "minimum_base": 34,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 558,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1444,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 38,
+        "modulus": 128,
+        "minimum_base": 38,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 76,
+      "expanded_sources": 76,
+      "edge_count": 85,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 48
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 42,
+        "modulus": 128,
+        "minimum_base": 42,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 46,
+        "modulus": 128,
+        "minimum_base": 46,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 50,
+        "modulus": 128,
+        "minimum_base": 50,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 498,
+      "edge_count": 2000,
+      "accepted_bases": [
+        50
+      ],
+      "pending_source_count": 1502,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 54,
+        "modulus": 128,
+        "minimum_base": 54,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 514,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1498,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 58,
+        "modulus": 128,
+        "minimum_base": 58,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 487,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1515,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 62,
+        "modulus": 128,
+        "minimum_base": 62,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 506,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1494,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 66,
+        "modulus": 128,
+        "minimum_base": 66,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 556,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1444,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 70,
+        "modulus": 128,
+        "minimum_base": 70,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2014,
+      "expanded_sources": 551,
+      "edge_count": 2014,
+      "accepted_bases": [],
+      "pending_source_count": 1463,
+      "singleton_states": 38
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 74,
+        "modulus": 128,
+        "minimum_base": 74,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 78,
+        "modulus": 128,
+        "minimum_base": 78,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 82,
+        "modulus": 128,
+        "minimum_base": 82,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 542,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1458,
+      "singleton_states": 8
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 86,
+        "modulus": 128,
+        "minimum_base": 86,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 90,
+        "modulus": 128,
+        "minimum_base": 90,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 509,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 2
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 94,
+        "modulus": 128,
+        "minimum_base": 94,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 502,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1500,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 98,
+        "modulus": 128,
+        "minimum_base": 98,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 487,
+      "edge_count": 2000,
+      "accepted_bases": [
+        482
+      ],
+      "pending_source_count": 1513,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 102,
+        "modulus": 128,
+        "minimum_base": 102,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 30,
+      "expanded_sources": 30,
+      "edge_count": 30,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 106,
+        "modulus": 128,
+        "minimum_base": 106,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 110,
+        "modulus": 128,
+        "minimum_base": 110,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 114,
+        "modulus": 128,
+        "minimum_base": 114,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 522,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 118,
+        "modulus": 128,
+        "minimum_base": 118,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 507,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 4
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 122,
+        "modulus": 128,
+        "minimum_base": 122,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 535,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1465,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 126,
+        "modulus": 128,
+        "minimum_base": 126,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 511,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 2,
+        "modulus": 256,
+        "minimum_base": 2,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2005,
+      "expanded_sources": 529,
+      "edge_count": 2015,
+      "accepted_bases": [
+        2
+      ],
+      "pending_source_count": 1476,
+      "singleton_states": 45
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 6,
+        "modulus": 256,
+        "minimum_base": 6,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 499,
+      "edge_count": 2018,
+      "accepted_bases": [
+        1286
+      ],
+      "pending_source_count": 1513,
+      "singleton_states": 16
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 10,
+        "modulus": 256,
+        "minimum_base": 10,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 36,
+      "expanded_sources": 36,
+      "edge_count": 36,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 4
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 14,
+        "modulus": 256,
+        "minimum_base": 14,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 27,
+      "expanded_sources": 27,
+      "edge_count": 27,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 3
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 18,
+        "modulus": 256,
+        "minimum_base": 18,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 605,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1399,
+      "singleton_states": 42
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 22,
+        "modulus": 256,
+        "minimum_base": 22,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 52,
+      "expanded_sources": 52,
+      "edge_count": 52,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 24
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 26,
+        "modulus": 256,
+        "minimum_base": 26,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 124,
+      "expanded_sources": 124,
+      "edge_count": 133,
+      "accepted_bases": [
+        26
+      ],
+      "pending_source_count": 0,
+      "singleton_states": 80
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 30,
+        "modulus": 256,
+        "minimum_base": 30,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 48,
+      "expanded_sources": 48,
+      "edge_count": 48,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 34,
+        "modulus": 256,
+        "minimum_base": 34,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2010,
+      "expanded_sources": 560,
+      "edge_count": 2010,
+      "accepted_bases": [],
+      "pending_source_count": 1450,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 38,
+        "modulus": 256,
+        "minimum_base": 38,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 76,
+      "expanded_sources": 76,
+      "edge_count": 85,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 48
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 42,
+        "modulus": 256,
+        "minimum_base": 42,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 46,
+        "modulus": 256,
+        "minimum_base": 46,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 50,
+        "modulus": 256,
+        "minimum_base": 50,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 560,
+      "edge_count": 2004,
+      "accepted_bases": [
+        50
+      ],
+      "pending_source_count": 1444,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 54,
+        "modulus": 256,
+        "minimum_base": 54,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 526,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 58,
+        "modulus": 256,
+        "minimum_base": 58,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2014,
+      "expanded_sources": 489,
+      "edge_count": 2014,
+      "accepted_bases": [],
+      "pending_source_count": 1525,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 62,
+        "modulus": 256,
+        "minimum_base": 62,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 499,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1509,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 66,
+        "modulus": 256,
+        "minimum_base": 66,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 544,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1464,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 70,
+        "modulus": 256,
+        "minimum_base": 70,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 110,
+      "expanded_sources": 110,
+      "edge_count": 110,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 66
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 74,
+        "modulus": 256,
+        "minimum_base": 74,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 78,
+        "modulus": 256,
+        "minimum_base": 78,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 82,
+        "modulus": 256,
+        "minimum_base": 82,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 578,
+      "edge_count": 2008,
+      "accepted_bases": [
+        1106
+      ],
+      "pending_source_count": 1430,
+      "singleton_states": 12
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 86,
+        "modulus": 256,
+        "minimum_base": 86,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 90,
+        "modulus": 256,
+        "minimum_base": 90,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2014,
+      "expanded_sources": 498,
+      "edge_count": 2014,
+      "accepted_bases": [],
+      "pending_source_count": 1516,
+      "singleton_states": 2
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 94,
+        "modulus": 256,
+        "minimum_base": 94,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2006,
+      "expanded_sources": 508,
+      "edge_count": 2006,
+      "accepted_bases": [],
+      "pending_source_count": 1498,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 98,
+        "modulus": 256,
+        "minimum_base": 98,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2010,
+      "expanded_sources": 510,
+      "edge_count": 2010,
+      "accepted_bases": [],
+      "pending_source_count": 1500,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 102,
+        "modulus": 256,
+        "minimum_base": 102,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 30,
+      "expanded_sources": 30,
+      "edge_count": 30,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 2
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 106,
+        "modulus": 256,
+        "minimum_base": 106,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 110,
+        "modulus": 256,
+        "minimum_base": 110,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 114,
+        "modulus": 256,
+        "minimum_base": 114,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 526,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 118,
+        "modulus": 256,
+        "minimum_base": 118,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 515,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 4
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 122,
+        "modulus": 256,
+        "minimum_base": 122,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 534,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 126,
+        "modulus": 256,
+        "minimum_base": 126,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 510,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1502,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 130,
+        "modulus": 256,
+        "minimum_base": 130,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2002,
+      "expanded_sources": 533,
+      "edge_count": 2002,
+      "accepted_bases": [],
+      "pending_source_count": 1469,
+      "singleton_states": 6
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 134,
+        "modulus": 256,
+        "minimum_base": 134,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 534,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 138,
+        "modulus": 256,
+        "minimum_base": 138,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 142,
+        "modulus": 256,
+        "minimum_base": 142,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 146,
+        "modulus": 256,
+        "minimum_base": 146,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2001,
+      "expanded_sources": 488,
+      "edge_count": 2001,
+      "accepted_bases": [
+        146
+      ],
+      "pending_source_count": 1513,
+      "singleton_states": 6
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 150,
+        "modulus": 256,
+        "minimum_base": 150,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 154,
+        "modulus": 256,
+        "minimum_base": 154,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 44,
+      "expanded_sources": 44,
+      "edge_count": 44,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 158,
+        "modulus": 256,
+        "minimum_base": 158,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 511,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1489,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 162,
+        "modulus": 256,
+        "minimum_base": 162,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 558,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1450,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 166,
+        "modulus": 256,
+        "minimum_base": 166,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 170,
+        "modulus": 256,
+        "minimum_base": 170,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 174,
+        "modulus": 256,
+        "minimum_base": 174,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 178,
+        "modulus": 256,
+        "minimum_base": 178,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 488,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1516,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 182,
+        "modulus": 256,
+        "minimum_base": 182,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 506,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1498,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 186,
+        "modulus": 256,
+        "minimum_base": 186,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 534,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 190,
+        "modulus": 256,
+        "minimum_base": 190,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 530,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 194,
+        "modulus": 256,
+        "minimum_base": 194,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 88,
+      "expanded_sources": 88,
+      "edge_count": 88,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 198,
+        "modulus": 256,
+        "minimum_base": 198,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 510,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1502,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 202,
+        "modulus": 256,
+        "minimum_base": 202,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 206,
+        "modulus": 256,
+        "minimum_base": 206,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 210,
+        "modulus": 256,
+        "minimum_base": 210,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 518,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1482,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 214,
+        "modulus": 256,
+        "minimum_base": 214,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 218,
+        "modulus": 256,
+        "minimum_base": 218,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 60,
+      "expanded_sources": 60,
+      "edge_count": 60,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 222,
+        "modulus": 256,
+        "minimum_base": 222,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2000,
+      "expanded_sources": 507,
+      "edge_count": 2000,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 226,
+        "modulus": 256,
+        "minimum_base": 226,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 530,
+      "edge_count": 2008,
+      "accepted_bases": [
+        482
+      ],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 230,
+        "modulus": 256,
+        "minimum_base": 230,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 28,
+      "expanded_sources": 28,
+      "edge_count": 28,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 234,
+        "modulus": 256,
+        "minimum_base": 234,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 32,
+      "expanded_sources": 32,
+      "edge_count": 32,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "complete_domain_graph",
+      "base_domain": {
+        "residue": 238,
+        "modulus": 256,
+        "minimum_base": 238,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": null,
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 24,
+      "expanded_sources": 24,
+      "edge_count": 24,
+      "accepted_bases": [],
+      "pending_source_count": 0,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 242,
+        "modulus": 256,
+        "minimum_base": 242,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 554,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1450,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 246,
+        "modulus": 256,
+        "minimum_base": 246,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2004,
+      "expanded_sources": 511,
+      "edge_count": 2004,
+      "accepted_bases": [],
+      "pending_source_count": 1493,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 250,
+        "modulus": 256,
+        "minimum_base": 250,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2012,
+      "expanded_sources": 534,
+      "edge_count": 2012,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    },
+    {
+      "status": "cap_incomplete",
+      "base_domain": {
+        "residue": 254,
+        "modulus": 256,
+        "minimum_base": 254,
+        "maximum_base": null
+      },
+      "initial_states": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "state_threshold": 2000,
+      "seconds_limit": 5,
+      "cap": "state_threshold",
+      "cap_semantics": "Threshold and time checked between atomic source expansions.",
+      "state_count": 2008,
+      "expanded_sources": 530,
+      "edge_count": 2008,
+      "accepted_bases": [],
+      "pending_source_count": 1478,
+      "singleton_states": 0
+    }
+  ],
+  "moduli": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "state_threshold_per_class": 2000,
+  "seconds_per_class": 5,
+  "sources_sha256": {
+    "scripts/probe_dyadic_core_sieve.py": "22203d347f06b001ac2c345c92c10d4f375e5dc621ce0005d92040507e1fc822",
+    "scripts/certify_dyadic_core_sieve.py": "23381b6f7f51f08739df715280e610d16f897b093d37def082ad215472c1db8e",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/parametric_core_recurrence.py": "906c280183aee3e44da66bb3df80438bf15c1e9236b653165cf90d4fd79b45ca",
+    "results/dyadic_core_sieve_initial_exploration.json": "3faac4d9df4b47e23ade3e9bc08c56d6da649d49d871d95d8c985311f0bc8058",
+    "results/dyadic_core_sieve_initial_probe_source.txt": "b71f606619c614ff30630c11a701cb73e52b4abdc116b018a7824d262eb77dde"
+  },
+  "scope": "Finite singleton branches are fully retained. Observed acceptances and nonempty capped queues do not classify a capped progression. Complete theorem graphs are saved in a separate certificate."
+}

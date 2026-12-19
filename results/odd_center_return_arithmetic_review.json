@@ -1,0 +1,52 @@
+{
+  "status": "passed",
+  "scope": "arithmetic controls, not actual graph acyclicity",
+  "permutation_checks": {
+    "m_odd_inclusive": [
+      1,
+      501
+    ],
+    "additional_restriction": "gcd(m,3)=1",
+    "L_inclusive": [
+      1,
+      16
+    ],
+    "parameter_pairs": 2672,
+    "permutation_labels": 669328,
+    "permutation_orbits": 81244,
+    "divisor_order_formula_verified": true,
+    "D5_fibers_verified": true
+  },
+  "literal_checks": {
+    "m_values": [
+      1,
+      3,
+      5,
+      7,
+      9
+    ],
+    "width_inclusive": [
+      1,
+      3
+    ],
+    "enumeration": "all integers at each retained width",
+    "defined_Q_steps": 6435,
+    "undefined_Q_steps": 6320,
+    "invariant_verified": true,
+    "kernel_normalizations_verified": true
+  },
+  "implementation_checks": {
+    "author_targets_checked": 13864,
+    "direct_reference": "iterate x -> 4*x+1 for 2L steps, then decode q_T residue",
+    "exhaustive_edge_deletion_subsets": 8832,
+    "deletion_reference": "literal directed walks until an absent edge or repeated vertex",
+    "implementation_passed": true
+  },
+  "source_sha256": {
+    "docs/odd-center-return-arithmetic-review.md": "9782a733205d42faec42b141bd2d33f5696dbcacad881ce29bba8783d9856523",
+    "scripts/review_odd_center_return_arithmetic.py": "dbf100260166cc6ebfcb91c4b965ab994a4a6daa9bda8f44253671b7d6fbe52a",
+    "docs/odd-center-return-arithmetic.md": "21014b9a5fa37158adac53afb8d5bf9dccbe1e6aef633104943c833cdf053d58",
+    "lychrelf/odd_center_return_sieve.py": "727d84b49d83c5cc7d9d65b4c3646c05e5b5b7637f9112c3eda1dec9a676e646",
+    "tests/test_odd_center_return_sieve.py": "63d44766868926c8fadb668657cdc76ef287865bada7f0b23e4a3a03d8759b97"
+  }
+}

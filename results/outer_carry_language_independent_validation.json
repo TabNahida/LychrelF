@@ -1,0 +1,39 @@
+{
+  "status": "independent_outer_language_validation_passed",
+  "source": "results/outer_carry_automata_bases2_36.json",
+  "minimum_base": 2,
+  "maximum_base": 36,
+  "transition_sets_reconstructed_over_every_target_state": 3418,
+  "reachable_graphs_rebuilt": 35,
+  "all_recorded_edges_and_carry_boundaries_verified": true,
+  "all_trimmed_language_witnesses_verified": true,
+  "all_width_classification_justified_by_complete_finite_graph": true,
+  "independent_bounded_count_checks": 32,
+  "direct_equation_and_padding_checks": 36,
+  "padding_lengths": [
+    0,
+    1,
+    2,
+    10,
+    37,
+    1000
+  ],
+  "bases_with_outer_shells": [
+    2,
+    14,
+    20,
+    24,
+    26,
+    36
+  ],
+  "minimal_prefix_widths": {
+    "2": 2,
+    "14": 7,
+    "20": 4,
+    "24": 7,
+    "26": 8,
+    "36": 29
+  },
+  "scope": "Only the stated outer-shell architecture; this is not a Lychrel-family existence proof.",
+  "method": "No automaton generator imports: independently solve all target states, rebuild reachability, verify the complete useful graph, and replay the original outer equations."
+}

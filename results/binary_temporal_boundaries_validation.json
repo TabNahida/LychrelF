@@ -1,0 +1,99 @@
+{
+  "status": "independently_verified",
+  "source_sha256": "5f1cd6c9fbd9e846fe44411b9a8287cbbd53ea473df9c195945d1410ddf66e22",
+  "validator_sha256": "2c5e3a502455e61b315e590ec42614f871917309ff138aff753ddebd745bec4b",
+  "summaries": [
+    {
+      "period": 8,
+      "growth": 6,
+      "overflow": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "states_checked": 116,
+      "edges_checked": 100,
+      "initial_edges_checked": 16,
+      "whole_low_masks_enumerated": 29952,
+      "strict_rank_inequalities_checked": 100,
+      "literal_maximum_width_block_steps": 8,
+      "maximum_matching_outer_width": 6
+    },
+    {
+      "period": 8,
+      "growth": 6,
+      "overflow": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "states_checked": 335,
+      "edges_checked": 319,
+      "initial_edges_checked": 16,
+      "whole_low_masks_enumerated": 86016,
+      "strict_rank_inequalities_checked": 319,
+      "literal_maximum_width_block_steps": 8,
+      "maximum_matching_outer_width": 6
+    },
+    {
+      "period": 10,
+      "growth": 6,
+      "overflow": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "states_checked": 253,
+      "edges_checked": 269,
+      "initial_edges_checked": 32,
+      "whole_low_masks_enumerated": 260096,
+      "strict_rank_inequalities_checked": 269,
+      "literal_maximum_width_block_steps": 10,
+      "maximum_matching_outer_width": 8
+    }
+  ],
+  "positive_control": {
+    "period": 4,
+    "growth": 2,
+    "overflow": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "states_checked": 10,
+    "edges_checked": 7,
+    "initial_edges_checked": 4,
+    "whole_low_masks_enumerated": 176,
+    "strict_rank_inequalities_checked": 0,
+    "literal_maximum_width_block_steps": 0,
+    "maximum_matching_outer_width": null
+  },
+  "positive_literal_steps_checked": 24,
+  "totals": {
+    "states_checked": 714,
+    "edges_checked": 695,
+    "initial_edges_checked": 68,
+    "whole_low_masks_enumerated": 376240,
+    "strict_rank_inequalities_checked": 688,
+    "literal_maximum_width_block_steps": 26
+  },
+  "method": "Whole low-mask enumeration, parity-derived high masks, independent carry choices, full reachability, strict ranks, and original exterior block arithmetic."
+}

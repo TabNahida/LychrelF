@@ -1,0 +1,190 @@
+{
+  "phase_runs": [
+    [
+      1
+    ]
+  ],
+  "maximum_width": 40,
+  "caps": {
+    "candidate_states": 20000,
+    "pair_states": 100000,
+    "pair_evaluations": 200000,
+    "closure_visits": 10000000,
+    "macro_edges": 1000000,
+    "seconds_per_layer": 10
+  },
+  "gap_language": "Every positive finite A power, by exhaustive reachability.",
+  "status": "cap_incomplete",
+  "unexpanded_frontier": {
+    "width": 18,
+    "cap": "macro_edges",
+    "candidate_states": 3116,
+    "pair_states_completed": 43616,
+    "pair_evaluations_completed": 44704,
+    "macro_edges_so_far": 1000000,
+    "closure_visits_completed": 6746175,
+    "elapsed_seconds": 4.635454965988174
+  },
+  "cap_semantics": "Checked within pair expansion, closure queues and edge insertion, and before/after SCC processing. Incomplete layers are discarded.",
+  "macro_prefix": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "complete_layer_statistics": [
+    {
+      "width": 3,
+      "candidate_states": 16,
+      "macro_edges": 62,
+      "pair_states": 16,
+      "pair_evaluations": 27,
+      "closure_visits": 62,
+      "largest_positive_closure": 8,
+      "retained_states": 5
+    },
+    {
+      "width": 4,
+      "candidate_states": 20,
+      "macro_edges": 68,
+      "pair_states": 35,
+      "pair_evaluations": 55,
+      "closure_visits": 133,
+      "largest_positive_closure": 14,
+      "retained_states": 4
+    },
+    {
+      "width": 5,
+      "candidate_states": 16,
+      "macro_edges": 84,
+      "pair_states": 66,
+      "pair_evaluations": 88,
+      "closure_visits": 294,
+      "largest_positive_closure": 25,
+      "retained_states": 5
+    },
+    {
+      "width": 6,
+      "candidate_states": 20,
+      "macro_edges": 128,
+      "pair_states": 139,
+      "pair_evaluations": 165,
+      "closure_visits": 442,
+      "largest_positive_closure": 52,
+      "retained_states": 8
+    },
+    {
+      "width": 7,
+      "candidate_states": 32,
+      "macro_edges": 288,
+      "pair_states": 292,
+      "pair_evaluations": 317,
+      "closure_visits": 1367,
+      "largest_positive_closure": 116,
+      "retained_states": 15
+    },
+    {
+      "width": 8,
+      "candidate_states": 60,
+      "macro_edges": 584,
+      "pair_states": 517,
+      "pair_evaluations": 561,
+      "closure_visits": 2553,
+      "largest_positive_closure": 200,
+      "retained_states": 19
+    },
+    {
+      "width": 9,
+      "candidate_states": 76,
+      "macro_edges": 943,
+      "pair_states": 886,
+      "pair_evaluations": 927,
+      "closure_visits": 6871,
+      "largest_positive_closure": 413,
+      "retained_states": 17
+    },
+    {
+      "width": 10,
+      "candidate_states": 68,
+      "macro_edges": 1011,
+      "pair_states": 1582,
+      "pair_evaluations": 1623,
+      "closure_visits": 12892,
+      "largest_positive_closure": 658,
+      "retained_states": 18
+    },
+    {
+      "width": 11,
+      "candidate_states": 72,
+      "macro_edges": 1227,
+      "pair_states": 1993,
+      "pair_evaluations": 2032,
+      "closure_visits": 15824,
+      "largest_positive_closure": 772,
+      "retained_states": 26
+    },
+    {
+      "width": 12,
+      "candidate_states": 104,
+      "macro_edges": 3380,
+      "pair_states": 2670,
+      "pair_evaluations": 2720,
+      "closure_visits": 46188,
+      "largest_positive_closure": 1100,
+      "retained_states": 44
+    },
+    {
+      "width": 13,
+      "candidate_states": 176,
+      "macro_edges": 8762,
+      "pair_states": 3963,
+      "pair_evaluations": 4037,
+      "closure_visits": 105233,
+      "largest_positive_closure": 1334,
+      "retained_states": 64
+    },
+    {
+      "width": 14,
+      "candidate_states": 256,
+      "macro_edges": 20246,
+      "pair_states": 5671,
+      "pair_evaluations": 5805,
+      "closure_visits": 200798,
+      "largest_positive_closure": 1361,
+      "retained_states": 119
+    },
+    {
+      "width": 15,
+      "candidate_states": 476,
+      "macro_edges": 61105,
+      "pair_states": 8893,
+      "pair_evaluations": 9144,
+      "closure_visits": 541225,
+      "largest_positive_closure": 2218,
+      "retained_states": 236
+    },
+    {
+      "width": 16,
+      "candidate_states": 944,
+      "macro_edges": 179888,
+      "pair_states": 13357,
+      "pair_evaluations": 13810,
+      "closure_visits": 1438479,
+      "largest_positive_closure": 2831,
+      "retained_states": 436
+    },
+    {
+      "width": 17,
+      "candidate_states": 1744,
+      "macro_edges": 488399,
+      "pair_states": 24768,
+      "pair_evaluations": 25570,
+      "closure_visits": 3656715,
+      "largest_positive_closure": 3908,
+      "retained_states": 779
+    }
+  ],
+  "elapsed_seconds": 8.958729836973362
+}

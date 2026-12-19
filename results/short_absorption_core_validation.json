@@ -1,0 +1,28 @@
+{
+  "status": "short_absorption_core_audit_passed",
+  "sources_sha256": {
+    "results/short_absorption_core_orbits.json.gz": "fe3035c23cef6dcc5895a9dfe143860ca0004859e6076ba33224d174aa53824c",
+    "results/short_absorption_core_orbits.json": "99abd9f475bcd5c9d85794eb033979e584939588bc7403bdd28f4b5c727ccf3f",
+    "scripts/short_absorption_core_dynamics.py": "844f386505dcbf75142da7e58a70240843a62b604598454ab3ee5425ffefbdce",
+    "scripts/validate_short_absorption_cores.py": "452e3bc105109fdf5c17f363c4b56a9ad8178e1497f9e615988f5bd3bc3c1bd5"
+  },
+  "proof_document": "docs/short-absorption-core-dynamics.md",
+  "scalar_and_formulas": {
+    "complete_scalar_word_comparisons": 90578,
+    "four_digit_absorption_formula_checks": 20097,
+    "Q_d_to_Q_7_reset_checks": 998
+  },
+  "saved_trajectories": {
+    "saved_seed_rows": 1133,
+    "targeted_followup_rows": 8,
+    "independent_successful_transitions": 166506,
+    "terminal_failures": 1051,
+    "primitive_cycles_verified": 2,
+    "unresolved_prefixes_verified": 88,
+    "combined_complete_base_sets": 140,
+    "combined_no_short_absorption_cycle_bases": 138,
+    "combined_unresolved_base_count": 83,
+    "reference_method": "Complement the input, append a high zero, use incremented reverse-add, complement again, then incremented reverse-add; neither the production shifted columns nor its scalar reverse helper is used."
+  },
+  "scope": "The all-base reduction and reset identity are proved in the document. Finite comparisons validate their implementation; capped prefixes do not establish infinite survival."
+}

@@ -1,0 +1,52 @@
+{
+  "status": "base122_ancestral_region_independently_verified",
+  "coarse_filter_endpoint_edge_counts": [
+    [
+      3510,
+      1247
+    ],
+    [
+      3498,
+      1243
+    ],
+    [
+      3498,
+      1243
+    ],
+    [
+      3498,
+      1243
+    ],
+    [
+      3498,
+      1243
+    ]
+  ],
+  "two_pair_vertices": 12949,
+  "two_pair_recurrent_vertices": 9268,
+  "two_pair_entry_maps": 3,
+  "adaptive_vertices": 17996,
+  "adaptive_endpoints": 101792,
+  "adaptive_expansions": 278,
+  "adaptive_filtered_endpoints": 101540,
+  "adaptive_filtered_edges": 38536,
+  "adaptive_recurrent_vertices": 16350,
+  "adaptive_recurrent_edges": 36924,
+  "adaptive_infinite_path_vertices": 17437,
+  "adaptive_entry_maps": 2,
+  "total_entry_bound": 25,
+  "eventual_two_pair_vertices": 9260,
+  "eventual_branch_bounds": [
+    10,
+    7
+  ],
+  "new_producer_arithmetic_imported": false,
+  "finite_center_acceptance_inferred": false,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_ancestral_region_certificate.json.gz",
+  "certificate_sha256": "a7a6c2b62319421f06f2a42557a678b94cf198884353ebe94072d2e8ad207e20",
+  "checkpoint": "results/entry_checkpoint_verification.json",
+  "checkpoint_sha256": "c4ef5fce7d7a50c4eea17a3922cbeb9cc162b4e0a29446c228b8e4ade7b4f979",
+  "preserved_non_overview_bindings": 3350
+}

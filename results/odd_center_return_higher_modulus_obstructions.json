@@ -1,0 +1,103 @@
+{
+  "status": "passed",
+  "parity_recurrence": {
+    "bases": [
+      2,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "defined_inputs": 13790,
+    "undefined_inputs": 13424
+  },
+  "shell_and_D4_equivalence": {
+    "odd_m_inclusive": [
+      1,
+      51
+    ],
+    "restriction": "gcd(3,m)=1",
+    "L_inclusive": [
+      1,
+      9
+    ],
+    "shell_congruence_cases": 153,
+    "D4_target_pairs": 132345,
+    "shell_cases_are_actual_stationary_roots": false
+  },
+  "higher_modulus_counterexamples": {
+    "bases": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      147,
+      3507
+    ],
+    "k_inclusive": [
+      2,
+      9
+    ],
+    "k2_minus_excluded": true,
+    "counterexample_pairs": 105,
+    "examples": [
+      {
+        "base": 3,
+        "k": 3,
+        "width": 8,
+        "modulus": 26,
+        "x": 3,
+        "y": 29,
+        "Qx": 1465,
+        "Qy": 8969,
+        "output_residue_difference": 16
+      },
+      {
+        "base": 3,
+        "k": 3,
+        "width": 8,
+        "modulus": 28,
+        "x": 2,
+        "y": 30,
+        "Qx": 8753,
+        "Qy": 1681,
+        "output_residue_difference": 12
+      }
+    ]
+  },
+  "finite_outer_window_counterexamples": {
+    "bases": [
+      3,
+      7,
+      11,
+      147,
+      3507
+    ],
+    "outer_window_pairs": [
+      1,
+      2,
+      5,
+      8,
+      16,
+      32,
+      64
+    ],
+    "complete_output_words_checked": 70,
+    "same_b_squared_minus_one_residue_output_words_checked": 70
+  },
+  "universal_K3_five_pair_mismatch_decided": false,
+  "new_graph_acyclicity_asserted": false,
+  "historical_producers_replayed": false,
+  "source_sha256": {
+    "docs/odd-center-return-higher-modulus-obstructions.md": "e4cbb4de7ae8b8c0168145facef88e311d7240c6548b465467d1fa213d1ce892",
+    "scripts/verify_odd_center_return_higher_modulus_obstructions.py": "239bc395614b9dc807ec6f86a145e3f7b90199c3a8f876b8038a89aabbc03cd8"
+  }
+}

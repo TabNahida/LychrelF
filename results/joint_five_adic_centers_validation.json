@@ -1,0 +1,31 @@
+{
+  "status": "all_depth_joint_center_classification_and_C_divides_5V_independently_verified",
+  "checkpoint": "results/extension_checkpoint_verification.json",
+  "checkpoint_sha256": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+  "preserved_non_overview_bindings": 766,
+  "integral_second_equation_and_normalized_matrix_translation_verified": true,
+  "constant_invertible_jacobian_verified": true,
+  "unique_hensel_root_and_inverse_congruence_argument_verified": true,
+  "asymmetric_C_E_precision_and_exact_C_D_common_valuation_verified": true,
+  "nonzero_projection_factor_at_exceptional_offset_verified": true,
+  "inherited_all_offset_polynomial_identities_bound": true,
+  "all_depth_offset_root_identification_and_exact_maximum_verified": true,
+  "uniform_integer_center_divisor_bound": "C divides 5*V_h",
+  "root_control_levels": 12,
+  "complete_base_and_lift_candidates": 300,
+  "inherited_complete_quotient_zero_pairs": 60,
+  "exact_attained_offset_maximum_controls": 66,
+  "new_complete_integer_offset_exclusions": 0,
+  "all_joint_pairs_classified": false,
+  "sources_sha256": {
+    "results/joint_five_adic_centers.json": "ddf0fcc490f95195808e50329eb42a086ad65fcff9a2136c1da7e5fc31a51406",
+    "scripts/joint_five_adic_centers_validate.py": "058e6f21c25297ecadb078ff1269844217b84a2b495872e9b5077135cbf08afd",
+    "results/extension_checkpoint_verification.json": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+    "results/joint_offset_arithmetic.json": "74e6b26e15735b41217055a4154b4da5660036cf1f9ad956bb872374acd0a2f2",
+    "results/joint_offset_arithmetic_validation.json": "0b7c97624ef7eb34d3256a761bac0da6d8dbb0fba83966003af3a6ff54bd92d2",
+    "results/joint_offset_resultants.json": "08906b7fed690dba97e9cbc7d913fa949654cb03dec2ed043ee77572a4ef9fb7",
+    "results/joint_offset_resultants_validation.json": "12a1556af52e209a02d77bec40269a3e112c4bcf4b750257ba615b7d2f5735f2",
+    "scripts/joint_five_adic_centers.py": "120933a06742f49e55e63e0ee6bb1df2f1450486d2e502e784b75f5edba274b7",
+    "docs/joint-five-adic-centers.md": "907b72882076b57defac7f3e5be713bbbde92cfe51441ef737a2a18afe68d3cc"
+  }
+}

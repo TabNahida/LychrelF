@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "started_at_utc": "2026-10-19T08:04:03.360853+00:00",
+  "exit_code": 0,
+  "tests_passed": 296,
+  "unittest_reported_seconds": 6.135,
+  "wall_seconds": 6.479,
+  "log": "results/context_checkpoint_tests.log",
+  "log_sha256": "3bd3960f1cca1e87f289f3dea168df07b3942c61787a99f02194ce6f9e7c8cca"
+}

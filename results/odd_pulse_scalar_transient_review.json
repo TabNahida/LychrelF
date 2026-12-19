@@ -1,0 +1,21 @@
+{
+  "status": "mathematical_review_passed",
+  "review_file": "docs/odd-pulse-scalar-transient-review.md",
+  "review_sha256": "fc2afb934a9aef124974d45a8acbc0414bd73de5baa3bb20e9d11f184eea044a",
+  "reviewed_sha256": {
+    "docs/odd-pulse-scalar-projection.md": "af8fdcc8f326c659c0984a0532e81dfb038e1c4ac5823d0ccecb51c5fb59d5fa",
+    "lychrelf/odd_pulse_scalar.py": "6682ce1a96fadec25239483607b4311ba40171bb56587e3a74a449dcae23792c",
+    "tests/test_odd_pulse_scalar.py": "4265c2a016ac83d81232e50d85a28914bee9aa7c30b54b47d3e54b26e25416bb",
+    "scripts/validate_odd_pulse_scalar.py": "ea37af1ed8b50668dbdd8ba66301214482f0170d0d3c2590ed99244e7e0e4c98",
+    "docs/odd-pulse-logarithmic-transient.md": "af1dce0ae6270e2d1203c738201bd534bd1d9c2b909b6e5f5d1779da5d31c765",
+    "lychrelf/odd_pulse_logarithmic_transient.py": "c86fb1329575486849f58417bcad8c10cb7c9501fed52c68da9db01f6dc61976",
+    "tests/test_odd_pulse_logarithmic_transient.py": "66469ecd9809a2ad4f0b8ff5ad349898ea0ced813e29c5cf06309cd9e0d0c2c7"
+  },
+  "boundary_midpoint_forward_controls": 16384,
+  "threshold_family_raw_controls": 18,
+  "threshold_family_arithmetic_exponents": [
+    2,
+    20
+  ],
+  "all_exponent_endpoint_exclusion_proved": false
+}

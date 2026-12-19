@@ -1,0 +1,1731 @@
+{
+  "status": "initial_finite_domain_cut_discovery_only",
+  "rows_mod128": [
+    {
+      "residue": 2,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 487,
+      "edges": 2026,
+      "pending": 1513,
+      "finite_domains": [
+        [
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          130,
+          130
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.16813198802992702
+    },
+    {
+      "residue": 6,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 499,
+      "edges": 2015,
+      "pending": 1513,
+      "finite_domains": [
+        [
+          0,
+          1,
+          6,
+          6
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          1286,
+          1286
+        ]
+      ],
+      "elapsed_seconds": 0.1679756009252742
+    },
+    {
+      "residue": 10,
+      "modulus": 128,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 36,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          10,
+          10
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.005081139970570803
+    },
+    {
+      "residue": 14,
+      "modulus": 128,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 27,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          14,
+          14
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004250572994351387
+    },
+    {
+      "residue": 18,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 511,
+      "edges": 2048,
+      "pending": 1489,
+      "finite_domains": [
+        [
+          0,
+          1,
+          18,
+          18
+        ],
+        [
+          0,
+          1,
+          146,
+          146
+        ],
+        [
+          0,
+          1,
+          274,
+          274
+        ],
+        [
+          0,
+          1,
+          530,
+          530
+        ],
+        [
+          0,
+          1,
+          658,
+          658
+        ],
+        [
+          0,
+          1,
+          914,
+          914
+        ],
+        [
+          0,
+          1,
+          1042,
+          1042
+        ],
+        [
+          0,
+          1,
+          1938,
+          1938
+        ],
+        [
+          0,
+          1,
+          3986,
+          3986
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          146,
+          146
+        ]
+      ],
+      "elapsed_seconds": 0.17073790600989014
+    },
+    {
+      "residue": 22,
+      "modulus": 128,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 34,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          22,
+          22
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004877830971963704
+    },
+    {
+      "residue": 26,
+      "modulus": 128,
+      "status": "complete",
+      "states": 48,
+      "expanded": 48,
+      "edges": 51,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          26,
+          26
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          26,
+          26
+        ]
+      ],
+      "elapsed_seconds": 0.008505576057359576
+    },
+    {
+      "residue": 30,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 526,
+      "edges": 2000,
+      "pending": 1474,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1706946239573881
+    },
+    {
+      "residue": 34,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 556,
+      "edges": 2002,
+      "pending": 1444,
+      "finite_domains": [
+        [
+          0,
+          1,
+          34,
+          34
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17488059494644403
+    },
+    {
+      "residue": 38,
+      "modulus": 128,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 34,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          38,
+          38
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004803378018550575
+    },
+    {
+      "residue": 42,
+      "modulus": 128,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004796689958311617
+    },
+    {
+      "residue": 46,
+      "modulus": 128,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0036850880132988095
+    },
+    {
+      "residue": 50,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 498,
+      "edges": 2000,
+      "pending": 1502,
+      "finite_domains": [],
+      "acceptances": [
+        [
+          0,
+          1,
+          50,
+          50
+        ]
+      ],
+      "elapsed_seconds": 0.16556920995935798
+    },
+    {
+      "residue": 54,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 514,
+      "edges": 2012,
+      "pending": 1498,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16923125507310033
+    },
+    {
+      "residue": 58,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 487,
+      "edges": 2002,
+      "pending": 1513,
+      "finite_domains": [
+        [
+          0,
+          1,
+          58,
+          58
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16503909009043127
+    },
+    {
+      "residue": 62,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 507,
+      "edges": 2016,
+      "pending": 1493,
+      "finite_domains": [
+        [
+          0,
+          1,
+          11326,
+          11326
+        ],
+        [
+          0,
+          1,
+          15422,
+          15422
+        ],
+        [
+          3134,
+          16384,
+          3134,
+          19518
+        ],
+        [
+          3134,
+          16384,
+          3134,
+          35902
+        ],
+        [
+          7230,
+          16384,
+          7230,
+          23614
+        ],
+        [
+          7230,
+          16384,
+          7230,
+          39998
+        ],
+        [
+          11326,
+          16384,
+          11326,
+          27710
+        ],
+        [
+          15422,
+          16384,
+          15422,
+          31806
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.1669173709815368
+    },
+    {
+      "residue": 66,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 556,
+      "edges": 2000,
+      "pending": 1444,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1734337699599564
+    },
+    {
+      "residue": 70,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 519,
+      "edges": 2018,
+      "pending": 1493,
+      "finite_domains": [
+        [
+          0,
+          1,
+          70,
+          70
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17046805494464934
+    },
+    {
+      "residue": 74,
+      "modulus": 128,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004809424048289657
+    },
+    {
+      "residue": 78,
+      "modulus": 128,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0037245620042085648
+    },
+    {
+      "residue": 82,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 535,
+      "edges": 2012,
+      "pending": 1465,
+      "finite_domains": [
+        [
+          0,
+          1,
+          82,
+          82
+        ],
+        [
+          0,
+          1,
+          1746,
+          1746
+        ],
+        [
+          0,
+          1,
+          3794,
+          3794
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17635586997494102
+    },
+    {
+      "residue": 86,
+      "modulus": 128,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004404477076604962
+    },
+    {
+      "residue": 90,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 507,
+      "edges": 2002,
+      "pending": 1493,
+      "finite_domains": [
+        [
+          0,
+          1,
+          90,
+          90
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16794492595363408
+    },
+    {
+      "residue": 94,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 502,
+      "edges": 2002,
+      "pending": 1498,
+      "finite_domains": [
+        [
+          0,
+          1,
+          350,
+          350
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16911992093082517
+    },
+    {
+      "residue": 98,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 487,
+      "edges": 2000,
+      "pending": 1513,
+      "finite_domains": [],
+      "acceptances": [
+        [
+          0,
+          1,
+          482,
+          482
+        ]
+      ],
+      "elapsed_seconds": 0.16445921105332673
+    },
+    {
+      "residue": 102,
+      "modulus": 128,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 30,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          102,
+          102
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004713266040198505
+    },
+    {
+      "residue": 106,
+      "modulus": 128,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004798453999683261
+    },
+    {
+      "residue": 110,
+      "modulus": 128,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0037330409977585077
+    },
+    {
+      "residue": 114,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 522,
+      "edges": 2000,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1709409699542448
+    },
+    {
+      "residue": 118,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 510,
+      "edges": 2016,
+      "pending": 1502,
+      "finite_domains": [
+        [
+          0,
+          1,
+          374,
+          374
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17099550005514175
+    },
+    {
+      "residue": 122,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 535,
+      "edges": 2000,
+      "pending": 1465,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17035121191293
+    },
+    {
+      "residue": 126,
+      "modulus": 128,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 511,
+      "edges": 2004,
+      "pending": 1489,
+      "finite_domains": [
+        [
+          0,
+          1,
+          126,
+          126
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16975014901254326
+    }
+  ],
+  "rows_mod256": [
+    {
+      "residue": 2,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 509,
+      "edges": 2028,
+      "pending": 1499,
+      "finite_domains": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          2,
+          2
+        ]
+      ],
+      "elapsed_seconds": 0.1694690389558673
+    },
+    {
+      "residue": 6,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 490,
+      "edges": 2015,
+      "pending": 1522,
+      "finite_domains": [
+        [
+          0,
+          1,
+          6,
+          6
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          1286,
+          1286
+        ]
+      ],
+      "elapsed_seconds": 0.164959300076589
+    },
+    {
+      "residue": 10,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 36,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          10,
+          10
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.005086284945718944
+    },
+    {
+      "residue": 14,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 27,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          14,
+          14
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.00434240500908345
+    },
+    {
+      "residue": 18,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 582,
+      "edges": 2040,
+      "pending": 1430,
+      "finite_domains": [
+        [
+          0,
+          1,
+          18,
+          18
+        ],
+        [
+          0,
+          1,
+          274,
+          274
+        ],
+        [
+          0,
+          1,
+          530,
+          530
+        ],
+        [
+          0,
+          1,
+          1042,
+          1042
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.18070948298554868
+    },
+    {
+      "residue": 22,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 34,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          22,
+          22
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004468542989343405
+    },
+    {
+      "residue": 26,
+      "modulus": 256,
+      "status": "complete",
+      "states": 44,
+      "expanded": 44,
+      "edges": 47,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          26,
+          26
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          26,
+          26
+        ]
+      ],
+      "elapsed_seconds": 0.007158110965974629
+    },
+    {
+      "residue": 30,
+      "modulus": 256,
+      "status": "complete",
+      "states": 48,
+      "expanded": 48,
+      "edges": 48,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.007968798978254199
+    },
+    {
+      "residue": 34,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 558,
+      "edges": 2010,
+      "pending": 1450,
+      "finite_domains": [
+        [
+          0,
+          1,
+          34,
+          34
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17345281702000648
+    },
+    {
+      "residue": 38,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 34,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          38,
+          38
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.00464321905747056
+    },
+    {
+      "residue": 42,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004760739044286311
+    },
+    {
+      "residue": 46,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.003577378112822771
+    },
+    {
+      "residue": 50,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 560,
+      "edges": 2004,
+      "pending": 1444,
+      "finite_domains": [],
+      "acceptances": [
+        [
+          0,
+          1,
+          50,
+          50
+        ]
+      ],
+      "elapsed_seconds": 0.17392531305085868
+    },
+    {
+      "residue": 54,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 526,
+      "edges": 2004,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1737528049852699
+    },
+    {
+      "residue": 58,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 489,
+      "edges": 2014,
+      "pending": 1523,
+      "finite_domains": [
+        [
+          0,
+          1,
+          58,
+          58
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16503268398810178
+    },
+    {
+      "residue": 62,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 510,
+      "edges": 2024,
+      "pending": 1498,
+      "finite_domains": [
+        [
+          0,
+          1,
+          11326,
+          11326
+        ],
+        [
+          0,
+          1,
+          15422,
+          15422
+        ],
+        [
+          3134,
+          16384,
+          3134,
+          19518
+        ],
+        [
+          3134,
+          16384,
+          3134,
+          35902
+        ],
+        [
+          7230,
+          16384,
+          7230,
+          23614
+        ],
+        [
+          7230,
+          16384,
+          7230,
+          39998
+        ],
+        [
+          11326,
+          16384,
+          11326,
+          27710
+        ],
+        [
+          15422,
+          16384,
+          15422,
+          31806
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17013298103120178
+    },
+    {
+      "residue": 66,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 544,
+      "edges": 2008,
+      "pending": 1464,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17358600697480142
+    },
+    {
+      "residue": 70,
+      "modulus": 256,
+      "status": "complete",
+      "states": 44,
+      "expanded": 44,
+      "edges": 50,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          70,
+          70
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.0074672800255939364
+    },
+    {
+      "residue": 74,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004789020051248372
+    },
+    {
+      "residue": 78,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0036826670402660966
+    },
+    {
+      "residue": 82,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 568,
+      "edges": 2020,
+      "pending": 1444,
+      "finite_domains": [
+        [
+          0,
+          1,
+          82,
+          82
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          1106,
+          1106
+        ]
+      ],
+      "elapsed_seconds": 0.17614099092315882
+    },
+    {
+      "residue": 86,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004144060076214373
+    },
+    {
+      "residue": 90,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 496,
+      "edges": 2014,
+      "pending": 1516,
+      "finite_domains": [
+        [
+          0,
+          1,
+          90,
+          90
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16742149891797453
+    },
+    {
+      "residue": 94,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 508,
+      "edges": 2006,
+      "pending": 1492,
+      "finite_domains": [
+        [
+          0,
+          1,
+          350,
+          350
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16903696302324533
+    },
+    {
+      "residue": 98,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 510,
+      "edges": 2010,
+      "pending": 1498,
+      "finite_domains": [
+        [
+          0,
+          1,
+          354,
+          354
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.166545370942913
+    },
+    {
+      "residue": 102,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 30,
+      "pending": 0,
+      "finite_domains": [
+        [
+          0,
+          1,
+          102,
+          102
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.004502873052842915
+    },
+    {
+      "residue": 106,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004804608062840998
+    },
+    {
+      "residue": 110,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0036341280210763216
+    },
+    {
+      "residue": 114,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 526,
+      "edges": 2004,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16785474598873407
+    },
+    {
+      "residue": 118,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 511,
+      "edges": 2008,
+      "pending": 1493,
+      "finite_domains": [
+        [
+          0,
+          1,
+          374,
+          374
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17091163690201938
+    },
+    {
+      "residue": 122,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 534,
+      "edges": 2012,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1726202790159732
+    },
+    {
+      "residue": 126,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 510,
+      "edges": 2012,
+      "pending": 1498,
+      "finite_domains": [
+        [
+          0,
+          1,
+          126,
+          126
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16796967899426818
+    },
+    {
+      "residue": 130,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 530,
+      "edges": 2016,
+      "pending": 1478,
+      "finite_domains": [
+        [
+          0,
+          1,
+          130,
+          130
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.17217605595942587
+    },
+    {
+      "residue": 134,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 534,
+      "edges": 2012,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1731671739835292
+    },
+    {
+      "residue": 138,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004948023008182645
+    },
+    {
+      "residue": 142,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0037292439956218004
+    },
+    {
+      "residue": 146,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 489,
+      "edges": 2033,
+      "pending": 1523,
+      "finite_domains": [
+        [
+          0,
+          1,
+          146,
+          146
+        ],
+        [
+          0,
+          1,
+          658,
+          658
+        ],
+        [
+          0,
+          1,
+          914,
+          914
+        ],
+        [
+          0,
+          1,
+          1938,
+          1938
+        ],
+        [
+          0,
+          1,
+          3986,
+          3986
+        ]
+      ],
+      "acceptances": [
+        [
+          0,
+          1,
+          146,
+          146
+        ]
+      ],
+      "elapsed_seconds": 0.16318745305761695
+    },
+    {
+      "residue": 150,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0041462009539827704
+    },
+    {
+      "residue": 154,
+      "modulus": 256,
+      "status": "complete",
+      "states": 44,
+      "expanded": 44,
+      "edges": 44,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.006983682047575712
+    },
+    {
+      "residue": 158,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 511,
+      "edges": 2000,
+      "pending": 1489,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16777906892821193
+    },
+    {
+      "residue": 162,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 558,
+      "edges": 2008,
+      "pending": 1450,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17320839897729456
+    },
+    {
+      "residue": 166,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0041276400443166494
+    },
+    {
+      "residue": 170,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0047617650125175714
+    },
+    {
+      "residue": 174,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0036664180224761367
+    },
+    {
+      "residue": 178,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 488,
+      "edges": 2004,
+      "pending": 1516,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16291178297251463
+    },
+    {
+      "residue": 182,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 506,
+      "edges": 2004,
+      "pending": 1498,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16727566008921713
+    },
+    {
+      "residue": 186,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 534,
+      "edges": 2012,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17133899999316782
+    },
+    {
+      "residue": 190,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 530,
+      "edges": 2008,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17056555394083261
+    },
+    {
+      "residue": 194,
+      "modulus": 256,
+      "status": "complete",
+      "states": 88,
+      "expanded": 88,
+      "edges": 88,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.014163417043164372
+    },
+    {
+      "residue": 198,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 510,
+      "edges": 2012,
+      "pending": 1502,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17041988903656602
+    },
+    {
+      "residue": 202,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.00477041001431644
+    },
+    {
+      "residue": 206,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0037091280100867152
+    },
+    {
+      "residue": 210,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 520,
+      "edges": 2016,
+      "pending": 1492,
+      "finite_domains": [
+        [
+          0,
+          1,
+          1746,
+          1746
+        ],
+        [
+          0,
+          1,
+          3794,
+          3794
+        ]
+      ],
+      "acceptances": [],
+      "elapsed_seconds": 0.16780111892148852
+    },
+    {
+      "residue": 214,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0042453010100871325
+    },
+    {
+      "residue": 218,
+      "modulus": 256,
+      "status": "complete",
+      "states": 60,
+      "expanded": 60,
+      "edges": 60,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.010025304974988103
+    },
+    {
+      "residue": 222,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2000,
+      "expanded": 507,
+      "edges": 2000,
+      "pending": 1493,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16733547393232584
+    },
+    {
+      "residue": 226,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 530,
+      "edges": 2008,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [
+        [
+          0,
+          1,
+          482,
+          482
+        ]
+      ],
+      "elapsed_seconds": 0.17364018794614822
+    },
+    {
+      "residue": 230,
+      "modulus": 256,
+      "status": "complete",
+      "states": 28,
+      "expanded": 28,
+      "edges": 28,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.004223763011395931
+    },
+    {
+      "residue": 234,
+      "modulus": 256,
+      "status": "complete",
+      "states": 32,
+      "expanded": 32,
+      "edges": 32,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0047940840013325214
+    },
+    {
+      "residue": 238,
+      "modulus": 256,
+      "status": "complete",
+      "states": 24,
+      "expanded": 24,
+      "edges": 24,
+      "pending": 0,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.0036327620036900043
+    },
+    {
+      "residue": 242,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 554,
+      "edges": 2004,
+      "pending": 1450,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17252461402677
+    },
+    {
+      "residue": 246,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2004,
+      "expanded": 511,
+      "edges": 2004,
+      "pending": 1493,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.16683266102336347
+    },
+    {
+      "residue": 250,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2012,
+      "expanded": 534,
+      "edges": 2012,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.17260745400562882
+    },
+    {
+      "residue": 254,
+      "modulus": 256,
+      "status": "state_threshold",
+      "states": 2008,
+      "expanded": 530,
+      "edges": 2008,
+      "pending": 1478,
+      "finite_domains": [],
+      "acceptances": [],
+      "elapsed_seconds": 0.1730307509424165
+    }
+  ],
+  "historical_source": "results/dyadic_core_sieve_initial_probe_source.txt",
+  "historical_source_sha256": "b71f606619c614ff30630c11a701cb73e52b4abdc116b018a7824d262eb77dde",
+  "scope": "Finite domains were detached without classification. Complete means only the infinite-domain portion closed; this initial scan alone proves no all-base exclusion. The modulus256 replay used the same probe function with modulus256. All truncated queues remain incomplete."
+}

@@ -1,0 +1,70 @@
+{
+  "status": "independent_complete_graph_grammar_and_border_checks_passed",
+  "sources_sha256": {
+    "results/core_constructor_obstructions.json.gz": "9efa9b225a1d6c94390e00fc9a2872954cdb03d203cd69887f2aaa953d910e8b",
+    "scripts/validate_core_constructor_obstructions.py": "d4fe7eba45bdc41875f2da521414e1909775f2d2c5a8d46cd816ecc87a98df9f",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "scripts/validate_shared_core_grammar.py": "c4df0921a05f5730b9c0e00d1a9add4173bdf922525c1c8d8179c9867e293a47",
+    "scripts/validate_universal_core_insertions.py": "c385a7005103f60ccc552443df0de0a6a61c675016c8d00aa6cb04af14a9a19a"
+  },
+  "rows": [
+    {
+      "base": 2,
+      "states_checked": 128,
+      "edges_checked": 170,
+      "count_coefficients_checked": 5,
+      "first_single_seed_count_failure": 4,
+      "words_at_first_failure_checked": 2
+    },
+    {
+      "base": 50,
+      "states_checked": 1814,
+      "edges_checked": 2012,
+      "count_coefficients_checked": 18,
+      "first_single_seed_count_failure": 17,
+      "words_at_first_failure_checked": 2
+    },
+    {
+      "base": 98,
+      "states_checked": 18732,
+      "edges_checked": 19414,
+      "count_coefficients_checked": 37,
+      "first_single_seed_count_failure": 36,
+      "words_at_first_failure_checked": 2
+    },
+    {
+      "base": 146,
+      "states_checked": 588,
+      "edges_checked": 600,
+      "count_coefficients_checked": 41,
+      "first_single_seed_count_failure": 19,
+      "words_at_first_failure_checked": 4
+    },
+    {
+      "base": 1286,
+      "states_checked": 8532,
+      "edges_checked": 8642,
+      "count_coefficients_checked": 34,
+      "first_single_seed_count_failure": 33,
+      "words_at_first_failure_checked": 12
+    }
+  ],
+  "base146": {
+    "junctions_checked": 8,
+    "literal_paths_checked": 18,
+    "useful_vertices_covered": 48,
+    "useful_edges_covered": 58,
+    "exact_polynomial_identities_checked": 48,
+    "maximum_numerator_degree": 18,
+    "base146_word_bound": 40,
+    "complete_core_normal_forms_checked": 1235,
+    "core_images_checked": 2470,
+    "unbordered_family_examples_checked": 21,
+    "normalized_constructor_border_checks": 270,
+    "constructor_outer_phase_range": [
+      0,
+      5
+    ]
+  },
+  "scope": "Complete finite-graph and polynomial checks establish all-width language/count facts. The separate documented normalized-border lemma turns the infinite unbordered family into a no-finite-seed theorem. Numerical normal forms and constructor examples are bounded audits only."
+}

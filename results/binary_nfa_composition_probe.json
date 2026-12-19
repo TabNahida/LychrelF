@@ -1,0 +1,193 @@
+{
+  "schema": "binary-nfa-composition-probe-v1",
+  "runs": [
+    {
+      "filtered_E3": false,
+      "complete": false,
+      "status": "product_state_cap",
+      "cap": 100000,
+      "failed_phase": 9,
+      "discovered_product_states": 100001,
+      "completed_stages": [
+        {
+          "phase": 0,
+          "operation": "L",
+          "alpha": 1,
+          "product": 6,
+          "trimmed": 6,
+          "bisim": 6,
+          "edges": 19
+        },
+        {
+          "phase": 1,
+          "operation": "F",
+          "alpha": 0,
+          "product": 30,
+          "trimmed": 30,
+          "bisim": 30,
+          "edges": 107
+        },
+        {
+          "phase": 2,
+          "operation": "L",
+          "alpha": 1,
+          "product": 98,
+          "trimmed": 84,
+          "bisim": 82,
+          "edges": 273
+        },
+        {
+          "phase": 3,
+          "operation": "P",
+          "alpha": 1,
+          "product": 462,
+          "trimmed": 416,
+          "bisim": 380,
+          "edges": 1279
+        },
+        {
+          "phase": 4,
+          "operation": "L",
+          "alpha": 0,
+          "product": 1090,
+          "trimmed": 702,
+          "bisim": 662,
+          "edges": 2097
+        },
+        {
+          "phase": 5,
+          "operation": "P",
+          "alpha": 1,
+          "product": 3578,
+          "trimmed": 3038,
+          "bisim": 2680,
+          "edges": 8637
+        },
+        {
+          "phase": 6,
+          "operation": "L",
+          "alpha": 0,
+          "product": 7334,
+          "trimmed": 4492,
+          "bisim": 4248,
+          "edges": 13269
+        },
+        {
+          "phase": 7,
+          "operation": "P",
+          "alpha": 1,
+          "product": 21522,
+          "trimmed": 17544,
+          "bisim": 15714,
+          "edges": 49321
+        },
+        {
+          "phase": 8,
+          "operation": "L",
+          "alpha": 0,
+          "product": 41706,
+          "trimmed": 24674,
+          "bisim": 23358,
+          "edges": 71833
+        }
+      ]
+    },
+    {
+      "filtered_E3": true,
+      "complete": false,
+      "status": "product_state_cap",
+      "cap": 100000,
+      "failed_phase": 9,
+      "discovered_product_states": 100001,
+      "completed_stages": [
+        {
+          "phase": 0,
+          "operation": "L",
+          "alpha": 1,
+          "product": 6,
+          "trimmed": 6,
+          "bisim": 6,
+          "edges": 19
+        },
+        {
+          "phase": 1,
+          "operation": "F",
+          "alpha": 0,
+          "product": 30,
+          "trimmed": 30,
+          "bisim": 30,
+          "edges": 107
+        },
+        {
+          "phase": 2,
+          "operation": "L",
+          "alpha": 1,
+          "product": 98,
+          "trimmed": 84,
+          "bisim": 82,
+          "edges": 273
+        },
+        {
+          "phase": 3,
+          "operation": "P",
+          "alpha": 1,
+          "product": 470,
+          "trimmed": 418,
+          "bisim": 381,
+          "edges": 1283
+        },
+        {
+          "phase": 4,
+          "operation": "L",
+          "alpha": 0,
+          "product": 1091,
+          "trimmed": 703,
+          "bisim": 663,
+          "edges": 2103
+        },
+        {
+          "phase": 5,
+          "operation": "P",
+          "alpha": 1,
+          "product": 3587,
+          "trimmed": 3044,
+          "bisim": 2684,
+          "edges": 8659
+        },
+        {
+          "phase": 6,
+          "operation": "L",
+          "alpha": 0,
+          "product": 7338,
+          "trimmed": 4496,
+          "bisim": 4252,
+          "edges": 13297
+        },
+        {
+          "phase": 7,
+          "operation": "P",
+          "alpha": 1,
+          "product": 21555,
+          "trimmed": 17566,
+          "bisim": 15722,
+          "edges": 49370
+        },
+        {
+          "phase": 8,
+          "operation": "L",
+          "alpha": 0,
+          "product": 41714,
+          "trimmed": 24682,
+          "bisim": 23366,
+          "edges": 71889
+        }
+      ]
+    }
+  ],
+  "candidate_language_inclusion_asserted": false,
+  "source_hashes": {
+    "scripts/explore_binary_nfa_composition.py": "4f1f8878281dd84eddf6002d76ab2a2a67e448117675fd75113d398b4e27476e",
+    "docs/binary-waiting-loops.md": "6994ee7cff848e363e88ff7aebc134cbf32cf8e7107ea0437635235ab0560128",
+    "results/binary_waiting_loops_certificate.json": "cfad2c8d54dea46ec434d92413062f3320d8888656278f65f90d0f9a2eefcd54"
+  }
+}

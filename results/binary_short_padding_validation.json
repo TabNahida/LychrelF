@@ -1,0 +1,38 @@
+{
+  "status": "short_wait_all_width_padding_independently_verified",
+  "gaps": [
+    {
+      "gap": 0,
+      "retained_states": 349,
+      "raw_edges": 2630,
+      "dead_leaf_checks_with_repetition": 2189,
+      "all_width_padding_verified": true
+    },
+    {
+      "gap": 1,
+      "retained_states": 2150,
+      "raw_edges": 23810,
+      "dead_leaf_checks_with_repetition": 21029,
+      "all_width_padding_verified": true
+    },
+    {
+      "gap": 2,
+      "retained_states": 12308,
+      "raw_edges": 214626,
+      "dead_leaf_checks_with_repetition": 196183,
+      "all_width_padding_verified": true
+    },
+    {
+      "gap": 3,
+      "retained_states": 56211,
+      "raw_edges": 1393100,
+      "dead_leaf_checks_with_repetition": 1308020,
+      "all_width_padding_verified": true
+    }
+  ],
+  "full_integer_controls": 508,
+  "certificate": "results/binary_short_padding_certificate.json.gz",
+  "certificate_sha256": "fa8a25586683ea1e37ecb4a2e9ce79120d05e841eea0831bd46095557adc3cd6",
+  "validator": "scripts/validate_binary_short_padding.py",
+  "validator_sha256": "502030a7e5ed67459b649108c2568f4e41ffa2711de0a51d7d8194585471a414"
+}

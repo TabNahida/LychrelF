@@ -1,0 +1,433 @@
+{
+  "status": "independent_two_critical_valuation_three_encounter_review_passed",
+  "baseline": "results/valuation_three_uniform_checkpoint_verification.json",
+  "baseline_sha256": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+  "unresolved_mathematical_gaps": [],
+  "scope": "First-site two-row length-one extinction before every second length at most three.",
+  "principal_interval_character_retained": true,
+  "actual_root_distinguished_from_complementary_landmark": true,
+  "all_prior_boundary_histories_covered": true,
+  "independent_exact_margins": {
+    "density_margin_at_2pow36": "59005406719/2546468929929216",
+    "length_ratio_margin_at_2pow38": "7163/327680",
+    "complete_count_constant": 772,
+    "prefix_count_constant": 1544,
+    "last_safe_start": "P-8",
+    "last_safe_end": "P-4",
+    "first_later_modified_column": "P-3"
+  },
+  "independent_late_modular_controls": [
+    [
+      13,
+      0,
+      64
+    ],
+    [
+      13,
+      1,
+      16
+    ],
+    [
+      13,
+      2,
+      196
+    ],
+    [
+      13,
+      3,
+      177
+    ],
+    [
+      45,
+      0,
+      64
+    ],
+    [
+      45,
+      1,
+      16
+    ],
+    [
+      45,
+      2,
+      68
+    ],
+    [
+      45,
+      3,
+      17
+    ],
+    [
+      77,
+      0,
+      64
+    ],
+    [
+      77,
+      1,
+      16
+    ],
+    [
+      77,
+      2,
+      196
+    ],
+    [
+      77,
+      3,
+      113
+    ],
+    [
+      109,
+      0,
+      64
+    ],
+    [
+      109,
+      1,
+      16
+    ],
+    [
+      109,
+      2,
+      68
+    ],
+    [
+      109,
+      3,
+      209
+    ],
+    [
+      141,
+      0,
+      64
+    ],
+    [
+      141,
+      1,
+      16
+    ],
+    [
+      141,
+      2,
+      196
+    ],
+    [
+      141,
+      3,
+      49
+    ],
+    [
+      173,
+      0,
+      64
+    ],
+    [
+      173,
+      1,
+      16
+    ],
+    [
+      173,
+      2,
+      68
+    ],
+    [
+      173,
+      3,
+      145
+    ],
+    [
+      205,
+      0,
+      64
+    ],
+    [
+      205,
+      1,
+      16
+    ],
+    [
+      205,
+      2,
+      196
+    ],
+    [
+      205,
+      3,
+      241
+    ],
+    [
+      237,
+      0,
+      64
+    ],
+    [
+      237,
+      1,
+      16
+    ],
+    [
+      237,
+      2,
+      68
+    ],
+    [
+      237,
+      3,
+      81
+    ]
+  ],
+  "independent_folding_controls": [
+    {
+      "N": 109,
+      "L": 36,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 173,
+      "L": 172,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 269,
+      "L": 268,
+      "I_visits_full": 1,
+      "J_visits_half": 1
+    },
+    {
+      "N": 397,
+      "L": 44,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 461,
+      "L": 460,
+      "I_visits_full": 1,
+      "J_visits_half": 1
+    },
+    {
+      "N": 557,
+      "L": 556,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 653,
+      "L": 652,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 877,
+      "L": 876,
+      "I_visits_full": 1,
+      "J_visits_half": 1
+    },
+    {
+      "N": 941,
+      "L": 940,
+      "I_visits_full": 3,
+      "J_visits_half": 3
+    },
+    {
+      "N": 1069,
+      "L": 356,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 1229,
+      "L": 1228,
+      "I_visits_full": 1,
+      "J_visits_half": 1
+    },
+    {
+      "N": 1453,
+      "L": 1452,
+      "I_visits_full": 5,
+      "J_visits_half": 5
+    },
+    {
+      "N": 1517,
+      "L": 180,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 1549,
+      "L": 1548,
+      "I_visits_full": 5,
+      "J_visits_half": 5
+    },
+    {
+      "N": 1613,
+      "L": 52,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 1709,
+      "L": 244,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 1741,
+      "L": 1740,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 1901,
+      "L": 1900,
+      "I_visits_full": 6,
+      "J_visits_half": 6
+    },
+    {
+      "N": 1933,
+      "L": 644,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 1997,
+      "L": 1996,
+      "I_visits_full": 6,
+      "J_visits_half": 6
+    },
+    {
+      "N": 2029,
+      "L": 2028,
+      "I_visits_full": 4,
+      "J_visits_half": 4
+    },
+    {
+      "N": 2221,
+      "L": 2220,
+      "I_visits_full": 4,
+      "J_visits_half": 4
+    },
+    {
+      "N": 2381,
+      "L": 476,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 2477,
+      "L": 2476,
+      "I_visits_full": 8,
+      "J_visits_half": 8
+    },
+    {
+      "N": 2797,
+      "L": 2796,
+      "I_visits_full": 9,
+      "J_visits_half": 9
+    },
+    {
+      "N": 2861,
+      "L": 2860,
+      "I_visits_full": 9,
+      "J_visits_half": 9
+    },
+    {
+      "N": 2957,
+      "L": 2956,
+      "I_visits_full": 8,
+      "J_visits_half": 8
+    },
+    {
+      "N": 3181,
+      "L": 1060,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 3277,
+      "L": 28,
+      "I_visits_full": 0,
+      "J_visits_half": 0
+    },
+    {
+      "N": 3373,
+      "L": 1124,
+      "I_visits_full": 2,
+      "J_visits_half": 2
+    },
+    {
+      "N": 3469,
+      "L": 3468,
+      "I_visits_full": 9,
+      "J_visits_half": 9
+    },
+    {
+      "N": 3533,
+      "L": 3532,
+      "I_visits_full": 8,
+      "J_visits_half": 8
+    },
+    {
+      "N": 3821,
+      "L": 764,
+      "I_visits_full": 1,
+      "J_visits_half": 1
+    },
+    {
+      "N": 3853,
+      "L": 3852,
+      "I_visits_full": 8,
+      "J_visits_half": 8
+    },
+    {
+      "N": 3917,
+      "L": 3916,
+      "I_visits_full": 10,
+      "J_visits_half": 10
+    },
+    {
+      "N": 4013,
+      "L": 4012,
+      "I_visits_full": 11,
+      "J_visits_half": 11
+    }
+  ],
+  "independent_family_arithmetic": {
+    "prime": 6661,
+    "prime_order": 2220,
+    "order_quotient_residues": [
+      6660,
+      5312,
+      2144,
+      3468
+    ],
+    "nonzero_lifting_coefficient": 1751,
+    "valuation_three_exponent_classes_mod8": [
+      7
+    ],
+    "all_exponent_lifting_argument_reviewed": true,
+    "large_lifted_root_orbits_enumerated": false
+  },
+  "author_source_bindings_checked": 21,
+  "author_numerical_helpers_imported": false,
+  "second_site_reset_asserted": false,
+  "all_width_theorem_asserted": false,
+  "new_ordinary_lychrel_construction_asserted": false,
+  "historical_producers_rerun": false,
+  "source_sha256": {
+    "results/valuation_three_uniform_checkpoint_verification.json": "29bc02b32fb08737780957487cf01cedafb3370e99684b4d5f6d4827f5cf2aee",
+    "docs/odd-valuation-three-two-critical-encounter-review.md": "bb526888ab1dbbcc4626179bbc6be6c49c062c520c474903ab809ec994d49fee",
+    "scripts/review_odd_valuation_three_two_critical_encounter.py": "25648666eb7e030bb85580381fdc4bdf520cfcdfceef1f8caec48623961e6e61",
+    "results/odd_valuation_three_two_critical_encounter.json": "4aff693daeebe7bc55cf85c61aec0755929efbf81aea3c93964af0d400a80ea3",
+    "docs/odd-valuation-three-two-critical-encounter.md": "71a924e16f46cae255eaa5b9a452782960ea3bd29c43f40bbe24aea0fac9ec7e",
+    "docs/odd-valuation-three-local-memory-mathematical-review.md": "0900aa2167c4314605d21c54e46ad7668324666304c84815e0b67709d97e3a04",
+    "docs/odd-valuation-three-formal-memory-completion-review.md": "d07fddf26d9adf7aed3945e7a9e0e8a8375ef5e52715be4c6d48cbea5b3553ff",
+    "docs/odd-valuation-three-memory-window.md": "de723e607a2d37b896a1d103977651a690de796f7dee980825ea664f7fd2b0be",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6",
+    "docs/odd-pulse-root-window-review.md": "6ac6645172ca615f53712b7ac8e5dd0a19041181bd6d7dc16406308df24365f6"
+  }
+}

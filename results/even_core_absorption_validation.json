@@ -1,0 +1,163 @@
+{
+  "status": "passed",
+  "preserved_non_overview_bindings": 1019,
+  "imports_new_producer_arithmetic": false,
+  "symbolic_even_carries": {
+    "even_bases": "all b=2q with integer q>=1",
+    "complete_guard_edges": 6,
+    "rejected_bit_choices": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "affine_ranges_checked_symbolically": true,
+    "exact_two_guard_last_one_pair_and_center_obstructions": true
+  },
+  "quaternary_image_obstruction": {
+    "core_inverse_stages": [
+      {
+        "complete_inverse_equivalences": [
+          {
+            "product_states": 6,
+            "complete_edges": 126,
+            "nonempty_nfa_subsets": 5
+          },
+          {
+            "product_states": 11,
+            "complete_edges": 231,
+            "nonempty_nfa_subsets": 10
+          },
+          {
+            "product_states": 31,
+            "complete_edges": 651,
+            "nonempty_nfa_subsets": 30
+          }
+        ],
+        "integer_core_language_controls": 85
+      },
+      {
+        "complete_inverse_equivalences": [
+          {
+            "product_states": 14,
+            "complete_edges": 294,
+            "nonempty_nfa_subsets": 13
+          },
+          {
+            "product_states": 48,
+            "complete_edges": 1008,
+            "nonempty_nfa_subsets": 47
+          },
+          {
+            "product_states": 179,
+            "complete_edges": 3759,
+            "nonempty_nfa_subsets": 178
+          }
+        ],
+        "integer_core_language_controls": 85
+      }
+    ],
+    "reduced_source_languages": [
+      21,
+      121
+    ],
+    "unrestricted_L0_inverse": {
+      "product_states": 3,
+      "complete_edges": 63,
+      "nonempty_nfa_subsets": 2
+    },
+    "image_intersection_empty": true
+  },
+  "exact_two_guard_batches": [
+    {
+      "base": 4,
+      "complete_inverse_equivalences": [
+        {
+          "product_states": 7,
+          "complete_edges": 147,
+          "nonempty_nfa_subsets": 6
+        },
+        {
+          "product_states": 4,
+          "complete_edges": 84,
+          "nonempty_nfa_subsets": 3
+        },
+        {
+          "product_states": 2,
+          "complete_edges": 42,
+          "nonempty_nfa_subsets": 1
+        }
+      ],
+      "integer_core_language_controls": 85,
+      "empty": true
+    },
+    {
+      "base": 6,
+      "complete_inverse_equivalences": [
+        {
+          "product_states": 7,
+          "complete_edges": 301,
+          "nonempty_nfa_subsets": 6
+        },
+        {
+          "product_states": 4,
+          "complete_edges": 172,
+          "nonempty_nfa_subsets": 3
+        },
+        {
+          "product_states": 2,
+          "complete_edges": 86,
+          "nonempty_nfa_subsets": 1
+        }
+      ],
+      "integer_core_language_controls": 259,
+      "empty": true
+    }
+  ],
+  "finite_controls": {
+    "literal_core_maps": 15,
+    "actual_image_one_guard_counterexamples": [
+      4,
+      6
+    ],
+    "endpoint_filter_alone_insufficient": true,
+    "zero_ending_two_guard_last_one_counterexamples": [
+      2,
+      4,
+      6
+    ],
+    "base_six_image_one_two_three_absorption_realized": true
+  },
+  "cycle_consequence": {
+    "possible_recurrent_endpoint_components": [
+      [
+        "1"
+      ],
+      [
+        "2"
+      ]
+    ],
+    "width_change": [
+      "exactly +1 at each digit-one step",
+      "at most -1 at each absorbing digit-two step"
+    ],
+    "all_normalized_cycles_excluded": true,
+    "infinite_plateau_excluded": false
+  },
+  "exact_two_guard_obstruction_source_last_digit": "b/2",
+  "exact_two_guards_then_normalized_last_one_impossible_all_even_bases": true,
+  "normalized_overflowing_image_closed_under_guard_stripping": true,
+  "quaternary_normalized_image_one_two_absorption_excluded": true,
+  "quaternary_normalized_core_cycles_excluded": true,
+  "quaternary_all_width_termination_asserted": false,
+  "quaternary_infinite_core_orbit_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/even_core_absorption_certificate.json.gz",
+  "certificate_sha256": "89a8ed633cbac1f127f91bb70ae8bb6556156ff0f8eb4faebf5418dfa88b8293"
+}

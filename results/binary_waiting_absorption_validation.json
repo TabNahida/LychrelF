@@ -1,0 +1,21 @@
+{
+  "status": "universal_three_wait_absorption_independently_verified",
+  "preserved_non_overview_bindings": 901,
+  "imports_producer_arithmetic": false,
+  "carry_graph": {
+    "reachable_states": 16,
+    "bad_roots": 8,
+    "input_labelled_edges": 10,
+    "negative_finite_centers": 48
+  },
+  "bounded_controls": {
+    "initial_middles": 8191,
+    "successful_wait_prefixes": 16947,
+    "whole_integer_additions_for_successes": 33894,
+    "finite_reset_guard_bound_controls": 608
+  },
+  "iterated_bound_basis": "The complete graph proves the three-wait lemma; induction uses the frozen E/W commutation with equivalent domains.",
+  "finite_reset_guard_bound_basis": "The independent last-three-waits recovery theorem supplies three guards; preceding groups of three waits add commuting E pairs.",
+  "certificate": "results/binary_waiting_absorption_certificate.json",
+  "certificate_sha256": "9f7535e692d2673a3bbbf1a7c8093d7ba831010f03e25bbeae590939bd45b2ca"
+}

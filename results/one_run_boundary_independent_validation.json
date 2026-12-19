@@ -1,0 +1,38 @@
+{
+  "status": "independent_one_run_boundary_audit_passed",
+  "proof_review": "docs/one-run-boundary-audit.md",
+  "coefficient_bases": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12,
+    17,
+    18,
+    33,
+    36
+  ],
+  "coefficient_cases": 1825,
+  "integer_digit_and_reversal_checks": 5475,
+  "independent_complete_residue_orbits": 11026,
+  "residue_maximum_base": 150,
+  "power_of_two_minus_one_bases": [
+    2,
+    3,
+    5,
+    9,
+    17,
+    33,
+    65
+  ],
+  "power_of_two_trajectories": 268,
+  "power_of_two_edges": 3738,
+  "absorbing_extreme_edges": 2694,
+  "issues": [],
+  "formal_proof_kernel": false,
+  "scope": "One growing constant-digit run with canonical finite boundaries; no general Lychrel nonexistence claim."
+}

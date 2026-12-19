@@ -1,0 +1,44 @@
+"""Run the full suite while binding unchanged Python and C++ source bytes."""
+from datetime import datetime, timezone
+from hashlib import sha256
+import json
+from pathlib import Path
+import re
+import subprocess
+import time
+
+root = Path(__file__).resolve().parents[1]
+def implementation():
+    names = subprocess.run(['rg','--files','--hidden','-g','!.git','-g','!__pycache__','-g','*.py'], cwd=root, capture_output=True, text=True, check=True).stdout.splitlines()
+    return {name: sha256((root/name).read_bytes()).hexdigest() for name in sorted(names)}
+def auxiliary():
+    names = sorted(path.relative_to(root) for path in (root/'scripts').glob('*.cpp'))
+    return {str(name): sha256((root/name).read_bytes()).hexdigest() for name in names}
+before = implementation()
+auxiliary_before = auxiliary()
+started = datetime.now(timezone.utc).isoformat()
+clock = time.monotonic()
+log = 'results/descent_checkpoint_tests.log'
+with (root/log).open('w') as output:
+    run = subprocess.run(['python3','-m','unittest','discover','-s','tests','-v'], cwd=root, stdout=output, stderr=subprocess.STDOUT)
+elapsed = time.monotonic()-clock
+after = implementation()
+auxiliary_after = auxiliary()
+source = (root/log).read_text()
+match = re.search(r'Ran (\d+) tests in ([0-9.]+)s', source)
+assert run.returncode == 0 and match and source.rstrip().endswith('OK'), source[-4000:]
+assert before == after, 'Python source bytes changed during the test run'
+assert auxiliary_before == auxiliary_after, 'Auxiliary sources changed during the test run'
+report = {
+    'status':'full_suite_passed', 'command':'python3 -m unittest discover -s tests -v',
+    'started_at_utc': started, 'exit_code': run.returncode,
+    'tests_passed':int(match[1]), 'unittest_reported_seconds':float(match[2]),
+    'wall_seconds':elapsed, 'log':log,
+    'log_sha256':sha256((root/log).read_bytes()).hexdigest(),
+    'tested_implementation_sha256':before, 'source_files_unchanged_during_test_run':True,
+    'auxiliary_sources_sha256':auxiliary_before,
+    'auxiliary_scope':'C++ sources separately exercised by the complete conic producer and independent validator; unchanged across this Python regression run.',
+}
+(root/'results/descent_checkpoint_test_summary.json').write_text(json.dumps(report,indent=2)+'\n')
+print(json.dumps({k:v for k,v in report.items() if k!='tested_implementation_sha256'}))
+print('Tested Python files:',len(before))

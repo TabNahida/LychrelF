@@ -1,0 +1,15 @@
+{
+  "status": "independent_integer_certificate_checks_passed",
+  "matrix_lifting_identity_checked": true,
+  "projected_lift_is_3adic_unit": true,
+  "closed_mod19_states": 9,
+  "finite_valuation_controls": 1002,
+  "bounded_binomial_inequality_controls": 8128,
+  "resolved_template_identities_checked": 2,
+  "sources_and_artifacts_sha256": {
+    "results/base27026_self_loop.json": "1a9deeae25416eebfe6ebe9c50df840c5ad34899345da13eb079e5687dccb8ae",
+    "scripts/validate_base27026_self_loop.py": "fb20b2ed1552cdfad9a75c2ee77787ed954349e9f17d28d9e57c1101ad9a69fd",
+    "docs/base27026-self-loop.md": "79f5e2121dc496e7722418be933a33c5825b1241bea82b4b5d1e34f244597a88"
+  },
+  "scope": "Exact matrix and closed-orbit certificate checks plus finite transcription controls; the all-index lifting proof is documented separately."
+}

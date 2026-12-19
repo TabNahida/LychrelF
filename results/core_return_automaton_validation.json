@@ -1,0 +1,265 @@
+{
+  "status": "independent_core_return_validation_passed",
+  "source": "results/core_return_automata_bases2_36.json",
+  "independent_initial_state_sets": 35,
+  "transition_sets_reconstructed_by_256_carry_assignments": 1557,
+  "complete_reachable_and_coaccessible_graphs_verified": 35,
+  "minimum_widths_independently_verified": 3,
+  "direct_fixed_width_core_values_checked": 987947,
+  "bounded_count_comparisons": 120,
+  "representative_witness_paths_and_original_equations_checked": 24,
+  "bases_with_four_step_core_return": [
+    2,
+    18,
+    26
+  ],
+  "per_base_checks": [
+    {
+      "base": 2,
+      "reachable_states": 128,
+      "coaccessible_states": 62,
+      "minimum_core_width": 2,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 3,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 4,
+      "reachable_states": 12,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 5,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 6,
+      "reachable_states": 16,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 7,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 8,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 5
+    },
+    {
+      "base": 9,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 10,
+      "reachable_states": 30,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 11,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 12,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 13,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 14,
+      "reachable_states": 27,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 15,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 16,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 17,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 18,
+      "reachable_states": 916,
+      "coaccessible_states": 102,
+      "minimum_core_width": 18,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 19,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 20,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 21,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 22,
+      "reachable_states": 46,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 23,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 24,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 25,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 26,
+      "reachable_states": 80,
+      "coaccessible_states": 18,
+      "minimum_core_width": 3,
+      "maximum_direct_check_width": 4
+    },
+    {
+      "base": 27,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 28,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 29,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 30,
+      "reachable_states": 44,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 31,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 32,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 33,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 34,
+      "reachable_states": 126,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 35,
+      "reachable_states": 4,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    },
+    {
+      "base": 36,
+      "reachable_states": 8,
+      "coaccessible_states": 0,
+      "minimum_core_width": null,
+      "maximum_direct_check_width": 3
+    }
+  ],
+  "scope": "The all-width conclusion follows from the proved finite folded transducer; bounded enumeration independently checks its implementation.",
+  "not_claimed": "No Lychrel construction is inferred without compatible outer words and nonpalindromicity."
+}

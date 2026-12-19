@@ -1,0 +1,29 @@
+{
+  "status": "odd_two_critical_reset_independently_verified",
+  "certificate": "results/odd_two_critical_reset_certificate.json.gz",
+  "certificate_sha256": "9746de45920f0efd1b40d158ecc0db840e9c405ea38d8746f6f798b8d5728c0c",
+  "checkpoint": "results/threshold_checkpoint_verification.json",
+  "checkpoint_sha256": "333022587057aa022c5bda66d4a7a4e6668c5b26d3651663d0ae5a085c385dda",
+  "preserved_non_overview_bindings": 3606,
+  "unbounded_symbolic_cases": 32,
+  "symbolic_state_domains": 116576,
+  "parameter_upper_bound": null,
+  "whole_root_control_bases": 19,
+  "whole_root_layers": 30778,
+  "whole_root_state_occurrences": 5637363,
+  "normalized_boundary_states_per_base": 64,
+  "imports_new_producer_arithmetic": false,
+  "schema": "odd-two-critical-reset-v1",
+  "base_scope": "stationary-positive odd b>=51, q=2, v2(b+5)=2",
+  "parameter_scope": "m=64*t+r, r=3,7,...,63, integer t with m>=25",
+  "uniform_second_site_length_two_exclusion": true,
+  "uniform_three_row_normalized_reset_asserted": false,
+  "uniform_fourth_entry_exclusion_asserted": false,
+  "all_width_growth_bound_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "remaining_selection": [
+    0,
+    1
+  ],
+  "conditional_last_row_reset": "rho_2=R at phase i2-2 in the complemented A model"
+}

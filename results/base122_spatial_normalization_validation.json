@@ -1,0 +1,172 @@
+{
+  "all_legal_terminal_F_lift": true,
+  "all_period_periodic_limits_excluded": false,
+  "all_width_termination_asserted": false,
+  "arbitrary_rank_return_radius": "4*(r+1)+D_p+1",
+  "base": 122,
+  "certificate": "results/base122_spatial_normalization_certificate.json.gz",
+  "certificate_sha256": "05249f44b7350d7bb191d527f8cad3855a0d6ab214583bd9471113df168689b5",
+  "checkpoint": "results/threshold_checkpoint_verification.json",
+  "checkpoint_sha256": "333022587057aa022c5bda66d4a7a4e6668c5b26d3651663d0ae5a085c385dda",
+  "classified_periods_not_contiguous": true,
+  "complete_graphs": [
+    {
+      "edges": 8,
+      "maximum_dead_rank": -1,
+      "period": 1,
+      "rank_zero_maximum_remaining_rank": -1,
+      "rank_zero_return_radius": 4,
+      "rank_zero_selected_states": 0,
+      "vertices": 8
+    },
+    {
+      "edges": 12,
+      "maximum_dead_rank": 0,
+      "period": 2,
+      "rank_zero_maximum_remaining_rank": -1,
+      "rank_zero_return_radius": 4,
+      "rank_zero_selected_states": 0,
+      "vertices": 10
+    },
+    {
+      "edges": 26,
+      "maximum_dead_rank": 2,
+      "period": 3,
+      "rank_zero_maximum_remaining_rank": -1,
+      "rank_zero_return_radius": 4,
+      "rank_zero_selected_states": 0,
+      "vertices": 18
+    },
+    {
+      "edges": 36,
+      "maximum_dead_rank": 0,
+      "period": 4,
+      "rank_zero_maximum_remaining_rank": -1,
+      "rank_zero_return_radius": 4,
+      "rank_zero_selected_states": 0,
+      "vertices": 16
+    },
+    {
+      "edges": 1248,
+      "maximum_dead_rank": 28,
+      "period": 5,
+      "rank_zero_maximum_remaining_rank": 25,
+      "rank_zero_return_radius": 30,
+      "rank_zero_selected_states": 19,
+      "vertices": 1216
+    },
+    {
+      "edges": 634,
+      "maximum_dead_rank": 11,
+      "period": 6,
+      "rank_zero_maximum_remaining_rank": 8,
+      "rank_zero_return_radius": 13,
+      "rank_zero_selected_states": 34,
+      "vertices": 558
+    },
+    {
+      "edges": 324,
+      "maximum_dead_rank": 7,
+      "period": 7,
+      "rank_zero_maximum_remaining_rank": 4,
+      "rank_zero_return_radius": 9,
+      "rank_zero_selected_states": 9,
+      "vertices": 180
+    },
+    {
+      "edges": 454,
+      "maximum_dead_rank": 4,
+      "period": 8,
+      "rank_zero_maximum_remaining_rank": 1,
+      "rank_zero_return_radius": 6,
+      "rank_zero_selected_states": 19,
+      "vertices": 154
+    },
+    {
+      "edges": 998,
+      "maximum_dead_rank": 6,
+      "period": 9,
+      "rank_zero_maximum_remaining_rank": 3,
+      "rank_zero_return_radius": 8,
+      "rank_zero_selected_states": 42,
+      "vertices": 394
+    },
+    {
+      "edges": 3102,
+      "maximum_dead_rank": 6,
+      "period": 11,
+      "rank_zero_maximum_remaining_rank": 3,
+      "rank_zero_return_radius": 8,
+      "rank_zero_selected_states": 107,
+      "vertices": 922
+    },
+    {
+      "edges": 44216,
+      "maximum_dead_rank": 30,
+      "period": 12,
+      "rank_zero_maximum_remaining_rank": 27,
+      "rank_zero_return_radius": 32,
+      "rank_zero_selected_states": 803,
+      "vertices": 38754
+    }
+  ],
+  "completed_periods": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "endpoint_involution": "tau(-1)=122,tau(122)=-1,tau(r)=r otherwise",
+  "finite_center_acceptance_inferred": false,
+  "finite_return_source_width_at_least_twice_radius": true,
+  "imports_new_producer_arithmetic": false,
+  "infinite_paired_path_raw_lifts_exactly": 1,
+  "nonempty_finite_paired_path_raw_lifts_at_most": 2,
+  "normalized_legal_states": 984,
+  "normalized_root": 83,
+  "ordinary_lychrel_existence_asserted": false,
+  "paired_label_deterministic": true,
+  "paired_label_next_pending": "r_next=tau(242-r-y)",
+  "period_ten_classified": false,
+  "periodic_limit_exclusion_for_every_finite_seed": true,
+  "periodic_limit_scope": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "preserved_non_overview_bindings": 3606,
+  "rank_zero_return_requires_exact_image_language_L": true,
+  "raw_columns_checked": 474336,
+  "reduced_columns_checked": 238632,
+  "reduced_state": "(a,d,e,r=k+e-f)",
+  "schema": "base122-spatial-normalization-v1",
+  "source_f_determined_by_paired_label": true,
+  "spatial_quotient_valid_for_every_positive_temporal_period": true,
+  "stationary_spatial_word": [
+    199,
+    109,
+    129,
+    116,
+    43,
+    133,
+    113,
+    126
+  ],
+  "status": "base122_spatial_normalization_independently_verified",
+  "verified": true
+}

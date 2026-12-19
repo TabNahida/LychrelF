@@ -1,0 +1,89 @@
+{
+  "certificate": "results/binary_overflow_schedules.json.gz",
+  "certificate_sha256": "b6f790c42a409ae4ad546a7d780631fad13d1a9431e0ac92f872c82f3a426964",
+  "source_sha256": {
+    "lychrelf/binary_overflow_schedule.py": "991d0268ecb59c20948642d0561e4dffe197c6dc99cf31237cf6f7bbcf12ea63",
+    "lychrelf/exterior_block_lift.py": "57875d8765c72e956c3cfbdc4877d9aa0060802f113d5c4945eec4bcea919345",
+    "scripts/certify_binary_overflow_schedules.py": "d42000654fdecfd85281deb9d34381ee77d84d4d15c1d6aefcab82360e5ebb6d"
+  },
+  "maximum_primitive_period": 18,
+  "schedules": 126,
+  "per_period": {
+    "1": {
+      "schedules": 1,
+      "candidate_states": 18,
+      "candidate_edges": 23,
+      "layers": 3,
+      "maximum_empty_width": 3
+    },
+    "4": {
+      "schedules": 1,
+      "candidate_states": 288,
+      "candidate_edges": 426,
+      "layers": 7,
+      "maximum_empty_width": 7
+    },
+    "6": {
+      "schedules": 2,
+      "candidate_states": 268,
+      "candidate_edges": 366,
+      "layers": 10,
+      "maximum_empty_width": 5
+    },
+    "8": {
+      "schedules": 3,
+      "candidate_states": 760,
+      "candidate_edges": 1068,
+      "layers": 17,
+      "maximum_empty_width": 7
+    },
+    "10": {
+      "schedules": 6,
+      "candidate_states": 2444,
+      "candidate_edges": 3586,
+      "layers": 37,
+      "maximum_empty_width": 11
+    },
+    "12": {
+      "schedules": 9,
+      "candidate_states": 6808,
+      "candidate_edges": 10598,
+      "layers": 53,
+      "maximum_empty_width": 14
+    },
+    "14": {
+      "schedules": 18,
+      "candidate_states": 62204,
+      "candidate_edges": 105874,
+      "layers": 99,
+      "maximum_empty_width": 20
+    },
+    "16": {
+      "schedules": 30,
+      "candidate_states": 53072,
+      "candidate_edges": 86420,
+      "layers": 154,
+      "maximum_empty_width": 27
+    },
+    "18": {
+      "schedules": 56,
+      "candidate_states": 40180,
+      "candidate_edges": 61672,
+      "layers": 249,
+      "maximum_empty_width": 17
+    }
+  },
+  "alternating_control_retained_counts": [
+    2,
+    2,
+    4,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "candidate_states": 166042,
+  "candidate_edges": 270033,
+  "certificate_bytes": 1682875
+}

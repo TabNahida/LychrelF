@@ -1,0 +1,712 @@
+{
+  "experiment": "exactly_four_internal_carry_flips",
+  "reference_base": 26,
+  "parameters_used": [
+    0
+  ],
+  "internal_carry_count": 94,
+  "flip_sets_per_base": 3049501,
+  "reports": [
+    {
+      "base": 2,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 3,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 4,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 5,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 6,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 7,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 8,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 9,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 10,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 11,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 12,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 13,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 14,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 15,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 16,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 17,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 18,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 19,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 20,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 21,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 22,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 23,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 24,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 25,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 26,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 9,
+      "legal_digit_assignments": 0,
+      "assignments": [
+        {
+          "flipped_slot_indices": [
+            0,
+            24,
+            46,
+            71
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 1,
+              "value": "49",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 18,
+              "value": "-22",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 19,
+              "value": "49",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 20,
+              "value": "51",
+              "minimum": 1,
+              "maximum": 25
+            },
+            {
+              "digit_index": 43,
+              "value": "49",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 61,
+              "value": "-22",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 62,
+              "value": "49",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 63,
+              "value": "51",
+              "minimum": 1,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            1,
+            25,
+            47,
+            72
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 2,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 17,
+              "value": "41",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 18,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 21,
+              "value": "-24",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 44,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 60,
+              "value": "41",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 61,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 64,
+              "value": "-24",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            2,
+            3,
+            25,
+            27
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 38,
+              "value": "37",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 39,
+              "value": "-6",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 45,
+              "value": "-12",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 46,
+              "value": "48",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 58,
+              "value": "-18",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 59,
+              "value": "48",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            2,
+            26,
+            48,
+            73
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 3,
+              "value": "40",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 16,
+              "value": "-5",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 17,
+              "value": "40",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 22,
+              "value": "46",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 45,
+              "value": "40",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 59,
+              "value": "-5",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 60,
+              "value": "40",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 65,
+              "value": "46",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            4,
+            28,
+            50,
+            75
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 5,
+              "value": "-16",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 14,
+              "value": "32",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 15,
+              "value": "-17",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 24,
+              "value": "-22",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 47,
+              "value": "-16",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 57,
+              "value": "32",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 58,
+              "value": "-17",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 67,
+              "value": "-22",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            10,
+            11,
+            33,
+            35
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 31,
+              "value": "-6",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 32,
+              "value": "32",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 51,
+              "value": "38",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 53,
+              "value": "-10",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            18,
+            19,
+            41,
+            43
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 24,
+              "value": "31",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 25,
+              "value": "-11",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 46,
+              "value": "-6",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 47,
+              "value": "36",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 57,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 58,
+              "value": "36",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            48,
+            49,
+            72,
+            74
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 3,
+              "value": "-12",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 4,
+              "value": "48",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 15,
+              "value": "-18",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 16,
+              "value": "48",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 82,
+              "value": "37",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 83,
+              "value": "-6",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        },
+        {
+          "flipped_slot_indices": [
+            65,
+            66,
+            89,
+            91
+          ],
+          "digit_violations": [
+            {
+              "digit_index": 4,
+              "value": "-6",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 5,
+              "value": "36",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 14,
+              "value": "-21",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 15,
+              "value": "36",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 67,
+              "value": "31",
+              "minimum": 0,
+              "maximum": 25
+            },
+            {
+              "digit_index": 68,
+              "value": "-11",
+              "minimum": 0,
+              "maximum": 25
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "base": 27,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 28,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 29,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 30,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 31,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 32,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 33,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 34,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 35,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    },
+    {
+      "base": 36,
+      "exact_flip_count": 4,
+      "linearly_consistent_assignments": 0,
+      "legal_digit_assignments": 0,
+      "assignments": []
+    }
+  ],
+  "scope": "exactly four flips, not all Hamming distances up to four",
+  "limitations": [
+    "The fixed final overflow carries are not flipped.",
+    "Only the stated reference layout and parameter origin are covered."
+  ]
+}

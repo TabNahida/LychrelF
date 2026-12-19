@@ -1,0 +1,450 @@
+{
+  "status": "exact_all_base_palindromic_core_classification_at_bounded_width",
+  "proof_document": "docs/irreducible-palindromic-core-bases.md",
+  "maximum_core_width": 21,
+  "base_cutoff": null,
+  "even_width_exclusion": "A palindromic folded edge swaps unequal h carries; even acceptance requires them equal.",
+  "universal_lift_irreducibility": "Every nontrivial lifted word has 0 immediately after its outer source prefix and b-1 immediately before its source suffix.",
+  "finite_domain_pruning": "A domain containing only bases already witnessed at this or a smaller width is unnecessary for existential base classification.",
+  "layers": [
+    {
+      "folded_depth": 0,
+      "core_width": 1,
+      "symbolic_states": 3,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 21,
+      "next_symbolic_states": 21
+    },
+    {
+      "folded_depth": 1,
+      "core_width": 3,
+      "symbolic_states": 21,
+      "new_accepting_bases": [
+        2
+      ],
+      "covered_finite_domains_pruned": 1,
+      "legal_symbolic_edges": 50,
+      "next_symbolic_states": 50
+    },
+    {
+      "folded_depth": 2,
+      "core_width": 5,
+      "symbolic_states": 50,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 97,
+      "next_symbolic_states": 97
+    },
+    {
+      "folded_depth": 3,
+      "core_width": 7,
+      "symbolic_states": 97,
+      "new_accepting_bases": [
+        50,
+        1286
+      ],
+      "covered_finite_domains_pruned": 1,
+      "legal_symbolic_edges": 192,
+      "next_symbolic_states": 192
+    },
+    {
+      "folded_depth": 4,
+      "core_width": 9,
+      "symbolic_states": 192,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 384,
+      "next_symbolic_states": 384
+    },
+    {
+      "folded_depth": 5,
+      "core_width": 11,
+      "symbolic_states": 384,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 768,
+      "next_symbolic_states": 768
+    },
+    {
+      "folded_depth": 6,
+      "core_width": 13,
+      "symbolic_states": 768,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 1536,
+      "next_symbolic_states": 1536
+    },
+    {
+      "folded_depth": 7,
+      "core_width": 15,
+      "symbolic_states": 1536,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 3074,
+      "next_symbolic_states": 3074
+    },
+    {
+      "folded_depth": 8,
+      "core_width": 17,
+      "symbolic_states": 3074,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 6144,
+      "next_symbolic_states": 6144
+    },
+    {
+      "folded_depth": 9,
+      "core_width": 19,
+      "symbolic_states": 6144,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 12288,
+      "next_symbolic_states": 12288
+    },
+    {
+      "folded_depth": 10,
+      "core_width": 21,
+      "symbolic_states": 12288,
+      "new_accepting_bases": [],
+      "covered_finite_domains_pruned": 0,
+      "legal_symbolic_edges": 0,
+      "next_symbolic_states": 0
+    }
+  ],
+  "accepting_bases": [
+    2,
+    50,
+    1286
+  ],
+  "witnesses": [
+    {
+      "base": 2,
+      "minimum_palindromic_core_width": 3,
+      "witness": {
+        "base": 2,
+        "width": 3,
+        "digits_most_first": [
+          1,
+          0,
+          1
+        ],
+        "value": "5",
+        "stages": [
+          {
+            "central_value": "8",
+            "image_value": "10"
+          },
+          {
+            "central_value": "5",
+            "image_value": "26"
+          }
+        ]
+      },
+      "symbolic_state_path": [
+        {
+          "low_digit": [
+            1,
+            0,
+            2
+          ],
+          "high_image_digit": [
+            1,
+            -1,
+            1
+          ],
+          "carries": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "low_digit": [
+            5,
+            -10,
+            8
+          ],
+          "high_image_digit": [
+            1,
+            -2,
+            4
+          ],
+          "carries": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "accepting_base_domain": {
+        "residue": 0,
+        "modulus": 1,
+        "minimum_base": 2,
+        "maximum_base": 2
+      }
+    },
+    {
+      "base": 50,
+      "minimum_palindromic_core_width": 7,
+      "witness": {
+        "base": 50,
+        "width": 7,
+        "digits_most_first": [
+          13,
+          2,
+          20,
+          12,
+          20,
+          2,
+          13
+        ],
+        "value": "203876550113",
+        "stages": [
+          {
+            "central_value": "9616454055812",
+            "image_value": "19248533111575"
+          },
+          {
+            "central_value": "981659257565324",
+            "image_value": "1924256327505650"
+          }
+        ]
+      },
+      "symbolic_state_path": [
+        {
+          "low_digit": [
+            1,
+            2,
+            4
+          ],
+          "high_image_digit": [
+            1,
+            -2,
+            2
+          ],
+          "carries": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "low_digit": [
+            1,
+            -18,
+            16
+          ],
+          "high_image_digit": [
+            5,
+            -2,
+            8
+          ],
+          "carries": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "low_digit": [
+            25,
+            30,
+            64
+          ],
+          "high_image_digit": [
+            29,
+            -10,
+            32
+          ],
+          "carries": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "low_digit": [
+            65,
+            -178,
+            256
+          ],
+          "high_image_digit": [
+            37,
+            70,
+            128
+          ],
+          "carries": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "accepting_base_domain": {
+        "residue": 0,
+        "modulus": 1,
+        "minimum_base": 50,
+        "maximum_base": 50
+      }
+    },
+    {
+      "base": 1286,
+      "minimum_palindromic_core_width": 7,
+      "witness": {
+        "base": 1286,
+        "width": 7,
+        "digits_most_first": [
+          322,
+          722,
+          20,
+          528,
+          20,
+          722,
+          322
+        ],
+        "value": "1459009988066586642686",
+        "stages": [
+          {
+            "central_value": "1871929019168681649534071",
+            "image_value": "3743862561537575597169193"
+          },
+          {
+            "central_value": "4810864853971803763873612160",
+            "image_value": "9614255074357265529787175156"
+          }
+        ]
+      },
+      "symbolic_state_path": [
+        {
+          "low_digit": [
+            1,
+            2,
+            4
+          ],
+          "high_image_digit": [
+            1,
+            0,
+            2
+          ],
+          "carries": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "low_digit": [
+            9,
+            -22,
+            16
+          ],
+          "high_image_digit": [
+            5,
+            2,
+            8
+          ],
+          "carries": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "low_digit": [
+            1,
+            -6,
+            64
+          ],
+          "high_image_digit": [
+            5,
+            -94,
+            32
+          ],
+          "carries": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "low_digit": [
+            105,
+            138,
+            256
+          ],
+          "high_image_digit": [
+            109,
+            114,
+            128
+          ],
+          "carries": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ],
+      "accepting_base_domain": {
+        "residue": 0,
+        "modulus": 1,
+        "minimum_base": 1286,
+        "maximum_base": 1286
+      }
+    }
+  ],
+  "elapsed_seconds": 41.456643,
+  "scope": "Exact only for palindromic cores through the stated width; not an all-width or all-core classification.",
+  "new_lychrel_base_claimed": false,
+  "novelty_claimed": false
+}

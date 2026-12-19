@@ -1,0 +1,355 @@
+{
+  "status": "D5_local_center_family_and_mixed_width_graph_independently_reviewed",
+  "baseline_sha256": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+  "preserved_direct_bindings": 2346,
+  "preserved_distinct_non_overview_paths": 2331,
+  "symbolic_independent_review": {
+    "method": "exact polygon vertices and recession rays; no Fourier-Motzkin import",
+    "affine_cases": 40,
+    "proved_real_affine_inequalities": 1040,
+    "exact_polynomial_interpolation_evaluations": 320,
+    "polynomial_degree_bounds": {
+      "h": 3,
+      "k": 1
+    },
+    "cell_geometry": [
+      {
+        "delta": 0,
+        "carries": [
+          0,
+          0,
+          0
+        ],
+        "vertices": [
+          [
+            1,
+            0
+          ]
+        ],
+        "rays": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "delta": 0,
+        "carries": [
+          0,
+          1,
+          0
+        ],
+        "vertices": [
+          [
+            2,
+            1
+          ]
+        ],
+        "rays": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "delta": 0,
+        "carries": [
+          1,
+          1,
+          1
+        ],
+        "vertices": [
+          [
+            1,
+            1
+          ]
+        ],
+        "rays": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "delta": 1,
+        "carries": [
+          1,
+          0,
+          1
+        ],
+        "vertices": [
+          [
+            2,
+            3
+          ]
+        ],
+        "rays": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "delta": 1,
+        "carries": [
+          1,
+          1,
+          1
+        ],
+        "vertices": [
+          [
+            3,
+            5
+          ]
+        ],
+        "rays": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      }
+    ]
+  },
+  "integer_local_controls": {
+    "exhaustive_records": [
+      {
+        "m": 3,
+        "base": 7,
+        "all_choices": 392,
+        "accepted": 56,
+        "distinct_carry_sum_tuples": 16,
+        "residual_count": 2
+      },
+      {
+        "m": 7,
+        "base": 15,
+        "all_choices": 1800,
+        "accepted": 360,
+        "distinct_carry_sum_tuples": 48,
+        "residual_count": 6
+      },
+      {
+        "m": 11,
+        "base": 23,
+        "all_choices": 4232,
+        "accepted": 920,
+        "distinct_carry_sum_tuples": 80,
+        "residual_count": 10
+      },
+      {
+        "m": 15,
+        "base": 31,
+        "all_choices": 7688,
+        "accepted": 1736,
+        "distinct_carry_sum_tuples": 112,
+        "residual_count": 14
+      },
+      {
+        "m": 21,
+        "base": 43,
+        "all_choices": 14792,
+        "accepted": 3440,
+        "distinct_carry_sum_tuples": 160,
+        "residual_count": 20
+      },
+      {
+        "m": 37,
+        "base": 75,
+        "all_choices": 45000,
+        "accepted": 10800,
+        "distinct_carry_sum_tuples": 288,
+        "residual_count": 36
+      }
+    ],
+    "total_source_choices": 73904,
+    "large_boundary_parameters": [
+      [
+        73,
+        1
+      ],
+      [
+        73,
+        3
+      ],
+      [
+        73,
+        71
+      ],
+      [
+        73,
+        73
+      ],
+      [
+        73,
+        75
+      ],
+      [
+        73,
+        141
+      ],
+      [
+        73,
+        143
+      ],
+      [
+        112345,
+        1
+      ],
+      [
+        112345,
+        3
+      ],
+      [
+        112345,
+        112343
+      ],
+      [
+        112345,
+        112345
+      ],
+      [
+        112345,
+        112347
+      ],
+      [
+        112345,
+        224685
+      ],
+      [
+        112345,
+        224687
+      ],
+      [
+        1000000001,
+        1
+      ],
+      [
+        1000000001,
+        3
+      ],
+      [
+        1000000001,
+        999999999
+      ],
+      [
+        1000000001,
+        1000000001
+      ],
+      [
+        1000000001,
+        1000000003
+      ],
+      [
+        1000000001,
+        1999999997
+      ],
+      [
+        1000000001,
+        1999999999
+      ]
+    ],
+    "base_three_excluded_domain_control": {
+      "source_digits": [
+        0,
+        0
+      ],
+      "bits": [
+        1,
+        1,
+        0
+      ],
+      "P1_center": [
+        2,
+        1,
+        0
+      ],
+      "residual": [
+        2,
+        2,
+        2,
+        1
+      ]
+    }
+  },
+  "base147_independent_digit_reconstruction": {
+    "new_width_four_vertices": 72,
+    "first_entry_horizons": [
+      83,
+      84
+    ],
+    "failures": 26,
+    "survivors_without_S": 46,
+    "edges": [],
+    "every_defined_map_checked_for_S": true,
+    "elementary_digit_columns": 404755,
+    "record_sha256": "f1d92afab9e0f00066749db95ca15a5970d3acb48db72ec16866eac0a8c68d1a",
+    "frozen_width_three_vertices_imported": 73,
+    "union_vertices": 145,
+    "union_edges": [],
+    "old_width_three_trajectories_replayed": false
+  },
+  "timing_and_bound_controls": {
+    "width_path_checks": 4080,
+    "descent_induction_controls": 4800,
+    "shortest_positive_duration": 5,
+    "states_with_same_parameter_and_distinct_widths": 2
+  },
+  "rejected_mutation_controls": [
+    "omitted_affine_cell",
+    "changed_residual_digit",
+    "changed_domain_endpoint",
+    "changed_low_carry",
+    "incorrect_delta_at_W_equal_m",
+    "admitted_largest_W"
+  ],
+  "mathematical_review": "local completeness, short horizons, first-entry graph, cycle equivalence and acyclic bounds",
+  "producer_arithmetic_imported": false,
+  "historical_products_or_test_suites_replayed": false,
+  "general_graph_acyclicity_claimed": false,
+  "large_base_graph_evaluated": false,
+  "arbitrary_Q_termination_claimed": false,
+  "ordinary_lychrel_construction_claimed": false,
+  "source_sha256": {
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-interval-centers.md": "5bd16a2c42e441e725ada3cb71b1be78eef0e37534629c950e9d6a3318688e6e",
+    "docs/odd-valuation-three-center-return-reduction-review.md": "c9f91c379836d06275aa5b6d2ce79e8519bbf5420805837810b163f4083d1e86",
+    "docs/odd-valuation-three-exceptional-depth-review.md": "b47a49fd6feb864570bc270ede0207162bbe20a6afbd4d149e7c2da2e24ba282",
+    "docs/odd-valuation-three-exceptional-depth.md": "ca2acf6fcb2a9caf0ce7752278b156e6b563c694b30e5cd527632843aa3a3157",
+    "docs/odd-valuation-three-exceptional-fourth-entry.md": "a7f196a52717c7e3d1e38500a3789b4860581e68664b7a00d98cd93f7f2c0897",
+    "docs/odd-valuation-three-exceptional-horizon-five-centers.md": "1a77033b0de75de689d9bdd27294e39065af22958373e772061a88dd95fed07d",
+    "docs/odd-valuation-three-five-step-center-graph-review.md": "598be546f445df66fb80f500b5a83b9e8ad2610ebb5057ec059894fdf26f2513",
+    "docs/odd-valuation-three-five-step-center-graph.md": "4497ba66da3957cc529789b157e3abdebd9e8a5e4c789d76663c18e21b9fae68",
+    "docs/odd-valuation-three-fourth-entry-center-filter-review.md": "67940b66ac1ffb1b6041ced78e0a8c442892ea80c61cdb3445131ee6faa8b78a",
+    "docs/odd-valuation-three-local-windows.md": "8e19bc96d86c7b79ce89fbae8bbb8b4673c2630baacdb2df3a5384d34c78230a",
+    "results/odd_valuation_three_center_return_reduction_review.json": "2badb54c316b8dc119b428dfb6ceaa56a90cb1300b1634c14e337c5b52b58ed0",
+    "results/odd_valuation_three_exceptional_depth_validation.json": "77fed722078cbf1d9352cb17043545f58026301d2c94e37c796e185b3715d106",
+    "results/odd_valuation_three_five_step_center_graph.json": "79fba018a12c549626226621ecfa176080c9abecd1234f5c708f4d4114d38d07",
+    "results/valuation_three_five_row_checkpoint_verification.json": "cbfc38365ecbd013808d9470ad72f22e3c5bbc82a87359100f2aafbd12952439",
+    "scripts/review_odd_valuation_three_center_return_reduction.py": "1035db7422666dde3d6dc2bb70c927b12d7ccb10baea802c12044ae4bf41d357",
+    "scripts/review_odd_valuation_three_five_step_center_graph.py": "389ee5f9219510e615647bc7698df57ffe3b32b73593fa1c95809a98064ed089",
+    "scripts/review_odd_valuation_three_fourth_entry_center_filter.py": "f4fc0917616b81747d35c74fad7dca0d0152c34283611d7f327c9589c57d3ff8",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202",
+    "scripts/verify_odd_valuation_three_five_step_center_graph.py": "75ca24d6a16d14d7c4e9819819a22a4ef05618ddeae0bc6fbc3ffc053617151b"
+  }
+}

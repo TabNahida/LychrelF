@@ -1,0 +1,487 @@
+{
+  "schema": "odd-even-root-arithmetic-extension-v1",
+  "status": "unbounded_arithmetic_extensions_certified",
+  "baseline": "results/root_window_checkpoint_verification.json",
+  "baseline_sha256": "9c498b82c2fe2c9840716b75820343c7bc33fe669e498ea101708c5fdbd1d80e",
+  "prime_certificates": [
+    {
+      "prime": 13,
+      "order": 12,
+      "order_prime_factors": [
+        2,
+        3
+      ],
+      "proper_divisor_powers": [
+        12,
+        3
+      ],
+      "ratio_logarithm": 1,
+      "nonzero_lifting_coefficient": 3,
+      "five_to_order_mod_prime": 1
+    },
+    {
+      "prime": 29,
+      "order": 28,
+      "order_prime_factors": [
+        2,
+        7
+      ],
+      "proper_divisor_powers": [
+        28,
+        16
+      ],
+      "ratio_logarithm": 25,
+      "nonzero_lifting_coefficient": 1,
+      "five_to_order_mod_prime": 1
+    },
+    {
+      "prime": 137,
+      "order": 68,
+      "order_prime_factors": [
+        2,
+        17
+      ],
+      "proper_divisor_powers": [
+        136,
+        16
+      ],
+      "ratio_logarithm": 13,
+      "nonzero_lifting_coefficient": 95,
+      "five_to_order_mod_prime": 136
+    },
+    {
+      "prime": 12037,
+      "order": 708,
+      "order_prime_factors": [
+        2,
+        3,
+        59
+      ],
+      "proper_divisor_powers": [
+        12036,
+        1293,
+        4096
+      ],
+      "ratio_logarithm": 415,
+      "nonzero_lifting_coefficient": 8978,
+      "five_to_order_mod_prime": 1582
+    }
+  ],
+  "product_order_certificates": [
+    {
+      "active_primes": [
+        13,
+        137
+      ],
+      "modulus_seed": 1781,
+      "order_seed": 204,
+      "order_ratio": "204/1781",
+      "positive_margin_numerator_coefficient": 1263
+    },
+    {
+      "active_primes": [
+        29,
+        137
+      ],
+      "modulus_seed": 3973,
+      "order_seed": 476,
+      "order_ratio": "476/3973",
+      "positive_margin_numerator_coefficient": 2399
+    },
+    {
+      "active_primes": [
+        13,
+        29,
+        137
+      ],
+      "modulus_seed": 51649,
+      "order_seed": 1428,
+      "order_ratio": "1428/51649",
+      "positive_margin_numerator_coefficient": 126387
+    }
+  ],
+  "family_statements": {
+    "product": "N=13^a*29^c*137^bexp; a,c>=0; a+c>=1; bexp>=1; a+c+2*bexp=3 modulo 4",
+    "prime_power": "N=12037^k; positive k=1 modulo 4",
+    "base": "(N-7)/2",
+    "exact_order_criterion": "N>4L+16*floor(L/6)-51",
+    "sufficient_order_ratio": "L/N<=3/20",
+    "extinction_by_relative_phase": "P-3=J-1"
+  },
+  "uniform_even_root_reduction": {
+    "proved_order_bound": "L/N<1/3",
+    "proved_composite_order_bound": "L/N<1/4 for at least two distinct prime factors",
+    "sufficient_formal_memory_target": "|s_t^0|<m/9+2",
+    "sufficient_composite_formal_memory_target": "|s_t^0|<m/3+5/2",
+    "these_formal_memory_targets_proved_uniformly": false
+  },
+  "arithmetic_controls": [
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 1,
+        "137": 1
+      },
+      "modulus_decimal": "1781",
+      "base_decimal": "887",
+      "root_length_decimal": "204",
+      "ratio_logarithm_decimal": "13",
+      "signed_root_phase_decimal": "90",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "321",
+      "required_memory_lower_bound_decimal": "439",
+      "strict_margin_decimal": "118",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "29": 1,
+        "137": 1
+      },
+      "modulus_decimal": "3973",
+      "base_decimal": "1983",
+      "root_length_decimal": "476",
+      "ratio_logarithm_decimal": "81",
+      "signed_root_phase_decimal": "158",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "773",
+      "required_memory_lower_bound_decimal": "987",
+      "strict_margin_decimal": "214",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 1,
+        "137": 3
+      },
+      "modulus_decimal": "33427589",
+      "base_decimal": "16713791",
+      "root_length_decimal": "3828876",
+      "ratio_logarithm_decimal": "1057957",
+      "signed_root_phase_decimal": "856482",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "6381441",
+      "required_memory_lower_bound_decimal": "8356891",
+      "strict_margin_decimal": "1975450",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 3,
+        "137": 2
+      },
+      "modulus_decimal": "41235493",
+      "base_decimal": "20617743",
+      "root_length_decimal": "4723212",
+      "ratio_logarithm_decimal": "3685069",
+      "signed_root_phase_decimal": "1038144",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "7872001",
+      "required_memory_lower_bound_decimal": "10308867",
+      "strict_margin_decimal": "2436866",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "29": 3,
+        "137": 2
+      },
+      "modulus_decimal": "457757141",
+      "base_decimal": "228878567",
+      "root_length_decimal": "54843292",
+      "ratio_logarithm_decimal": "15022641",
+      "signed_root_phase_decimal": "12399006",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "91405465",
+      "required_memory_lower_bound_decimal": "114439279",
+      "strict_margin_decimal": "23033814",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 1,
+        "29": 2,
+        "137": 2
+      },
+      "modulus_decimal": "205201477",
+      "base_decimal": "102600735",
+      "root_length_decimal": "5673444",
+      "ratio_logarithm_decimal": "1784605",
+      "signed_root_phase_decimal": "1052118",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "9455721",
+      "required_memory_lower_bound_decimal": "51300363",
+      "strict_margin_decimal": "41844642",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 2,
+        "29": 3,
+        "137": 1
+      },
+      "modulus_decimal": "564678517",
+      "base_decimal": "282339255",
+      "root_length_decimal": "15612324",
+      "ratio_logarithm_decimal": "210949",
+      "signed_root_phase_decimal": "7595214",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "26020521",
+      "required_memory_lower_bound_decimal": "141169623",
+      "strict_margin_decimal": "115149102",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 9,
+        "137": 5
+      },
+      "modulus_decimal": "511791426744155265461",
+      "base_decimal": "255895713372077632727",
+      "root_length_decimal": "58621814180689317324",
+      "ratio_logarithm_decimal": "22436561699537790049",
+      "signed_root_phase_decimal": "6874345390806868614",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "97703023634482195521",
+      "required_memory_lower_bound_decimal": "127947856686038816359",
+      "strict_margin_decimal": "30244833051556620838",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "29": 9,
+        "137": 5
+      },
+      "modulus_decimal": "700139881744866049128133",
+      "base_decimal": "350069940872433024564063",
+      "root_length_decimal": "83882855200240684466396",
+      "ratio_logarithm_decimal": "1606324578980212730545",
+      "signed_root_phase_decimal": "40335103021140129502654",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "139804758667067807443973",
+      "required_memory_lower_bound_decimal": "175034970436216512282027",
+      "strict_margin_decimal": "35230211769148704838054",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 5,
+        "29": 2,
+        "137": 4
+      },
+      "modulus_decimal": "110000592889501093",
+      "base_decimal": "55000296444750543",
+      "root_length_decimal": "3041314384522596",
+      "ratio_logarithm_decimal": "530793562200913",
+      "signed_root_phase_decimal": "989863630060386",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "5068857307537641",
+      "required_memory_lower_bound_decimal": "27500148222375267",
+      "strict_margin_decimal": "22431290914837626",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "independent_13_29_137_exponents",
+      "exponents": {
+        "13": 65,
+        "29": 34,
+        "137": 16
+      },
+      "modulus_decimal": "2067182896290994794417450737201696811649314892843288749859968055494785403803997827208695833667185024506569734532421295340197462974571878224778497874179177653",
+      "base_decimal": "1033591448145497397208725368600848405824657446421644374929984027747392701901998913604347916833592512253284867266210647670098731487285939112389248937089588823",
+      "root_length_decimal": "57153810836677197359641419054077001433429914751112632089682944166325651157468855103758400946325005614733713739129462520974306900960108464926401188102922916",
+      "ratio_logarithm_decimal": "30427924524182818485986111248160117702061504215681795594363849788216206061219703968210153526560226226335320409651120024118606345172875836020865185349726449",
+      "signed_root_phase_decimal": "26725886312494378873655307805916883731368410535430836495319094378109445096249151135548247419764779388398393329478342496855700555787232628905536002753196468",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "95256351394461995599402365090128335722383191251854386816138240277209418595781425172930668243875009357889522898549104201623844834933514108210668646838204841",
+      "required_memory_lower_bound_decimal": "516795724072748698604362684300424202912328723210822187464992013873696350950999456802173958416796256126642433633105323835049365743642969556194624468544794407",
+      "strict_margin_decimal": "421539372678286703004960319210295867189945531958967800648853773596486932355218031629243290172921246768752910734556219633425520908709455447983955821706589566",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "prime_power_12037",
+      "exponents": {
+        "12037": 1
+      },
+      "modulus_decimal": "12037",
+      "base_decimal": "6015",
+      "root_length_decimal": "708",
+      "ratio_logarithm_decimal": "415",
+      "signed_root_phase_decimal": "294",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "1161",
+      "required_memory_lower_bound_decimal": "3003",
+      "strict_margin_decimal": "1842",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "prime_power_12037",
+      "exponents": {
+        "12037": 5
+      },
+      "modulus_decimal": "252691889372839003957",
+      "base_decimal": "126345944686419501975",
+      "root_length_decimal": "14862993908446457988",
+      "ratio_logarithm_decimal": "7534219545882331291",
+      "signed_root_phase_decimal": "7328774362564126698",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "24771656514077429961",
+      "required_memory_lower_bound_decimal": "63172972343209750983",
+      "strict_margin_decimal": "38401315829132321022",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "prime_power_12037",
+      "exponents": {
+        "12037": 9
+      },
+      "modulus_decimal": "5304742955455271707614399968235263077",
+      "base_decimal": "2652371477727635853807199984117631535",
+      "root_length_decimal": "312017779551577001660795478733120068",
+      "ratio_logarithm_decimal": "186058736817571909721181566397276703",
+      "signed_root_phase_decimal": "125959042734005091939613912335843366",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "520029632585961669434659131221866761",
+      "required_memory_lower_bound_decimal": "1326185738863817926903599992058815763",
+      "strict_margin_decimal": "806156106277856257468940860836949002",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "prime_power_12037",
+      "exponents": {
+        "12037": 17
+      },
+      "modulus_decimal": "2337816550922350319212751391862640431551936561293280481516666261310917",
+      "base_decimal": "1168908275461175159606375695931320215775968280646640240758333130655455",
+      "root_length_decimal": "137507195983469637451410483130244199180756923269555751508997234610628",
+      "ratio_logarithm_decimal": "2887331653711175378944418665505212944200354393544736766989897053727",
+      "signed_root_phase_decimal": "65866266338023643346760822899616886646178107241233138987508720251588",
+      "signed_root_sign": -1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "229178659972449395752350805217073665301261538782592919181662057684361",
+      "required_memory_lower_bound_decimal": "584454137730587579803187847965660107887984140323320120379166565327723",
+      "strict_margin_decimal": "355275477758138184050837042748586442586722601540727201197504507643362",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    },
+    {
+      "family": "prime_power_12037",
+      "exponents": {
+        "12037": 33
+      },
+      "modulus_decimal": "454048868137116738652275189932366590056673832538920371932514885841258626465039887967889037716323772826655427598844635889270978552740997",
+      "base_decimal": "227024434068558369326137594966183295028336916269460185966257442920629313232519943983944518858161886413327713799422317944635489276370495",
+      "root_length_decimal": "26706538061068260444114881986551096266521980014750820248252931725148384775047623218515031876975760668046194462073772718252376241201348",
+      "ratio_logarithm_decimal": "14995911665379715515408588880715576225547099599179667233687145206728887917164382022560361369698968229993601395711936626891263060006047",
+      "signed_root_phase_decimal": "11710626395688544928706293105835520040974880415571153014565786518419496857883241195954670507276792438052593066361836091361113181195302",
+      "signed_root_sign": 1,
+      "signed_root_phase_is_even": true,
+      "valuation_two_checked": true,
+      "exact_order_checked_by_all_prime_divisors": true,
+      "all_history_endpoint_bound_decimal": "44510896768447100740191469977585160444203300024584700413754886208580641291746038697525053128292934446743657436789621197087293735335561",
+      "required_memory_lower_bound_decimal": "113512217034279184663068797483091647514168458134730092983128721460314656616259971991972259429080943206663856899711158972317744638185243",
+      "strict_margin_decimal": "69001320265832083922877327505506487069965158110145392569373835251734015324513933294447206300788008759920199462921537775230450902849682",
+      "formal_memory_at_astronomical_visit_computed": false,
+      "raw_tail_replayed": false
+    }
+  ],
+  "summary": {
+    "small_prime_certificates": 4,
+    "product_order_cases": 3,
+    "independent_product_controls": 11,
+    "prime_power_controls": 5,
+    "all_selected_controls_pass": true
+  },
+  "uniform_extinction_for_stated_families_proved": true,
+  "third_normalized_reset_for_stated_families_proved": true,
+  "fourth_avoiding_prefix_chain_excluded_for_stated_families": true,
+  "arbitrary_prior_boundary_histories_allowed": true,
+  "all_qualifying_even_root_bases_settled": false,
+  "automatic_centered_criterion_counterexample_claimed": false,
+  "all_exponent_result_is_finite_extrapolation": false,
+  "large_root_words_enumerated": false,
+  "broad_base_scan_performed": false,
+  "new_raw_tail_replay_performed": false,
+  "inherited_test_suites_rerun": false,
+  "unrestricted_auxiliary_termination_proved": false,
+  "ordinary_lychrel_existence_proved": false,
+  "source_sha256": {
+    "scripts/certify_odd_even_root_arithmetic_extension.py": "e7f57fab44853ec89718484c1c3f3243421903ce456cd48ed935325dfd60c3c4",
+    "docs/odd-even-root-arithmetic-extension.md": "9f7d0b7dd45a99740549d609849fe75239b7a5c2fe01f338eb57f277219b359f",
+    "docs/odd-pulse-centered-root-criterion.md": "ed06751dd34283e77541ac483c2c458af7a9dd5f45b1b9ba4d010138c6b0720f",
+    "docs/odd-pulse-unfinished-arithmetic-routes.md": "d1b27f5ed4e26f03fe07937e21ebd295f5a75cab1ddda7e9e9613f8d56ab6def",
+    "docs/odd-prime-power-families.md": "ad7189dcba7366fb410da60f7d917da221a546f7cc526b0425df4c2c8ac1cda2",
+    "docs/auxiliary-stationary-rays.md": "b979f50838b8b710d67a726af8649f0e495f04a4dc5d7e974fa650388063ec72",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-family-extinction.md": "cdcebbf99d90296f3dcbd3fb9e2506d0a1ce778dbbdea1b6b4075c6c301cefaf",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "exact_shell_core_map_search",
+  "mode": "normalize",
+  "max_core_steps": 64,
+  "rows": [
+    {
+      "base": 36,
+      "width": 1,
+      "tested": 36,
+      "counts": {
+        "central_outside_width": 1,
+        "image_outside_width": 35
+      },
+      "accepted": []
+    },
+    {
+      "base": 36,
+      "width": 2,
+      "tested": 1296,
+      "counts": {
+        "central_outside_width": 18,
+        "image_outside_width": 1277,
+        "core_step_limit_reached": 1
+      },
+      "accepted": []
+    },
+    {
+      "base": 36,
+      "width": 3,
+      "tested": 46656,
+      "counts": {
+        "central_outside_width": 666,
+        "image_outside_width": 45973,
+        "core_step_limit_reached": 17
+      },
+      "accepted": []
+    }
+  ],
+  "scope": "core arithmetic only; compatible outer words and nonpalindromicity are required",
+  "proof_document": "docs/base26-core-analysis.md",
+  "note": "Width includes leading zeros. A rejected core-map step is not a claim that the numerical trajectory reaches a palindrome. The normalized map absorbs paired leading maximum digits and trailing zeros into the two growing runs."
+}

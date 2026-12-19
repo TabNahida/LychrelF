@@ -1,0 +1,870 @@
+{
+  "status": "compact_palindromic_recurrence_independently_validated",
+  "implementation_sha256": "d66c25b048b2da14918e8bc29bb101ef82fc39416961c3cc50e16d359f7ccc2d",
+  "proof_document": "docs/palindromic-core-recurrence.md",
+  "theorem_scope": "At most two exact palindromic inward successors in every even base, at arbitrary width, for every admissible folded state with unequal h carries.",
+  "exhaustive_small_bases": [
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "arbitrary_admissible_state_checks": 28160,
+  "matching_palindromic_edges": 12160,
+  "exhaustive_state_rows": [
+    {
+      "base": 2,
+      "state_count": 512,
+      "outdegree_histogram": {
+        "0": 432,
+        "1": 32,
+        "2": 48
+      }
+    },
+    {
+      "base": 4,
+      "state_count": 2048,
+      "outdegree_histogram": {
+        "0": 1616,
+        "1": 96,
+        "2": 336
+      }
+    },
+    {
+      "base": 6,
+      "state_count": 4608,
+      "outdegree_histogram": {
+        "0": 3568,
+        "1": 160,
+        "2": 880
+      }
+    },
+    {
+      "base": 8,
+      "state_count": 8192,
+      "outdegree_histogram": {
+        "0": 6288,
+        "1": 224,
+        "2": 1680
+      }
+    },
+    {
+      "base": 10,
+      "state_count": 12800,
+      "outdegree_histogram": {
+        "0": 9776,
+        "1": 288,
+        "2": 2736
+      }
+    }
+  ],
+  "two_successor_examples": {
+    "d_right_ordinary": {
+      "base": 2,
+      "state": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "edges": [
+        [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          0,
+          0,
+          false
+        ],
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          0,
+          0,
+          false
+        ]
+      ]
+    },
+    "c_left_boundary": {
+      "base": 2,
+      "state": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "edges": [
+        [
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          0,
+          0,
+          false
+        ],
+        [
+          [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          1,
+          0,
+          false
+        ]
+      ]
+    }
+  },
+  "selected_complete_graphs": [
+    {
+      "base": 2,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 7,
+        "1": 2,
+        "2": 3
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {
+        "3": 1
+      }
+    },
+    {
+      "base": 6,
+      "initial_state_count": 4,
+      "reachable_state_count": 10,
+      "edge_count": 7,
+      "outdegree_histogram": {
+        "0": 6,
+        "1": 1,
+        "2": 3
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 10,
+      "initial_state_count": 4,
+      "reachable_state_count": 10,
+      "edge_count": 6,
+      "outdegree_histogram": {
+        "0": 7,
+        "2": 3
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 14,
+      "initial_state_count": 4,
+      "reachable_state_count": 15,
+      "edge_count": 11,
+      "outdegree_histogram": {
+        "0": 9,
+        "1": 1,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 18,
+      "initial_state_count": 4,
+      "reachable_state_count": 24,
+      "edge_count": 20,
+      "outdegree_histogram": {
+        "0": 14,
+        "2": 10
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 22,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 26,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 30,
+      "initial_state_count": 4,
+      "reachable_state_count": 20,
+      "edge_count": 16,
+      "outdegree_histogram": {
+        "0": 12,
+        "2": 8
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 34,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 38,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 42,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 46,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 50,
+      "initial_state_count": 4,
+      "reachable_state_count": 46,
+      "edge_count": 42,
+      "outdegree_histogram": {
+        "0": 25,
+        "2": 21
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {
+        "7": 1
+      }
+    },
+    {
+      "base": 54,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 58,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 62,
+      "initial_state_count": 4,
+      "reachable_state_count": 32,
+      "edge_count": 28,
+      "outdegree_histogram": {
+        "0": 18,
+        "2": 14
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 66,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 70,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 74,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 78,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 82,
+      "initial_state_count": 4,
+      "reachable_state_count": 22,
+      "edge_count": 18,
+      "outdegree_histogram": {
+        "0": 13,
+        "2": 9
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 86,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 90,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 94,
+      "initial_state_count": 4,
+      "reachable_state_count": 22,
+      "edge_count": 18,
+      "outdegree_histogram": {
+        "0": 13,
+        "2": 9
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 98,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 102,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 106,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 110,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 114,
+      "initial_state_count": 4,
+      "reachable_state_count": 24,
+      "edge_count": 20,
+      "outdegree_histogram": {
+        "0": 14,
+        "2": 10
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 118,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 122,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 126,
+      "initial_state_count": 4,
+      "reachable_state_count": 36,
+      "edge_count": 32,
+      "outdegree_histogram": {
+        "0": 20,
+        "2": 16
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 130,
+      "initial_state_count": 4,
+      "reachable_state_count": 22,
+      "edge_count": 18,
+      "outdegree_histogram": {
+        "0": 13,
+        "2": 9
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 134,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 138,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 142,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 146,
+      "initial_state_count": 4,
+      "reachable_state_count": 28,
+      "edge_count": 24,
+      "outdegree_histogram": {
+        "0": 16,
+        "2": 12
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 150,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 154,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 158,
+      "initial_state_count": 4,
+      "reachable_state_count": 20,
+      "edge_count": 16,
+      "outdegree_histogram": {
+        "0": 12,
+        "2": 8
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 162,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 166,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 170,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 174,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 178,
+      "initial_state_count": 4,
+      "reachable_state_count": 36,
+      "edge_count": 32,
+      "outdegree_histogram": {
+        "0": 20,
+        "2": 16
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 182,
+      "initial_state_count": 4,
+      "reachable_state_count": 14,
+      "edge_count": 10,
+      "outdegree_histogram": {
+        "0": 9,
+        "2": 5
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 186,
+      "initial_state_count": 4,
+      "reachable_state_count": 12,
+      "edge_count": 8,
+      "outdegree_histogram": {
+        "0": 8,
+        "2": 4
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 190,
+      "initial_state_count": 4,
+      "reachable_state_count": 28,
+      "edge_count": 24,
+      "outdegree_histogram": {
+        "0": 16,
+        "2": 12
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 194,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 198,
+      "initial_state_count": 4,
+      "reachable_state_count": 26,
+      "edge_count": 22,
+      "outdegree_histogram": {
+        "0": 15,
+        "2": 11
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 482,
+      "initial_state_count": 4,
+      "reachable_state_count": 18,
+      "edge_count": 14,
+      "outdegree_histogram": {
+        "0": 11,
+        "2": 7
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    },
+    {
+      "base": 1286,
+      "initial_state_count": 4,
+      "reachable_state_count": 38,
+      "edge_count": 34,
+      "outdegree_histogram": {
+        "0": 21,
+        "2": 17
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {
+        "7": 1
+      }
+    },
+    {
+      "base": 34706,
+      "initial_state_count": 4,
+      "reachable_state_count": 32,
+      "edge_count": 28,
+      "outdegree_histogram": {
+        "0": 18,
+        "2": 14
+      },
+      "acyclic": true,
+      "accepted_core_counts_by_width_at_all_widths": {}
+    }
+  ],
+  "complete_graph_state_checks": 975,
+  "all_selected_graphs_acyclic": true,
+  "carry_only_quotient_counterexample": {
+    "base": 2,
+    "reachable_state_path": [
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "successor_counts": [
+      1,
+      2,
+      0
+    ],
+    "reason": "The first and last states have identical eight carry bits but disagree on successor existence; omitting p and t is not an exact state quotient."
+  },
+  "elapsed_seconds": 1.165584,
+  "limitations": [
+    "A two-successor bound alone does not imply bounded path length or any universal accepting-base classification.",
+    "Complete graph counts and observed acyclicity concern only the explicitly listed bases.",
+    "The accepted objects are exact-return cores; outer shells and nonpalindromicity of full trajectories require separate proofs."
+  ],
+  "new_lychrel_base_claimed": false,
+  "novelty_claimed": false
+}

@@ -1,0 +1,26 @@
+test_all_small_interior_sources_and_outputs (tests.test_odd_pulse_scalar.ScalarPulseTests.test_all_small_interior_sources_and_outputs) ... ok
+test_boundary_sources_are_rejected (tests.test_odd_pulse_scalar.ScalarPulseTests.test_boundary_sources_are_rejected) ... ok
+test_every_interior_edge_has_the_claimed_full_fiber (tests.test_odd_pulse_scalar.ScalarPulseTests.test_every_interior_edge_has_the_claimed_full_fiber) ... ok
+test_occupancy_matches_scalar_including_boundary (tests.test_odd_pulse_scalar.ScalarPulseTests.test_occupancy_matches_scalar_including_boundary) ... ok
+test_complete_small_safe_prefixes (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_complete_small_safe_prefixes) ... ok
+test_endpoint_margin_counterexamples (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_endpoint_margin_counterexamples) ... ok
+test_fixed_window_witnesses (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_fixed_window_witnesses) ... ok
+test_invalid_inputs (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_invalid_inputs) ... ok
+test_killer_certified_examples (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_killer_certified_examples) ... ok
+test_killer_declines_outside_condition (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_killer_declines_outside_condition) ... ok
+test_killer_interval (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_killer_interval) ... ok
+test_large_family_prefixes (tests.test_odd_pulse_logarithmic_transient.LogarithmicTransientTests.test_large_family_prefixes) ... ok
+test_exceptional_endpoint_is_retained (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_exceptional_endpoint_is_retained) ... ok
+test_ordinary_boundary_is_distinct (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_ordinary_boundary_is_distinct) ... ok
+test_out_of_documented_arithmetic_range_is_rejected (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_out_of_documented_arithmetic_range_is_rejected) ... ok
+test_qualifying_baseline_raw_replay (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_qualifying_baseline_raw_replay) ... ok
+test_reference_gap_stops_the_model (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_reference_gap_stops_the_model) ... ok
+test_survival_to_reference_endpoint (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_survival_to_reference_endpoint) ... ok
+test_target_survivor_need_not_be_qualifying (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_target_survivor_need_not_be_qualifying) ... ok
+test_wrong_boundary_metadata_is_rejected (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_wrong_boundary_metadata_is_rejected) ... ok
+test_wrong_projected_state_is_rejected (tests.test_odd_pulse_tail_range_controls.PulseRangeControls.test_wrong_projected_state_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.220s
+
+OK

@@ -1,0 +1,356 @@
+{
+  "status": "stationary_base_family_independently_verified",
+  "certificate": "results/stationary_base_family_certificate.json.gz",
+  "certificate_sha256": "3eff62cd6337e9a240fe77178dd2a8925281fb97d62eeac043ad23f3b3be3dca",
+  "checkpoint": "results/even_core_checkpoint_verification.json",
+  "checkpoint_sha256": "f0aba0f28fafe3c203de7f72b7cd9360e683ca54aa65e53a78fcb56862ec18e5",
+  "preserved_non_overview_bindings": 1040,
+  "source_hashes": {
+    "scripts/validate_stationary_base_family.py": "af173eb52e7d328fa3692d9395718f7ed970810f1af3f2763dc77a1e84aee7a8",
+    "scripts/validate_stationary_plateau_buffers.py": "886a57c215816397297fc08e7e7329952f7b0e668ac17205f8556b91787a2055",
+    "scripts/validate_binary_flexible_returns.py": "05cbb61b28b311beec773c3676ba8b0602e9f06d1ee00b5da48dd579b9613c69",
+    "scripts/validate_binary_guarded_returns.py": "9cc977e2835d454f80e1ce5f71b88c7f30793818bf321153d91b0a78ea446202"
+  },
+  "symbolic_verification": {
+    "unbounded_parameter_cells": 21,
+    "feasible_cells": 11,
+    "infeasible_cells": 10,
+    "rational_combinations_checked": 207,
+    "affine_shortcut_identities_checked": true,
+    "finite_parameter_cutoff_used": false
+  },
+  "finite_instances": [
+    {
+      "base": 4,
+      "permutation_states": 4,
+      "pattern_period": 3,
+      "order_modulus": 15,
+      "multiplicative_order": 4,
+      "phase_states": 12,
+      "phase_edges": 12
+    },
+    {
+      "base": 10,
+      "permutation_states": 8,
+      "pattern_period": 8,
+      "order_modulus": 27,
+      "multiplicative_order": 9,
+      "phase_states": 32,
+      "phase_edges": 32
+    },
+    {
+      "base": 16,
+      "permutation_states": 12,
+      "pattern_period": 11,
+      "order_modulus": 13,
+      "multiplicative_order": 12,
+      "phase_states": 44,
+      "phase_edges": 44
+    },
+    {
+      "base": 22,
+      "permutation_states": 16,
+      "pattern_period": 7,
+      "order_modulus": 51,
+      "multiplicative_order": 8,
+      "phase_states": 28,
+      "phase_edges": 28
+    },
+    {
+      "base": 28,
+      "permutation_states": 20,
+      "pattern_period": 5,
+      "order_modulus": 63,
+      "multiplicative_order": 6,
+      "phase_states": 20,
+      "phase_edges": 20
+    },
+    {
+      "base": 34,
+      "permutation_states": 24,
+      "pattern_period": 19,
+      "order_modulus": 25,
+      "multiplicative_order": 20,
+      "phase_states": 76,
+      "phase_edges": 76
+    },
+    {
+      "base": 40,
+      "permutation_states": 28,
+      "pattern_period": 27,
+      "order_modulus": 87,
+      "multiplicative_order": 28,
+      "phase_states": 108,
+      "phase_edges": 108
+    },
+    {
+      "base": 46,
+      "permutation_states": 32,
+      "pattern_period": 14,
+      "order_modulus": 99,
+      "multiplicative_order": 15,
+      "phase_states": 56,
+      "phase_edges": 56
+    },
+    {
+      "base": 52,
+      "permutation_states": 36,
+      "pattern_period": 35,
+      "order_modulus": 37,
+      "multiplicative_order": 36,
+      "phase_states": 140,
+      "phase_edges": 140
+    },
+    {
+      "base": 58,
+      "permutation_states": 40,
+      "pattern_period": 19,
+      "order_modulus": 123,
+      "multiplicative_order": 20,
+      "phase_states": 76,
+      "phase_edges": 76
+    },
+    {
+      "base": 64,
+      "permutation_states": 44,
+      "pattern_period": 35,
+      "order_modulus": 135,
+      "multiplicative_order": 36,
+      "phase_states": 140,
+      "phase_edges": 140
+    },
+    {
+      "base": 70,
+      "permutation_states": 48,
+      "pattern_period": 41,
+      "order_modulus": 49,
+      "multiplicative_order": 42,
+      "phase_states": 164,
+      "phase_edges": 164
+    },
+    {
+      "base": 76,
+      "permutation_states": 52,
+      "pattern_period": 51,
+      "order_modulus": 159,
+      "multiplicative_order": 52,
+      "phase_states": 204,
+      "phase_edges": 204
+    },
+    {
+      "base": 82,
+      "permutation_states": 56,
+      "pattern_period": 8,
+      "order_modulus": 171,
+      "multiplicative_order": 9,
+      "phase_states": 32,
+      "phase_edges": 32
+    },
+    {
+      "base": 88,
+      "permutation_states": 60,
+      "pattern_period": 59,
+      "order_modulus": 61,
+      "multiplicative_order": 60,
+      "phase_states": 236,
+      "phase_edges": 236
+    },
+    {
+      "base": 94,
+      "permutation_states": 64,
+      "pattern_period": 11,
+      "order_modulus": 195,
+      "multiplicative_order": 12,
+      "phase_states": 44,
+      "phase_edges": 44
+    },
+    {
+      "base": 100,
+      "permutation_states": 68,
+      "pattern_period": 65,
+      "order_modulus": 207,
+      "multiplicative_order": 66,
+      "phase_states": 260,
+      "phase_edges": 260
+    },
+    {
+      "base": 106,
+      "permutation_states": 72,
+      "pattern_period": 17,
+      "order_modulus": 73,
+      "multiplicative_order": 18,
+      "phase_states": 68,
+      "phase_edges": 68
+    },
+    {
+      "base": 112,
+      "permutation_states": 76,
+      "pattern_period": 29,
+      "order_modulus": 231,
+      "multiplicative_order": 30,
+      "phase_states": 116,
+      "phase_edges": 116
+    },
+    {
+      "base": 118,
+      "permutation_states": 80,
+      "pattern_period": 80,
+      "order_modulus": 243,
+      "multiplicative_order": 81,
+      "phase_states": 320,
+      "phase_edges": 320
+    },
+    {
+      "base": 124,
+      "permutation_states": 84,
+      "pattern_period": 7,
+      "order_modulus": 85,
+      "multiplicative_order": 8,
+      "phase_states": 28,
+      "phase_edges": 28
+    }
+  ],
+  "finite_controls": {
+    "one_step_finite_center_controls": 1134,
+    "guaranteed_maps_replayed": 1123,
+    "instances": [
+      {
+        "base": 4,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 14,
+        "guaranteed_maps_replayed": 7
+      },
+      {
+        "base": 10,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 34,
+        "guaranteed_maps_replayed": 17
+      },
+      {
+        "base": 16,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 46,
+        "guaranteed_maps_replayed": 23
+      },
+      {
+        "base": 22,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 30,
+        "guaranteed_maps_replayed": 15
+      },
+      {
+        "base": 28,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 22,
+        "guaranteed_maps_replayed": 11
+      },
+      {
+        "base": 34,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 78,
+        "guaranteed_maps_replayed": 39
+      },
+      {
+        "base": 40,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 110,
+        "guaranteed_maps_replayed": 55
+      },
+      {
+        "base": 46,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 58,
+        "guaranteed_maps_replayed": 29
+      },
+      {
+        "base": 52,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 142,
+        "guaranteed_maps_replayed": 71
+      },
+      {
+        "base": 58,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 78,
+        "guaranteed_maps_replayed": 39
+      },
+      {
+        "base": 64,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 142,
+        "guaranteed_maps_replayed": 71
+      },
+      {
+        "base": 70,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 166,
+        "guaranteed_maps_replayed": 83
+      },
+      {
+        "base": 76,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 206,
+        "guaranteed_maps_replayed": 103
+      },
+      {
+        "base": 82,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 34,
+        "guaranteed_maps_replayed": 17
+      },
+      {
+        "base": 88,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 238,
+        "guaranteed_maps_replayed": 119
+      },
+      {
+        "base": 94,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 46,
+        "guaranteed_maps_replayed": 23
+      },
+      {
+        "base": 100,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 262,
+        "guaranteed_maps_replayed": 131
+      },
+      {
+        "base": 106,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 70,
+        "guaranteed_maps_replayed": 35
+      },
+      {
+        "base": 112,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 118,
+        "guaranteed_maps_replayed": 59
+      },
+      {
+        "base": 118,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 322,
+        "guaranteed_maps_replayed": 161
+      },
+      {
+        "base": 124,
+        "one_step_finite_center_controls": 54,
+        "initial_empty_center_width": 30,
+        "guaranteed_maps_replayed": 15
+      }
+    ],
+    "finite_controls_are_not_the_all_base_proof": true
+  },
+  "all_bases_congruent_to_four_modulo_six": true,
+  "base_parameter": "b=6n+4, n>=0 integer",
+  "arbitrary_finite_centers_and_digit_splits": true,
+  "prefix_pairs_lost_per_map": 1,
+  "exact_constructed_pattern_period_formula": "ord_D(-2)-1",
+  "order_modulus_formula": "(2b+7)/gcd((2b+13)/3,2b+7)",
+  "complete_base_classification_asserted": false,
+  "shortest_unrestricted_root_return_asserted": false,
+  "one_fixed_finite_seed_infinite_survival_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

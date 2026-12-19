@@ -1,0 +1,216 @@
+{
+  "columns": [
+    {
+      "base": 2,
+      "steps": 1,
+      "states": 4,
+      "edges": 6
+    },
+    {
+      "base": 6,
+      "steps": 1,
+      "states": 4,
+      "edges": 6
+    },
+    {
+      "base": 4,
+      "steps": 2,
+      "states": 16,
+      "edges": 28
+    },
+    {
+      "base": 12,
+      "steps": 2,
+      "states": 16,
+      "edges": 28
+    },
+    {
+      "base": 8,
+      "steps": 3,
+      "states": 64,
+      "edges": 120
+    },
+    {
+      "base": 24,
+      "steps": 3,
+      "states": 64,
+      "edges": 120
+    },
+    {
+      "base": 16,
+      "steps": 4,
+      "states": 256,
+      "edges": 496
+    },
+    {
+      "base": 48,
+      "steps": 4,
+      "states": 256,
+      "edges": 496
+    },
+    {
+      "base": 32,
+      "steps": 5,
+      "states": 1024,
+      "edges": 2016
+    },
+    {
+      "base": 96,
+      "steps": 5,
+      "states": 1024,
+      "edges": 2016
+    },
+    {
+      "base": 64,
+      "steps": 6,
+      "states": 4096,
+      "edges": 8128
+    },
+    {
+      "base": 192,
+      "steps": 6,
+      "states": 4096,
+      "edges": 8128
+    },
+    {
+      "base": 128,
+      "steps": 7,
+      "states": 16384,
+      "edges": 32640
+    },
+    {
+      "base": 384,
+      "steps": 7,
+      "states": 16384,
+      "edges": 32640
+    }
+  ],
+  "spectral": [
+    {
+      "base": 2,
+      "scale": 100000,
+      "lower": 241421,
+      "upper": 241422,
+      "iterations": 20
+    },
+    {
+      "base": 4,
+      "scale": 100000,
+      "lower": 586436,
+      "upper": 586437,
+      "iterations": 40
+    },
+    {
+      "base": 8,
+      "scale": 100000,
+      "lower": 1412237,
+      "upper": 1412238,
+      "iterations": 60
+    },
+    {
+      "base": 16,
+      "scale": 100000,
+      "lower": 3303021,
+      "upper": 3303022,
+      "iterations": 60
+    },
+    {
+      "base": 32,
+      "scale": 100000,
+      "lower": 7530591,
+      "upper": 7530592,
+      "iterations": 60
+    },
+    {
+      "base": 64,
+      "scale": 100000,
+      "lower": 16831501,
+      "upper": 16831502,
+      "iterations": 80
+    },
+    {
+      "base": 128,
+      "scale": 100000,
+      "lower": 37042347,
+      "upper": 37042348,
+      "iterations": 100
+    },
+    {
+      "base": 256,
+      "scale": 100000,
+      "lower": 80532904,
+      "upper": 80532905,
+      "iterations": 120
+    }
+  ],
+  "unrank": [
+    {
+      "base": 2,
+      "last_pairs": 8,
+      "counts": [
+        1,
+        2,
+        4,
+        8,
+        17,
+        38,
+        88,
+        208,
+        497
+      ],
+      "tested": 1726
+    },
+    {
+      "base": 4,
+      "last_pairs": 5,
+      "counts": [
+        1,
+        4,
+        16,
+        64,
+        273,
+        1228
+      ],
+      "tested": 3172
+    },
+    {
+      "base": 8,
+      "last_pairs": 3,
+      "counts": [
+        1,
+        8,
+        64,
+        512
+      ],
+      "tested": 1170
+    },
+    {
+      "base": 16,
+      "last_pairs": 2,
+      "counts": [
+        1,
+        16,
+        256
+      ],
+      "tested": 546
+    },
+    {
+      "base": 32,
+      "last_pairs": 2,
+      "counts": [
+        1,
+        32,
+        1024
+      ],
+      "tested": 2114
+    }
+  ],
+  "hashes": {
+    "lychrelf/neutral_tree.py": "aefae9406ee2989f2e46d5ce6aaa908ea2bec5faa690920dcc3271054264d21c",
+    "lychrelf/powers.py": "9fdce33ce7378b6a1098d58fe623253ad42ff8266474d142f2adc783f867a7ff",
+    "scripts/verify_neutral_tree.py": "0a69b2f9b923b22debf54b69505d2bfc364b676bd74ab4faf5ce426b31103237",
+    "scripts/power_preimage.py": "aae76e6320bcdaee246ce7eee72e839a190382bf4cf62f83c5449d156e6d3d86",
+    "scripts/power_preimage.cpp": "9a3bd6092f4e60ff11b75dc9b5722555ef51f90738f500ae1fc51d265c9ef368",
+    "scripts/neutral_tree.hpp": "e2cd0a34e8dd1075be209088855d70b2b755d7c6438d34b7b43e90b0e09d2b05"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "status": "passed_all_index_certificate",
+  "source_sha256": {
+    "docs/base51326-self-loop.md": "27d8cbddd8a1e0d70a975c25b86ef97ef79729c50727887df97214eb3a1d0804",
+    "scripts/certify_base51326_self_loop.py": "1e59a571df14d170d827579e2ded3d6dfd694edc663c4de3f5e7fb706e95cbed",
+    "scripts/validate_base51326_self_loop.py": "a970abf6c7708fe7bddda08ebc8bf24af23c0bc87cd81c740a0af17cee7b518e",
+    "results/base51326_self_loop.json": "3ee31726e36fb8d42c74f4f54af8fdaba7cd273e0f6b3a9bfea54caec50efe09"
+  },
+  "original_carry_prefix_edges_reconstructed": 7,
+  "all_index_center_operator_identity": true,
+  "necessary_target_reduction_rechecked": true,
+  "complete_modular_orbits": [
+    {
+      "modulus": 19,
+      "period": 3
+    },
+    {
+      "modulus": 17,
+      "period": 8
+    }
+  ],
+  "matrix_power_and_nonzero_derivative_checked": true,
+  "lifting_induction_inequality_decompositions": {
+    "middle_binomial_terms": {
+      "r_coefficient": "j-1",
+      "constant": "j-2",
+      "domain": "j>=2,r>=0"
+    },
+    "last_binomial_term": {
+      "r_coefficient": "p-1",
+      "constant": "p-3",
+      "domain": "p>=3,r>=0"
+    },
+    "unit_power_terms": {
+      "r_coefficient": 1,
+      "constant": 0,
+      "domain": "r>=0"
+    }
+  },
+  "finite_lifting_controls": 16,
+  "exploratory_closed_periods_replayed": 22,
+  "rejected_mod19_matrix_shortcut_checked": true,
+  "all_index_conclusion": "C_n=-1 iff n=0; C_n=55 has no nonnegative-index solution; the retained center has no integer base after any positive number of inserted self-loops.",
+  "proof_scope": "The mathematical matrix-lifting induction is documented; finite controls audit its implementation and are not substituted for the all-index proof."
+}

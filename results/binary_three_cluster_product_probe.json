@@ -1,0 +1,342 @@
+{
+  "cluster_order": [
+    1,
+    1,
+    2
+  ],
+  "singleton_gaps": "positive",
+  "minimum_double_gap": 1,
+  "control_nodes": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "control_edges": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      0
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      0
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      0
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      0
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      1
+    ],
+    [
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      0
+    ],
+    [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      0
+    ]
+  ],
+  "maximum_width": 40,
+  "caps": {
+    "candidate_states": 200000,
+    "pair_evaluations": 200000,
+    "graph_edges": 1000000,
+    "seconds_per_layer": 10
+  },
+  "status": "cap_incomplete",
+  "unexpanded_frontier": {
+    "width": 20,
+    "cap": "candidate_states",
+    "candidate_states": 283728,
+    "pair_evaluations_completed": 0,
+    "graph_edges_so_far": 0,
+    "elapsed_seconds": 0.053600778919644654
+  },
+  "cap_semantics": "Checks inside pair evaluation and edge insertion and before/after SCC processing. Incomplete layers are discarded.",
+  "gap_semantics": "Positive finite gap lengths are represented by arbitrary finite paths through ordinary-pair loops. Pure-gap SCCs without cluster starts are discarded.",
+  "complete_layer_statistics": [
+    {
+      "width": 3,
+      "candidate_states": 112,
+      "graph_edges": 208,
+      "pair_evaluations": 32,
+      "retained_states": 31,
+      "retained_boundary_states": 14,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 2
+    },
+    {
+      "width": 4,
+      "candidate_states": 124,
+      "graph_edges": 256,
+      "pair_evaluations": 52,
+      "retained_states": 42,
+      "retained_boundary_states": 16,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 5,
+      "candidate_states": 168,
+      "graph_edges": 366,
+      "pair_evaluations": 100,
+      "retained_states": 84,
+      "retained_boundary_states": 29,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 2
+    },
+    {
+      "width": 6,
+      "candidate_states": 336,
+      "graph_edges": 787,
+      "pair_evaluations": 244,
+      "retained_states": 143,
+      "retained_boundary_states": 42,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 7,
+      "candidate_states": 572,
+      "graph_edges": 1373,
+      "pair_evaluations": 488,
+      "retained_states": 285,
+      "retained_boundary_states": 71,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 8,
+      "candidate_states": 1140,
+      "graph_edges": 2817,
+      "pair_evaluations": 1000,
+      "retained_states": 438,
+      "retained_boundary_states": 101,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 9,
+      "candidate_states": 1752,
+      "graph_edges": 4374,
+      "pair_evaluations": 1576,
+      "retained_states": 436,
+      "retained_boundary_states": 104,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 10,
+      "candidate_states": 1744,
+      "graph_edges": 4067,
+      "pair_evaluations": 1484,
+      "retained_states": 462,
+      "retained_boundary_states": 95,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 11,
+      "candidate_states": 1848,
+      "graph_edges": 4666,
+      "pair_evaluations": 1576,
+      "retained_states": 714,
+      "retained_boundary_states": 126,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 2
+    },
+    {
+      "width": 12,
+      "candidate_states": 2856,
+      "graph_edges": 7529,
+      "pair_evaluations": 2448,
+      "retained_states": 1193,
+      "retained_boundary_states": 192,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 13,
+      "candidate_states": 4772,
+      "graph_edges": 12638,
+      "pair_evaluations": 4392,
+      "retained_states": 2091,
+      "retained_boundary_states": 299,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 14,
+      "candidate_states": 8364,
+      "graph_edges": 22668,
+      "pair_evaluations": 8076,
+      "retained_states": 3591,
+      "retained_boundary_states": 506,
+      "recurrent_cluster_components": 2,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 15,
+      "candidate_states": 14364,
+      "graph_edges": 39921,
+      "pair_evaluations": 14364,
+      "retained_states": 6666,
+      "retained_boundary_states": 946,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 16,
+      "candidate_states": 26664,
+      "graph_edges": 74476,
+      "pair_evaluations": 26664,
+      "retained_states": 11871,
+      "retained_boundary_states": 1800,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 17,
+      "candidate_states": 47484,
+      "graph_edges": 132871,
+      "pair_evaluations": 47484,
+      "retained_states": 21713,
+      "retained_boundary_states": 3272,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 18,
+      "candidate_states": 86852,
+      "graph_edges": 244126,
+      "pair_evaluations": 86852,
+      "retained_states": 39500,
+      "retained_boundary_states": 6089,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    },
+    {
+      "width": 19,
+      "candidate_states": 158000,
+      "graph_edges": 444585,
+      "pair_evaluations": 158000,
+      "retained_states": 70932,
+      "retained_boundary_states": 11184,
+      "recurrent_cluster_components": 1,
+      "pure_gap_cyclic_states_discarded": 0
+    }
+  ],
+  "elapsed_seconds": 5.892707700026222
+}

@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "status": "independent_terminal_core_center_review_passed",
+  "conceptual_findings": "No defect found in terminal streaming, exact state/domain merging, or the stated all-base bounded-width quantifier.",
+  "positive_paths": {
+    "integer_returns": 296,
+    "symbolic_path_edges": 1942,
+    "minimum_widths_recovered_from_positive_paths": {
+      "2": 2,
+      "26": 3,
+      "50": 7,
+      "98": 14,
+      "146": 5,
+      "482": 8,
+      "1010": 15,
+      "1106": 12,
+      "1286": 7,
+      "2906": 15,
+      "27026": 13,
+      "34706": 11,
+      "51326": 15,
+      "52866": 16,
+      "4073906": 17
+    },
+    "new_terminal_center_equations": [
+      {
+        "base": 52866,
+        "width": 16,
+        "parity": "even",
+        "center_equation_a_c_denominator": [
+          -11,
+          581526,
+          262144
+        ]
+      },
+      {
+        "base": 4073906,
+        "width": 17,
+        "parity": "odd",
+        "center_equation_a_c_denominator": [
+          -1,
+          4073906,
+          262144
+        ]
+      }
+    ]
+  },
+  "selected_symbolic_controls": {
+    "selected_symbolic_sources": 17,
+    "carry_assignments_checked": 4352,
+    "nonempty_edge_domains": 254,
+    "both_transition_implementations_match_fraction_reference": true,
+    "streaming_partition_controls": [
+      {
+        "source_odd_width": 13,
+        "maximum_width": 17,
+        "terminal": false,
+        "edges": 254,
+        "odd_target_queries": 0,
+        "stored_target_states": 254
+      },
+      {
+        "source_odd_width": 15,
+        "maximum_width": 16,
+        "terminal": true,
+        "edges": 254,
+        "odd_target_queries": 0,
+        "stored_target_states": 0
+      },
+      {
+        "source_odd_width": 15,
+        "maximum_width": 17,
+        "terminal": true,
+        "edges": 254,
+        "odd_target_queries": 254,
+        "stored_target_states": 0
+      }
+    ],
+    "scope": "Selected exact all-base domains; this does not repeat the global width-17 exclusion."
+  },
+  "global_256_carry_reconstruction_rerun": false,
+  "scope": "Review of the exact four-half-step core classification through width 17. Separate outer-shell and ordinary Lychrel-family proofs are outside this review.",
+  "source_sha256": {
+    "docs/core-base-arithmetic.md": "6a3e6f4bd0067575f623981dcb7b54f962c372bb7d85c2b1b42f324ceb97a93e",
+    "docs/parametric-core-base-classification.md": "5d27937ea7963ec8d05d90d40238ecd6d25c7a16066c453a5ae375d476168352",
+    "docs/parametric-core-layers.md": "e464a8a04a3a76f9d03c8576631135598cf14a82326b848fbf101dabed359278",
+    "docs/terminal-core-centers-review.md": "cef18e786f0b11059ce9294e8f628e0d34b4eb8ca0cd14ab4f9037b837a0bab3",
+    "docs/terminal-core-centers.md": "59bf0a33d8c254ed09bb528ea8de32c9f5e409b0b80ffad288664bab2bd080b0",
+    "results/parametric_core_base_validation.json": "8cceaebe9207434530ddc212608904bbed8b83d2446e286d15358de5eaca8d38",
+    "results/parametric_core_layers_width15.json": "e7a203ed80950f01989025b88fcc2d421dc33d09399116167d2b7eeae9660e17",
+    "results/terminal_core_layers_validation.json": "e935b3117187fe6ea475fe4be52a218c603771113501a8d098502e84b60688f3",
+    "results/terminal_core_layers_width17.json": "ee1029ad46b946d5ebb77d92981506d484be2e5f3411226321a01f8d02245619",
+    "scripts/parametric_core_bases.py": "ca7680e54aae66cc6bb228df34312d63a1b7928c430b288a4a9fc72ed6b71d73",
+    "scripts/parametric_core_recurrence.py": "906c280183aee3e44da66bb3df80438bf15c1e9236b653165cf90d4fd79b45ca",
+    "scripts/review_terminal_core_centers.py": "6bcb54d62dd1ce25e4ad57f67e0007dec14f710808b65316002e9d801aef8838",
+    "scripts/search_parametric_core_layers.py": "2e8b363a14b666d15b824292e150c73759c1c9c9a2093ad1108f3a83000a56f7",
+    "scripts/search_terminal_core_layers.py": "ae087f5f5d52a6e70970262cc00d9c7411f6fc44c125ef8368c7cd1847e53eb5",
+    "scripts/validate_base2906_carry_structure.py": "3f15a6014bf52cb7140fb9ff82d48df33643bfec7903f494592a06794c75843f",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "scripts/validate_parametric_core_bases.py": "6c0a2b29efea5aa77f63966ac95dd305849083d3949bf3ffba9069afc0277a02",
+    "scripts/validate_parametric_core_layers.py": "b92c1c1e20e4aa7abb40d9a24cc7ebc2942b9702863d361b90a31a06853da9c1",
+    "scripts/validate_terminal_core_layers.py": "91b97d6606e1158cd2f4145346ff7f27a3a9ca818a6a6cca8f0c45bfd527a0c8",
+    "tests/test_terminal_core_layers.py": "b1b978b649304273771f6aa11a4b2c31dce8d3a65335418e871d41c6d1e76077"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "status": "independent_mathematical_review_passed",
+  "checks": {
+    "literal_family": {
+      "base": 2906,
+      "outer_integer_identities": 6,
+      "core_half_steps": 4,
+      "outer_scalar_path_states": 1860,
+      "outer_modular_order": 2530,
+      "literal_value_and_reversal_polynomials": 8,
+      "coefficient_return_identities": 4,
+      "all_parameter_domain": "Every integer k >= 1; all variable run lengths are nonnegative.",
+      "seed_base_digits": 3740,
+      "seed_decimal_encoding_digits": 12950,
+      "polynomial_engine_sufficient_threshold": 1878
+    },
+    "minimum_width_prefix": {
+      "initial_states_from_independent_256_carry_oracle": 4,
+      "processed_states": 232,
+      "edges": 306,
+      "discovered_states": 306,
+      "minimum_core_width": 15,
+      "full_reachable_graph_claimed": false
+    },
+    "small_exact_encoding_controls": [
+      {
+        "base": 2,
+        "width": 1,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 2,
+        "width": 1,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 2,
+        "width": 2,
+        "arithmetic": "integer",
+        "status": "sat"
+      },
+      {
+        "base": 2,
+        "width": 2,
+        "arithmetic": "bitvector",
+        "status": "sat"
+      },
+      {
+        "base": 2,
+        "width": 3,
+        "arithmetic": "integer",
+        "status": "sat"
+      },
+      {
+        "base": 2,
+        "width": 3,
+        "arithmetic": "bitvector",
+        "status": "sat"
+      },
+      {
+        "base": 6,
+        "width": 1,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 6,
+        "width": 1,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 6,
+        "width": 2,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 6,
+        "width": 2,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 6,
+        "width": 3,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 6,
+        "width": 3,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 26,
+        "width": 1,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 26,
+        "width": 1,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 26,
+        "width": 2,
+        "arithmetic": "integer",
+        "status": "unsat"
+      },
+      {
+        "base": 26,
+        "width": 2,
+        "arithmetic": "bitvector",
+        "status": "unsat"
+      },
+      {
+        "base": 26,
+        "width": 3,
+        "arithmetic": "integer",
+        "status": "sat"
+      },
+      {
+        "base": 26,
+        "width": 3,
+        "arithmetic": "bitvector",
+        "status": "sat"
+      }
+    ],
+    "bindings": {
+      "source_bindings_checked": 28,
+      "complete_query_metadata_and_formula_bindings": 8
+    },
+    "mismatched_fixed_base_rejected": true
+  },
+  "findings": [
+    {
+      "severity": "low",
+      "status": "resolved",
+      "subject": "Positive-model metadata binding",
+      "description": "The original helper accepted a valid base-2906 witness after fixed_base was changed to 26. The owner added full normalized metadata comparison and an explicit fixed-base equality check; the current corruption probe is rejected. The saved discovery had fixed_base=None, so the mathematical construction was unaffected."
+    }
+  ],
+  "sources_sha256": {
+    "docs/base2906-smt-family.md": "cb324ba389d119c410e9fd3c2af6f2f61c3188b49a3ca7c202ad9037bc0d5466",
+    "docs/base2906-independent-review.md": "9e523085a13ed1272d2de17b8fc4718e7335ade9e70ff4a579caa7437fe74d32",
+    "lychrelf/bounded_core_smt.py": "3cb487a6c0efde31cd49144a217eaa299052d58d4c7c974dbd64c444bad019df",
+    "scripts/certify_base2906_family.py": "581bcef61f74bb17144c2c4181916a9cb705066ff9e7ab0bc9afd4c552f90272",
+    "scripts/validate_base2906_family.py": "37bb28ed0fa9c78613f446cba7fe9d2e8e1113e2d6fa3db982285a452e44223f",
+    "scripts/validate_bounded_core_smt.py": "b3447a2d3a0c85327a77a8c94322b00da214060ca5f374a5a80067c9de9a9ce2",
+    "scripts/review_base2906_independent.py": "1b8af503fe55cbe1aedd99915bab61a487aedbe46b2b953c0f4998277cb5e140",
+    "scripts/validate_core_return_automaton.py": "11fcaf6fc6df2d1aaae22926a14f8c84072730d73708d56045303307078f77dc",
+    "tests/test_base2906_smt_family.py": "4b287a33623369ff97f6f89bb59121c1314d2bad21860ebe8844e33f735c1140",
+    "results/base2906_shell_family.json": "b4442b639545c134e83453f6c4676e4ec33b6fd605d55de402d8d0ac4b2dd408",
+    "results/base2906_core_search.json": "96208c2279c8e38c69a41a581322078eb2e44cff6b53c0078d0d76a3de4c6daa",
+    "results/bounded_core_smt_queries.json.gz": "942a86fed960704af9658e4c8eb10774e04c1729d90d41d1a27a919f691f151e"
+  },
+  "review_document": "docs/base2906-independent-review.md",
+  "scope": "The ordinary all-k family and minimum core width are certified in the stated architecture. No literature novelty or base-ten claim is reviewed as established.",
+  "limitations": [
+    "The minimum-width BFS is a prefix, not a complete reachable graph.",
+    "Unknown SMT queries imply no exclusion.",
+    "Small solver controls audit encoding implementation; the no-wrap and column-equivalence arguments establish general encoding soundness."
+  ]
+}

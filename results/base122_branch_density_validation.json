@@ -1,0 +1,84 @@
+{
+  "status": "base122_branch_density_independently_verified",
+  "checkpoint": "results/spatial_checkpoint_verification.json",
+  "checkpoint_sha256": "7f795005548805b0668efddf4977f02bd1b93d4664380b85ca289382b26c67d1",
+  "preserved_non_overview_bindings": 3408,
+  "recurrent_vertices": 16350,
+  "recurrent_edges": 36924,
+  "records": [
+    {
+      "counted_branch": 1,
+      "all_recurrent_edges_checked": 36924,
+      "potential_span": 10,
+      "tight_edges": 21280,
+      "maximum_tight_run": 84,
+      "layers": [
+        {
+          "pair_depth": 3,
+          "vertices": 1109,
+          "raw_endpoints": 4436,
+          "retained_endpoints": 2739,
+          "edges": 1380,
+          "recurrent_vertices": 10
+        },
+        {
+          "pair_depth": 4,
+          "vertices": 1237,
+          "raw_endpoints": 4948,
+          "retained_endpoints": 2914,
+          "edges": 1468,
+          "recurrent_vertices": 50
+        },
+        {
+          "pair_depth": 5,
+          "vertices": 6173,
+          "raw_endpoints": 24692,
+          "retained_endpoints": 15707,
+          "edges": 7912,
+          "recurrent_vertices": 8
+        },
+        {
+          "pair_depth": 6,
+          "vertices": 989,
+          "raw_endpoints": 3956,
+          "retained_endpoints": 1856,
+          "edges": 935,
+          "recurrent_vertices": 0
+        }
+      ]
+    },
+    {
+      "counted_branch": 0,
+      "all_recurrent_edges_checked": 36924,
+      "potential_span": 7,
+      "tight_edges": 19592,
+      "maximum_tight_run": 26,
+      "layers": [
+        {
+          "pair_depth": 3,
+          "vertices": 988,
+          "raw_endpoints": 3952,
+          "retained_endpoints": 2176,
+          "edges": 1097,
+          "recurrent_vertices": 0
+        }
+      ]
+    }
+  ],
+  "lower_narrow_density": [
+    43,
+    340
+  ],
+  "upper_narrow_density": [
+    47,
+    54
+  ],
+  "maximum_spatial_pair_depth": 6,
+  "new_producer_arithmetic_imported": false,
+  "bounds_claimed_sharp": false,
+  "finite_center_acceptance_inferred": false,
+  "all_width_termination_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "certificate": "results/base122_branch_density_certificate.json.gz",
+  "certificate_sha256": "ddc55b64e235f805127371b0c57d1cc978c94b3ed4a7e95c67fc3e4ced70b547"
+}

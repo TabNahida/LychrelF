@@ -1,0 +1,157 @@
+{
+  "status": "independent_raw_plateau_prefix_graphs_and_depth_bounds_verified",
+  "scope": "Every state and edge of twelve complete finite graphs is independently reconstructed. Their prefix-depth bounds apply at all word lengths in the stated raw predecessor classes. Finite scalar and family checks are separately identified.",
+  "sources_sha256": {
+    "results/raw_plateau_carry_depth_certificates.json.gz": "f910243980c2c2c4a89ecd1e6abbd00d604bfd7b0205aa35f0f8e8733547ad9a",
+    "results/raw_plateau_carry_depth.json": "24d7050a5c7e028a037ad6b3165bda4693fff37c3adffc9a824d3132267760fa",
+    "lychrelf/raw_plateau_images.py": "00074fcdc7eb216c6b66c618d24374804b50d68edb304b230643a9f4c704261e",
+    "lychrelf/repeated_core_images.py": "73035e723b19202ff1c7d07631da46c90e5aa9fa9374e94342f36794436c2c06",
+    "lychrelf/core_exact_image.py": "8eb6c98a24751b6064a8dbf0db22b3578801616252c166b249d97e2c050a4ccd",
+    "lychrelf/core_image_language.py": "43097f03382a48c59cec2d6fc75b008fab0f516c12128ee198f7127e04fce195",
+    "scripts/probe_raw_plateau_carry_depth.py": "c932ce30956c82c9f12f5b759b1cf99c229c31a9e4e05609d29bccc06eced6a3",
+    "scripts/validate_raw_plateau_carry_depth.py": "3d2f52f0fe37b3093bcbc8d2ae3ec0a38a98e28cce87e4f0a077f0e8b906d743",
+    "scripts/validate_short_absorption_cores.py": "452e3bc105109fdf5c17f363c4b56a9ad8178e1497f9e615988f5bd3bc3c1bd5",
+    "scripts/review_raw_plateau_images.py": "addec4956d4571f3eef534f176b9c8f4a5a8bd295abb7790f041b12e5e3f4cff",
+    "results/raw_plateau_image_review.json": "549506aa8cbab6119882a2523355ef621dd307b79911bca7fb43bbbf962917b5",
+    "results/reachable_plateau_carries.json": "c94f3b8019f0c99f834839f890702aaaf6e71bea8d3d0009634d044e5f28786a",
+    "results/reachable_plateau_carries.json.gz": "4b7de635b660186f52fc93ed56513a737748bf7f54e794d6a51389c5403b76f1",
+    "results/reachable_plateau_carry_validation.json": "732c9eee11366295a26b253418dae2a03a7544f107c2ce899f530a0e7b083618"
+  },
+  "interned_nodes_checked": 244751,
+  "graphs": [
+    {
+      "base": 14,
+      "raw_predecessor_depth": 1,
+      "states_reconstructed": 32,
+      "edges_reconstructed": 64,
+      "acyclic": false,
+      "maximum_critical_edges": null,
+      "inner_decision_depth_bound": null
+    },
+    {
+      "base": 14,
+      "raw_predecessor_depth": 2,
+      "states_reconstructed": 148,
+      "edges_reconstructed": 154,
+      "acyclic": true,
+      "maximum_critical_edges": 17,
+      "inner_decision_depth_bound": 18
+    },
+    {
+      "base": 14,
+      "raw_predecessor_depth": 3,
+      "states_reconstructed": 210,
+      "edges_reconstructed": 208,
+      "acyclic": true,
+      "maximum_critical_edges": 17,
+      "inner_decision_depth_bound": 18
+    },
+    {
+      "base": 14,
+      "raw_predecessor_depth": 4,
+      "states_reconstructed": 178,
+      "edges_reconstructed": 176,
+      "acyclic": true,
+      "maximum_critical_edges": 17,
+      "inner_decision_depth_bound": 18
+    },
+    {
+      "base": 14,
+      "raw_predecessor_depth": 5,
+      "states_reconstructed": 162,
+      "edges_reconstructed": 160,
+      "acyclic": true,
+      "maximum_critical_edges": 17,
+      "inner_decision_depth_bound": 18
+    },
+    {
+      "base": 14,
+      "raw_predecessor_depth": 6,
+      "states_reconstructed": 162,
+      "edges_reconstructed": 160,
+      "acyclic": true,
+      "maximum_critical_edges": 17,
+      "inner_decision_depth_bound": 18
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 1,
+      "states_reconstructed": 32,
+      "edges_reconstructed": 64,
+      "acyclic": false,
+      "maximum_critical_edges": null,
+      "inner_decision_depth_bound": null
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 2,
+      "states_reconstructed": 18026,
+      "edges_reconstructed": 18028,
+      "acyclic": true,
+      "maximum_critical_edges": 1637,
+      "inner_decision_depth_bound": 1638
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 3,
+      "states_reconstructed": 316,
+      "edges_reconstructed": 314,
+      "acyclic": true,
+      "maximum_critical_edges": 55,
+      "inner_decision_depth_bound": 56
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 4,
+      "states_reconstructed": 210,
+      "edges_reconstructed": 208,
+      "acyclic": true,
+      "maximum_critical_edges": 35,
+      "inner_decision_depth_bound": 36
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 5,
+      "states_reconstructed": 114,
+      "edges_reconstructed": 112,
+      "acyclic": true,
+      "maximum_critical_edges": 19,
+      "inner_decision_depth_bound": 20
+    },
+    {
+      "base": 1634,
+      "raw_predecessor_depth": 6,
+      "states_reconstructed": 72,
+      "edges_reconstructed": 70,
+      "acyclic": true,
+      "maximum_critical_edges": 12,
+      "inner_decision_depth_bound": 13
+    }
+  ],
+  "explicit_family_checks": {
+    "one_raw_predecessor_examples": 360,
+    "bases_even_inclusive": [
+      6,
+      40
+    ],
+    "repetition_counts_inclusive": [
+      0,
+      9
+    ],
+    "both_drives_checked": true,
+    "seed_021_exact_predecessors_checked": [
+      14,
+      1634
+    ],
+    "saved_family_examples_rechecked": 18
+  },
+  "saved_prefix_applicability": {
+    "previously_validated_base": 1634,
+    "existing_map_cap": 8190,
+    "stable_input_records_covered": 4546,
+    "earliest_covered_input_step": 543,
+    "trajectory_steps_recomputed_or_added": 0,
+    "reason": "The exact extra predecessor 01 -> 021 plus t>=5 supplies six consecutive raw predecessors; the saved validated prefix stays on the last-digit-one plateau."
+  },
+  "separate_scalar_membership_checks": 29079
+}

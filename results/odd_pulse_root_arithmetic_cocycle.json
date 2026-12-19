@@ -1,0 +1,912 @@
+{
+  "status": "bounded_raw_and_arithmetic_cocycle_controls_passed",
+  "ordinary_digit_controls": {
+    "base_interval": [
+      3,
+      101
+    ],
+    "odd_bases": 50,
+    "ordinary_states": 5300
+  },
+  "antipodal_controls": [
+    {
+      "modulus": 37,
+      "period": 18,
+      "half_signed_digit_sum": -1,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 53,
+      "period": 26,
+      "half_signed_digit_sum": 3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 101,
+      "period": 50,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 149,
+      "period": 74,
+      "half_signed_digit_sum": -11,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 181,
+      "period": 90,
+      "half_signed_digit_sum": -1,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 197,
+      "period": 98,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 229,
+      "period": 38,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": false,
+      "small_numerator_in_K_orbit_of_three": []
+    },
+    {
+      "modulus": 277,
+      "period": 46,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": false,
+      "small_numerator_in_K_orbit_of_three": []
+    },
+    {
+      "modulus": 293,
+      "period": 146,
+      "half_signed_digit_sum": 1,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 325,
+      "period": 30,
+      "half_signed_digit_sum": -3
+    },
+    {
+      "modulus": 373,
+      "period": 186,
+      "half_signed_digit_sum": -7,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 389,
+      "period": 194,
+      "half_signed_digit_sum": -1,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 421,
+      "period": 210,
+      "half_signed_digit_sum": -11,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 533,
+      "period": 30,
+      "half_signed_digit_sum": 1,
+      "critical_root_ratio_in_H": false,
+      "small_numerator_in_K_orbit_of_three": []
+    },
+    {
+      "modulus": 565,
+      "period": 14,
+      "half_signed_digit_sum": -1
+    },
+    {
+      "modulus": 613,
+      "period": 306,
+      "half_signed_digit_sum": 9,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 661,
+      "period": 330,
+      "half_signed_digit_sum": -15,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 677,
+      "period": 338,
+      "half_signed_digit_sum": -19,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 709,
+      "period": 354,
+      "half_signed_digit_sum": 5,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 725,
+      "period": 70,
+      "half_signed_digit_sum": 11
+    },
+    {
+      "modulus": 757,
+      "period": 378,
+      "half_signed_digit_sum": -9,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 773,
+      "period": 386,
+      "half_signed_digit_sum": 19,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        5
+      ]
+    },
+    {
+      "modulus": 821,
+      "period": 410,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 853,
+      "period": 426,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 997,
+      "period": 166,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": true,
+      "small_numerator_in_K_orbit_of_three": [
+        10
+      ]
+    },
+    {
+      "modulus": 1013,
+      "period": 46,
+      "half_signed_digit_sum": -3,
+      "critical_root_ratio_in_H": false,
+      "small_numerator_in_K_orbit_of_three": []
+    }
+  ],
+  "raw_tail_controls": [
+    {
+      "base": 6340991,
+      "stop_phase": 31,
+      "ordinary_boundary_phases": [
+        28
+      ],
+      "exceptional_contacts": [],
+      "first_exception_landmark_raw_edges": 0,
+      "layers": [
+        {
+          "phase": 2,
+          "reference_coordinate": 12681986,
+          "reference": [
+            0,
+            1,
+            6340989
+          ],
+          "memory": 1,
+          "normalized_values": [
+            1585247
+          ],
+          "odd_coefficients": [
+            -3
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "bd818174067e2319f0ff0987818ce5da1b66bef7e33c23fdfc5c69ebb8d4577f"
+        },
+        {
+          "phase": 3,
+          "reference_coordinate": 6,
+          "reference": [
+            1,
+            0,
+            4
+          ],
+          "memory": -3,
+          "normalized_values": [
+            1585250
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "589dab15b944258a0ea81e110829c34606a99d2d5d10690cbc19b30ad5e86af2"
+        },
+        {
+          "phase": 4,
+          "reference_coordinate": 12681977,
+          "reference": [
+            0,
+            1,
+            6340980
+          ],
+          "memory": 5,
+          "normalized_values": [
+            1585240,
+            4755735
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "fd8d6b60c67005f690f6977598700a6d0d9264bacf7fbdecb52457adc94bddc1"
+        },
+        {
+          "phase": 5,
+          "reference_coordinate": 24,
+          "reference": [
+            1,
+            0,
+            22
+          ],
+          "memory": -7,
+          "normalized_values": [
+            1585266
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "93ddc9aa4bc79c33af03c607dcb40c1aa7b804ea615c65c9e1cde25bc7edc289"
+        },
+        {
+          "phase": 6,
+          "reference_coordinate": 12681941,
+          "reference": [
+            0,
+            1,
+            6340944
+          ],
+          "memory": 9,
+          "normalized_values": [
+            1585206,
+            4755701
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "04ed50c72bb40e8a3a8a4580f4deb27e5361c766b83cf31942b102a6b038eead"
+        },
+        {
+          "phase": 7,
+          "reference_coordinate": 96,
+          "reference": [
+            1,
+            0,
+            94
+          ],
+          "memory": -11,
+          "normalized_values": [
+            1585336
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "02a1c2a1c89bc0689ed5a8335dd03bfe78b5cf78f9c968b757b92564e4223b13"
+        },
+        {
+          "phase": 8,
+          "reference_coordinate": 12681797,
+          "reference": [
+            0,
+            1,
+            6340800
+          ],
+          "memory": 13,
+          "normalized_values": [
+            1585064,
+            4755559
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "4fdf4d14f33bbe113c8426371ddb3292adc22cee06eada4334d3451a9861cbea"
+        },
+        {
+          "phase": 9,
+          "reference_coordinate": 384,
+          "reference": [
+            1,
+            0,
+            382
+          ],
+          "memory": -15,
+          "normalized_values": [
+            1585622
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "c1ed3a10811170f92c6788e2088839d54a002606d7f155642a6e2d488084bc3f"
+        },
+        {
+          "phase": 10,
+          "reference_coordinate": 12681221,
+          "reference": [
+            0,
+            1,
+            6340224
+          ],
+          "memory": 17,
+          "normalized_values": [
+            1584490,
+            4754985
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "d172fdb51f8c85d6655f5206964a4d73ae045a3d255bfc76da031d49391ed631"
+        },
+        {
+          "phase": 11,
+          "reference_coordinate": 1536,
+          "reference": [
+            1,
+            0,
+            1534
+          ],
+          "memory": -19,
+          "normalized_values": [
+            1586772
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "58c516fdb4e3acf691f5f502318d986fdb64cddd8aa7ef49730f40bd43c526e5"
+        },
+        {
+          "phase": 12,
+          "reference_coordinate": 12678917,
+          "reference": [
+            0,
+            1,
+            6337920
+          ],
+          "memory": 21,
+          "normalized_values": [
+            1582188,
+            4752683
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "1daba0005668da3f3b84a541de1f725dee55153db5ffa12c55aedf9f0267cc84"
+        },
+        {
+          "phase": 13,
+          "reference_coordinate": 6144,
+          "reference": [
+            1,
+            0,
+            6142
+          ],
+          "memory": -23,
+          "normalized_values": [
+            1591378
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "b4b0a7cb18bb4c55fd94fd06225061c1176bd927bc12db50f5d0cb265ca0e032"
+        },
+        {
+          "phase": 14,
+          "reference_coordinate": 12669701,
+          "reference": [
+            0,
+            1,
+            6328704
+          ],
+          "memory": 25,
+          "normalized_values": [
+            1572974,
+            4743469
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "7aa505b14663d22750277871cfaaddd310495dc4a468c1ed7f2fc2b5986f6ec2"
+        },
+        {
+          "phase": 15,
+          "reference_coordinate": 24576,
+          "reference": [
+            1,
+            0,
+            24574
+          ],
+          "memory": -27,
+          "normalized_values": [
+            1609808
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "f82d40aa867dd6794c980b374ba6bf24673f4556198345daf986dc62bd2b8861"
+        },
+        {
+          "phase": 16,
+          "reference_coordinate": 12632837,
+          "reference": [
+            0,
+            1,
+            6291840
+          ],
+          "memory": 29,
+          "normalized_values": [
+            1536112,
+            4706607
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "4b673fccb56032c6a0eaaeb2809806bcd3d13dedc2291fc4fa7f902d0b369339"
+        },
+        {
+          "phase": 17,
+          "reference_coordinate": 98304,
+          "reference": [
+            1,
+            0,
+            98302
+          ],
+          "memory": -31,
+          "normalized_values": [
+            1683534
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "bd8103421095b6d4f015b6dcb0ec34024ddb252b102d41d703dc734a24adf752"
+        },
+        {
+          "phase": 18,
+          "reference_coordinate": 12485381,
+          "reference": [
+            0,
+            1,
+            6144384
+          ],
+          "memory": 33,
+          "normalized_values": [
+            1388658,
+            4559153
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "3be5d2dd6f8c04fb86c856b9d73229918da1f62dad4f0b5e9a7c42427ed979cf"
+        },
+        {
+          "phase": 19,
+          "reference_coordinate": 393216,
+          "reference": [
+            1,
+            0,
+            393214
+          ],
+          "memory": -35,
+          "normalized_values": [
+            1978444
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "2d15a8714c606101ddfc9b6d6ab6c33dfd3df17a1d1d9f76a6707b2b93286811"
+        },
+        {
+          "phase": 20,
+          "reference_coordinate": 11895557,
+          "reference": [
+            0,
+            1,
+            5554560
+          ],
+          "memory": 37,
+          "normalized_values": [
+            798836,
+            3969331
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "f7200a7b180d2dce7c7d78dd7cea279f6f0c7ae2285bd5b72655a8039f61f383"
+        },
+        {
+          "phase": 21,
+          "reference_coordinate": 1572864,
+          "reference": [
+            1,
+            0,
+            1572862
+          ],
+          "memory": -39,
+          "normalized_values": [
+            3158090
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "a547586fbaf9ca6653a8e04c00124db2483c393f8c4a26d1497ee08c65624490"
+        },
+        {
+          "phase": 22,
+          "reference_coordinate": 9536261,
+          "reference": [
+            0,
+            1,
+            3195264
+          ],
+          "memory": 41,
+          "normalized_values": [
+            1610037
+          ],
+          "odd_coefficients": [
+            -1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "428764e8f28d06e9fa9efe8315c490661a2ffc5370ee8da0aef592285b48bc60"
+        },
+        {
+          "phase": 23,
+          "reference_coordinate": 6291456,
+          "reference": [
+            1,
+            1,
+            6291453
+          ],
+          "memory": -43,
+          "normalized_values": [
+            1535689,
+            4706184
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "a38fda379c1661a4be200ad979daecc85b12c79e5117582276ff08630d684cab"
+        },
+        {
+          "phase": 24,
+          "reference_coordinate": 99077,
+          "reference": [
+            1,
+            0,
+            99075
+          ],
+          "memory": 43,
+          "normalized_values": [
+            1684344,
+            4854839
+          ],
+          "odd_coefficients": [
+            1,
+            3
+          ],
+          "raw_rows": 12,
+          "raw_sha256": "43b0095626c714854b1499c229aa8e6ffdad311af6d45b87615ae78129138a0b"
+        },
+        {
+          "phase": 25,
+          "reference_coordinate": 12483835,
+          "reference": [
+            0,
+            1,
+            6142838
+          ],
+          "memory": -41,
+          "normalized_values": [
+            4557570
+          ],
+          "odd_coefficients": [
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "2ab97c76a55beba5508b5eecadfd69fd20235ac98253b95dfcad5b9415d7ae63"
+        },
+        {
+          "phase": 26,
+          "reference_coordinate": 396308,
+          "reference": [
+            1,
+            0,
+            396306
+          ],
+          "memory": 39,
+          "normalized_values": [
+            1981573,
+            5152068
+          ],
+          "odd_coefficients": [
+            1,
+            3
+          ],
+          "raw_rows": 16,
+          "raw_sha256": "7f5f2a8825326d45307676cbaa789cc9b6a6d2a9451e6ba81fcaaa0417a2b3dc"
+        },
+        {
+          "phase": 27,
+          "reference_coordinate": 11889373,
+          "reference": [
+            0,
+            1,
+            5548376
+          ],
+          "memory": -37,
+          "normalized_values": [
+            3963110
+          ],
+          "odd_coefficients": [
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "33021cc0e886469c2e50d7f68bb5e247da438e884784c2a0041c785a79cff200"
+        },
+        {
+          "phase": 28,
+          "reference_coordinate": 1585232,
+          "reference": [
+            1,
+            0,
+            1585230
+          ],
+          "memory": 35,
+          "normalized_values": [
+            3170495,
+            6340990
+          ],
+          "odd_coefficients": [
+            1,
+            3
+          ],
+          "raw_rows": 13,
+          "raw_sha256": "1c9953bc5904b9bbd028324ee9825d01ab927098ebeb5be97d631ade50b205cb"
+        },
+        {
+          "phase": 29,
+          "reference_coordinate": 9511525,
+          "reference": [
+            0,
+            1,
+            3170528
+          ],
+          "memory": -33,
+          "normalized_values": [
+            1585264,
+            4755759
+          ],
+          "odd_coefficients": [
+            -1,
+            1
+          ],
+          "raw_rows": 22,
+          "raw_sha256": "5e77e4e58d963be41838678c796562dd80f25f38a48bfce25a11d9c35afc8a9d"
+        },
+        {
+          "phase": 30,
+          "reference_coordinate": 6340928,
+          "reference": [
+            1,
+            1,
+            6340925
+          ],
+          "memory": 33,
+          "normalized_values": [
+            4755694
+          ],
+          "odd_coefficients": [
+            -1
+          ],
+          "raw_rows": 16,
+          "raw_sha256": "db87f83ffcc1f263ff44c0475217b2427a2e0c38662ecd47d624ea9b23c869e5"
+        },
+        {
+          "phase": 31,
+          "reference_coordinate": 133,
+          "reference": [
+            1,
+            0,
+            131
+          ],
+          "memory": -35,
+          "normalized_values": [],
+          "odd_coefficients": [],
+          "raw_rows": 0,
+          "raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        }
+      ],
+      "raw_lift_is_an_existence_equivalence_asserted": false
+    },
+    {
+      "base": 55,
+      "stop_phase": 6,
+      "ordinary_boundary_phases": [],
+      "exceptional_contacts": [
+        {
+          "phase": 6,
+          "target_values": [
+            55
+          ],
+          "switch_free_memory": 7
+        }
+      ],
+      "first_exception_landmark_raw_edges": 5,
+      "layers": [
+        {
+          "phase": 2,
+          "reference_coordinate": 114,
+          "reference": [
+            0,
+            1,
+            53
+          ],
+          "memory": 1,
+          "normalized_values": [
+            13
+          ],
+          "odd_coefficients": [
+            -3
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "9ed5f4c3d2c47e3cad68ab4b99a4cc26b79fffe905708c4e233d7ba151910b33"
+        },
+        {
+          "phase": 3,
+          "reference_coordinate": 6,
+          "reference": [
+            1,
+            0,
+            4
+          ],
+          "memory": -3,
+          "normalized_values": [
+            16
+          ],
+          "odd_coefficients": [
+            1
+          ],
+          "raw_rows": 4,
+          "raw_sha256": "97667d6137203579122ea291126810d615ecda4f0d8fd48d39708ea08f676bb6"
+        },
+        {
+          "phase": 4,
+          "reference_coordinate": 105,
+          "reference": [
+            0,
+            1,
+            44
+          ],
+          "memory": 5,
+          "normalized_values": [
+            6,
+            33
+          ],
+          "odd_coefficients": [
+            -3,
+            -1
+          ],
+          "raw_rows": 8,
+          "raw_sha256": "7d418d017b225bd8a49ba43225ed131778b8ac7d7826f4eb0bb7e5971aa23137"
+        },
+        {
+          "phase": 5,
+          "reference_coordinate": 24,
+          "reference": [
+            1,
+            0,
+            22
+          ],
+          "memory": -7,
+          "normalized_values": [
+            5,
+            32
+          ],
+          "odd_coefficients": [
+            -1,
+            1
+          ],
+          "raw_rows": 12,
+          "raw_sha256": "649c72d6be35ba3b35b95f23c612cf8db0e59850d63bca89682ac334cb11e6c8"
+        }
+      ],
+      "raw_lift_is_an_existence_equivalence_asserted": false
+    }
+  ],
+  "necessary_lift_continues_through_ordinary_boundaries": true,
+  "exact_scalar_existence_after_boundary_asserted": false,
+  "uniform_endpoint_exclusion_asserted": false,
+  "uniform_extinction_asserted": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "source_sha256": {
+    "scripts/validate_odd_pulse_root_arithmetic_cocycle.py": "051ec1aa79468b908677df2dba6fb8fd0a96fcc0222f5af7843c1f03bc333e0f",
+    "docs/odd-pulse-root-arithmetic-cocycle.md": "7788075e9609028f78964a79ebedffe031ff023e08865bcf86b1284fdcdd4e14",
+    "docs/odd-pulse-root-orbit-obstruction.md": "a6aa28400ad201dd4bb803d17ae41e10be0c4d89fee4734f67d8b839aee6c2d6",
+    "lychrelf/auxiliary_stationary_rays.py": "6217c1686152e234ec6a99b4698dc4fc083eb8a19fe2b2d4102b1ade6977a6da",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "docs/odd-pulse-memory.md": "3d0f25dae4b42c0760672de0a9bb828a8198b4f1e7a710c0f151f0935ee934dc"
+  }
+}

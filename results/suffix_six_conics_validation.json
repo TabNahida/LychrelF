@@ -1,0 +1,355 @@
+{
+  "status": "nonpositive_six_edge_conics_independently_verified",
+  "checkpoint": "results/extension_checkpoint_verification.json",
+  "checkpoint_sha256": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+  "imports_producer": false,
+  "every_supported_form_replayed": true,
+  "every_signed_divisor_target_replayed": true,
+  "every_modular_orbit_replayed": true,
+  "raw_primitive_constant_reconstructed_at_every_supported_point": true,
+  "independent_factorization": "Quadratic roots in each u-fibre for all primes 5 through 25000; remove 2, prove 3 absent, reconstruct factors and raw primitive constants.",
+  "totals": {
+    "forms": 10719007,
+    "signed_divisor_targets": 395516106,
+    "anchor_hits": 607930,
+    "candidate_forms": 2400,
+    "unresolved": 0,
+    "columns": 1586,
+    "numeric_candidate_pairs": 739,
+    "pairs_above_96963": 74,
+    "prior_survivor_incidences": 23,
+    "prior_survivor_column_targets": 17,
+    "unique_modular_orbits": 5529,
+    "unique_orbit_states": 3723235,
+    "incomplete_orbits_ignored": 0,
+    "repeated_orbit_states": 27814500,
+    "excluded_by_modulus": [
+      294014157,
+      0,
+      0,
+      21690201,
+      9908107,
+      0,
+      44463272,
+      15285777,
+      5736160,
+      0,
+      2272617,
+      0,
+      0,
+      151021,
+      848630,
+      340752,
+      5515,
+      122314,
+      1797,
+      1411,
+      128,
+      41048,
+      15504,
+      227,
+      0,
+      0,
+      120,
+      5515,
+      2618,
+      814,
+      46,
+      12,
+      256,
+      86,
+      1,
+      47,
+      15,
+      8
+    ]
+  },
+  "splitting_prime_controls": [
+    {
+      "prime": 167,
+      "sqrt_minus_15": 73,
+      "eigenvalues": [
+        4,
+        33,
+        127
+      ],
+      "actual_periods": [
+        83
+      ],
+      "excluded_incidences": 15,
+      "excluded_column_targets": 11
+    },
+    {
+      "prime": 173,
+      "sqrt_minus_15": 37,
+      "eigenvalues": [
+        4,
+        15,
+        151
+      ],
+      "actual_periods": [
+        86
+      ],
+      "excluded_incidences": 8,
+      "excluded_column_targets": 6
+    }
+  ],
+  "prior_survivors_with_first_excluding_modulus": [
+    [
+      "even",
+      -1074,
+      24864,
+      649734125,
+      4480925,
+      167
+    ],
+    [
+      "even",
+      -754,
+      -23486,
+      273462175,
+      163261,
+      173
+    ],
+    [
+      "even",
+      58,
+      26162,
+      152922875,
+      873845,
+      167
+    ],
+    [
+      "odd",
+      6298,
+      -57253,
+      4070471125,
+      4651967,
+      173
+    ],
+    [
+      "odd",
+      6322,
+      -29872,
+      315698375,
+      12627935,
+      167
+    ],
+    [
+      "odd",
+      6898,
+      35432,
+      2157144275,
+      -191321,
+      167
+    ],
+    [
+      "odd",
+      7450,
+      -40240,
+      906208625,
+      699775,
+      167
+    ],
+    [
+      "odd",
+      8110,
+      -38860,
+      446999275,
+      5258815,
+      173
+    ],
+    [
+      "odd",
+      8110,
+      21155,
+      446999275,
+      5258815,
+      173
+    ],
+    [
+      "odd",
+      8226,
+      -30876,
+      487818125,
+      -97563625,
+      167
+    ],
+    [
+      "odd",
+      8694,
+      -51159,
+      1874119625,
+      -74964785,
+      167
+    ],
+    [
+      "odd",
+      8694,
+      35571,
+      1874119625,
+      -74964785,
+      167
+    ],
+    [
+      "odd",
+      9022,
+      -54382,
+      277531225,
+      12066575,
+      167
+    ],
+    [
+      "odd",
+      9022,
+      39983,
+      277531225,
+      12066575,
+      167
+    ],
+    [
+      "odd",
+      9046,
+      57209,
+      4136961125,
+      -827392225,
+      173
+    ],
+    [
+      "odd",
+      9054,
+      -21984,
+      107211775,
+      20519,
+      173
+    ],
+    [
+      "odd",
+      9054,
+      7701,
+      107211775,
+      20519,
+      173
+    ],
+    [
+      "odd",
+      9078,
+      -24648,
+      75543725,
+      -26185,
+      167
+    ],
+    [
+      "odd",
+      9078,
+      10452,
+      75543725,
+      -26185,
+      167
+    ],
+    [
+      "odd",
+      9078,
+      53907,
+      3715782425,
+      -26185,
+      167
+    ],
+    [
+      "odd",
+      9290,
+      -59825,
+      5630960725,
+      2014655,
+      173
+    ],
+    [
+      "odd",
+      10298,
+      -32033,
+      1471575625,
+      -22639625,
+      167
+    ],
+    [
+      "odd",
+      10342,
+      50843,
+      3096042275,
+      -59545,
+      167
+    ]
+  ],
+  "integer_bounds": [
+    {
+      "d_range": [
+        6262,
+        10486
+      ],
+      "e_range": [
+        -84626,
+        76927
+      ],
+      "r_range": [
+        -528,
+        528
+      ],
+      "u_range": [
+        -5216,
+        5731
+      ],
+      "parity": "odd",
+      "absolute_Q_upper_bound": 616334554,
+      "maximum_absolute_C_0_through_18": 3583036636309063,
+      "maximum_absolute_D_0_through_18": 98439933833714930,
+      "candidate_norm_upper_bound": 77523364585489390020197797216972208
+    },
+    {
+      "d_range": [
+        -1518,
+        594
+      ],
+      "e_range": [
+        -35716,
+        35843
+      ],
+      "r_range": [
+        -264,
+        264
+      ],
+      "u_range": [
+        -2438,
+        2407
+      ],
+      "parity": "even",
+      "absolute_Q_upper_bound": 108857491,
+      "maximum_absolute_C_0_through_18": 2264760420981507,
+      "maximum_absolute_D_0_through_18": 41335400922507642,
+      "candidate_norm_upper_bound": 13668922955395566168918223139922968
+    }
+  ],
+  "compiler": {
+    "command": "c++",
+    "version": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0\nCopyright (C) 2023 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "flags": [
+      "-O3",
+      "-std=c++17"
+    ],
+    "source": "scripts/suffix_six_conic_verify.cpp",
+    "source_sha256": "fe9520baf1f3545f887c9aad189672dc404788308ef6db2f447cef77427e882b",
+    "binary_location": "temporary directory below /tmp; compiled for each run",
+    "assertions_enabled": true
+  },
+  "scope": "All nonnegative hierarchy indices are arithmetically reduced to exactly the saved 739 index/base pairs. Digit feasibility is delegated to a separate complete numeric classifier; no Lychrel existence or novelty is claimed.",
+  "sources_sha256": {
+    "results/suffix_six_conics.json.gz": "f287ba315430662796fb024cf011f78f49e97ad26e5239a296f803ed3654ebe8",
+    "results/extension_checkpoint_verification.json": "bde7ef5c51a2d3f2ead1782501652d6a930a4bfa1ff779450e682bdb1ac3d043",
+    "results/suffix_six_support.json.gz": "bb5e95556b787abd28df9e8003486480cdd78af1cb01f96471b6c069d177e9ed",
+    "scripts/suffix_six_conic_verify.cpp": "fe9520baf1f3545f887c9aad189672dc404788308ef6db2f447cef77427e882b",
+    "scripts/validate_suffix_six_conics.py": "35895d3e9f3efbfab278b16f67d9bc3bb90b98b6f282e18fc0a4f02cecb7b8c8",
+    "results/suffix_six_support_validation.json": "42756a3e94d15583b723737dd6d0f3fec7b2b7b97ebf76744df673ed4a6214a1",
+    "results/suffix_primitive_conics_validation.json": "b3b691cb842ab00639824463ed70878cb34e85128b759d45a440021e7e2354fe",
+    "results/dyadic_index_isometry_validation.json": "0a077cba52f2c24042261e3f30f45df2ce502207d3162601d244c5da77df04d5",
+    "docs/suffix-six-conics.md": "af536cb815df5289dd31b83b9e94ced69b9bb2195cbec8527263f4b3ad504097"
+  }
+}

@@ -1,0 +1,678 @@
+{
+  "status": "bounded_independent_source_and_failure_cell_review_passed",
+  "full_symbolic_product_replayed": false,
+  "reviewed_failure_domains": 34,
+  "bounded_failure_domains_recomputed": 33,
+  "sixth_map_integer_points": 19,
+  "bounded_cell_reviews": [
+    {
+      "map": 5,
+      "cell": 0,
+      "projection": [
+        "3",
+        "3"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 0,
+      "projection": [
+        "8",
+        "8"
+      ],
+      "integer_points": [
+        [
+          65,
+          5
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 1,
+      "projection": [
+        "8",
+        "125/13"
+      ],
+      "integer_points": [
+        [
+          65,
+          13
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 2,
+      "projection": [
+        "12",
+        "136/11"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 3,
+      "projection": [
+        "9",
+        "9"
+      ],
+      "integer_points": [
+        [
+          73,
+          33
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 4,
+      "projection": [
+        "13",
+        "13"
+      ],
+      "integer_points": [
+        [
+          105,
+          61
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 5,
+      "projection": [
+        "11",
+        "93/7"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 6,
+      "projection": [
+        "13",
+        "13"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 7,
+      "projection": [
+        "15",
+        "52/3"
+      ],
+      "integer_points": [
+        [
+          137,
+          97
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 8,
+      "projection": [
+        "10",
+        "11"
+      ],
+      "integer_points": [
+        [
+          81,
+          67
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 9,
+      "projection": [
+        "3",
+        "3"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 10,
+      "projection": [
+        "2",
+        "77/37"
+      ],
+      "integer_points": [
+        [
+          17,
+          15
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 11,
+      "projection": [
+        "16/5",
+        "157/29"
+      ],
+      "integer_points": [
+        [
+          41,
+          37
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 12,
+      "projection": [
+        "10",
+        "43/4"
+      ],
+      "integer_points": [
+        [
+          81,
+          77
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 13,
+      "projection": [
+        "11",
+        "11"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 14,
+      "projection": [
+        "19/2",
+        "91/8"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 15,
+      "projection": [
+        "14",
+        "44/3"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 16,
+      "projection": [
+        "18",
+        "18"
+      ],
+      "integer_points": [
+        [
+          145,
+          139
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 17,
+      "projection": [
+        "8",
+        "125/13"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 18,
+      "projection": [
+        "12",
+        "136/11"
+      ],
+      "integer_points": [
+        [
+          97,
+          117
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 19,
+      "projection": [
+        "9",
+        "29/3"
+      ],
+      "integer_points": [
+        [
+          73,
+          97
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 20,
+      "projection": [
+        "9",
+        "9"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 21,
+      "projection": [
+        "11",
+        "40/3"
+      ],
+      "integer_points": [
+        [
+          105,
+          153
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 22,
+      "projection": [
+        "9",
+        "9"
+      ],
+      "integer_points": [
+        [
+          73,
+          115
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 23,
+      "projection": [
+        "48/5",
+        "81/8"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 24,
+      "projection": [
+        "13",
+        "13"
+      ],
+      "integer_points": [
+        [
+          105,
+          179
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 25,
+      "projection": [
+        "14",
+        "14"
+      ],
+      "integer_points": [
+        [
+          113,
+          207
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 26,
+      "projection": [
+        "3",
+        "3"
+      ],
+      "integer_points": [
+        [
+          25,
+          47
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 27,
+      "projection": [
+        "7",
+        "95/13"
+      ],
+      "integer_points": [
+        [
+          57,
+          109
+        ]
+      ]
+    },
+    {
+      "map": 6,
+      "cell": 28,
+      "projection": [
+        "10",
+        "43/4"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 29,
+      "projection": [
+        "11",
+        "11"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 30,
+      "projection": [
+        "19/2",
+        "91/8"
+      ],
+      "integer_points": []
+    },
+    {
+      "map": 6,
+      "cell": 31,
+      "projection": [
+        "14",
+        "44/3"
+      ],
+      "integer_points": [
+        [
+          113,
+          221
+        ]
+      ]
+    }
+  ],
+  "independent_literal_controls": {
+    "complete_m_range": "9,17,...,257",
+    "complete_kernels": 4256,
+    "first_failures": [
+      [
+        9,
+        17,
+        2
+      ],
+      [
+        17,
+        15,
+        6
+      ],
+      [
+        17,
+        33,
+        2
+      ],
+      [
+        25,
+        47,
+        6
+      ],
+      [
+        25,
+        49,
+        2
+      ],
+      [
+        33,
+        65,
+        2
+      ],
+      [
+        41,
+        37,
+        6
+      ],
+      [
+        41,
+        81,
+        2
+      ],
+      [
+        49,
+        97,
+        2
+      ],
+      [
+        57,
+        109,
+        6
+      ],
+      [
+        57,
+        113,
+        2
+      ],
+      [
+        65,
+        5,
+        6
+      ],
+      [
+        65,
+        13,
+        6
+      ],
+      [
+        65,
+        129,
+        2
+      ],
+      [
+        73,
+        33,
+        6
+      ],
+      [
+        73,
+        97,
+        6
+      ],
+      [
+        73,
+        115,
+        6
+      ],
+      [
+        73,
+        145,
+        2
+      ],
+      [
+        81,
+        67,
+        6
+      ],
+      [
+        81,
+        77,
+        6
+      ],
+      [
+        81,
+        161,
+        2
+      ],
+      [
+        89,
+        177,
+        2
+      ],
+      [
+        97,
+        117,
+        6
+      ],
+      [
+        97,
+        193,
+        2
+      ],
+      [
+        105,
+        61,
+        6
+      ],
+      [
+        105,
+        153,
+        6
+      ],
+      [
+        105,
+        179,
+        6
+      ],
+      [
+        105,
+        209,
+        2
+      ],
+      [
+        113,
+        207,
+        6
+      ],
+      [
+        113,
+        221,
+        6
+      ],
+      [
+        113,
+        225,
+        2
+      ],
+      [
+        121,
+        241,
+        2
+      ],
+      [
+        129,
+        257,
+        2
+      ],
+      [
+        137,
+        97,
+        6
+      ],
+      [
+        137,
+        273,
+        2
+      ],
+      [
+        145,
+        139,
+        6
+      ],
+      [
+        145,
+        289,
+        2
+      ],
+      [
+        153,
+        305,
+        2
+      ],
+      [
+        161,
+        321,
+        2
+      ],
+      [
+        169,
+        337,
+        2
+      ],
+      [
+        177,
+        353,
+        2
+      ],
+      [
+        185,
+        369,
+        2
+      ],
+      [
+        193,
+        385,
+        2
+      ],
+      [
+        201,
+        401,
+        2
+      ],
+      [
+        209,
+        417,
+        2
+      ],
+      [
+        217,
+        433,
+        2
+      ],
+      [
+        225,
+        449,
+        2
+      ],
+      [
+        233,
+        465,
+        2
+      ],
+      [
+        241,
+        481,
+        2
+      ],
+      [
+        249,
+        497,
+        2
+      ],
+      [
+        257,
+        513,
+        2
+      ]
+    ],
+    "large_m_values": [
+      1753,
+      112345,
+      8000000000001,
+      8000000000000000000000000000001
+    ],
+    "large_selected_kernels": 196,
+    "method": "independent low-first digit columns with explicit carries"
+  },
+  "author_layer_counts_treated_as_author_execution_results": true,
+  "source_sha256": {
+    "scripts/verify_odd_valuation_three_six_map_kernel_filter.py": "62bc567476091a4673053e06eef160e9bafdb3e98bdf436ce812310008a662f8",
+    "docs/odd-valuation-three-six-map-kernel-filter.md": "b0a53de4ba6f0a0774ad644185279741343c11f9d2fb097c6729e00c77661620",
+    "results/odd_valuation_three_six_map_kernel_filter.json": "1255876a61b45e0c1f5f269505d6211101669db67c6e0b7bed744969a1523db2",
+    "docs/odd-valuation-three-six-map-kernel-filter-review.md": "b1579f6cc2d0d4130b182c6b6f1e2ee2839137f10abbe7e62a23f6ec9d91c308",
+    "scripts/review_odd_valuation_three_six_map_kernel_filter.py": "7f47e44ee3354013c918a6fd2996e2e9f93967e60f65aaba8ed14693906ab2aa"
+  }
+}

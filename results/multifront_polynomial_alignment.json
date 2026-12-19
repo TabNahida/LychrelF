@@ -1,0 +1,299 @@
+{
+  "experiment": "exact_polynomial_tail_alignment",
+  "source": "results/multifront_polynomial_probe.json",
+  "reports": [
+    {
+      "base": 2,
+      "template": {
+        "prefix": [
+          1
+        ],
+        "suffix": [
+          0
+        ],
+        "first_growing_digit": 0,
+        "gaps": [
+          0,
+          1,
+          1
+        ],
+        "run_count": 4,
+        "coefficients": [
+          16,
+          8,
+          -4,
+          4,
+          -2
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_2",
+          "reference_phase_rotation": 0,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        },
+        {
+          "reference_case": "binary_parameterized_prefix",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": -2,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "template": {
+        "prefix": [
+          1
+        ],
+        "suffix": [
+          0
+        ],
+        "first_growing_digit": 0,
+        "gaps": [
+          1,
+          1,
+          0
+        ],
+        "run_count": 4,
+        "coefficients": [
+          16,
+          16,
+          -4,
+          2,
+          -2
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_2",
+          "reference_phase_rotation": 0,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        },
+        {
+          "reference_case": "binary_parameterized_prefix",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": -2,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "template": {
+        "prefix": [
+          1
+        ],
+        "suffix": [
+          0
+        ],
+        "first_growing_digit": 1,
+        "gaps": [
+          0,
+          1,
+          1
+        ],
+        "run_count": 4,
+        "coefficients": [
+          32,
+          -16,
+          8,
+          -2,
+          0
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_2",
+          "reference_phase_rotation": 0,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        },
+        {
+          "reference_case": "binary_parameterized_prefix",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": -2,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "template": {
+        "prefix": [
+          1
+        ],
+        "suffix": [
+          0
+        ],
+        "first_growing_digit": 1,
+        "gaps": [
+          1,
+          1,
+          0
+        ],
+        "run_count": 4,
+        "coefficients": [
+          32,
+          -8,
+          8,
+          -4,
+          0
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_2",
+          "reference_phase_rotation": 0,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        },
+        {
+          "reference_case": "binary_parameterized_prefix",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": -2,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    },
+    {
+      "base": 2,
+      "template": {
+        "prefix": [
+          1,
+          0
+        ],
+        "suffix": [
+          0
+        ],
+        "first_growing_digit": 0,
+        "gaps": [
+          1,
+          1,
+          1
+        ],
+        "run_count": 4,
+        "coefficients": [
+          32,
+          16,
+          -4,
+          4,
+          -2
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_2",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        },
+        {
+          "reference_case": "binary_parameterized_prefix",
+          "reference_phase_rotation": 0,
+          "parameter_stride": 2,
+          "parameter_offset": -1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 2,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 8,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    },
+    {
+      "base": 4,
+      "template": {
+        "prefix": [
+          1,
+          0
+        ],
+        "suffix": [
+          1
+        ],
+        "first_growing_digit": 0,
+        "gaps": [
+          3,
+          1,
+          3
+        ],
+        "run_count": 4,
+        "coefficients": [
+          1024,
+          256,
+          -48,
+          16,
+          -3
+        ],
+        "input_power_support_gcd": 1
+      },
+      "matches": [
+        {
+          "reference_case": "power_of_two_base_4",
+          "reference_phase_rotation": 2,
+          "parameter_stride": 2,
+          "parameter_offset": 1,
+          "minimum_candidate_common_parameter": 7,
+          "candidate_symbolic_prefix_steps": 3,
+          "identity": "candidate_cycle[j](q) = reference_cycle[(j+r) mod p](base**(offset+floor((j+r)/p)*reference_growth)*q**stride)",
+          "all_cycle_coefficient_equalities_checked": 12,
+          "reference_cycles_per_candidate_cycle": 2
+        }
+      ]
+    }
+  ],
+  "all_inputs_recertified": true,
+  "note": "A match proves the stated tail identity on its domain. An absent match would not prove numerical orbit disjointness or mathematical novelty."
+}

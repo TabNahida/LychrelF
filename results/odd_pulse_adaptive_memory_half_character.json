@@ -1,0 +1,518 @@
+{
+  "status": "half_character_weighted_gap_memory_cutoff_verified",
+  "theorems": {
+    "exact_half_character_factorization": "S_chi(N)=S_psi(q)*product_(p|R)(1-psi(p))",
+    "odd_half_character_bound": "sqrt(N)*((8/25)*ln N+109/300)",
+    "weighted_exceptional_bound": "E<=1+W_K+n/(K+1), W_K=(14/3)K^2+(58/3)K-48+48/(K+1)",
+    "uniform_all_history_memory": "|s_t|<(N-105)/36 at N>=2^28",
+    "uniform_auxiliary_extinction": "all qualifying references N>=2^28, either relative root parity, by J-1"
+  },
+  "half_prefix_controls": [
+    {
+      "N": 13,
+      "q": 13,
+      "missing_primes": [],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 1,
+          "complete_periods": 0,
+          "remainder": 6
+        }
+      ],
+      "conductor_absorption_squared_left": 13
+    },
+    {
+      "N": 169,
+      "q": 13,
+      "missing_primes": [],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 13,
+          "complete_periods": 6,
+          "remainder": 6
+        }
+      ],
+      "conductor_absorption_squared_left": 13
+    },
+    {
+      "N": 481,
+      "q": 13,
+      "missing_primes": [
+        37
+      ],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 37,
+          "complete_periods": 18,
+          "remainder": 6
+        },
+        {
+          "d": 37,
+          "odd_multiplier": 1,
+          "complete_periods": 0,
+          "remainder": 6
+        }
+      ],
+      "conductor_absorption_squared_left": 52
+    },
+    {
+      "N": 231361,
+      "q": 13,
+      "missing_primes": [
+        37
+      ],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 17797,
+          "complete_periods": 8898,
+          "remainder": 6
+        },
+        {
+          "d": 37,
+          "odd_multiplier": 481,
+          "complete_periods": 240,
+          "remainder": 6
+        }
+      ],
+      "conductor_absorption_squared_left": 52
+    },
+    {
+      "N": 52429,
+      "q": 13,
+      "missing_primes": [
+        37,
+        109
+      ],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 4033,
+          "complete_periods": 2016,
+          "remainder": 6
+        },
+        {
+          "d": 37,
+          "odd_multiplier": 109,
+          "complete_periods": 54,
+          "remainder": 6
+        },
+        {
+          "d": 109,
+          "odd_multiplier": 37,
+          "complete_periods": 18,
+          "remainder": 6
+        },
+        {
+          "d": 4033,
+          "odd_multiplier": 1,
+          "complete_periods": 0,
+          "remainder": 6
+        }
+      ],
+      "conductor_absorption_squared_left": 208
+    },
+    {
+      "N": 17797,
+      "q": 37,
+      "missing_primes": [
+        13
+      ],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 481,
+          "complete_periods": 240,
+          "remainder": 18
+        },
+        {
+          "d": 13,
+          "odd_multiplier": 37,
+          "complete_periods": 18,
+          "remainder": 18
+        }
+      ],
+      "conductor_absorption_squared_left": 148
+    },
+    {
+      "N": 25218349,
+      "q": 481,
+      "missing_primes": [
+        109
+      ],
+      "prefix_reductions": [
+        {
+          "d": 1,
+          "odd_multiplier": 52429,
+          "complete_periods": 26214,
+          "remainder": 240
+        },
+        {
+          "d": 109,
+          "odd_multiplier": 481,
+          "complete_periods": 240,
+          "remainder": 240
+        }
+      ],
+      "conductor_absorption_squared_left": 1924
+    }
+  ],
+  "paired_frequency_controls": [
+    {
+      "q": 13,
+      "a": 3,
+      "odd_frequencies": 3,
+      "even_frequencies": 3,
+      "even_chord_sum": "24/13",
+      "normalized_even_chord_sum": "24/169",
+      "odd_harmonic_sum": "23/15"
+    },
+    {
+      "q": 37,
+      "a": 9,
+      "odd_frequencies": 9,
+      "even_frequencies": 9,
+      "even_chord_sum": "180/37",
+      "normalized_even_chord_sum": "180/1369",
+      "odd_harmonic_sum": "1593269/765765"
+    },
+    {
+      "q": 169,
+      "a": 42,
+      "odd_frequencies": 42,
+      "even_frequencies": 42,
+      "even_chord_sum": "3612/169",
+      "normalized_even_chord_sum": "3612/28561",
+      "odd_harmonic_sum": "32701061097797723010598516165369868/11471634878471167251412031681963025"
+    },
+    {
+      "q": 481,
+      "a": 120,
+      "odd_frequencies": 120,
+      "even_frequencies": 120,
+      "even_chord_sum": "29040/481",
+      "normalized_even_chord_sum": "29040/231361",
+      "odd_harmonic_sum": "1211543491260285581361783286173101678406687328844358498066857938892644082375151512295223427287526267456/358922427658312175564232711955092522163040535577900445459591735313648788661270222864413425238340553875"
+    }
+  ],
+  "weighted_gap_controls": {
+    "polynomial_controls": [
+      {
+        "K": 1,
+        "mass_V": 0,
+        "length_mass_T": 0,
+        "weighted_mass_W": "0"
+      },
+      {
+        "K": 2,
+        "mass_V": 76,
+        "length_mass_T": 152,
+        "weighted_mass_W": "76/3"
+      },
+      {
+        "K": 3,
+        "mass_V": 180,
+        "length_mass_T": 464,
+        "weighted_mass_W": "64"
+      },
+      {
+        "K": 5,
+        "mass_V": 472,
+        "length_mass_T": 1792,
+        "weighted_mass_W": "520/3"
+      },
+      {
+        "K": 12,
+        "mass_V": 2376,
+        "length_mass_T": 19712,
+        "weighted_mass_W": "11176/13"
+      },
+      {
+        "K": 51,
+        "mass_V": 38100,
+        "length_mass_T": 1301200,
+        "weighted_mass_W": "170000/13"
+      },
+      {
+        "K": 167,
+        "mass_V": 396076,
+        "length_mass_T": 44141392,
+        "weighted_mass_W": "2799922/21"
+      },
+      {
+        "K": 1000,
+        "mass_V": 14033952,
+        "length_mass_T": 9357347952,
+        "weighted_mass_W": "4690638000/1001"
+      }
+    ],
+    "length_charge_controls": [
+      {
+        "gaps": [],
+        "K": 1,
+        "length_budget": 0,
+        "charged_gap_bound": "0"
+      },
+      {
+        "gaps": [],
+        "K": 2,
+        "length_budget": 0,
+        "charged_gap_bound": "0"
+      },
+      {
+        "gaps": [],
+        "K": 3,
+        "length_budget": 0,
+        "charged_gap_bound": "0"
+      },
+      {
+        "gaps": [],
+        "K": 5,
+        "length_budget": 0,
+        "charged_gap_bound": "0"
+      },
+      {
+        "gaps": [],
+        "K": 11,
+        "length_budget": 0,
+        "charged_gap_bound": "0"
+      },
+      {
+        "gaps": [
+          2
+        ],
+        "K": 1,
+        "length_budget": 2,
+        "charged_gap_bound": "1"
+      },
+      {
+        "gaps": [
+          2
+        ],
+        "K": 2,
+        "length_budget": 2,
+        "charged_gap_bound": "1"
+      },
+      {
+        "gaps": [
+          2
+        ],
+        "K": 3,
+        "length_budget": 2,
+        "charged_gap_bound": "1"
+      },
+      {
+        "gaps": [
+          2
+        ],
+        "K": 5,
+        "length_budget": 2,
+        "charged_gap_bound": "1"
+      },
+      {
+        "gaps": [
+          2
+        ],
+        "K": 11,
+        "length_budget": 2,
+        "charged_gap_bound": "1"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          3,
+          5,
+          7
+        ],
+        "K": 1,
+        "length_budget": 19,
+        "charged_gap_bound": "19/2"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          3,
+          5,
+          7
+        ],
+        "K": 2,
+        "length_budget": 19,
+        "charged_gap_bound": "7"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          3,
+          5,
+          7
+        ],
+        "K": 3,
+        "length_budget": 19,
+        "charged_gap_bound": "6"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          3,
+          5,
+          7
+        ],
+        "K": 5,
+        "length_budget": 19,
+        "charged_gap_bound": "31/6"
+      },
+      {
+        "gaps": [
+          2,
+          2,
+          3,
+          5,
+          7
+        ],
+        "K": 11,
+        "length_budget": 19,
+        "charged_gap_bound": "5"
+      },
+      {
+        "gaps": [
+          3,
+          3,
+          6,
+          8,
+          11,
+          19
+        ],
+        "K": 1,
+        "length_budget": 50,
+        "charged_gap_bound": "25"
+      },
+      {
+        "gaps": [
+          3,
+          3,
+          6,
+          8,
+          11,
+          19
+        ],
+        "K": 2,
+        "length_budget": 50,
+        "charged_gap_bound": "50/3"
+      },
+      {
+        "gaps": [
+          3,
+          3,
+          6,
+          8,
+          11,
+          19
+        ],
+        "K": 3,
+        "length_budget": 50,
+        "charged_gap_bound": "13"
+      },
+      {
+        "gaps": [
+          3,
+          3,
+          6,
+          8,
+          11,
+          19
+        ],
+        "K": 5,
+        "length_budget": 50,
+        "charged_gap_bound": "28/3"
+      },
+      {
+        "gaps": [
+          3,
+          3,
+          6,
+          8,
+          11,
+          19
+        ],
+        "K": 11,
+        "length_budget": 50,
+        "charged_gap_bound": "79/12"
+      }
+    ],
+    "leading_coefficient_ratio_cubed": "1/3"
+  },
+  "exact_constants": {
+    "cutoff": 268435456,
+    "power_of_two": 28,
+    "sqrt_cutoff": 16384,
+    "log_cutoff_upper": "2429/125",
+    "formal_memory_coefficient": "2342464219/120000000000",
+    "weighted_gap_K": 167,
+    "weighted_gap_mass": "2799922/21",
+    "long_gap_coefficient": "1/252",
+    "memory_margin_coefficient": "3602750467/840000000000",
+    "memory_margin_constant": "14933195/28",
+    "memory_margin_at_cutoff": "506943471155623/820312500",
+    "K_is_exact_integer_minimizer_at_cutoff": true,
+    "adjacent_minimizer_differences": [
+      "-224194/10521",
+      "73418/10647"
+    ],
+    "monotonicity_derivative_upper": "-59/153",
+    "composition_margins_at_cutoff": {
+      "first_core": "268433344/9",
+      "second_core": "1342175432/9",
+      "local_size": "0",
+      "late_three_column": "6174014621/9",
+      "even_root_barrier": "536870882/9"
+    },
+    "cutoff_improvement_factor_from_2_power_44": 65536
+  },
+  "previous_report": "results/odd_pulse_adaptive_memory_bound.json",
+  "previous_report_sha256": "7bfc354bbb5c85ea5d58f509a2c726802d4f29ae562467e7f0d4ae742e3e91c3",
+  "previous_report_source_bindings_checked": 16,
+  "summary": {
+    "selected_imprimitive_cases": 7,
+    "selected_half_prefix_reductions": 14,
+    "selected_paired_frequency_counts": 4,
+    "weighted_polynomial_controls": 8,
+    "length_charge_controls": 20
+  },
+  "all_previous_boundary_histories_allowed": true,
+  "finite_controls_used_as_unbounded_proof": false,
+  "floating_point_arithmetic_used": false,
+  "numerical_character_or_trigonometry_sampling_used": false,
+  "previous_validation_entry_point_rerun": false,
+  "historical_test_suites_or_raw_replays_rerun": false,
+  "broad_modulus_scan_performed": false,
+  "all_odd_bases_settled": false,
+  "ordinary_lychrel_existence_asserted": false,
+  "unrestricted_auxiliary_termination_asserted": false,
+  "earlier_local_window_unreachability_asserted": false,
+  "independent_review_of_this_proof_recorded": false,
+  "baseline": "results/balanced_pulse_checkpoint_verification.json",
+  "baseline_sha256": "4ebf9a1dc4286607ffb21bc8c1eacbcb0926771698e9bfb8684ac1d12c8f9b18",
+  "preserved_non_overview_direct_bindings": 2189,
+  "preserved_unique_non_overview_paths": 2173,
+  "source_sha256": {
+    "docs/odd-pulse-adaptive-memory-half-character.md": "13c0ee37de797a41323a313884554f2310695aad848a404cd0609202b45401f0",
+    "scripts/validate_odd_pulse_adaptive_memory_half_character.py": "125effd645cbede5fea53e7d77198bd517a933337f24abffda3d6fc74fa7d6c6",
+    "docs/odd-pulse-adaptive-memory-bound.md": "e08f2bd63357fbab4e2e660e991754b668bc510b1d07c5d665d1163a81f5934f",
+    "scripts/validate_odd_pulse_adaptive_memory_bound.py": "df17bd1a38b11db25e01afd5d28ee47292cadc5c04460a47ca55d0659b120d65",
+    "results/odd_pulse_adaptive_memory_bound.json": "7bfc354bbb5c85ea5d58f509a2c726802d4f29ae562467e7f0d4ae742e3e91c3",
+    "docs/odd-pulse-character-bound.md": "a616cfca59772f58a2d5581cbceb61db031e3ee0db7f1cee6862e0e260c31f8b",
+    "docs/odd-pulse-conductor-refinement.md": "b9143f0c4abe35102df9bc31ead7d0b7ea0841a0738b1d13a0a566580b7e504b",
+    "docs/odd-pulse-centered-root-criterion.md": "ed06751dd34283e77541ac483c2c458af7a9dd5f45b1b9ba4d010138c6b0720f",
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "docs/odd-pulse-balanced-orbit-cover.md": "87dcb33aba2e6a599d1c0ac6a19d458e1b731cca38949ad2b36a7732ce1bc629",
+    "results/odd_pulse_balanced_orbit_cover_certificate.json": "257ff27c0b1eefd5d2b49b28bd169b0d87dc54a9a4d6233b32167d3244d75df2",
+    "docs/odd-two-critical-reset.md": "a023c35bb4a41908c330f6119f9443b70085fd0b0c68784f7407216319192b0a"
+  }
+}

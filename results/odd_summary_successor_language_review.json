@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "audited_proof_scope": "b=16t+3, integer t>=1; all positive source widths",
+  "producer_finite_upper_components": 3,
+  "producer_unbounded_affine_witnesses": 44,
+  "source_parity_edge_counts": {
+    "0": 20,
+    "1": 24
+  },
+  "induced_edge_counts": {
+    "0": 19,
+    "1": 20
+  },
+  "independent_complete_profiles": {
+    "base": 19,
+    "positive_source_widths_inclusive": [
+      1,
+      4
+    ],
+    "complete_radial_profiles": 2128,
+    "defined_q_profiles": 1066,
+    "larger_image_language_checks": 2128,
+    "distinct_edges_observed": 38,
+    "all_44_edges_required_at_these_widths": false
+  },
+  "independent_recipes": {
+    "parameters": [
+      1,
+      4,
+      17,
+      1024,
+      10000000000000000000000000
+    ],
+    "integer_witness_checks": 220
+  },
+  "producer_large_profile_product_replayed": false,
+  "image_source_predecessor_attainment_asserted": false,
+  "path_attainment_asserted": false,
+  "universal_D4_return_exclusion_asserted": false,
+  "source_sha256": {
+    "docs/odd-summary-successor-language-review.md": "1fe4642886d66a2d121e37c62e620d404f6cda484ed1e2e347a3cbe8b821d3e0",
+    "scripts/review_odd_summary_successor_language.py": "63548be1fe91703b9791b6471a0e9cc2a918cd075857a47d62cedee5efe208a5",
+    "docs/odd-summary-successor-language.md": "bb0d6c04b9ad3025b8811144db7283a9ab4affea6f08b077b91079cc4b913077",
+    "scripts/verify_odd_summary_successor_language.py": "c02a16150fdce8b06adb03909545b17a40eb5d0f0da94cd5c66f1a76725cfc27",
+    "docs/inner-carry-summary-monoid.md": "0678af61650f21c1ad6a36fa22ab9b1e436b8710f3b25d9b4630c23e66ade2fc",
+    "scripts/verify_inner_carry_summary_monoid.py": "417cad9aa2b238d1f454411df53c9f5707c1643e71c6aa42b6b01410163c1127"
+  }
+}

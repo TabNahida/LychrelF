@@ -1,0 +1,265 @@
+{
+  "status": "boundary_classification_and_sublinear_gap_bound_verified",
+  "summary": {
+    "raw_boundary_edges": 192,
+    "reference_columns": 1040,
+    "extreme_reference_columns": 24,
+    "raw_edges": 171798,
+    "short_gap_certificates": 696,
+    "ordinary_boundary_intermediate_states": 2398,
+    "direct_prime_power_mass_checks": 24
+  },
+  "boundary_controls": [
+    {
+      "m": 27,
+      "complete_boundary_edge_count": 48,
+      "extreme_reference_columns": [
+        [
+          0,
+          26,
+          89
+        ],
+        [
+          0,
+          55,
+          28
+        ],
+        [
+          1,
+          0,
+          28
+        ],
+        [
+          1,
+          0,
+          86
+        ],
+        [
+          1,
+          81,
+          31
+        ],
+        [
+          1,
+          81,
+          89
+        ]
+      ]
+    },
+    {
+      "m": 31,
+      "complete_boundary_edge_count": 48,
+      "extreme_reference_columns": [
+        [
+          0,
+          30,
+          101
+        ],
+        [
+          0,
+          63,
+          32
+        ],
+        [
+          1,
+          0,
+          32
+        ],
+        [
+          1,
+          0,
+          98
+        ],
+        [
+          1,
+          93,
+          35
+        ],
+        [
+          1,
+          93,
+          101
+        ]
+      ]
+    },
+    {
+      "m": 35,
+      "complete_boundary_edge_count": 48,
+      "extreme_reference_columns": [
+        [
+          0,
+          34,
+          113
+        ],
+        [
+          0,
+          71,
+          36
+        ],
+        [
+          1,
+          0,
+          36
+        ],
+        [
+          1,
+          0,
+          110
+        ],
+        [
+          1,
+          105,
+          39
+        ],
+        [
+          1,
+          105,
+          113
+        ]
+      ]
+    },
+    {
+      "m": 43,
+      "complete_boundary_edge_count": 48,
+      "extreme_reference_columns": [
+        [
+          0,
+          42,
+          137
+        ],
+        [
+          0,
+          87,
+          44
+        ],
+        [
+          1,
+          0,
+          44
+        ],
+        [
+          1,
+          0,
+          134
+        ],
+        [
+          1,
+          129,
+          47
+        ],
+        [
+          1,
+          129,
+          137
+        ]
+      ]
+    }
+  ],
+  "gap_examples": {
+    "4": {
+      "m": 27,
+      "starting_parity": 0,
+      "starting_coordinate": 4,
+      "starting_rho": 55,
+      "final_rho": 55,
+      "A": 6
+    },
+    "3": {
+      "m": 27,
+      "starting_parity": 0,
+      "starting_coordinate": 25,
+      "starting_rho": 55,
+      "final_rho": 55,
+      "A": -2
+    },
+    "6": {
+      "m": 27,
+      "starting_parity": 0,
+      "starting_coordinate": 52,
+      "starting_rho": -1,
+      "final_rho": -1,
+      "A": 0
+    },
+    "2": {
+      "m": 27,
+      "starting_parity": 1,
+      "starting_coordinate": 10,
+      "starting_rho": -1,
+      "final_rho": 55,
+      "A": 3
+    },
+    "5": {
+      "m": 27,
+      "starting_parity": 1,
+      "starting_coordinate": 17,
+      "starting_rho": -1,
+      "final_rho": -1,
+      "A": 2
+    }
+  },
+  "arithmetic_controls": {
+    "direct_mass_checks": 24,
+    "prime": 6661,
+    "order": 2220,
+    "lifting_coefficient": 1751,
+    "prime_power_horizon_bounds": [
+      {
+        "exponent": 1,
+        "modulus": 6661,
+        "column_horizon": 1106,
+        "K": 2,
+        "gap_count_bound": 446,
+        "previous_signed_bound": 368,
+        "combined_signed_bound": 368,
+        "tail_survival_asserted": false
+      },
+      {
+        "exponent": 5,
+        "modulus": 13112852264840949301,
+        "column_horizon": 2185147277281707506,
+        "K": 259531,
+        "gap_count_bound": 12171888175369,
+        "previous_signed_bound": 728382425760569168,
+        "combined_signed_bound": 12171888175369,
+        "tail_survival_asserted": false
+      },
+      {
+        "exponent": 9,
+        "modulus": 25813976057580605552884151126685541,
+        "column_horizon": 4301683444515008581849783478549906,
+        "K": 27105758561,
+        "gap_count_bound": 230718639280954327405720,
+        "previous_signed_bound": 1433894481505002860616594492849968,
+        "combined_signed_bound": 230718639280954327405720,
+        "tail_survival_asserted": false
+      },
+      {
+        "exponent": 13,
+        "modulus": 50817422971204906621870748959935639174580302079381,
+        "column_horizon": 8468298978837628937138047041814826525113967168306,
+        "K": 2547859099804411,
+        "gap_count_bound": 4449463374264421643629237736311742,
+        "previous_signed_bound": 2822766326279209645712682347271608841704655722768,
+        "combined_signed_bound": 4449463374264421643629237736311742,
+        "tail_survival_asserted": false
+      }
+    ]
+  },
+  "starting_checkpoint": {
+    "path": "results/root_window_checkpoint_verification.json",
+    "sha256": "9c498b82c2fe2c9840716b75820343c7bc33fe669e498ea101708c5fdbd1d80e"
+  },
+  "source_sha256": {
+    "docs/odd-pulse-boundary-contact-constraints.md": "2dfbca86e44b3a4dcfd27d263d2423c39c1b32338cca0d140116a42187de2d78",
+    "scripts/validate_odd_pulse_boundary_contact_constraints.py": "7b3178aba84dc93d962ad68f128a2e45c5a4f79bbba1349b133d9ce59358aac0",
+    "lychrelf/odd_pulse_root_window.py": "d87ab53ef76591d2dbf12795fd01e91326b073465f6b349582f90f18194fc57a",
+    "scripts/validate_odd_single_critical_depth.py": "b2403d50b9e5f1271b5fa4086ebf1f4d25840b2644f92925d125e92cfb5b5d0c",
+    "docs/odd-pulse-lifted-memory.md": "8fbdc114d9913996e580c70cbad3c0234dc337ad90de265cfd7f29c284f323a7",
+    "docs/odd-pulse-critical-root-cocycle.md": "2706822cce1a59d07c9d948f5694cd476a4f80547d29e29011afbf40dc44df4e",
+    "docs/odd-pulse-root-window.md": "d883fd09a4eeb211f777f44f994f4b9be8265e6404935370abfdf164529125d6"
+  },
+  "ordinary_boundaries_allowed_between_exceptional_visits": true,
+  "scalar_post_boundary_existence_assumed": false,
+  "uniform_odd_base_extinction_asserted": false,
+  "ordinary_lychrel_existence_asserted": false
+}

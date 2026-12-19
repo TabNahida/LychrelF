@@ -1,0 +1,17 @@
+{
+  "status": "independent_period_twenty_block_induction_audit_passed",
+  "source_sha256": "599b2b27b22f351b2a0b384e0e274afaeb64b7a1ba270cd030c17e56dc1851ad",
+  "complete_finite_block_graphs_verified": 14,
+  "finite_lift_candidates_checked": 203652,
+  "finite_lift_edges_checked": 326916,
+  "uniform_affine_candidate_templates_checked": 48816,
+  "uniform_affine_candidate_edges_checked": 77328,
+  "uniform_carry_range_checks": 195264,
+  "integer_affine_range_inequalities_checked": 781056,
+  "unmatched_template_collision_bound_verified": true,
+  "inductive_base_width_fourteen_verified": true,
+  "all_block_widths_at_least_fourteen_covered": true,
+  "period_twenty_one_run_exclusion_verified": true,
+  "proof_document": "docs/exterior-block-period-twenty.md",
+  "scope": "Base-six period twenty, growth ten: every finite boundary width; complementary repeated tails preclude a constant common bulk."
+}
