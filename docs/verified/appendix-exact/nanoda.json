@@ -1,0 +1,43 @@
+{
+  "export_file_path": "exact.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.Prefix.Exacts.rounded",
+    "FourPhase.Prefix.Exacts.quick",
+    "FourPhase.Prefix.Exacts.simultaneous",
+    "FourPhase.Prefix.Exacts.down",
+    "FourPhase.Prefix.Exacts.plus",
+    "FourPhase.Prefix.Exacts.charged",
+    "FourPhase.Prefix.Exacts.grow_exact",
+    "FourPhase.Prefix.Exacts.projected",
+    "FourPhase.Prefix.Exacts.refine",
+    "FourPhase.Prefix.Exacts.charge",
+    "FourPhase.Prefix.Exacts.shift_hits",
+    "FourPhase.Prefix.Exacts.clock",
+    "FourPhase.Prefix.Exacts.lower",
+    "FourPhase.Prefix.Exacts.virtual_leaf",
+    "FourPhase.Prefix.Exacts.virtual",
+    "FourPhase.Prefix.Exacts.full",
+    "FourPhase.Prefix.Exacts.route_ok",
+    "FourPhase.Prefix.Exacts.force",
+    "FourPhase.Prefix.Exacts.tight",
+    "FourPhase.Prefix.Exacts.checked",
+    "FourPhase.Prefix.Exacts.classification",
+    "FourPhase.Prefix.Exacts.strict_schedule",
+    "FourPhase.Prefix.Exacts.events",
+    "FourPhase.Prefix.Exacts.positive_events"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

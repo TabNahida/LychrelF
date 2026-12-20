@@ -1,0 +1,43 @@
+{
+  "export_file_path": "density.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.Prefix.high_all",
+    "FourPhase.Prefix.exact_sweep",
+    "FourPhase.Prefix.actual",
+    "FourPhase.Prefix.Numeric.pack",
+    "FourPhase.Prefix.Numeric.lower",
+    "FourPhase.Prefix.Numeric.high_word",
+    "FourPhase.Prefix.Numeric.sound_cell",
+    "FourPhase.Prefix.Numeric.refine",
+    "FourPhase.Prefix.Numeric.charge",
+    "FourPhase.Prefix.Numeric.telescope",
+    "FourPhase.Prefix.Numeric.frequency",
+    "FourPhase.Prefix.Numeric.CardsEight.checked",
+    "FourPhase.Prefix.Numeric.CardsThree.checked",
+    "FourPhase.Prefix.Numeric.leading_hits",
+    "FourPhase.Prefix.Numeric.quick",
+    "FourPhase.Prefix.Numeric.envelope",
+    "FourPhase.Prefix.Numeric.CardsSix.checked",
+    "FourPhase.Prefix.Numeric.consecutive",
+    "FourPhase.Prefix.Numeric.nineteen",
+    "FourPhase.Prefix.Numeric.sixth",
+    "FourPhase.Prefix.Numeric.window",
+    "FourPhase.Prefix.Numeric.classification",
+    "FourPhase.Prefix.Numeric.attained",
+    "FourPhase.Prefix.Numeric.strict_196"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

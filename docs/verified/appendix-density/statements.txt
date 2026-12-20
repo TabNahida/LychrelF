@@ -1,0 +1,271 @@
+theorem FourPhase.Prefix.high_all (n j : Nat) :
+  Eq (HAdd.hAdd (FourPhase.Prefix.q n j) (FourPhase.Orbit.h n (HAdd.hAdd j (OfNat.ofNat 1))))
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (FourPhase.Orbit.h n j))
+      (FourPhase.Orbit.y (FourPhase.next n) (HAdd.hAdd j (FourPhase.Orbit.δ n)))) :=
+  _
+
+theorem FourPhase.Prefix.exact_sweep (n j k : Nat) :
+  Eq
+    (FourPhase.Prefix.sweep (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j k)
+      (FourPhase.carry (FourPhase.dec n) j) (FourPhase.Orbit.h n (HAdd.hAdd j k)))
+    (FourPhase.Prefix.Row.mk (FourPhase.Orbit.h n j)
+      (FourPhase.Prefix.seg (FourPhase.Orbit.x (FourPhase.next n)) j k)
+      (FourPhase.Prefix.seg (FourPhase.Orbit.y (FourPhase.next n))
+        (HAdd.hAdd j (FourPhase.Orbit.δ n)) k)) :=
+  _
+
+theorem FourPhase.Prefix.actual :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (k : Nat),
+  And
+    (Eq
+      (Prod.fst
+        (FourPhase.Prefix.image (FourPhase.Prefix.seg (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+          (FourPhase.Orbit.h n k)))
+      (FourPhase.Prefix.seg (FourPhase.Prefix.q (FourPhase.next n)) (OfNat.ofNat 0) k))
+    (LE.le (FourPhase.Orbit.hit (FourPhase.next n))
+      (Prod.snd
+        (FourPhase.Prefix.image (FourPhase.Prefix.seg (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+          (FourPhase.Orbit.h n k))))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.pack (n j k : Nat) :
+  Eq
+    (HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) j k)
+      (FourPhase.Orbit.h n (HAdd.hAdd j k)))
+    (HAdd.hAdd (HMul.hMul (HPow.hPow (OfNat.ofNat 10) k) (FourPhase.Orbit.h n j))
+      (FourPhase.Prefix.Numeric.big (FourPhase.Orbit.y (FourPhase.next n))
+        (HAdd.hAdd j (FourPhase.Orbit.δ n)) k)) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.lower (n j k m b i : Nat) (t : FourPhase.Prefix.Tree)
+  (hp : Eq (FourPhase.Orbit.hit (FourPhase.next n)) (OfNat.ofNat 1) → Eq m b) :
+  LE.le
+    (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hit (FourPhase.next n)))
+      (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q (FourPhase.next n)) j k)))
+    (FourPhase.Prefix.Numeric.eval k t
+      (HAdd.hAdd (FourPhase.Prefix.Numeric.low (FourPhase.Prefix.q n) j k)
+        (FourPhase.carry (FourPhase.dec n) j))
+      (FourPhase.Prefix.Numeric.big (FourPhase.Orbit.y (FourPhase.next n)) j (HAdd.hAdd k i))
+      (HPow.hPow (OfNat.ofNat 10) (HAdd.hAdd k i)) m) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.high_word :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (k : Nat),
+  let r : Nat :=
+    HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+      (FourPhase.Orbit.h n k);
+  And
+    (Eq r
+      (FourPhase.Prefix.Numeric.big (FourPhase.Orbit.y (FourPhase.next n)) (OfNat.ofNat 0)
+        (HAdd.hAdd k (FourPhase.Orbit.δ n))))
+    (Eq
+      (ite (LT.lt r (HPow.hPow (OfNat.ofNat 10) k)) (HPow.hPow (OfNat.ofNat 10) k)
+        (HMul.hMul (OfNat.ofNat 10) (HPow.hPow (OfNat.ofNat 10) k)))
+      (HPow.hPow (OfNat.ofNat 10) (HAdd.hAdd k (FourPhase.Orbit.δ n))))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.sound_cell :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (root : FourPhase.Prefix.Tree) (b k : Nat),
+  LE.le
+    (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hit (FourPhase.next n)))
+      (FourPhase.Prefix.read root
+        (FourPhase.Prefix.seg (FourPhase.Prefix.q (FourPhase.next n)) (OfNat.ofNat 0) k)))
+    (FourPhase.Prefix.Numeric.chargeAt root b k
+      (FourPhase.Prefix.Numeric.low (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+      (HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+        (FourPhase.Orbit.h n k)))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.refine :
+  forall {root t : FourPhase.Prefix.Tree} {d b u₀ l₀ r₀ a : Nat},
+  Eq (FourPhase.Prefix.Numeric.scan root a b d t u₀ l₀ r₀) Bool.true → (forall (n j k r :
+      Nat),
+  LE.le (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j (HAdd.hAdd k r)))
+    (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j k))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.charge :
+  forall {d b n m a : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Numeric.Valid a b d m f → LT.lt (OfNat.ofNat 0) n → And
+    (LE.le (FourPhase.Prefix.Numeric.price f d n) m)
+    (LE.le
+      (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hit (FourPhase.next n)))
+        (FourPhase.Prefix.Numeric.price f d (FourPhase.next n)))
+      (HAdd.hAdd a (FourPhase.Prefix.Numeric.price f d n))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.telescope :
+  forall {d b n m a : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Numeric.Valid a b d m f → LT.lt (OfNat.ofNat 0) n → (forall (s : Nat),
+  LE.le
+    (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hits n s))
+      (FourPhase.Prefix.Numeric.price f d (Ordinary.orbit (OfNat.ofNat 10) n s)))
+    (HAdd.hAdd (HMul.hMul a s) (FourPhase.Prefix.Numeric.price f d n))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.frequency :
+  forall {d b n m a : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Numeric.Valid a b d m f → LT.lt (OfNat.ofNat 0) n → (forall (s : Nat),
+  LE.le (HMul.hMul b (FourPhase.Orbit.hits n s)) (HAdd.hAdd (HMul.hMul a s) m)) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.CardsEight.checked :
+  FourPhase.Prefix.Numeric.Valid (OfNat.ofNat 5) (OfNat.ofNat 8) (OfNat.ofNat 1) (OfNat.ofNat 12)
+    FourPhase.Prefix.Numeric.CardsEight.deck :=
+  _
+
+theorem FourPhase.Prefix.Numeric.CardsThree.checked :
+  FourPhase.Prefix.Numeric.Valid (OfNat.ofNat 1) (OfNat.ofNat 3) (OfNat.ofNat 3) (OfNat.ofNat 15)
+    FourPhase.Prefix.Numeric.CardsThree.deck :=
+  _
+
+theorem FourPhase.Prefix.Numeric.leading_hits :
+  And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 4)) (OfNat.ofNat 4))
+    (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 12)) (OfNat.ofNat 9))
+      (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 18)) (OfNat.ofNat 11))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.quick :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  And
+    (LE.le (HMul.hMul (OfNat.ofNat 8) (FourPhase.Orbit.hits n t))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 5) t) (OfNat.ofNat 12)))
+    (LE.le (HMul.hMul (OfNat.ofNat 3) (FourPhase.Orbit.hits n t))
+      (HAdd.hAdd t (OfNat.ofNat 15)))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.envelope :
+  forall {H t a b c : Nat},
+  LE.le H t → LE.le (HMul.hMul (OfNat.ofNat 8) H)
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 5) t) (OfNat.ofNat 12)) →
+  LE.le (HMul.hMul (OfNat.ofNat 3) H) (HAdd.hAdd t (OfNat.ofNat 15)) → LE.le
+      (HMul.hMul (OfNat.ofNat 6) H) (HAdd.hAdd t (OfNat.ofNat 48)) →
+  LE.le b (HMul.hMul (OfNat.ofNat 6) a) → LE.le (HMul.hMul (OfNat.ofNat 4) b)
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) a) c) →
+  LE.le (HMul.hMul (OfNat.ofNat 9) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 12) a) c) → LE.le
+      (HMul.hMul (OfNat.ofNat 11) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 18) a) c) →
+  LE.le (HMul.hMul b H) (HAdd.hAdd (HMul.hMul a t) c) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.CardsSix.checked :
+  FourPhase.Prefix.Numeric.Valid (OfNat.ofNat 1) (OfNat.ofNat 6) (OfNat.ofNat 7) (OfNat.ofNat 48)
+    FourPhase.Prefix.Numeric.CardsSix.deck :=
+  _
+
+theorem FourPhase.Prefix.Numeric.consecutive :
+  forall {a b d m : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Numeric.Valid a b d m f → (forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall {s t : Nat},
+  LE.le s t → LE.le
+    (HAdd.hAdd (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hits n t)) (HMul.hMul a s))
+      (FourPhase.Prefix.Numeric.price f d (Ordinary.orbit (OfNat.ofNat 10) n t)))
+    (HAdd.hAdd (HAdd.hAdd (HMul.hMul b (FourPhase.Orbit.hits n s)) (HMul.hMul a t))
+      (FourPhase.Prefix.Numeric.price f d (Ordinary.orbit (OfNat.ofNat 10) n s))))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.nineteen :
+  And
+    (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) (OfNat.ofNat 19))
+      (OfNat.ofNat 16403234045))
+    (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 196) (OfNat.ofNat 19)) (OfNat.ofNat 0))
+      (Eq
+        (FourPhase.Prefix.Numeric.price FourPhase.Prefix.Numeric.CardsSix.deck (OfNat.ofNat 7)
+          (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) (OfNat.ofNat 19)))
+        (OfNat.ofNat 16))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.sixth :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  LE.le (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits n t)) (HAdd.hAdd t (OfNat.ofNat 48))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.window :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall {s t : Nat},
+  LE.le s t → And
+    (LE.le
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 8) (FourPhase.Orbit.hits n t))
+        (HMul.hMul (OfNat.ofNat 5) s))
+      (HAdd.hAdd
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 8) (FourPhase.Orbit.hits n s))
+          (HMul.hMul (OfNat.ofNat 5) t)) (OfNat.ofNat 12)))
+    (And
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (FourPhase.Orbit.hits n t)) s)
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (FourPhase.Orbit.hits n s)) t)
+          (OfNat.ofNat 15)))
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits n t)) s)
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits n s)) t)
+          (OfNat.ofNat 48))))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.classification :
+  forall {a b c : Nat},
+  LE.le b (HMul.hMul (OfNat.ofNat 6) a) → Iff
+    (forall (n t : Nat),
+    LT.lt (OfNat.ofNat 0) n → LE.le (HMul.hMul b (FourPhase.Orbit.hits n t))
+      (HAdd.hAdd (HMul.hMul a t) c))
+    (And (LE.le (HMul.hMul (OfNat.ofNat 4) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) a) c))
+      (And (LE.le (HMul.hMul (OfNat.ofNat 9) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 12) a) c))
+        (LE.le (HMul.hMul (OfNat.ofNat 11) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 18) a) c)))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.attained :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  And (LE.le (HMul.hMul (OfNat.ofNat 2) (FourPhase.Orbit.hits n t)) (HAdd.hAdd t (OfNat.ofNat 6)))
+    (And
+      (LE.le (HMul.hMul (OfNat.ofNat 3) (FourPhase.Orbit.hits n t)) (HAdd.hAdd t (OfNat.ofNat 15)))
+      (And
+        (LE.le (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.hits n t))
+          (HAdd.hAdd t (OfNat.ofNat 26)))
+        (And
+          (LE.le (HMul.hMul (OfNat.ofNat 5) (FourPhase.Orbit.hits n t))
+            (HAdd.hAdd t (OfNat.ofNat 37)))
+          (And
+            (LE.le (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits n t))
+              (HAdd.hAdd t (OfNat.ofNat 48)))
+            (And
+              (Eq
+                (HMul.hMul (OfNat.ofNat 2)
+                  (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 12)))
+                (HAdd.hAdd (OfNat.ofNat 12) (OfNat.ofNat 6)))
+              (And
+                (Eq
+                  (HMul.hMul (OfNat.ofNat 3)
+                    (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 12)))
+                  (HAdd.hAdd (OfNat.ofNat 12) (OfNat.ofNat 15)))
+                (And
+                  (Eq
+                    (HMul.hMul (OfNat.ofNat 4)
+                      (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 18)))
+                    (HAdd.hAdd (OfNat.ofNat 18) (OfNat.ofNat 26)))
+                  (And
+                    (Eq
+                      (HMul.hMul (OfNat.ofNat 5)
+                        (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 18)))
+                      (HAdd.hAdd (OfNat.ofNat 18) (OfNat.ofNat 37)))
+                    (Eq
+                      (HMul.hMul (OfNat.ofNat 6)
+                        (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 18)))
+                      (HAdd.hAdd (OfNat.ofNat 18) (OfNat.ofNat 48)))))))))))) :=
+  _
+
+theorem FourPhase.Prefix.Numeric.strict_196 (t : Nat) (pos : LT.lt (OfNat.ofNat 0) t) :
+  And (LT.lt (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits (OfNat.ofNat 196) t)) t)
+    (LE.le (OfNat.ofNat 19) t → LE.le
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 6) (FourPhase.Orbit.hits (OfNat.ofNat 196) t))
+        (OfNat.ofNat 3)) t) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

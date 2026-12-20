@@ -1,0 +1,69 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "lift.ndjson": "0c8c1f0e2ccde42b3bd9ab01866c2100daff32927cac1e1390740f07729e930a",
+    "nanoda.json": "03d6ece30ef45ca34c1b9713980e20a452373c20bcb502cb55748f938b56e921",
+    "statements.txt": "563ec95e037ea4220b1a267f4b786a9308f025b0462f93bd437e1c0712c999e9"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "Ordinary.Tiles.block",
+    "Ordinary.Tiles.gap_unique",
+    "Ordinary.Tiles.decimal"
+  ],
+  "declarations": 2999,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "Ordinary.Tiles.block",
+    "Ordinary.Tiles.turn",
+    "Ordinary.Tiles.effect",
+    "Ordinary.Tiles.finite",
+    "Ordinary.Tiles.pattern",
+    "Ordinary.Tiles.two",
+    "Ordinary.Tiles.gap_unique",
+    "Ordinary.Tiles.codes",
+    "Ordinary.Tiles.symmetric",
+    "Ordinary.Tiles.many",
+    "Ordinary.Tiles.every_width",
+    "Ordinary.Tiles.steps",
+    "Ordinary.Tiles.witnesses",
+    "Ordinary.Tiles.decimal"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "TileExamples.lean": "e359fadfa28c0a7d9774ab51f5222955e512b8f9a16cc4f86bb384bb585459ab",
+    "TileGaps.lean": "e6092b5ddfe09fd83f72e2fc9c5e1ef0cf78a300a05d0a4fcd4f0b2754882485",
+    "TileMany.lean": "772fc4850afb07be16e98ce5922b8ae3019db4725cf9b8ac2f62e1cebe2ed20c",
+    "TileOrbit.lean": "e811c0ece66ebd8eeb194cbf6bcb94b7faa8fb7b50ccf61115f155dc41bfad63",
+    "TilePattern.lean": "836fe91f09aff3b823e6bf60feef4a21325d45b7b6c691ca3153a164e807444a"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "9ff9ed921990d32b73f91c315860997e22712b5302a421035a94804224d53e3f"
+}

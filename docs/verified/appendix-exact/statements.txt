@@ -1,0 +1,243 @@
+theorem FourPhase.Prefix.Exacts.rounded :
+  forall {n i : Nat},
+  LT.lt i n → (forall (x : Nat),
+  And
+    (LE.le (FourPhase.Prefix.Exacts.lane x i)
+      (FourPhase.Prefix.Exacts.lane (HOr.hOr x (FourPhase.Prefix.Exacts.rep (OfNat.ofNat 1) n)) i))
+    (Eq
+      (HMod.hMod
+        (FourPhase.Prefix.Exacts.lane (HOr.hOr x (FourPhase.Prefix.Exacts.rep (OfNat.ofNat 1) n)) i)
+        (OfNat.ofNat 2)) (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.quick :
+  forall {x y : Nat},
+  Eq (FourPhase.Prefix.Exacts.fast x y) Bool.true → (forall {i : Nat},
+  LT.lt i (OfNat.ofNat 12) → (forall (e : Nat),
+  FourPhase.Prefix.Exacts.step (FourPhase.Prefix.Exacts.lane x i) (FourPhase.Prefix.Exacts.lane y i)
+    e)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.simultaneous :
+  forall {a x y n : Nat},
+  LE.le a (OfNat.ofNat 2) → Eq
+      (HAnd.hAnd
+        (HSub.hSub
+          (HAdd.hAdd (FourPhase.Prefix.Exacts.clean n x)
+            (FourPhase.Prefix.Exacts.rep (HAdd.hAdd (OfNat.ofNat 128) a) n))
+          (FourPhase.Prefix.Exacts.clean n y)) (FourPhase.Prefix.Exacts.rep (OfNat.ofNat 128) n))
+      (FourPhase.Prefix.Exacts.rep (OfNat.ofNat 128) n) →
+  (forall {i : Nat},
+  LT.lt i n → LE.le (FourPhase.Prefix.Exacts.lane y i)
+    (HAdd.hAdd (FourPhase.Prefix.Exacts.lane x i) a)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.down :
+  forall {x y : Nat},
+  Eq (FourPhase.Prefix.Exacts.below x y) Bool.true → (forall {i : Nat},
+  LT.lt i (OfNat.ofNat 12) → LE.le (FourPhase.Prefix.Exacts.lane y i)
+    (FourPhase.Prefix.Exacts.lane x i)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.plus :
+  forall {x z g : Nat},
+  Eq (FourPhase.Prefix.Exacts.paid x z g) Bool.true → (forall {i : Nat},
+  LT.lt i (OfNat.ofNat 12) → FourPhase.Prefix.Exacts.step (FourPhase.Prefix.Exacts.lane x i)
+    (FourPhase.Prefix.Exacts.lane (HDiv.hDiv z (OfNat.ofNat 2)) i)
+    (HAdd.hAdd (HMod.hMod z (OfNat.ofNat 2)) (HMul.hMul (OfNat.ofNat 2) g))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.charged :
+  forall {p r g : Nat} {b : Bool},
+  Eq (FourPhase.Prefix.Exacts.paid p (FourPhase.Prefix.Exacts.advance r b) g) Bool.true →
+  (forall {j : Nat},
+  LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → FourPhase.Prefix.Exacts.step
+    (FourPhase.Prefix.Exacts.cost p j) (FourPhase.Prefix.Exacts.cost r (HSub.hSub j (Bool.toNat b)))
+    (HAdd.hAdd (Bool.toNat b) (HMul.hMul (OfNat.ofNat 2) g))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.grow_exact :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (k : Nat),
+  Eq
+    (FourPhase.Prefix.Exacts.growth k
+      (HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+        (FourPhase.Orbit.h n k))) (FourPhase.Orbit.δ n)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.projected :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (root : FourPhase.Prefix.Tree) (k : Nat),
+  Exists
+    (fun (b : Bool) =>
+    And (LE.le (FourPhase.Orbit.hit (FourPhase.next n)) (Bool.toNat b))
+      (Eq
+        (FourPhase.Prefix.Exacts.target root k
+          (FourPhase.Prefix.Numeric.low (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+          (HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+            (FourPhase.Orbit.h n k)))
+        (FourPhase.Prefix.Exacts.advance
+          (FourPhase.Prefix.read root
+            (FourPhase.Prefix.seg (FourPhase.Prefix.q (FourPhase.next n)) (OfNat.ofNat 0) k))
+          b)))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.refine :
+  forall {root t : FourPhase.Prefix.Tree} {d u₀ l₀ r₀ : Nat},
+  Eq (FourPhase.Prefix.Exacts.scan root d t u₀ l₀ r₀) Bool.true → (forall (n j k r : Nat),
+  FourPhase.Prefix.Exacts.Cheaper
+    (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j (HAdd.hAdd k r)))
+    (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j k))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.charge :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → And
+    (FourPhase.Prefix.Exacts.Cheaper (FourPhase.Prefix.Exacts.fee f d n)
+      FourPhase.Prefix.Exacts.initial)
+    (Exists
+      (fun (b : Bool) =>
+      And (LE.le (FourPhase.Orbit.hit (FourPhase.next n)) (Bool.toNat b))
+        (forall (j : Nat),
+        LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → FourPhase.Prefix.Exacts.step
+          (FourPhase.Prefix.Exacts.cost (FourPhase.Prefix.Exacts.fee f d n) j)
+          (FourPhase.Prefix.Exacts.cost (FourPhase.Prefix.Exacts.fee f d (FourPhase.next n))
+            (HSub.hSub j (Bool.toNat b)))
+          (HAdd.hAdd (Bool.toNat b) (HMul.hMul (OfNat.ofNat 2) (FourPhase.Orbit.δ n)))))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.shift_hits (n t : Nat) :
+  Eq (FourPhase.Orbit.hits n (HAdd.hAdd t (OfNat.ofNat 1)))
+    (HAdd.hAdd (FourPhase.Orbit.hit (FourPhase.next n))
+      (FourPhase.Orbit.hits (FourPhase.next n) t)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.clock :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le j (FourPhase.Orbit.hits n t) → LE.le (OfNat.ofNat 106)
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t)
+      (FourPhase.Prefix.Exacts.cost (FourPhase.Prefix.Exacts.fee f d n) j))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.lower :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le j (FourPhase.Orbit.hits n t) → LE.le (OfNat.ofNat 106)
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t)
+      (FourPhase.Prefix.Exacts.cost FourPhase.Prefix.Exacts.initial j))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.virtual_leaf (n : Nat)
+  (hp : Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1)) (t : FourPhase.Prefix.Tree) (k : Nat) :
+  Eq
+    (FourPhase.Prefix.Exacts.target t k
+      (FourPhase.Prefix.Numeric.low (FourPhase.Orbit.y n) (OfNat.ofNat 0) k)
+      (FourPhase.Prefix.Numeric.big (FourPhase.Orbit.y n) (OfNat.ofNat 0) k))
+    (FourPhase.Prefix.Exacts.advance
+      (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) (OfNat.ofNat 0) k))
+      Bool.true) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.virtual :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n)
+      (OfNat.ofNat 1) →
+  (forall (i : Nat),
+  LT.lt i (OfNat.ofNat 12) → LE.le
+    (FourPhase.Prefix.Exacts.cost (FourPhase.Prefix.Exacts.fee f d n) i)
+    (HAdd.hAdd
+      (FourPhase.Prefix.Exacts.cost FourPhase.Prefix.Exacts.initial (HAdd.hAdd i (OfNat.ofNat 1)))
+      (OfNat.ofNat 2))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.full :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → (forall {s t r : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (HAdd.hAdd s t) (OfNat.ofNat 53) → LE.le r (OfNat.ofNat 12) →
+  LE.le (FourPhase.Prefix.Exacts.cost (FourPhase.Prefix.Exacts.fee f d n) r)
+      (HMul.hMul (OfNat.ofNat 2) s) →
+  LE.le r (FourPhase.Orbit.hits n t) → And (Eq (FourPhase.Orbit.hits n t) r)
+    (FourPhase.Prefix.Exacts.Strict n (FourPhase.Prefix.Exacts.sequence s t))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.route_ok :
+  And
+    (Eq (FourPhase.Prefix.Exacts.sequence (OfNat.ofNat 1) (OfNat.ofNat 52))
+      FourPhase.Prefix.Exacts.route)
+    (And (Eq (FourPhase.Middle.count FourPhase.Prefix.Exacts.route) (OfNat.ofNat 11))
+      (And (Eq (List.length FourPhase.Prefix.Exacts.route) (OfNat.ofNat 52))
+        (Eq
+          (List.all FourPhase.Prefix.Exacts.route
+            (fun (x._@.ExactTrack.1354889062._hygCtx._hyg.40 : Nat) =>
+            Decidable.decide (LT.lt x._@.ExactTrack.1354889062._hygCtx._hyg.40 (OfNat.ofNat 4))))
+          Bool.true))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.force :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 12)
+      (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52))) →
+  And (Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1))
+    (And (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 52)) (OfNat.ofNat 11))
+      (FourPhase.Prefix.Exacts.Strict n FourPhase.Prefix.Exacts.route)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.tight :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → And
+    (Iff
+      (Eq (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+        (OfNat.ofNat 12)) (FourPhase.Prefix.Exacts.Winner n))
+    (Iff (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (FourPhase.Prefix.Exacts.Winner (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.checked :
+  FourPhase.Prefix.Exacts.Valid (OfNat.ofNat 17) FourPhase.Prefix.Exacts.deck :=
+  _
+
+theorem FourPhase.Prefix.Exacts.classification :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff
+      (Eq (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+        (OfNat.ofNat 12)) (FourPhase.Strip.Placed n))
+    (Iff (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (FourPhase.Strip.Placed (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.strict_schedule :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff
+      (Eq (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+        (OfNat.ofNat 12)) (FourPhase.Prefix.Exacts.Winner n))
+    (Iff (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (FourPhase.Prefix.Exacts.Winner (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.events :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 12)
+      (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52))) →
+  And (Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1))
+    (And (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 52)) (OfNat.ofNat 11))
+      (FourPhase.Prefix.Exacts.Strict n FourPhase.Prefix.Exacts.route)) :=
+  _
+
+theorem FourPhase.Prefix.Exacts.positive_events :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 12) (FourPhase.Orbit.hits n (OfNat.ofNat 53)) →
+  And (Eq (FourPhase.Orbit.hit (FourPhase.next n)) (OfNat.ofNat 1))
+    (And (Eq (FourPhase.Orbit.hits (FourPhase.next n) (OfNat.ofNat 52)) (OfNat.ofNat 11))
+      (FourPhase.Prefix.Exacts.Strict (FourPhase.next n) FourPhase.Prefix.Exacts.route)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

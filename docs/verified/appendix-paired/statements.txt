@@ -1,0 +1,161 @@
+theorem RecordRank.reachable :
+  forall {s : Nat},
+  LT.lt s (OfNat.ofNat 26) → (forall (k : Nat),
+  And (Eq (List.length (RecordRank.left s k)) (HAdd.hAdd (OfNat.ofNat 52) k))
+    (Eq (RecordRank.seen (RecordRank.left s k)) s)) :=
+  _
+
+theorem RecordRank.response :
+  forall {j s : Nat},
+  LT.lt j (OfNat.ofNat 26) → LE.le s (OfNat.ofNat 26) → (forall (k : Nat) (odd : Bool),
+  And
+    (Eq (List.length (HAppend.hAppend (RecordRank.probe j) (RecordRank.pad k)))
+      (HAdd.hAdd (OfNat.ofNat 36) k))
+    (Eq
+      (RecordRank.finish odd
+        (RecordRank.run s (HAppend.hAppend (RecordRank.probe j) (RecordRank.pad k))))
+      (RecordRank.finish Bool.false (RecordRank.run s (RecordRank.probe j))))) :=
+  _
+
+theorem RecordRank.after (r : Nat) :
+  Eq (RecordRank.run (OfNat.ofNat 0) (RecordRank.pad r)) (Min.min (OfNat.ofNat 21) r) :=
+  _
+
+theorem RecordRank.final_gap (odd : Bool) (r : Nat) :
+  Iff (RecordRank.accepts odd (HAppend.hAppend RecordRank.block (RecordRank.pad r)))
+    (RecordRank.allowed
+      (HAdd.hAdd (HAdd.hAdd (OfNat.ofNat 5) (HMul.hMul (OfNat.ofNat 2) r)) (Bool.toNat odd))) :=
+  _
+
+theorem RecordRank.gap (odd : Bool) (r : Nat) (w : List Bool) :
+  Iff
+    (RecordRank.accepts odd
+      (HAppend.hAppend (HAppend.hAppend RecordRank.block (RecordRank.pad r))
+        (List.cons Bool.true w)))
+    (And (RecordRank.allowed (HAdd.hAdd (OfNat.ofNat 5) r))
+      (RecordRank.accepts odd (List.cons Bool.true w))) :=
+  _
+
+theorem RecordRank.placement (odd : Bool) :
+  forall (w : List Bool), Iff (RecordRank.accepts odd w) (RecordRank.Half odd w) :=
+  _
+
+theorem RecordRank.independent.{u} :
+  forall {K : Type u} {z : K} {add : K → K → K},
+  (forall (a : K), Eq (add z a) a) → (forall (a b : K), Eq (add a b) b → Eq a z) →
+  (forall (c : Nat → K) {M : RecordRank.Matrix} {xs : List RecordRank.Pivot},
+  Eq (RecordRank.valid M xs) Bool.true → (forall (j : Nat),
+    Eq (RecordRank.dot z add c M j xs) z) →
+  (forall (p : RecordRank.Pivot),
+  Membership.mem xs p → Eq (c (Prod.fst p)) z)) :=
+  _
+
+theorem RecordRank.triangular :
+  Eq
+    (List.all (List.range (OfNat.ofNat 3))
+      (fun (a : Nat) =>
+      Bool.and (RecordRank.width a) (RecordRank.valid (RecordRank.entry a) (RecordRank.pivots a))))
+    Bool.true :=
+  _
+
+theorem RecordRank.count :
+  forall {a : Nat},
+  LT.lt a (OfNat.ofNat 3) → And (Eq (List.length (RecordRank.pivots a)) (RecordRank.bound a))
+    (And
+      (forall (p : RecordRank.Pivot),
+      Membership.mem (RecordRank.pivots a) p → LT.lt (Prod.fst p) (RecordRank.rows a))
+      (List.Nodup (List.map Prod.fst (RecordRank.pivots a)))) :=
+  _
+
+theorem RecordRank.options :
+  forall {a r : Nat},
+  LT.lt a (OfNat.ofNat 3) → LT.lt r (RecordRank.rows a) → And
+    (forall (y : Bool), LE.le (RecordRank.next a r y) (OfNat.ofNat 26))
+    (Or (forall (y : Bool), Eq (RecordRank.next a r y) (OfNat.ofNat 26))
+      (Exists
+        (fun (p : RecordRank.Pivot) =>
+        And (Membership.mem (RecordRank.pivots a) p)
+          (forall (y : Bool), Eq (RecordRank.next a r y) (RecordRank.next a (Prod.fst p) y))))) :=
+  _
+
+theorem RecordRank.spans :
+  forall {a r : Nat},
+  LT.lt a (OfNat.ofNat 3) → LT.lt r (RecordRank.rows a) → (forall (odd : Bool),
+  Or
+    (forall (y : Bool) (w : List Bool),
+    Eq (RecordRank.finish odd (RecordRank.run (RecordRank.next a r y) w)) Bool.false)
+    (Exists
+      (fun (p : RecordRank.Pivot) =>
+      And (Membership.mem (RecordRank.pivots a) p)
+        (forall (y : Bool) (w : List Bool),
+        Eq (RecordRank.finish odd (RecordRank.run (RecordRank.next a r y) w))
+          (RecordRank.finish odd (RecordRank.run (RecordRank.next a (Prod.fst p) y) w)))))) :=
+  _
+
+theorem RecordRank.probed :
+  forall {a : Nat} (k : Nat) (odd : Bool), Eq (RecordRank.liftEntry a k odd) (RecordRank.entry a) :=
+  _
+
+theorem RecordRank.basis.{u} :
+  forall {a : Nat},
+  LT.lt a (OfNat.ofNat 3) → (forall (k : Nat) (odd : Bool) {K : Type u} {z : K}
+    {add : K → K → K},
+  (forall (a : K), Eq (add z a) a) → (forall (a b : K), Eq (add a b) b → Eq a z) →
+  (forall (c : Nat → K),
+  (forall (j : Nat),
+    Eq (RecordRank.dot z add c (RecordRank.liftEntry a k odd) j (RecordRank.pivots a)) z) →
+  (forall (p : RecordRank.Pivot),
+  Membership.mem (RecordRank.pivots a) p → Eq (c (Prod.fst p)) z))) :=
+  _
+
+theorem RecordRank.block_rule (a : Nat) (odd : Bool) (u : List Bool) (x y : Bool) (v : List Bool) :
+  Iff (Eq (RecordRank.slice a odd u x y v) Bool.true)
+    (Exists
+      (fun (w : List Bool) =>
+      And (Eq (RecordRank.join a x y) (Option.some w))
+        (RecordRank.Half odd (HAppend.hAppend (HAppend.hAppend u w) v)))) :=
+  _
+
+theorem RecordRank.reduction (a : Nat) (odd : Bool) :
+  forall {u : List Bool} {r : Nat},
+  Ne u List.nil → Eq (RecordRank.seen u) (HMod.hMod r (OfNat.ofNat 26)) → (forall (y : Bool)
+    (v : List Bool),
+  Eq (RecordRank.slice a odd u (Decidable.decide (LE.le (OfNat.ofNat 26) r)) y v)
+    (RecordRank.finish odd (RecordRank.run (RecordRank.next a r y) v))) :=
+  _
+
+theorem RecordRank.lengths (r j l k : Nat) :
+  And
+    (Eq (List.length (RecordRank.left (HMod.hMod r (OfNat.ofNat 26)) l))
+      (HAdd.hAdd (OfNat.ofNat 52) l))
+    (Eq
+      (List.length
+        (HAppend.hAppend (RecordRank.probe (HMod.hMod j (OfNat.ofNat 26))) (RecordRank.pad k)))
+      (HAdd.hAdd (OfNat.ofNat 36) k)) :=
+  _
+
+theorem RecordRank.evaluated (a l k : Nat) (odd : Bool) :
+  Eq (RecordRank.probes a l k odd) (RecordRank.liftEntry a k odd) :=
+  _
+
+theorem RecordRank.at_cut.{u} :
+  forall {a : Nat},
+  LT.lt a (OfNat.ofNat 3) → (forall (l k : Nat) (odd : Bool) {K : Type u} {z : K}
+    {add : K → K → K},
+  (forall (a : K), Eq (add z a) a) → (forall (a b : K), Eq (add a b) b → Eq a z) →
+  (forall (c : Nat → K),
+  (forall (j : Nat),
+    Eq (RecordRank.dot z add c (RecordRank.probes a l k odd) j (RecordRank.pivots a)) z) →
+  And (Eq (List.length (RecordRank.pivots a)) (RecordRank.bound a))
+    (And (List.Nodup (List.map Prod.fst (RecordRank.pivots a)))
+      (forall (p : RecordRank.Pivot),
+      Membership.mem (RecordRank.pivots a) p → Eq (c (Prod.fst p)) z)))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

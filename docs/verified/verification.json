@@ -1,0 +1,361 @@
+{
+  "ancestor_comparisons": {
+    "balanced_tensor_cuts": 550,
+    "classes": 23066610,
+    "decimal": {
+      "10": 1,
+      "11": 810,
+      "12": 90,
+      "13": 20
+    },
+    "decimal_members": 921,
+    "first_base": 2,
+    "last_base": 1048576,
+    "positive_minus_strict_through_arrival": 4325269
+  },
+  "appendices": {
+    "atg": {
+      "declarations": 840,
+      "logs": [
+        "atg-source",
+        "atg-saved"
+      ],
+      "modules": 3,
+      "named": 14,
+      "rejected": 3
+    },
+    "decimal": {
+      "declarations": 3601,
+      "logs": [
+        "decimal-source",
+        "decimal-saved"
+      ],
+      "modules": 10,
+      "named": 29,
+      "rejected": 10
+    },
+    "density": {
+      "declarations": 23700,
+      "logs": [
+        "density-clean",
+        "density-saved"
+      ],
+      "modules": 14,
+      "named": 24,
+      "rejected": 3
+    },
+    "early": {
+      "declarations": 3528,
+      "logs": [
+        "early-source",
+        "early-saved"
+      ],
+      "modules": 13,
+      "named": 43,
+      "rejected": 3
+    },
+    "exact": {
+      "declarations": 90057,
+      "logs": [
+        "exact-source"
+      ],
+      "modules": 45,
+      "named": 24,
+      "rejected": 3
+    },
+    "hit": {
+      "declarations": 3158,
+      "logs": [
+        "hit-source",
+        "hit-saved"
+      ],
+      "modules": 5,
+      "named": 24,
+      "rejected": 3
+    },
+    "lift": {
+      "declarations": 2999,
+      "logs": [
+        "lift-source",
+        "lift-saved"
+      ],
+      "modules": 5,
+      "named": 14,
+      "rejected": 3
+    },
+    "middle": {
+      "declarations": 3955,
+      "logs": [
+        "middle-source",
+        "middle-saved"
+      ],
+      "modules": 15,
+      "named": 38,
+      "rejected": 3
+    },
+    "orbit": {
+      "declarations": 4004,
+      "logs": [
+        "orbit-source",
+        "orbit-saved"
+      ],
+      "modules": 14,
+      "named": 43,
+      "rejected": 6
+    },
+    "paired": {
+      "declarations": 2014,
+      "logs": [
+        "paired-native",
+        "paired-saved"
+      ],
+      "modules": 5,
+      "named": 18,
+      "rejected": 3
+    },
+    "peaks": {
+      "declarations": 73993,
+      "logs": [
+        "peaks-source"
+      ],
+      "modules": 47,
+      "named": 27,
+      "rejected": 3
+    },
+    "seventh": {
+      "declarations": 105912,
+      "logs": [
+        "seventh-source"
+      ],
+      "modules": 24,
+      "named": 15,
+      "rejected": 3
+    },
+    "strict": {
+      "declarations": 5110,
+      "logs": [
+        "strict-source",
+        "strict-saved"
+      ],
+      "modules": 6,
+      "named": 14,
+      "rejected": 3
+    },
+    "strip": {
+      "declarations": 5122,
+      "logs": [
+        "strip-source"
+      ],
+      "modules": 15,
+      "named": 30,
+      "rejected": 3
+    }
+  },
+  "archive_and_page_sha256": {
+    "LychrelF-proofs-825bf77add70.zip": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+    "LychrelF-research-80d0a1ec44c8.zip": "217fadb7cf6f78519edcbb788ce703eaf0719ce3555a79029c4e1e8da96ff8a2",
+    "LychrelF-review-80d0a1ec44c8.html": "7f48e742ab483083f3caad25a3476f78ec3351af933600ea8ef555cabdc25540"
+  },
+  "base4_290": {
+    "last": {
+      "digits": 1930794,
+      "integer_be_sha256": "950ba395ddd9d2d3178de7b10aff0d07452be02817e612cdc7965d4af887324a",
+      "step": 4194304
+    },
+    "palindromes": 0,
+    "record": {
+      "digits": 1024674,
+      "from_high_end": "110000000000223323100220220222323211",
+      "from_low_end": "110000000000223323100220220222323210",
+      "integer_be_sha256": "ecad415c90be88b260c07c5498bb695615657a65e48aa704594788aa34e6f113",
+      "matched_pairs": 35,
+      "step": 2224820
+    },
+    "status": "finite only, unresolved beyond limit",
+    "whole_integer_checks": 25
+  },
+  "explicit_seeds": {
+    "bases": 209,
+    "batches": 12,
+    "digits": 502329,
+    "odd_bases": 72,
+    "positive_time_corollary": "VanLandingham.of_strict",
+    "predicate": "Coded.Lychrel"
+  },
+  "independent_checks": {
+    "all_bases_one_step": {
+      "bases": [
+        2,
+        64
+      ],
+      "direct_python": 1215802,
+      "inputs": 20093034,
+      "widths": 272
+    },
+    "decimal": {
+      "equality_leaves": 3056688,
+      "equality_partitions": 1099,
+      "growth_from_10000": [
+        5,
+        7,
+        9,
+        13,
+        15,
+        17,
+        20,
+        23,
+        25,
+        27,
+        29,
+        31,
+        33,
+        35,
+        38,
+        40,
+        42,
+        45,
+        48,
+        50,
+        52
+      ],
+      "inclusive_times": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10,
+        11,
+        15,
+        17,
+        52
+      ],
+      "natural_ranks_at_256": {
+        "inclusive": 14350,
+        "positive": 120828
+      },
+      "positive_times": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        10,
+        11,
+        12,
+        16,
+        18,
+        53
+      ],
+      "record_counts_at_256": {
+        "inclusive": 14350,
+        "positive": 2494850
+      },
+      "record_leaves": 2550402,
+      "seventh_leaves": 5081166,
+      "visits_from_10000": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11,
+        12,
+        16,
+        18,
+        53
+      ],
+      "weight_seven_intercepts": {
+        "inclusive": 60,
+        "positive": 59
+      }
+    },
+    "single_run": {
+      "at_48": {
+        "10": 21976584,
+        "6": 7346562
+      },
+      "earlier": {
+        "10": 41145363,
+        "6": 1708491
+      },
+      "extension": {
+        "10": 146010697,
+        "6": 10973309
+      },
+      "marked_cuts": 3192,
+      "maximum_marked_rank": 122402,
+      "minimum_period_lower_bounds": {
+        "10": 52,
+        "6": 56
+      },
+      "residuals_closed": 9,
+      "ring_layers": 168,
+      "scope": "fixed periodic ends with one growing constant run, computer-assisted"
+    }
+  },
+  "kernels": {
+    "accepted_by": [
+      "leanchecker",
+      "nanoda_bin"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declaration_counts_overlap": true,
+    "lean": "leanprover/lean4:v4.35.0",
+    "nanoda": "nanoda_bin 0.4.19"
+  },
+  "snapshot_files": 2823,
+  "status": "pre-archive package, no priority or personal review attestation",
+  "target_window": {
+    "additional_boundaries": 495,
+    "by_case": {
+      "clear": 864641,
+      "decimal": 1,
+      "early": 174762,
+      "five": 1,
+      "late": 9142,
+      "line": 3,
+      "power": 20,
+      "six": 5
+    },
+    "first": 2,
+    "hits": 183914,
+    "hits_in_even_bases": 91965,
+    "last": 1048576,
+    "scope": "A_b only, up to floor(log2 b)+7. Clear means no hit within that window."
+  },
+  "tests": {
+    "browser_layout_checked": false,
+    "clang_ubsan_unittest": 12,
+    "cmake_engines": 38,
+    "counts_overlap": true,
+    "ctest": 2,
+    "extra_width_controls": 13,
+    "fresh_extraction_unittest": 1487,
+    "offline_page": "Node, simulated DOM",
+    "snapshot_focused": 227
+  },
+  "theorems": {
+    "additional_named_excluding_window": 357,
+    "additional_window": 26,
+    "all_named": 562,
+    "main_declarations": 6915,
+    "named_main": 179,
+    "rejected_mutations": {
+      "catalogue": 12,
+      "main": 24,
+      "window": 5
+    },
+    "window_declarations": 4582
+  },
+  "verification_scope": "Hashes, shared sources, saved reports and replay logs. Re-execution is separate."
+}

@@ -1,0 +1,123 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "nanoda.json": "772b2292c7ccd61dce5686cc399e2d016436b078041d155837ddc742cd3e583a",
+    "seventh.ndjson": "e16867ea5876de239107c53ff9b2471d139e2b7219c2412dc35e915b5cd83b62",
+    "statements.txt": "136f33914fa111aac20d75c2865553d2cd5905f208963231c28e15438cbcf762"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "FourPhase.Prefix.Numeric.virtual_leaf",
+    "FourPhase.Prefix.Numeric.both",
+    "FourPhase.Prefix.Numeric.century"
+  ],
+  "declarations": 105912,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "intact_prefixes_accepted_by_both": [
+    "FourPhase.Prefix.Numeric.virtual_leaf",
+    "FourPhase.Prefix.Numeric.both",
+    "FourPhase.Prefix.Numeric.century"
+  ],
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "FourPhase.Prefix.Numeric.virtual_leaf",
+    "FourPhase.Prefix.Numeric.initial",
+    "FourPhase.Prefix.Numeric.inclusive",
+    "FourPhase.Prefix.Numeric.envelope7",
+    "FourPhase.Prefix.Numeric.inclusive_hits",
+    "FourPhase.Prefix.Numeric.both",
+    "FourPhase.Prefix.Numeric.between",
+    "FourPhase.Prefix.Numeric.century",
+    "FourPhase.Prefix.Numeric.start196",
+    "FourPhase.Prefix.Numeric.CardsSeven.checked",
+    "FourPhase.Prefix.Numeric.classification7",
+    "FourPhase.Prefix.Numeric.seventh",
+    "FourPhase.Prefix.Numeric.window7",
+    "FourPhase.Prefix.Numeric.hundred",
+    "FourPhase.Prefix.Numeric.decimal196"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CardsEight.lean": "9b1e2c61a073bbddfe545b5f72b11447f064309754ae974f2dc5c770398d70ce",
+    "CardsSeven.lean": "4f566572f4e0299334595e76331790e5d6dc62496c393d13064164ab57709d48",
+    "CardsThree.lean": "e246696da75d55f01eb0e64d3356e9efb96fdfdf4e222825b54d979087028e39",
+    "CheckEight.lean": "fae1b8c2f10be56eabffd601a89c1795e416b3fd2b481eca099fadee04fb137c",
+    "CheckSeven.lean": "29d8cd8d032f32718d4fc6b0a4450572f1896b7df6332a293aed53744f7c425f",
+    "CheckSeven01.lean": "d8cfba081e274598734193a218b78363f40bfc088505ad11c69f7379f17e1fa3",
+    "CheckSeven02.lean": "34c884b11255bb73a979650b368a1e28989b587fc5e39f363ae097247a3d12fd",
+    "CheckSeven03.lean": "56cdad7c02640e0bad390ac0b9632d90af8837f64e8b89b9b4c0b2d2a3d05ccd",
+    "CheckSeven04.lean": "318ef8f925f804bb5f6e4a83d2f757fa6b8fc87ef909b0bf2078c85b6b9aca88",
+    "CheckSeven05.lean": "10e57ad3424489acf10528db273007cf823b76584b6d358337e16c15784d3827",
+    "CheckSeven06.lean": "c53958fd0ced7ba09467d3777387f1fe43503aa68366180f1964fac0aae5fb4f",
+    "CheckSeven07.lean": "7af4a47b3608c08d56b3999e12ee533f7df00c675ef550b01a63afe939533281",
+    "CheckSeven08.lean": "4f3e74ae0aaafe5015c71688b6aff339cb47ab35d266e4b92e0f77da14efa9a8",
+    "CheckSeven09.lean": "f3cd8739732570ca9e9fe78b9e5d935d124e032ee038f8b60522fbbf16936d3d",
+    "CheckSeven10.lean": "d80d89b6f04787a52ec2dfc77198b7d82e319d0fedfe5f627e9fcbde12807573",
+    "CheckSeven11.lean": "38a043ee4aa9fc2ba308ef4671030412d18edf8142d1aace201efefaee078d28",
+    "CheckSeven12.lean": "85fc71cd37c9c90d978cfdec2b21029ce7463b93cce912b267b65dbec108b267",
+    "CheckSeven13.lean": "cf0e161a2e15eec691ba1afc2a4930535bebff1e1e2a99fa993e4b3b3cc12e07",
+    "CheckSeven14.lean": "6b11336e1f2b52d33369e699e925e38e9e64aed7b0fccae4f0ab22dd208f5406",
+    "CheckSeven15.lean": "7c4cfaecf196cebe5967ceb3a0ab03ce4df12948fcff50608971257bf4d14db1",
+    "CheckSeven16.lean": "58e9641008625db482d42a2a0b2916237bc1b18eb02732c9f3965790f73d6da4",
+    "CheckSeven17.lean": "b3988bf22fc5776ff38069af31cdbe25a6a50309843f8519fe550510e8077a10",
+    "CheckSeven18.lean": "f89300f96143f9cf2e87a3aebbdb9612c65ee1eef8153994ecf022ce82f9c3cd",
+    "CheckThree.lean": "d4b66312299653231e97f8f734165d3a09e0fb6cd21fe956955c8c31d39c6ed2",
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DecimalBoth.lean": "085530b62f96191224e0346378e4acc53ac3016909a8dc8bdaa2dd76319ab743",
+    "DecimalCentury.lean": "efdf2c53e136a9fcf9d27095087df694f662a4bac5ba9536c2c6aadc2e95a2a3",
+    "DecimalCharge.lean": "236aba4c7a589163637b89b702d9154e2d5a83ccc6a3853f777011ae050b1315",
+    "DecimalColumn.lean": "9179ac38acd1549512e9aecef13a93635a60406f3bd15c925c5ca84c85f436f6",
+    "DecimalEdges.lean": "8dc935a289a985e30bf2bc95acd1a890d4d9d1177fd54f4c62e53eac489f40f6",
+    "DecimalEnvelope.lean": "7aa8a3b8e67c21d15a006be1528ee19df3c024907792158631c74834a1cb3d0c",
+    "DecimalFees.lean": "1266b60a6928b695fa8cdd96036dcdaf4da65749b528e0b1e1380111906320b2",
+    "DecimalGlue.lean": "748e369e468e1bd62f6be717c4a93209475245eff9f70bc94d558ab33f9dc5b7",
+    "DecimalInitial.lean": "3f2ea44d7808fe82e6d5cfb2bee147f888ba504dfefa97faa811e162dd5487c0",
+    "DecimalLayers.lean": "d3e2ec3f152f557b2389e0ed33bb332d247405be983a6ae5561fbe14665be319",
+    "DecimalMirror.lean": "b722e1a0fd25df65b5358939d58c4d46fe249318e65cebfe6892197ec310571f",
+    "DecimalNumeric.lean": "b268d5029de24d86e2b1be4850a56964ef8c2f39df924f848be4808532d9b575",
+    "DecimalObstruction.lean": "00c95ff1e3ed23a1f751b61a1c854532c79af620ba6899580111554fcac64701",
+    "DecimalOrbit.lean": "a3791fb7ca54d2805dbc1f353e259ed195c7a20c705225b0107d67adf02f10ab",
+    "DecimalPacked.lean": "b6c2be0513e069b8be1573ee8f7c5b9c609fa0c6a86752b231d66758942f18c0",
+    "DecimalPrefix.lean": "c7b53c54024a3adde50556369ebbf31d6d8521a5d99e22e1585a4c4b27e4a4fd",
+    "DecimalPrice.lean": "18fc822aff9682b423e014d37df00112cd655a4633b5ab9d86253a4ebbb5ee22",
+    "DecimalRate.lean": "bb0672d5b1973a1d4e960e5f28b04a088d3b22ffcd258e33e511e54581dd04b6",
+    "DecimalResidues.lean": "6aac7c75a17f5b517cd9d40a9063b6e5d7ebbd2acf09fea8cc773fdb32cb43ac",
+    "DecimalReturn.lean": "24f74feb63a4047290dcb8a36524b383b5de270444316dec1de1e4e651a1c3e8",
+    "DecimalRun.lean": "b04bf08ffbd8a4b75b337ebe03987a37f7865be1cc0070b4b99c4123d64cc93f",
+    "DecimalSeventh.lean": "500ab5721e06467623d6f8cbc36cc14c4cf8474dd6c155df37f70961f6aa91f3",
+    "DecimalStep.lean": "91ebaf65bcb6239f8500fc51de76827233067b84354cbe798d5b9bb241ac42d3",
+    "DecimalTape.lean": "09d940fec5e1f74c4199cf197197595d1fc690c1bc439a71ce66f75cc7addcfc",
+    "DecimalTree.lean": "d2b92d26d078f036d22928803d82d934b78293edc86b2f23ad0d0c23ab6a1a65",
+    "DecimalTriple.lean": "3451987bf525c72e2362ea2e5e10806cd2afda194f19dee7f4e8bae3e9bd4dcc",
+    "DecimalVisits.lean": "455d55445b38dbf3341b11b643f2407f2aaebcf46017d7d6641ae7216b60ce80",
+    "DecimalWeights.lean": "9689690a17984f224278c49896f031179ba1046f024ad88a75a2aded8d26997f",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5"
+  },
+  "table_builder_sha256": "b6a0e20cb5073cf9aeb767f2fea837c4cf46d71741897019b116ce1b7b8aa747",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "fb0dde1ce83fe4a1d3f636859c3ee8bc44aa2518765a4002951277110b496789"
+}

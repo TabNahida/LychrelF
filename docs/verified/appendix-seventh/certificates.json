@@ -1,0 +1,71 @@
+{
+  "files": {
+    "prefix_budget.cpp": "0994c693e31d9ce822e82118a59e1e0e83af1891629e0d1b98c4ff21a871eba7",
+    "prefix_compact.cpp": "b2fdfb29e50a00ab56c4d70867fa536634462fa9f24e2cfcdfc7162d3e0c2264",
+    "verify_certificates.py": "ea9bf32db2bda4d5a35cd684505c8721fe1431aa02226759d9f6f1216b860065"
+  },
+  "seventh": {
+    "blocks": 16715,
+    "counts": {
+      "2": 37,
+      "3": 2260,
+      "4": 38651,
+      "5": 442683,
+      "6": 1770546,
+      "7": 2091807,
+      "8": 696840,
+      "9": 38342
+    },
+    "denominator": 7,
+    "depth": 9,
+    "edges": 10162332,
+    "full": 305704134738,
+    "lean": {
+      "CardsSeven.lean": "4f566572f4e0299334595e76331790e5d6dc62496c393d13064164ab57709d48",
+      "CheckSeven.lean": "29d8cd8d032f32718d4fc6b0a4450572f1896b7df6332a293aed53744f7c425f",
+      "CheckSeven01.lean": "d8cfba081e274598734193a218b78363f40bfc088505ad11c69f7379f17e1fa3",
+      "CheckSeven02.lean": "34c884b11255bb73a979650b368a1e28989b587fc5e39f363ae097247a3d12fd",
+      "CheckSeven03.lean": "56cdad7c02640e0bad390ac0b9632d90af8837f64e8b89b9b4c0b2d2a3d05ccd",
+      "CheckSeven04.lean": "318ef8f925f804bb5f6e4a83d2f757fa6b8fc87ef909b0bf2078c85b6b9aca88",
+      "CheckSeven05.lean": "10e57ad3424489acf10528db273007cf823b76584b6d358337e16c15784d3827",
+      "CheckSeven06.lean": "c53958fd0ced7ba09467d3777387f1fe43503aa68366180f1964fac0aae5fb4f",
+      "CheckSeven07.lean": "7af4a47b3608c08d56b3999e12ee533f7df00c675ef550b01a63afe939533281",
+      "CheckSeven08.lean": "4f3e74ae0aaafe5015c71688b6aff339cb47ab35d266e4b92e0f77da14efa9a8",
+      "CheckSeven09.lean": "f3cd8739732570ca9e9fe78b9e5d935d124e032ee038f8b60522fbbf16936d3d",
+      "CheckSeven10.lean": "d80d89b6f04787a52ec2dfc77198b7d82e319d0fedfe5f627e9fcbde12807573",
+      "CheckSeven11.lean": "38a043ee4aa9fc2ba308ef4671030412d18edf8142d1aace201efefaee078d28",
+      "CheckSeven12.lean": "85fc71cd37c9c90d978cfdec2b21029ce7463b93cce912b267b65dbec108b267",
+      "CheckSeven13.lean": "cf0e161a2e15eec691ba1afc2a4930535bebff1e1e2a99fa993e4b3b3cc12e07",
+      "CheckSeven14.lean": "6b11336e1f2b52d33369e699e925e38e9e64aed7b0fccae4f0ab22dd208f5406",
+      "CheckSeven15.lean": "7c4cfaecf196cebe5967ceb3a0ab03ce4df12948fcff50608971257bf4d14db1",
+      "CheckSeven16.lean": "58e9641008625db482d42a2a0b2916237bc1b18eb02732c9f3965790f73d6da4",
+      "CheckSeven17.lean": "b3988bf22fc5776ff38069af31cdbe25a6a50309843f8519fe550510e8077a10",
+      "CheckSeven18.lean": "f89300f96143f9cf2e87a3aebbdb9612c65ee1eef8153994ecf022ce82f9c3cd"
+    },
+    "matching": 318696,
+    "numerator": 1,
+    "peak": 59,
+    "rejected": [
+      "coverage",
+      "row",
+      "negative slack"
+    ],
+    "search_limit": 10,
+    "sha256": "81455d487013e6e43c94f6293fcf90c0f734a60d18b862228e37e8e8e850ef7e",
+    "states": 5081166,
+    "tight": 6696673
+  },
+  "visits_from_10000": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18
+  ]
+}

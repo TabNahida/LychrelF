@@ -1,0 +1,205 @@
+theorem FourPhase.invert_complete :
+  forall {o i : FourPhase.Cut} {a b : Nat},
+  FourPhase.Block o i a b → Membership.mem (FourPhase.invert i) (FourPhase.Link.mk a b o) :=
+  _
+
+theorem FourPhase.trim_ok :
+  forall {es : List FourPhase.Edge} {i m : FourPhase.Stream},
+  FourPhase.Tracks es i m → FourPhase.Tracks (FourPhase.trim es) i m :=
+  _
+
+theorem FourPhase.grow_ok :
+  forall {es : List FourPhase.Edge} {o i m : FourPhase.Stream},
+  FourPhase.Tracks es i m → FourPhase.Layer o i → (forall (initial : optParam Bool Bool.false),
+  FourPhase.Tracks (FourPhase.grow es initial) o (ite (Eq initial Bool.true) o m)) :=
+  _
+
+theorem FourPhase.fixed :
+  forall {d : FourPhase.Cut} {v m : FourPhase.Stream},
+  Eq (FourPhase.check d) Bool.true → FourPhase.Tracks (FourPhase.four d) v m → Eq m
+    (FourPhase.flat d) :=
+  _
+
+theorem FourPhase.exclude :
+  forall {d : FourPhase.Cut},
+  Eq (FourPhase.check d) Bool.true → (forall (k : Nat),
+  Not (FourPhase.Path k (FourPhase.flat FourPhase.outside) (FourPhase.flat d))) :=
+  _
+
+theorem FourPhase.checked_three : Eq (FourPhase.check FourPhase.three) Bool.true := _
+
+theorem FourPhase.checked_six : Eq (FourPhase.check FourPhase.six) Bool.true := _
+
+theorem FourPhase.no_entry (k : Nat) :
+  And (Not (FourPhase.Path k (FourPhase.flat FourPhase.outside) (FourPhase.flat FourPhase.three)))
+    (Not (FourPhase.Path k (FourPhase.flat FourPhase.outside) (FourPhase.flat FourPhase.six))) :=
+  _
+
+theorem FourPhase.Tape.steady (r : FourPhase.Tape) (t : Int) :
+  forall {j : Nat},
+  LE.le (FourPhase.Tape.K r) j → And
+    (Eq (FourPhase.Tape.c r t j)
+      (HDiv.hDiv (HMul.hMul (OfNat.ofNat 2) (FourPhase.Tape.d r t)) (OfNat.ofNat 10)))
+    (And
+      (Eq (FourPhase.Tape.h r t j)
+        (HDiv.hDiv (HMul.hMul (OfNat.ofNat 2) (FourPhase.Tape.d r t)) (OfNat.ofNat 10)))
+      (Eq
+        (HAdd.hAdd (FourPhase.Tape.d r (HAdd.hAdd t (OfNat.ofNat 1)))
+          (HMul.hMul (OfNat.ofNat 9)
+            (HDiv.hDiv (HMul.hMul (OfNat.ofNat 2) (FourPhase.Tape.d r t)) (OfNat.ofNat 10))))
+        (HMul.hMul (OfNat.ofNat 2) (FourPhase.Tape.d r t)))) :=
+  _
+
+theorem FourPhase.Tape.nonextreme (r : FourPhase.Tape) (t : Int) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → And (LT.lt (OfNat.ofNat 0) (FourPhase.Tape.d r t))
+    (LT.lt (FourPhase.Tape.d r t) (OfNat.ofNat 9)) :=
+  _
+
+theorem FourPhase.Tape.lower_growth (r : FourPhase.Tape) :
+  forall {g p : Nat}, FourPhase.Tape.Cycle r p g → LE.le p (HMul.hMul (OfNat.ofNat 4) g) :=
+  _
+
+theorem FourPhase.Tape.gaps (r : FourPhase.Tape) (t : Int) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Eq (FourPhase.Tape.height r t)
+      (OfNat.ofNat 0) →
+  (forall (k : Int),
+  let s : Int := HAdd.hAdd t (HMul.hMul (OfNat.ofNat 4) k);
+  And (Eq (FourPhase.Tape.bit r s) (OfNat.ofNat 0))
+    (And (Eq (FourPhase.Tape.bit r (HAdd.hAdd s (OfNat.ofNat 1))) (OfNat.ofNat 0))
+      (And (Eq (FourPhase.Tape.bit r (HAdd.hAdd s (OfNat.ofNat 2))) (OfNat.ofNat 0))
+        (Eq (FourPhase.Tape.bit r (HAdd.hAdd s (OfNat.ofNat 3))) (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Tape.digit_sum (r : FourPhase.Tape) (t : Int) :
+  Eq
+    (HMod.hMod
+      (HAdd.hAdd (FourPhase.Tape.total r (HAdd.hAdd t (OfNat.ofNat 1)))
+        (HMul.hMul (FourPhase.Tape.bit r t) (FourPhase.Tape.d r (HAdd.hAdd t (OfNat.ofNat 1)))))
+      (OfNat.ofNat 9))
+    (HMod.hMod (HMul.hMul (OfNat.ofNat 2) (FourPhase.Tape.total r t)) (OfNat.ofNat 9)) :=
+  _
+
+theorem FourPhase.Tape.accumulated (r : FourPhase.Tape) (t : Int) (n : Nat) :
+  Eq
+    (HMod.hMod
+      (HAdd.hAdd (FourPhase.Tape.total r (HAdd.hAdd t (Nat.cast n)))
+        (HMul.hMul (FourPhase.Tape.growth r t n) (FourPhase.Tape.d r (HAdd.hAdd t (Nat.cast n)))))
+      (OfNat.ofNat 9))
+    (HMod.hMod (HMul.hMul (HPow.hPow (OfNat.ofNat 2) n) (FourPhase.Tape.total r t))
+      (OfNat.ofNat 9)) :=
+  _
+
+theorem FourPhase.Tape.alternating (r : FourPhase.Tape) (t : Int) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Ne (HMod.hMod g (OfNat.ofNat 9))
+      (OfNat.ofNat 0) →
+  Or (Eq (FourPhase.Tape.d r t) (OfNat.ofNat 3)) (Eq (FourPhase.Tape.d r t) (OfNat.ofNat 6)) :=
+  _
+
+theorem FourPhase.Tape.to_layer (r : FourPhase.Tape) (t : Int) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Eq (FourPhase.Tape.height r t)
+      (OfNat.ofNat 0) →
+  (forall (j : Nat),
+  FourPhase.Layer (FourPhase.Tape.strip r t j)
+    (FourPhase.Tape.strip r t (HAdd.hAdd j (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Tape.to_path (r : FourPhase.Tape) (t : Int) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Eq (FourPhase.Tape.height r t)
+      (OfNat.ofNat 0) →
+  (forall (j : Nat),
+  FourPhase.Path j (FourPhase.flat FourPhase.outside) (FourPhase.Tape.strip r t j)) :=
+  _
+
+theorem FourPhase.Tape.to_stable (r : FourPhase.Tape) (t : Int) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Ne (HMod.hMod g (OfNat.ofNat 9))
+      (OfNat.ofNat 0) →
+  Or (Eq (FourPhase.Tape.strip r t (FourPhase.Tape.K r)) (FourPhase.flat FourPhase.three))
+    (Eq (FourPhase.Tape.strip r t (FourPhase.Tape.K r)) (FourPhase.flat FourPhase.six)) :=
+  _
+
+theorem FourPhase.Tape.quarter (r : FourPhase.Tape) :
+  forall {g : Nat},
+  FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) g) g → Eq (HMod.hMod g (OfNat.ofNat 9))
+    (OfNat.ofNat 0) :=
+  _
+
+theorem FourPhase.Tape.period48 (r : FourPhase.Tape) :
+  Not (FourPhase.Tape.Cycle r (OfNat.ofNat 48) (OfNat.ofNat 12)) :=
+  _
+
+theorem FourPhase.column (n j : Nat) :
+  Eq
+    (HAdd.hAdd
+      (HAdd.hAdd (FourPhase.atPos (FourPhase.dec n) j)
+        (FourPhase.atPos (List.reverse (FourPhase.dec n)) j)) (FourPhase.carry (FourPhase.dec n) j))
+    (HAdd.hAdd
+      (HMul.hMul (OfNat.ofNat 10) (FourPhase.carry (FourPhase.dec n) (HAdd.hAdd j (OfNat.ofNat 1))))
+      (FourPhase.atPos (FourPhase.dec (FourPhase.next n)) j)) :=
+  _
+
+theorem FourPhase.terminal (n : Nat) :
+  forall {δ : Nat},
+  LE.le δ (OfNat.ofNat 1) → Eq (List.length (FourPhase.dec (FourPhase.next n)))
+      (HAdd.hAdd (List.length (FourPhase.dec n)) δ) →
+  LT.lt (OfNat.ofNat 0)
+      (FourPhase.atPos (List.reverse (FourPhase.dec (FourPhase.next n))) (OfNat.ofNat 0)) →
+  And (Eq (FourPhase.carry (FourPhase.dec n) (List.length (FourPhase.dec n))) δ)
+    (Eq δ (OfNat.ofNat 1) → Eq
+      (FourPhase.atPos (List.reverse (FourPhase.dec (FourPhase.next n))) (OfNat.ofNat 0))
+      (OfNat.ofNat 1)) :=
+  _
+
+theorem FourPhase.Ends.fixed_carries (t : Int) :
+  forall {s : FourPhase.Ends} {n δ : Int → Nat},
+  FourPhase.Ends.Match s n δ → And
+    (Eq (FourPhase.Ends.lo n t (HAdd.hAdd (FourPhase.Ends.w s) (OfNat.ofNat 2)))
+      (FourPhase.Ends.lo n t (HAdd.hAdd (FourPhase.Ends.w s) (OfNat.ofNat 1))))
+    (Eq (FourPhase.Ends.hi n t (HAdd.hAdd (FourPhase.Ends.w s) (OfNat.ofNat 1)))
+      (FourPhase.Ends.hi n t (FourPhase.Ends.w s))) :=
+  _
+
+theorem FourPhase.Ends.necessary :
+  forall {s : FourPhase.Ends} {p g : Nat},
+  FourPhase.Ends.Returns s p g → Exists
+    (fun (r : FourPhase.Tape) => FourPhase.Tape.Cycle r p g) :=
+  _
+
+theorem FourPhase.Ends.growth_limit :
+  forall {s : FourPhase.Ends} {p g : Nat},
+  FourPhase.Ends.Returns s p g → And (LE.le p (HMul.hMul (OfNat.ofNat 4) g))
+    (Eq p (HMul.hMul (OfNat.ofNat 4) g) → Eq (HMod.hMod g (OfNat.ofNat 9)) (OfNat.ofNat 0)) :=
+  _
+
+theorem FourPhase.Ends.no_48 (s : FourPhase.Ends) :
+  Not (FourPhase.Ends.Returns s (OfNat.ofNat 48) (OfNat.ofNat 12)) :=
+  _
+
+theorem FourPhase.Shape.to_ends (a : FourPhase.Shape) :
+  forall {p g : Nat} (h : FourPhase.Shape.Returns a p g),
+  FourPhase.Ends.Returns (FourPhase.Shape.ends a _) p g :=
+  _
+
+theorem FourPhase.Shape.rate (a : FourPhase.Shape) :
+  forall {p g : Nat},
+  FourPhase.Shape.Returns a p g → And (LE.le p (HMul.hMul (OfNat.ofNat 4) g))
+    (Eq p (HMul.hMul (OfNat.ofNat 4) g) → And (Dvd.dvd (OfNat.ofNat 9) g)
+      (Dvd.dvd (OfNat.ofNat 36) p)) :=
+  _
+
+theorem FourPhase.Shape.no_48 (a : FourPhase.Shape) :
+  Not (FourPhase.Shape.Returns a (OfNat.ofNat 48) (OfNat.ofNat 12)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

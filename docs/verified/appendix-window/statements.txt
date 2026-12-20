@@ -1,0 +1,258 @@
+theorem Earliest.before :
+  forall {b u m j : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) →
+  LT.lt j (HAdd.hAdd m (OfNat.ofNat 3)) → Ne (Ordinary.orbit b (Earliest.target b) j)
+    (Ordinary.rev b (Ordinary.orbit b (Earliest.target b) j)) :=
+  _
+
+theorem Earliest.hit_value :
+  forall {b u m : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → And
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+        (HMul.hMul (OfNat.ofNat 3) b))
+      (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u)) →
+  And
+    (Eq (Ordinary.orbit b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3)))
+      (PowerBases.read b
+        (Earliest.result b (HSub.hSub (HMul.hMul (OfNat.ofNat 2) u) b)
+          (HSub.hSub (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 2) u))
+            (OfNat.ofNat 1)))))
+    (Eq (Ordinary.orbit b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3)))
+      (Ordinary.rev b (Ordinary.orbit b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3))))) :=
+  _
+
+theorem Earliest.sharp_iff :
+  forall {b u m : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Iff
+    (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3)))
+    (And
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+        (HMul.hMul (OfNat.ofNat 3) b))
+      (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u))) :=
+  _
+
+theorem Earliest.even_first_iff :
+  forall {b u t m n : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Eq
+      (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t) (Earliest.target b) → Iff
+    (VanLandingham.First b n (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 3))))
+    (And
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+        (HMul.hMul (OfNat.ofNat 3) b))
+      (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u))) :=
+  _
+
+theorem Earliest.all_hit :
+  forall {b u m n : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → And
+      (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+        (HMul.hMul (OfNat.ofNat 3) b))
+      (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u)) →
+  EvenEntrance.visitsA b n → Not (VanLandingham.Lychrel b n) :=
+  _
+
+theorem Earliest.arrival_iff :
+  forall {b u t m n : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Eq
+      (Ordinary.orbit b n t) (Earliest.target b) →
+  Iff (VanLandingham.First b n (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 3))))
+    (And
+      (forall (j : Nat),
+      LT.lt (OfNat.ofNat 0) j → LE.le j t → Ne (Ordinary.orbit b n j)
+        (Ordinary.rev b (Ordinary.orbit b n j)))
+      (And
+        (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+          (HMul.hMul (OfNat.ofNat 3) b))
+        (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u)))) :=
+  _
+
+theorem Earliest.interval_iff :
+  forall {b u m : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → Iff (Membership.mem (Earliest.interval u) b)
+    (And (LT.lt u b)
+      (And (LT.lt b (HMul.hMul (OfNat.ofNat 2) u))
+        (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3))))) :=
+  _
+
+theorem Earliest.bases_iff :
+  forall {b n : Nat},
+  Iff (Membership.mem (Earliest.bases n) b)
+    (And (LE.le b (HPow.hPow (OfNat.ofNat 2) n))
+      (Exists
+        (fun (m : Nat) =>
+        And (LT.lt (HPow.hPow (OfNat.ofNat 2) m) b)
+          (And (LT.lt b (HMul.hMul (OfNat.ofNat 2) (HPow.hPow (OfNat.ofNat 2) m)))
+            (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 3))))))) :=
+  _
+
+theorem Earliest.no_duplicates (n : Nat) : List.Nodup (Earliest.bases n) := _
+
+theorem Earliest.exact_count (n : Nat) :
+  Eq (List.length (Earliest.bases n)) (HDiv.hDiv (HPow.hPow (OfNat.ofNat 2) n) (OfNat.ofNat 6)) :=
+  _
+
+theorem AffineAudit.sound :
+  forall {b : AffineAudit.Form} {xs : List AffineAudit.Form} {s t k j : Nat},
+  LT.lt (OfNat.ofNat 1) (AffineAudit.Form.eval b s t) → Eq (AffineAudit.compare b xs k j)
+      Bool.true →
+  AffineAudit.through (AffineAudit.Form.eval b s t)
+    (PowerBases.read (AffineAudit.Form.eval b s t) (AffineAudit.word s t xs)) k j :=
+  _
+
+theorem AffineAudit.cover :
+  forall {v w : AffineAudit.Form} {p : AffineAudit.Form → AffineAudit.Form → Nat → Bool}
+    {q : Nat → Nat → Sort 0} {tree : AffineAudit.Plan},
+  (forall (v w : AffineAudit.Form) (k : Nat),
+    Eq (p v w k) Bool.true → (forall (s t : Nat),
+    q (AffineAudit.Form.eval v s t) (AffineAudit.Form.eval w s t))) →
+  Eq (AffineAudit.audit p v w tree) Bool.true → (forall (s t : Nat),
+  q (AffineAudit.Form.eval v s t) (AffineAudit.Form.eval w s t)) :=
+  _
+
+theorem Offsets.leaf (v w : AffineAudit.Form) (k : Nat) (ok : Eq (Offsets.verify v w k) Bool.true)
+  (s t : Nat) :
+  Offsets.claim (AffineAudit.Form.eval v s t) (AffineAudit.Form.eval w s t) :=
+  _
+
+theorem Offsets.verified1 :
+  Eq
+    (AffineAudit.audit Offsets.verify
+      (AffineAudit.Form.mk (OfNat.ofNat 1) (OfNat.ofNat 2) (OfNat.ofNat 0))
+      (AffineAudit.Form.mk (OfNat.ofNat 1) (OfNat.ofNat 0) (OfNat.ofNat 2)) Offsets.plan1)
+    Bool.true :=
+  _
+
+theorem Offsets.verified2 :
+  Eq
+    (AffineAudit.audit Offsets.verify
+      (AffineAudit.Form.mk (OfNat.ofNat 2) (OfNat.ofNat 2) (OfNat.ofNat 0))
+      (AffineAudit.Form.mk (OfNat.ofNat 2) (OfNat.ofNat 0) (OfNat.ofNat 2)) Offsets.plan2)
+    Bool.true :=
+  _
+
+theorem Offsets.all_pairs :
+  forall {v w : Nat},
+  LT.lt (OfNat.ofNat 0) v → LT.lt (OfNat.ofNat 0) w → Eq
+      (HMod.hMod (HAdd.hAdd v w) (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  Offsets.claim v w :=
+  _
+
+theorem Offsets.first_iff :
+  forall {m b u j : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) →
+  LE.le j (HAdd.hAdd m (OfNat.ofNat 6)) → Iff (VanLandingham.First b (Earliest.target b) j)
+    (Or
+      (And (Eq j (HAdd.hAdd m (OfNat.ofNat 3)))
+        (And
+          (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+            (HMul.hMul (OfNat.ofNat 3) b))
+          (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u))))
+      (Or
+        (And (Eq j (HAdd.hAdd m (OfNat.ofNat 5)))
+          (And (Eq u (OfNat.ofNat 4)) (Eq b (OfNat.ofNat 5))))
+        (And (Eq j (HAdd.hAdd m (OfNat.ofNat 6)))
+          (Eq (HMul.hMul (OfNat.ofNat 5) b)
+            (HAdd.hAdd (HMul.hMul (OfNat.ofNat 8) u) (OfNat.ofNat 3)))))) :=
+  _
+
+theorem Offsets.no_four :
+  forall {m b u : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Not
+    (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 4))) :=
+  _
+
+theorem Offsets.at_five :
+  forall {m b u : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Iff
+    (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 5)))
+    (And (Eq u (OfNat.ofNat 4)) (Eq b (OfNat.ofNat 5))) :=
+  _
+
+theorem Offsets.at_six :
+  forall {m b u : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Iff
+    (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 6)))
+    (Eq (HMul.hMul (OfNat.ofNat 5) b) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 8) u) (OfNat.ofNat 3))) :=
+  _
+
+theorem Offsets.six_exists (m : Nat) :
+  Iff
+    (Exists
+      (fun (b : Nat) =>
+      And (LT.lt (HPow.hPow (OfNat.ofNat 2) m) b)
+        (And (LT.lt b (HMul.hMul (OfNat.ofNat 2) (HPow.hPow (OfNat.ofNat 2) m)))
+          (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 6))))))
+    (Eq (HMod.hMod m (OfNat.ofNat 4)) (OfNat.ofNat 2)) :=
+  _
+
+theorem Offsets.even_window :
+  forall {m b u n t j : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Eq
+      (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t) (Earliest.target b) → LE.le j
+      (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 6))) →
+  Iff (VanLandingham.First b n j)
+    (And (Eq j (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 3))))
+      (And
+        (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+          (HMul.hMul (OfNat.ofNat 3) b))
+        (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u)))) :=
+  _
+
+theorem Offsets.at_seven :
+  forall {m b u : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Iff
+    (VanLandingham.First b (Earliest.target b) (HAdd.hAdd m (OfNat.ofNat 7)))
+    (Offsets.seventh u b) :=
+  _
+
+theorem Offsets.full_window :
+  forall {m b u j : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) →
+  LE.le j (HAdd.hAdd m (OfNat.ofNat 7)) → Iff (VanLandingham.First b (Earliest.target b) j)
+    (Or
+      (And (Eq j (HAdd.hAdd m (OfNat.ofNat 3)))
+        (And
+          (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+            (HMul.hMul (OfNat.ofNat 3) b))
+          (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u))))
+      (Or
+        (And (Eq j (HAdd.hAdd m (OfNat.ofNat 5)))
+          (And (Eq u (OfNat.ofNat 4)) (Eq b (OfNat.ofNat 5))))
+        (Or
+          (And (Eq j (HAdd.hAdd m (OfNat.ofNat 6)))
+            (Eq (HMul.hMul (OfNat.ofNat 5) b)
+              (HAdd.hAdd (HMul.hMul (OfNat.ofNat 8) u) (OfNat.ofNat 3))))
+          (And (Eq j (HAdd.hAdd m (OfNat.ofNat 7))) (Offsets.seventh u b))))) :=
+  _
+
+theorem Offsets.even_full_window :
+  forall {m b u n t j : Nat},
+  Eq u (HPow.hPow (OfNat.ofNat 2) m) → LT.lt u b → LT.lt b (HMul.hMul (OfNat.ofNat 2) u) → Eq
+      (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t) (Earliest.target b) → LE.le j
+      (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 7))) →
+  Iff (VanLandingham.First b n j)
+    (Or
+      (And (Eq j (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 3))))
+        (And
+          (LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) u) (OfNat.ofNat 2))
+            (HMul.hMul (OfNat.ofNat 3) b))
+          (LE.le (HMul.hMul (OfNat.ofNat 2) b) (HMul.hMul (OfNat.ofNat 3) u))))
+      (And (Eq j (HAdd.hAdd t (HAdd.hAdd m (OfNat.ofNat 7)))) (Offsets.seventh u b))) :=
+  _
+
+theorem Offsets.decimal :
+  forall {n t : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit (OfNat.ofNat 10) n t) (OfNat.ofNat 1098900) →
+  VanLandingham.First (OfNat.ofNat 10) n (HAdd.hAdd t (OfNat.ofNat 10)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

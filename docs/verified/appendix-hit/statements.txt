@@ -1,0 +1,171 @@
+theorem PairRule.tails :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n j : Nat),
+  Eq
+    (HAdd.hAdd
+      (HAdd.hAdd (Coded.fromLow (List.drop j (Coded.digits _ n)))
+        (Coded.fromLow (List.drop j (List.reverse (Coded.digits _ n))))) (PairRule.carry _ n j))
+    (Coded.fromLow (List.drop j (Coded.digits _ (PairRule.next b n)))) :=
+  _
+
+theorem PairRule.column :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n j : Nat),
+  Eq (HAdd.hAdd (PairRule.q _ n j) (PairRule.carry _ n j))
+    (HAdd.hAdd (HMul.hMul b (PairRule.carry _ n (HAdd.hAdd j (OfNat.ofNat 1))))
+      (PairRule.x _ (PairRule.next b n) j)) :=
+  _
+
+theorem PairRule.pal_iff :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  Iff (PairRule.Pal b n) (Eq (PairRule.x _ n) (PairRule.y _ n)) :=
+  _
+
+theorem PairRule.sizes :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  And (LE.le (PairRule.growth _ n) (OfNat.ofNat 1))
+    (Eq (PairRule.len _ (PairRule.next b n))
+      (HAdd.hAdd (PairRule.len _ n) (PairRule.growth _ n))) :=
+  _
+
+theorem PairRule.start :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And (Eq (PairRule.high _ n (OfNat.ofNat 0)) (PairRule.growth _ n))
+    (Eq (PairRule.growth _ n) (OfNat.ofNat 1) → Eq
+      (PairRule.y _ (PairRule.next b n) (OfNat.ofNat 0)) (OfNat.ofNat 1)) :=
+  _
+
+theorem PairRule.other :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n j : Nat),
+  Eq (HAdd.hAdd (PairRule.q _ n j) (PairRule.high _ n (HAdd.hAdd j (OfNat.ofNat 1))))
+    (HAdd.hAdd (HMul.hMul b (PairRule.high _ n j))
+      (PairRule.y _ (PairRule.next b n) (HAdd.hAdd j (PairRule.growth _ n)))) :=
+  _
+
+theorem PairRule.flat_of :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → Eq (PairRule.growth _ n) (OfNat.ofNat 0) → PairRule.Pal b
+      (PairRule.next b n) →
+  PairRule.Flat _ n :=
+  _
+
+theorem PairRule.flat_to :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → PairRule.Flat _ n → And (Eq (PairRule.growth _ n) (OfNat.ofNat 0))
+    (And (PairRule.Pal b (PairRule.next b n))
+      (Eq (PairRule.x _ (PairRule.next b n)) (PairRule.q _ n))) :=
+  _
+
+theorem PairRule.tall_of :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Eq (PairRule.growth _ n)
+      (OfNat.ofNat 1) →
+  PairRule.Pal b (PairRule.next b n) → And (PairRule.Tall _ n)
+    (forall (j : Nat),
+    Eq (PairRule.x _ (PairRule.next b n) j)
+      (HAdd.hAdd (PairRule.carry _ n j) (PairRule.high _ n j))) :=
+  _
+
+theorem PairRule.tall_carry :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  PairRule.Tall _ n → (forall (j : Nat),
+  Eq (PairRule.carry _ n (HAdd.hAdd j (OfNat.ofNat 1))) (PairRule.flag _ n j)) :=
+  _
+
+theorem PairRule.tall_high :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  PairRule.Tall _ n → (forall (j : Nat),
+  Eq (PairRule.high _ n j) (PairRule.flag _ n j)) :=
+  _
+
+theorem PairRule.tall_to :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → PairRule.Tall _ n → And (Eq (PairRule.growth _ n) (OfNat.ofNat 1))
+    (And (PairRule.Pal b (PairRule.next b n))
+      (forall (j : Nat),
+      Eq (PairRule.x _ (PairRule.next b n) j)
+        (HAdd.hAdd (PairRule.carry _ n j) (PairRule.flag _ n j)))) :=
+  _
+
+theorem PairRule.quiet :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → Iff
+    (And (Eq (PairRule.growth _ n) (OfNat.ofNat 0)) (PairRule.Pal b (PairRule.next b n)))
+    (PairRule.Flat _ n) :=
+  _
+
+theorem PairRule.overflow :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Iff
+    (And (Eq (PairRule.growth _ n) (OfNat.ofNat 1)) (PairRule.Pal b (PairRule.next b n)))
+    (PairRule.Tall _ n) :=
+  _
+
+theorem PairRule.one_step :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Iff (PairRule.Pal b (PairRule.next b n))
+    (Or (PairRule.Flat _ n) (PairRule.Tall _ n)) :=
+  _
+
+theorem PairRule.exclusive :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → PairRule.Flat _ n → Not (PairRule.Tall _ n) :=
+  _
+
+theorem PairRule.no_hit :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Iff
+    (Ne (PairRule.next b n) (Ordinary.rev b (PairRule.next b n))) (PairRule.Blocked _ n) :=
+  _
+
+theorem PairRule.positive :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Iff
+    (forall (t : Nat),
+    LT.lt (OfNat.ofNat 0) t → Ne (Ordinary.orbit b n t) (Ordinary.rev b (Ordinary.orbit b n t)))
+    (forall (t : Nat), PairRule.Blocked _ (Ordinary.orbit b n t)) :=
+  _
+
+theorem PairRule.strict :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 3) b → Iff (Coded.Lychrel _ n)
+    (And (Ne n (Ordinary.rev b n)) (forall (t : Nat), PairRule.Blocked _ (Ordinary.orbit b n t))) :=
+  _
+
+theorem PairRule.output_bound :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  LT.lt (OfNat.ofNat 0) n → PairRule.Tall _ n → (forall (j : Nat),
+  LE.le (PairRule.x _ (PairRule.next b n) j) (OfNat.ofNat 2)) :=
+  _
+
+theorem PairRule.Binary.path_of :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (PairRule.growth _ n) (OfNat.ofNat 1) → PairRule.Pal
+      (OfNat.ofNat 2) (PairRule.next (OfNat.ofNat 2) n) →
+  PairRule.Binary.Rising n :=
+  _
+
+theorem PairRule.Binary.path_to :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → PairRule.Binary.Rising n → And
+    (Eq (PairRule.growth _ n) (OfNat.ofNat 1))
+    (PairRule.Pal (OfNat.ofNat 2) (PairRule.next (OfNat.ofNat 2) n)) :=
+  _
+
+theorem PairRule.Binary.all :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Iff (PairRule.Pal (OfNat.ofNat 2) (PairRule.next (OfNat.ofNat 2) n))
+    (Or (PairRule.Flat _ n) (PairRule.Binary.Rising n)) :=
+  _
+
+theorem PairRule.Binary.exception :
+  And (Eq (PairRule.next (OfNat.ofNat 2) (OfNat.ofNat 6)) (OfNat.ofNat 9))
+    (And (PairRule.Pal (OfNat.ofNat 2) (PairRule.next (OfNat.ofNat 2) (OfNat.ofNat 6)))
+      (And (Not (PairRule.Flat _ (OfNat.ofNat 6))) (Not (PairRule.Tall _ (OfNat.ofNat 6))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

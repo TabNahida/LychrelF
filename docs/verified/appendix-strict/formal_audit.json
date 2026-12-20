@@ -1,0 +1,80 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "nanoda.json": "61697c6bf4142f6069ac2ad4ed9cdf3db73cb7df402aa6d5d271449c961aac1b",
+    "statements.txt": "dd9c57235164fe8b500e0d5660b0760c4198686551301153ddf58d75c9c26df3",
+    "strict.ndjson": "d87c8726581d733aeb9b1cddb8a37045ac5a098637e331627ec4e82bcc69c798"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "FourPhase.Graph.cover",
+    "FourPhase.Graph.Chart.certified",
+    "FourPhase.Shape.strict"
+  ],
+  "declarations": 5110,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "FourPhase.Graph.rule",
+    "FourPhase.Graph.stay",
+    "FourPhase.Graph.cover",
+    "FourPhase.Graph.excludes",
+    "FourPhase.block_dual",
+    "FourPhase.path_dual",
+    "FourPhase.tape_bulk",
+    "FourPhase.all_middles",
+    "FourPhase.sharp",
+    "FourPhase.Graph.Chart.certified",
+    "FourPhase.initial",
+    "FourPhase.Tape.strict",
+    "FourPhase.Ends.strict",
+    "FourPhase.Shape.strict"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DecimalBound.lean": "7a14e910fb01e4106d7c157d45f1f5b29658bdada75fe935b55043a933e09046",
+    "DecimalChart.lean": "eac45b78d2dc2b4459463194c674479d5b479996c726671f9d33e2c4c2f7715e",
+    "DecimalColumn.lean": "9179ac38acd1549512e9aecef13a93635a60406f3bd15c925c5ca84c85f436f6",
+    "DecimalDual.lean": "195593cc0484957829b88f4375a512ef2d37050f58309eb17dd1623aea355d60",
+    "DecimalEdges.lean": "8dc935a289a985e30bf2bc95acd1a890d4d9d1177fd54f4c62e53eac489f40f6",
+    "DecimalGraph.lean": "02f8592898f5118703e43de333489629817fd94e6f98c9309266f957e0ebdcde",
+    "DecimalLayers.lean": "d3e2ec3f152f557b2389e0ed33bb332d247405be983a6ae5561fbe14665be319",
+    "DecimalObstruction.lean": "00c95ff1e3ed23a1f751b61a1c854532c79af620ba6899580111554fcac64701",
+    "DecimalRate.lean": "bb0672d5b1973a1d4e960e5f28b04a088d3b22ffcd258e33e511e54581dd04b6",
+    "DecimalResidues.lean": "6aac7c75a17f5b517cd9d40a9063b6e5d7ebbd2acf09fea8cc773fdb32cb43ac",
+    "DecimalReturn.lean": "24f74feb63a4047290dcb8a36524b383b5de270444316dec1de1e4e651a1c3e8",
+    "DecimalRun.lean": "b04bf08ffbd8a4b75b337ebe03987a37f7865be1cc0070b4b99c4123d64cc93f",
+    "DecimalStep.lean": "91ebaf65bcb6239f8500fc51de76827233067b84354cbe798d5b9bb241ac42d3",
+    "DecimalStrict.lean": "cce9b1fbfc210f3656217032fb8ee4c168cb613134f50ce65f2b83218ca4d88f",
+    "DecimalTape.lean": "09d940fec5e1f74c4199cf197197595d1fc690c1bc439a71ce66f75cc7addcfc",
+    "DecimalWalk.lean": "c3b71511e66c396d71f2e09988d78953788ef0c1c6a50c72276d9d65e3cda386",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "42c2cb38349c2bee47637bb0fab782479a81a56cba325f8b30ad14ccc005bcb8"
+}

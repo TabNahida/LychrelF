@@ -1,0 +1,46 @@
+{
+  "export_file_path": "peaks.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.Prefix.Peaks.simultaneous",
+    "FourPhase.Prefix.Peaks.down",
+    "FourPhase.Prefix.Peaks.plus",
+    "FourPhase.Prefix.Peaks.charged",
+    "FourPhase.Prefix.Peaks.projected",
+    "FourPhase.Prefix.Peaks.refine",
+    "FourPhase.Prefix.Peaks.charge",
+    "FourPhase.Prefix.Peaks.shift_hits",
+    "FourPhase.Prefix.Peaks.clock",
+    "FourPhase.Prefix.Peaks.lower",
+    "FourPhase.Prefix.Peaks.records",
+    "FourPhase.Prefix.Peaks.minimum",
+    "FourPhase.Prefix.Peaks.virtual_leaf",
+    "FourPhase.Prefix.Peaks.virtual",
+    "FourPhase.Prefix.Peaks.strict_minimum",
+    "FourPhase.Prefix.Peaks.schedule",
+    "FourPhase.Prefix.Peaks.exact_times",
+    "FourPhase.Prefix.Peaks.segment",
+    "FourPhase.Prefix.Peaks.twelve",
+    "FourPhase.Prefix.Peaks.same_hits",
+    "FourPhase.Prefix.Peaks.record_width",
+    "FourPhase.Prefix.Peaks.fixed",
+    "FourPhase.Prefix.Peaks.checked",
+    "FourPhase.Prefix.Peaks.earliest",
+    "FourPhase.Prefix.Peaks.prescribed",
+    "FourPhase.Prefix.Peaks.every_segment",
+    "FourPhase.Prefix.Peaks.record_53"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

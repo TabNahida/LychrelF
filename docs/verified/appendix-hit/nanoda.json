@@ -1,0 +1,43 @@
+{
+  "export_file_path": "hit.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "PairRule.tails",
+    "PairRule.column",
+    "PairRule.pal_iff",
+    "PairRule.sizes",
+    "PairRule.start",
+    "PairRule.other",
+    "PairRule.flat_of",
+    "PairRule.flat_to",
+    "PairRule.tall_of",
+    "PairRule.tall_carry",
+    "PairRule.tall_high",
+    "PairRule.tall_to",
+    "PairRule.quiet",
+    "PairRule.overflow",
+    "PairRule.one_step",
+    "PairRule.exclusive",
+    "PairRule.no_hit",
+    "PairRule.positive",
+    "PairRule.strict",
+    "PairRule.output_bound",
+    "PairRule.Binary.path_of",
+    "PairRule.Binary.path_to",
+    "PairRule.Binary.all",
+    "PairRule.Binary.exception"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

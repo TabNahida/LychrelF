@@ -1,0 +1,1877 @@
+theorem Coded.Ternary.shorter : Coded.Lychrel _ (OfNat.ofNat 381698223879930462812214215217) := _
+
+theorem Coded.Ternary.disjoint :
+  forall {x y : Coded.Code} {k l : Nat},
+  Ne (List.head? x) (Option.some (OfNat.ofNat 0)) → Ne (List.head? y)
+      (Option.some (OfNat.ofNat 0)) →
+  LT.lt k (OfNat.ofNat 6) → LT.lt l (OfNat.ofNat 6) → Coded.Merge _
+      (Coded.value (Coded.Phase.word Coded.Ternary.row0 (Coded.pad k x)))
+      (Coded.value (Coded.Phase.word Coded.Ternary.row0 (Coded.pad l y))) →
+  And (Eq k l) (Eq x y) :=
+  _
+
+theorem Coded.Ternary.returns (w : Coded.Code) :
+  Eq (Coded.iterate _ (Coded.value (Coded.Phase.word Coded.Ternary.row0 w)) (OfNat.ofNat 20))
+    (Coded.value
+      (Coded.Phase.word Coded.Ternary.row0
+        (HAppend.hAppend (List.replicate (OfNat.ofNat 6) (OfNat.ofNat 0)) w))) :=
+  _
+
+theorem Coded.Ternary.every_code (w : Coded.Code) :
+  Coded.Lychrel _ (Coded.value (Coded.Phase.word Coded.Ternary.row0 w)) :=
+  _
+
+theorem Coded.Ternary.arbitrarily_large (n : Nat) :
+  Exists (fun (m : Nat) => And (LT.lt n m) (Coded.Lychrel _ m)) :=
+  _
+
+theorem Coded.Ternary.seed :
+  Coded.Lychrel _ (OfNat.ofNat 47106480716982528063238617216632341636176) :=
+  _
+
+theorem Coded.A.disjoint :
+  forall {x y : Coded.Code} {k l : Nat},
+  Ne (List.head? x) (Option.some (OfNat.ofNat 0)) → Ne (List.head? y)
+      (Option.some (OfNat.ofNat 0)) →
+  LT.lt k (OfNat.ofNat 3) → LT.lt l (OfNat.ofNat 3) → Coded.Merge _
+      (Coded.value (Coded.Phase.word Coded.A.row0 (Coded.pad k x)))
+      (Coded.value (Coded.Phase.word Coded.A.row0 (Coded.pad l y))) →
+  And (Eq k l) (Eq x y) :=
+  _
+
+theorem Coded.A.returns (w : Coded.Code) :
+  Eq (Coded.iterate _ (Coded.value (Coded.Phase.word Coded.A.row0 w)) (OfNat.ofNat 12))
+    (Coded.value
+      (Coded.Phase.word Coded.A.row0
+        (HAppend.hAppend (List.replicate (OfNat.ofNat 3) (OfNat.ofNat 0)) w))) :=
+  _
+
+theorem Coded.A.every_code (w : Coded.Code) :
+  Coded.Lychrel _ (Coded.value (Coded.Phase.word Coded.A.row0 w)) :=
+  _
+
+theorem Coded.A.arbitrarily_large (n : Nat) :
+  Exists (fun (m : Nat) => And (LT.lt n m) (Coded.Lychrel _ m)) :=
+  _
+
+theorem Coded.A.seed :
+  Coded.Lychrel _
+    (OfNat.ofNat
+      10562406153626495231675202857449647301439333323137209029556334995196586095043624230795) :=
+  _
+
+theorem Coded.B.disjoint :
+  forall {x y : Coded.Code} {k l : Nat},
+  Ne (List.head? x) (Option.some (OfNat.ofNat 0)) → Ne (List.head? y)
+      (Option.some (OfNat.ofNat 0)) →
+  LT.lt k (OfNat.ofNat 3) → LT.lt l (OfNat.ofNat 3) → Coded.Merge _
+      (Coded.value (Coded.Phase.word Coded.B.row0 (Coded.pad k x)))
+      (Coded.value (Coded.Phase.word Coded.B.row0 (Coded.pad l y))) →
+  And (Eq k l) (Eq x y) :=
+  _
+
+theorem Coded.B.returns (w : Coded.Code) :
+  Eq (Coded.iterate _ (Coded.value (Coded.Phase.word Coded.B.row0 w)) (OfNat.ofNat 12))
+    (Coded.value
+      (Coded.Phase.word Coded.B.row0
+        (HAppend.hAppend (List.replicate (OfNat.ofNat 3) (OfNat.ofNat 0)) w))) :=
+  _
+
+theorem Coded.B.every_code (w : Coded.Code) :
+  Coded.Lychrel _ (Coded.value (Coded.Phase.word Coded.B.row0 w)) :=
+  _
+
+theorem Coded.B.arbitrarily_large (n : Nat) :
+  Exists (fun (m : Nat) => And (LT.lt n m) (Coded.Lychrel _ m)) :=
+  _
+
+theorem Coded.B.seed :
+  Coded.Lychrel _
+    (OfNat.ofNat
+      381499168900832831713743391075864131317711358731459879216246480879360583174993850316211) :=
+  _
+
+theorem Coded.different_shells (x y : Coded.Code) :
+  Not
+    (Coded.Merge _ (Coded.value (Coded.Phase.word Coded.A.row0 x))
+      (Coded.value (Coded.Phase.word Coded.B.row0 y))) :=
+  _
+
+theorem EndpointGrowth.reset :
+  forall {b t r : Nat} {x z w : EndpointGrowth.Ends},
+  EndpointGrowth.Band b r → LT.lt (OfNat.ofNat 0) (EndpointGrowth.Ends.s x) → LT.lt
+      (EndpointGrowth.Ends.s x) (EndpointGrowth.small r) →
+  LT.lt (EndpointGrowth.Ends.q x) (HAdd.hAdd b (EndpointGrowth.Ends.s x)) → EndpointGrowth.Gap b x
+      z t →
+  EndpointGrowth.Jump b z w → LE.le (EndpointGrowth.square r) (EndpointGrowth.Ends.s w) :=
+  _
+
+theorem EndpointGrowth.finite_walk :
+  forall {b t g r : Nat} {x : EndpointGrowth.Ends},
+  EndpointGrowth.Band b r → EndpointGrowth.Walk b x t g → LT.lt (OfNat.ofNat 0)
+      (EndpointGrowth.Ends.s x) →
+  LE.le t
+    (HAdd.hAdd (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 3)) g)
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) r) (OfNat.ofNat 3))) :=
+  _
+
+theorem EndpointGrowth.length_growth :
+  forall {b r : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  EndpointGrowth.Band b r → (forall (n t : Nat),
+  LE.le (OfNat.ofNat 4) (List.length (Coded.digits _ n)) → LE.le t
+    (HAdd.hAdd
+      (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 3))
+        (HSub.hSub (List.length (Coded.digits _ (Coded.iterate _ n t)))
+          (List.length (Coded.digits _ n))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) r) (OfNat.ofNat 3)))) :=
+  _
+
+theorem EndpointGrowth.band_example :
+  forall {r : Nat},
+  LT.lt (OfNat.ofNat 0) r → And
+    (LT.lt (OfNat.ofNat 1)
+      (HSub.hSub (EndpointGrowth.top r) (HMul.hMul (OfNat.ofNat 3) (EndpointGrowth.square r))))
+    (EndpointGrowth.Band
+      (HSub.hSub (EndpointGrowth.top r) (HMul.hMul (OfNat.ofNat 3) (EndpointGrowth.square r))) r) :=
+  _
+
+theorem EndpointGrowth.all_positive :
+  forall {b r : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  EndpointGrowth.Band b r → (forall (n t : Nat),
+  LT.lt (OfNat.ofNat 0) n → LE.le t
+    (HAdd.hAdd
+      (HAdd.hAdd
+        (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 3))
+          (List.length (Coded.digits _ (Coded.iterate _ n t))))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) r) (OfNat.ofNat 3)))
+      (HSub.hSub (HPow.hPow b (OfNat.ofNat 3)) n))) :=
+  _
+
+theorem DyadicGrowth.reset :
+  forall {b t i j m : Nat} {x z w : EndpointGrowth.Ends},
+  DyadicGrowth.Interval b i j m → LT.lt (OfNat.ofNat 0) (EndpointGrowth.Ends.s x) → LT.lt
+      (EndpointGrowth.Ends.s x) (HPow.hPow (OfNat.ofNat 2) i) →
+  LT.lt (EndpointGrowth.Ends.q x) (HAdd.hAdd b (EndpointGrowth.Ends.s x)) → EndpointGrowth.Gap b x
+      z t →
+  EndpointGrowth.Jump b z w → LE.le (HPow.hPow (OfNat.ofNat 2) m) (EndpointGrowth.Ends.s w) :=
+  _
+
+theorem DyadicGrowth.finite_walk :
+  forall {b t g i j m : Nat} {x : EndpointGrowth.Ends},
+  DyadicGrowth.Interval b i j m → EndpointGrowth.Walk b x t g → LT.lt (OfNat.ofNat 0)
+      (EndpointGrowth.Ends.s x) →
+  LE.le (HMul.hMul (OfNat.ofNat 2) t)
+    (HAdd.hAdd (HMul.hMul (DyadicGrowth.rate i j m) g)
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) m)) :=
+  _
+
+theorem DyadicGrowth.length_growth :
+  forall {b i j m : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  DyadicGrowth.Interval b i j m → (forall (n t : Nat),
+  LE.le (OfNat.ofNat 4) (List.length (Coded.digits _ n)) → LE.le (HMul.hMul (OfNat.ofNat 2) t)
+    (HAdd.hAdd
+      (HMul.hMul (DyadicGrowth.rate i j m)
+        (HSub.hSub (List.length (Coded.digits _ (Coded.iterate _ n t)))
+          (List.length (Coded.digits _ n))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) m))) :=
+  _
+
+theorem DyadicGrowth.prior_band :
+  forall {b r : Nat},
+  EndpointGrowth.Band b r → And
+    (DyadicGrowth.Interval b r (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 1))
+      (HMul.hMul (OfNat.ofNat 2) r))
+    (And
+      (Eq
+        (DyadicGrowth.rate r (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 1))
+          (HMul.hMul (OfNat.ofNat 2) r))
+        (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 3))))
+      (Eq
+        (HAdd.hAdd
+          (HMul.hMul (OfNat.ofNat 2)
+            (HAdd.hAdd (HAdd.hAdd r (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 1)))
+              (OfNat.ofNat 2))) (HMul.hMul (OfNat.ofNat 2) r))
+        (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) r) (OfNat.ofNat 3))))) :=
+  _
+
+theorem DyadicGrowth.half_step :
+  forall {b j D : Nat},
+  LE.le (HAdd.hAdd j (OfNat.ofNat 3)) D → LT.lt (HPow.hPow (OfNat.ofNat 2) D)
+      (HAdd.hAdd b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd j (OfNat.ofNat 1)))) →
+  LE.le (HAdd.hAdd (HAdd.hAdd b (HPow.hPow (OfNat.ofNat 2) j)) (OfNat.ofNat 2))
+      (HPow.hPow (OfNat.ofNat 2) D) →
+  And (DyadicGrowth.Interval b (HSub.hSub (HSub.hSub D j) (OfNat.ofNat 2)) j (OfNat.ofNat 1))
+    (Eq (DyadicGrowth.rate (HSub.hSub (HSub.hSub D j) (OfNat.ofNat 2)) j (OfNat.ofNat 1))
+      (HSub.hSub (HMul.hMul (OfNat.ofNat 2) D) (OfNat.ofNat 1))) :=
+  _
+
+theorem DyadicGrowth.all_positive :
+  forall {b i j m : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  DyadicGrowth.Interval b i j m → (forall (n t : Nat),
+  LT.lt (OfNat.ofNat 0) n → LE.le (HMul.hMul (OfNat.ofNat 2) t)
+    (HAdd.hAdd
+      (HAdd.hAdd
+        (HMul.hMul (DyadicGrowth.rate i j m) (List.length (Coded.digits _ (Coded.iterate _ n t))))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) m))
+      (HMul.hMul (OfNat.ofNat 2) (HSub.hSub (HPow.hPow b (OfNat.ofNat 3)) n)))) :=
+  _
+
+theorem Ordinary.width_eq :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  Eq (Ordinary.width b n) (List.length (Coded.digits _ n)) :=
+  _
+
+theorem Ordinary.reversal :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  Eq (Ordinary.rev b n) (Coded.value (Coded.digits _ n)) :=
+  _
+
+theorem Ordinary.orbit_eq :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n t : Nat),
+  Eq (Ordinary.orbit b n t) (Coded.iterate _ n t) :=
+  _
+
+theorem Ordinary.palindrome :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  Iff (Eq n (Ordinary.rev b n)) (Eq (Coded.digits _ n) (List.reverse (Coded.digits _ n))) :=
+  _
+
+theorem Ordinary.equivalence :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (n : Nat),
+  Iff (Coded.Lychrel _ n)
+    (And (LT.lt (OfNat.ofNat 0) n)
+      (forall (t : Nat), Ne (Ordinary.orbit b n t) (Ordinary.rev b (Ordinary.orbit b n t)))) :=
+  _
+
+theorem Ordinary.ternary (t : Nat) :
+  let x : Nat := Ordinary.orbit (OfNat.ofNat 3) (OfNat.ofNat 381698223879930462812214215217) t;
+  Ne x (Ordinary.rev (OfNat.ofNat 3) x) :=
+  _
+
+theorem Ordinary.six_a (t : Nat) :
+  let x : Nat :=
+    Ordinary.orbit (OfNat.ofNat 6)
+      (OfNat.ofNat
+        10562406153626495231675202857449647301439333323137209029556334995196586095043624230795) t;
+  Ne x (Ordinary.rev (OfNat.ofNat 6) x) :=
+  _
+
+theorem Ordinary.six_b (t : Nat) :
+  let x : Nat :=
+    Ordinary.orbit (OfNat.ofNat 6)
+      (OfNat.ofNat
+        381499168900832831713743391075864131317711358731459879216246480879360583174993850316211) t;
+  Ne x (Ordinary.rev (OfNat.ofNat 6) x) :=
+  _
+
+theorem Ordinary.increasing :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  And (LT.lt (OfNat.ofNat 0) (Ordinary.orbit b n t))
+    (LT.lt (Ordinary.orbit b n t) (Ordinary.orbit b n (HAdd.hAdd t (OfNat.ofNat 1)))))) :=
+  _
+
+theorem Ordinary.growth :
+  forall {b i j m : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) m → LE.le m (HMul.hMul (OfNat.ofNat 2) i) →
+  LT.lt (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2)))
+      (HAdd.hAdd b (HMul.hMul (OfNat.ofNat 2) (HPow.hPow (OfNat.ofNat 2) j))) →
+  LE.le (HAdd.hAdd (HAdd.hAdd b (HPow.hPow (OfNat.ofNat 2) j)) (HPow.hPow (OfNat.ofNat 2) m))
+      (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) →
+  (forall (n t : Nat),
+  LT.lt (OfNat.ofNat 0) n → LE.le (HMul.hMul (OfNat.ofNat 2) t)
+    (HAdd.hAdd
+      (HAdd.hAdd
+        (HMul.hMul
+          (HSub.hSub (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) m)
+          (Ordinary.width b (Ordinary.orbit b n t)))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (HAdd.hAdd (HAdd.hAdd i j) (OfNat.ofNat 2))) m))
+      (HMul.hMul (OfNat.ofNat 2) (HSub.hSub (HPow.hPow b (OfNat.ofNat 3)) n)))) :=
+  _
+
+theorem OrbitCounts.count_zero (a c : Nat) :
+  Eq (OrbitCounts.count a c (OfNat.ofNat 0)) (OfNat.ofNat 1) :=
+  _
+
+theorem OrbitCounts.count_step (a c n : Nat) :
+  Eq (OrbitCounts.count a c (HAdd.hAdd n (OfNat.ofNat 1)))
+    (HAdd.hAdd
+      (HAdd.hAdd (OrbitCounts.count a c n)
+        (ite (LE.le a n) (OrbitCounts.count a c (HSub.hSub n a)) (OfNat.ofNat 0)))
+      (ite (LE.le c n) (OrbitCounts.count a c (HSub.hSub n c)) (OfNat.ofNat 0))) :=
+  _
+
+theorem OrbitCounts.ternary_count (n : Nat) :
+  Exists
+    (fun (xs : List Nat) =>
+    And (Eq (List.length xs) (OrbitCounts.count (OfNat.ofNat 21) (OfNat.ofNat 21) n))
+      (OrbitCounts.Describes (OfNat.ofNat 3)
+        (HAdd.hAdd (OfNat.ofNat 86) (HMul.hMul (OfNat.ofNat 2) n)) xs)) :=
+  _
+
+theorem OrbitCounts.six_count (n : Nat) :
+  Exists
+    (fun (xs : List Nat) =>
+    And
+      (Eq (List.length xs)
+        (HAdd.hAdd (OrbitCounts.count (OfNat.ofNat 2) (OfNat.ofNat 3) (HAdd.hAdd n (OfNat.ofNat 1)))
+          (OrbitCounts.count (OfNat.ofNat 2) (OfNat.ofNat 3) n)))
+      (OrbitCounts.Describes (OfNat.ofNat 6)
+        (HAdd.hAdd (OfNat.ofNat 112) (HMul.hMul (OfNat.ofNat 2) n)) xs)) :=
+  _
+
+theorem OrbitCounts.ternary_exponential (n : Nat) :
+  Exists
+    (fun (xs : List Nat) =>
+    And
+      (OrbitCounts.Describes (OfNat.ofNat 3)
+        (HAdd.hAdd (OfNat.ofNat 86) (HMul.hMul (OfNat.ofNat 2) n)) xs)
+      (LE.le (HPow.hPow (OfNat.ofNat 1136405) n)
+        (HMul.hMul (HMul.hMul (OfNat.ofNat 15) (HPow.hPow (OfNat.ofNat 1000000) n))
+          (List.length xs)))) :=
+  _
+
+theorem OrbitCounts.six_exponential (n : Nat) :
+  Exists
+    (fun (xs : List Nat) =>
+    And
+      (OrbitCounts.Describes (OfNat.ofNat 6)
+        (HAdd.hAdd (OfNat.ofNat 112) (HMul.hMul (OfNat.ofNat 2) n)) xs)
+      (LE.le (HPow.hPow (OfNat.ofNat 1618033) n)
+        (HMul.hMul (HPow.hPow (OfNat.ofNat 1000000) n) (List.length xs)))) :=
+  _
+
+theorem RunCertificate.split_correct :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (d : Nat) (w : Coded.Word b),
+  Eq (List.length w) (HPow.hPow (OfNat.ofNat 2) d) → Eq
+    (RunCertificate.splitReverse b d (Coded.value w)) (Coded.value (List.reverse w))) :=
+  _
+
+theorem RunCertificate.fixed_correct :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall {w d : Nat},
+  LE.le w (HPow.hPow (OfNat.ofNat 2) d) → (forall (x : Coded.Word b),
+  Eq (List.length x) w → Eq (RunCertificate.fixedReverse b d w (Coded.value x))
+    (Coded.value (List.reverse x)))) :=
+  _
+
+theorem RunCertificate.meaning :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall {p : RunCertificate.Row},
+  RunCertificate.Row.legal p b → (forall (k : Nat),
+  And (LT.lt (OfNat.ofNat 0) (RunCertificate.Row.num p b k))
+    (And (Ne (RunCertificate.Row.num p b k) (Ordinary.rev b (RunCertificate.Row.num p b k)))
+      (And
+        (Eq
+          (RunCertificate.Quad.eval (RunCertificate.Row.poly p b)
+            (HSub.hSub (HPow.hPow b k) (OfNat.ofNat 1)))
+          (HMul.hMul (HSub.hSub b (OfNat.ofNat 1)) (RunCertificate.Row.num p b k)))
+        (Eq
+          (RunCertificate.Quad.eval (RunCertificate.Row.poly (RunCertificate.Row.turn p b) b)
+            (HSub.hSub (HPow.hPow b k) (OfNat.ofNat 1)))
+          (HMul.hMul (HSub.hSub b (OfNat.ofNat 1))
+            (Ordinary.rev b (RunCertificate.Row.num p b k)))))))) :=
+  _
+
+theorem RunCertificate.traverse :
+  forall {b : Nat} {first x : RunCertificate.Row} {h : Nat} {xs : List RunCertificate.Row}
+    (hb : LT.lt (OfNat.ofNat 1) b),
+  RunCertificate.Row.legal first b → Eq (RunCertificate.chain b h first x xs) Bool.true →
+  (forall (k : Nat),
+  And
+    (Eq
+      (Coded.iterate _ (RunCertificate.Row.num x b k) (HAdd.hAdd (List.length xs) (OfNat.ofNat 1)))
+      (RunCertificate.Row.num first b (HAdd.hAdd k h)))
+    (forall (t : Nat),
+    LE.le t (List.length xs) → (let u : Nat := Coded.iterate _ (RunCertificate.Row.num x b k) t;
+    Ne u (Ordinary.rev b u)))) :=
+  _
+
+theorem RunCertificate.checked :
+  forall {b : Nat} {first : RunCertificate.Row} {h : Nat} {xs : List RunCertificate.Row}
+    (hb : LT.lt (OfNat.ofNat 1) b),
+  Eq (RunCertificate.chain b h first first xs) Bool.true → (forall (k : Nat),
+  Coded.Lychrel _ (RunCertificate.Row.num first b k)) :=
+  _
+
+theorem RunCertificate.prior :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) {x y : Nat},
+  And (LT.lt (OfNat.ofNat 0) x)
+      (And (Ne x (Ordinary.rev b x)) (Eq (HAdd.hAdd x (Ordinary.rev b x)) y)) →
+  Coded.Lychrel _ y → Coded.Lychrel _ x :=
+  _
+
+theorem PowerBases.period :
+  forall {b r : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (n : Nat),
+  PowerBases.segment _ (PowerBases.Frame.num (PowerBases.a b) b n)
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 4))
+    (PowerBases.Frame.num (PowerBases.a b) b (HAdd.hAdd n (OfNat.ofNat 1)))) :=
+  _
+
+theorem PowerBases.family :
+  forall {b r : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (n : Nat),
+  Coded.Lychrel _ (PowerBases.Frame.num (PowerBases.a b) b n)) :=
+  _
+
+theorem PowerBases.five_family :
+  forall {b r : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (j t u v w z : Nat),
+  Eq b (HMul.hMul t (HPow.hPow (OfNat.ofNat 2) j)) → Exists
+      (fun (x : Nat) => Eq t (HMul.hMul (OfNat.ofNat 2) x)) →
+  LT.lt (OfNat.ofNat 0) u → LT.lt v b → LT.lt w b → Eq
+      (HAdd.hAdd (HAdd.hAdd u z) (OfNat.ofNat 1)) t →
+  Eq (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd v w) t) (OfNat.ofNat 1)) (HMul.hMul (OfNat.ofNat 2) b) →
+  Coded.Lychrel _ (PowerBases.read b (PowerBases.five b u v w z))) :=
+  _
+
+theorem PowerBases.five_seed :
+  forall {b r : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → Coded.Lychrel _
+    (PowerBases.seed b) :=
+  _
+
+theorem PowerBases.entrance :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (Ordinary.orbit b (PowerBases.seed b) (OfNat.ofNat 2))
+    (PowerBases.Frame.num (PowerBases.a b) b (OfNat.ofNat 0)) :=
+  _
+
+theorem PowerBases.power_avoidance (r t : Nat) :
+  let b : Nat := HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1));
+  let u : Nat :=
+    Ordinary.orbit b
+      (HSub.hSub (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 4)) (HPow.hPow b (OfNat.ofNat 3)))
+        (OfNat.ofNat 2)) t;
+  Ne u (Ordinary.rev b u) :=
+  _
+
+theorem PowerBases.visits :
+  forall {b r : Nat},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (n : Nat),
+  Eq
+    (Ordinary.orbit b (PowerBases.seed b)
+      (HAdd.hAdd (OfNat.ofNat 2)
+        (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 4)) n)))
+    (PowerBases.Frame.num (PowerBases.a b) b n)) :=
+  _
+
+theorem PowerBases.sampled_width (r n : Nat) :
+  let b : Nat := HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1));
+  Eq
+    (Ordinary.width b
+      (Ordinary.orbit b
+        (HSub.hSub (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 4)) (HPow.hPow b (OfNat.ofNat 3)))
+          (OfNat.ofNat 2))
+        (HAdd.hAdd (OfNat.ofNat 2)
+          (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 4)) n))))
+    (HAdd.hAdd (OfNat.ofNat 7) (HMul.hMul (OfNat.ofNat 2) n)) :=
+  _
+
+theorem PowerBases.exact_width (r t : Nat) :
+  let b : Nat := HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1));
+  Eq
+    (Ordinary.width b
+      (Ordinary.orbit b
+        (HSub.hSub (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 4)) (HPow.hPow b (OfNat.ofNat 3)))
+          (OfNat.ofNat 2)) (HAdd.hAdd (OfNat.ofNat 2) t)))
+    (HAdd.hAdd (OfNat.ofNat 7) (HDiv.hDiv t (HAdd.hAdd r (OfNat.ofNat 2)))) :=
+  _
+
+theorem PowerAncestors.even_ancestors :
+  forall {b n : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → LT.lt
+      (OfNat.ofNat 0) n →
+  (forall (t : Nat),
+  Iff (Eq (Ordinary.orbit b n t) (PowerBases.Frame.num (PowerBases.a b) b (OfNat.ofNat 0)))
+    (PowerAncestors.layer b t n)) :=
+  _
+
+theorem PowerAncestors.ancestors :
+  forall {b n r : Nat},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → LT.lt (OfNat.ofNat 0) n →
+  (forall (t : Nat),
+  Iff (Eq (Ordinary.orbit b n t) (PowerBases.Frame.num (PowerBases.a b) b (OfNat.ofNat 0)))
+    (PowerAncestors.layer b t n)) :=
+  _
+
+theorem PowerAncestors.safe :
+  forall {b n t r : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → PowerAncestors.layer b t n →
+  Coded.Lychrel _ n :=
+  _
+
+theorem PowerAncestors.depth :
+  forall {b n t r : Nat},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → PowerAncestors.layer b t n →
+  LE.le t (HAdd.hAdd r (OfNat.ofNat 2)) :=
+  _
+
+theorem PowerAncestors.minimum (r : Nat) :
+  let b : Nat := HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1));
+  let s : Nat :=
+    HSub.hSub (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 4)) (HPow.hPow b (OfNat.ofNat 3)))
+      (OfNat.ofNat 2);
+  let goal : Nat :=
+    PowerBases.read b
+      (List.cons (OfNat.ofNat 1)
+        (List.cons (OfNat.ofNat 0)
+          (List.cons (HSub.hSub b (OfNat.ofNat 1))
+            (List.cons (HSub.hSub b (OfNat.ofNat 2))
+              (List.cons (HSub.hSub b (OfNat.ofNat 1))
+                (List.cons (OfNat.ofNat 0) (List.cons (OfNat.ofNat 0) List.nil)))))));
+  And (LT.lt (OfNat.ofNat 0) s)
+    (And (Eq (Ordinary.orbit b s (OfNat.ofNat 2)) goal)
+      (forall (n t : Nat),
+      LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t) goal → And (LE.le s n)
+        (And (LE.le t (HAdd.hAdd r (OfNat.ofNat 2)))
+          (forall (i : Nat),
+          Ne (Ordinary.orbit b n i) (Ordinary.rev b (Ordinary.orbit b n i)))))) :=
+  _
+
+theorem PowerCount.five_length (b t : Nat) :
+  Eq (List.length (PowerCount.fives b t)) (HMul.hMul (HSub.hSub t (OfNat.ofNat 1)) t) :=
+  _
+
+theorem PowerCount.six_length (b : Nat) :
+  Eq (List.length (PowerCount.sixes b))
+    (HMul.hMul b (HPow.hPow (HSub.hSub b (OfNat.ofNat 1)) (OfNat.ofNat 2))) :=
+  _
+
+theorem PowerCount.first_length :
+  forall {q : Nat} (b k : Nat),
+  LT.lt (OfNat.ofNat 0) q → Eq
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (List.length (PowerCount.firstFive b q k)))
+        (HPow.hPow q (OfNat.ofNat 2)))
+      (HMul.hMul (OfNat.ofNat 3) (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) k))))
+    (HAdd.hAdd (HPow.hPow (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) k)) (OfNat.ofNat 2))
+      (HMul.hMul (OfNat.ofNat 3) q)) :=
+  _
+
+theorem PowerCount.all_unique :
+  forall {b m q : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) → Eq
+      (HMod.hMod q (OfNat.ofNat 2)) (OfNat.ofNat 1) →
+  List.Nodup (PowerCount.allInputs b q m) :=
+  _
+
+theorem PowerCount.all_mem :
+  forall {b n m q : Nat},
+  Eq b (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) → Eq (HMod.hMod q (OfNat.ofNat 2))
+      (OfNat.ofNat 1) →
+  Iff (Membership.mem (PowerCount.allInputs b q m) n)
+    (Exists (fun (t : Nat) => PowerAncestors.layer b t n)) :=
+  _
+
+theorem PowerCount.all_length :
+  forall {b m q : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) → Eq
+      (HMod.hMod q (OfNat.ofNat 2)) (OfNat.ofNat 1) →
+  Eq
+    (HAdd.hAdd
+      (HAdd.hAdd
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (List.length (PowerCount.allInputs b q m)))
+          (HMul.hMul (OfNat.ofNat 2) (HPow.hPow b (OfNat.ofNat 2)))) (HMul.hMul (OfNat.ofNat 3) b))
+      (HPow.hPow q (OfNat.ofNat 2)))
+    (HAdd.hAdd (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (HPow.hPow b (OfNat.ofNat 3))) (OfNat.ofNat 3))
+      (HMul.hMul (OfNat.ofNat 3) q)) :=
+  _
+
+theorem PowerCount.even_count :
+  forall {b m q : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → Eq b
+      (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) →
+  Eq (HMod.hMod q (OfNat.ofNat 2)) (OfNat.ofNat 1) → (let l : List Nat :=
+    PowerCount.allInputs b q m;
+  let goal : Nat :=
+    PowerBases.read b
+      (List.cons (OfNat.ofNat 1)
+        (List.cons (OfNat.ofNat 0)
+          (List.cons (HSub.hSub b (OfNat.ofNat 1))
+            (List.cons (HSub.hSub b (OfNat.ofNat 2))
+              (List.cons (HSub.hSub b (OfNat.ofNat 1))
+                (List.cons (OfNat.ofNat 0) (List.cons (OfNat.ofNat 0) List.nil)))))));
+  And (List.Nodup l)
+    (And
+      (Eq
+        (HAdd.hAdd
+          (HAdd.hAdd
+            (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (List.length l))
+              (HMul.hMul (OfNat.ofNat 2) (HPow.hPow b (OfNat.ofNat 2))))
+            (HMul.hMul (OfNat.ofNat 3) b)) (HPow.hPow q (OfNat.ofNat 2)))
+        (HAdd.hAdd
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (HPow.hPow b (OfNat.ofNat 3))) (OfNat.ofNat 3))
+          (HMul.hMul (OfNat.ofNat 3) q)))
+      (And
+        (forall (n : Nat),
+        Iff (Membership.mem l n)
+          (And (LT.lt (OfNat.ofNat 0) n)
+            (Exists (fun (t : Nat) => Eq (Ordinary.orbit b n t) goal))))
+        (And (Membership.mem l (PowerBases.seed b))
+          (forall (n : Nat), Membership.mem l n → LE.le (PowerBases.seed b) n))))) :=
+  _
+
+theorem PowerCount.exact_count (r : Nat) :
+  let b : Nat := HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1));
+  let l : List Nat := PowerCount.allInputs b (OfNat.ofNat 1) (HAdd.hAdd r (OfNat.ofNat 1));
+  let goal : Nat :=
+    PowerBases.read b
+      (List.cons (OfNat.ofNat 1)
+        (List.cons (OfNat.ofNat 0)
+          (List.cons (HSub.hSub b (OfNat.ofNat 1))
+            (List.cons (HSub.hSub b (OfNat.ofNat 2))
+              (List.cons (HSub.hSub b (OfNat.ofNat 1))
+                (List.cons (OfNat.ofNat 0) (List.cons (OfNat.ofNat 0) List.nil)))))));
+  And (List.Nodup l)
+    (And
+      (Eq
+        (HAdd.hAdd
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (List.length l))
+            (HMul.hMul (OfNat.ofNat 2) (HPow.hPow b (OfNat.ofNat 2))))
+          (HMul.hMul (OfNat.ofNat 3) b))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) (HPow.hPow b (OfNat.ofNat 3))) (OfNat.ofNat 5)))
+      (And
+        (forall (n : Nat),
+        Iff (Membership.mem l n)
+          (And (LT.lt (OfNat.ofNat 0) n)
+            (Exists (fun (t : Nat) => Eq (Ordinary.orbit b n t) goal))))
+        (forall (n : Nat),
+        Membership.mem l n → (forall (t : Nat),
+        Ne (Ordinary.orbit b n t) (Ordinary.rev b (Ordinary.orbit b n t)))))) :=
+  _
+
+theorem EvenEntrance.witness :
+  forall {b m q : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) → Eq
+      (HMod.hMod q (OfNat.ofNat 2)) (OfNat.ofNat 1) →
+  LT.lt (OfNat.ofNat 1) q → And
+    (PowerAncestors.layer b (HAdd.hAdd m (OfNat.ofNat 2)) (EvenEntrance.mirror b q))
+    (And (EvenEntrance.visitsA b (EvenEntrance.mirror b q))
+      (Eq (EvenEntrance.mirror b q) (Ordinary.rev b (EvenEntrance.mirror b q)))) :=
+  _
+
+theorem EvenEntrance.only_mirror :
+  forall {b n m q t : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → Eq b
+      (HMul.hMul q (HPow.hPow (OfNat.ofNat 2) m)) →
+  Eq (HMod.hMod q (OfNat.ofNat 2)) (OfNat.ofNat 1) → PowerAncestors.layer b t n → Eq n
+      (Ordinary.rev b n) →
+  And (LT.lt (OfNat.ofNat 1) q)
+    (And (Eq t (HAdd.hAdd m (OfNat.ofNat 2))) (Eq n (EvenEntrance.mirror b q))) :=
+  _
+
+theorem EvenEntrance.no_mirror_iff :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Iff
+    (forall (n : Nat), EvenEntrance.visitsA b n → Ne n (Ordinary.rev b n))
+    (Exists (fun (r : Nat) => Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))))) :=
+  _
+
+theorem EvenEntrance.all_safe_iff :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Iff
+    (forall (n : Nat),
+    EvenEntrance.visitsA b n → (forall (t : Nat),
+    Ne (Ordinary.orbit b n t) (Ordinary.rev b (Ordinary.orbit b n t))))
+    (Exists (fun (r : Nat) => Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))))) :=
+  _
+
+theorem EvenEntrance.survival :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → EvenEntrance.visitsA b n → Iff
+    (Coded.Lychrel _ n)
+    (And (Ne n (Ordinary.rev b n))
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem EvenEntrance.decimal_first :
+  forall {n t : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit (OfNat.ofNat 10) n t) (OfNat.ofNat 1098900) → Ne
+      n (OfNat.ofNat 27972) →
+  And
+    (Eq (Ordinary.orbit (OfNat.ofNat 10) n (HAdd.hAdd t (OfNat.ofNat 10))) (OfNat.ofNat 4964444694))
+    (forall (i : Nat),
+    LT.lt i (HAdd.hAdd t (OfNat.ofNat 10)) → Ne (Ordinary.orbit (OfNat.ofNat 10) n i)
+      (Ordinary.rev (OfNat.ofNat 10) (Ordinary.orbit (OfNat.ofNat 10) n i))) :=
+  _
+
+theorem EvenEntrance.decimal :
+  let l : List Nat := PowerCount.allInputs (OfNat.ofNat 10) (OfNat.ofNat 5) (OfNat.ofNat 1);
+  And (List.Nodup l)
+    (And (Eq (List.length l) (OfNat.ofNat 921))
+      (And
+        (forall (n : Nat),
+        Iff (Membership.mem l n)
+          (And (LT.lt (OfNat.ofNat 0) n)
+            (Exists
+              (fun (t : Nat) => Eq (Ordinary.orbit (OfNat.ofNat 10) n t) (OfNat.ofNat 1098900)))))
+        (And
+          (And (Membership.mem l (OfNat.ofNat 10998))
+            (forall (n : Nat), Membership.mem l n → LE.le (OfNat.ofNat 10998) n))
+          (And
+            (forall (n : Nat),
+            Iff (And (Membership.mem l n) (Eq n (Ordinary.rev (OfNat.ofNat 10) n)))
+              (Eq n (OfNat.ofNat 27972)))
+            (forall (n : Nat),
+            Membership.mem l n → Exists
+              (fun (i : Nat) =>
+              And (LE.le i (OfNat.ofNat 13))
+                (Eq (Ordinary.orbit (OfNat.ofNat 10) n i) (OfNat.ofNat 4964444694)))))))) :=
+  _
+
+theorem EntranceTensor.membership :
+  forall {b u v w z c : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  PowerAncestors.canonical b
+      (List.cons u (List.cons v (List.cons c (List.cons w (List.cons z List.nil))))) →
+  Iff
+    (EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons u (List.cons v (List.cons c (List.cons w (List.cons z List.nil)))))))
+    (And (Eq c (HSub.hSub b (OfNat.ofNat 1))) (EntranceTensor.paired b u z v w)) :=
+  _
+
+theorem EntranceTensor.paired_factor (b u z v w : Nat) :
+  Iff (EntranceTensor.paired b u z v w)
+    (Exists
+      (fun (t : Nat) =>
+      And (EntranceTensor.level b t)
+        (And (Eq (HAdd.hAdd (HAdd.hAdd u z) (OfNat.ofNat 1)) t)
+          (Eq (HAdd.hAdd (HAdd.hAdd (HAdd.hAdd v w) t) (OfNat.ofNat 1))
+            (HMul.hMul (OfNat.ofNat 2) b))))) :=
+  _
+
+theorem EntranceTensor.paired_minor :
+  forall {b t s : Nat},
+  EntranceTensor.level b s → EntranceTensor.level b t → And
+    (PowerAncestors.canonical b
+      (List.cons (OfNat.ofNat 1)
+        (List.cons (HSub.hSub b (OfNat.ofNat 1))
+          (List.cons (HSub.hSub b (OfNat.ofNat 1))
+            (List.cons (HSub.hSub b t) (List.cons (HSub.hSub s (OfNat.ofNat 2)) List.nil))))))
+    (Iff
+      (EntranceTensor.paired b (OfNat.ofNat 1) (HSub.hSub s (OfNat.ofNat 2))
+        (HSub.hSub b (OfNat.ofNat 1)) (HSub.hSub b t)) (Eq s t)) :=
+  _
+
+theorem EntranceTensor.level_count :
+  forall {b k m : Nat},
+  Eq (HMod.hMod k (OfNat.ofNat 2)) (OfNat.ofNat 1) → Eq b
+      (HMul.hMul k (HPow.hPow (OfNat.ofNat 2) m)) →
+  And (List.Nodup (EntranceTensor.levels k m))
+    (And
+      (Eq (List.length (EntranceTensor.levels k m))
+        (ite (Eq k (OfNat.ofNat 1)) m (HAdd.hAdd m (OfNat.ofNat 1))))
+      (forall (t : Nat),
+      Iff (Membership.mem (EntranceTensor.levels k m) t) (EntranceTensor.level b t))) :=
+  _
+
+theorem EntranceTensor.natural_cut :
+  forall {b : Nat} {p q : EntranceTensor.Pair},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  EntranceTensor.axis b p → EntranceTensor.axis b q → Iff
+    (EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons (Prod.fst p)
+          (List.cons (Prod.snd p)
+            (List.cons (HSub.hSub b (OfNat.ofNat 1))
+              (List.cons (HSub.hSub (HSub.hSub b (OfNat.ofNat 1)) (Prod.snd q))
+                (List.cons (HSub.hSub (HSub.hSub b (OfNat.ofNat 1)) (Prod.fst q)) List.nil)))))))
+    (EntranceTensor.entry b p q) :=
+  _
+
+theorem EntranceTensor.half_block :
+  forall {h : Nat} {p q : EntranceTensor.Pair},
+  LT.lt (OfNat.ofNat 0) h → EntranceTensor.axis (HMul.hMul (OfNat.ofNat 2) h) p →
+  EntranceTensor.axis (HMul.hMul (OfNat.ofNat 2) h) q → Iff
+    (EntranceTensor.entry (HMul.hMul (OfNat.ofNat 2) h) p q)
+    (Or (Eq p q)
+      (And (LT.lt (Prod.fst p) h)
+        (And (LE.le h (Prod.snd p))
+          (And (LT.lt h (Prod.fst q))
+            (And (LT.lt (Prod.snd q) h)
+              (EntranceTensor.entry h (Prod.mk (Prod.fst p) (HSub.hSub (Prod.snd p) h))
+                (Prod.mk (HSub.hSub (Prod.fst q) h) (Prod.snd q)))))))) :=
+  _
+
+theorem EntranceTensor.full_axis (b : Nat) :
+  And (List.Nodup (EntranceTensor.enumeration b))
+    (Eq (List.length (EntranceTensor.enumeration b)) (HMul.hMul (HSub.hSub b (OfNat.ofNat 1)) b)) :=
+  _
+
+theorem EntranceTensor.independent :
+  forall {h : Nat} {K : Type 0} [inst._@.EntranceTensor.1859393351._hygCtx._hyg.13 : Zero K]
+    [inst._@.EntranceTensor.1859393351._hygCtx._hyg.16 : Add K],
+  LT.lt (OfNat.ofNat 0) h → (forall (x : K), Eq (HAdd.hAdd (OfNat.ofNat 0) x) x) → (forall (x :
+        K),
+    Eq (HAdd.hAdd x (OfNat.ofNat 0)) x) →
+  (forall (f : EntranceTensor.Pair → K),
+  (forall (q : EntranceTensor.Pair),
+    EntranceTensor.axis (HMul.hMul (OfNat.ofNat 2) h) q → Eq
+      (EntranceTensor.combination (HMul.hMul (OfNat.ofNat 2) h) f q
+        (EntranceTensor.enumeration (HMul.hMul (OfNat.ofNat 2) h))) (OfNat.ofNat 0)) →
+  (forall (q : EntranceTensor.Pair),
+  EntranceTensor.axis (HMul.hMul (OfNat.ofNat 2) h) q → Eq (f q) (OfNat.ofNat 0))) :=
+  _
+
+theorem Mersenne.covers :
+  forall {b d n t : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  Mersenne.cover b d n :=
+  _
+
+theorem Mersenne.chain_hit :
+  forall {b d x m u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  LT.lt (OfNat.ofNat 0) x → Eq (HAdd.hAdd d (OfNat.ofNat 1))
+      (HMul.hMul (HAdd.hAdd x (OfNat.ofNat 1)) (HPow.hPow (OfNat.ofNat 2) m)) →
+  Eq (HAdd.hAdd u r) x → Eq (HAdd.hAdd v q) (HMul.hMul (OfNat.ofNat 2) d) → Eq
+      (HAdd.hAdd (HAdd.hAdd w p) x) (HMul.hMul (OfNat.ofNat 4) d) →
+  Eq
+    (Ordinary.orbit b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))))
+      (HAdd.hAdd m (OfNat.ofNat 2))) (PowerBases.read b (PowerAncestors.start b)) :=
+  _
+
+theorem Mersenne.short_times :
+  forall {b n m : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HAdd.hAdd b (OfNat.ofNat 1))
+      (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd m (OfNat.ofNat 2))) →
+  Mersenne.short b (HDiv.hDiv b (OfNat.ofNat 2)) n → Exists
+    (fun (t : Nat) =>
+    And (LE.le (HAdd.hAdd m (OfNat.ofNat 4)) t)
+      (And (LE.le t (HAdd.hAdd m (OfNat.ofNat 6)))
+        (Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b))))) :=
+  _
+
+theorem Mersenne.short_iff :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (n : Nat),
+  Iff (And (EvenEntrance.visitsA b n) (LT.lt n (HPow.hPow b (OfNat.ofNat 4))))
+    (And
+      (Exists
+        (fun (m : Nat) =>
+        Eq (HAdd.hAdd b (OfNat.ofNat 1)) (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd m (OfNat.ofNat 2)))))
+      (Mersenne.short b (HDiv.hDiv b (OfNat.ofNat 2)) n))) :=
+  _
+
+theorem Mersenne.least :
+  forall {b m : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HAdd.hAdd b (OfNat.ofNat 1))
+      (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd m (OfNat.ofNat 2))) →
+  (let s : Nat :=
+    PowerBases.read b
+      (List.cons (OfNat.ofNat 1)
+        (List.cons (HDiv.hDiv b (OfNat.ofNat 2))
+          (List.cons (HSub.hSub b (OfNat.ofNat 2)) List.nil)));
+  And (LT.lt (OfNat.ofNat 0) s)
+    (And (LT.lt s (HPow.hPow b (OfNat.ofNat 3)))
+      (And
+        (Eq (Ordinary.orbit b s (HAdd.hAdd m (OfNat.ofNat 6)))
+          (PowerBases.read b (PowerAncestors.start b)))
+        (forall (n : Nat), EvenEntrance.visitsA b n → LE.le s n)))) :=
+  _
+
+theorem Mersenne.existence :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Iff
+    (Exists
+      (fun (n : Nat) => And (EvenEntrance.visitsA b n) (LT.lt n (HPow.hPow b (OfNat.ofNat 4)))))
+    (Exists
+      (fun (m : Nat) =>
+      Eq (HAdd.hAdd b (OfNat.ofNat 1))
+        (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd m (OfNat.ofNat 2))))) :=
+  _
+
+theorem Mersenne.early :
+  forall {b n : Nat},
+  LT.lt (OfNat.ofNat 1) b → EvenEntrance.visitsA b n → LT.lt n (HPow.hPow b (OfNat.ofNat 3)) →
+  Or (Eq n (Ordinary.rev b n))
+    (Eq (Ordinary.orbit b n (OfNat.ofNat 1))
+      (Ordinary.rev b (Ordinary.orbit b n (OfNat.ofNat 1)))) :=
+  _
+
+theorem Mersenne.sizes :
+  forall {b d : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → And
+    (Eq (List.length (Mersenne.triples d)) b)
+    (And
+      (Eq (List.length (Mersenne.fours d))
+        (HAdd.hAdd (HAdd.hAdd (HMul.hMul d b) (HMul.hMul (OfNat.ofNat 3) d)) (OfNat.ofNat 1)))
+      (Eq
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (List.length (Mersenne.inputs b d))) (OfNat.ofNat 1))
+        (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 2)) (HMul.hMul (OfNat.ofNat 4) b)))) :=
+  _
+
+theorem Mersenne.exact_count :
+  forall {b m : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HAdd.hAdd b (OfNat.ofNat 1))
+      (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd m (OfNat.ofNat 2))) →
+  Exists
+    (fun (ns : List Nat) =>
+    And (List.Nodup ns)
+      (And
+        (forall (n : Nat),
+        Iff (Membership.mem ns n)
+          (And (EvenEntrance.visitsA b n) (LT.lt n (HPow.hPow b (OfNat.ofNat 4)))))
+        (Eq (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (List.length ns)) (OfNat.ofNat 1))
+          (HAdd.hAdd (HPow.hPow b (OfNat.ofNat 2)) (HMul.hMul (OfNat.ofNat 4) b))))) :=
+  _
+
+theorem SixDigits.backward :
+  forall {b d t x y z X Y Z : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → LT.lt (OfNat.ofNat 0) x →
+  Mersenne.sameSix b x y z X Y Z → SixDigits.Row d t X Y Z → SixDigits.Row d
+    (HAdd.hAdd t (OfNat.ofNat 1)) x y z :=
+  _
+
+theorem SixDigits.forward :
+  forall {b d t x y z X Y Z : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → LT.lt (OfNat.ofNat 0) x → And
+      (LE.le Y (HMul.hMul (OfNat.ofNat 4) d)) (LE.le Z (HMul.hMul (OfNat.ofNat 4) d)) →
+  Mersenne.sameSix b x y z X Y Z → SixDigits.Row d (HAdd.hAdd t (OfNat.ofNat 2)) x y z →
+  SixDigits.Row d (HAdd.hAdd t (OfNat.ofNat 1)) X Y Z :=
+  _
+
+theorem SixDigits.odd_rows :
+  forall {b d u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  (forall (t : Nat),
+  Iff
+    (Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u
+            (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+      (PowerBases.read b (PowerAncestors.start b)))
+    (SixDigits.Row d t (HAdd.hAdd u r) (HAdd.hAdd v q) (HAdd.hAdd w p))) :=
+  _
+
+theorem SixDigits.even_rows :
+  forall {b u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) →
+  PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  (forall (t : Nat),
+  Iff
+    (Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u
+            (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+      (PowerBases.read b (PowerAncestors.start b)))
+    (And (Eq t (OfNat.ofNat 1))
+      (And (Eq (HAdd.hAdd u r) b)
+        (And (Eq (HAdd.hAdd (HAdd.hAdd v q) (OfNat.ofNat 1)) b)
+          (Eq (HAdd.hAdd (HAdd.hAdd w p) (OfNat.ofNat 2)) b))))) :=
+  _
+
+theorem SixDigits.membership :
+  forall {b u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  Iff
+    (EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))))
+    (SixDigits.accepted b (HAdd.hAdd u r) (HAdd.hAdd v q) (HAdd.hAdd w p)) :=
+  _
+
+theorem SixDigits.signal :
+  forall {b x y z : Nat},
+  SixDigits.accepted b x y z → Or
+    (And (Eq x b) (And (Eq (HAdd.hAdd y (OfNat.ofNat 1)) b) (Eq (HAdd.hAdd z (OfNat.ofNat 2)) b)))
+    (LT.lt (HMul.hMul (OfNat.ofNat 2) x) b) :=
+  _
+
+theorem SixDigits.tag_bound :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → LE.le (HMul.hMul (OfNat.ofNat 2) (List.length (SixDigits.tags b)))
+    (HMul.hMul (OfNat.ofNat 5) (HSub.hSub b (OfNat.ofNat 1))) :=
+  _
+
+theorem SixDigits.paired_factor :
+  forall {b u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  Iff
+    (EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))))
+    (Exists
+      (fun (a : Prod Nat Nat) =>
+      And (Membership.mem (SixDigits.tags b) a)
+        (And (Eq a (Prod.mk u (HAdd.hAdd v q)))
+          (SixDigits.accepted b (HAdd.hAdd (Prod.fst a) r) (Prod.snd a) (HAdd.hAdd w p))))) :=
+  _
+
+theorem SixDigits.paired_minor :
+  forall {b u v : Nat},
+  LT.lt (OfNat.ofNat 1) b → And (LE.le (OfNat.ofNat 1) u) (LT.lt u b) → And
+      (LE.le (OfNat.ofNat 1) v) (LT.lt v b) →
+  Iff
+    (EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons (OfNat.ofNat 0)
+            (List.cons (OfNat.ofNat 0)
+              (List.cons (HSub.hSub b (OfNat.ofNat 2))
+                (List.cons (HSub.hSub b (OfNat.ofNat 1)) (List.cons (HSub.hSub b v) List.nil))))))))
+    (Eq u v) :=
+  _
+
+theorem SixDigits.natural_cut :
+  forall {b : Nat} {a c : SixDigits.Triple},
+  LT.lt (OfNat.ofNat 1) b → SixDigits.axis b a → SixDigits.axis b c → SixDigits.entry b a
+      c →
+  Or (Eq a c)
+    (And (LT.lt (HMul.hMul (OfNat.ofNat 2) (Prod.fst (Prod.fst a))) b)
+      (LT.lt b (HMul.hMul (OfNat.ofNat 2) (Prod.fst (Prod.fst c))))) :=
+  _
+
+theorem SixDigits.full_axis (b : Nat) :
+  And (List.Nodup (SixDigits.indices b))
+    (And
+      (Eq (List.length (SixDigits.indices b))
+        (HMul.hMul b (HPow.hPow (HSub.hSub b (OfNat.ofNat 1)) (OfNat.ofNat 2))))
+      (forall (a : SixDigits.Triple),
+      Iff (Membership.mem (SixDigits.indices b) a) (SixDigits.axis b a))) :=
+  _
+
+theorem SixDigits.independent :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (use : SixDigits.Triple → Sort 0),
+  (forall (a : SixDigits.Triple), use a → Membership.mem (SixDigits.indices b) a) → Exists
+      (fun (a : SixDigits.Triple) => use a) →
+  Exists
+    (fun (c : SixDigits.Triple) =>
+    And (Membership.mem (SixDigits.indices b) c)
+      (And (use c)
+        (forall (a : SixDigits.Triple), use a → Iff (SixDigits.entry b a c) (Eq a c))))) :=
+  _
+
+theorem VanLandingham.strict_iff :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  Iff (Coded.Lychrel _ n) (And (VanLandingham.Lychrel b n) (Ne n (Ordinary.rev b n))) :=
+  _
+
+theorem VanLandingham.of_strict :
+  forall {b n : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Coded.Lychrel _ n → VanLandingham.Lychrel b n :=
+  _
+
+theorem VanLandingham.next_iff :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → Iff (VanLandingham.Lychrel b n)
+    (Coded.Lychrel _ (HAdd.hAdd n (Ordinary.rev b n))) :=
+  _
+
+theorem VanLandingham.survival_iff :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → EvenEntrance.visitsA b n → Iff
+    (VanLandingham.Lychrel b n) (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b))) :=
+  _
+
+theorem VanLandingham.odd_obstruction :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 1) → (let d : Nat :=
+    HDiv.hDiv b (OfNat.ofNat 2);
+  let x : Nat :=
+    PowerBases.read b
+      (List.cons d
+        (List.cons d
+          (List.cons d (List.cons (OfNat.ofNat 0) (List.cons (OfNat.ofNat 0) List.nil)))));
+  And (EvenEntrance.visitsA b x) (VanLandingham.First b x (OfNat.ofNat 1))) :=
+  _
+
+theorem VanLandingham.all_iff :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  Iff (forall (n : Nat), EvenEntrance.visitsA b n → VanLandingham.Lychrel b n)
+    (And (Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0))
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem VanLandingham.first_after :
+  forall {b n t i : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq (HMod.hMod b (OfNat.ofNat 2)) (OfNat.ofNat 0) → LT.lt
+      (OfNat.ofNat 0) n →
+  Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)) → VanLandingham.First b
+      (PowerBases.read b (PowerAncestors.start b)) i →
+  VanLandingham.First b n (HAdd.hAdd t i) :=
+  _
+
+theorem VanLandingham.decimal_first :
+  forall {n t : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit (OfNat.ofNat 10) n t) (OfNat.ofNat 1098900) → And
+    (VanLandingham.First (OfNat.ofNat 10) n (HAdd.hAdd t (OfNat.ofNat 10)))
+    (Eq (Ordinary.orbit (OfNat.ofNat 10) n (HAdd.hAdd t (OfNat.ofNat 10)))
+      (OfNat.ofNat 4964444694)) :=
+  _
+
+theorem Repdigits.drain :
+  forall {b r : Nat} {hb : LT.lt (OfNat.ofNat 1) b},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (k n : Nat),
+  PowerBases.segment _ (PowerBases.Frame.num (Repdigits.wide b k) b n)
+    (HMul.hMul (HAdd.hAdd r (OfNat.ofNat 2)) k)
+    (PowerBases.Frame.num (PowerBases.a b) b (HAdd.hAdd n k))) :=
+  _
+
+theorem Repdigits.merge :
+  forall {b r : Nat},
+  LT.lt (OfNat.ofNat 3) b → Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) →
+  (forall (k : Nat),
+  Eq
+    (Ordinary.orbit b (HSub.hSub (HPow.hPow b (HAdd.hAdd k (OfNat.ofNat 4))) (OfNat.ofNat 1))
+      (HAdd.hAdd (OfNat.ofNat 3)
+        (HMul.hMul (HAdd.hAdd r (OfNat.ofNat 2)) (HAdd.hAdd k (OfNat.ofNat 1)))))
+    (Ordinary.orbit b (PowerBases.seed b)
+      (HAdd.hAdd (OfNat.ofNat 2)
+        (HMul.hMul (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) r) (OfNat.ofNat 4))
+          (HAdd.hAdd k (OfNat.ofNat 1)))))) :=
+  _
+
+theorem Repdigits.long :
+  forall {b r : Nat},
+  LT.lt (OfNat.ofNat 3) b → Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) →
+  (forall (k : Nat),
+  VanLandingham.Lychrel b
+    (HSub.hSub (HPow.hPow b (HAdd.hAdd k (OfNat.ofNat 4))) (OfNat.ofNat 1))) :=
+  _
+
+theorem Repdigits.binary (k : Nat) :
+  VanLandingham.First (OfNat.ofNat 2)
+    (HSub.hSub (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd k (OfNat.ofNat 1))) (OfNat.ofNat 1))
+    (OfNat.ofNat 2) :=
+  _
+
+theorem Repdigits.single_digit :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → Ne b (OfNat.ofNat 3) → VanLandingham.First b
+    (HSub.hSub (HPow.hPow b (OfNat.ofNat 1)) (OfNat.ofNat 1)) (OfNat.ofNat 2) :=
+  _
+
+theorem Repdigits.two_digits :
+  forall {b r : Nat},
+  LT.lt (OfNat.ofNat 3) b → Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) →
+  VanLandingham.First b (HSub.hSub (HPow.hPow b (OfNat.ofNat 2)) (OfNat.ofNat 1))
+    (HAdd.hAdd r (OfNat.ofNat 4)) :=
+  _
+
+theorem Repdigits.three_digits :
+  forall {b r : Nat},
+  LT.lt (OfNat.ofNat 3) b → Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) →
+  VanLandingham.First b (HSub.hSub (HPow.hPow b (OfNat.ofNat 3)) (OfNat.ofNat 1))
+    (HAdd.hAdd r (OfNat.ofNat 4)) :=
+  _
+
+theorem Repdigits.classification :
+  forall {b r : Nat},
+  Eq b (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd r (OfNat.ofNat 1))) → (forall (l : Nat),
+  Iff (VanLandingham.Lychrel b (HSub.hSub (HPow.hPow b l) (OfNat.ofNat 1)))
+    (And (LE.le (OfNat.ofNat 4) b) (LE.le (OfNat.ofNat 4) l))) :=
+  _
+
+theorem Repdigits.not_strict :
+  forall {b : Nat} (hb : LT.lt (OfNat.ofNat 1) b) (k : Nat),
+  Not (Coded.Lychrel _ (HSub.hSub (HPow.hPow b (HAdd.hAdd k (OfNat.ofNat 1))) (OfNat.ofNat 1))) :=
+  _
+
+theorem VanLandingham.sharp :
+  And (VanLandingham.First (OfNat.ofNat 2) (OfNat.ofNat 20) (OfNat.ofNat 5))
+    (VanLandingham.First (OfNat.ofNat 4) (OfNat.ofNat 199) (OfNat.ofNat 16)) :=
+  _
+
+theorem VanLandingham.binary_minimum :
+  And (Coded.Lychrel _ (OfNat.ofNat 22))
+    (And (VanLandingham.Lychrel (OfNat.ofNat 2) (OfNat.ofNat 22))
+      (And (forall (n : Nat), VanLandingham.Lychrel (OfNat.ofNat 2) n → LE.le (OfNat.ofNat 22) n)
+        (forall (n : Nat),
+        LT.lt (OfNat.ofNat 0) n → LT.lt n (OfNat.ofNat 22) → Exists
+          (fun (t : Nat) =>
+          And (LE.le t (OfNat.ofNat 5)) (VanLandingham.First (OfNat.ofNat 2) n t))))) :=
+  _
+
+theorem VanLandingham.quaternary :
+  And (VanLandingham.Lychrel (OfNat.ofNat 4) (OfNat.ofNat 255))
+    (And (Not (Coded.Lychrel _ (OfNat.ofNat 255)))
+      (Eq (Ordinary.orbit (OfNat.ofNat 4) (OfNat.ofNat 255) (OfNat.ofNat 6))
+        (Ordinary.orbit (OfNat.ofNat 4) (OfNat.ofNat 318) (OfNat.ofNat 8)))) :=
+  _
+
+theorem VanLandingham.quaternary_minimum :
+  And (VanLandingham.Lychrel (OfNat.ofNat 4) (OfNat.ofNat 255))
+    (And (forall (n : Nat), VanLandingham.Lychrel (OfNat.ofNat 4) n → LE.le (OfNat.ofNat 255) n)
+      (forall (n : Nat),
+      LT.lt (OfNat.ofNat 0) n → LT.lt n (OfNat.ofNat 255) → Exists
+        (fun (t : Nat) =>
+        And (LE.le t (OfNat.ofNat 16)) (VanLandingham.First (OfNat.ofNat 4) n t)))) :=
+  _
+
+theorem VanLandingham.strict_quaternary_bounds :
+  And (Coded.Lychrel _ (OfNat.ofNat 318))
+    (forall (n : Nat),
+    Coded.Lychrel _ n → Or (Eq n (OfNat.ofNat 290)) (LE.le (OfNat.ofNat 318) n)) :=
+  _
+
+theorem SixSteps.continue_iff :
+  forall {b t n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  Iff (VanLandingham.Lychrel b n)
+    (And (SixSteps.clearPath b n t)
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem SixSteps.quiet_of_first :
+  forall {b x y z a c e f g h : Nat},
+  LT.lt (OfNat.ofNat 1) b → Mersenne.sameSix b x y z (HAdd.hAdd a h) (HAdd.hAdd c g)
+      (HAdd.hAdd e f) →
+  PowerAncestors.canonical b
+      (List.cons a
+        (List.cons c (List.cons e (List.cons f (List.cons g (List.cons h List.nil)))))) →
+  Eq
+      (PowerBases.read b
+        (List.cons a
+          (List.cons c (List.cons e (List.cons f (List.cons g (List.cons h List.nil)))))))
+      (Ordinary.rev b
+        (PowerBases.read b
+          (List.cons a
+            (List.cons c (List.cons e (List.cons f (List.cons g (List.cons h List.nil)))))))) →
+  SixSteps.quiet b x y z :=
+  _
+
+theorem SixSteps.decision :
+  forall {b t u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u
+            (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  SixSteps.outcome b
+    (PowerBases.read b
+      (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))))
+    t (HAdd.hAdd u r) (HAdd.hAdd v q) (HAdd.hAdd w p) :=
+  _
+
+theorem SixSteps.clear_iff :
+  forall {b t u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u
+            (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  Iff
+    (SixSteps.clearPath b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+    (SixSteps.passes b (HAdd.hAdd u r) (HAdd.hAdd v q) (HAdd.hAdd w p)) :=
+  _
+
+theorem SixSteps.survival :
+  forall {b u v w p q r : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) →
+  Iff
+    (VanLandingham.Lychrel b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))))
+    (And (SixSteps.passes b (HAdd.hAdd u r) (HAdd.hAdd v q) (HAdd.hAdd w p))
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem SixSteps.two_steps :
+  forall {b t u v w p q r : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u
+        (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))) →
+  Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u
+            (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  Iff
+    (SixSteps.clearPath b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil))))))) t)
+    (SixSteps.clearPath b
+      (PowerBases.read b
+        (List.cons u
+          (List.cons v (List.cons w (List.cons p (List.cons q (List.cons r List.nil)))))))
+      (Min.min t (OfNat.ofNat 2))) :=
+  _
+
+theorem ShortSteps.three_low :
+  forall {b d u v w : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b (List.cons u (List.cons v (List.cons w List.nil))) → Eq
+      (HAdd.hAdd u w) (HMul.hMul (OfNat.ofNat 2) d) →
+  Eq v d → VanLandingham.First b
+    (PowerBases.read b (List.cons u (List.cons v (List.cons w List.nil)))) (OfNat.ofNat 1) :=
+  _
+
+theorem ShortSteps.three_high :
+  forall {b d u v w : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b (List.cons u (List.cons v (List.cons w List.nil))) → Eq
+      (HAdd.hAdd u w) (HMul.hMul (OfNat.ofNat 4) d) →
+  Eq v (HMul.hMul (OfNat.ofNat 2) d) → Or
+    (And (Eq b (OfNat.ofNat 3))
+      (VanLandingham.First b (PowerBases.read b (List.cons u (List.cons v (List.cons w List.nil))))
+        (OfNat.ofNat 1)))
+    (And (LT.lt (OfNat.ofNat 3) b)
+      (ShortSteps.safeToA b
+        (PowerBases.read b (List.cons u (List.cons v (List.cons w List.nil)))))) :=
+  _
+
+theorem ShortSteps.four_low :
+  forall {b d u v w p : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b (List.cons u (List.cons v (List.cons w (List.cons p List.nil)))) → Eq
+      (HAdd.hAdd u p) d →
+  Eq (HAdd.hAdd v w) (HMul.hMul (OfNat.ofNat 2) d) → VanLandingham.First b
+    (PowerBases.read b (List.cons u (List.cons v (List.cons w (List.cons p List.nil)))))
+    (OfNat.ofNat 1) :=
+  _
+
+theorem ShortSteps.four_mid :
+  forall {b d u v w p : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b (List.cons u (List.cons v (List.cons w (List.cons p List.nil)))) → Eq
+      (HAdd.hAdd u p) (HMul.hMul (OfNat.ofNat 2) d) →
+  Eq (HAdd.hAdd v w) (HMul.hMul (OfNat.ofNat 4) d) → ShortSteps.safeToA b
+    (PowerBases.read b (List.cons u (List.cons v (List.cons w (List.cons p List.nil))))) :=
+  _
+
+theorem ShortSteps.four_high :
+  forall {b d u v w p : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b (List.cons u (List.cons v (List.cons w (List.cons p List.nil)))) → Eq
+      (HAdd.hAdd u p) (HMul.hMul (OfNat.ofNat 3) d) →
+  Eq (HAdd.hAdd v w) (HMul.hMul (OfNat.ofNat 4) d) → ShortSteps.safeToA b
+    (PowerBases.read b (List.cons u (List.cons v (List.cons w (List.cons p List.nil))))) :=
+  _
+
+theorem ShortSteps.one_step :
+  forall {b n t : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt n (HPow.hPow b (OfNat.ofNat 4)) → LT.lt (OfNat.ofNat 0) n →
+  Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)) → Iff
+    (SixSteps.clearPath b n t)
+    (Ne (Ordinary.orbit b n (OfNat.ofNat 1))
+      (Ordinary.rev b (Ordinary.orbit b n (OfNat.ofNat 1)))) :=
+  _
+
+theorem ShortSteps.survival :
+  forall {b n : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LT.lt n (HPow.hPow b (OfNat.ofNat 4)) → EvenEntrance.visitsA b n → Iff
+    (VanLandingham.Lychrel b n)
+    (And
+      (Ne (Ordinary.orbit b n (OfNat.ofNat 1))
+        (Ordinary.rev b (Ordinary.orbit b n (OfNat.ofNat 1))))
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem FiveDelay.stretch :
+  forall {b n x y z k : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveDelay.state b n x y z → LT.lt
+      (HMul.hMul x (HPow.hPow (OfNat.ofNat 2) k)) b →
+  LE.le (HMul.hMul y (HPow.hPow (OfNat.ofNat 2) k)) (HMul.hMul (OfNat.ofNat 2) b) → LE.le
+      (HMul.hMul z (HPow.hPow (OfNat.ofNat 2) k)) b →
+  And (SixSteps.clearPath b n k)
+    (FiveDelay.state b (Ordinary.orbit b n k) (HMul.hMul x (HPow.hPow (OfNat.ofNat 2) k))
+      (HMul.hMul y (HPow.hPow (OfNat.ofNat 2) k)) (HMul.hMul z (HPow.hPow (OfNat.ofNat 2) k))) :=
+  _
+
+theorem FiveDelay.exit_chain :
+  forall {b n x k : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveDelay.state b n (HAdd.hAdd b x) (HAdd.hAdd x (OfNat.ofNat 2))
+      b →
+  LT.lt (OfNat.ofNat 0) x → LE.le (HAdd.hAdd x (OfNat.ofNat 2)) b → Eq
+      (HAdd.hAdd b (OfNat.ofNat 1))
+      (HMul.hMul (OfNat.ofNat 2)
+        (HMul.hMul (HAdd.hAdd x (OfNat.ofNat 1)) (HPow.hPow (OfNat.ofNat 2) k))) →
+  And (SixSteps.clearPath b n (HAdd.hAdd k (OfNat.ofNat 3)))
+    (Eq (Ordinary.orbit b n (HAdd.hAdd k (OfNat.ofNat 3)))
+      (PowerBases.read b (PowerAncestors.start b))) :=
+  _
+
+theorem FiveDelay.timing :
+  forall {b n k h : Nat},
+  Eq h (HPow.hPow (OfNat.ofNat 2) k) → Eq b (FiveDelay.radix h) → FiveDelay.state b n
+      (OfNat.ofNat 2) (HMul.hMul (OfNat.ofNat 8) h)
+      (HSub.hSub (HMul.hMul (OfNat.ofNat 8) h) (OfNat.ofNat 2)) →
+  And (VanLandingham.First b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)))
+    (And
+      (LT.lt (Ordinary.orbit b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)))
+        (HPow.hPow b (OfNat.ofNat 5)))
+      (And
+        (VanLandingham.First b
+          (Ordinary.orbit b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)))
+          (HAdd.hAdd k (OfNat.ofNat 1)))
+        (And
+          (SixSteps.clearPath b
+            (Ordinary.orbit b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 3)))
+            (HAdd.hAdd k (OfNat.ofNat 3)))
+          (Eq (Ordinary.orbit b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) k) (OfNat.ofNat 6)))
+            (PowerBases.read b (PowerAncestors.start b)))))) :=
+  _
+
+theorem FiveDelay.two_hits :
+  forall {b k h : Nat},
+  Eq h (HPow.hPow (OfNat.ofNat 2) k) → Eq b (FiveDelay.radix h) → (let n : Nat :=
+    FiveDelay.input b h;
+  And (LE.le (HPow.hPow b (OfNat.ofNat 4)) n)
+    (And (LT.lt n (HPow.hPow b (OfNat.ofNat 5)))
+      (And
+        (Eq (Ordinary.orbit b n (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) k) (OfNat.ofNat 6)))
+          (PowerBases.read b (PowerAncestors.start b)))
+        (forall (i : Nat),
+        LE.le i (HAdd.hAdd (HMul.hMul (OfNat.ofNat 4) k) (OfNat.ofNat 6)) → Iff
+          (Eq (Ordinary.orbit b n i) (Ordinary.rev b (Ordinary.orbit b n i)))
+          (Or (Eq i (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)))
+            (Eq i (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 3)))))))) :=
+  _
+
+theorem FiveDelay.all_times :
+  forall {b k h t : Nat},
+  Eq h (HPow.hPow (OfNat.ofNat 2) k) → Eq b (FiveDelay.radix h) → LT.lt (OfNat.ofNat 0) t →
+  LE.le t (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)) → Exists
+    (fun (n : Nat) =>
+    And (LE.le (HPow.hPow b (OfNat.ofNat 4)) n)
+      (And (LT.lt n (HPow.hPow b (OfNat.ofNat 5)))
+        (And (Ne n (Ordinary.rev b n))
+          (And (VanLandingham.First b n t)
+            (Eq
+              (Ordinary.orbit b n
+                (HAdd.hAdd (HAdd.hAdd t (HMul.hMul (OfNat.ofNat 2) k)) (OfNat.ofNat 4)))
+              (PowerBases.read b (PowerAncestors.start b))))))) :=
+  _
+
+theorem FiveDelay.unbounded (M : Nat) :
+  Exists
+    (fun (b : Nat) =>
+    And (LT.lt (OfNat.ofNat 1) b)
+      (forall (t : Nat),
+      LT.lt (OfNat.ofNat 0) t → LE.le t M → Exists
+        (fun (n : Nat) =>
+        And (LE.le (HPow.hPow b (OfNat.ofNat 4)) n)
+          (And (LT.lt n (HPow.hPow b (OfNat.ofNat 5)))
+            (And (Ne n (Ordinary.rev b n))
+              (And (EvenEntrance.visitsA b n) (VanLandingham.First b n t))))))) :=
+  _
+
+theorem EntranceBound.grow :
+  forall {b n k : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LE.le b (HPow.hPow (OfNat.ofNat 2) k) → LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 4)
+      (List.length (Coded.digits _ n)) →
+  LT.lt (List.length (Coded.digits _ n))
+    (List.length (Coded.digits _ (Ordinary.orbit b n (HAdd.hAdd k (OfNat.ofNat 1))))) :=
+  _
+
+theorem EntranceBound.six_by :
+  forall {b n k : Nat},
+  LT.lt (OfNat.ofNat 1) b → LE.le b (HPow.hPow (OfNat.ofNat 2) k) → LE.le
+      (HPow.hPow b (OfNat.ofNat 4)) n →
+  LE.le (HPow.hPow b (OfNat.ofNat 5)) (Ordinary.orbit b n (HAdd.hAdd k (OfNat.ofNat 1))) :=
+  _
+
+theorem EntranceBound.horizon :
+  forall {b n k t : Nat},
+  LT.lt (OfNat.ofNat 1) b → LE.le b (HPow.hPow (OfNat.ofNat 2) k) → LT.lt (OfNat.ofNat 0) n →
+  Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)) → Iff
+    (SixSteps.clearPath b n t) (SixSteps.clearPath b n (Min.min t (HAdd.hAdd k (OfNat.ofNat 3)))) :=
+  _
+
+theorem EntranceBound.first_bound :
+  forall {b n k t i : Nat},
+  LT.lt (OfNat.ofNat 1) b → LE.le b (HPow.hPow (OfNat.ofNat 2) k) → LT.lt (OfNat.ofNat 0) n →
+  Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)) → VanLandingham.First b n
+      i →
+  LE.le i t → LE.le i (HAdd.hAdd k (OfNat.ofNat 3)) :=
+  _
+
+theorem EntranceBound.survival :
+  forall {b n k t : Nat} (hb : LT.lt (OfNat.ofNat 1) b),
+  LE.le b (HPow.hPow (OfNat.ofNat 2) k) → LT.lt (OfNat.ofNat 0) n → Eq (Ordinary.orbit b n t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  Iff (VanLandingham.Lychrel b n)
+    (And (SixSteps.clearPath b n (Min.min t (HAdd.hAdd k (OfNat.ofNat 3))))
+      (Coded.Lychrel _ (PowerBases.read b (PowerAncestors.start b)))) :=
+  _
+
+theorem EntranceBound.lower_family (k : Nat) :
+  Exists
+    (fun (b : Nat) =>
+    And
+      (LT.lt (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 3)))
+        b)
+      (And
+        (LT.lt b
+          (HPow.hPow (OfNat.ofNat 2) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 3) k) (OfNat.ofNat 4))))
+        (forall (t : Nat),
+        LT.lt (OfNat.ofNat 0) t → LE.le t
+            (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) k) (OfNat.ofNat 2)) →
+        Exists
+          (fun (n : Nat) =>
+          And (LE.le (HPow.hPow b (OfNat.ofNat 4)) n)
+            (And (LT.lt n (HPow.hPow b (OfNat.ofNat 5)))
+              (And (Ne n (Ordinary.rev b n))
+                (And (VanLandingham.First b n t)
+                  (Eq
+                    (Ordinary.orbit b n
+                      (HAdd.hAdd (HAdd.hAdd t (HMul.hMul (OfNat.ofNat 2) k)) (OfNat.ofNat 4)))
+                    (PowerBases.read b (PowerAncestors.start b)))))))))) :=
+  _
+
+theorem FiveChains.up :
+  forall {b d x y z X Y Z : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → And
+      (LT.lt x (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1)))
+      (And (LT.lt y (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1))) (LT.lt z b)) →
+  Mersenne.rising b x y z X Y Z → Or (Mersenne.chain d X Y Z) (Mersenne.endRows d X Y Z) →
+  FiveChains.invariant b x y z :=
+  _
+
+theorem FiveChains.stay :
+  forall {b d x y z X Y Z : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → And (LT.lt x b)
+      (And (LT.lt y (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1)))
+        (And (LT.lt z b) (LT.lt Z b))) →
+  FiveChains.same b x y z X Y Z → FiveChains.invariant b X Y Z → FiveChains.invariant b x y z :=
+  _
+
+theorem FiveChains.all_odd :
+  forall {b d t u v w p q : Nat},
+  LT.lt (OfNat.ofNat 1) b → Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) →
+  PowerAncestors.canonical b
+      (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))) →
+  Eq
+      (Ordinary.orbit b
+        (PowerBases.read b
+          (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil)))))) t)
+      (PowerBases.read b (PowerAncestors.start b)) →
+  FiveChains.invariant b (HAdd.hAdd u q) (HAdd.hAdd v p) w :=
+  _
+
+theorem FiveChains.no_fork :
+  forall {b x y z a c e f g x' y' z' : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil))))) →
+  EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  LT.lt (OfNat.ofNat 0) x → FiveChains.same b x y z (HAdd.hAdd a g) (HAdd.hAdd c f) e →
+  FiveChains.same b x' y' z' (HAdd.hAdd a g) (HAdd.hAdd c f) e → And (Eq x x')
+    (And (Eq y y') (Eq z z')) :=
+  _
+
+theorem FiveChains.parent_unique :
+  forall {b u v w p q a c e f g A C E F G U V W P Q : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))) →
+  PowerAncestors.canonical b
+      (List.cons U (List.cons V (List.cons W (List.cons P (List.cons Q List.nil))))) →
+  PowerAncestors.canonical b
+      (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil))))) →
+  PowerAncestors.canonical b
+      (List.cons A (List.cons C (List.cons E (List.cons F (List.cons G List.nil))))) →
+  EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  Eq
+      (HAdd.hAdd
+        (PowerBases.read b
+          (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))))
+        (Ordinary.rev b
+          (PowerBases.read b
+            (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))))))
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  Eq
+      (HAdd.hAdd
+        (PowerBases.read b
+          (List.cons U (List.cons V (List.cons W (List.cons P (List.cons Q List.nil))))))
+        (Ordinary.rev b
+          (PowerBases.read b
+            (List.cons U (List.cons V (List.cons W (List.cons P (List.cons Q List.nil))))))))
+      (PowerBases.read b
+        (List.cons A (List.cons C (List.cons E (List.cons F (List.cons G List.nil)))))) →
+  And (Eq (HAdd.hAdd a g) (HAdd.hAdd A G)) (And (Eq (HAdd.hAdd c f) (HAdd.hAdd C F)) (Eq e E)) →
+  And (Eq (HAdd.hAdd u q) (HAdd.hAdd U Q)) (And (Eq (HAdd.hAdd v p) (HAdd.hAdd V P)) (Eq w W)) :=
+  _
+
+theorem FiveCode.recover :
+  forall {b y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt y (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1)) →
+  LT.lt z b → (forall (x : Nat),
+  let t : Nat := FiveCode.code b x y z;
+  And (Eq (HDiv.hDiv t (FiveCode.radix b)) x)
+    (And (Eq (HDiv.hDiv (HMod.hMod t (FiveCode.radix b)) b) y)
+      (Eq (HMod.hMod (HMod.hMod t (FiveCode.radix b)) b) z))) :=
+  _
+
+theorem FiveCode.balanced_carries :
+  forall {b a c e f g x y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil))))) →
+  EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  LT.lt (OfNat.ofNat 0) x → FiveChains.same b x y z (HAdd.hAdd a g) (HAdd.hAdd c f) e → Exists
+    (fun (j : Nat) =>
+    Exists
+      (fun (k : Nat) =>
+      And (LE.le j (OfNat.ofNat 1))
+        (And (LE.le k (OfNat.ofNat 1))
+          (And (Eq (HAdd.hAdd a g) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) x) j))
+            (And
+              (Eq (HAdd.hAdd (HAdd.hAdd c f) (HMul.hMul (HMul.hMul (OfNat.ofNat 2) b) j))
+                (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) y) k))
+              (Eq (HAdd.hAdd e (HMul.hMul b k)) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) z) j))))))) :=
+  _
+
+theorem FiveCode.double :
+  forall {b u v w p q a c e f g : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))) →
+  PowerAncestors.canonical b
+      (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil))))) →
+  EvenEntrance.visitsA b
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  Eq
+      (HAdd.hAdd
+        (PowerBases.read b
+          (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))))
+        (Ordinary.rev b
+          (PowerBases.read b
+            (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))))))
+      (PowerBases.read b
+        (List.cons a (List.cons c (List.cons e (List.cons f (List.cons g List.nil)))))) →
+  Eq (FiveCode.code b (HAdd.hAdd a g) (HAdd.hAdd c f) e)
+    (HMul.hMul (OfNat.ofNat 2) (FiveCode.code b (HAdd.hAdd u q) (HAdd.hAdd v p) w)) :=
+  _
+
+theorem FiveCode.realize :
+  forall {b u v w p q X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → PowerAncestors.canonical b
+      (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))) →
+  LT.lt X (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1)) → LT.lt Y
+      (HSub.hSub (HMul.hMul (OfNat.ofNat 2) b) (OfNat.ofNat 1)) →
+  LT.lt Z b → Eq (FiveCode.code b X Y Z)
+      (HMul.hMul (OfNat.ofNat 2) (FiveCode.code b (HAdd.hAdd u q) (HAdd.hAdd v p) w)) →
+  FiveCode.holds b
+    (HAdd.hAdd
+      (PowerBases.read b
+        (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil))))))
+      (Ordinary.rev b
+        (PowerBases.read b
+          (List.cons u (List.cons v (List.cons w (List.cons p (List.cons q List.nil)))))))) X Y Z :=
+  _
+
+theorem FiveCode.law :
+  forall {b n x y z X Y Z m : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b n x y z → FiveCode.holds b m X Y Z →
+  EvenEntrance.visitsA b m → Iff (FiveCode.holds b (HAdd.hAdd n (Ordinary.rev b n)) X Y Z)
+    (Eq (FiveCode.code b X Y Z) (HMul.hMul (OfNat.ofNat 2) (FiveCode.code b x y z))) :=
+  _
+
+theorem FiveCode.predecessor :
+  forall {b X Y Z m : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b m X Y Z → EvenEntrance.visitsA b m → (let r :
+    Nat :=
+    FiveCode.code b X Y Z;
+  FiveCode.roundtrip.match_1
+    (fun (x._@.FiveCode.1220334546._hygCtx._hyg.37 : Prod Nat (Prod Nat Nat)) => Sort 0)
+    (FiveCode.decode b (HDiv.hDiv r (OfNat.ofNat 2)))
+    (fun (x y z : Nat) =>
+    Iff
+      (Exists
+        (fun (n : Nat) =>
+        Exists
+          (fun (u : Nat) =>
+          Exists
+            (fun (v : Nat) =>
+            Exists
+              (fun (w : Nat) =>
+              And (FiveCode.holds b n u v w)
+                (FiveCode.holds b (HAdd.hAdd n (Ordinary.rev b n)) X Y Z))))))
+      (And (Eq (HMod.hMod r (OfNat.ofNat 2)) (OfNat.ofNat 0)) (FiveCode.valid b x y z)))) :=
+  _
+
+theorem FiveDepth.no_gap :
+  forall {b m X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b m X Y Z → EvenEntrance.visitsA b m → LE.le
+      (OfNat.ofNat 2) X →
+  Eq (HMod.hMod (FiveCode.code b X Y Z) (OfNat.ofNat 2)) (OfNat.ofNat 0) → Eq
+      (HMod.hMod X (OfNat.ofNat 2)) (OfNat.ofNat 1) →
+  LT.lt (HAdd.hAdd Y (OfNat.ofNat 2)) (HMul.hMul (OfNat.ofNat 2) b) :=
+  _
+
+theorem FiveDepth.half :
+  forall {b m X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b m X Y Z → EvenEntrance.visitsA b m → LE.le
+      (OfNat.ofNat 2) X →
+  Eq (HMod.hMod (FiveCode.code b X Y Z) (OfNat.ofNat 2)) (OfNat.ofNat 0) → Exists
+    (fun (n : Nat) =>
+    Exists
+      (fun (y : Nat) =>
+      Exists
+        (fun (z : Nat) =>
+        And (FiveCode.holds b n (HDiv.hDiv X (OfNat.ofNat 2)) y z)
+          (Eq (FiveCode.code b X Y Z)
+            (HMul.hMul (OfNat.ofNat 2) (FiveCode.code b (HDiv.hDiv X (OfNat.ofNat 2)) y z)))))) :=
+  _
+
+theorem FiveDepth.iterate_iff :
+  forall {b n m x y z X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b n x y z → FiveCode.holds b m X Y Z →
+  EvenEntrance.visitsA b m → (forall (t : Nat),
+  Iff (FiveCode.holds b (Ordinary.orbit b n t) X Y Z)
+    (Eq (FiveCode.code b X Y Z)
+      (HMul.hMul (HPow.hPow (OfNat.ofNat 2) t) (FiveCode.code b x y z)))) :=
+  _
+
+theorem FiveDepth.depth_iff :
+  forall {b m X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b m X Y Z → EvenEntrance.visitsA b m → (forall (t :
+      Nat),
+  Iff
+    (Exists
+      (fun (n : Nat) =>
+      Exists
+        (fun (x : Nat) =>
+        Exists
+          (fun (y : Nat) =>
+          Exists
+            (fun (z : Nat) =>
+            And (FiveCode.holds b n x y z) (FiveCode.holds b (Ordinary.orbit b n t) X Y Z))))))
+    (And (LE.le (HPow.hPow (OfNat.ofNat 2) t) X)
+      (Dvd.dvd (HPow.hPow (OfNat.ofNat 2) t) (FiveCode.code b X Y Z)))) :=
+  _
+
+theorem FiveRoots.backward :
+  forall {b d t x y z a c e f g h : Nat},
+  Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)) → FiveCode.valid b x y z →
+  FiveRoots.Sums b x y z a c e f g h → LT.lt (OfNat.ofNat 0) a → SixDigits.Row d t
+      (HAdd.hAdd a h) (HAdd.hAdd c g) (HAdd.hAdd e f) →
+  FiveRoots.Root b (HAdd.hAdd t (OfNat.ofNat 1)) x y z :=
+  _
+
+theorem FiveRoots.forward :
+  forall {b t x y z a c e f g h : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveRoots.Sums b x y z a c e f g h → FiveRoots.Root b t x y z →
+  And (LT.lt (OfNat.ofNat 0) a)
+    (Or
+      (And (Eq t (OfNat.ofNat 2))
+        (And (Eq (HAdd.hAdd a h) b)
+          (And (Eq (HAdd.hAdd (HAdd.hAdd c g) (OfNat.ofNat 1)) b)
+            (Eq (HAdd.hAdd (HAdd.hAdd e f) (OfNat.ofNat 2)) b))))
+      (Exists
+        (fun (d : Nat) =>
+        Exists
+          (fun (r : Nat) =>
+          And (Eq b (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) d) (OfNat.ofNat 1)))
+            (And (Eq t (HAdd.hAdd r (OfNat.ofNat 1)))
+              (SixDigits.Row d r (HAdd.hAdd a h) (HAdd.hAdd c g) (HAdd.hAdd e f))))))) :=
+  _
+
+theorem FiveRoots.root_valid :
+  forall {b t x y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveRoots.Root b t x y z → FiveCode.valid b x y z :=
+  _
+
+theorem FiveRoots.arrives :
+  forall {b n t x y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b n x y z → FiveRoots.Root b t x y z → Eq
+    (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)) :=
+  _
+
+theorem FiveRoots.membership :
+  forall {b n x y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveCode.holds b n x y z → (forall (t : Nat),
+  Iff (Eq (Ordinary.orbit b n t) (PowerBases.read b (PowerAncestors.start b)))
+    (FiveRoots.accepted b t x y z)) :=
+  _
+
+theorem FiveRoots.layer_nonempty :
+  forall {b t X Y Z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveRoots.Root b t X Y Z → (forall (i : Nat),
+  Iff
+    (Exists
+      (fun (n : Nat) =>
+      Exists
+        (fun (x : Nat) =>
+        Exists
+          (fun (y : Nat) =>
+          Exists
+            (fun (z : Nat) =>
+            And (FiveCode.holds b n x y z) (FiveCode.holds b (Ordinary.orbit b n i) X Y Z))))))
+    (And (LE.le (HPow.hPow (OfNat.ofNat 2) i) X)
+      (Dvd.dvd (HPow.hPow (OfNat.ofNat 2) i) (FiveCode.code b X Y Z)))) :=
+  _
+
+theorem FiveRoots.interval :
+  forall {b t x y z : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveRoots.Root b t x y z → And
+    (LE.le (HMul.hMul (FiveCode.radix b) (HSub.hSub b (OfNat.ofNat 1))) (FiveCode.code b x y z))
+    (LT.lt (FiveCode.code b x y z)
+      (HMul.hMul (OfNat.ofNat 2) (HMul.hMul (FiveCode.radix b) (HSub.hSub b (OfNat.ofNat 1))))) :=
+  _
+
+theorem FiveRoots.unique_scale :
+  forall {b t x y z i r J A C E T : Nat},
+  LT.lt (OfNat.ofNat 1) b → FiveRoots.Root b t x y z → FiveRoots.Root b T A C E → Eq
+      (FiveCode.code b x y z) (HMul.hMul (HPow.hPow (OfNat.ofNat 2) i) r) →
+  Eq (FiveCode.code b A C E) (HMul.hMul (HPow.hPow (OfNat.ofNat 2) J) r) → And (Eq i J)
+    (And (Eq x A) (And (Eq y C) (Eq z E))) :=
+  _
+
+theorem FiveRoots.complete :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall (n : Nat),
+  Iff (EvenEntrance.visitsA b n) (FiveRoots.listed b n)) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

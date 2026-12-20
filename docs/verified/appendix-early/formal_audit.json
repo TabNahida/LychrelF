@@ -1,0 +1,124 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "early.ndjson": "a9eac8ff4cf796c4cd7a672648f272c3405c6f7347bc9b5539c389b1a42e8ee0",
+    "nanoda.json": "33fc9b8294afef142d1d3e0363cdb4794eec6f8e9602b6966224d43db2f473e1",
+    "statements.txt": "2511fec62436348c4ebab018822090f928d9ecce34a0c477bf19a27e964a9937"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "FourPhase.Early.checked",
+    "FourPhase.Early.first_nine",
+    "FourPhase.Early.lockstep"
+  ],
+  "declarations": 3528,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "FourPhase.Early.local_checks",
+    "FourPhase.Early.fee",
+    "FourPhase.Early.checked",
+    "FourPhase.Early.transition",
+    "FourPhase.Early.telescope",
+    "FourPhase.Early.tight",
+    "FourPhase.Early.virtual",
+    "FourPhase.Early.opening",
+    "FourPhase.Early.positive",
+    "FourPhase.Early.inclusive",
+    "FourPhase.Early.passed",
+    "FourPhase.Early.six",
+    "FourPhase.Early.digits_eq",
+    "FourPhase.Early.flat",
+    "FourPhase.Early.no_carry",
+    "FourPhase.Early.Valid.sides",
+    "FourPhase.Early.Valid.shift",
+    "FourPhase.Early.at_four",
+    "FourPhase.Early.four_of_bits",
+    "FourPhase.Early.run_shift",
+    "FourPhase.Early.spacing",
+    "FourPhase.Early.seventh",
+    "FourPhase.Early.eighth",
+    "FourPhase.Early.ninth",
+    "FourPhase.Early.necessary",
+    "FourPhase.Early.exact_nine",
+    "FourPhase.Early.schedule",
+    "FourPhase.Early.form",
+    "FourPhase.Early.first_nine",
+    "FourPhase.Early.wide_iff",
+    "FourPhase.Early.neighbourhood",
+    "FourPhase.Early.crossing",
+    "FourPhase.Early.spaced",
+    "FourPhase.Early.pair_values",
+    "FourPhase.Early.free",
+    "FourPhase.Early.digits_band",
+    "FourPhase.Early.fourteen",
+    "FourPhase.Early.fifteen",
+    "FourPhase.Early.again",
+    "FourPhase.Early.ten_then_eleven",
+    "FourPhase.Early.first_both",
+    "FourPhase.Early.first_positive",
+    "FourPhase.Early.lockstep"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DecimalCharge.lean": "236aba4c7a589163637b89b702d9154e2d5a83ccc6a3853f777011ae050b1315",
+    "DecimalColumn.lean": "9179ac38acd1549512e9aecef13a93635a60406f3bd15c925c5ca84c85f436f6",
+    "DecimalEdges.lean": "8dc935a289a985e30bf2bc95acd1a890d4d9d1177fd54f4c62e53eac489f40f6",
+    "DecimalFees.lean": "1266b60a6928b695fa8cdd96036dcdaf4da65749b528e0b1e1380111906320b2",
+    "DecimalLayers.lean": "d3e2ec3f152f557b2389e0ed33bb332d247405be983a6ae5561fbe14665be319",
+    "DecimalMirror.lean": "b722e1a0fd25df65b5358939d58c4d46fe249318e65cebfe6892197ec310571f",
+    "DecimalObstruction.lean": "00c95ff1e3ed23a1f751b61a1c854532c79af620ba6899580111554fcac64701",
+    "DecimalOrbit.lean": "a3791fb7ca54d2805dbc1f353e259ed195c7a20c705225b0107d67adf02f10ab",
+    "DecimalPrefix.lean": "c7b53c54024a3adde50556369ebbf31d6d8521a5d99e22e1585a4c4b27e4a4fd",
+    "DecimalPrice.lean": "18fc822aff9682b423e014d37df00112cd655a4633b5ab9d86253a4ebbb5ee22",
+    "DecimalRate.lean": "bb0672d5b1973a1d4e960e5f28b04a088d3b22ffcd258e33e511e54581dd04b6",
+    "DecimalResidues.lean": "6aac7c75a17f5b517cd9d40a9063b6e5d7ebbd2acf09fea8cc773fdb32cb43ac",
+    "DecimalReturn.lean": "24f74feb63a4047290dcb8a36524b383b5de270444316dec1de1e4e651a1c3e8",
+    "DecimalRun.lean": "b04bf08ffbd8a4b75b337ebe03987a37f7865be1cc0070b4b99c4123d64cc93f",
+    "DecimalStep.lean": "91ebaf65bcb6239f8500fc51de76827233067b84354cbe798d5b9bb241ac42d3",
+    "DecimalTape.lean": "09d940fec5e1f74c4199cf197197595d1fc690c1bc439a71ce66f75cc7addcfc",
+    "DecimalTriple.lean": "3451987bf525c72e2362ea2e5e10806cd2afda194f19dee7f4e8bae3e9bd4dcc",
+    "DecimalVisits.lean": "455d55445b38dbf3341b11b643f2407f2aaebcf46017d7d6641ae7216b60ce80",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EarlyBand.lean": "171055e6fe233d3fb2ae47b9cdc3a4716b5947ddbc6394672945a3a061bd31e1",
+    "EarlyBurst.lean": "46304e06b54e6d58da1e10b6289635118839afe366ab9c2b6629f0cccaa0a108",
+    "EarlyCheck.lean": "4d7e16ff5060b486ea88bd268f557c44e97f0bb99c7c14ca5d3ad4045fbcb668",
+    "EarlyCost.lean": "dc16aac312668287def13fdb5c5abfb1a1dc70100915015f075f4ae0193d89e3",
+    "EarlyData.lean": "ee805e6a75436fa2eff281760e541ad618e2b36fc33a851414721ad00da7dd71",
+    "EarlyEleven.lean": "6362128db3ac06a63ec5cf06bee24ca62d3fdd6aeaa15218e17896a5267507e2",
+    "EarlyForce.lean": "1e8af046cbd32530792bc93f473c6c184ccd22a2cf723a3a071e1d118b453c3b",
+    "EarlyLocal.lean": "b6de63fab0db1d20d4c690b6d1fe5f3057dec232cffb19a401cf7d5519029f60",
+    "EarlyNine.lean": "69529b10f9ddd3d50c437ed83b26aae7b7dad45085e4f1ee2aed0829c2950559",
+    "EarlyQuartet.lean": "86459e0a3267f3088879ae2cc733da25642e12a8acb52cab2095514d7307b583",
+    "EarlyStream.lean": "263c39e2e33c17a270cbcc544b89d8e1b9c7ba1c5c236b8828aa9a8bfa04b44c",
+    "EarlyTrace.lean": "adc56dad7984e2c3f55bf7a1dde989432e062850803263a0129dec9278a3da81",
+    "EarlyWide.lean": "630866c902cc90233e5790328e1299eb94ee71af8b22c02019dca32f92b9f1a9",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "e99a20f36241e1184aedd52d168c69a9f70cbff5ea34ddbb704493906822ed04"
+}

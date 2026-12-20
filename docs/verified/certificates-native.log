@@ -1,0 +1,19 @@
+g++ early budget Peak 12 iterations 4
+g++ early compact Visits 235 size 198
+g++ third budget Peak 15 iterations 23
+g++ third compact Visits 5525 size 3960
+g++ sixth budget Peak 48 iterations 77
+g++ sixth compact Visits 1813115 size 1180260
+clang++ early budget Peak 12 iterations 4
+clang++ early compact Visits 235 size 198
+clang++ third budget Peak 15 iterations 23
+clang++ third compact Visits 5525 size 3960
+clang++ sixth budget Peak 48 iterations 77
+clang++ sixth compact Visits 1813115 size 1180260
+Verified early 198 leaves 396 arrows over 342 prefixes, maximum 12
+Rejected coverage, row, negative slack
+Verified third 3960 leaves 7920 arrows over 123462 prefixes, maximum 15
+Rejected coverage, row, negative slack
+Verified sixth 1180260 leaves 2360520 arrows over 16089691302 prefixes, maximum 48
+Rejected coverage, row, negative slack
+Verified three certificates and the common witness.

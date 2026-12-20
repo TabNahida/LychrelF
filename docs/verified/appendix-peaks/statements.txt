@@ -1,0 +1,339 @@
+theorem FourPhase.Prefix.Peaks.simultaneous :
+  forall {a x y n : Nat},
+  LE.le a (OfNat.ofNat 1) → Eq
+      (HAnd.hAnd
+        (HSub.hSub
+          (HAdd.hAdd (FourPhase.Prefix.Peaks.clean n x)
+            (FourPhase.Prefix.Peaks.rep (HAdd.hAdd (OfNat.ofNat 128) a) n))
+          (FourPhase.Prefix.Peaks.clean n y)) (FourPhase.Prefix.Peaks.rep (OfNat.ofNat 128) n))
+      (FourPhase.Prefix.Peaks.rep (OfNat.ofNat 128) n) →
+  (forall {i : Nat},
+  LT.lt i n → LE.le (FourPhase.Prefix.Peaks.lane y i)
+    (HAdd.hAdd (FourPhase.Prefix.Peaks.lane x i) a)) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.down :
+  forall {x y : Nat},
+  Eq (FourPhase.Prefix.Peaks.below x y) Bool.true → (forall {i : Nat},
+  LT.lt i (OfNat.ofNat 12) → LE.le (FourPhase.Prefix.Peaks.lane y i)
+    (FourPhase.Prefix.Peaks.lane x i)) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.plus :
+  forall {x y : Nat},
+  Eq (FourPhase.Prefix.Peaks.paid x y) Bool.true → (forall {i : Nat},
+  LT.lt i (OfNat.ofNat 12) → LE.le (FourPhase.Prefix.Peaks.lane y i)
+    (HAdd.hAdd (FourPhase.Prefix.Peaks.lane x i) (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.charged :
+  forall {p r : Nat} {b : Bool},
+  Eq (FourPhase.Prefix.Peaks.paid p (FourPhase.Prefix.Peaks.advance r b)) Bool.true → (forall {j :
+      Nat},
+  LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → LE.le
+    (FourPhase.Prefix.Peaks.cost r (HSub.hSub j (Bool.toNat b)))
+    (HAdd.hAdd (FourPhase.Prefix.Peaks.cost p j) (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.projected :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (root : FourPhase.Prefix.Tree) (k : Nat),
+  Exists
+    (fun (b : Bool) =>
+    And (LE.le (FourPhase.Orbit.hit (FourPhase.next n)) (Bool.toNat b))
+      (Eq
+        (FourPhase.Prefix.Peaks.target root k
+          (FourPhase.Prefix.Numeric.low (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+          (HAdd.hAdd (FourPhase.Prefix.Numeric.big (FourPhase.Prefix.q n) (OfNat.ofNat 0) k)
+            (FourPhase.Orbit.h n k)))
+        (FourPhase.Prefix.Peaks.advance
+          (FourPhase.Prefix.read root
+            (FourPhase.Prefix.seg (FourPhase.Prefix.q (FourPhase.next n)) (OfNat.ofNat 0) k))
+          b)))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.refine :
+  forall {root t : FourPhase.Prefix.Tree} {d u₀ l₀ r₀ : Nat},
+  Eq (FourPhase.Prefix.Peaks.scan root d t u₀ l₀ r₀) Bool.true → (forall (n j k r : Nat),
+  FourPhase.Prefix.Peaks.Cheaper
+    (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j (HAdd.hAdd k r)))
+    (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) j k))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.charge :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → LT.lt (OfNat.ofNat 0) n → And
+    (FourPhase.Prefix.Peaks.Cheaper (FourPhase.Prefix.Peaks.fee f d n)
+      FourPhase.Prefix.Peaks.initial)
+    (Exists
+      (fun (b : Bool) =>
+      And (LE.le (FourPhase.Orbit.hit (FourPhase.next n)) (Bool.toNat b))
+        (forall (j : Nat),
+        LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → LE.le
+          (FourPhase.Prefix.Peaks.cost (FourPhase.Prefix.Peaks.fee f d (FourPhase.next n))
+            (HSub.hSub j (Bool.toNat b)))
+          (HAdd.hAdd (FourPhase.Prefix.Peaks.cost (FourPhase.Prefix.Peaks.fee f d n) j)
+            (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.shift_hits (n t : Nat) :
+  Eq (FourPhase.Orbit.hits n (HAdd.hAdd t (OfNat.ofNat 1)))
+    (HAdd.hAdd (FourPhase.Orbit.hit (FourPhase.next n))
+      (FourPhase.Orbit.hits (FourPhase.next n) t)) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.clock :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → LT.lt (OfNat.ofNat 0) n → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le j (FourPhase.Orbit.hits n t) → LE.le (OfNat.ofNat 53)
+    (HAdd.hAdd t (FourPhase.Prefix.Peaks.cost (FourPhase.Prefix.Peaks.fee f d n) j))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.lower :
+  forall {d n : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → LT.lt (OfNat.ofNat 0) n → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le j (FourPhase.Orbit.hits n t) → LE.le (OfNat.ofNat 53)
+    (HAdd.hAdd t (FourPhase.Prefix.Peaks.cost FourPhase.Prefix.Peaks.initial j))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.records (j : Nat) (bound : LE.le j (OfNat.ofNat 12)) :
+  And (LT.lt (OfNat.ofNat 0) (FourPhase.Prefix.Peaks.seed j))
+    (And
+      (Eq (FourPhase.Orbit.hits (FourPhase.Prefix.Peaks.seed j) (FourPhase.Prefix.Peaks.time j)) j)
+      (Eq
+        (HAdd.hAdd (FourPhase.Prefix.Peaks.time j)
+          (FourPhase.Prefix.Peaks.cost FourPhase.Prefix.Peaks.initial j)) (OfNat.ofNat 53))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.minimum :
+  forall {f : Nat → FourPhase.Prefix.Tree} {d : Nat},
+  FourPhase.Prefix.Peaks.Valid d f → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → Iff
+    (Exists (fun (n : Nat) => And (LT.lt (OfNat.ofNat 0) n) (LE.le j (FourPhase.Orbit.hits n t))))
+    (LE.le (FourPhase.Prefix.Peaks.time j) t)) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.virtual_leaf (n : Nat)
+  (hp : Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1)) (t : FourPhase.Prefix.Tree) (k : Nat) :
+  Eq
+    (FourPhase.Prefix.Peaks.target t k
+      (FourPhase.Prefix.Numeric.low (FourPhase.Orbit.y n) (OfNat.ofNat 0) k)
+      (FourPhase.Prefix.Numeric.big (FourPhase.Orbit.y n) (OfNat.ofNat 0) k))
+    (FourPhase.Prefix.Peaks.advance
+      (FourPhase.Prefix.read t (FourPhase.Prefix.seg (FourPhase.Prefix.q n) (OfNat.ofNat 0) k))
+      Bool.true) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.virtual :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n)
+      (OfNat.ofNat 1) →
+  (forall (i : Nat),
+  LT.lt i (OfNat.ofNat 12) → LE.le
+    (FourPhase.Prefix.Peaks.cost (FourPhase.Prefix.Peaks.fee f d n) i)
+    (HAdd.hAdd
+      (FourPhase.Prefix.Peaks.cost FourPhase.Prefix.Peaks.initial (HAdd.hAdd i (OfNat.ofNat 1)))
+      (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.strict_minimum :
+  forall {d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → Iff
+    (Exists
+      (fun (n : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) n)
+        (LE.le j (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n t)))))
+    (LE.le (FourPhase.Prefix.Peaks.time j) (HAdd.hAdd t (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.schedule :
+  Eq
+    (List.map (fun (j : Nat) => FourPhase.Prefix.Peaks.time (HAdd.hAdd j (OfNat.ofNat 1)))
+      (List.range (OfNat.ofNat 12)))
+    (List.cons (OfNat.ofNat 1)
+      (List.cons (OfNat.ofNat 2)
+        (List.cons (OfNat.ofNat 3)
+          (List.cons (OfNat.ofNat 4)
+            (List.cons (OfNat.ofNat 6)
+              (List.cons (OfNat.ofNat 8)
+                (List.cons (OfNat.ofNat 10)
+                  (List.cons (OfNat.ofNat 11)
+                    (List.cons (OfNat.ofNat 12)
+                      (List.cons (OfNat.ofNat 16)
+                        (List.cons (OfNat.ofNat 18)
+                          (List.cons (OfNat.ofNat 53) List.nil)))))))))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.exact_times :
+  forall {d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → (forall (t j : Nat),
+  LE.le j (OfNat.ofNat 12) → And
+    (Iff
+      (Exists (fun (n : Nat) => And (LT.lt (OfNat.ofNat 0) n) (LE.le j (FourPhase.Orbit.hits n t))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) t))
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (LE.le j (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n t)))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) (HAdd.hAdd t (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.segment :
+  forall {d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → (forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (s t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le (HAdd.hAdd (FourPhase.Orbit.hits n s) j)
+      (FourPhase.Orbit.hits n (HAdd.hAdd s t)) →
+  LE.le (FourPhase.Prefix.Peaks.time j) t)) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.twelve :
+  forall {d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → (forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (s : Nat),
+  And
+    (LE.le (FourPhase.Orbit.hits n (HAdd.hAdd s (OfNat.ofNat 52)))
+      (HAdd.hAdd (FourPhase.Orbit.hits n s) (OfNat.ofNat 11)))
+    (And (LE.le (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (And
+        (LE.le (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 51)))
+          (OfNat.ofNat 11))
+        (And
+          (LE.le (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+            (OfNat.ofNat 12))
+          (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 52)) (OfNat.ofNat 11))
+            (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 53)) (OfNat.ofNat 12))
+              (And
+                (Eq
+                  (HAdd.hAdd (FourPhase.Orbit.hit (OfNat.ofNat 10001))
+                    (FourPhase.Orbit.hits (OfNat.ofNat 10001) (OfNat.ofNat 51))) (OfNat.ofNat 11))
+                (Eq
+                  (HAdd.hAdd (FourPhase.Orbit.hit (OfNat.ofNat 10001))
+                    (FourPhase.Orbit.hits (OfNat.ofNat 10001) (OfNat.ofNat 52)))
+                  (OfNat.ofNat 12)))))))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.same_hits :
+  forall {m n T : Nat},
+  Ordinary.Tiles.Agrees (OfNat.ofNat 10) m n T → (forall (t : Nat),
+  LE.le t T → And (Eq (FourPhase.Orbit.hit m) (FourPhase.Orbit.hit n))
+    (Eq (FourPhase.Orbit.hits m t) (FourPhase.Orbit.hits n t))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.record_width :
+  forall {W : Nat},
+  LE.le (OfNat.ofNat 31) W → (forall (j : Nat),
+  LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → And
+    (Exists
+      (fun (n : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) n)
+        (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W)
+          (Eq (FourPhase.Orbit.hits n (FourPhase.Prefix.Peaks.time j)) j))))
+    (Exists
+      (fun (n : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) n)
+        (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W)
+          (Eq
+            (HAdd.hAdd (FourPhase.Orbit.hit n)
+              (FourPhase.Orbit.hits n (HSub.hSub (FourPhase.Prefix.Peaks.time j) (OfNat.ofNat 1))))
+            j))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.fixed :
+  forall {d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Peaks.Valid d f → (forall {W : Nat},
+  LE.le (OfNat.ofNat 31) W → (forall (t j : Nat),
+  LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → And
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W) (LE.le j (FourPhase.Orbit.hits n t)))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) t))
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W)
+            (LE.le j (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n t))))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) (HAdd.hAdd t (OfNat.ofNat 1)))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.checked :
+  FourPhase.Prefix.Peaks.Valid (OfNat.ofNat 17) FourPhase.Prefix.Peaks.deck :=
+  _
+
+theorem FourPhase.Prefix.Peaks.earliest (t j : Nat) (hj : LE.le j (OfNat.ofNat 12)) :
+  And
+    (Iff
+      (Exists (fun (n : Nat) => And (LT.lt (OfNat.ofNat 0) n) (LE.le j (FourPhase.Orbit.hits n t))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) t))
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (LE.le j (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n t)))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) (HAdd.hAdd t (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.prescribed :
+  forall {W : Nat},
+  LE.le (OfNat.ofNat 31) W → (forall (t j : Nat),
+  LT.lt (OfNat.ofNat 0) j → LE.le j (OfNat.ofNat 12) → And
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W) (LE.le j (FourPhase.Orbit.hits n t)))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) t))
+    (Iff
+      (Exists
+        (fun (n : Nat) =>
+        And (LT.lt (OfNat.ofNat 0) n)
+          (And (Eq (Ordinary.width (OfNat.ofNat 10) n) W)
+            (LE.le j (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n t))))))
+      (LE.le (FourPhase.Prefix.Peaks.time j) (HAdd.hAdd t (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.every_segment :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (s t j : Nat),
+  LE.le j (OfNat.ofNat 12) → LE.le (HAdd.hAdd (FourPhase.Orbit.hits n s) j)
+      (FourPhase.Orbit.hits n (HAdd.hAdd s t)) →
+  LE.le (FourPhase.Prefix.Peaks.time j) t) :=
+  _
+
+theorem FourPhase.Prefix.Peaks.record_53 :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (s : Nat),
+  And
+    (LE.le (FourPhase.Orbit.hits n (HAdd.hAdd s (OfNat.ofNat 52)))
+      (HAdd.hAdd (FourPhase.Orbit.hits n s) (OfNat.ofNat 11)))
+    (And (LE.le (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (And
+        (LE.le (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 51)))
+          (OfNat.ofNat 11))
+        (And
+          (LE.le (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+            (OfNat.ofNat 12))
+          (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 52)) (OfNat.ofNat 11))
+            (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 10000) (OfNat.ofNat 53)) (OfNat.ofNat 12))
+              (And
+                (Eq
+                  (HAdd.hAdd (FourPhase.Orbit.hit (OfNat.ofNat 10001))
+                    (FourPhase.Orbit.hits (OfNat.ofNat 10001) (OfNat.ofNat 51))) (OfNat.ofNat 11))
+                (Eq
+                  (HAdd.hAdd (FourPhase.Orbit.hit (OfNat.ofNat 10001))
+                    (FourPhase.Orbit.hits (OfNat.ofNat 10001) (OfNat.ofNat 52)))
+                  (OfNat.ofNat 12))))))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

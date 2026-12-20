@@ -1,0 +1,44 @@
+{
+  "archive_sha256": "217fadb7cf6f78519edcbb788ce703eaf0719ce3555a79029c4e1e8da96ff8a2",
+  "decimal": [
+    {
+      "bits": 141,
+      "forward": 858790,
+      "growth": 15,
+      "inverse": 667641,
+      "patterns": 319961
+    },
+    {
+      "bits": 150,
+      "forward": 23594321,
+      "growth": 18,
+      "inverse": 22387622,
+      "patterns": 20649067
+    },
+    {
+      "bits": 159,
+      "forward": 5456434,
+      "growth": 21,
+      "inverse": 4444554,
+      "patterns": 1007556
+    }
+  ],
+  "period": 48,
+  "six": {
+    "base": 6,
+    "bits": 136,
+    "excluded": 7346561,
+    "forward": 266711863,
+    "growth": 20,
+    "inverse": 195148720,
+    "normalized_sha256": "981463beeae95196260e4ea61b2f21ce28076716036db472ffea7a99378b8ad9",
+    "omitted": "000101001010101001010011000101001010101001010011",
+    "patterns": 7346562
+  },
+  "sources": {
+    "audit_one_run_frontiers.cpp": "c4aedcfbca615cce1b4412af4bdabee36e47b3f16c8cce3678fcb3171f7be231",
+    "one_run_frontiers.cpp": "d1f3905eb2328484bcc363b20f7f8c41522dd9dc2c0903f4bdaf2521477ca706",
+    "six_subset.cpp": "238cdb626be6e2ca3114a43fe0a5ae3a81317107d2dce25510f116d17367ce9f",
+    "verify_frontier.py": "a3f4d453415fe74e27023fca1e6c25b12fe992d3fba3b7798f4d99e50bcd4bfa"
+  }
+}

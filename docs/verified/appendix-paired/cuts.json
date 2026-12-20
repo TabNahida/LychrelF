@@ -1,0 +1,36 @@
+{
+  "cases": 11016,
+  "rejected": [
+    "rank",
+    "indices"
+  ],
+  "sha256": {
+    "counts.csv": "7a2df920c249f6799c890ea8a97b58560d4538fba1299d516ad9f855cb588532",
+    "cuts.cpp": "3b975ca0fc6349cd55dff01870d3f69c01eeb5752f9f3eca25ef27dfdd23f6a3",
+    "cuts.csv": "096d01dce1843191a1c0cb8aac9de88a812f8ad9e50e8bb20d2949d3a05befc3",
+    "verify_cuts.py": "7646154bf63c5b5dbbc15f1140f6271c4d19e853d4bb306bd5d8b4c861cd7864"
+  },
+  "thresholds": [
+    {
+      "minimum_width": [
+        174,
+        172,
+        176
+      ],
+      "odd": 0,
+      "prefix": 51,
+      "suffix": 36
+    },
+    {
+      "minimum_width": [
+        171,
+        169,
+        173
+      ],
+      "odd": 1,
+      "prefix": 51,
+      "suffix": 34
+    }
+  ],
+  "words_checked_through": 256
+}

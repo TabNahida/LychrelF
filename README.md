@@ -17,6 +17,34 @@ records are written in English.** Important intermediate arguments,
 assumptions, unsuccessful searches, and proof limitations belong in `docs/`.
 Finite experiments are never promoted to infinite claims without a proof.
 
+## Verified research supplement
+
+The [release guide](docs/verified/README.md) links the Lean sources,
+C++20 searches, independent Python checks, proof exports and logs.
+It includes a [table of all attaining inputs](docs/verified/appendix-middle/README.md)
+for the first twelve decimal palindrome-visit records. The underlying
+research checkpoint is [da9da84](https://github.com/TabNahida/LychrelF/commit/da9da84de4bebf6241cdb3a88b85be5a00175b89).
+Descriptions below of the earlier computational limits refer to that snapshot.
+
+* In decimal, continue reverse-and-add after a palindrome. The earliest
+  twelfth positive-time visit is at step 53. If time zero counts, it is at
+  step 52. The [complete criterion](docs/verified/appendix-exact/README.md)
+  characterizes every equality case.
+* For every positive decimal input, the first `t` additions produce at
+  most `(t+59)/7` palindromic outputs. See the [sharp additive constants](docs/verified/appendix-seventh/README.md)
+  and [the restrictions on 196](docs/verified/appendix-orbit/README.md).
+  Whether 196 ever reaches a palindrome remains open.
+* The [single-step test](docs/verified/appendix-hit/README.md) treats
+  every base and both conventions. The [period exclusions](docs/verified/appendix-frontier/README.md)
+  apply only to the specified single-run model. In base four the
+  [extended finite check](docs/verified/appendix-290/README.md) for 290
+  covers 4,194,304 additions without deciding the strict minimum.
+
+To restore and check the complete research package from this checkout
+with Python 3.11 or later, run `python3 -I -B docs/verified/restore.py`.
+This compares the saved material and its hashes. Instructions for
+rerunning the independent proof kernels appear in the release guide.
+
 ## Ordinary Lychrel numbers
 
 The decimal question for **196 remains open**. Here are direct positive

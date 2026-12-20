@@ -1,0 +1,33 @@
+{
+  "export_file_path": "marked.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Marked.Block.count",
+    "Marked.Block.cover",
+    "Marked.Block.independent",
+    "Marked.member",
+    "Marked.distinct",
+    "Marked.cardinal",
+    "Marked.source",
+    "Marked.spans",
+    "Marked.isolate",
+    "Marked.independent",
+    "Marked.append",
+    "Marked.decompose",
+    "Marked.covers",
+    "Marked.formula"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

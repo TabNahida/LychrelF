@@ -1,0 +1,213 @@
+{
+  "additional_boundaries": 495,
+  "count": 1048575,
+  "cumulative_by_exponent": {
+    "1": {
+      "power": 1
+    },
+    "2": {
+      "clear": 1,
+      "power": 2
+    },
+    "3": {
+      "clear": 1,
+      "early": 1,
+      "five": 1,
+      "power": 3,
+      "six": 1
+    },
+    "4": {
+      "clear": 6,
+      "decimal": 1,
+      "early": 2,
+      "five": 1,
+      "power": 4,
+      "six": 1
+    },
+    "5": {
+      "clear": 17,
+      "decimal": 1,
+      "early": 5,
+      "five": 1,
+      "line": 1,
+      "power": 5,
+      "six": 1
+    },
+    "6": {
+      "clear": 43,
+      "decimal": 1,
+      "early": 10,
+      "five": 1,
+      "line": 1,
+      "power": 6,
+      "six": 1
+    },
+    "7": {
+      "clear": 94,
+      "decimal": 1,
+      "early": 21,
+      "five": 1,
+      "line": 1,
+      "power": 7,
+      "six": 2
+    },
+    "8": {
+      "clear": 199,
+      "decimal": 1,
+      "early": 42,
+      "five": 1,
+      "late": 1,
+      "line": 1,
+      "power": 8,
+      "six": 2
+    },
+    "9": {
+      "clear": 409,
+      "decimal": 1,
+      "early": 85,
+      "five": 1,
+      "late": 3,
+      "line": 1,
+      "power": 9,
+      "six": 2
+    },
+    "10": {
+      "clear": 831,
+      "decimal": 1,
+      "early": 170,
+      "five": 1,
+      "late": 7,
+      "line": 1,
+      "power": 10,
+      "six": 2
+    },
+    "11": {
+      "clear": 1672,
+      "decimal": 1,
+      "early": 341,
+      "five": 1,
+      "late": 16,
+      "line": 2,
+      "power": 11,
+      "six": 3
+    },
+    "12": {
+      "clear": 3360,
+      "decimal": 1,
+      "early": 682,
+      "five": 1,
+      "late": 34,
+      "line": 2,
+      "power": 12,
+      "six": 3
+    },
+    "13": {
+      "clear": 6736,
+      "decimal": 1,
+      "early": 1365,
+      "five": 1,
+      "late": 70,
+      "line": 2,
+      "power": 13,
+      "six": 3
+    },
+    "14": {
+      "clear": 13491,
+      "decimal": 1,
+      "early": 2730,
+      "five": 1,
+      "late": 141,
+      "line": 2,
+      "power": 14,
+      "six": 3
+    },
+    "15": {
+      "clear": 26999,
+      "decimal": 1,
+      "early": 5461,
+      "five": 1,
+      "late": 284,
+      "line": 2,
+      "power": 15,
+      "six": 4
+    },
+    "16": {
+      "clear": 54019,
+      "decimal": 1,
+      "early": 10922,
+      "five": 1,
+      "late": 570,
+      "line": 2,
+      "power": 16,
+      "six": 4
+    },
+    "17": {
+      "clear": 108059,
+      "decimal": 1,
+      "early": 21845,
+      "five": 1,
+      "late": 1141,
+      "line": 3,
+      "power": 17,
+      "six": 4
+    },
+    "18": {
+      "clear": 216142,
+      "decimal": 1,
+      "early": 43690,
+      "five": 1,
+      "late": 2284,
+      "line": 3,
+      "power": 18,
+      "six": 4
+    },
+    "19": {
+      "clear": 432307,
+      "decimal": 1,
+      "early": 87381,
+      "five": 1,
+      "late": 4570,
+      "line": 3,
+      "power": 19,
+      "six": 5
+    },
+    "20": {
+      "clear": 864641,
+      "decimal": 1,
+      "early": 174762,
+      "five": 1,
+      "late": 9142,
+      "line": 3,
+      "power": 20,
+      "six": 5
+    }
+  },
+  "even_bases": {
+    "clear": 432303,
+    "decimal": 1,
+    "early": 87390,
+    "late": 4574,
+    "power": 20
+  },
+  "first": 2,
+  "histogram": {
+    "clear": 864641,
+    "decimal": 1,
+    "early": 174762,
+    "five": 1,
+    "late": 9142,
+    "line": 3,
+    "power": 20,
+    "six": 5
+  },
+  "inputs": {
+    "OffsetPlan.lean": "fd17b9b363552a51b4a3e12b63935afeb32224d5929a2b9ebdd5ee0944c1a565",
+    "offset_plan.cpp": "8e4caa41cdef2495cbb222a15ab3492c469ead2d81ffca6c77d461187ecdbbf7",
+    "target_scan.cpp": "effbf7e4412d2592b023989fd13099a841b49e11c2ed5c3d6018975c740d3113",
+    "verify_target.py": "0d644e6b9fc4db9a12c96db313ad4bab4d9a48a5c4cbb18ab0fd9ed6b9c89da9"
+  },
+  "largest_extra": "13729595320261219429963801598162786434538870600286610818788926918371086366795312104245119281322909109954592622782961716074243975999433287625148056582230114306",
+  "last": 1048576,
+  "native_output_sha256": "2000949c3b58f7845d5e6b80a355657a872a44f92a6aa12f9078604f740f09a5",
+  "scope": "A_b only, up to floor(log2 b)+7. Clear means no hit within that window."
+}

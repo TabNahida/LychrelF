@@ -1,0 +1,45 @@
+{
+  "export_file_path": "window.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Earliest.before",
+    "Earliest.hit_value",
+    "Earliest.sharp_iff",
+    "Earliest.even_first_iff",
+    "Earliest.all_hit",
+    "Earliest.arrival_iff",
+    "Earliest.interval_iff",
+    "Earliest.bases_iff",
+    "Earliest.no_duplicates",
+    "Earliest.exact_count",
+    "AffineAudit.sound",
+    "AffineAudit.cover",
+    "Offsets.leaf",
+    "Offsets.verified1",
+    "Offsets.verified2",
+    "Offsets.all_pairs",
+    "Offsets.first_iff",
+    "Offsets.no_four",
+    "Offsets.at_five",
+    "Offsets.at_six",
+    "Offsets.six_exists",
+    "Offsets.even_window",
+    "Offsets.at_seven",
+    "Offsets.full_window",
+    "Offsets.even_full_window",
+    "Offsets.decimal"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

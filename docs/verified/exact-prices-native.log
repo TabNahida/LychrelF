@@ -1,0 +1,7 @@
+g++ search_records Leaves 7967412 depth 18
+g++ merge_records Retained 3056688
+clang++ search_records Leaves 7967412 depth 18
+clang++ merge_records Retained 3056688
+Checked 3056688 leaves and 6113376 transitions
+Rejected coverage, duplicate, row, transition, event
+Verified every critical equality, both examples and 38 generated Lean sources

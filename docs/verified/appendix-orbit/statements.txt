@@ -1,0 +1,455 @@
+theorem FourPhase.Triple.bridge :
+  forall {x y c h u v : Nat → Nat},
+  (forall (j : Nat), LE.le (h j) (OfNat.ofNat 1)) → Eq (c (OfNat.ofNat 0)) (OfNat.ofNat 0) →
+  (forall (j : Nat), And (LT.lt (u j) (OfNat.ofNat 10)) (LT.lt (v j) (OfNat.ofNat 10))) →
+  (forall (j : Nat),
+    LT.lt j (OfNat.ofNat 3) → Eq (HAdd.hAdd (HAdd.hAdd (x j) (y j)) (c j))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (c (HAdd.hAdd j (OfNat.ofNat 1)))) (u j))) →
+  (forall (j : Nat),
+    LT.lt j (OfNat.ofNat 3) → Eq
+      (HAdd.hAdd (HAdd.hAdd (x j) (y j)) (h (HAdd.hAdd j (OfNat.ofNat 1))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (h j)) (v (HAdd.hAdd j (h (OfNat.ofNat 0)))))) →
+  (Eq (h (OfNat.ofNat 0)) (OfNat.ofNat 1) → Eq (v (OfNat.ofNat 0)) (OfNat.ofNat 1)) → And
+    (Eq (FourPhase.Triple.inc (FourPhase.Triple.read x y) (h (OfNat.ofNat 3))) (h (OfNat.ofNat 0)))
+    (Eq (FourPhase.Triple.move (FourPhase.Triple.read x y) (h (OfNat.ofNat 3)))
+      (FourPhase.Triple.read u v)) :=
+  _
+
+theorem FourPhase.Tape.sum_step (r : FourPhase.Tape) (t : Int) :
+  And
+    (Eq (FourPhase.Triple.inc (FourPhase.Tape.view r t) (FourPhase.Tape.h r t (OfNat.ofNat 3)))
+      (FourPhase.Tape.bit r t))
+    (Eq (FourPhase.Triple.move (FourPhase.Tape.view r t) (FourPhase.Tape.h r t (OfNat.ofNat 3)))
+      (FourPhase.Tape.view r (HAdd.hAdd t (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Triple.checked :
+  Eq
+    (List.all
+      (List.map
+        (fun (x._@.DecimalCharge.2838240205._hygCtx._hyg.15 : Nat) =>
+        HAdd.hAdd x._@.DecimalCharge.2838240205._hygCtx._hyg.15 (OfNat.ofNat 1))
+        (List.range (OfNat.ofNat 18))) FourPhase.Triple.scan) Bool.true :=
+  _
+
+theorem FourPhase.Triple.charge :
+  forall {v : FourPhase.Triple},
+  FourPhase.Triple.Good v → (forall {e : Nat},
+  LE.le e (OfNat.ofNat 1) → And (LE.le (FourPhase.Triple.price v) (OfNat.ofNat 110))
+    (LE.le
+      (HAdd.hAdd
+        (HAdd.hAdd (FourPhase.Triple.toll v (FourPhase.Triple.move v e))
+          (HMul.hMul (OfNat.ofNat 70) (FourPhase.Triple.inc v e)))
+        (FourPhase.Triple.price (FourPhase.Triple.move v e)))
+      (HAdd.hAdd (OfNat.ofNat 35) (FourPhase.Triple.price v)))) :=
+  _
+
+theorem FourPhase.Orbit.size_step (n : Nat) :
+  And (LE.le (FourPhase.Orbit.size n) (FourPhase.Orbit.size (FourPhase.next n)))
+    (LE.le (FourPhase.Orbit.size (FourPhase.next n))
+      (HAdd.hAdd (FourPhase.Orbit.size n) (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Orbit.actual :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 100) n → And
+    (Eq (FourPhase.Triple.inc (FourPhase.Orbit.view n) (FourPhase.Orbit.h n (OfNat.ofNat 3)))
+      (FourPhase.Orbit.δ n))
+    (Eq (FourPhase.Triple.move (FourPhase.Orbit.view n) (FourPhase.Orbit.h n (OfNat.ofNat 3)))
+      (FourPhase.Orbit.view (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Orbit.estimate :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 100) n → (forall (t : Nat),
+  LE.le
+    (HAdd.hAdd
+      (HAdd.hAdd (FourPhase.Orbit.misses n t)
+        (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.size (Ordinary.orbit (OfNat.ofNat 10) n t))))
+      (FourPhase.Triple.price (FourPhase.Orbit.view (Ordinary.orbit (OfNat.ofNat 10) n t))))
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t)
+        (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.size n)))
+      (FourPhase.Triple.price (FourPhase.Orbit.view n)))) :=
+  _
+
+theorem FourPhase.Orbit.arbitrary :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 100) n → (forall (t : Nat),
+  LE.le
+    (HAdd.hAdd (FourPhase.Orbit.misses n t)
+      (HMul.hMul (OfNat.ofNat 70)
+        (Ordinary.width (OfNat.ofNat 10) (Ordinary.orbit (OfNat.ofNat 10) n t))))
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t)
+        (HMul.hMul (OfNat.ofNat 70) (Ordinary.width (OfNat.ofNat 10) n))) (OfNat.ofNat 110))) :=
+  _
+
+theorem FourPhase.Triple.checked_hits :
+  Eq
+    (List.all
+      (List.map
+        (fun (x._@.DecimalCharge.2838240205._hygCtx._hyg.15 : Nat) =>
+        HAdd.hAdd x._@.DecimalCharge.2838240205._hygCtx._hyg.15 (OfNat.ofNat 1))
+        (List.range (OfNat.ofNat 18))) FourPhase.Triple.feeScan) Bool.true :=
+  _
+
+theorem FourPhase.Triple.allowance :
+  forall {v : FourPhase.Triple},
+  FourPhase.Triple.Good v → (forall {e : Nat},
+  LE.le e (OfNat.ofNat 1) → And (LE.le (FourPhase.Triple.fee v) (OfNat.ofNat 7))
+    (LE.le
+      (HAdd.hAdd
+        (HAdd.hAdd (FourPhase.Triple.mirror v (FourPhase.Triple.move v e))
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Triple.inc v e)))
+        (FourPhase.Triple.fee (FourPhase.Triple.move v e)))
+      (HAdd.hAdd (OfNat.ofNat 2) (FourPhase.Triple.fee v)))) :=
+  _
+
+theorem FourPhase.Orbit.detectable (n : Nat) :
+  LE.le (FourPhase.Orbit.hit (FourPhase.next n))
+    (FourPhase.Triple.mirror (FourPhase.Orbit.view n) (FourPhase.Orbit.view (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Orbit.hit_bound :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 100) n → (forall (t : Nat),
+  LE.le
+    (HAdd.hAdd
+      (HAdd.hAdd (FourPhase.Orbit.hits n t)
+        (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.size (Ordinary.orbit (OfNat.ofNat 10) n t))))
+      (FourPhase.Triple.fee (FourPhase.Orbit.view (Ordinary.orbit (OfNat.ofNat 10) n t))))
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.size n)))
+      (FourPhase.Triple.fee (FourPhase.Orbit.view n)))) :=
+  _
+
+theorem FourPhase.Orbit.visits :
+  forall {n : Nat},
+  LE.le (OfNat.ofNat 100) n → (forall (t : Nat),
+  LE.le
+    (HAdd.hAdd (FourPhase.Orbit.hits n t)
+      (HMul.hMul (OfNat.ofNat 4)
+        (Ordinary.width (OfNat.ofNat 10) (Ordinary.orbit (OfNat.ofNat 10) n t))))
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t)
+        (HMul.hMul (OfNat.ofNat 4) (Ordinary.width (OfNat.ofNat 10) n))) (OfNat.ofNat 7))) :=
+  _
+
+theorem FourPhase.Orbit.decimal_196 (t : Nat) :
+  And
+    (LE.le
+      (HAdd.hAdd (FourPhase.Orbit.misses (OfNat.ofNat 196) t)
+        (HMul.hMul (OfNat.ofNat 70)
+          (Ordinary.width (OfNat.ofNat 10) (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) t))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t) (OfNat.ofNat 254)))
+    (LE.le
+      (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 196) t)
+        (HMul.hMul (OfNat.ofNat 4)
+          (Ordinary.width (OfNat.ofNat 10) (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) t))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (OfNat.ofNat 15))) :=
+  _
+
+theorem FourPhase.Tape.closed (r : FourPhase.Tape) (t : Int) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → LE.le
+    (HAdd.hAdd (FourPhase.Tape.misses r t p) (HMul.hMul (OfNat.ofNat 70) g))
+    (HMul.hMul (OfNat.ofNat 35) p) :=
+  _
+
+theorem FourPhase.Tape.upper (r : FourPhase.Tape) :
+  forall {p g : Nat}, FourPhase.Tape.Cycle r p g → LE.le (HMul.hMul (OfNat.ofNat 2) g) p :=
+  _
+
+theorem FourPhase.Tape.forced (r : FourPhase.Tape) (t : Int) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → Eq (HMul.hMul (OfNat.ofNat 2) g) p → And
+    (LT.lt (FourPhase.Tape.phaseAt r t) (OfNat.ofNat 8))
+    (And
+      (Eq (FourPhase.Tape.phaseAt r (HAdd.hAdd t (OfNat.ofNat 1)))
+        (HMod.hMod (HAdd.hAdd (FourPhase.Tape.phaseAt r t) (OfNat.ofNat 1)) (OfNat.ofNat 8)))
+      (Eq (FourPhase.Tape.bit r t) (HMod.hMod (FourPhase.Tape.phaseAt r t) (OfNat.ofNat 2)))) :=
+  _
+
+theorem FourPhase.Tape.divides_eight (r : FourPhase.Tape) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → Eq (HMul.hMul (OfNat.ofNat 2) g) p → Dvd.dvd (OfNat.ofNat 8) p :=
+  _
+
+theorem FourPhase.Tape.periodic_digit (r : FourPhase.Tape) (t : Int) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → And (Eq (HMod.hMod p (OfNat.ofNat 2)) (OfNat.ofNat 0))
+    (And (Dvd.dvd (OfNat.ofNat 6) p → Dvd.dvd (OfNat.ofNat 3) g)
+      (Or (Eq (FourPhase.Tape.d r t) (OfNat.ofNat 3))
+        (Or (Eq (FourPhase.Tape.d r t) (OfNat.ofNat 6))
+          (And (Dvd.dvd (OfNat.ofNat 6) p) (Dvd.dvd (OfNat.ofNat 9) g))))) :=
+  _
+
+theorem FourPhase.Pairs.predecessor :
+  forall {o i : FourPhase.Pairs.Side} {q s u : Nat},
+  FourPhase.Pairs.Alt u → FourPhase.Pairs.Stable i u → FourPhase.Pairs.Step o i q s → And
+    (Eq q (HMul.hMul (OfNat.ofNat 2) u))
+    (Eq s (HMul.hMul (OfNat.ofNat 2) u) → FourPhase.Pairs.Near o u) :=
+  _
+
+theorem FourPhase.Pairs.pin :
+  forall {o i w v : FourPhase.Pairs.Side} {q s t u : Nat},
+  FourPhase.Pairs.Alt u → FourPhase.Pairs.Near w u → FourPhase.Pairs.Near i u →
+  FourPhase.Pairs.Step v w q s → FourPhase.Pairs.Step o i s t → FourPhase.Pairs.Stable i u :=
+  _
+
+theorem FourPhase.Tape.no_alternation (r : FourPhase.Tape) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → Eq (HMul.hMul (OfNat.ofNat 2) g) p → Not
+    (forall (t : Int), FourPhase.Pairs.Alt (FourPhase.Tape.d r t)) :=
+  _
+
+theorem FourPhase.Tape.maximal (r : FourPhase.Tape) :
+  forall {p g : Nat},
+  FourPhase.Tape.Cycle r p g → Eq (HMul.hMul (OfNat.ofNat 2) g) p → And
+    (Dvd.dvd (OfNat.ofNat 72) p) (Dvd.dvd (OfNat.ofNat 36) g) :=
+  _
+
+theorem FourPhase.Ends.maximal :
+  forall {s : FourPhase.Ends} {p g : Nat},
+  FourPhase.Ends.Returns s p g → And (LE.le (HMul.hMul (OfNat.ofNat 2) g) p)
+    (Eq (HMul.hMul (OfNat.ofNat 2) g) p → And (Dvd.dvd (OfNat.ofNat 72) p)
+      (Dvd.dvd (OfNat.ofNat 36) g)) :=
+  _
+
+theorem FourPhase.Shape.maximal (s : FourPhase.Shape) :
+  forall {p g : Nat},
+  FourPhase.Shape.Returns s p g → And (LE.le (HMul.hMul (OfNat.ofNat 2) g) p)
+    (Eq (HMul.hMul (OfNat.ofNat 2) g) p → And (Dvd.dvd (OfNat.ofNat 72) p)
+      (Dvd.dvd (OfNat.ofNat 36) g)) :=
+  _
+
+theorem FourPhase.Shape.forty_eight (s : FourPhase.Shape) :
+  forall {g : Nat},
+  FourPhase.Shape.Returns s (OfNat.ofNat 48) g → Or (Eq g (OfNat.ofNat 15))
+    (Or (Eq g (OfNat.ofNat 18)) (Eq g (OfNat.ofNat 21))) :=
+  _
+
+theorem FourPhase.Triple.outside_cycle :
+  And (Eq (FourPhase.Triple.closes FourPhase.Triple.long) Bool.true)
+    (And (Eq (List.length FourPhase.Triple.long) (OfNat.ofNat 37))
+      (And (Eq (FourPhase.Triple.growth FourPhase.Triple.long) (OfNat.ofNat 18))
+        (Eq (FourPhase.Triple.losses FourPhase.Triple.long FourPhase.Triple.toll)
+          (OfNat.ofNat 35)))) :=
+  _
+
+theorem FourPhase.Triple.matched_cycle :
+  And (Eq (FourPhase.Triple.closes FourPhase.Triple.short) Bool.true)
+    (And (Eq (List.length FourPhase.Triple.short) (OfNat.ofNat 7))
+      (And (Eq (FourPhase.Triple.growth FourPhase.Triple.short) (OfNat.ofNat 3))
+        (Eq (FourPhase.Triple.losses FourPhase.Triple.short FourPhase.Triple.mirror)
+          (OfNat.ofNat 2)))) :=
+  _
+
+theorem FourPhase.Shape.congruences (s : FourPhase.Shape) :
+  forall {p g : Nat},
+  FourPhase.Shape.Returns s p g → And (Eq (HMod.hMod p (OfNat.ofNat 2)) (OfNat.ofNat 0))
+    (And (Dvd.dvd (OfNat.ofNat 6) p → Dvd.dvd (OfNat.ofNat 3) g)
+      (Eq (HMul.hMul (OfNat.ofNat 2) g) p → And (Dvd.dvd (OfNat.ofNat 72) p)
+        (Dvd.dvd (OfNat.ofNat 36) g))) :=
+  _
+
+theorem FourPhase.Orbit.simple_exact :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → LT.lt n (OfNat.ofNat 1000) → Eq (FourPhase.Orbit.info n)
+    (FourPhase.Orbit.simple n) :=
+  _
+
+theorem FourPhase.Orbit.all_short :
+  Eq
+    (List.all
+      (List.map
+        (fun (x._@.DecimalCharge.2838240205._hygCtx._hyg.15 : Nat) =>
+        HAdd.hAdd x._@.DecimalCharge.2838240205._hygCtx._hyg.15 (OfNat.ofNat 1))
+        (List.range (OfNat.ofNat 99))) FourPhase.Orbit.testShort) Bool.true :=
+  _
+
+theorem FourPhase.Orbit.two_charges :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And (LE.le (FourPhase.Orbit.P n) (OfNat.ofNat 110))
+    (And (LE.le (FourPhase.Orbit.F n) (OfNat.ofNat 7))
+      (And
+        (LE.le
+          (HAdd.hAdd
+            (HAdd.hAdd (FourPhase.Orbit.cost n) (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.δ n)))
+            (FourPhase.Orbit.P (FourPhase.next n)))
+          (HAdd.hAdd (OfNat.ofNat 35) (FourPhase.Orbit.P n)))
+        (LE.le
+          (HAdd.hAdd
+            (HAdd.hAdd (FourPhase.Orbit.hit (FourPhase.next n))
+              (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.δ n)))
+            (FourPhase.Orbit.F (FourPhase.next n)))
+          (HAdd.hAdd (OfNat.ofNat 2) (FourPhase.Orbit.F n))))) :=
+  _
+
+theorem FourPhase.Orbit.finite :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  And
+    (LE.le
+      (HAdd.hAdd
+        (HAdd.hAdd (FourPhase.Orbit.misses n t)
+          (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.size (Ordinary.orbit (OfNat.ofNat 10) n t))))
+        (FourPhase.Orbit.P (Ordinary.orbit (OfNat.ofNat 10) n t)))
+      (HAdd.hAdd
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t)
+          (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.size n))) (FourPhase.Orbit.P n)))
+    (LE.le
+      (HAdd.hAdd
+        (HAdd.hAdd (FourPhase.Orbit.hits n t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.size (Ordinary.orbit (OfNat.ofNat 10) n t))))
+        (FourPhase.Orbit.F (Ordinary.orbit (OfNat.ofNat 10) n t)))
+      (HAdd.hAdd
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.size n))) (FourPhase.Orbit.F n)))) :=
+  _
+
+theorem FourPhase.Orbit.universal :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (t : Nat),
+  And
+    (LE.le
+      (HAdd.hAdd (FourPhase.Orbit.misses n t)
+        (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.gain n t)))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t) (OfNat.ofNat 110)))
+    (And
+      (LE.le
+        (HAdd.hAdd (FourPhase.Orbit.hits n t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain n t)))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (OfNat.ofNat 7)))
+      (LE.le
+        (HAdd.hAdd (FourPhase.Orbit.including n t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain n t)))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (OfNat.ofNat 8))))) :=
+  _
+
+theorem FourPhase.Orbit.nine_path :
+  And (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 9) (OfNat.ofNat 1)) (OfNat.ofNat 18))
+    (And (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 9) (OfNat.ofNat 2)) (OfNat.ofNat 99))
+      (And (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 9) (OfNat.ofNat 3)) (OfNat.ofNat 198))
+        (And
+          (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 9) (OfNat.ofNat 4)) (OfNat.ofNat 1089))
+          (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 9) (OfNat.ofNat 5))
+            (OfNat.ofNat 10890))))) :=
+  _
+
+theorem FourPhase.Orbit.nine_counts :
+  And (Eq (FourPhase.Orbit.gain (OfNat.ofNat 9) (OfNat.ofNat 5)) (OfNat.ofNat 4))
+    (And (Eq (FourPhase.Orbit.misses (OfNat.ofNat 9) (OfNat.ofNat 5)) (OfNat.ofNat 5))
+      (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 9) (OfNat.ofNat 5)) (OfNat.ofNat 1))
+        (Eq (FourPhase.Orbit.including (OfNat.ofNat 9) (OfNat.ofNat 5)) (OfNat.ofNat 2)))) :=
+  _
+
+theorem FourPhase.Orbit.attain :
+  And
+    (Eq
+      (HAdd.hAdd (FourPhase.Orbit.misses (OfNat.ofNat 9) (OfNat.ofNat 5))
+        (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.gain (OfNat.ofNat 9) (OfNat.ofNat 5))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) (OfNat.ofNat 5)) (OfNat.ofNat 110)))
+    (And
+      (Eq
+        (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 9) (OfNat.ofNat 5))
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain (OfNat.ofNat 9) (OfNat.ofNat 5))))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (OfNat.ofNat 5)) (OfNat.ofNat 7)))
+      (Eq
+        (HAdd.hAdd (FourPhase.Orbit.including (OfNat.ofNat 9) (OfNat.ofNat 5))
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain (OfNat.ofNat 9) (OfNat.ofNat 5))))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (OfNat.ofNat 5)) (OfNat.ofNat 8)))) :=
+  _
+
+theorem FourPhase.Orbit.sharp_constants :
+  forall {d h i : Nat},
+  (forall (n t : Nat),
+    LT.lt (OfNat.ofNat 0) n → And
+      (LE.le
+        (HAdd.hAdd (FourPhase.Orbit.misses n t)
+          (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.gain n t)))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t) d))
+      (And
+        (LE.le
+          (HAdd.hAdd (FourPhase.Orbit.hits n t)
+            (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain n t)))
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) h))
+        (LE.le
+          (HAdd.hAdd (FourPhase.Orbit.including n t)
+            (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain n t)))
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) i)))) →
+  And (LE.le (OfNat.ofNat 110) d) (And (LE.le (OfNat.ofNat 7) h) (LE.le (OfNat.ofNat 8) i)) :=
+  _
+
+theorem FourPhase.Orbit.ten :
+  And
+    (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) (OfNat.ofNat 10)) (OfNat.ofNat 18211171))
+    (And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 196) (OfNat.ofNat 10)) (OfNat.ofNat 0))
+      (And
+        (Eq
+          (FourPhase.Orbit.size
+            (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) (OfNat.ofNat 10))) (OfNat.ofNat 8))
+        (Eq (FourPhase.Orbit.F (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) (OfNat.ofNat 10)))
+          (OfNat.ofNat 0)))) :=
+  _
+
+theorem FourPhase.Orbit.early_196 (t : Nat) (h : LT.lt t (OfNat.ofNat 10)) :
+  And (Eq (FourPhase.Orbit.hits (OfNat.ofNat 196) t) (OfNat.ofNat 0))
+    (And
+      (Iff (GT.gt (HMul.hMul (OfNat.ofNat 2) (FourPhase.Orbit.gain (OfNat.ofNat 196) t)) t)
+        (Eq t (OfNat.ofNat 9)))
+      (Eq t (OfNat.ofNat 9) → And (Eq (FourPhase.Orbit.gain (OfNat.ofNat 196) t) (OfNat.ofNat 5))
+        (Eq (FourPhase.Orbit.misses (OfNat.ofNat 196) t) (OfNat.ofNat 9)))) :=
+  _
+
+theorem FourPhase.Orbit.beyond_ten (t : Nat) (h : LE.le (OfNat.ofNat 10) t) :
+  LE.le
+    (HAdd.hAdd
+      (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 196) t)
+        (HMul.hMul (OfNat.ofNat 4)
+          (FourPhase.Orbit.size (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) t))))
+      (FourPhase.Orbit.F (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 196) t)))
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (OfNat.ofNat 12)) :=
+  _
+
+theorem FourPhase.Orbit.only_nine (t : Nat) :
+  And
+    (Iff (GT.gt (HMul.hMul (OfNat.ofNat 2) (FourPhase.Orbit.gain (OfNat.ofNat 196) t)) t)
+      (Eq t (OfNat.ofNat 9)))
+    (Iff
+      (GT.gt
+        (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 196) t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain (OfNat.ofNat 196) t)))
+        (HMul.hMul (OfNat.ofNat 2) t)) (Eq t (OfNat.ofNat 9))) :=
+  _
+
+theorem FourPhase.Orbit.sharp_196 (t : Nat) :
+  And
+    (LE.le
+      (HAdd.hAdd (FourPhase.Orbit.misses (OfNat.ofNat 196) t)
+        (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.gain (OfNat.ofNat 196) t)))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) t) (OfNat.ofNat 44)))
+    (And
+      (LE.le
+        (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 196) t)
+          (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain (OfNat.ofNat 196) t)))
+        (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) t) (OfNat.ofNat 2)))
+      (And
+        (Eq
+          (HAdd.hAdd (FourPhase.Orbit.misses (OfNat.ofNat 196) (OfNat.ofNat 9))
+            (HMul.hMul (OfNat.ofNat 70) (FourPhase.Orbit.gain (OfNat.ofNat 196) (OfNat.ofNat 9))))
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 35) (OfNat.ofNat 9)) (OfNat.ofNat 44)))
+        (Eq
+          (HAdd.hAdd (FourPhase.Orbit.hits (OfNat.ofNat 196) (OfNat.ofNat 9))
+            (HMul.hMul (OfNat.ofNat 4) (FourPhase.Orbit.gain (OfNat.ofNat 196) (OfNat.ofNat 9))))
+          (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) (OfNat.ofNat 9)) (OfNat.ofNat 2))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

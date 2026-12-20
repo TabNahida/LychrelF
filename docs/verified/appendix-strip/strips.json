@@ -1,0 +1,43 @@
+{
+  "partitions": [
+    {
+      "depth": 50,
+      "exits": 12,
+      "impossible": 491,
+      "leaves": 503,
+      "mode": 0,
+      "surviving_set_test": 12
+    },
+    {
+      "depth": 50,
+      "exits": 12,
+      "impossible": 491,
+      "leaves": 503,
+      "mode": 1,
+      "surviving_set_test": 12
+    },
+    {
+      "depth": 26,
+      "exits": 10,
+      "impossible": 83,
+      "leaves": 93,
+      "mode": 2,
+      "surviving_set_test": 10
+    }
+  ],
+  "paths": 8,
+  "rejected": [
+    "gap",
+    "shape",
+    "ends"
+  ],
+  "sha256": {
+    "StripPart0.lean": "2f7e530103e81391529624a148d6fe8fb262fbfc84f9bf967fb98da0ba1fe0e5",
+    "StripPart1.lean": "de6954e2144bd1d490330a73c642206c8eccee23dc6a22532ddb2874f33ffd16",
+    "StripPart2.lean": "6bd886858277550c98e68f5921cad2a316dbe9ca0435207c898f57c91762e2d3",
+    "StripPaths.lean": "b03913edfc1e03593128e162ecc01376b131bd3b1d2244549785e86af20863e9",
+    "intervals.cpp": "9f9c0ec5a8c1657e00dd1beddb0921885f6fba163f12ae77a52139f4344ab9b9",
+    "strips.txt": "4cd8e019be12800f48036cb42e86f307e4c8381d89a347462aace395c19b81cd",
+    "verify_intervals.py": "3850c42f46bb597ea12b7fa73df0d893f7a0d7d01998f0b78f3a31bc3637a5f3"
+  }
+}

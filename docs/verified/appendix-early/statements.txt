@@ -1,0 +1,387 @@
+theorem FourPhase.Early.local_checks (ok : FourPhase.Early.Checks) :
+  forall {v : FourPhase.Triple},
+  FourPhase.Triple.Good v → And
+    (Eq (FourPhase.Early.checkpoint (FourPhase.Early.raw v)) Bool.true)
+    (And (Eq (FourPhase.Early.edge v (OfNat.ofNat 0)) Bool.true)
+      (Eq (FourPhase.Early.edge v (OfNat.ofNat 1)) Bool.true)) :=
+  _
+
+theorem FourPhase.Early.fee (ok : FourPhase.Early.Checks) :
+  forall {v : FourPhase.Triple},
+  FourPhase.Triple.Good v → (forall {e m i : Nat},
+  LE.le e (OfNat.ofNat 1) → LT.lt i (OfNat.ofNat 26) → LE.le m
+      (FourPhase.Triple.mirror v (FourPhase.Triple.move v e)) →
+  LE.le
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 40) m)
+        (FourPhase.Early.wrong i m (FourPhase.Triple.inc v e)))
+      (FourPhase.Early.fund (FourPhase.Triple.move v e) (HAdd.hAdd i (OfNat.ofNat 1))))
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 40) (FourPhase.Early.marks i))
+      (FourPhase.Early.fund v i))) :=
+  _
+
+theorem FourPhase.Early.checked : FourPhase.Early.Checks := _
+
+theorem FourPhase.Early.transition :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Eq (FourPhase.Triple.inc (FourPhase.Orbit.view n) (FourPhase.Orbit.h n (OfNat.ofNat 3)))
+      (FourPhase.Orbit.δ n))
+    (Eq (FourPhase.Triple.move (FourPhase.Orbit.view n) (FourPhase.Orbit.h n (OfNat.ofNat 3)))
+      (FourPhase.Orbit.view (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Early.telescope (ok : FourPhase.Early.Checks) :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (s t : Nat),
+  LE.le (HAdd.hAdd s t) (OfNat.ofNat 26) → LE.le
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 40) (FourPhase.Orbit.hits n t))
+        (FourPhase.Early.deviations n s t))
+      (FourPhase.Early.credit (FourPhase.Early.term n t) (HAdd.hAdd s t)))
+    (HAdd.hAdd (HMul.hMul (OfNat.ofNat 40) (FourPhase.Early.expected s t))
+      (FourPhase.Early.credit n s))) :=
+  _
+
+theorem FourPhase.Early.tight (ok : FourPhase.Early.Checks) :
+  forall {n s t : Nat},
+  LT.lt (OfNat.ofNat 0) n → LE.le (HAdd.hAdd s t) (OfNat.ofNat 26) → LE.le
+      (FourPhase.Early.credit n s) (OfNat.ofNat 512) →
+  LE.le (OfNat.ofNat 512) (FourPhase.Early.credit (FourPhase.Early.term n t) (HAdd.hAdd s t)) →
+  LE.le (FourPhase.Early.expected s t) (FourPhase.Orbit.hits n t) → And
+    (Eq (FourPhase.Orbit.hits n t) (FourPhase.Early.expected s t))
+    (FourPhase.Early.Follows n s t) :=
+  _
+
+theorem FourPhase.Early.virtual :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) → And
+    (FourPhase.Triple.Good (FourPhase.Early.input n))
+    (And
+      (Eq (FourPhase.Triple.move (FourPhase.Early.input n) (OfNat.ofNat 0))
+        (FourPhase.Orbit.view n))
+      (And (Eq (FourPhase.Triple.inc (FourPhase.Early.input n) (OfNat.ofNat 0)) (OfNat.ofNat 0))
+        (Eq (FourPhase.Triple.mirror (FourPhase.Early.input n) (FourPhase.Orbit.view n))
+          (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Early.opening (ok : FourPhase.Early.Checks) :
+  forall {n s : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) → Or
+      (Eq s (OfNat.ofNat 0)) (Eq s (OfNat.ofNat 18)) →
+  LE.le (FourPhase.Early.credit n (HAdd.hAdd s (OfNat.ofNat 1))) (OfNat.ofNat 512) :=
+  _
+
+theorem FourPhase.Early.positive :
+  forall {n s t j : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Day s t j → LE.le j
+      (FourPhase.Orbit.hits n (HAdd.hAdd t (OfNat.ofNat 1))) →
+  And (Eq (FourPhase.Orbit.hits n (HAdd.hAdd t (OfNat.ofNat 1))) j)
+    (FourPhase.Early.Follows n s (HAdd.hAdd t (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Early.inclusive :
+  forall {n s t j : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Day s t j → LE.le j (FourPhase.Early.visits n t) →
+  And (Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1))
+    (And (Eq (FourPhase.Early.visits n t) j)
+      (FourPhase.Early.Follows n (HAdd.hAdd s (OfNat.ofNat 1)) t)) :=
+  _
+
+theorem FourPhase.Early.passed :
+  forall {n : Nat} (t : Nat),
+  Eq (FourPhase.Early.visits (FourPhase.next n) t)
+    (FourPhase.Orbit.hits n (HAdd.hAdd t (OfNat.ofNat 1))) :=
+  _
+
+theorem FourPhase.Early.six :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 6) (FourPhase.Orbit.hits n (OfNat.ofNat 8)) → And
+    (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 8)) (OfNat.ofNat 6))
+    (FourPhase.Early.Follows n (OfNat.ofNat 18) (OfNat.ofNat 8)) :=
+  _
+
+theorem FourPhase.Early.digits_eq :
+  forall {n : Nat},
+  (forall (j : Nat), Eq (FourPhase.Orbit.x n j) (FourPhase.Orbit.y n j)) → Eq
+    (FourPhase.Orbit.hit n) (OfNat.ofNat 1) :=
+  _
+
+theorem FourPhase.Early.flat :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit (FourPhase.next n)) (OfNat.ofNat 1) → Eq
+      (FourPhase.Orbit.δ n) (OfNat.ofNat 0) →
+  Eq (FourPhase.Orbit.x (FourPhase.next n)) (FourPhase.Prefix.q n) :=
+  _
+
+theorem FourPhase.Early.no_carry :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → (forall (j : Nat),
+    LT.lt (FourPhase.Prefix.q n j) (OfNat.ofNat 10)) →
+  And (Eq (FourPhase.Orbit.hit (FourPhase.next n)) (OfNat.ofNat 1))
+    (And (Eq (FourPhase.Orbit.x (FourPhase.next n)) (FourPhase.Prefix.q n))
+      (Eq (FourPhase.Orbit.δ n) (OfNat.ofNat 0))) :=
+  _
+
+theorem FourPhase.Early.Valid.sides :
+  forall {n : Nat} {d : FourPhase.Early.Seq},
+  FourPhase.Early.Valid n d → (forall (j : Nat),
+  And
+    (Eq (HAdd.hAdd (FourPhase.Prefix.q n j) (FourPhase.Early.delay d j))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (d j)) (FourPhase.Orbit.x (FourPhase.next n) j)))
+    (Eq (HAdd.hAdd (FourPhase.Prefix.q n j) (d (HAdd.hAdd j (OfNat.ofNat 1))))
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (d j))
+        (FourPhase.Orbit.y (FourPhase.next n) (HAdd.hAdd j (FourPhase.Orbit.δ n)))))) :=
+  _
+
+theorem FourPhase.Early.Valid.shift :
+  forall {n : Nat} {d : FourPhase.Early.Seq},
+  FourPhase.Early.Valid n d → LT.lt (OfNat.ofNat 0) n → Eq (d (OfNat.ofNat 0))
+      (OfNat.ofNat 1) →
+  (forall {w : FourPhase.Early.Seq},
+  (forall (j : Nat),
+    Eq (FourPhase.Prefix.q n j) (HAdd.hAdd (HMul.hMul (OfNat.ofNat 9) (d j)) (w j))) →
+  Eq (FourPhase.Prefix.q (FourPhase.next n)) (FourPhase.Early.adj w)) :=
+  _
+
+theorem FourPhase.Early.at_four :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → And
+    (FourPhase.Early.Bits (FourPhase.Orbit.x n))
+    (Eq (FourPhase.Prefix.q (FourPhase.Early.n3 n))
+      (FourPhase.Early.scale (OfNat.ofNat 16) (FourPhase.Orbit.x n))) :=
+  _
+
+theorem FourPhase.Early.four_of_bits :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) → FourPhase.Early.Bits
+      (FourPhase.Orbit.x n) →
+  FourPhase.Early.Four n :=
+  _
+
+theorem FourPhase.Early.run_shift :
+  forall {n k : Nat} {f : FourPhase.Early.Seq},
+  LT.lt (OfNat.ofNat 0) n → LE.le (OfNat.ofNat 1) k → LE.le k (OfNat.ofNat 9) →
+  FourPhase.Early.Bits f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) → Eq (FourPhase.Prefix.q n)
+      (FourPhase.Early.scale (HAdd.hAdd (OfNat.ofNat 9) k) f) →
+  Eq (FourPhase.Prefix.q (FourPhase.next n)) (FourPhase.Early.scale k (FourPhase.Early.adj f)) :=
+  _
+
+theorem FourPhase.Early.spacing :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → Iff
+    (FourPhase.Early.Clean (FourPhase.Early.n4 n))
+    (FourPhase.Early.Bits (FourPhase.Early.adj (FourPhase.Orbit.x n))) :=
+  _
+
+theorem FourPhase.Early.seventh :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → FourPhase.Early.Clean
+      (FourPhase.Early.n4 n) →
+  Eq (FourPhase.Prefix.q (FourPhase.Early.n6 n))
+    (FourPhase.Early.scale (OfNat.ofNat 5)
+      (FourPhase.Early.adj (FourPhase.Early.adj (FourPhase.Orbit.x n)))) :=
+  _
+
+theorem FourPhase.Early.eighth :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → FourPhase.Early.Clean
+      (FourPhase.Early.n4 n) →
+  (forall (j : Nat),
+  Eq (FourPhase.Prefix.q (FourPhase.Early.n7 n) j)
+    (HAdd.hAdd
+      (HAdd.hAdd (HMul.hMul (OfNat.ofNat 10) (FourPhase.Early.rem2 (FourPhase.Orbit.x n) j))
+        (FourPhase.Early.delay (FourPhase.Early.carry2 (FourPhase.Orbit.x n)) j))
+      (FourPhase.Early.carry2 (FourPhase.Orbit.x n) (HAdd.hAdd j (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Early.ninth :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → FourPhase.Early.Clean
+      (FourPhase.Early.n4 n) →
+  (let f : Nat → Nat := FourPhase.Orbit.x n;
+  let a : FourPhase.Early.Seq := FourPhase.Early.rem2 f;
+  let d : FourPhase.Early.Seq := FourPhase.Early.carry2 f;
+  And
+    (forall (j : Nat),
+    Eq (FourPhase.Orbit.x (FourPhase.Early.n8 n) j)
+      (HAdd.hAdd (HAdd.hAdd (FourPhase.Early.delay d j) (d (HAdd.hAdd j (OfNat.ofNat 1))))
+        (FourPhase.Early.delay a j)))
+    (And (Eq (FourPhase.Orbit.y (FourPhase.Early.n8 n) (OfNat.ofNat 0)) (OfNat.ofNat 1))
+      (forall (j : Nat),
+      Eq (FourPhase.Orbit.y (FourPhase.Early.n8 n) (HAdd.hAdd j (OfNat.ofNat 1)))
+        (HAdd.hAdd (HAdd.hAdd (FourPhase.Early.delay d j) (d (HAdd.hAdd j (OfNat.ofNat 1))))
+          (a (HAdd.hAdd j (OfNat.ofNat 1))))))) :=
+  _
+
+theorem FourPhase.Early.necessary :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → FourPhase.Early.Clean
+      (FourPhase.Early.n4 n) →
+  FourPhase.Early.Bits (FourPhase.Orbit.x (FourPhase.Early.n8 n)) → FourPhase.Early.Wide
+    (FourPhase.Orbit.x n) :=
+  _
+
+theorem FourPhase.Early.exact_nine :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Four n → FourPhase.Early.Wide
+      (FourPhase.Orbit.x n) →
+  And (FourPhase.Early.Clean (FourPhase.Early.n4 n))
+    (And (FourPhase.Early.Four (FourPhase.Early.n8 n))
+      (Eq (FourPhase.Orbit.x (FourPhase.Early.n8 n))
+        (FourPhase.Early.quad (FourPhase.Orbit.x n)))) :=
+  _
+
+theorem FourPhase.Early.schedule :
+  forall {n t : Nat},
+  LE.le (OfNat.ofNat 11) t → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) →
+  FourPhase.Early.Follows n (OfNat.ofNat 1) t → FourPhase.Early.OnTime n :=
+  _
+
+theorem FourPhase.Early.form :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Ninth n → And (FourPhase.Early.OnTime n)
+    (Eq (FourPhase.Orbit.x (FourPhase.Early.n8 n)) (FourPhase.Early.quad (FourPhase.Orbit.x n))) :=
+  _
+
+theorem FourPhase.Early.first_nine :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff (LE.le (OfNat.ofNat 9) (FourPhase.Early.visits n (OfNat.ofNat 11)))
+      (FourPhase.Early.Ninth n))
+    (Iff (LE.le (OfNat.ofNat 9) (FourPhase.Orbit.hits n (OfNat.ofNat 12)))
+      (FourPhase.Early.Ninth (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Early.wide_iff (f : FourPhase.Early.Seq) :
+  Iff (FourPhase.Early.Wide f)
+    (And (FourPhase.Early.Bits f)
+      (forall (j : Nat),
+      Eq (f j) (OfNat.ofNat 1) → And (Eq (f (HAdd.hAdd j (OfNat.ofNat 1))) (OfNat.ofNat 0))
+        (And (Eq (f (HAdd.hAdd j (OfNat.ofNat 2))) (OfNat.ofNat 0))
+          (Eq (f (HAdd.hAdd j (OfNat.ofNat 3))) (OfNat.ofNat 0))))) :=
+  _
+
+theorem FourPhase.Early.neighbourhood :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → (forall (j : Nat),
+  FourPhase.Early.Local (FourPhase.Early.D (FourPhase.Early.counts f) j)
+    (FourPhase.Early.counts f j) (FourPhase.Early.counts f (HAdd.hAdd j (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Early.crossing :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → (forall (j : Nat),
+  Iff
+    (And (Eq (FourPhase.Early.counts f j) (OfNat.ofNat 1))
+      (Eq (FourPhase.Early.counts f (HAdd.hAdd j (OfNat.ofNat 1))) (OfNat.ofNat 1)))
+    (And
+      (Eq (FourPhase.Early.D (FourPhase.Early.D (FourPhase.Early.D (FourPhase.Early.D f))) j)
+        (OfNat.ofNat 1)) (Eq (f (HAdd.hAdd j (OfNat.ofNat 1))) (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Early.spaced :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → Iff (FourPhase.Early.NoFive f)
+    (forall (j : Nat),
+    Not
+      (And (Eq (FourPhase.Early.counts f j) (OfNat.ofNat 1))
+        (Eq (FourPhase.Early.counts f (HAdd.hAdd j (OfNat.ofNat 1))) (OfNat.ofNat 1)))) :=
+  _
+
+theorem FourPhase.Early.pair_values :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → (forall (j : Nat),
+  let v : Nat := FourPhase.Early.adj (FourPhase.Early.band f) (HAdd.hAdd j (OfNat.ofNat 1));
+  And
+    (Iff (LT.lt v (OfNat.ofNat 10))
+      (Not
+        (And (Eq (FourPhase.Early.counts f j) (OfNat.ofNat 1))
+          (Eq (FourPhase.Early.counts f (HAdd.hAdd j (OfNat.ofNat 1))) (OfNat.ofNat 1)))))
+    (LT.lt v (OfNat.ofNat 10) → Or (LE.le v (OfNat.ofNat 2)) (Eq v (OfNat.ofNat 6)))) :=
+  _
+
+theorem FourPhase.Early.free :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) → Iff
+    (forall (j : Nat), LT.lt (FourPhase.Early.adj (FourPhase.Early.band f) j) (OfNat.ofNat 10))
+    (FourPhase.Early.NoFive f) :=
+  _
+
+theorem FourPhase.Early.digits_band :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Early.Wide f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) → FourPhase.Early.NoFive f →
+  (forall (j : Nat),
+  Or (LE.le (FourPhase.Early.adj (FourPhase.Early.band f) j) (OfNat.ofNat 2))
+    (Eq (FourPhase.Early.adj (FourPhase.Early.band f) j) (OfNat.ofNat 6))) :=
+  _
+
+theorem FourPhase.Early.fourteen :
+  forall {n : Nat} {f : FourPhase.Early.Seq},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Wide f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) →
+  Eq (FourPhase.Prefix.q n) (FourPhase.Early.scale (OfNat.ofNat 7) (FourPhase.Early.counts f)) →
+  (forall (j : Nat),
+  Eq (FourPhase.Prefix.q (FourPhase.next n) j)
+    (FourPhase.Early.total (FourPhase.Early.D (FourPhase.Early.counts f) j)
+      (FourPhase.Early.counts f j) (FourPhase.Early.counts f (HAdd.hAdd j (OfNat.ofNat 1))))) :=
+  _
+
+theorem FourPhase.Early.fifteen :
+  forall {n : Nat} {f : FourPhase.Early.Seq},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Wide f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) →
+  Eq (FourPhase.Prefix.q n) (FourPhase.Early.scale (OfNat.ofNat 7) (FourPhase.Early.counts f)) →
+  Eq (FourPhase.Prefix.q (FourPhase.Early.n2 n)) (FourPhase.Early.adj (FourPhase.Early.band f)) :=
+  _
+
+theorem FourPhase.Early.again :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) → Eq
+      (FourPhase.Orbit.x n (OfNat.ofNat 0)) (OfNat.ofNat 6) →
+  (forall (j : Nat),
+    Or (LE.le (FourPhase.Orbit.x n j) (OfNat.ofNat 2))
+      (Eq (FourPhase.Orbit.x n j) (OfNat.ofNat 6))) →
+  Eq (FourPhase.Orbit.hit (FourPhase.Early.n2 n)) (OfNat.ofNat 1) :=
+  _
+
+theorem FourPhase.Early.ten_then_eleven :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Early.Tenth n → And
+    (FourPhase.Early.Clean (FourPhase.Early.n6 (FourPhase.Early.n8 n)))
+    (Eq (FourPhase.Orbit.hit (FourPhase.next (FourPhase.Early.n8 (FourPhase.Early.n8 n))))
+      (OfNat.ofNat 1)) :=
+  _
+
+theorem FourPhase.Early.first_both :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff (LE.le (OfNat.ofNat 10) (FourPhase.Early.visits n (OfNat.ofNat 15)))
+      (FourPhase.Early.Tenth n))
+    (Iff (LE.le (OfNat.ofNat 11) (FourPhase.Early.visits n (OfNat.ofNat 17)))
+      (FourPhase.Early.Tenth n)) :=
+  _
+
+theorem FourPhase.Early.first_positive :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff (LE.le (OfNat.ofNat 10) (FourPhase.Orbit.hits n (OfNat.ofNat 16)))
+      (FourPhase.Early.Tenth (FourPhase.next n)))
+    (Iff (LE.le (OfNat.ofNat 11) (FourPhase.Orbit.hits n (OfNat.ofNat 18)))
+      (FourPhase.Early.Tenth (FourPhase.next n))) :=
+  _
+
+theorem FourPhase.Early.lockstep :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → And
+    (Iff (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 16)) (OfNat.ofNat 10))
+      (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 18)) (OfNat.ofNat 11)))
+    (Iff (Eq (FourPhase.Early.visits n (OfNat.ofNat 15)) (OfNat.ofNat 10))
+      (Eq (FourPhase.Early.visits n (OfNat.ofNat 17)) (OfNat.ofNat 11))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

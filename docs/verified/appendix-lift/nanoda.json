@@ -1,0 +1,33 @@
+{
+  "export_file_path": "lift.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "Ordinary.Tiles.block",
+    "Ordinary.Tiles.turn",
+    "Ordinary.Tiles.effect",
+    "Ordinary.Tiles.finite",
+    "Ordinary.Tiles.pattern",
+    "Ordinary.Tiles.two",
+    "Ordinary.Tiles.gap_unique",
+    "Ordinary.Tiles.codes",
+    "Ordinary.Tiles.symmetric",
+    "Ordinary.Tiles.many",
+    "Ordinary.Tiles.every_width",
+    "Ordinary.Tiles.steps",
+    "Ordinary.Tiles.witnesses",
+    "Ordinary.Tiles.decimal"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

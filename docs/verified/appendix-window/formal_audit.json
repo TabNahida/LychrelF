@@ -1,0 +1,90 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "nanoda.json": "ffd4d4eb8061085b8a5e05b84ba9c9ca5a12aeb3971d3c5968196537640dcf4b",
+    "statements.txt": "0a42b340c6869dbee606657adce495b41eb4b96b40c5eca560ece09ccdc04823",
+    "window.ndjson": "f6624656442a1199f00a0dc53422f91ee396907b4a66ffe1515895e0152a521d"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "Earliest.sharp_iff",
+    "AffineAudit.cover",
+    "Offsets.leaf",
+    "Offsets.verified2",
+    "Offsets.even_full_window"
+  ],
+  "declarations": 4582,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "generator_sha256": "8e4caa41cdef2495cbb222a15ab3492c469ead2d81ffca6c77d461187ecdbbf7",
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "Earliest.before",
+    "Earliest.hit_value",
+    "Earliest.sharp_iff",
+    "Earliest.even_first_iff",
+    "Earliest.all_hit",
+    "Earliest.arrival_iff",
+    "Earliest.interval_iff",
+    "Earliest.bases_iff",
+    "Earliest.no_duplicates",
+    "Earliest.exact_count",
+    "AffineAudit.sound",
+    "AffineAudit.cover",
+    "Offsets.leaf",
+    "Offsets.verified1",
+    "Offsets.verified2",
+    "Offsets.all_pairs",
+    "Offsets.first_iff",
+    "Offsets.no_four",
+    "Offsets.at_five",
+    "Offsets.at_six",
+    "Offsets.six_exists",
+    "Offsets.even_window",
+    "Offsets.at_seven",
+    "Offsets.full_window",
+    "Offsets.even_full_window",
+    "Offsets.decimal"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "AffineAudit.lean": "467c76116ce723fd9cad194ec99a145fe5e7359212128857b7706ea6076702c0",
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "Earliest.lean": "f5eaf27239ac6501b0b0c147237460e988c0513434413f5b0309119f95f1d31d",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "EvenEntrance.lean": "aa96f872336cc5483c9d09b83108904baa3ffcfc44070d9b929b6579c1d9dde1",
+    "OffsetPlan.lean": "fd17b9b363552a51b4a3e12b63935afeb32224d5929a2b9ebdd5ee0944c1a565",
+    "OffsetRules.lean": "f6d79413f9e7e4e827b6a88c78c6ed9bda6066f91028ff00635afd09daee1b4c",
+    "Offsets.lean": "18e6b1ae2d91c4eb2c76437c28d3608eda6ca178cd42a2679a15bafa38192ad5",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "PositiveSteps.lean": "a65f4c4832958bd0ea4cd15e8d7f59299a321b54d2ab5cf2c2aebc5af3021d84",
+    "PowerAncestors.lean": "4548fe9c8af61d8487b5765164784f5e95e3523955c0d01be2e199191518a89f",
+    "PowerBases.lean": "f8481e25a29fa02399975a1c9884d3cfc0a763a0a64dd933216676e4edbbbe4c",
+    "PowerCount.lean": "0236713ada4fb28ba5572e31140c1adb8ca118b1f36a717b37668539067cacb8",
+    "RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "a631c5aea9822567be721ebc98ab0c81e62b54354e115b33b8be3bc349b8317e"
+}

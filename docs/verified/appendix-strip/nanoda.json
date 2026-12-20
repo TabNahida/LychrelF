@@ -1,0 +1,49 @@
+{
+  "export_file_path": "strip.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.Strip.divide",
+    "FourPhase.Strip.joined",
+    "FourPhase.Strip.high_bound",
+    "FourPhase.Strip.row_bound",
+    "FourPhase.Strip.same_row",
+    "FourPhase.Strip.sound",
+    "FourPhase.Strip.basic",
+    "FourPhase.Strip.pair_sound",
+    "FourPhase.Strip.passes_sound",
+    "FourPhase.Strip.piece",
+    "FourPhase.Strip.tested",
+    "FourPhase.Strip.covered",
+    "FourPhase.Strip.all_paths",
+    "FourPhase.Strip.necessary",
+    "FourPhase.Strip.attach",
+    "FourPhase.Strip.sufficient",
+    "FourPhase.Strip.break_word",
+    "FourPhase.Strip.from_trail",
+    "FourPhase.Strip.skip",
+    "FourPhase.Strip.to_trail",
+    "FourPhase.Strip.path_rule",
+    "FourPhase.Strip.binary",
+    "FourPhase.Strip.translate",
+    "FourPhase.Strip.convert",
+    "FourPhase.Strip.complete2",
+    "FourPhase.Strip.complete0",
+    "FourPhase.Strip.complete1",
+    "FourPhase.Strip.complete",
+    "FourPhase.Strip.spatial",
+    "FourPhase.Strip.equality"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

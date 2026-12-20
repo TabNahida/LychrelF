@@ -1,0 +1,131 @@
+theorem Marked.Block.count (a : Marked.Block) :
+  Eq (HAdd.hAdd (Bool.toNat (Marked.Block.plain a)) (Bool.toNat (Marked.Block.marked a)))
+    (Marked.Block.rank a) :=
+  _
+
+theorem Marked.Block.cover (a : Marked.Block) (i : Bool)
+  (h : Eq (Marked.Block.left a i) Bool.true) :
+  Or (forall (j : Bool), Eq (Marked.Block.right a j) Bool.true → Eq (Bool.or i j) Bool.false)
+    (And (Eq (Marked.Block.keep a (Marked.Block.rep a i)) Bool.true)
+      (forall (j : Bool),
+      Eq (Marked.Block.right a j) Bool.true → Eq (Bool.or i j)
+        (Bool.or (Marked.Block.rep a i) j))) :=
+  _
+
+theorem Marked.Block.independent :
+  forall {K : Type 0} (a : Marked.Block) (z : K) (add : K → K → K),
+  (forall (u : K), Eq (add u z) u) → (forall (c : Bool → K),
+  (forall (j : Bool),
+    Eq (Marked.Block.right a j) Bool.true → Eq (Marked.Block.evaluate a z add c j) z) →
+  (forall (i : Bool),
+  Eq (Marked.Block.keep a i) Bool.true → Eq (c i) z)) :=
+  _
+
+theorem Marked.member :
+  forall {S : Type 0} {a : S → Marked.Block} {seams : List S} {s : S} {i : Bool},
+  Iff (Membership.mem (Marked.basis a seams) (Prod.mk s i))
+    (And (Membership.mem seams s) (Eq (Marked.Block.keep (a s) i) Bool.true)) :=
+  _
+
+theorem Marked.distinct :
+  forall {S : Type 0} {a : S → Marked.Block} {seams : List S},
+  List.Nodup seams → List.Nodup (Marked.basis a seams) :=
+  _
+
+theorem Marked.cardinal :
+  forall {S : Type 0} (a : S → Marked.Block) (seams : List S),
+  Eq (List.length (Marked.basis a seams)) (Marked.dimension a seams) :=
+  _
+
+theorem Marked.source :
+  forall {S R C : Type 0} {a : S → Marked.Block} {seams : List S}
+    {left : R → Option (Marked.Tag S)} {right : C → Option (Marked.Tag S)},
+  Marked.Covers a seams left right → (forall {u : Marked.Tag S},
+  Membership.mem (Marked.basis a seams) u → Exists
+    (fun (r : R) => Eq (left r) (Option.some u))) :=
+  _
+
+theorem Marked.spans :
+  forall {S R C : Type 0} [inst._@.MarkedBasis.2345434310._hygCtx._hyg.6 : DecidableEq S]
+    {a : S → Marked.Block} {seams : List S} {left : R → Option (Marked.Tag S)}
+    {right : C → Option (Marked.Tag S)},
+  Marked.Covers a seams left right → (forall (r : R),
+  Or (forall (c : C), Eq (Marked.value (left r) (right c)) Bool.false)
+    (Exists
+      (fun (u : Marked.Tag S) =>
+      And (Membership.mem (Marked.basis a seams) u)
+        (forall (c : C),
+        Eq (Marked.value (left r) (right c)) (Marked.value (Option.some u) (right c)))))) :=
+  _
+
+theorem Marked.isolate :
+  forall {S K : Type 0} [inst._@.MarkedBasis.833704384._hygCtx._hyg.6 : DecidableEq S]
+    {a : S → Marked.Block} {seams : List S} {s : S} {j : Bool} (z : K) (add : K → K → K)
+    (c : Marked.Tag S → K),
+  List.Nodup seams → Membership.mem seams s → Eq
+    (Marked.dot z add c (Option.some (Prod.mk s j)) (Marked.basis a seams))
+    (Marked.Block.evaluate (a s) z add (fun (i : Bool) => c (Prod.mk s i)) j) :=
+  _
+
+theorem Marked.independent :
+  forall {S R C K : Type 0} [inst._@.MarkedBasis.1859393351._hygCtx._hyg.6 : DecidableEq S]
+    {a : S → Marked.Block} {seams : List S} {left : R → Option (Marked.Tag S)}
+    {right : C → Option (Marked.Tag S)} (z : K) (add : K → K → K) (c : Marked.Tag S → K),
+  (forall (x : K), Eq (add x z) x) → Marked.Covers a seams left right → List.Nodup seams →
+  (forall (v : C), Eq (Marked.dot z add c (right v) (Marked.basis a seams)) z) → (forall {u :
+      Marked.Tag S},
+  Membership.mem (Marked.basis a seams) u → Eq (c u) z) :=
+  _
+
+theorem Marked.append :
+  forall {V : Type 0} [inst._@.MarkedWalk.4042049376._hygCtx._hyg.5 : DecidableEq V]
+    (p q : List (Marked.Arc V)) (v : V),
+  Eq (Marked.follow v (HAppend.hAppend p q)) (Marked.join (Marked.follow v p) q) :=
+  _
+
+theorem Marked.decompose :
+  forall {V : Type 0} [inst._@.MarkedWalk.1597777917._hygCtx._hyg.5 : DecidableEq V]
+    (p q : Marked.Side V),
+  Eq (Marked.closed p q) (Marked.value (Marked.forward p) (Marked.backward q)) :=
+  _
+
+theorem Marked.covers :
+  forall {V R C : Type 0} [inst._@.MarkedWalk.4075502808._hygCtx._hyg.5 : DecidableEq V]
+    (p : R → Marked.Side V) (q : C → Marked.Side V) {seams : List (Prod V V)},
+  Marked.Includes p seams → Marked.Covers (Marked.flags p q) seams
+    (Function.comp Marked.forward p) (Function.comp Marked.backward q) :=
+  _
+
+theorem Marked.formula :
+  forall {V R C : Type 0} [inst._@.MarkedWalk.133941262._hygCtx._hyg.5 : DecidableEq V]
+    (p : R → Marked.Side V) (q : C → Marked.Side V) {seams : List (Prod V V)},
+  Marked.Includes p seams → List.Nodup seams → Exists
+    (fun (B : List (Marked.Tag (Prod V V))) =>
+    And (List.Nodup B)
+      (And (Eq (List.length B) (Marked.dimension (Marked.flags p q) seams))
+        (And
+          (forall (u : Marked.Tag (Prod V V)),
+          Membership.mem B u → Exists (fun (r : R) => Eq (Marked.forward (p r)) (Option.some u)))
+          (And
+            (forall (r : R),
+            Or (forall (c : C), Eq (Marked.closed (p r) (q c)) Bool.false)
+              (Exists
+                (fun (u : Marked.Tag (Prod V V)) =>
+                And (Membership.mem B u)
+                  (forall (c : C),
+                  Eq (Marked.closed (p r) (q c))
+                    (Marked.value (Option.some u) (Marked.backward (q c)))))))
+            (forall (K : Type 0) (z : K) (add : K → K → K),
+            (forall (x : K), Eq (add x z) x) → (forall (f : Marked.Tag (Prod V V) → K),
+            (forall (c : C), Eq (Marked.dot z add f (Marked.backward (q c)) B) z) → (forall (u :
+                Marked.Tag (Prod V V)),
+            Membership.mem B u → Eq (f u) z))))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

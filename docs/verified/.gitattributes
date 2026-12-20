@@ -1,0 +1,7 @@
+# The replay compares bytes, including line endings, on all platforms.
+* -text
+# Nanoda prints an empty line after every declaration, including the last one.
+statements.txt whitespace=-blank-at-eof
+*.xz binary
+*.zip binary
+*.bin binary

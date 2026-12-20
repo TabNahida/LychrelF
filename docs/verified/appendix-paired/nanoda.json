@@ -1,0 +1,37 @@
+{
+  "export_file_path": "paired.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "RecordRank.reachable",
+    "RecordRank.response",
+    "RecordRank.after",
+    "RecordRank.final_gap",
+    "RecordRank.gap",
+    "RecordRank.placement",
+    "RecordRank.independent",
+    "RecordRank.triangular",
+    "RecordRank.count",
+    "RecordRank.options",
+    "RecordRank.spans",
+    "RecordRank.probed",
+    "RecordRank.basis",
+    "RecordRank.block_rule",
+    "RecordRank.reduction",
+    "RecordRank.lengths",
+    "RecordRank.evaluated",
+    "RecordRank.at_cut"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

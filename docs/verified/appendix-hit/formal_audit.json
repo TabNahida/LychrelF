@@ -1,0 +1,79 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "hit.ndjson": "8b900f0fe8a44140a73dc1ba45389573cf7871e7c8af5831720f03b0725fb3b5",
+    "nanoda.json": "cb5f2c73b7517013723139363155bee5ef5f6e9d618d12e1ae587b264288e66a",
+    "statements.txt": "24b5be7c05ec19cadea1c4888b88fe78df188ca4104a9e906acf6af280c0f86f"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "PairRule.one_step",
+    "PairRule.positive",
+    "PairRule.Binary.all"
+  ],
+  "declarations": 3158,
+  "dependencies_archive_sha256": "85561668301edf4e1235db579340f48a99d9e4c4aad73b3c36a70531a64fb12f",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "PairRule.tails",
+    "PairRule.column",
+    "PairRule.pal_iff",
+    "PairRule.sizes",
+    "PairRule.start",
+    "PairRule.other",
+    "PairRule.flat_of",
+    "PairRule.flat_to",
+    "PairRule.tall_of",
+    "PairRule.tall_carry",
+    "PairRule.tall_high",
+    "PairRule.tall_to",
+    "PairRule.quiet",
+    "PairRule.overflow",
+    "PairRule.one_step",
+    "PairRule.exclusive",
+    "PairRule.no_hit",
+    "PairRule.positive",
+    "PairRule.strict",
+    "PairRule.output_bound",
+    "PairRule.Binary.path_of",
+    "PairRule.Binary.path_to",
+    "PairRule.Binary.all",
+    "PairRule.Binary.exception"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "PairBinary.lean": "af90ae292c94b4b69f2fefc740e722fb3cc9d692b45dd26579b63d05caa41f9e",
+    "PairColumn.lean": "90576f48d2928932089c0536c77e5f49c81feda5b2b439f07e39436f073b2b8c",
+    "PairHit.lean": "0f23fd433f92cdeea8c14735d9e1be6f1ef38990038e8db65629f05d9f9fa465",
+    "PairRule.lean": "d4d67ef964a67fe49a598f8dac099a9e3c0b0d4dbd3a153e4a84a4d0547e7959",
+    "PairWidth.lean": "5d0be851f695d8d5c0fdc82a86a0a2079de2e4dbee3aba9809390f0d10407f81"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "1511488b61139bbaf6a289c7ea6e91a006aa14142ccb663dff98b03d585da216"
+}

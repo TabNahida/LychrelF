@@ -1,0 +1,62 @@
+{
+  "accepted_by": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "artifacts": {
+    "marked.ndjson": "35eeb2ac0b03172881fcbc71a97fc2cf5afd7d8bfe1873e6940113a99ff8a42c",
+    "nanoda.json": "6f353f69d9c0d80e6ab0116f57555b65a95c5782ca18ff57cfb6640841849065",
+    "statements.txt": "09d677943f46b3e064273a6a7b61cfa9df43d2cd5c95e84ee6ff62f16c7d2903"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "damaged_rejected_by_both": [
+    "Marked.Block.count",
+    "Marked.independent",
+    "Marked.formula"
+  ],
+  "declarations": 840,
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "missing_axiom_rejected_by": [
+    "nanoda_bin"
+  ],
+  "named_results": [
+    "Marked.Block.count",
+    "Marked.Block.cover",
+    "Marked.Block.independent",
+    "Marked.member",
+    "Marked.distinct",
+    "Marked.cardinal",
+    "Marked.source",
+    "Marked.spans",
+    "Marked.isolate",
+    "Marked.independent",
+    "Marked.append",
+    "Marked.decompose",
+    "Marked.covers",
+    "Marked.formula"
+  ],
+  "nanoda": "nanoda_bin 0.4.19",
+  "sources": {
+    "MarkedBasis.lean": "b881aa806ca87a366d6053bbc74b6abc8ba257d56df883e73bcd05f83e16c72b",
+    "MarkedBlock.lean": "056d37ae10b3458b331d691eff28cb487d8ca49fe5973679e039cda9d048b8d0",
+    "MarkedWalk.lean": "7efc13b7cef05af41281723dca6ae16deed60c12b6a35974b3f092bdb722bf0f"
+  },
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "verifier_sha256": "f9da05bb4655d4fad2ad21eb3c60bae57328d1e72c3174fd73f354701f08e91d"
+}

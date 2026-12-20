@@ -1,0 +1,48 @@
+{
+  "export_file_path": "decimal.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.invert_complete",
+    "FourPhase.trim_ok",
+    "FourPhase.grow_ok",
+    "FourPhase.fixed",
+    "FourPhase.exclude",
+    "FourPhase.checked_three",
+    "FourPhase.checked_six",
+    "FourPhase.no_entry",
+    "FourPhase.Tape.steady",
+    "FourPhase.Tape.nonextreme",
+    "FourPhase.Tape.lower_growth",
+    "FourPhase.Tape.gaps",
+    "FourPhase.Tape.digit_sum",
+    "FourPhase.Tape.accumulated",
+    "FourPhase.Tape.alternating",
+    "FourPhase.Tape.to_layer",
+    "FourPhase.Tape.to_path",
+    "FourPhase.Tape.to_stable",
+    "FourPhase.Tape.quarter",
+    "FourPhase.Tape.period48",
+    "FourPhase.column",
+    "FourPhase.terminal",
+    "FourPhase.Ends.fixed_carries",
+    "FourPhase.Ends.necessary",
+    "FourPhase.Ends.growth_limit",
+    "FourPhase.Ends.no_48",
+    "FourPhase.Shape.to_ends",
+    "FourPhase.Shape.rate",
+    "FourPhase.Shape.no_48"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

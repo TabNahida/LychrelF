@@ -1,0 +1,107 @@
+{
+  "early": {
+    "blocks": 0,
+    "counts": {
+      "1": 8,
+      "2": 190
+    },
+    "denominator": 8,
+    "depth": 2,
+    "edges": 396,
+    "full": 342,
+    "lean": {
+      "CardsEight.lean": "9b1e2c61a073bbddfe545b5f72b11447f064309754ae974f2dc5c770398d70ce",
+      "CheckEight.lean": "fae1b8c2f10be56eabffd601a89c1795e416b3fd2b481eca099fadee04fb137c"
+    },
+    "matching": 74,
+    "numerator": 5,
+    "peak": 12,
+    "rejected": [
+      "coverage",
+      "row",
+      "negative slack"
+    ],
+    "search_limit": 4,
+    "sha256": "32c1b27d6c7c7409396babf23ac9c45d508f60dc170b0ff2d727344c375dc20d",
+    "states": 198,
+    "tight": 178
+  },
+  "files": {
+    "prefix_budget.cpp": "0994c693e31d9ce822e82118a59e1e0e83af1891629e0d1b98c4ff21a871eba7",
+    "prefix_compact.cpp": "b2fdfb29e50a00ab56c4d70867fa536634462fa9f24e2cfcdfc7162d3e0c2264",
+    "verify_certificates.py": "e4f77ee7a7c1d04312eb2be7726e41ed5dc33bce22a13fabb796e4a15eab8cd0"
+  },
+  "sixth": {
+    "blocks": 3326,
+    "counts": {
+      "2": 39,
+      "3": 2492,
+      "4": 43866,
+      "5": 314761,
+      "6": 565898,
+      "7": 239676,
+      "8": 13528
+    },
+    "denominator": 6,
+    "depth": 8,
+    "edges": 2360520,
+    "full": 16089691302,
+    "lean": {
+      "CardsSix.lean": "79754642504ce3f3a874fa97781a6c4e2768a295e16e3930fc2c46b5469aa7ab",
+      "CheckSix.lean": "e880dde060cc0cd34eb860717ea45b7f2124d89738e6a6c33a60a4a80f9f2fb6"
+    },
+    "matching": 92723,
+    "numerator": 1,
+    "peak": 48,
+    "rejected": [
+      "coverage",
+      "row",
+      "negative slack"
+    ],
+    "search_limit": 10,
+    "sha256": "3b17c0968fedc875eb3bcc5f8ba53cadd9e3b3fc06c28819b3e19253a72bec10",
+    "states": 1180260,
+    "tight": 1527796
+  },
+  "third": {
+    "blocks": 16,
+    "counts": {
+      "2": 200,
+      "3": 2639,
+      "4": 1121
+    },
+    "denominator": 3,
+    "depth": 4,
+    "edges": 7920,
+    "full": 123462,
+    "lean": {
+      "CardsThree.lean": "e246696da75d55f01eb0e64d3356e9efb96fdfdf4e222825b54d979087028e39",
+      "CheckThree.lean": "d4b66312299653231e97f8f734165d3a09e0fb6cd21fe956955c8c31d39c6ed2"
+    },
+    "matching": 843,
+    "numerator": 1,
+    "peak": 15,
+    "rejected": [
+      "coverage",
+      "row",
+      "negative slack"
+    ],
+    "search_limit": 5,
+    "sha256": "51643d25bfc20561a18e97624006130dcd243acfdceb22d5de7356216ad6ca03",
+    "states": 3960,
+    "tight": 4800
+  },
+  "visits_from_10000": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    10,
+    11,
+    12,
+    16,
+    18
+  ]
+}

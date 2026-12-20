@@ -1,0 +1,157 @@
+theorem Ordinary.Tiles.block :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall {x y g : Nat},
+  LT.lt (OfNat.ofNat 0) y → LE.le (Ordinary.width b x) g → And
+    (Eq (Ordinary.width b (HAdd.hAdd x (HMul.hMul (HPow.hPow b g) y)))
+      (HAdd.hAdd g (Ordinary.width b y)))
+    (Eq (Ordinary.rev b (HAdd.hAdd x (HMul.hMul (HPow.hPow b g) y)))
+      (HAdd.hAdd
+        (HMul.hMul (Ordinary.rev b x)
+          (HPow.hPow b (HAdd.hAdd (HSub.hSub g (Ordinary.width b x)) (Ordinary.width b y))))
+        (Ordinary.rev b y)))) :=
+  _
+
+theorem Ordinary.Tiles.turn :
+  forall {b k a f r : Nat}, Ordinary.Tiles.Pattern b k a f r → Ordinary.Tiles.Pattern b k a r f :=
+  _
+
+theorem Ordinary.Tiles.effect :
+  forall {b k n a f r : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → LE.le (Ordinary.width b n) k →
+  Ordinary.Tiles.Pattern b k a f r → And
+    (Eq (Ordinary.width b (HMul.hMul f n)) (HAdd.hAdd a (Ordinary.width b n)))
+    (Eq (Ordinary.rev b (HMul.hMul f n)) (HMul.hMul r (Ordinary.rev b n))) :=
+  _
+
+theorem Ordinary.Tiles.finite :
+  forall {b k n a f T : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → LE.le
+      (Ordinary.width b (Ordinary.orbit b n T)) k →
+  Ordinary.Tiles.Pattern b k a f f → (forall (t : Nat),
+  LE.le t T → Eq (Ordinary.orbit b (HMul.hMul f n) t) (HMul.hMul f (Ordinary.orbit b n t))) :=
+  _
+
+theorem Ordinary.Tiles.pattern :
+  forall {b k n a f T : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → LE.le
+      (Ordinary.width b (Ordinary.orbit b n T)) k →
+  Ordinary.Tiles.Pattern b k a f f → And (LT.lt (OfNat.ofNat 0) (HMul.hMul f n))
+    (And (Eq (Ordinary.width b (HMul.hMul f n)) (HAdd.hAdd a (Ordinary.width b n)))
+      (Ordinary.Tiles.Agrees b (HMul.hMul f n) n T)) :=
+  _
+
+theorem Ordinary.Tiles.two :
+  forall {b k n T : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → LE.le
+      (Ordinary.width b (Ordinary.orbit b n T)) k →
+  And (LT.lt (OfNat.ofNat 0) (HMul.hMul (HAdd.hAdd (OfNat.ofNat 1) (HPow.hPow b k)) n))
+    (And
+      (Eq (Ordinary.width b (HMul.hMul (HAdd.hAdd (OfNat.ofNat 1) (HPow.hPow b k)) n))
+        (HAdd.hAdd k (Ordinary.width b n)))
+      (Ordinary.Tiles.Agrees b (HMul.hMul (HAdd.hAdd (OfNat.ofNat 1) (HPow.hPow b k)) n) n T)) :=
+  _
+
+theorem Ordinary.Tiles.gap_unique :
+  forall {b : Nat},
+  LT.lt (OfNat.ofNat 1) b → (forall {a c u v : Nat},
+  Eq (HMod.hMod u b) (OfNat.ofNat 1) → Eq (HMod.hMod v b) (OfNat.ofNat 1) → Eq
+      (HMul.hMul (HPow.hPow b a) u) (HMul.hMul (HPow.hPow b c) v) →
+  And (Eq a c) (Eq u v)) :=
+  _
+
+theorem Ordinary.Tiles.codes :
+  forall {b k : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) k → (forall (m d : Nat),
+  Exists
+    (fun (u : (Fin m → Fin d) → Nat) =>
+    And (Ordinary.Tiles.Separated u)
+      (forall (x : Fin m → Fin d),
+      Exists
+        (fun (a : Nat) =>
+        Exists
+          (fun (r : Nat) =>
+          And (LE.le a (HMul.hMul m (HSub.hSub (HAdd.hAdd k d) (OfNat.ofNat 1))))
+            (Ordinary.Tiles.Pattern b k a (u x) r)))))) :=
+  _
+
+theorem Ordinary.Tiles.symmetric :
+  forall {b k z a f r M : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) k → Ordinary.Tiles.Pattern b k a f r → LE.le
+      a M →
+  LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 2) M) k) z → Exists
+    (fun (c : Nat) =>
+    And (Ordinary.Tiles.Pattern b k z c c)
+      (Eq (HMod.hMod c (HPow.hPow b (HAdd.hAdd M (OfNat.ofNat 1)))) f)) :=
+  _
+
+theorem Ordinary.Tiles.many :
+  forall {b k n T : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → LE.le
+      (Ordinary.width b (Ordinary.orbit b n T)) k →
+  (forall (m d W : Nat),
+  LE.le
+      (HAdd.hAdd
+        (HAdd.hAdd
+          (HMul.hMul (OfNat.ofNat 2) (HMul.hMul m (HSub.hSub (HAdd.hAdd k d) (OfNat.ofNat 1)))) k)
+        (Ordinary.width b n)) W →
+  Exists
+    (fun (v : (Fin m → Fin d) → Nat) =>
+    And (Ordinary.Tiles.Separated v)
+      (forall (x : Fin m → Fin d),
+      And (LT.lt (OfNat.ofNat 0) (v x))
+        (And (Eq (Ordinary.width b (v x)) W) (Ordinary.Tiles.Agrees b (v x) n T))))) :=
+  _
+
+theorem Ordinary.Tiles.every_width :
+  forall {b n : Nat},
+  LT.lt (OfNat.ofNat 1) b → LT.lt (OfNat.ofNat 0) n → (forall (T W : Nat),
+  LE.le (HAdd.hAdd (Ordinary.width b (Ordinary.orbit b n T)) (Ordinary.width b n)) W → Exists
+    (fun (y : Nat) =>
+    And (LT.lt (OfNat.ofNat 0) y)
+      (And (Eq (Ordinary.width b y) W) (Ordinary.Tiles.Agrees b y n T)))) :=
+  _
+
+theorem Ordinary.Tiles.steps :
+  And
+    (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 10000) (OfNat.ofNat 53))
+      (OfNat.ofNat 88352682264077046228625388))
+    (And
+      (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 10000) (OfNat.ofNat 18))
+        (OfNat.ofNat 36568886563))
+      (Eq (Ordinary.orbit (OfNat.ofNat 10) (OfNat.ofNat 1000150) (OfNat.ofNat 8))
+        (OfNat.ofNat 88888888))) :=
+  _
+
+theorem Ordinary.Tiles.witnesses :
+  forall {W : Nat},
+  LE.le (OfNat.ofNat 31) W → And
+    (Exists
+      (fun (x : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) x)
+        (And (Eq (Ordinary.width (OfNat.ofNat 10) x) W)
+          (Ordinary.Tiles.Agrees (OfNat.ofNat 10) x (OfNat.ofNat 10000) (OfNat.ofNat 53)))))
+    (Exists
+      (fun (x : Nat) =>
+      And (LT.lt (OfNat.ofNat 0) x)
+        (And (Eq (Ordinary.width (OfNat.ofNat 10) x) W)
+          (Ordinary.Tiles.Agrees (OfNat.ofNat 10) x (OfNat.ofNat 1000150) (OfNat.ofNat 8))))) :=
+  _
+
+theorem Ordinary.Tiles.decimal :
+  forall {m W : Nat},
+  LE.le (HAdd.hAdd (HMul.hMul (OfNat.ofNat 54) m) (OfNat.ofNat 31)) W → Exists
+    (fun (v : (Fin m → Fin (OfNat.ofNat 2)) → Nat) =>
+    And (Ordinary.Tiles.Separated v)
+      (forall (x : Fin m → Fin (OfNat.ofNat 2)),
+      And (LT.lt (OfNat.ofNat 0) (v x))
+        (And (Eq (Ordinary.width (OfNat.ofNat 10) (v x)) W)
+          (Ordinary.Tiles.Agrees (OfNat.ofNat 10) (v x) (OfNat.ofNat 10000) (OfNat.ofNat 53))))) :=
+  _
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

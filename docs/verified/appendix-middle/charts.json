@@ -1,0 +1,150 @@
+{
+  "charts": [
+    {
+      "edges": 6,
+      "live": 3,
+      "live_edges": 5,
+      "pattern": "50",
+      "reachable": 4,
+      "word": [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "edges": 6,
+      "live": 3,
+      "live_edges": 5,
+      "pattern": "10",
+      "reachable": 4,
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "edges": 10,
+      "live": 5,
+      "live_edges": 7,
+      "pattern": "1510",
+      "reachable": 8,
+      "word": [
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "edges": 40,
+      "live": 5,
+      "live_edges": 7,
+      "pattern": "4000",
+      "reachable": 32,
+      "word": [
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "edges": 48,
+      "live": 6,
+      "live_edges": 9,
+      "pattern": "200",
+      "reachable": 32,
+      "word": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "edges": 48,
+      "live": 6,
+      "live_edges": 9,
+      "pattern": "100",
+      "reachable": 32,
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1
+      ]
+    },
+    {
+      "edges": 40,
+      "live": 5,
+      "live_edges": 7,
+      "pattern": "2000",
+      "reachable": 32,
+      "word": [
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "edges": 48,
+      "live": 6,
+      "live_edges": 9,
+      "pattern": "100",
+      "reachable": 32,
+      "word": [
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        0,
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "rejected": [
+    "arcs",
+    "quotient"
+  ],
+  "sha256": {
+    "MidCharts.lean": "bcd5d0b8457452c6f0a0b9c9808df93d77a51e86e0d3918e08e92deac9967422",
+    "charts.cpp": "6f63cca31b75705245b1023476cd519bf4b630e32977fbd3320e6bc9f9aea6c0",
+    "charts.txt": "ac4e8b8b07674539751489870b64d1d77f261dad11468627b2c73ae94b901eba",
+    "verify_charts.py": "700a07f42d59ebc79e248acb4fd1229a3a014dd0e9cb977d63f74b729d6c9137"
+  }
+}

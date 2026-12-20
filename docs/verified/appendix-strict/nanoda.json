@@ -1,0 +1,33 @@
+{
+  "export_file_path": "strict.ndjson",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_declars": [
+    "FourPhase.Graph.rule",
+    "FourPhase.Graph.stay",
+    "FourPhase.Graph.cover",
+    "FourPhase.Graph.excludes",
+    "FourPhase.block_dual",
+    "FourPhase.path_dual",
+    "FourPhase.tape_bulk",
+    "FourPhase.all_middles",
+    "FourPhase.sharp",
+    "FourPhase.Graph.Chart.certified",
+    "FourPhase.initial",
+    "FourPhase.Tape.strict",
+    "FourPhase.Ends.strict",
+    "FourPhase.Shape.strict"
+  ],
+  "pp_output_path": "statements.txt",
+  "pp_options": {
+    "proofs": false,
+    "width": 100
+  }
+}

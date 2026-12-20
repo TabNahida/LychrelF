@@ -1,0 +1,239 @@
+theorem FourPhase.Strip.divide :
+  forall {a : FourPhase.Strip.Box} {x : Nat},
+  FourPhase.Strip.has a x → And
+    (FourPhase.Strip.has (FourPhase.Strip.quotient a) (HDiv.hDiv x (OfNat.ofNat 10)))
+    (FourPhase.Strip.has (FourPhase.Strip.digit a) (HMod.hMod x (OfNat.ofNat 10))) :=
+  _
+
+theorem FourPhase.Strip.joined :
+  forall {t x y : Nat} {a b : FourPhase.Strip.Box},
+  FourPhase.Strip.has a x → FourPhase.Strip.has b y → Or
+      (LE.le (HMod.hMod t (OfNat.ofNat 2)) (OfNat.ofNat 0)) (Eq x y) →
+  FourPhase.Strip.has (FourPhase.Strip.join t a b) (HAdd.hAdd x y) :=
+  _
+
+theorem FourPhase.Strip.high_bound :
+  forall {t a b : Nat} {w : FourPhase.Middle.Plan} {xs : List Nat} {bs : List FourPhase.Strip.Box}
+    {e : FourPhase.Strip.Box},
+  FourPhase.Strip.Chain (List.cons t w) a xs b → FourPhase.Strip.Small xs → FourPhase.Strip.Fits
+      bs xs →
+  FourPhase.Strip.has e (FourPhase.Middle.top b) → FourPhase.Strip.has
+    (FourPhase.Strip.Upper.high (FourPhase.Strip.backwardRow bs e)) (FourPhase.Middle.top a) :=
+  _
+
+theorem FourPhase.Strip.row_bound :
+  forall {t a b : Nat} {w : FourPhase.Middle.Plan} {xs : List Nat} {bs : List FourPhase.Strip.Box}
+    {e c y : FourPhase.Strip.Box},
+  FourPhase.Strip.Chain (List.cons t w) a xs b → FourPhase.Strip.Small xs → FourPhase.Strip.Fits
+      bs xs →
+  FourPhase.Strip.has e (FourPhase.Middle.top b) → FourPhase.Strip.has c
+      (FourPhase.Middle.bot a) →
+  FourPhase.Strip.has y (FourPhase.Middle.hold a) → LT.lt (FourPhase.Middle.hold a)
+      (OfNat.ofNat 10) →
+  (let r : FourPhase.Strip.Output :=
+    FourPhase.Strip.forwardRow t (FourPhase.Strip.Upper.row (FourPhase.Strip.backwardRow bs e)) c y;
+  And (FourPhase.Strip.has (FourPhase.Strip.Output.low r) (FourPhase.Middle.bot b))
+    (And (FourPhase.Strip.has (FourPhase.Strip.Output.held r) (FourPhase.Middle.hold b))
+      (And (LT.lt (FourPhase.Middle.hold b) (OfNat.ofNat 10))
+        (Exists
+          (fun (ys : List Nat) =>
+          And (FourPhase.Strip.Small ys)
+            (And (FourPhase.Strip.Fits (FourPhase.Strip.Output.row r) ys)
+              (FourPhase.Strip.Chain w (HDiv.hDiv a (OfNat.ofNat 64)) ys
+                (HDiv.hDiv b (OfNat.ofNat 64))))))))) :=
+  _
+
+theorem FourPhase.Strip.same_row :
+  forall {x b : Nat} {l h y : FourPhase.Strip.Box},
+  FourPhase.Strip.has l (FourPhase.Middle.bot x) → FourPhase.Strip.has h
+      (FourPhase.Middle.top x) →
+  FourPhase.Strip.has y (FourPhase.Middle.hold x) → Eq (FourPhase.Strip.exactly l h y b)
+      Bool.true →
+  Eq (HDiv.hDiv x (OfNat.ofNat 64)) (HDiv.hDiv b (OfNat.ofNat 64)) → Eq x b :=
+  _
+
+theorem FourPhase.Strip.sound :
+  forall {w : FourPhase.Middle.Plan} {a b m z : Nat} {xs ys : List Nat}
+    {x y : List FourPhase.Strip.Box} {need : Bool},
+  FourPhase.Strip.Ready w a → FourPhase.Strip.Chain w a xs m → FourPhase.Strip.Chain w m ys
+      z →
+  Ne xs List.nil → FourPhase.Strip.Small xs → FourPhase.Strip.Small ys → FourPhase.Strip.Fits
+      x xs →
+  FourPhase.Strip.Fits y ys → Eq (FourPhase.Strip.probe w a b need x y) Bool.true → And
+    (Eq need Bool.true) (Eq m b) :=
+  _
+
+theorem FourPhase.Strip.basic :
+  And (Eq (FourPhase.Strip.mode (OfNat.ofNat 0)) (FourPhase.Middle.outside FourPhase.Strip.plan))
+    (And (Eq (FourPhase.Strip.mode (OfNat.ofNat 2)) (OfNat.ofNat 0))
+      (And
+        (Eq
+          (List.all FourPhase.Strip.plan
+            (fun (x._@.StripProgram.3415490547._hygCtx._hyg.30 : Nat) =>
+            Decidable.decide (LT.lt x._@.StripProgram.3415490547._hygCtx._hyg.30 (OfNat.ofNat 4))))
+          Bool.true)
+        (And (FourPhase.Strip.Ready FourPhase.Strip.plan (FourPhase.Strip.mode (OfNat.ofNat 0)))
+          (And (FourPhase.Strip.Ready FourPhase.Strip.plan (FourPhase.Strip.mode (OfNat.ofNat 1)))
+            (FourPhase.Strip.Ready FourPhase.Strip.plan
+              (FourPhase.Strip.mode (OfNat.ofNat 2))))))) :=
+  _
+
+theorem FourPhase.Strip.pair_sound :
+  forall {w : FourPhase.Middle.Plan} {a b x : Nat},
+  Eq (FourPhase.Strip.pairOK w a b x) Bool.true → Membership.mem (FourPhase.Middle.advance w a x)
+    b :=
+  _
+
+theorem FourPhase.Strip.passes_sound :
+  forall {xs vs : List Nat} {a b : Nat},
+  Eq (FourPhase.Strip.passes a xs vs b) Bool.true → FourPhase.Strip.Chain FourPhase.Strip.plan a
+    xs b :=
+  _
+
+theorem FourPhase.Strip.piece :
+  forall {f u : FourPhase.Early.Seq},
+  FourPhase.Strip.Reads u f → (forall (i k : Nat),
+  FourPhase.Strip.Chain FourPhase.Strip.plan (u i)
+    (FourPhase.Strip.sums (FourPhase.Prefix.seg f i k)) (u (HAdd.hAdd i k))) :=
+  _
+
+theorem FourPhase.Strip.tested :
+  forall {f u : FourPhase.Early.Seq} {i k m d : Nat},
+  FourPhase.Strip.Reads u f → FourPhase.Early.Bits f → Eq (u i) (FourPhase.Strip.mode m) →
+  LT.lt m (OfNat.ofNat 3) → LT.lt (OfNat.ofNat 0) k → Eq
+      (FourPhase.Strip.test m d (FourPhase.Prefix.seg f i k)) Bool.true →
+  FourPhase.Strip.Jump f u i m :=
+  _
+
+theorem FourPhase.Strip.covered :
+  forall {f u : FourPhase.Early.Seq} {i m : Nat} {p : List Nat} {c : FourPhase.Strip.Cover},
+  FourPhase.Strip.Reads u f → FourPhase.Early.Bits f → Eq (u i) (FourPhase.Strip.mode m) →
+  LT.lt m (OfNat.ofNat 3) → FourPhase.Strip.Matches f i p → LT.lt (OfNat.ofNat 0)
+      (List.length p) →
+  Eq (FourPhase.Strip.check m p c) Bool.true → FourPhase.Strip.Jump f u i m :=
+  _
+
+theorem FourPhase.Strip.all_paths :
+  forall {m d : Nat}, FourPhase.Strip.allowed m d → FourPhase.Strip.Bridge m d :=
+  _
+
+theorem FourPhase.Strip.necessary :
+  forall {f u : FourPhase.Early.Seq} {i k m : Nat},
+  FourPhase.Strip.Complete → FourPhase.Strip.Reads u f → FourPhase.Early.Bits f →
+  FourPhase.Strip.ZeroFrom f k → Eq (u i) (FourPhase.Strip.mode m) → LT.lt m (OfNat.ofNat 3) →
+  Eq (f i) (FourPhase.Strip.letter m) → FourPhase.Strip.Trail f m i :=
+  _
+
+theorem FourPhase.Strip.attach :
+  forall {f : FourPhase.Early.Seq} {i k a b : Nat},
+  FourPhase.Strip.Chain FourPhase.Strip.plan a (FourPhase.Strip.sums (FourPhase.Prefix.seg f i k))
+      b →
+  FourPhase.Strip.PathFrom f (HAdd.hAdd i k) b → FourPhase.Strip.PathFrom f i a :=
+  _
+
+theorem FourPhase.Strip.sufficient :
+  forall {f : FourPhase.Early.Seq} {i m : Nat},
+  FourPhase.Strip.Trail f m i → FourPhase.Strip.PathFrom f i (FourPhase.Strip.mode m) :=
+  _
+
+theorem FourPhase.Strip.break_word (f : FourPhase.Early.Seq) (i : Nat) (l r : List Nat) :
+  Iff (FourPhase.Strip.Matches f i (HAppend.hAppend l r))
+    (And (FourPhase.Strip.Matches f i l)
+      (FourPhase.Strip.Matches f (HAdd.hAdd i (List.length l)) r)) :=
+  _
+
+theorem FourPhase.Strip.from_trail :
+  forall {f : FourPhase.Early.Seq} {i m : Nat},
+  FourPhase.Strip.Trail f m i → And (Eq m (OfNat.ofNat 2) → FourPhase.Strip.Later f i)
+    (Ne m (OfNat.ofNat 2) → FourPhase.Strip.Placement f i) :=
+  _
+
+theorem FourPhase.Strip.skip :
+  forall {f : FourPhase.Early.Seq} {i k : Nat},
+  FourPhase.Strip.Zeroes f i (HAdd.hAdd k (OfNat.ofNat 1)) → FourPhase.Strip.Trail f
+      (OfNat.ofNat 0) (HAdd.hAdd i (HAdd.hAdd k (OfNat.ofNat 1))) →
+  FourPhase.Strip.Trail f (OfNat.ofNat 2) i :=
+  _
+
+theorem FourPhase.Strip.to_trail :
+  forall {f : FourPhase.Early.Seq} {i m : Nat},
+  FourPhase.Strip.Placement f i → LT.lt m (OfNat.ofNat 2) → FourPhase.Strip.Trail f m i :=
+  _
+
+theorem FourPhase.Strip.path_rule :
+  forall {f : FourPhase.Early.Seq},
+  FourPhase.Strip.Complete → FourPhase.Early.Bits f → Eq (f (OfNat.ofNat 0)) (OfNat.ofNat 1) →
+  Exists (fun (k : Nat) => FourPhase.Strip.ZeroFrom f k) → Iff
+    (FourPhase.Strip.PathFrom f (OfNat.ofNat 0) (FourPhase.Strip.mode (OfNat.ofNat 0)))
+    (FourPhase.Strip.Placement f (OfNat.ofNat 0)) :=
+  _
+
+theorem FourPhase.Strip.binary :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → FourPhase.Prefix.Exacts.Winner n → And
+    (FourPhase.Early.Bits (FourPhase.Orbit.x n))
+    (Eq (FourPhase.Orbit.x n (OfNat.ofNat 0)) (OfNat.ofNat 1)) :=
+  _
+
+theorem FourPhase.Strip.translate :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Eq (FourPhase.Orbit.hit n) (OfNat.ofNat 1) → Iff
+    (FourPhase.Middle.Plays n FourPhase.Prefix.Exacts.route)
+    (FourPhase.Strip.PathFrom (FourPhase.Orbit.x n) (OfNat.ofNat 0)
+      (FourPhase.Strip.mode (OfNat.ofNat 0))) :=
+  _
+
+theorem FourPhase.Strip.convert :
+  forall {n : Nat},
+  FourPhase.Strip.Complete → LT.lt (OfNat.ofNat 0) n → Iff (FourPhase.Prefix.Exacts.Winner n)
+    (FourPhase.Strip.Placed n) :=
+  _
+
+theorem FourPhase.Strip.complete2 :
+  Exists
+    (fun (tree : FourPhase.Strip.Cover) =>
+    Eq
+      (FourPhase.Strip.check (OfNat.ofNat 2)
+        (List.cons (FourPhase.Strip.letter (OfNat.ofNat 2)) List.nil) tree) Bool.true) :=
+  _
+
+theorem FourPhase.Strip.complete0 :
+  Exists
+    (fun (tree : FourPhase.Strip.Cover) =>
+    Eq
+      (FourPhase.Strip.check (OfNat.ofNat 0)
+        (List.cons (FourPhase.Strip.letter (OfNat.ofNat 0)) List.nil) tree) Bool.true) :=
+  _
+
+theorem FourPhase.Strip.complete1 :
+  Exists
+    (fun (tree : FourPhase.Strip.Cover) =>
+    Eq
+      (FourPhase.Strip.check (OfNat.ofNat 1)
+        (List.cons (FourPhase.Strip.letter (OfNat.ofNat 1)) List.nil) tree) Bool.true) :=
+  _
+
+theorem FourPhase.Strip.complete : FourPhase.Strip.Complete := _
+
+theorem FourPhase.Strip.spatial :
+  forall {n : Nat},
+  LT.lt (OfNat.ofNat 0) n → Iff (FourPhase.Prefix.Exacts.Winner n) (FourPhase.Strip.Placed n) :=
+  _
+
+theorem FourPhase.Strip.equality :
+  forall {n d : Nat} {f : Nat → FourPhase.Prefix.Tree},
+  FourPhase.Prefix.Exacts.Valid d f → LT.lt (OfNat.ofNat 0) n → And
+    (Iff
+      (Eq (HAdd.hAdd (FourPhase.Orbit.hit n) (FourPhase.Orbit.hits n (OfNat.ofNat 52)))
+        (OfNat.ofNat 12)) (FourPhase.Strip.Placed n))
+    (Iff (Eq (FourPhase.Orbit.hits n (OfNat.ofNat 53)) (OfNat.ofNat 12))
+      (FourPhase.Strip.Placed (FourPhase.next n))) :=
+  _
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+

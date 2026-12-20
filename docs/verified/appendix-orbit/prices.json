@@ -1,0 +1,97 @@
+{
+  "deviations": {
+    "charged": 12984,
+    "coefficient": 35,
+    "damaged_rejected": [
+      "negative slack",
+      "not closed"
+    ],
+    "maximum": 110,
+    "starting_196": 44,
+    "transition_sha256": "872553b21855f553a3b4327241536a9c4d3352a9a3df8be7a7c2c4f5e3df2440",
+    "witness": {
+      "codes": [
+        5520,
+        11726,
+        5523,
+        11732,
+        5529,
+        11742,
+        5559,
+        11804,
+        5604,
+        11875,
+        5698,
+        12080,
+        5534,
+        11752,
+        5568,
+        11820,
+        5640,
+        11966,
+        5415,
+        11912,
+        5339,
+        11418,
+        4836,
+        10358,
+        4082,
+        8850,
+        2494,
+        5708,
+        12102,
+        5557,
+        11800,
+        5600,
+        11886,
+        5690,
+        12065,
+        5519,
+        11724
+      ],
+      "growth": 18,
+      "length": 37,
+      "paid": 35
+    },
+    "zero_slack": 10365
+  },
+  "edges": 12996,
+  "files": {
+    "DecimalAll.lean": "783d9e8b24db75e185d6e971d61e744372f7bec5289d7f1ec639de6fa9bd08a3",
+    "DecimalFees.lean": "1266b60a6928b695fa8cdd96036dcdaf4da65749b528e0b1e1380111906320b2",
+    "DecimalPrice.lean": "18fc822aff9682b423e014d37df00112cd655a4633b5ab9d86253a4ebbb5ee22",
+    "DecimalRings.lean": "35ff7f62b99b93d2cd89b87fc702ef337d7e5424dce0f17b018ecd29137c534a",
+    "decimal_price.cpp": "ff9781e809b8e2190dd1e36da91406e680728eb1f3850d7077627516a5349d74",
+    "pal.txt": "21882c1835fd0280cbd5beec1e1f05560e2444cbceda570b223cda3d1a847f57",
+    "price.txt": "122243cefa9dfdba7bd8d4e3cfbbb5735143e26dc38e69bd9e871f08447e3f80",
+    "verify_prices.py": "049f0a733d26f21600ba274ed1145a1a221ac1cc538a1a8b9dde502f63307b3b"
+  },
+  "matching": {
+    "charged": 908,
+    "coefficient": 2,
+    "damaged_rejected": [
+      "negative slack",
+      "not closed"
+    ],
+    "maximum": 7,
+    "starting_196": 3,
+    "transition_sha256": "9e2cbad5103ebbaed4becb1d0118d11bd8b15b877dfa369671d533e412ec82e4",
+    "witness": {
+      "codes": [
+        2318,
+        5358,
+        11438,
+        4878,
+        10442,
+        4170,
+        9025
+      ],
+      "growth": 3,
+      "length": 7,
+      "paid": 2
+    },
+    "zero_slack": 10802
+  },
+  "short_inputs": 99,
+  "states": 6498
+}

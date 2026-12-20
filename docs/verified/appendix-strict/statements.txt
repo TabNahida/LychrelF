@@ -1,0 +1,94 @@
+theorem FourPhase.Graph.rule :
+  forall {g : FourPhase.Graph.Book},
+  FourPhase.Graph.Valid g → (forall {a b : Nat} {i v : FourPhase.Cut} {q r : Nat},
+  Membership.mem (FourPhase.Graph.Row.arcs (FourPhase.Graph.get g a))
+      (FourPhase.Graph.Arc.mk i b) →
+  FourPhase.Block v i q r → Eq
+    (FourPhase.Graph.localOK g (FourPhase.Graph.tag (FourPhase.Graph.get g a) q)
+      (FourPhase.Graph.tag (FourPhase.Graph.get g b) r) v) Bool.true) :=
+  _
+
+theorem FourPhase.Graph.stay :
+  forall {g : FourPhase.Graph.Book} {o : FourPhase.Stream} {v : Int → Nat},
+  (forall (t : Int),
+    Eq (FourPhase.Graph.localOK g (v t) (v (HAdd.hAdd t (OfNat.ofNat 1))) (o t)) Bool.true) →
+  (forall (t : Int),
+  LT.lt (v t) (OfNat.ofNat 1024)) :=
+  _
+
+theorem FourPhase.Graph.cover :
+  forall {g : FourPhase.Graph.Book},
+  FourPhase.Graph.Valid g → (forall {i o : FourPhase.Stream},
+  FourPhase.Graph.Traces g i → FourPhase.Layer o i → FourPhase.Graph.Traces g o) :=
+  _
+
+theorem FourPhase.Graph.excludes :
+  forall {g : FourPhase.Graph.Book},
+  FourPhase.Graph.Valid g → (forall {c : FourPhase.Cut},
+  Or (Eq c FourPhase.outside) (Eq c FourPhase.Graph.other) → (forall {i : FourPhase.Stream}
+    {k : Nat},
+  FourPhase.Graph.Traces g i → Not (FourPhase.Path k (FourPhase.flat c) i))) :=
+  _
+
+theorem FourPhase.block_dual :
+  forall {i o : FourPhase.Cut} {q t : Nat},
+  FourPhase.Block o i q t → FourPhase.Legal i → FourPhase.Block (FourPhase.dual o)
+    (FourPhase.dual i) (HSub.hSub (OfNat.ofNat 18) q) (HSub.hSub (OfNat.ofNat 18) t) :=
+  _
+
+theorem FourPhase.path_dual :
+  forall {i o : FourPhase.Stream} {k : Nat},
+  FourPhase.Path k o i → (forall (t : Int), FourPhase.Legal (i t)) → FourPhase.Path k
+    (FourPhase.reflect o) (FourPhase.reflect i) :=
+  _
+
+theorem FourPhase.tape_bulk (r : FourPhase.Tape) (s : Int) :
+  And (Eq (FourPhase.Tape.cut r s (FourPhase.Tape.K r)) (FourPhase.bulk (FourPhase.Tape.d r s)))
+    (Eq (FourPhase.Tape.d r (HAdd.hAdd s (OfNat.ofNat 4)))
+      (FourPhase.fourth (FourPhase.Tape.d r s))) :=
+  _
+
+theorem FourPhase.all_middles :
+  forall {g : FourPhase.Graph.Book} {a b c : Nat},
+  FourPhase.Graph.Valid g → FourPhase.Triangle g a b c → (forall (d : Int → Nat),
+  (forall (k : Int), And (LT.lt (OfNat.ofNat 0) (d k)) (LT.lt (d k) (OfNat.ofNat 9))) →
+  (forall (k : Int), Eq (d (HAdd.hAdd k (OfNat.ofNat 1))) (FourPhase.fourth (d k))) → (forall (n :
+      Nat),
+  Not
+    (FourPhase.Path n (FourPhase.flat FourPhase.outside)
+      (fun (k : Int) => FourPhase.bulk (d k))))) :=
+  _
+
+theorem FourPhase.sharp :
+  forall {g : FourPhase.Graph.Book} {a b c : Nat},
+  FourPhase.Graph.Valid g → FourPhase.Triangle g a b c → (forall (r : FourPhase.Tape) (h : Nat),
+  Not (FourPhase.Tape.Cycle r (HMul.hMul (OfNat.ofNat 4) h) h)) :=
+  _
+
+theorem FourPhase.Graph.Chart.certified : FourPhase.Graph.Valid FourPhase.Graph.Chart.book := _
+
+theorem FourPhase.initial :
+  FourPhase.Triangle FourPhase.Graph.Chart.book (OfNat.ofNat 172) (OfNat.ofNat 237)
+    (OfNat.ofNat 720) :=
+  _
+
+theorem FourPhase.Tape.strict (r : FourPhase.Tape) :
+  forall {p g : Nat}, FourPhase.Tape.Cycle r p g → LT.lt p (HMul.hMul (OfNat.ofNat 4) g) :=
+  _
+
+theorem FourPhase.Ends.strict :
+  forall {s : FourPhase.Ends} {p g : Nat},
+  FourPhase.Ends.Returns s p g → LT.lt p (HMul.hMul (OfNat.ofNat 4) g) :=
+  _
+
+theorem FourPhase.Shape.strict (a : FourPhase.Shape) :
+  forall {p g : Nat}, FourPhase.Shape.Returns a p g → LT.lt p (HMul.hMul (OfNat.ofNat 4) g) :=
+  _
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} :
+  r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom propext {a b : Sort 0} : Iff a b → Eq a b
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+

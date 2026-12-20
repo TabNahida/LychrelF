@@ -1,0 +1,51 @@
+{
+  "damaged_rejected": [
+    "missing triangle",
+    "adjacent exterior labels",
+    "no right descent"
+  ],
+  "edges": 5320,
+  "files": {
+    "DecimalBound.lean": "7a14e910fb01e4106d7c157d45f1f5b29658bdada75fe935b55043a933e09046",
+    "DecimalChart.lean": "eac45b78d2dc2b4459463194c674479d5b479996c726671f9d33e2c4c2f7715e",
+    "certificate.txt": "7b05f54e5be43df422f3ec3b59df785ff098a21e44acb0ed0af6bd5562d8df40",
+    "counts.txt": "02de792ce58c62eb5a9fdf96ad3835ead656c4428b0d7ca1cff79d5cb248265a",
+    "decimal_graph.cpp": "2b1b5b8d4036862ad7f9a90deccc1b2cd0eb238ee4f1c3b0a6ec2c7611bc2ea5",
+    "verify_graph.py": "512a1dc90224f52f03aacc9b6d3e71e59e886b4c7e550bce44544cf524edb109"
+  },
+  "isolated_exterior": [
+    [
+      159,
+      128,
+      283
+    ],
+    [
+      167,
+      128,
+      260
+    ],
+    [
+      649,
+      1279,
+      138
+    ]
+  ],
+  "layers": 34,
+  "left_descent": 1274,
+  "live": 5320,
+  "local_transitions": 26720,
+  "right_descent": 18980,
+  "tested": 101290,
+  "transfer_sha256": "b22ee309391a8f6cd60a34882b579ef4baace5efe687fcd206a4014aeda52e08",
+  "triangle": [
+    172,
+    237,
+    720
+  ],
+  "triangle_labels": [
+    960,
+    655,
+    252
+  ],
+  "vertices": 746
+}
