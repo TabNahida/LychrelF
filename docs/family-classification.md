@@ -11,16 +11,16 @@ integer, a string hash, a list of growth rates, or a similar-looking plot.
 A family in base $b$ has a fixed period $p$. Phase $j$, at integer
 parameter $m\ge0$, is the canonical most-first run word
 
-$$
+```math
 F_j(m)=d_{j,1}^{u_{j,1}+v_{j,1}m}\cdots
        d_{j,r_j}^{u_{j,r_j}+v_{j,r_j}m}.
-$$
+```
 
 The conditions are $u_{j,i}\ge1$, $v_{j,i}\ge0$, distinct adjacent
 digits, and a nonzero leading digit. At least one run grows. Canonical RLE
 is unique, and positivity ensures that its run structure never changes
 for $m\ge0$. The exact certificate proves all phase transitions,
-including $F_{p-1}(m)\to F_0(m+1)$, and excludes every palindrome.
+including $`F_{p-1}(m)\to F_0(m+1)`$, and excludes every palindrome.
 
 The classifier only considers rows marked `proved_by_symbolic_family` in
 the input scan's `proved` list. It then **recomputes** the symbolic proof
@@ -33,34 +33,34 @@ booleans are not accepted as substitutes. Failed claims are listed in
 Let $F$ be a reference family and $G$ a candidate family. They must
 have the same base and the same period $p$. A witness consists of
 
-- a rotation $0\le r<p$;
+- a rotation $`0\le r<p`$;
 - an integer parameter shift $k$, which may be negative.
 
 For candidate phase $j$, set
 
-$$
+```math
 i=(j+r)\bmod p,\qquad w_j=\left\lfloor\frac{j+r}{p}\right\rfloor.
-$$
+```
 
 The identity to be proved is
 
-$$
+```math
 G_j(m)=F_i(m+k+w_j).
-$$
+```
 
 Every phase is compared exactly. The ordered run-digit lists and growth
 vectors must agree, and every initial run length must satisfy
 
-$$
+```math
 u^G_{j,a}=u^F_{i,a}+(k+w_j)v^F_{i,a}.
-$$
+```
 
 For a zero slope, this requires the two initial lengths to be equal.
 For a positive slope, it yields an integer value
 
-$$
+```math
 k=\frac{u^G_{j,a}-u^F_{i,a}-w_jv^F_{i,a}}{v^F_{i,a}}.
-$$
+```
 
 Every positive-slope run must yield the **same integer** $k$. One
 different constant, one nondivisible difference, or one inconsistent value
@@ -84,9 +84,9 @@ the last three records and can falsely identify different words. The
 
 The witness is valid for every integer
 
-$$
+```math
 m\ge\max(0,-k).
-$$
+```
 
 This keeps both families inside their certified nonnegative domains.
 Consequently the result is equality of **eventual tails**, not equality

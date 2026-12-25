@@ -27,7 +27,9 @@ The required boundary state is the third complete initial state of the
 sieve, with coordinates $(b+2)/4,(b-2)/2$ and carries `10001110`.
 Taking outgoing carries `00001100` gives
 
-$$p_0=(b-2)/16,\qquad t_0=(5b-2)/8.$$
+```math
+p_0=(b-2)/16,\qquad t_0=(5b-2)/8.
+```
 
 There is no hidden loss of small legal bases in this transition. Writing
 $b=2+16k$, its coordinates and digits become:
@@ -48,12 +50,16 @@ is indeed $b=2\pmod{16}$, $b\ge2$.
 For a subsequent `00001100` self-loop, the final paired column first
 forces both y digits to be $p/2$. Undoing the preceding columns gives
 
-$$f=p/2+(b-1)-t,\qquad z=f/2,\qquad p'=z-p,$$
+```math
+f=p/2+(b-1)-t,\qquad z=f/2,\qquad p'=z-p,
+```
 
 with equal left/right f and z digits, and $t'=f$. Hence
 
-$$p'=(-3p-2t+2b-2)/4,\qquad
-t'=(p-2t+2b-2)/2.$$
+```math
+p'=(-3p-2t+2b-2)/4,\qquad
+t'=(p-2t+2b-2)/2.
+```
 
 This independent elimination agrees with the owner recurrence and its
 complete list of eight digits. No additional unlisted integrality
@@ -63,7 +69,7 @@ digits are integral.
 
 If $d_n=2^{2n+4}$, changing the base by $d_n$ changes the source
 coordinates by $P_n$ and $2R_n$. The next low numerator changes by
-$-3P_n-4R_n+2d_n$, which is odd. Thus exactly one of four lifts modulo
+$`-3P_n-4R_n+2d_n`$, which is odd. Thus exactly one of four lifts modulo
 $4d_n$ makes the next low digit integral. The classes are nested and
 no branch is omitted. The odd numerator also means the low slope has
 reduced denominator exactly $d_n$.
@@ -78,14 +84,18 @@ congruences, not an assertion that $\beta$ is an ordinary integer base.
 
 Centering at $(b-1)(2/15,8/15)$ gives the matrix
 
-$$A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.$$
+```math
+A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.
+```
 
 The polynomial $\lambda^2+7\lambda+16$ has a unique odd 2-adic root:
 the root one modulo two is simple, since its derivative is odd. There
 is also an even root; the proof explicitly selects the odd one. The
 row $\ell=(2,\lambda+3)$ satisfies
 
-$$\ell A=(\lambda/4)\ell.$$
+```math
+\ell A=(\lambda/4)\ell.
+```
 
 The review checks this identity in the quotient ring obtained by
 substituting $\lambda^2=-7\lambda-16$. Since $\lambda$ is odd,
@@ -98,7 +108,9 @@ correctly forces $\ell z_0=0$.
 
 Substituting the initial centered state gives
 
-$$ (11\lambda+16)\beta+34\lambda+104=0.$$
+```math
+(11\lambda+16)\beta+34\lambda+104=0.
+```
 
 The coefficient $11\lambda+16$ is odd, providing an additional useful
 check: it is invertible in $\mathbb Z_2$ and determines a unique
@@ -108,8 +120,10 @@ separately lifted roots.
 
 Polynomial elimination gives
 
-$$ (16b+104)^2-7(16b+104)(11b+34)+16(11b+34)^2
- =120(8b^2+29b+38).$$
+```math
+(16b+104)^2-7(16b+104)(11b+34)+16(11b+34)^2
+=120(8b^2+29b+38).
+```
 
 This step is an equality in the field $\mathbb Q_2$: multiplication
 by the nonzero number 120 is injective, even though 120 is not a unit
@@ -133,20 +147,24 @@ not a real rotation heuristic or a distribution assumption.
 
 The real quadratic form
 
-$$Q(u,v)=4u^2-2uv+4v^2$$
+```math
+Q(u,v)=4u^2-2uv+4v^2
+```
 
 has positive leading principal minor 4 and determinant 15. It is
 positive definite, with inverse matrix
-$\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}$. Independent matrix
+$`\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}`$. Independent matrix
 multiplication verifies $A^TQA=Q$ and the initial value $Q=1/15$.
 
 For the slope functionals $u$, $v$, and $u/4-v/2$, the squared radii
 on that ellipse are respectively $4/225$, $4/225$, and $1/225$.
 Adding the fixed centers gives exactly
 
-$$0\le a_n\le4/15,\qquad
+```math
+0\le a_n\le4/15,\qquad
 2/5\le d_n^*\le2/3,\qquad
-1/5\le a_n+a_{n+1}\le1/3.$$
+1/5\le a_n+a_{n+1}\le1/3.
+```
 
 The zero lower endpoint for $a_n$ is not attained: its reduced
 numerator is odd. Hence all eight loop digits have slopes strictly
@@ -154,8 +172,10 @@ between zero and one, including $p_n/2$. Every digit inequality
 therefore produces only a finite lower bound on the real base. For an
 affine digit $ab+k$ those two bounds are precisely
 
-$$b\ge\left\lceil-k/a\right\rceil,\qquad
-b\ge\left\lceil(k+1)/(1-a)\right\rceil.$$
+```math
+b\ge\left\lceil-k/a\right\rceil,\qquad
+b\ge\left\lceil(k+1)/(1-a)\right\rceil.
+```
 
 Intersecting these bounds over the prefix and rounding to its unique
 integrality residue gives the exact legal tail. This retains all small
@@ -164,16 +184,18 @@ The review independently reconstructs all 65 saved domains and 512
 individual loop-digit bounds. It confirms the control that base two
 allows one loop and fails at the second.
 
-The supplementary identity $P_n=q_n^2$ is also justified for all indices.
-The coefficient operator on $(P_n,R_n,d_n)$ and the square operator on
-$(q_n^2,q_nq_{n+1},q_{n+1}^2)$ both satisfy
+The supplementary identity $`P_n=q_n^2`$ is also justified for all indices.
+The coefficient operator on $`(P_n,R_n,d_n)`$ and the square operator on
+$`(q_n^2,q_nq_{n+1},q_{n+1}^2)`$ both satisfy
 
-$$M^3+3M^2-12M-64I=0.$$
+```math
+M^3+3M^2-12M-64I=0.
+```
 
 The review reconstructs both operators and checks this identity exactly.
 Their first three relevant values are $1,9,49$, so the corresponding
 sequences agree for all indices by the common order-three recurrence.
-The recurrence $q_{n+2}=q_{n+1}-4q_n$ preserves oddness. The identity
+The recurrence $`q_{n+2}=q_{n+1}-4q_n`$ preserves oddness. The identity
 thus supplies another strict-positivity proof, without fitting a
 formula to a finite data table.
 

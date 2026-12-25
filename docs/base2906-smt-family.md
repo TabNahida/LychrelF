@@ -4,9 +4,9 @@ The bounded variable-base search found a returning core in **base 2906**,
 which had not previously been recorded in this repository. A compatible
 outer shell now gives explicit ordinary Lychrel numbers in that base:
 
-\[
+```math
 T_{2906}^4(A_k)=A_{k+1}\qquad(k\ge1).
-\]
+```
 
 The first seed has 3740 base-2906 digits, or 12950 digits in its decimal
 encoding. The decimal encoding is the same integer, not a statement about
@@ -26,13 +26,13 @@ For the following equations use least-significant-first digits. A raw
 half-step from x of width n to z of width n+1 is encoded by carry bits
 c1,...,cn:
 
-\[
+```math
 \begin{aligned}
 x_0+b&=z_0+b c_1+1,\\
 x_i+x_{n-i}+c_i&=z_i+b c_{i+1},&&1\le i<n,\\
 x_0+c_n&=z_n+1.
 \end{aligned} \tag{1}
-\]
+```
 
 These are the columns of
 `x+b*R_n(x)+b-1-b^n`. Moving the two subtractions to the opposite
@@ -40,10 +40,10 @@ sides keeps all encoded quantities nonnegative. The last equality
 enforces zero final carry, including the lower domain bound.
 An ordinary incremented half-step of width m is
 
-\[
+```math
 z_i+z_{m-1-i}+d_i=f_i+b d_{i+1},\qquad
 d_0=1,\quad d_m=0. \tag{2}
-\]
+```
 
 Every digit has the explicit domain [0,b-1]. Apply (1),(2),(1),(2)
 in order, with final digits `[0]+W+[b-1]` in least-first order.
@@ -121,32 +121,32 @@ complete classification at any of these widths.
 
 The outer arithmetic modulus is 5819. Direct modular enumeration gives
 
-\[
+```math
 \operatorname{ord}_{5819}(-2)=2530,\quad
 (-2)^{668}=3\pmod{5819},\quad -1\notin\langle-2\rangle.
-\]
+```
 
 The established outer criterion therefore gives minimum prefix width
 `2530-668=1862`. The following finite recurrence specifies its complete
 digit word U without abbreviating its definition. Start
 
-\[
+```math
 (d_0,e_0,c_0)=(726,0,0),
-\]
+```
 
 and for j=0,...,1858 set
 
-\[
+```math
 (d_{j+1},e_{j+1},c_{j+1})=
 \left(1453(1+c_j)-e_j-\left\lceil d_j/2\right\rceil,
       c_j,1-(d_j\bmod2)\right).
-\]
+```
 
 Then, most significant first,
 
-\[
+```math
 U=[1,d_{1859},d_{1858},\ldots,d_0,1452]. \tag{3}
-\]
+```
 
 The scalar encodings `2d_j+4e_j-c_j` are 1860 distinct valid states,
 starting at 1452 and first reaching 5810 at the last state. The
@@ -158,18 +158,18 @@ and all other word arrays are also stored in the
 Let b=2906, a=1862, C=`b^(a-1)`, D=`b^a`, and u=value(U).
 Define
 
-\[
+```math
 p=D+C-1-u,\quad
 v=R_{a-1}((p-u-1)/b),\quad t=v+R_a(u). \tag{4}
-\]
+```
 
 The quotient is an integer in [0,C). Let V,P,Q be the fixed-width
 words for v,p,t, of lengths a-1,a,a. All four outer identities hold:
 
-\[
+```math
 p=u+1+bR_{a-1}(v),\quad t=v+R_a(u),\quad
 p+R_a(t)+1=b(u+1),\quad R_a(p)+R_a(u)=D. \tag{5}
-\]
+```
 
 The endpoint digits are `(U[0],V[-1])=(1,2903)` and
 `(P[0],Q[-1])=(2905,2904)`.
@@ -178,12 +178,12 @@ The endpoint digits are `(U[0],V[-1])=(1,2903)` and
 
 Put M=2905. For every integer k>=1 define
 
-\[
+```math
 \begin{aligned}
 A_k&=UM^kW0^kV, & H_k&=P0^{k-1}ZM^{k-1}Q,\\
 C_k&=UM^kF0^kV, & J_k&=P0^{k-1}YM^{k-1}Q.
 \end{aligned} \tag{6}
-\]
+```
 
 For completeness, the intermediate algebra uses q=`b^k`. For a core
 word X of width m and value x and its raw half-step Z_x of value z,

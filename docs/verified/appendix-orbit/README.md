@@ -1,5 +1,7 @@
 # Growth and visits on every decimal orbit
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Here the initial integer is any `n>0`. Iterate the ordinary decimal
 map `x ↦ x+reverse(x)` and keep going after every palindrome. At time `t`
 let `g` be the increase in canonical digit count. Let `H` count visits to
@@ -9,10 +11,12 @@ the sense of using any other transition.
 
 For all such `n,t` the Lean theorem `FourPhase.Orbit.universal` gives
 
-```text
-D  + 70g ≤ 35t + 110
-H  +  4g ≤  2t +   7
-H0 +  4g ≤  2t +   8
+```math
+\begin{aligned}
+D+70g&\le35t+110,\\
+H+4g&\le2t+7,\\
+H_0+4g&\le2t+8.
+\end{aligned}
 ```
 
 All three additive constants are optimal, simultaneously. At `n=9,t=5`
@@ -25,11 +29,13 @@ starting at any later term by using that term as the new initial integer.
 
 For the specific initial value 196, at **every** nonnegative time,
 
-```text
-2g > t          if and only if  t = 9
-H + 4g > 2t     if and only if  t = 9
-D + 70g ≤ 35t + 44
-H +  4g ≤  2t +  2
+```math
+\begin{aligned}
+2g>t&\iff t=9,\\
+H+4g>2t&\iff t=9,\\
+D+70g&\le35t+44,\\
+H+4g&\le2t+2.
+\end{aligned}
 ```
 
 Both latter bounds are equalities at step 9. The values at steps 9 and
@@ -68,9 +74,11 @@ does not assume independence of the two ends.
 On all 12,996 transitions the solver supplies potentials `P∈[0,110]`
 and `F∈[0,7]` satisfying
 
-```text
-[off cycle] + 70δ + P(w) ≤ 35 + P(v)
-       M    +  4δ + F(w) ≤  2 + F(v).
+```math
+\begin{aligned}
+[\text{off cycle}]+70\delta+P(w)&\le35+P(v),\\
+M+4\delta+F(w)&\le2+F(v).
+\end{aligned}
 ```
 
 The C++ search derives the prices. Python recomputes the edges using

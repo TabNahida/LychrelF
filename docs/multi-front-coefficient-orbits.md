@@ -22,28 +22,28 @@ that the constant-drift obstruction here extends to those coefficients.
 
 Let
 
-\[
+```math
 P(q)=\sum_{i=0}^{d}a_iq^i,\qquad q=b^k,\quad d\ge1,
-\]
+```
 
 initially with integral coefficients and a_d>0. Work from low powers upward,
 starting with e_0=0, and define
 
-\[
+```math
 D_i=a_i-e_i,\qquad e_{i+1}=[D_i<0],\qquad 0\le i<d.
-\]
+```
 
 Put H=a_d-e_d. When
 
-\[
+```math
 H\ge1,\qquad q>\max_{0\le i<d}|D_i|,
-\]
+```
 
 each block L_i=D_i+e_{i+1}q lies between zero and q-1, and
 
-\[
-P(q)=Hq^d+\sum_{i=0}^{d-1}L_iq^i.                              \tag{1}
-\]
+```math
+P(q)=Hq^d+\sum_{i=0}^{d-1}L_iq^i. \tag{1}
+```
 
 To check (1), expand the blocks. At each internal power i, the positive
 borrow e_i*q^i from the preceding block cancels the subtraction inside
@@ -60,39 +60,39 @@ successful finite cycle uses their common maximum.
 
 Define
 
-\[
+```math
 \rho_b(x)=\frac{R_b(x)}{b^{\operatorname{len}_b(x)}},\qquad
 \rho_b(0)=0,
-\]
+```
 
 for nonnegative integers, and
 
-\[
+```math
 \sigma_b(x)=
 \begin{cases}
 \rho_b(x),&x\ge0,\\
 1-\rho_b(-x-1),&x<0.
 \end{cases}
-\]
+```
 
 If D>=0 and q>D, padding its representation to width k gives
 
-\[
+```math
 R_{b,k}(D)=q\sigma_b(D).
-\]
+```
 
 If D<0, write q+D=(q-1)-(-D-1). The k digits are the digitwise complement
 of the padded digits of -D-1. Reversing the complement therefore gives
 
-\[
+```math
 R_{b,k}(q+D)=q-1-R_{b,k}(-D-1)=q\sigma_b(D)-1.
-\]
+```
 
 Combining the cases,
 
-\[
-R_{b,k}(L_i)=q\sigma_b(D_i)-e_{i+1}.                            \tag{2}
-\]
+```math
+R_{b,k}(L_i)=q\sigma_b(D_i)-e_{i+1}. \tag{2}
+```
 
 This proof includes D=-1 and zero blocks; numerical reversal discarding
 leading zeros does not change the value of the fixed-width reversed word.
@@ -102,22 +102,22 @@ leading zeros does not change the value of the fixed-width reversed word.
 Let h be the base-b digit length of H. Reversing (1) reverses the order
 of the blocks, their internal digits, and the high block. Hence
 
-\[
+```math
 R_b(P(q))=
  b^h\sum_{i=0}^{d-1}
        \bigl(q\sigma_b(D_i)-e_{i+1}\bigr)q^{d-1-i}+R_b(H).
-\]
+```
 
 Collecting equal powers yields the explicit coefficient vector:
 
-\[
+```math
 \boxed{
 \begin{aligned}
 r_d&=b^h\sigma_b(D_0),\\
 r_{d-i}&=b^h\bigl(\sigma_b(D_i)-e_i\bigr),&&1\le i<d,\\
 r_0&=R_b(H)-b^he_d.
-\end{aligned}}                                                 \tag{3}
-\]
+\end{aligned}} \tag{3}
+```
 
 The successor coefficients are a_i+r_i. Formula (3) specializes exactly
 to the earlier quadratic formula. It also shows that reversal has degree
@@ -129,9 +129,9 @@ For example, take P(q)=2q^3-q^2-q-1. Its adjusted low coefficients are
 (-1,-2,-2), all three outgoing borrow bits are one, and H=1. Formula (3)
 gives
 
-\[
+```math
 R_b(P(q))=bq^3-q^2-q+1-b,\qquad q>2.
-\]
+```
 
 In base ten at q=10, this is the ordinary equality R(1889)=9881.
 The identity holds for every base and parameter in the displayed domain,
@@ -144,9 +144,9 @@ denominators divide powers of b. The constant coefficient must be integral.
 Let E_i be the least exponent such that the denominator of a_i divides
 b^(E_i). Substitution q=b^s Q clears every nonconstant denominator when
 
-\[
+```math
 s\ge\max_{1\le i\le d}\left\lceil\frac{E_i}{i}\right\rceil.
-\]
+```
 
 If H is still zero, one extra shift raises the positive integral leading
 coefficient from one to at least b^d and repairs the high block. Coefficients
@@ -156,16 +156,16 @@ transition formula and normalization.
 
 Every origin change rescales **all** previously saved phases and reversals:
 
-\[
+```math
 a_i\longmapsto b^{si}a_i.
-\]
+```
 
 A local derivation made at origin S_j with lower parameter bound K_j
 translates at final origin S to
 
-\[
+```math
 k\ge\max(0,K_j-(S-S_j)).
-\]
+```
 
 The final report keeps the unchanged local derivations, every origin event,
 and all coefficients in the final common variable Q=b^k. The common bound
@@ -181,9 +181,9 @@ zero difference stops exploration with an identically palindromic phase.
 For a nonzero difference with leading coefficient c_l, the strict Cauchy
 bound
 
-\[
+```math
 Q>1+\max_{i<l}|c_i/c_l|
-\]
+```
 
 excludes every real or complex root. A nonzero constant needs no root
 bound. These finite exclusions are combined with all reversal domains.
@@ -191,9 +191,9 @@ bound. These finite exclusions are combined with all reversal domains.
 A return from a later phase to an earlier phase s is accepted only if
 some positive integer g satisfies, for **every** coefficient,
 
-\[
-a_i^{\mathrm{return}}=b^{gi}a_i^{(s)},\qquad0\le i\le d.          \tag{4}
-\]
+```math
+a_i^{\mathrm{return}}=b^{gi}a_i^{(s)},\qquad0\le i\le d. \tag{4}
+```
 
 The leading ratio determines a candidate g only when it is an exact
 base power with exponent divisible by d. Every other coefficient,
@@ -227,9 +227,9 @@ and period alone do not identify a new dynamical mechanism.
 
 The search starts from
 
-\[
+```math
 U\,d_0^k\,c_0\,d_1^k\cdots c_{r-2}\,d_{r-1}^k\,Z,
-\]
+```
 
 where r is three or four, the d_i alternate between zero and b-1 in
 either order, U is `1` or `10`, and Z is empty, `0`, or `1`. Each gap
@@ -277,20 +277,20 @@ parameter, longer fixed words, unequal run slopes, or another arrangement.
 
 The first binary input is
 
-\[
+```math
 P_0(q)=16q^4+8q^3-4q^2+4q-2.
-\]
+```
 
 Its first two exact additions give
 
-\[
+```math
 \begin{aligned}
 R_2(P_0)&=16q^4-8q^3+8q^2-4q+1,\\
 P_1&=32q^4+4q^2-1,\\
 R_2(P_1)&=64q^4-16q^2+1,\\
 P_2&=96q^4-12q^2.
 \end{aligned}
-\]
+```
 
 Thus P_2(q)=24Q^2-6Q with Q=2q^2, exactly the previously known binary
 power-of-two family. The odd powers cancel in the first addition; the
@@ -301,9 +301,9 @@ subsequent reduction to a resampled quadratic cycle.
 The comparison script re-derives every candidate and reference certificate,
 then checks all cycle coefficients under
 
-\[
+```math
 Q_{\mathrm{reference}}=b^t q_{\mathrm{candidate}}^s
-\]
+```
 
 with integer s>=1, integer t, phase rotation, and the exact parameter
 advance on each cycle wrap. It checks the reference's parameter bound as
@@ -339,10 +339,10 @@ and let s be the sign of the first nonzero one; take s=0 if all are zero.
 The following two regions are invariant under exact reversal-addition and
 all common parameter-origin changes:
 
-\[
+```math
 \mathcal C_+=\{C\ge0,\ s\ge0\},\qquad
 \mathcal C_-=\{C<0,\ s<0\}.
-\]
+```
 
 In the first region C strictly increases at every step. In the second it
 strictly decreases. Therefore neither region admits any eventual finite
@@ -357,9 +357,9 @@ nonzero coefficient below A is negative. A nonzero coefficient resets the
 borrow to its own sign, and higher zero coefficients propagate that bit.
 In the all-zero case e_d=0. Formula (3) consequently gives
 
-\[
+```math
 C'-C=R_b(H)-b^h e_d.
-\]
+```
 
 Since H is a positive h-digit integer, its numerical reversal is between
 one and b^h-1, even when H ends in zeros. Thus C increases by at least one
@@ -381,9 +381,9 @@ In the negative region, C<0 gives e_1=1. Initial a_i=0 give D_i=-1
 and sigma_b(-1)-1=0, so the corresponding reversal coefficients vanish.
 At the first nonzero a_i, the reversal coefficient is
 
-\[
+```math
 b^h\bigl(\sigma_b(a_i-1)-1\bigr)<0.
-\]
+```
 
 For positive a_i, sigma_b(a_i-1)<1; for negative a_i, the complement
 formula also gives a strict value below one. If every a_i is zero, the

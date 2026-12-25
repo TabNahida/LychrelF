@@ -286,7 +286,7 @@ At phases P-1,P-2,P-3 the coordinates are -3/8,3/16,-3/32; equality
 would give an obstruction of size at most 83. Since N>=109, none is
 possible. This proves (15), without any orbit-distribution assumption.
 
-The phase parity matters. Let H=<g> and K=<4>. Here K has index two
+The phase parity matters. Let $H=\langle g\rangle$ and $K=\langle4\rangle$. Here $K$ has index two
 in H and contains -1. The signed-root equation gives
 
     t even iff 10 belongs to 3K,

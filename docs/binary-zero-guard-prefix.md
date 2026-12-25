@@ -39,17 +39,17 @@ not the basis for extrapolation to larger inputs.
 Let `R_n(x)` reverse exactly `n` binary digits, retaining leading zeroes.
 For `n=0`, its only input and output are zero. Set
 
-\[
+```math
 C_n(x)=2^n-1-x,\qquad
 A(x,n)=(x+R_n(x),n+1).
 \tag{1}
-\]
+```
 
 The natural sum `A` always increases the recorded width, even when its
 high digit is zero. Write `F0=A`, and define the other prefix operations
 at input width `n` by
 
-\[
+```math
 \begin{array}{c|c|c|c}
 \text{operation}&\text{output value}&\text{output width}&\text{domain}\\
 F1&x+R_n(x)+1&n+1&\text{all inputs}\\
@@ -58,7 +58,7 @@ L1&x+R_n(x)+1-2^n&n&x+R_n(x)+1\ge2^n\\
 P1&2^n+x+R_n(x)+1&n+1&x+R_n(x)+1<2^n.
 \end{array}
 \tag{2}
-\]
+```
 
 The high carry of a phase with low incoming carry `alpha` is
 `floor((x+R_n(x)+alpha)/2^n)`. Fixed width is essential throughout:
@@ -66,11 +66,11 @@ minimal-length binary representations do not define these operations.
 
 Two reversal identities used below follow directly from digit positions:
 
-\[
+```math
 R_{n+2r}(2^r x)=2^r R_n(x),\qquad
 R_{n+r+s}(2^r x)=2^s R_n(x).
 \tag{3}
-\]
+```
 
 The second formula views the word as `s` leading zeroes, an `n`-bit
 word, and `r` trailing zeroes. The first is its symmetric special case.
@@ -81,7 +81,7 @@ Let `W` have value `w_0` and width `w`. Its guarded middle is `8w_0` at
 width `w+6`. Define the following successive interior words, always
 with their stated widths:
 
-\[
+```math
 \begin{aligned}
 (B,w+2)&=A^2(w_0,w),\\
 D&=B+R_{w+2}(B) &&\text{at width }w+3,\\
@@ -91,35 +91,35 @@ G&=F+R_{w+6}(F) &&\text{at width }w+7,\\
 H&=G+R_{w+7}(G) &&\text{at width }w+8.
 \end{aligned}
 \tag{4}
-\]
+```
 
 The first two `F0` operations commute with the three symmetric zero
 guards by (3), giving `8B` at width `w+8`. Phase 2 is `Z0`, so it gives
 `8D` at the same width. This word now has only two leading padding
 zeroes when `D` uses its full stated width. Thus
 
-\[
+```math
 R_{w+8}(8D)=4R_{w+3}(D).
 \tag{5}
-\]
+```
 
 Phase 3 gives `4E` at width `w+9`, where
 `E<3*2^(w+3)<2^(w+5)`. At this point the two zero guards are symmetric
 again. Phase 4 gives `4F` at width `w+10`, and phase 5, the first `F1`,
 gives `4G+1` at width `w+11`. Finally,
 
-\[
+```math
 R_{w+11}(4G+1)=2^{w+10}+4R_{w+7}(G),
 \tag{6}
-\]
+```
 
 so phase 6 gives
 
-\[
+```math
 M_7=2^{w+10}+4H+1
 \quad\text{at width }m=w+11.
 \tag{7}
-\]
+```
 
 The word in (7) is exactly **`1 H 01`**. Each of the first six raw
 sums is strictly less than the input width's modulus, by the bounds
@@ -131,17 +131,17 @@ both `Z0` domain conditions hold. These bounds also cover `w=0`.
 
 For any `n`-bit word `D`, reversal commutes with complement. Therefore
 
-\[
+```math
 C_{n+1}\bigl(F1(C_n(D))\bigr)=D+R_n(D).
 \tag{8}
-\]
+```
 
 Thus complement conjugates `F1` to `F0`. Similarly,
 
-\[
+```math
 C_n\bigl(L1(C_n(D))\bigr)=D+R_n(D),
 \tag{9}
-\]
+```
 
 and the domain of the left side is exactly `D+R_n(D)<2^n`, the domain
 of `Z0`. Equation (9) is an equality of partial operations, including
@@ -149,11 +149,11 @@ their domains.
 
 The complement of (7) is `0 complement(H) 10`. Put
 
-\[
+```math
 X=\operatorname{complement}(H)\,1,
 \qquad \ell=m-2=w+9.
 \tag{10}
-\]
+```
 
 Here concatenation with the final `1` is a word operation: `X` has
 width `ell`, is odd, and `C_m(M_7)=2X` has one zero on each side.
@@ -166,11 +166,11 @@ zero on each side. Phase 12 is `L1`. Its complement-side sum is
 It therefore succeeds automatically. Its output width remains
 `ell+7`, so the complement immediately before phase 13 is
 
-\[
+```math
 D_{13}=2X_6
 \quad\text{at width }\operatorname{width}(X_6)+1.
 \tag{11}
-\]
+```
 
 Unlike the preceding symmetric padding, (11) is simply `X_6`
 followed by one zero.
@@ -186,10 +186,10 @@ same conclusion holds.
 
 Since `X` is odd, the word
 
-\[
+```math
 Z=X_4
 \tag{12}
-\]
+```
 
 has positive width and endpoints not both zero. Equation (11) can be
 constructed from `Z` by two `F0` operations followed by `append0`.
@@ -203,19 +203,19 @@ On the complement side, the original phases 13 through 16 become
 `D` at width `n`, and put `S=D+R_n(D)`. The original phase 17 is
 `F0`; its raw sum is
 
-\[
+```math
 2^{n+1}-2-S.
 \tag{13}
-\]
+```
 
 It has high carry zero precisely when
 
-\[
+```math
 2^{n+1}-2-S<2^n
 \iff S\ge2^n-1
 \iff S+1\ge2^n.
 \tag{14}
-\]
+```
 
 The final inequality is exactly the domain of `L1` on the complement
 side. Thus a carry-zero counterexample would realize the following
@@ -255,18 +255,18 @@ state `(c,d,k,l)` records eight-bit vectors `c,d,k` and one bit `l`:
 Bits at phase 2 in `c,d,k` and non-growing bits of `k` are zero and unused.
 There are sixteen initial states:
 
-\[
+```math
 c=128,\quad d=128+\sum_{t\in G}h_t2^t,\quad
 k=\sum_{t\in G}h_t2^t,\quad l=0,
 \qquad h_t\in\{0,1\}.
 \tag{15}
-\]
+```
 
 At each radial row choose its input low/high digits `(a_0,z_0)`.
 For an addition phase choose inward high carry `q_t` in `{0,1}` and
 enforce the ordinary column equations
 
-\[
+```math
 \begin{aligned}
 a_{t+1}&=(a_t+z_t+c_t)\bmod2,\\
 c'_t&=\lfloor(a_t+z_t+c_t)/2\rfloor,\\
@@ -276,15 +276,15 @@ z_{t+1}&=\begin{cases}k_t,&t\in G,\\y_t,&t\notin G,\end{cases}\\
 k'_t&=\begin{cases}y_t,&t\in G,\\0,&t\notin G.\end{cases}
 \end{aligned}
 \tag{16}
-\]
+```
 
 At phase 2, appending a zero shifts low digits by one place while
 preserving the high digits' distances from the high end. Its rule is
 
-\[
+```math
 a_3=l,\qquad z_3=z_2,\qquad l'=a_2.
 \tag{17}
-\]
+```
 
 The last output pair is free: there is no temporal cycle condition.
 All choices satisfying (16)--(17) are retained. The first input row
@@ -295,21 +295,21 @@ After `floor(input_width/2)` rows, the remaining input center is
 empty or one bit. If its current value and width are `(x,r)`, each
 addition phase computes
 
-\[
+```math
 T=x+R_r(x)+c_t,
 \quad \lfloor T/2^r\rfloor=d_t,
 \quad x'=(T\bmod2^r)+\boldsymbol{1}_{t\in G}k_t2^r,
 \quad r'=r+\boldsymbol{1}_{t\in G}.
 \tag{18}
-\]
+```
 
 Failure of the carry equality rejects the center. At the append phase,
 the center instead updates as
 
-\[
+```math
 x'=2x+l,\qquad r'=r+1.
 \tag{19}
-\]
+```
 
 The digit `l` is the next appended low digit already supplied by the
 peeled exterior. For an empty center, (18) explicitly requires

@@ -3,9 +3,9 @@
 The two-step core map in [the base-26 analysis](base26-core-analysis.md)
 admits an exact finite-state test for the return
 
-$$
-F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw.                 \tag{1}
-$$
+```math
+F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw. \tag{1}
+```
 
 The test covers **every fixed core width $\ell\ge1$** for each chosen
 base. It reads the core from its two ends toward the center. A state
@@ -28,41 +28,42 @@ is not a formal theorem-prover development, and no novelty claim is made.
 ## 1. Domain and four intermediate equations
 
 Fix an integer base $b\ge2$. Let $R_j$ denote reversal of exactly $j$
-base-$b$ digits, retaining leading and terminal zeros. A core $w$ is any
-integer $0\le w<b^\ell$, including those whose width-$\ell$ representation
+base-$`b`$ digits, retaining leading and terminal zeros. A core $w$ is any
+integer $`0\le w<b^\ell`$, including those whose width-$`\ell`$ representation
 starts with zero. Define
 
-$$
+```math
 \begin{aligned}
 z&=w+bR_\ell(w)+(b-1)-b^\ell,\\
 f&=z+R_{\ell+1}(z)+1,\\
 y&=f+bR_{\ell+1}(f)+(b-1)-b^{\ell+1},\\
-g&=y+R_{\ell+2}(y)+1.                                        \tag{2}
+g&=y+R_{\ell+2}(y)+1.
 \end{aligned}
-$$
+\tag{2}
+```
 
 Both core-map applications must be defined:
 
-$$
-0\le z,f<b^{\ell+1},\qquad 0\le y,g<b^{\ell+2}.               \tag{3}
-$$
+```math
+0\le z,f<b^{\ell+1},\qquad 0\le y,g<b^{\ell+2}. \tag{3}
+```
 
-The desired final width-$(\ell+2)$ word is $(b-1)W0$, where $W$
-is the original width-$\ell$ core. Its value is precisely the right side
+The desired final width-$`(\ell+2)`$ word is $(b-1)W0$, where $W$
+is the original width-$`\ell`$ core. Its value is precisely the right side
 of (1). Merely finding the numerical equality while dropping a width
 condition would not justify either core-map transition.
 
 The omitted empty core can be disposed of directly. At $\ell=0,w=0$,
 the first map has $z=b-2$ and $f=2b-3$. For $b\ge3$, this already
-violates $f<b$. For $b=2$, the first image is $f=1$, but the second
-map has $y=2,g=4$, violating $g<2^2$. Thus no empty core supplies
+violates $`f<b`$. For $b=2$, the first image is $f=1$, but the second
+map has $y=2,g=4$, violating $`g<2^2`$. Thus no empty core supplies
 the return, and restricting the automaton to positive widths loses no
 solution of this architecture.
 
 Use least-significant-first digit subscripts throughout this note:
-$w_0,\ldots,w_{\ell-1}$; $z_i,f_i$ for $0\le i\le\ell$;
-and $y_i,g_i$ for $0\le i\le\ell+1$. For column bookkeeping set
-$w_\ell=0$. Every genuine digit lies in $\{0,\ldots,b-1\}$.
+$`w_0,\ldots,w_{\ell-1}`$; $`z_i,f_i`$ for $0\le i\le\ell$;
+and $`y_i,g_i`$ for $0\le i\le\ell+1$. For column bookkeeping set
+$w_\ell=0$. Every genuine digit lies in $`\{0,\ldots,b-1\}`$.
 
 ## 2. Carry equations, including the exceptional ends
 
@@ -77,15 +78,16 @@ The least column contains $w_0+b-1$. The shifted reversal contributes
 $w_{\ell-i}$ at interior column $i$, and $w_0$ at column $\ell$.
 Consequently
 
-$$
+```math
 \begin{aligned}
 z_0&=w_0+b-1-bc_1,\\
 z_i&=w_i+w_{\ell-i}+c_i-bc_{i+1},\quad 1\le i\le\ell-1,\\
-z_\ell&=w_0+c_\ell-1.                                      \tag{4}
+z_\ell&=w_0+c_\ell-1.
 \end{aligned}
-$$
+\tag{4}
+```
 
-Here $c_1,\ldots,c_\ell\in\{0,1\}$. The last expression must be a
+Here $`c_1,\ldots,c_\ell\in\{0,1\}`$. The last expression must be a
 digit: a negative top value would violate $z\ge0$. All interior raw
 sums are at most $2b-1$, so ordinary carries are binary. Formula (4)
 also applies at $\ell=1$, with an empty interior range and the same
@@ -96,87 +98,89 @@ carry $c_1$ at both ends.
 The extra one is an initial carry. With $d_0=1$ and
 $d_{\ell+1}=0$,
 
-$$
-f_i=z_i+z_{\ell-i}+d_i-bd_{i+1},\qquad 0\le i\le\ell.        \tag{5}
-$$
+```math
+f_i=z_i+z_{\ell-i}+d_i-bd_{i+1},\qquad 0\le i\le\ell. \tag{5}
+```
 
 The terminal zero carry is exactly the upper width constraint on $f$.
 All $d_i$ are binary by the same raw-sum bound.
 
 ### 2.3. Forming $y$
 
-Applying (4) to the width-$(\ell+1)$ word $f$ gives
+Applying (4) to the width-$`(\ell+1)`$ word $f$ gives
 
-$$
+```math
 \begin{aligned}
 y_0&=f_0+b-1-be_1,\\
 y_i&=f_i+f_{\ell+1-i}+e_i-be_{i+1},\quad 1\le i\le\ell,\\
-y_{\ell+1}&=f_0+e_{\ell+1}-1.                               \tag{6}
+y_{\ell+1}&=f_0+e_{\ell+1}-1.
 \end{aligned}
-$$
+\tag{6}
+```
 
-Again $e_1,\ldots,e_{\ell+1}$ are binary, and both exceptional end
+Again $`e_1,\ldots,e_{\ell+1}`$ are binary, and both exceptional end
 expressions must be legal digits.
 
 ### 2.4. Forming $g$ and prescribing its target digits
 
 With $h_0=1$ and $h_{\ell+2}=0$,
 
-$$
-g_i=y_i+y_{\ell+1-i}+h_i-bh_{i+1},\qquad0\le i\le\ell+1.    \tag{7}
-$$
+```math
+g_i=y_i+y_{\ell+1-i}+h_i-bh_{i+1},\qquad0\le i\le\ell+1. \tag{7}
+```
 
 The target specifies
 
-$$
+```math
 g_0=0,\qquad g_i=w_{i-1}\ (1\le i\le\ell),
-\qquad g_{\ell+1}=b-1.                                    \tag{8}
-$$
+\qquad g_{\ell+1}=b-1. \tag{8}
+```
 
 Equations (4)--(8), with all their digit and carry ranges, are necessary
 and sufficient for (1)--(3). For sufficiency, summing each column
-identity with its base-$b$ place value cancels all internal carries.
+identity with its base-$`b`$ place value cancels all internal carries.
 The two explicit top subtractions give exactly the terms in (2).
 
 ## 3. Initialization at the two outermost columns
 
 First process columns zero and the corresponding highest columns of
 all four equations. Choose $x=w_0$ and binary values
-$c_R=c_\ell$, $d_R=d_\ell$, and $e_R=e_{\ell+1}$. Compute
+$`c_R=c_\ell`$, $`d_R=d_\ell`$, and $`e_R=e_{\ell+1}`$. Compute
 
-$$
+```math
 \begin{aligned}
 x+b-1&=bc_L+z_L,\quad 0\le z_L<b,\\
 z_R&=x+c_R-1,\\
 z_L+z_R+1&=bd_L+f_L,\quad 0\le f_L<b,\\
 f_R&=z_L+z_R+d_R,\\
 f_L+b-1&=be_L+y_L,\quad 0\le y_L<b,\\
-y_R&=f_L+e_R-1.                                             \tag{9}
+y_R&=f_L+e_R-1.
 \end{aligned}
-$$
+\tag{9}
+```
 
-Reject unless $z_R,f_R,y_R$ are also digits. These expressions are the
+Reject unless $`z_R,f_R,y_R`$ are also digits. These expressions are the
 exceptional top formulas and the terminal zero carry of (5).
 
-The two outer target digits of $g$ require, for $S=y_L+y_R$,
+The two outer target digits of $g$ require, for $`S=y_L+y_R`$,
 
-$$
+```math
 S+1=bh_1,\qquad S+h_{\ell+1}=b-1.
-$$
+```
 
 Because $0\le S\le2b-2$ and both carries are binary, the first equation
 forces $h_1=1$ and $S=b-1$. The second then forces
 $h_{\ell+1}=0$. Thus initialization accepts exactly when
 
-$$
-y_L+y_R=b-1.                                                \tag{10}
-$$
+```math
+y_L+y_R=b-1. \tag{10}
+```
 
 The resulting initial state is
 
-$$
-(x,f_R,c_L,c_R,d_L,d_R,e_L,e_R,1,0).                         \tag{11}
-$$
+```math
+(x,f_R,c_L,c_R,d_L,d_R,e_L,e_R,1,0). \tag{11}
+```
 
 Some independently chosen left and right carries will refer to the same
 actual carry at a short width. The center tests below impose those
@@ -187,9 +191,9 @@ incorrectly eliminate longer cores.
 
 Before ordinary stage $i\ge1$, a state is
 
-$$
-s=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R).                      \tag{12}
-$$
+```math
+s=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R). \tag{12}
+```
 
 Its indices are
 
@@ -197,10 +201,10 @@ Its indices are
 | --- | --- |
 | $p$ | $w_{i-1}$ |
 | $t$ | $f_{\ell+1-i}$ |
-| $c_L,c_R$ | $c_i,c_{\ell+1-i}$ |
-| $d_L,d_R$ | $d_i,d_{\ell+1-i}$ |
-| $e_L,e_R$ | $e_i,e_{\ell+2-i}$ |
-| $h_L,h_R$ | $h_i,h_{\ell+2-i}$ |
+| $`c_L,c_R`$ | $`c_i,c_{\ell+1-i}`$ |
+| $`d_L,d_R`$ | $`d_i,d_{\ell+1-i}`$ |
+| $`e_L,e_R`$ | $`e_i,e_{\ell+2-i}`$ |
+| $`h_L,h_R`$ | $`h_i,h_{\ell+2-i}`$ |
 
 The two digit fields retain the one-column offsets between the four
 equations. No part of the already processed word needs to be stored.
@@ -208,7 +212,7 @@ equations. No part of the already processed word needs to be stored.
 Choose digits $x=w_i$ and $\bar x=w_{\ell-i}$ and eight new binary
 carries, marked by primes. A legal transition satisfies
 
-$$
+```math
 \begin{aligned}
 z_L&=x+\bar x+c_L-bc'_L,&
 z_R&=x+\bar x+c'_R-bc_R,\\
@@ -217,25 +221,26 @@ f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&
 y_R&=f_L+t+e'_R-be_R,\\
 p&=y_L+y_R+h_L-bh'_L,&
-\bar x&=y_L+y_R+h'_R-bh_R.                                 \tag{13}
+\bar x&=y_L+y_R+h'_R-bh_R.
 \end{aligned}
-$$
+\tag{13}
+```
 
 All six new $z,f,y$ values must be digits. The new state is
 
-$$
-s'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R),          \tag{14}
-$$
+```math
+s'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R), \tag{14}
+```
 
 and the edge records $(x,\bar x)$. The $y$ pair uses $f_L+t$, rather
-than $f_L+f_R$: the reflection in (6) is displaced by one column from
+than $`f_L+f_R`$: the reflection in (6) is displaced by one column from
 the reflection in (5). Keeping $t$ in the state is essential.
 
 The complete state space is contained in
 
-$$
+```math
 \{0,\ldots,b-1\}^2\times\{0,1\}^8,
-$$
+```
 
 and has size at most $256b^2$. Breadth-first traversal from all initial
 states therefore terminates, whether or not accepting cores exist.
@@ -243,26 +248,27 @@ states therefore terminates, whether or not accepting cores exist.
 ### 4.1. Two independent ways to enumerate an edge set
 
 The generator solves the last two equations of (13) first. For each
-$h'_L,h'_R$ it computes the sum $S=y_L+y_R$ and the digit $\bar x$,
+$`h'_L,h'_R`$ it computes the sum $`S=y_L+y_R`$ and the digit $\bar x$,
 then loops through $x$ and the remaining choices of right carry.
 Ordinary division with remainder fixes each left carry.
 
 The independent checker instead enumerates all $2^8$ new carry
 assignments. It computes
 
-$$
+```math
 S=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R.
-$$
+```
 
 Eliminating $z,f,y$ from (13) gives
 
-$$
+```math
 \begin{aligned}
 4x={}&S-2\bigl(2\bar x+c_L+c'_R-b(c'_L+c_R)
                     +d_L-bd'_L+t\bigr)\\
-    &-e_L-e'_R+b(e'_L+e_R).                                 \tag{15}
+    &-e_L-e'_R+b(e'_L+e_R).
 \end{aligned}
-$$
+\tag{15}
+```
 
 An integer quotient in the digit range proposes a single $x$; the checker
 then verifies every digit bound and every equation of (13) directly.
@@ -280,24 +286,24 @@ There are two precise ways to terminate.
 For $\ell=2r+1$, initialization followed by $r$ ordinary transitions
 has processed all $w,z,f$ digits. Their carry fronts meet exactly when
 
-$$
-c_L=c_R,\qquad d_L=d_R.                                    \tag{16}
-$$
+```math
+c_L=c_R,\qquad d_L=d_R. \tag{16}
+```
 
 One central $y$ digit remains. The stored $t$ is the central input
 digit of the $f$ pair in (6), so that digit must be
 
-$$
+```math
 Y=2t+e_L-be_R.
-$$
+```
 
 The central target digit of $g$ is the stored $p$. Hence the exact
 odd-center acceptance test is
 
-$$
+```math
 c_L=c_R,\quad d_L=d_R,\quad0\le Y<b,
-\quad2Y+h_L-bh_R=p.                                        \tag{17}
-$$
+\quad2Y+h_L-bh_R=p. \tag{17}
+```
 
 This is a property of a state. It also tests $\ell=1$ directly on the
 initial states, with no ordinary transition.
@@ -308,18 +314,19 @@ For $\ell=2r$, where $r\ge1$, the $r$-th ordinary transition encounters
 the same central $w,z,f$ positions from both sides. It may terminate
 exactly when
 
-$$
+```math
 \begin{aligned}
 x&=\bar x,\\
 c'_L&=c_R,&c'_R&=c_L,\\
 d'_L&=d_R,&d'_R&=d_L,\\
-e'_L&=e'_R,&h'_L&=h'_R.                                    \tag{18}
+e'_L&=e'_R,&h'_L&=h'_R.
 \end{aligned}
-$$
+\tag{18}
+```
 
 The crossed $c,d$ identities identify the two copies of the carries
 around one central column; substituting them into (13) makes
-$z_L=z_R$ and $f_L=f_R$. The $y,g$ words have even length, so their
+$`z_L=z_R`$ and $`f_L=f_R`$. The $y,g$ words have even length, so their
 two inner carry fronts simply meet. There is no further middle digit.
 
 This is acceptance on a particular **edge**, because (18) uses both
@@ -384,7 +391,7 @@ witnesses contain their full paths and their intermediate integer values.
 | 26 | 80 | 86 | 18 | 2 | 2 | 3 |
 | 36 | 8 | 8 | 0 | 0 | 0 | None |
 
-Every other base in the integer interval $[2,36]$ also has no accepting
+Every other base in the integer interval $`[2,36]`$ also has no accepting
 core. Across all 35 graphs there are 1,557 reachable states. The bound
 on the **base range** is finite; there is no core-width cutoff.
 
@@ -410,13 +417,13 @@ families.
 ### 7.1. Combining the core and outer decisions
 
 The independently derived [outer-shell automaton](outer-carry-language.md)
-admits exactly bases $\{2,14,20,24,26,36\}$ in this range, with no
+admits exactly bases $`\{2,14,20,24,26,36\}`$ in this range, with no
 outer-width cutoff. The present core test admits exactly
-$\{2,18,26\}$. Their intersection is
+$`\{2,18,26\}`$. Their intersection is
 
-$$
+```math
 \boxed{\{2,26\}.}
-$$
+```
 
 Therefore only bases 2 and 26 can satisfy **both** these outer equations
 and this exact two-core-map return, among bases 2 through 36, at arbitrary
@@ -427,9 +434,9 @@ For base 26, the established outer endpoints are unequal in both shell
 phases. Any accepted core therefore gives a nonpalindromic infinite
 family via
 
-$$
+```math
 T_b^4(A_k(W))=A_k((b-1)W0)=A_{k+1}(W),\qquad k\ge1.
-$$
+```
 
 For the established binary shell, the odd phase uses the second and
 penultimate digits as its nonpalindrome witness, as explained in the

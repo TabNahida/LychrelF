@@ -19,32 +19,32 @@ arguments, not extrapolation from these additional finite checks.
 
 Let the old width be $m$, put $B=b^m$, and write a wider state as
 
-$$
+```math
 \widehat X=X+uB,\qquad \widehat Y=bY+v.
-$$
+```
 
 The fixed-width reversal identities give
 
-$$
+```math
 R_{m+1}(\widehat Y)=R_m(Y)+vB,
 \qquad R_{m+1}(\widehat X)=bR_m(X)+u.
-$$
+```
 
 Consequently the low sum is
 
-$$
+```math
 \widehat X+R_{m+1}(\widehat Y)
  =X+R_m(Y)+(u+v)B.
-$$
+```
 
 Reducing the wider low output modulo $B$ therefore gives exactly the
 old low output. For the high sum, write $u+v+h=b\kappa+r$ with
-$0\le r<b$. Then
+$`0\le r<b`$. Then
 
-$$
+```math
 \widehat S=b(Y+R_m(X)+\kappa)+r,
 \qquad \kappa=\left\lfloor\frac{u+v+h}{b}\right\rfloor.
-$$
+```
 
 Thus $\widehat S\ge bB$ if and only if
 $Y+R_m(X)+\kappa\ge B$: the overflow bits agree. If there is no
@@ -94,21 +94,21 @@ two inequalities required to keep the chosen quotient constant.
 For high overflow, the slope is divisible by six. Hence dividing the
 affine value and flooring is valid even when its constant is negative:
 
-$$
+```math
 \lfloor(AQ+C)/6\rfloor=(A/6)Q+\lfloor C/6\rfloor.
-$$
+```
 
 The essential target-membership argument is two-sided. Every matching
 coefficient pair gives an actual target at every allowed $Q$. For
 necessity, all candidate and output slopes lie in $6^6\mathbb Z$.
-The low candidate constants lie in $[-6^6,6^6)$ and the high candidate
-constants in $[-6^7,6^7)$. The verified output bounds are respectively
-$[-2\cdot6^6,2\cdot6^6)$ and
-$[-2\cdot6^7,2\cdot6^7)$. Thus every output/candidate constant
+The low candidate constants lie in $`[-6^6,6^6)`$ and the high candidate
+constants in $`[-6^7,6^7)`$. The verified output bounds are respectively
+$`[-2\cdot6^6,2\cdot6^6)`$ and
+$`[-2\cdot6^7,2\cdot6^7)`$. Thus every output/candidate constant
 difference has absolute value strictly less than $3\cdot6^7$.
 
 If a slope differs in either coordinate, its contribution has absolute
-value at least $36\cdot6^6>3\cdot6^7$ for every $Q\ge36$ and cannot
+value at least $`36\cdot6^6>3\cdot6^7`$ for every $Q\ge36$ and cannot
 be cancelled. If both slopes agree, equality requires equality of
 both constants. The symbolic dictionary therefore recognizes exactly
 all numeric targets for every integer parameter $n\ge2$. It does not
@@ -146,11 +146,11 @@ growth-ten condition puts its one-digit projection in the tight
 endpoint graph used to start the induction.
 
 Now fix one recurring phase with boundary words $U,V$. Choose
-$j\ge\max(6,|U|,|V|)$, increase it if needed to be inside both bulk
+$`j\ge\max(6,|U|,|V|)`$, increase it if needed to be inside both bulk
 regions, and choose $m\ge\max(14,j+7)$. Take the run parameter large
-enough for both depth-$j$ digits to lie in the common constant run and
+enough for both depth-$`j`$ digits to lie in the common constant run and
 for the block conditions above to hold. The two digits are equal.
-The proved width-$m$ graph instead forces complementary unequal
+The proved width-$`m`$ graph instead forces complementary unequal
 digits at every depth from 6 through $m-7$, including $j$.
 
 All choices are finite after the boundaries are given. There is no

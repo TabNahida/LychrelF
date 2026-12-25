@@ -17,34 +17,34 @@ theorem-prover certificates.
 
 Odd bases admit no such outer shell. For an even base $b\ge2$, put
 
-$$
+```math
 M=2b+7,\qquad q=-2\pmod M,\qquad
 H=\langle q\rangle\subseteq(\mathbb Z/M\mathbb Z)^\times,
 \qquad L=\operatorname{ord}_M(q).
-$$
+```
 
 The modulus need not be prime. The subgroup $H$ is cyclic by its
 definition, even when the full unit group is not cyclic.
 
 If $3\notin H$, no outer shell exists. Otherwise let $k$ be the unique
-integer $0\le k<L$ satisfying $q^k\equiv3\pmod M$. Then
+integer $`0\le k<L`$ satisfying $q^k\equiv3\pmod M$. Then
 
-$$
+```math
 \boxed{\text{An outer shell exists}
-\iff -1\notin H\ \text{or}\ k>L/2.}                       \tag{1}
-$$
+\iff -1\notin H\ \text{or}\ k>L/2.} \tag{1}
+```
 
 When it exists, its minimum prefix width is
 
-$$
-\boxed{a_{\min}=L-k,}                                      \tag{2}
-$$
+```math
+\boxed{a_{\min}=L-k,} \tag{2}
+```
 
 and its complete prefix language is
 
-$$
-\boxed{U=U_{\min}(b-1)^j,\qquad j\ge0.}                    \tag{3}
-$$
+```math
+\boxed{U=U_{\min}(b-1)^j,\qquad j\ge0.} \tag{3}
+```
 
 The words $V,P,Q$ are determined by $U$ and the original equations.
 Here $(b-1)^j$ means a word of $j$ maximum digits, not an integer power.
@@ -73,87 +73,87 @@ Use the state convention from [the carry-language proof](outer-carry-language.md
 For a middle-column transition, write the source as $(A,E,D,F)$ and the
 target as $(a,e,d,f)$. The two derived digits $B,Q$ obey
 
-$$
+```math
 \begin{aligned}
 B&=b-1+bE-2A-e,\\
 Q&=B+A+D-bd,\\
 a&=b-1+bF-A+Q-f.
-\end{aligned}                                                \tag{4}
-$$
+\end{aligned} \tag{4}
+```
 
 Write $b=2h$ and set $g=a+f+1$. Eliminating $B,Q$ gives
 
-$$
-B=g+b(d-F-1)-D,\qquad Q=A+g-b(F+1).                          \tag{5}
-$$
+```math
+B=g+b(d-F-1)-D,\qquad Q=A+g-b(F+1). \tag{5}
+```
 
-Assume $e\in\{0,1\}$ and $1\le g\le b-1$. Since $B$ is a digit and
-$D\in\{0,1\}$, equation (5) forces
+Assume $`e\in\{0,1\}`$ and $1\le g\le b-1$. Since $B$ is a digit and
+$`D\in\{0,1\}`$, equation (5) forces
 
-$$
+```math
 F=d-1,\qquad B=g-D.
-$$
+```
 
 Equation (4) then becomes
 
-$$
+```math
 2A=b-1+bE-e-g+D.
-$$
+```
 
 Because $b$ is even, parity fixes
 
-$$
+```math
 D=1-((e+g)\bmod2),\qquad
-A=\left\lfloor\frac{b-e-g}{2}\right\rfloor+hE.              \tag{6}
-$$
+A=\left\lfloor\frac{b-e-g}{2}\right\rfloor+hE. \tag{6}
+```
 
 The first summand in $A$ lies between zero and $h-1$, so the digit
 constraint excludes $E=2$. Moreover
 
-$$
+```math
 Q=\left\lfloor\frac{b-e+g}{2}\right\rfloor+hE-bd,
-$$
+```
 
 whose first term lies between $h$ and $b-1$. Thus $Q$ is a digit
 **exactly when $E=d$**. Every such interior target has the unique
 predecessor
 
-$$
+```math
 \boxed{\left(
 \left\lfloor\frac{b-e-g}{2}\right\rfloor+hd,
-d,\ 1-((e+g)\bmod2),\ d-1\right).}                         \tag{7}
-$$
+d,\ 1-((e+g)\bmod2),\ d-1\right).} \tag{7}
+```
 
 This is a complete predecessor calculation, not a choice of one
 convenient branch. It implies that interior backward states enter the
 three-variable set
 
-$$
+```math
 \mathcal M=\{(a,e,d,e-1):0\le a<b,\ e,d\in\{0,1\}\}.
-$$
+```
 
 On this set, $g=a+e$, so (7) simplifies to
 
-$$
+```math
 \boxed{
 a'=h(1+d)-e-\lceil a/2\rceil,\qquad
 e'=d,\qquad d'=1-(a\bmod2).
-}                                                            \tag{8}
-$$
+} \tag{8}
+```
 
 ## 3. Accepting states and every boundary exception
 
 The two accepting states are
 
-$$
+```math
 S=(h-1,0,0,0),\qquad T=(b-1,1,0,0).
-$$
+```
 
 The unique predecessor of $S$, obtained from (7) with $g=h$, is
 
-$$
-s_0=(\lfloor h/2\rfloor,0,1-(h\bmod2),-1).                  \tag{9}
-$$
+```math
+s_0=(\lfloor h/2\rfloor,0,1-(h\bmod2),-1). \tag{9}
+```
 
 For states in $\mathcal M$, the only exceptions to the interior
 condition are $g=0$ and $g=b$. They must be retained in the proof:
@@ -183,15 +183,15 @@ cannot enter an omitted branch.
 
 For a state in $\mathcal M$, define
 
-$$
+```math
 Y=2a+4e-d,\qquad A_b=2b-2,\qquad M=2b+7.
-$$
+```
 
 Substituting (8), using $d\equiv Y\pmod2$, gives
 
-$$
-\boxed{Y'=G_b(Y)=\frac{A_b-Y+M(Y\bmod2)}2.}                 \tag{10}
-$$
+```math
+\boxed{Y'=G_b(Y)=\frac{A_b-Y+M(Y\bmod2)}2.} \tag{10}
+```
 
 The scalar need not encode a state injectively. This causes no
 ambiguity: $d$ is its parity, $a+2e=(Y+d)/2$, and (8) determines
@@ -200,16 +200,16 @@ state (9) fixes the actual digit path.
 
 Equation (9) has scalar
 
-$$
-Y_0=h-1.                                                     \tag{11}
-$$
+```math
+Y_0=h-1. \tag{11}
+```
 
 For $b\ge4$, the only special initial transitions lying in
 $\mathcal M$ enter
 
-$$
+```math
 I_0=(b-1,0,0,-1),\qquad I_1=(b-3,1,0,0).
-$$
+```
 
 Both, and only those states, have scalar $A_b$. To see completeness,
 the special transition gives $d=0$ and $a=b-2-e-f$; setting
@@ -220,16 +220,16 @@ initial entry only in base two.
 
 The boundary scalars are
 
-$$
+```math
 Y(Z_0)=0,\quad Y(Z_1)=-1,\quad Y(D_+)=2b+1,\quad Y(T)=2b+2.
-$$
+```
 
 From $Z_1$, ignoring any repetitions of its self-loop, the two-edge
 backward branch $Z_1\to W\to\mathcal M$ arrives at
 
-$$
-Y=3h+2.                                                      \tag{12}
-$$
+```math
+Y=3h+2. \tag{12}
+```
 
 Thus a naive rejection at $Y=-1$ needs a proof; it cannot be justified
 merely by saying the scalar is outside its usual range.
@@ -238,16 +238,16 @@ merely by saying the scalar is outside its usual range.
 
 Define the involution
 
-$$
+```math
 J(Y)=2b+1-Y.
-$$
+```
 
 Its constant is odd, so the parities of $Y,J(Y)$ are opposite.
 Direct substitution into (10) proves the exact integer identity
 
-$$
-\boxed{G_b(J(Y))=J(G_b(Y)).}                                 \tag{13}
-$$
+```math
+\boxed{G_b(J(Y))=J(G_b(Y)).} \tag{13}
+```
 
 Also $J(Y_0)=3h+2$ and $J(-1)=2b+2$. Suppose the regular backward
 orbit first reaches $-1$ before reaching an initial entry or any other
@@ -257,9 +257,9 @@ $J$-image of its previous orbit and ends at $T$.
 That reflected segment cannot hit the desired scalar $A_b$: this
 would require the original segment to contain $J(A_b)=3$, but
 
-$$
+```math
 G_b(3)=2b+1
-$$
+```
 
 is already a dead state, contradicting the first arrival at $-1$.
 Nor can the reflected segment encounter another exceptional branch:
@@ -276,7 +276,7 @@ For every even $b\ge4$:
 
 1. Start at $Y=b/2-1$.
 2. Accept on reaching $Y=2b-2$.
-3. Reject on reaching zero, leaving $[0,2b]$, or repeating a scalar.
+3. Reject on reaching zero, leaving $`[0,2b]`$, or repeating a scalar.
 4. Otherwise replace $Y$ by $G_b(Y)$ and continue.
 
 The only exits from that interval are $-1,2b+1,2b+2$, already
@@ -291,13 +291,13 @@ by $T$ as usual.
 
 For example, the scalar orbit in base 26 is
 
-$$
+```math
 12\to19\to45\to32\to9\to50=A_{26}.
-$$
+```
 
 The corresponding backward states, including the accepting end, are
 
-$$
+```math
 \begin{aligned}
 S&=(12,0,0,0),\\
 s_0&=(6,0,0,-1),\\
@@ -307,7 +307,7 @@ s_3&=(14,1,0,0),\\
 s_4&=(5,0,1,-1),\\
 s_5&=(23,1,0,0)=I_1.
 \end{aligned}
-$$
+```
 
 Reversing those digit labels and prepending the forced leading one
 recovers `1N5ELA6C`.
@@ -317,7 +317,7 @@ recovers `1N5ELA6C`.
 If a backward path from $S$ reaches an initial entry, it never needs
 an exceptional branch: Section 4.1 proves that such a branch cannot
 succeed. Before the hit, every predecessor is unique. After the hit,
-$G_b(A_b)=0$, and $Z_0$ has no predecessor. Thus there is exactly
+$`G_b(A_b)=0`$, and $Z_0$ has no predecessor. Thus there is exactly
 one path from a special initial entry to $S$, with no cycle on it.
 
 All paths to $T$ must first pass through $S$, except for repetitions
@@ -331,23 +331,23 @@ If $n$ regular scalar transitions are needed to go from $Y_0$ to
 $A_b$, the word contains the initial digit, $n+1$ backward-chain
 digits, and the final digit of $S$. Consequently
 
-$$
-a_{\min}=n+3\qquad(b\ge4).                                  \tag{14}
-$$
+```math
+a_{\min}=n+3\qquad(b\ge4). \tag{14}
+```
 
 ## 6. Conjugacy to powers of minus two
 
 Set
 
-$$
+```math
 Z=3Y-A_b.
-$$
+```
 
 Equation (10) gives
 
-$$
-2Z'=-Z+3M(Y\bmod2),\qquad Z'\equiv-2^{-1}Z\pmod M.          \tag{15}
-$$
+```math
+2Z'=-Z+3M(Y\bmod2),\qquad Z'\equiv-2^{-1}Z\pmod M. \tag{15}
+```
 
 At the start, $Z_0=-(h+1)\equiv3\cdot4^{-1}\pmod M$.
 The previously proved obstruction $3u\equiv1\pmod{b-1}$ excludes
@@ -375,19 +375,19 @@ three listed exits.
 
 If the target belongs to $H$, then $3\in H$; conversely that
 membership places the target in $H$. Suppose $3=q^k$ with
-$0\le k<L$. For even $b\ge4$, $M\ge15$ and $M\equiv3\pmod4$.
+$`0\le k<L`$. For even $b\ge4$, $M\ge15$ and $M\equiv3\pmod4$.
 The cases $k=0,L-1,L-2,L-3$ are impossible: they would respectively
 force $M$ to divide $2,7,11,25$. Therefore
 
-$$
+```math
 1\le k\le L-4.
-$$
+```
 
 The first target time is consequently
 
-$$
-n_* = L-k-3.                                                 \tag{16}
-$$
+```math
+n_* = L-k-3. \tag{16}
+```
 
 If $-1\notin H$, neither $8=-q^3$ nor $-12=-3q^2$ lies in $H$.
 The remaining forbidden residue $-8=q^3$ first occurs at $L-3$,
@@ -398,9 +398,9 @@ order two in the cyclic group $H$. Here $j\ge4$: smaller exponents
 would make $M$ divide $1,5,$ or $7$. The forbidden residue $8=-q^3$
 first occurs at $j-3$. Reaching the target before it requires
 
-$$
+```math
 L-k-3<j-3\iff k>j.
-$$
+```
 
 This condition is also sufficient. Write $k=j+t$ with
 $1\le t\le j-4$. Then the target time is $j-t-3$, whereas the
@@ -415,28 +415,28 @@ so (1) and (2) also give its known width-two word.
 
 For every integer $m\ge1$, let
 
-$$
-\boxed{b_m=3\cdot2^{2m-1}-4.}                               \tag{17}
-$$
+```math
+\boxed{b_m=3\cdot2^{2m-1}-4.} \tag{17}
+```
 
 These bases all admit an outer shell, and its minimum width is exactly
 $2m$. The first bases are
 
-$$
+```math
 2,\ 20,\ 92,\ 380,\ 1532,\ 6140,\ 24572,\ 98300,\ldots.
-$$
+```
 
 For $m\ge2$, set $a=2m$. Then
 
-$$
+```math
 M=2b_m+7=3\cdot2^a-1,
 \qquad 3q^a\equiv1\pmod M.
-$$
+```
 
-No positive exponent $s<a$ has $3q^s\equiv1$: the nonzero integer
+No positive exponent $`s<a`$ has $3q^s\equiv1$: the nonzero integer
 $3(-2)^s-1$ has absolute value strictly below $M$. Likewise no
 $1\le s\le a$ has $q^s\equiv-1$, since
-$0<|(-2)^s+1|<M$. Thus $a=L-k$ is the first inverse-three exponent,
+$`0<|(-2)^s+1|<M`$. Thus $a=L-k$ is the first inverse-three exponent,
 and if $-1$ occurs at all its exponent $L/2$ is greater than $a$.
 The arithmetic criterion proves existence and the claimed minimum
 width. The case $m=1$ is base two.
@@ -444,16 +444,16 @@ width. The case $m=1$ is base two.
 ### 7.1. Closed digit formulas and a direct carry proof
 
 There is also an explicit shortest word. In most-significant-first
-positions $A_0,\ldots,A_{2m-1}$, for $m\ge2$ set
+positions $`A_0,\ldots,A_{2m-1}`$, for $m\ge2$ set
 
-$$
+```math
 \begin{aligned}
 A_0&=1,\\
 A_{2j+1}&=b-3\cdot4^j &&(0\le j\le m-2),\\
 A_{2j}&=3\cdot2^{2j-1}-1 &&(1\le j\le m-1),\\
 A_{2m-1}&=b/2-1.
-\end{aligned}                                                \tag{18}
-$$
+\end{aligned} \tag{18}
+```
 
 For example, the shortest words in bases 20, 92, and 380 are the
 digit arrays
@@ -467,31 +467,31 @@ base 380: [1, 377, 5, 368, 23, 332, 95, 189]
 To verify (18) directly, after the special initial transition define
 the alternating states
 
-$$
+```math
 O_j=(b-3\cdot4^j,1,0,0),\qquad
 E_{j+1}=(6\cdot4^j-1,0,1,-1).
-$$
+```
 
 The special transition enters $O_0$. For $r=4^j$, the transition
-$O_j\to E_{j+1}$ has
+$`O_j\to E_{j+1}`$ has
 
-$$
+```math
 B=6r-1,\qquad Q=3r-1.
-$$
+```
 
-For $j<m-2$, the transition $E_{j+1}\to O_{j+1}$ has
+For $`j<m-2`$, the transition $`E_{j+1}\to O_{j+1}`$ has
 
-$$
+```math
 B=b-12r,\qquad Q=b-6r.
-$$
+```
 
 All of these are legal digits in their indicated ranges. At the last
 even state, $E_{m-1}=(h/2,0,1,-1)$ with $h=b/2$ even. Its transition
 to the accepting state $S$ uses
 
-$$
+```math
 B=h-1,\qquad Q=3h/2,
-$$
+```
 
 which are again legal digits. Substituting these values into all three
 equations (4) verifies every carry. This constructs the stated word;
@@ -500,12 +500,12 @@ the separate initial transition producing `10`.
 
 More generally, a shell of minimum width $a$ necessarily satisfies
 
-$$
-2b+7\ \mid\ 3(-2)^a-1.                                     \tag{19}
-$$
+```math
+2b+7\ \mid\ 3(-2)^a-1. \tag{19}
+```
 
 This suggests a second systematic search direction: enumerate suitable
-divisors of $|3(-2)^a-1|$ and apply (1), instead of scanning consecutive
+divisors of $`|3(-2)^a-1|`$ and apply (1), instead of scanning consecutive
 bases. Equation (19) alone is not sufficient; the forbidden-boundary
 condition must still be checked.
 

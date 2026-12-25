@@ -4,10 +4,10 @@
 
 Consider ordinary reverse-and-add in base $b\ge3$ and a
 [paired return](paired-periods.md)
-$$
- W(k)=X U^k C V^k Y,\qquad |U|=|V|\ge1,\qquad
- T_b^p W(k)=W(k+h),\quad h\ge1
-$$
+```math
+W(k)=X U^k C V^k Y,\qquad |U|=|V|\ge1,\qquad
+T_b^p W(k)=W(k+h),\quad h\ge1
+```
 for all sufficiently large $k$. Assume there is a neutral part of
 the growing strip. In the notation of the [temporal center
 equations](temporal-center.md#2-a-group-of-phases-and-its-possible-successors)
@@ -39,15 +39,15 @@ even-base congruence, leaving its existence problem unchanged.
 ## 2. A four-step invariant
 
 An even number of overflows is necessary since the digit growth is
-$2h|U|$. Start at an L step, where the unconsumed center changes from
+$`2h|U|`$. Start at an L step, where the unconsumed center changes from
 odd length to even. The four modes repeat as L, O, H, O. Both possible
 starting parities give the same groups after rotation. If the
 alternating carries differ from the overflow bits, complement the
 remaining words as in the [center equations](temporal-center.md#2-a-group-of-phases-and-its-possible-successors).
 Thus the initial group is always
-$$
- P=((0,1),(-1,0),(b-1,1),(-1,0)).
-$$
+```math
+P=((0,1),(-1,0),(b-1,1),(-1,0)).
+```
 It suffices to prevent the cyclic word $P^w$ from closing at any
 finite radius for all $w\ge1$.
 
@@ -63,26 +63,23 @@ For adjacent vertices $x,y$, set $t=D_y$. There are two possibilities.
 1. **Terminal gap.** Require $q$ even, $q+ba+d=0$ and $i+f=0$.
    The digits $s=u+v$ and $r=2s+bj+z$ must be in range and
    $2r=t$. This is exactly the empty or single-digit transition.
-2. **Another pair.** Choose seven bits $h_0,h_1,c_1,h_2,c_2,h_3,c_3$.
-   Put $y_0=q+ba+h_0$ and call the low digit $x_0$. Define
-   $$
-   J_1=b(i-c_1)+f+h_1,\quad J_2=u+h_2+v-bc_2,\quad
-   J_3=b(j-c_3)+z+h_3.
-   $$
+2. **Another pair.** Choose seven bits $`h_0,h_1,c_1,h_2,c_2,h_3,c_3`$.
+   Put $`y_0=q+ba+h_0`$ and call the low digit $x_0$. Define
+
+   $$J_1=b(i-c_1)+f+h_1,\quad J_2=u+h_2+v-bc_2,\quad J_3=b(j-c_3)+z+h_3.$$
+
    The successive sums are
-   $q_1=x_0+y_0$, $q_2=2q_1+J_1$, $q_3=q_2+J_2$ and
-   $t=2q_3+J_3$. In particular
-   $$
-   4x_0=t-4y_0-2(J_1+J_2)-J_3.                              \tag{1}
-   $$
+   $`q_1=x_0+y_0`$, $`q_2=2q_1+J_1`$, $`q_3=q_2+J_2`$ and
+   $`t=2q_3+J_3`$. In particular
+
+   $$4x_0=t-4y_0-2(J_1+J_2)-J_3. \tag{1}$$
+
    Require integrality. The other three high digits are
-   $y_1=q_1+bi+h_1$, $y_2=u+h_2$ and $y_3=q_3+bj+h_3$.
-   The low digits are $q_2-y_1,q_3-y_2,t-y_3$. All eight digits
-   must be in range and $-1\le q_2-bh_2\le b-1$. The child label is
-   $$
-   \left((-h_0,(q+d)/b-x_0),\ (-h_1,c_1),\
-     (q_2-bh_2,c_2),\ (-h_3,c_3)\right).                       \tag{2}
-   $$
+   $`y_1=q_1+bi+h_1`$, $`y_2=u+h_2`$ and $`y_3=q_3+bj+h_3`$.
+   The low digits are $`q_2-y_1,q_3-y_2,t-y_3`$. All eight digits
+   must be in range and $`-1\le q_2-bh_2\le b-1`$. The child label is
+
+   $$\left((-h_0,(q+d)/b-x_0),\ (-h_1,c_1),\ (q_2-bh_2,c_2),\ (-h_3,c_3)\right). \tag{2}$$
 
 The rules follow by comparing the high and low digit coefficients
 in each mode. In particular the first digit choice has been eliminated
@@ -106,7 +103,7 @@ Both possible L quotients of a child are tried with the constraints
 on $D$ above. Every other test is a list of affine inequalities
 and a congruence modulo 1, 2 or 4. For example, if the left side
 minus the right side of an inequality is $A+Bk\ge0$, it gives a
-lower bound for $B>0$, an upper bound for $B<0$, and a constant
+lower bound for $`B>0`$, an upper bound for $`B<0`$, and a constant
 test otherwise. Intersect the integer bounds with $k\ge0$ and
 check one period of the residue starting at the resulting lower
 bound. For the one-step viability test on a child the denominators
@@ -136,9 +133,9 @@ progression. There is no inference from stability in a finite list
 of bases.
 
 For example, for $b=8+4k$ the graph is complete on $P$ and
-$$
- ((0,1-b/2),(-1,1),(b-1,1),(-1,0)).
-$$
+```math
+((0,1-b/2),(-1,1),(b-1,1),(-1,0)).
+```
 Their demands are $b-1$ and $b/2-1$. Both are odd. The two
 subprogressions starting at 8 and 12 with stride eight give
 21 and 20 candidate child arcs respectively. Exactly the four

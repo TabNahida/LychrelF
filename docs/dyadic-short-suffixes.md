@@ -26,17 +26,17 @@ known five-edge base-27026 suffix, remain outside the classification.
 
 Write the hierarchy coordinates as
 
-\[
+```math
 p_n=\frac{P_n b+Q_n}{16\,4^n},\qquad
 t_n=\frac{R_n b+S_n}{8\,4^n},
-\]
+```
 
 where P_n is odd. Every fixed-carry edge has the form
 
-\[
+```math
 x'=\frac{Ax+u b+v}{4},\qquad
 A=\begin{pmatrix}-3&-2\\2&-4\end{pmatrix},
-\]
+```
 
 with integer vectors u,v. Pull an odd center back through k edges.
 Its residual is `(a*p+c*t+d*b+e)/4^k`, with integer coefficients.
@@ -48,14 +48,14 @@ restrict the allowed words but do not change these row identities.
 
 The canonical center numerator at hierarchy index n is therefore
 
-\[
+```math
 \begin{aligned}
 C_n&=aP_n+2cR_n+16d\,4^n,\\
 D_n&=aQ_n+2cS_n+16e\,4^n,
 \end{aligned}
 \qquad
 \text{residual}=\frac{C_n b+D_n}{16\,4^{n+k}}.
-\]
+```
 
 In particular **C_n is always odd and nonzero**, for every fixed finite
 suffix length, not merely after an eventual stabilization of its
@@ -65,9 +65,9 @@ Canceling a common odd factor is optional and preserves this conclusion.
 Four times the affine loop matrix on `(p,t,b,1)` satisfies
 `H^3+3H^2-12H-64I=0`. Consequently both numerator sequences satisfy
 
-\[
+```math
 X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n. \tag{1}
-\]
+```
 
 This identity, together with three exact initial pairs, determines each
 center sequence for all indices. It is not a fit to sampled terms.
@@ -77,29 +77,30 @@ center sequence for all indices. It is not a fit to sampled terms.
 Let `J=15d+2a+8c`, `K=15e-2a-8c`, and
 `H_0=4a^2+2ac+4c^2`. For E=4^n, the canonical numerators satisfy
 
-\[
+```math
 \begin{aligned}
 0={}&225(38C^2-29CD+8D^2)\\
 &+240(-76J+29K)CE+240(29J-16K)DE\\
-&+\{256(38J^2-29JK+8K^2)-3000H_0\}E^2. \tag{2}
+&+\{256(38J^2-29JK+8K^2)-3000H_0\}E^2.
 \end{aligned}
-\]
+\tag{2}
+```
 
 To derive this, center the loop at
 `f_A=(2(b-1)/15,8(b-1)/15)`. Its initial displacement has coefficient
 matrix and inverse
 
-\[
+```math
 F=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},
 \qquad F^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.
-\]
+```
 
 The loop preserves `Q(z)=4z_1^2-2z_1z_2+4z_2^2`. Its dual form gives,
 for `U=C-(16J/15)E` and `V=D-(16K/15)E`,
 
-\[
+```math
 38U^2-29UV+8V^2=\frac{40}{3}H_0E^2.
-\]
+```
 
 Expanding and multiplying by 225 gives (2). After removing the common
 integer coefficient factor, let Z be the primitive E-squared coefficient.
@@ -147,10 +148,10 @@ For a pulled-back center `ell*x+d*b+e=0`, evaluate its affine offset at
 f_A. Cauchy-Schwarz in the preserved quadratic form gives the necessary
 inequality
 
-\[
+```math
 (\ell f_A+db+e)^2-\|\ell\|_{Q^{-1}}^2\,
 \frac{8b^2+29b+38}{120}\le0. \tag{3}
-\]
+```
 
 All coefficients are exact rationals. In 448 groups its b-squared
 coefficient is positive. The saved integer boundary B+1 has both a
@@ -175,11 +176,11 @@ There is no inference from an orbit merely surviving a finite cap.
 The remaining 42 targets are all handled by a single 3-adic lifting
 identity. Put
 
-\[
+```math
 T=\begin{pmatrix}0&1&0\\0&0&1\\64&12&-3\end{pmatrix},
 \quad T^3=I+3B,\quad
 B=\begin{pmatrix}21&4&-1\\-64&9&7\\448&20&-12\end{pmatrix}.
-\]
+```
 
 For each retained target, the certificate gives an anchor r in
 `{-3,-2,-1,0,1,2}` with integer vector
@@ -190,9 +191,9 @@ negative-length carry chains. A complete modulo-three orbit forces
 
 For every k>0, the binomial expansion yields
 
-\[
+```math
 v_3\left(\ell((I+3B)^k-I)v\right)=1+v_3(k). \tag{4}
-\]
+```
 
 The first term has that valuation. A term with j>=2 has valuation at
 least `v_3(k)+j-v_3(j)>=v_3(k)+2`, using

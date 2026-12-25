@@ -3,7 +3,7 @@
 ## 1. The result
 
 Let $T_b$ be ordinary reverse-and-add. Two seeds represent the same
-orbit here if $T_b^i x=T_b^j y$ for some $i,j\ge0$, possibly different.
+orbit here if $`T_b^i x=T_b^j y`$ for some $i,j\ge0$, possibly different.
 All seeds below avoid palindromes from step zero onwards. For each
 row there is an explicit collection of **pairwise nonintersecting
 forward trajectories**. Its representatives of length $D+2k$ number
@@ -46,7 +46,7 @@ $A_{\emptyset}(0)$ in the two references above. For bases 9
 and 11 use the even examples in the
 [paired period certificate](../results/paired_periods.json)
 with the following boundary data. For powers of two use
-$D_2=10\,(b-1)^3[b-2,b-1]\,0^3$ from the
+$`D_2=10\,(b-1)^3[b-2,b-1]\,0^3`$ from the
 [uniform phase formulas](power-of-two-family.md#2-the-complete-phase-words).
 Parentheses with an exponent in the table indicate concatenation.
 
@@ -58,40 +58,40 @@ Parentheses with an exponent in the table indicate concatenation.
 | 9 | 46 | $(00011)^2$ | $(00001)^2$ |
 | 11 | 7 | $(001)^2$ | $(011)^2$ |
 
-At phase $i$ separate the two ends $X_i,Y_i$, the padding pairs,
-and a core $C_i$. The core has fixed even length $D-2|X_i|$
+At phase $i$ separate the two ends $`X_i,Y_i`$, the padding pairs,
+and a core $C_i$. The core has fixed even length $`D-2|X_i|`$
 plus the parity of the number of preceding overflows. On an
 overflow the center has mode H if its width was even and L if
 odd. On all other steps it has mode O. A padding pair is added
 precisely on L. Write $(u,d)$ for $(1,0),(0,1),(0,0)$ in H, L, O.
 At that phase let $c$ be the carry bit and set
-$$
- \alpha=b^u c-1,\qquad \beta=1-b^d(1-c).
-$$
+```math
+\alpha=b^u c-1,\qquad \beta=1-b^d(1-c).
+```
 The core satisfies
-$$
- [C_i]+[C_i^*]+\alpha b^{|C_i|}+\beta=b^d[C_{i+1}].             \tag{1}
-$$
+```math
+[C_i]+[C_i^*]+\alpha b^{|C_i|}+\beta=b^d[C_{i+1}]. \tag{1}
+```
 This follows by [removing neutral padding](paired-periods.md#3-realigning-at-the-center).
 The ordinary baseline identities hold with any initial padding
 by the cited proofs. The verifier also checks (1) and the quadratic
 identities at 0, 1 and 2 padding pairs. The exterior carries and
-the mismatch in $X_i,Y_i$ remain valid for any new core of the
+the mismatch in $`X_i,Y_i`$ remain valid for any new core of the
 same parity satisfying (1). Indeed reattaching padding and the
 ends reverses the removal. In the exterior the two coefficients
 in the end equation vanish separately, as is seen by varying the
 baseline padding length.
 
 Repeat the periodic boundary data for $L$ steps starting at
-phase zero. At a graph vertex store one cut $(a_i,d_i')$ per
-step, starting at the root of neutral cuts $(\alpha_i,\beta_i)$.
-For an arc to cuts $(A_i,B_i)$ let $(y_i,x_i)$ be the high
-and low digits of the inserted pair at phase $i$ and $q_i=y_i+x_i$.
+phase zero. At a graph vertex store one cut $`(a_i,d_i')`$ per
+step, starting at the root of neutral cuts $`(\alpha_i,\beta_i)`$.
+For an arc to cuts $`(A_i,B_i)`$ let $`(y_i,x_i)`$ be the high
+and low digits of the inserted pair at phase $i$ and $`q_i=y_i+x_i`$.
 Require, cyclically modulo $L$,
-$$
- A_i=q_i+b a_i-b^{u_i}y_{i+1},\qquad
- b B_i=q_i+d_i'-b^{d_i}x_{i+1}.                              \tag{2}
-$$
+```math
+A_i=q_i+b a_i-b^{u_i}y_{i+1},\qquad
+b B_i=q_i+d_i'-b^{d_i}x_{i+1}. \tag{2}
+```
 These are precisely the [radial equations](paired-periods.md#2-why-a-finite-graph-suffices-at-the-outside).
 A path $w$ from root to root inserts its high digits in path order
 immediately outside the core, its low digits in reverse path order.
@@ -100,7 +100,7 @@ larger core. This works at every time, including across the wrap
 of either period. At every phase the fixed ends still disagree.
 
 Each arc has unique labels. At L the input sum is $b-1$ if
-$d_i'\in\{1,1-b\}$ and $-b a_i-d_i'$ otherwise. Indeed $q_i+d_i'$
+$`d_i'\in\{1,1-b\}`$ and $`-b a_i-d_i'`$ otherwise. Indeed $`q_i+d_i'`$
 is divisible by $b$ and the high digit in (2) must be legal.
 From that sum the two divisions in (2) determine the next pair
 and thus the next sum. The root loop $z$ inserts one padding pair
@@ -116,7 +116,7 @@ at all phases. Starting at the root, (2) now determines every
 successive cut. There are no parallel copies of the same arc.
 
 Within a given row, phase zero can be recognized from the two ends,
-length parity, and central $D-2|X_0|$ digits when the length is even.
+length parity, and central $`D-2|X_0|`$ digits when the length is even.
 In base three the other possible even phase with matching ends is
 10. In base six the possibilities are 4 and 8. The respective cores
 differ. In bases 9 and 11 the ends and parity alone suffice. In a
@@ -128,9 +128,9 @@ Let $\sigma$ rotate each vertex by $P$ time positions, reading
 the entry at $i+P$ as the new entry at $i$. It preserves the root
 and all arcs, as explicitly checked. Under $T_b^P$, the phase-zero
 word for $w$ therefore becomes that for
-$$
-                        z^h\,\sigma(w).                        \tag{3}
-$$
+```math
+z^h\,\sigma(w). \tag{3}
+```
 This operation is injective. Its image consists of all walks
 beginning with $h$ padding loops. Repeatedly delete such a prefix
 and apply $\sigma^{-1}$ to the remainder. This terminates and
@@ -138,10 +138,10 @@ classifies intersections exactly by the resulting path. In particular
 two distinct reduced paths can never meet.
 
 For the zero-one adjacency matrix $M$ set
-$$
- F(x)=\bigl[(I-x M)^{-1}\bigr]_{00}.
-$$
-Then $[x^k]F$ counts all paths and $[x^k]\,(1-x^h)F$ counts the
+```math
+F(x)=\bigl[(I-x M)^{-1}\bigr]_{00}.
+```
+Then $`[x^k]F`$ counts all paths and $`[x^k]\,(1-x^h)F`$ counts the
 representatives. For the six-state graph this gives
 $F=(1-x^3)/(1-x-2x^3+x^6)$. Strong connectivity and the root loop
 give primitivity. Perron-Frobenius gives a positive main term
@@ -190,13 +190,13 @@ both divisible by four. Thus there is no residual dependence on
 $s$ in the quotient. Other multiplications by $b$ act on constants.
 
 On a group of repeated O entries set
-$$
- q_* = b(B-a)-d'+A.
-$$
-The recurrence is $q'-q_*=2(q-q_*)$. Check that the starting
-displacement $\delta=q-q_*$ has zero slope. For $m-1$ steps the
-last input sum is $q_*+(b/4)\delta$ and the last output is
-$q_*+(b/2)\delta$. Both digits are affine in the input sum.
+```math
+q_* = b(B-a)-d'+A.
+```
+The recurrence is $`q'-q_*=2(q-q_*)`$. Check that the starting
+displacement $`\delta=q-q_*`$ has zero slope. For $m-1$ steps the
+last input sum is $`q_*+(b/4)\delta`$ and the last output is
+$`q_*+(b/2)\delta`$. Both digits are affine in the input sum.
 Checking the first and last inputs therefore suffices. For each
 digit $v$, check that both coefficients of $v$ and of $b-1-v$
 are nonnegative. Finally handle the remaining single O normally,
@@ -205,7 +205,7 @@ of the final and initial sums.
 
 The [symbolic checker](../scripts/verify_power_lift.py) performs
 this finite test on every edge. All phase-zero digits in this
-graph belong to $\{0,1,b-2,b-1\}$, with exactly the base-four
+graph belong to $`\{0,1,b-2,b-1\}`$, with exactly the base-four
 pattern of equality for $m\ge2$. This last property also gives
 a uniform [literal tensor rank](orbit-tensor.md).
 

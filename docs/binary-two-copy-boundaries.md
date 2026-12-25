@@ -3,7 +3,7 @@
 ## 1. Theorem and consequence
 
 **No binary family with stabilized exterior digits has a return with
-total length growth $g=12$ and temporal period $p\in\{16,18,20,22\}$.**
+total length growth $g=12$ and temporal period $`p\in\{16,18,20,22\}`$.**
 Exterior digit stabilization means that, in every recurring phase, each
 fixed number of leading and trailing digits eventually becomes independent
 of the growing family parameter. Fixed finite boundaries followed by
@@ -34,10 +34,10 @@ blocks disjoint and is automatic in a growing family.
 For balanced nonconstant outer words of period dividing three, adding
 $s$ copies on each side gives $g=6s$. The previously proved bounds are
 
-$$
+```math
 2\left\lceil\frac{15s}{4}\right\rceil\le p\le12s-2,
-\qquad p\text{ even}.                                         \tag{1}
-$$
+\qquad p\text{ even}. \tag{1}
+```
 
 For $s=2$, (1) leaves exactly the four periods in the table. Together with
 the [one-copy exclusions](binary-fixed-temporal-boundaries.md), the result
@@ -48,20 +48,20 @@ $g=18$ and $p=24,26,28,30,32,34$. No exclusion for those cases is claimed.
 ## 2. Exact radial state retained from the earlier theorem
 
 All temporal indices $t$ are taken modulo $p$. At radial depth $j$, write
-$a_t(j),z_t(j)$ for the low and high digits, both indexed inward from
+$`a_t(j),z_t(j)`$ for the low and high digits, both indexed inward from
 their respective exterior ends. Let $c_t(j)$ enter the low column from
 outside, and let $d_t(j)$ leave the high column toward outside. The
-overflow word is $\delta_t\in\{0,1\}$.
+overflow word is $`\delta_t\in\{0,1\}`$.
 
 The complete column equations are
 
-$$
+```math
 \begin{aligned}
 a_{t+1}(j)&=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1),\\
 h_t(j)&=a_t(j)+z_t(j)+d_t(j+1)-2d_t(j),\\
 z_{t+1}(j+\delta_t)&=h_t(j).
-\end{aligned}                                                    \tag{2}
-$$
+\end{aligned} \tag{2}
+```
 
 Every displayed digit and carry is a bit. An overflow inserts the new
 leading digit one. The radial state is $(c,d,k)$, with one bit per
@@ -69,9 +69,9 @@ temporal phase in each vector. The memory $k_t$ stores the already
 prescribed next-phase high digit $z_{t+1}(j)$ when $\delta_t=1$; set it
 to zero otherwise. At the outside boundary,
 
-$$
-(c,d,k)=(0,\delta,\delta),\qquad z_t(0)=1\text{ for all }t.       \tag{3}
-$$
+```math
+(c,d,k)=(0,\delta,\delta),\qquad z_t(0)=1\text{ for all }t. \tag{3}
+```
 
 Applying (2) to one full temporal cycle produces a radial successor
 $(c',d',k')$. The exact necessity, completeness, canonical initialization,
@@ -92,28 +92,28 @@ already been fixed by $k_t$. Repeating a temporal subtree for both carry
 choices wastes work, particularly when the digit cycle later fails to
 close.
 
-Put $s=a_t+z_t$, $q=d'_t$, and $u=s-2d_t$. The high output is $h=u+q$.
+Put $`s=a_t+z_t`$, $q=d'_t$, and $u=s-2d_t$. The high output is $h=u+q$.
 At an overflowing phase, the complete possibilities are:
 
 | $u$ | Allowed $q$ | Resulting $h$ | Effect on next-state masks |
 | ---: | --- | --- | --- |
-| $-1$ | 1 | 0 | Fix $d'_t=1,k'_t=0$ |
-| 0 | 0 or 1 | $q$ | One free bit shared by $d'_t,k'_t$ |
-| 1 | 0 | 1 | Fix $d'_t=0,k'_t=1$ |
+| $-1$ | 1 | 0 | Fix $`d'_t=1,k'_t=0`$ |
+| 0 | 0 or 1 | $q$ | One free bit shared by $`d'_t,k'_t`$ |
+| 1 | 0 | 1 | Fix $`d'_t=0,k'_t=1`$ |
 | $-2$ or 2 | none | invalid | Reject this digit path |
 
 The next temporal high digit is $k_t$ in all allowed overflowing cases.
-At a nonoverflowing phase, keep the ordinary choices $h\in\{0,1\}$,
+At a nonoverflowing phase, keep the ordinary choices $`h\in\{0,1\}`$,
 which determine that next high digit.
 
 The new enumerator traverses complete temporal digit cycles while saving
 the free overflowing positions in a mask $F$. Only after the temporal
 cycle closes does it enumerate every subset $U\subseteq F$ and produce
 
-$$
+```math
 (c',\ d'_{\rm fixed}\mathbin{\mathrm{or}}U,
-       k'_{\rm fixed}\mathbin{\mathrm{or}}U).                  \tag{4}
-$$
+       k'_{\rm fixed}\mathbin{\mathrm{or}}U). \tag{4}
+```
 
 This is an exact reordering of independent choices, not a restriction or
 heuristic. Every choice appears once for its digit path. Tests compare
@@ -169,9 +169,9 @@ Canonical initialization contributes the first radial digit pair and
 has depth one. Every subsequent radial edge contributes one more pair.
 For all 731,998 edges, the independent validator verifies
 
-$$
-R(\text{target})>R(\text{source}).                             \tag{5}
-$$
+```math
+R(\text{target})>R(\text{source}). \tag{5}
+```
 
 It also recomputes the longest distance from the initial set using the
 strict ordering and checks equality with every saved rank. Thus the
@@ -223,13 +223,13 @@ the deferred-carry implementation in
 [binary_temporal_quotient.py](../lychrelf/binary_temporal_quotient.py).
 The [validator](../scripts/validate_binary_two_copy_boundaries.py)
 imports no package implementation. It uses a different temporal state:
-the consecutive low bits $(a_t,a_{t+1})$. The low-column parity equation
+the consecutive low bits $`(a_t,a_{t+1})`$. The low-column parity equation
 forces
 
-$$
+```math
 z_t=a_t\mathbin{\mathrm{xor}}a_{t+1}
-        \mathbin{\mathrm{xor}}c_t.                            \tag{6}
-$$
+        \mathbin{\mathrm{xor}}c_t. \tag{6}
+```
 
 Choosing $a_{t+2}$ then fixes $z_{t+1}$. The validator substitutes these
 digits in the high equations, records every admissible high carry, and
@@ -286,7 +286,7 @@ promoted theorem.
 ## 8. Evidence toward an all-period question, and a failed scalar rank
 
 After the four target groups closed, a separate exploratory survey tested
-every even $p\le14$ and every $p/2<g\le p$. It used a 100,000-state,
+every even $p\le14$ and every $`p/2<g\le p`$. It used a 100,000-state,
 five-second cap per graph. All 50 overflow necklaces were reported
 complete and acyclic:
 
@@ -313,31 +313,31 @@ proves the following possible generalization:
 A useful exact aggregate relation can be derived, but it does not yet
 give a rank. Define the counts at radial depth $j$ by
 
-$$
+```math
 A_j=\sum_t a_t(j),\quad Z_j=\sum_t z_t(j),\quad
 C_j=\sum_t c_t(j),\quad D_j=\sum_t d_t(j),\quad K_j=\sum_t k_t(j).
-$$
+```
 
 Summing the first equation in (2) over the temporal cycle cancels the
 low digits and gives
 
-$$
-2C_{j+1}=C_j+Z_j.                                             \tag{7}
-$$
+```math
+2C_{j+1}=C_j+Z_j. \tag{7}
+```
 
-The high outputs sum to $Z_j-K_j+K_{j+1}$, because overflowing outputs
+The high outputs sum to $`Z_j-K_j+K_{j+1}`$, because overflowing outputs
 move to the next radial layer. Summing their arithmetic equation gives
 
-$$
+```math
 D_{j+1}-K_{j+1}=2D_j-K_j-A_j.
-$$
+```
 
-Thus, for $E_j=D_j-K_j$,
+Thus, for $`E_j=D_j-K_j`$,
 
-$$
+```math
 \boxed{E_{j+1}=2E_j+K_j-A_j,\qquad E_0=0,\qquad
-E_1=g-p/2.}                                                   \tag{8}
-$$
+E_1=g-p/2.} \tag{8}
+```
 
 The last equality uses canonical initialization and the alternating
 endpoint low digits. Excess growth therefore creates a nonzero aggregate
@@ -352,16 +352,16 @@ the following are genuine reachable edges, with masks written as integers:
 
 These edges are archived in the exploration record and checked through
 the earlier complete certificate. Consequently neither $E$ nor $-E$
-is a universal increasing rank. Simply observing $E_1>0$ cannot prove
+is a universal increasing rank. Simply observing $`E_1>0`$ cannot prove
 that all excess-growth graphs are acyclic.
 
 On any hypothetical infinite radial path, $E_j$ is bounded because the
 period is fixed. Dividing (8) by $2^{j+1}$ and telescoping yields the exact
 necessary condition
 
-$$
-\sum_{j\ge0}\frac{K_j-A_j}{2^{j+1}}=0.                         \tag{9}
-$$
+```math
+\sum_{j\ge0}\frac{K_j-A_j}{2^{j+1}}=0. \tag{9}
+```
 
 The series converges absolutely. Its first term is positive for excess
 growth, but later terms can be negative. No contradiction follows without

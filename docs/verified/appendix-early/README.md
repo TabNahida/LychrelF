@@ -1,5 +1,7 @@
 # Forced schedules at the early decimal records
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Let `P` be the first output of a positive input, or the input itself
 when time 0 counts. In the following schedules `P` is numbered 1.
 The [record times](../appendix-peaks/README.md) are minima over all
@@ -28,9 +30,9 @@ first 18 for the ninth through eleventh records and the final 8 for
 the sixth. Write `m_i,d_i` for the requested bits. For each edge
 `v → w` at slot `i` the potential satisfies
 
-~~~text
-p_i(v) + 40 m_i ≥ p_{i+1}(w) + 40 M + [M ≠ m_i] + [D ≠ d_i].
-~~~
+```math
+p_i(v)+40m_i\ge p_{i+1}(w)+40M+[M\ne m_i]+[D\ne d_i].
+```
 
 At slots 0, 18 and 26 the potential is 512. At 12 and 16 it is at
 least 512. A record has at least the required number of marks because

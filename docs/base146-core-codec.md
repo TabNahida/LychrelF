@@ -34,14 +34,18 @@ B = [72,55,50,111,81,37]
 
 Define
 
-$$\alpha=0\overline F,\qquad \beta=0\overline W,\qquad
-  \mathcal K(C)=AM C0B. \tag{1}$$
+```math
+\alpha=0\overline F,\qquad \beta=0\overline W,\qquad
+  \mathcal K(C)=AM C0B. \tag{1}
+```
 
-Here $|W|=5$, $|F|=|A|=|B|=6$, $|\alpha|=7$, and $|\beta|=6$.
+Here $`|W|=5`$, $`|F|=|A|=|B|=6`$, $`|\alpha|=7`$, and $`|\beta|=6`$.
 The raw core map is
 
-$$Z=C+bR_n(C)+b-1-b^n,\qquad
-  \Phi(C)=Z+R_{n+1}(Z)+1,\qquad b=146. \tag{2}$$
+```math
+Z=C+bR_n(C)+b-1-b^n,\qquad
+  \Phi(C)=Z+R_{n+1}(Z)+1,\qquad b=146. \tag{2}
+```
 
 Both stages must fit width $n+1$. Let $\mathcal T$ denote the complete
 language satisfying $\Phi^2(C)=MC0$ with valid domains throughout.
@@ -49,10 +53,12 @@ language satisfying $\Phi^2(C)=MC0$ with valid domains throughout.
 The [previous complete grammar](core-constructor-obstructions.md)
 has eight junctions and eighteen literal paths, covering all 48 useful
 states and 58 useful edges of the complete 588-state reachable graph.
-Write $J_D,J_P,J_X,J_Q,J_U,J_Y,J_R,J_E$ for its eight inner-word
+Write $`J_D,J_P,J_X,J_Q,J_U,J_Y,J_R,J_E`$ for its eight inner-word
 languages. In this note the two essential auxiliary languages are
 
-$$\mathcal E=J_E,\qquad \mathcal R=J_R. \tag{3}$$
+```math
+\mathcal E=J_E,\qquad \mathcal R=J_R. \tag{3}
+```
 
 Their words need not themselves be returning cores.
 
@@ -60,11 +66,15 @@ Every accepted core has the unique normal form $\Phi^j(V)$, where $V$
 ends in 37 and is primitive. The complete language has endpoint classes
 37, 73, and zero, with
 
-$$37\longmapsto73\longmapsto0,\qquad0\longmapsto0.$$
+```math
+37\longmapsto73\longmapsto0,\qquad0\longmapsto0.
+```
 
 Consequently
 
-$$\Phi(\mathcal T)=J_P0\ \sqcup\ J_Y73. \tag{4}$$
+```math
+\Phi(\mathcal T)=J_P0\ \sqcup\ J_Y73. \tag{4}
+```
 
 This follows from the previously proved endpoint normal form and padding
 commutation, including its domain equivalence. In particular, the image
@@ -76,17 +86,22 @@ The four paths out of $P$ give $J_P=M\mathcal T$. The two paths out of
 $D$, together with (4), give $J_D=M\Phi(\mathcal T)$. Appending the
 initial low digit 37 to the $X$ and $Q$ branches gives
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 J_X37&=\{W\}\ \sqcup\ W\mathcal E MW,\\
-J_Q37&=AM\mathcal T0B=\mathcal K(\mathcal T). \tag{5}
-\end{aligned}$$
+J_Q37&=AM\mathcal T0B=\mathcal K(\mathcal T).
+\end{aligned}
+\tag{5}
+```
 
 The three $U$ alternatives, after appending digit 72, are
 
-$$J_U72=
- \{\overline F\}\ \sqcup\
- \overline F M\mathcal T0\overline F\ \sqcup\
- B\mathcal E MA. \tag{6}$$
+```math
+J_U72=
+ \{\overline F\}\ \sqcup\;
+ \overline F M\mathcal T0\overline F\ \sqcup\;
+ B\mathcal E MA. \tag{6}
+```
 
 Here $\overline F$ ends in 72 and $A$ ends in 72, which restores the
 last digits omitted by the original path literals.
@@ -95,16 +110,18 @@ The two paths out of $E$ are $0J_U72$ and $0J_RM$. The original $R$
 alternatives contain those same two terms, plus the asymmetric loop
 and two beta branches. Substituting (4)--(6) gives the exact equations
 
-$$\boxed{\begin{aligned}
-\mathcal T={}&\{W\}\ \sqcup\ \Phi(\mathcal T)\
+```math
+\boxed{\begin{aligned}
+\mathcal T={}&\{W\}\ \sqcup\ \Phi(\mathcal T)\;
  \sqcup\ W\mathcal E MW\ \sqcup\ AM\mathcal T0B,\\
-\mathcal E={}&\{\alpha\}\ \sqcup\ 0\mathcal RM\
- \sqcup\ \alpha M\mathcal T\alpha\
+\mathcal E={}&\{\alpha\}\ \sqcup\ 0\mathcal RM\;
+ \sqcup\ \alpha M\mathcal T\alpha\;
  \sqcup\ 0B\mathcal E MA,\\
-\mathcal R={}&\{\beta\}\ \sqcup\ \mathcal E\
- \sqcup\ \beta M\Phi(\mathcal T)\beta\
+\mathcal R={}&\{\beta\}\ \sqcup\ \mathcal E\;
+ \sqcup\ \beta M\Phi(\mathcal T)\beta\;
  \sqcup\ 0\overline A\mathcal R M\overline B .
-\end{aligned}} \tag{7}$$
+\end{aligned}} \tag{7}
+```
 
 These are least-language equations, using finitely many productions before
 a terminal. No accepting branch is dropped. The three additional paths
@@ -119,8 +136,10 @@ relative to the older seven-junction grammar have distinct roles:
 For the last row, the fixed-context phase certificate yields the exact
 identity
 
-$$\Phi(\mathcal K(C))
-   =\overline B M\Phi(C)0\overline A. \tag{8}$$
+```math
+\Phi(\mathcal K(C))
+   =\overline B M\Phi(C)0\overline A. \tag{8}
+```
 
 The original $Y\to D$ path, with its final digit 73 restored, gives
 $\overline B J_D0\overline A$, equal to (8) by
@@ -182,7 +201,9 @@ short length; the L branch has prefix $\beta M$ and suffix $\beta$.
 The image branches have a unique inverse. On the image of the returning
 language,
 
-$$\Phi^{-1}(C)=\operatorname{strip}_{M,0}(\Phi(C)), \tag{9}$$
+```math
+\Phi^{-1}(C)=\operatorname{strip}_{M,0}(\Phi(C)), \tag{9}
+```
 
 where exactly one pair is removed. This follows from
 $\Phi^2(C)=MC0$ and injectivity. It is used both in the main 1 branch
@@ -206,31 +227,37 @@ Induction on this measure proves that every word in (7) decodes to one
 code, and induction on code length proves that encoding followed by
 decoding returns the original code. This proves the all-width bijections
 
-$$\{1,L,K\}^*\ \longleftrightarrow\ \mathcal T,\quad
+```math
+\{1,L,K\}^*\ \longleftrightarrow\ \mathcal T,\quad
   \{1,L,K\}^*\ \longleftrightarrow\ \mathcal E,\quad
-  \{1,L,K\}^*\ \longleftrightarrow\ \mathcal R. \tag{10}$$
+  \{1,L,K\}^*\ \longleftrightarrow\ \mathcal R. \tag{10}
+```
 
 ## 5. Weights and the literal explanation of the generating function
 
-Let $w(\gamma)=\#_1(\gamma)+13\#_L(\gamma)+14\#_K(\gamma)$.
+Let $`w(\gamma)=\#_1(\gamma)+13\#_L(\gamma)+14\#_K(\gamma)`$.
 Every row of the encoder table gives
 
-$$|T(\gamma)|=5+w(\gamma),\qquad
+```math
+|T(\gamma)|=5+w(\gamma),\qquad
   |E(\gamma)|=7+w(\gamma),\qquad
-  |R(\gamma)|=6+w(\gamma). \tag{11}$$
+  |R(\gamma)|=6+w(\gamma). \tag{11}
+```
 
 For the less immediate rules,
-$|R(1\gamma)|=|E(\gamma)|=6+1+w(\gamma)$ and
-$|\beta M\Phi(T(\gamma))\beta|=6+13+w(\gamma)$.
+$`|R(1\gamma)|=|E(\gamma)|=6+1+w(\gamma)`$ and
+$`|\beta M\Phi(T(\gamma))\beta|=6+13+w(\gamma)`$.
 The main L rule has length $5+(7+w)+1+5=5+13+w$.
 The two asymmetric auxiliary contexts each add 14 digits.
 
 All finite strings with positive symbol weights have counting series
 $1/(1-x-x^{13}-x^{14})$. The literal bijections therefore prove
 
-$$T(x)=\frac{x^5}{1-x-x^{13}-x^{14}},\quad
+```math
+T(x)=\frac{x^5}{1-x-x^{13}-x^{14}},\quad
   E(x)=\frac{x^7}{1-x-x^{13}-x^{14}},\quad
-  R(x)=\frac{x^6}{1-x-x^{13}-x^{14}}. \tag{12}$$
+  R(x)=\frac{x^6}{1-x-x^{13}-x^{14}}. \tag{12}
+```
 
 The first series agrees with the earlier independent polynomial
 certificate. Equation (12) is now a consequence of a constructive
@@ -272,8 +299,10 @@ At width 32, it misses exactly the code LK: the complete language has
 
 Its generalization is
 
-$$H_m=T(LK^m)=W(0B)^m\alpha(MA)^mMW,\qquad m\ge1,
-\qquad |H_m|=18+14m. \tag{13}$$
+```math
+H_m=T(LK^m)=W(0B)^m\alpha(MA)^mMW,\qquad m\ge1,
+\qquad |H_m|=18+14m. \tag{13}
+```
 
 These words are valid returning cores by the complete grammar.
 The first pair $(36,10)$ occurs only at the beginning and at the final

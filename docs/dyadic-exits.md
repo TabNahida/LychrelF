@@ -20,7 +20,9 @@ occur on a nonempty subset of `D_n`:
 Each of the sixteen choices has an explicitly computable, unbounded
 legal tail in the residue class
 
-$$\boxed{b\equiv r_{n+1}+d_n(e-1+2g)\pmod{4d_n}.}\tag{1}$$
+```math
+\boxed{b\equiv r_{n+1}+d_n(e-1+2g)\pmod{4d_n}.}\tag{1}
+```
 
 The choices of f and h affect the finite lower threshold but not this
 congruence. The four pairs `(e,g)` give the four distinct lifts of the
@@ -48,7 +50,9 @@ Next, if `e'_l=0`, the two y digits would be
 `y_l>=b+1-e'_r>=b`, a contradiction. Hence `e'_l=1`; put `e=e'_r`.
 The exact sum `y_l+y_r=p` now gives
 
-$$F=f_l=b-t+{p-1-e\over2}.\tag{2}$$
+```math
+F=f_l=b-t+{p-1-e\over2}.\tag{2}
+```
 
 The high f digit is `f_r=F+b*d'_l+d'_r`. Since F is itself a
 nonnegative digit, `d'_l=1` is impossible. Write `f=d'_r`, so
@@ -65,13 +69,15 @@ assumption or omission of an extreme-digit case is used.
 For arbitrary e,g,f,h in `{0,1}`, define F by (2). The only possible
 column values and successor state are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 H&=p+h,& L&={F-g\over2}-p-h,\\
 z_l&={F-g\over2},&z_r&={F+g\over2},\\
 f_l&=F,&f_r&=F+f,\\
 y_l&={p+1-e\over2},&y_r&={p-1+e\over2},\\
 (p_{\rm out},t_{\rm out})&=(L,F+f).
-\end{aligned}\tag{3}$$
+\end{aligned}\tag{3}
+```
 
 Substitution satisfies all eight original column equations. Therefore
 (3), the integrality conditions, and the eight digit bounds are also
@@ -79,7 +85,9 @@ sufficient: no additional carry constraint is missing.
 
 At a fixed integral p,t,b, integrality first forces
 
-$$e=1-(p\bmod2),\qquad g=F\bmod2.\tag{4}$$
+```math
+e=1-(p\bmod2),\qquad g=F\bmod2.\tag{4}
+```
 
 Conversely those choices make every expression in (3) integral.
 The remaining f,h are free bits subject only to the digit inequalities.
@@ -89,13 +97,17 @@ Thus “exactly four successors at every legal base” is false.
 
 Let the usual next self-loop coordinates be
 
-$$p^*={-3p-2t+2(b-1)\over4},\qquad
-t^*={p-2t+2(b-1)\over2}.$$
+```math
+p^*={-3p-2t+2(b-1)\over4},\qquad
+t^*={p-2t+2(b-1)\over2}.
+```
 
 Then (3) also reads
 
-$$L=p^*+{1-e-2g\over4}-h,\qquad
-F=t^*+{1-e\over2}.\tag{5}$$
+```math
+L=p^*+{1-e-2g\over4}-h,\qquad
+F=t^*+{1-e\over2}.\tag{5}
+```
 
 All sixteen outgoing maps consequently share the same two slopes in b;
 they differ by explicit bounded constants and carry bits. This is a
@@ -109,7 +121,9 @@ coefficient satisfies `P'=1 mod4`: the initial P is one modulo four,
 and `P'=-3P-4R+2d_n` preserves that fact. The canonical class satisfies
 `P'r_(n+1)+Q'=0 mod4d_n`. By (5), integrality of L is equivalent to
 
-$$P'b+Q'+d_n(1-e-2g-4h)=0\pmod{4d_n}.$$
+```math
+P'b+Q'+d_n(1-e-2g-4h)=0\pmod{4d_n}.
+```
 
 Every b in the parent domain is a lift of its residue modulo d_n.
 Because `P'=1 mod4`, this is exactly (1). The term involving h
@@ -131,8 +145,10 @@ The additive constants in (3) do not affect these bounds. In particular
 every digit has slope strictly between zero and one. For a digit
 `a*b+c`, its two inequalities are precisely the lower bounds
 
-$$b\ge\max\left(\left\lceil{-c\over a}\right\rceil,
-\left\lceil{c+1\over1-a}\right\rceil\right).\tag{6}$$
+```math
+b\ge\max\left(\left\lceil{-c\over a}\right\rceil,
+\left\lceil{c+1\over1-a}\right\rceil\right).\tag{6}
+```
 
 Take the maximum of these eight bounds and the parent minimum, and
 round up to residue (1). This is the **exact** least legal base for
@@ -144,13 +160,17 @@ Section 1 rather than extrapolating them from sampled layers.
 
 An odd center at the hierarchy state itself requires
 
-$$p=4t-2(b-1),\qquad 0\le2t+1-b<b.\tag{7}$$
+```math
+p=4t-2(b-1),\qquad 0\le2t+1-b<b.\tag{7}
+```
 
 The only outgoing edge whose carries can form an even center is
 `00001100`: the center symmetry forces `g=f=h=0,e=1`. Its additional
 condition `L=H` becomes
 
-$$7p+2t=2(b-1).\tag{8}$$
+```math
+7p+2t=2(b-1).\tag{8}
+```
 
 These are exact all-n reductions, not a claimed all-n solution of their
 integer-base equations. The certificate also explores all carry choices

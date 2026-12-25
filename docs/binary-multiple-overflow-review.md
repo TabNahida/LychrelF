@@ -24,9 +24,11 @@ $D^rA^+$, with chronological composition. Let $F=D^r(s)$. Starting
 with $A(F)$, rather than $F$, correctly excludes the zero gap. The
 monotone iteration
 
-$$C_0=A(F),\qquad C_{j+1}=C_j\cup A(C_j)$$
+```math
+C_0=A(F),\qquad C_{j+1}=C_j\cup A(C_j)
+```
 
-satisfies $C_j=\bigcup_{i=1}^{j+1}A^i(F)$ by induction. Each strict
+satisfies $`C_j=\bigcup_{i=1}^{j+1}A^i(F)`$ by induction. Each strict
 iteration adds a state to a finite space. At stabilization the set is
 closed under $A$, so it contains all positive powers; the inductive
 description also shows it contains no other states. This proves equality
@@ -47,27 +49,35 @@ which states actually lie on a directed cycle.
 
 ## 2. Why lifting only recurrent endpoints is complete
 
-Write $B=2^m$ and extend a width-$m$ state by
+Write $B=2^m$ and extend a width-$`m`$ state by
 
-$$\widetilde X=X+aB,\qquad \widetilde Y=2Y+z.$$
+```math
+\widetilde X=X+aB,\qquad \widetilde Y=2Y+z.
+```
 
 The fixed-width reversal identities are
 
-$$R_{m+1}(\widetilde X)=2R_m(X)+a,
-\qquad R_{m+1}(\widetilde Y)=R_m(Y)+zB.$$
+```math
+R_{m+1}(\widetilde X)=2R_m(X)+a,
+\qquad R_{m+1}(\widetilde Y)=R_m(Y)+zB.
+```
 
 Consequently the lifted high sum is
 
-$$\widetilde V=2\bigl(Y+R_m(X)\bigr)+(a+z+h).$$
+```math
+\widetilde V=2\bigl(Y+R_m(X)\bigr)+(a+z+h).
+```
 
 With $\widehat h=\lfloor(a+z+h)/2\rfloor$, its projection is the
-width-$m$ high sum $V=Y+R_m(X)+\widehat h$. The two overflow bits
+width-$`m`$ high sum $V=Y+R_m(X)+\widehat h$. The two overflow bits
 coincide, because $\widetilde V\ge2B$ exactly when $V\ge B$.
 The low output projects by reduction modulo $B$, and the high output
 projects by division by two:
 
-$$\left\lfloor\frac{\lfloor\widetilde V/2^\delta\rfloor}{2}\right\rfloor
-  =\left\lfloor\frac{V}{2^\delta}\right\rfloor.$$
+```math
+\left\lfloor\frac{\lfloor\widetilde V/2^\delta\rfloor}{2}\right\rfloor
+  =\left\lfloor\frac{V}{2^\delta}\right\rfloor.
+```
 
 Thus every lifted individual step projects to a valid lower-width step
 with the same overflow label. A $D^rA^k$ macro edge projects with the same
@@ -138,7 +148,7 @@ $S_7=(122,95)$. Hence every sufficiently late isolated pulse of an
 infinite actual path has that width-seven prefix.
 
 Assume the corresponding conclusion at width $m-1$. At a sufficiently
-late pulse, its width-$m$ prefix is one of the four extensions
+late pulse, its width-$`m`$ prefix is one of the four extensions
 $T_{a,z}$ in the single-extra proof. Because the gap preceding the pulse
 is positive, its final pair is $A$. The individual step immediately
 before this pair is the second step of either $D$ or another $A$; in
@@ -148,7 +158,9 @@ Lemma 1 of the single-extra proof therefore gives the required bound
 on the input of this last $A$. Lemma 2 says that every predecessor of
 a bad extension has sum exactly one below that bound. Only
 
-$$S_m=(2^m-6,\ 3\cdot2^{m-2}-1)$$
+```math
+S_m=(2^m-6,\ 3\cdot2^{m-2}-1)
+```
 
 remains. The induction starts at width seven, so every invocation of
 the inverse lemma is within its stated domain $m\ge4$.
@@ -187,18 +199,22 @@ terminating expansion of a dyadic real.
 
 The single-extra formulas give
 
-$$(-6,-3)\xrightarrow{D}(-24,-3),$$
-$$(-3\cdot2^s,-3)\xrightarrow{A}(-3\cdot2^{s+1},-3),\quad s\ge3.$$
+```math
+(-6,-3)\xrightarrow{D}(-24,-3),
+```
+```math
+(-3\cdot2^s,-3)\xrightarrow{A}(-3\cdot2^{s+1},-3),\quad s\ge3.
+```
 
 Their overflow labels do not sit at a critical real sum of one: the
 initial sums are $9/8$ and $3/2$, while each later ordinary pair has
-first sum $3/4+3/2^{s+2}<1$ and second sum $3/2$.
+first sum $`3/4+3/2^{s+2}<1`$ and second sum $3/2$.
 After $DA^k$, the low endpoint is $-3\cdot2^{k+3}$, which is zero
 modulo four, whereas the next pulse endpoint requires $-6$, which is
 two modulo four. This contradicts the selected fixed-gap subsequence.
 The review independently checks the finite-prefix versions of these
 segments for every $0\le k\le64$; the symbolic formulas, not that
-range, give the all-$k$ implication.
+range, give the all-$`k`$ implication.
 
 Each fixed positive gap therefore occurs finitely often. A finite union
 of the occurrence sets for gaps $1,\ldots,K$ is finite, proving
@@ -217,7 +233,7 @@ growth theorem.
 ## 5. Double clusters and the combined two-pulse statement
 
 If a tail is exactly
-$D^2A^{k_0}D^2A^{k_1}\cdots$ with every $k_i\ge1$, its cluster starts
+$`D^2A^{k_0}D^2A^{k_1}\cdots`$ with every $k_i\ge1$, its cluster starts
 would give an infinite path in the width-seven $D^2A^+$ graph. That
 graph has no cyclic vertices, so no such path exists. Unbounded or
 nonperiodic gaps do not alter this contradiction. The theorem concerns
@@ -228,11 +244,11 @@ scope explicit.
 
 For the repeating word $DA^kDA^l$, the three cases are exhaustive:
 
-* If $k,l>0$, every pulse is isolated and the gap sequence is periodic
+* If $`k,l>0`$, every pulse is isolated and the gap sequence is periodic
   and bounded, contradicting the isolated-pulse theorem.
 * If exactly one gap is zero, a cyclic rotation groups the adjacent
   pulses, including those across the displayed period boundary, into
-  $D^2A^j$ with $j>0$. The double-cluster theorem applies.
+  $D^2A^j$ with $`j>0`$. The double-cluster theorem applies.
 * If both gaps are zero, the word is all $D$, contradicted by the exact
   width-three relation $D^3=\varnothing$.
 
@@ -248,7 +264,7 @@ from a repeating overflow schedule.
 For a nonalternating eventually periodic pair schedule, a $D$ run cannot
 have length at least three. If all runs have length one, the periodic
 gaps contradict the isolated-pulse theorem. If all have length two, the
-double-cluster theorem applies. An all-$D$ tail is separately excluded.
+double-cluster theorem applies. An all-$`D`$ tail is separately excluded.
 Therefore any remaining periodic candidate must contain both singleton
 and double runs, requiring at least three optional overflows per
 repeating pair word.

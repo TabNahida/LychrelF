@@ -5,8 +5,10 @@
 The [three-cluster normal-form theorem](binary-three-cluster-normal-form.md)
 leaves a hypothetical binary overflow-pair tail of the form
 
-$$D A D A D^2 A^{c_0}\;D A D A D^2 A^{c_1}\cdots,
-\qquad c_i\ge4,$$
+```math
+D A D A D^2 A^{c_0}\;D A D A D^2 A^{c_1}\cdots,
+\qquad c_i\ge4,
+```
 
 where $A=01$, $D=11$, and the two symbols in a pair record numeral-length
 overflows during two additions. Its forced first-cluster exterior blocks
@@ -20,16 +22,22 @@ represent $6$, and its most significant $m$ bits represent
 $3\cdot2^{m-2}$. No restriction is imposed on the intervening digits.
 Set
 
-$$q=\left\lfloor\frac{m-14}{2}\right\rfloor.$$
+```math
+q=\left\lfloor\frac{m-14}{2}\right\rfloor.
+```
 
 Then the next $6+q$ overflow pairs are exactly
 
-$$D A D A D^2 A^q.\tag{1}$$
+```math
+D A D A D^2 A^q.\tag{1}
+```
 
 Thus, if this integer occurs at the first-singleton start of a normalized
 returning cluster segment, its double-cluster gap obeys
 
-$$c\ge\max\left(4,\left\lfloor\frac{m-14}{2}\right\rfloor\right).\tag{2}$$
+```math
+c\ge\max\left(4,\left\lfloor\frac{m-14}{2}\right\rfloor\right).\tag{2}
+```
 
 The bound is sufficient; no optimality is claimed. This is a conditional
 all-width theorem proved below, not an extrapolation from a finite search.
@@ -40,25 +48,29 @@ after one addition despite satisfying the theorem.
 ## 2. Positive finite radial words
 
 Both endpoint words will be read from the exterior inward. Represent
-their bits by nonnegative integers $x,z$, so the $i$th bit of each integer
+their bits by nonnegative integers $x,z$, so the $`i`$th bit of each integer
 is the digit at radial depth $i$. For the high endpoint the usual
 most-significant-first block is therefore $R_p(z)$, where $R_p$ reverses
 exactly $p$ bits. Define the terminating dyadic map
 
-$$F(a)=\sum_{i\ge0} a_i2^{-i-1}.
-\tag{3}$$
+```math
+F(a)=\sum_{i\ge0} a_i2^{-i-1}.
+\tag{3}
+```
 
 The choice of the terminating expansion is essential: an eventually-one
 alternative expansion would describe different radial digits. For a
-finite integer word, $F(a)=R_p(a)/2^p$ whenever $a<2^p$.
+finite integer word, $F(a)=R_p(a)/2^p$ whenever $`a<2^p`$.
 
 For finite words $x,z$ with $z$ odd, define the **formal positive shadow**
 by
 
-$$x'=x+z,\qquad \delta=[F(x)+F(z)\ge1],\qquad
-F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{4}$$
+```math
+x'=x+z,\qquad \delta=[F(x)+F(z)\ge1],\qquad
+F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{4}
+```
 
-The right side is a terminating dyadic fraction in $[1/2,1)$, and so it
+The right side is a terminating dyadic fraction in $`[1/2,1)`$, and so it
 defines a unique finite odd $z'$. Equation (4) is the exterior arithmetic
 with eventually-zero tails and a zero deep carry. It defines a coherent
 formal trajectory. It is not an actual integer with two infinite tails,
@@ -97,91 +109,113 @@ The next section proves that all subsequent pairs are $A$.
 
 For every integer $r\ge4$, put
 
-$$Z_r=3(2^r-1),\qquad X_r=2^{r-2}Z_r,\qquad
-U_r=(X_r,Z_r),\qquad V_r=(2X_r,Z_r).\tag{5}$$
+```math
+Z_r=3(2^r-1),\qquad X_r=2^{r-2}Z_r,\qquad
+U_r=(X_r,Z_r),\qquad V_r=(2X_r,Z_r).\tag{5}
+```
 
 We prove the exact two-pair recurrence
 
-$$U_r\xrightarrow{A}V_r\xrightarrow{A}U_{r+1}.\tag{6}$$
+```math
+U_r\xrightarrow{A}V_r\xrightarrow{A}U_{r+1}.\tag{6}
+```
 
 Let
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 P_r&=X_r+Z_r=3\cdot2^{2r-2}+9\cdot2^{r-2}-3,\\
 Q_r&=X_r-Z_r=3\cdot2^{2r-2}-15\cdot2^{r-2}+3,\\
 R_r&=2X_r+Z_r=3\cdot2^{2r-1}+3\cdot2^{r-1}-3,\\
 S_r&=3\cdot2^{2r-1}-3\cdot2^r+3.
-\end{aligned}\tag{7}$$
+\end{aligned}\tag{7}
+```
 
 Their ordinary most-significant-first words are:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 P_r&=11\,0^{r-4}\,1\,000\,1^{r-4}\,01,\\
 Q_r&=10\,1^{r-4}\,000\,1\,0^{r-4}\,11,\\
 R_r&=11\,0^{r-2}\,1\,0\,1^{r-3}\,01,\\
 S_r&=10\,1^{r-3}\,0\,1\,0^{r-2}\,11.
-\end{aligned}\tag{8}$$
+\end{aligned}\tag{8}
+```
 
 Runs of length zero are empty, so these identities include $r=4$.
 The first two words have width $2r$; the last two have width $2r+1$.
 They visibly give
 
-$$R_{2r}(P_r)=Q_r,\qquad R_{2r+1}(R_r)=S_r.\tag{9}$$
+```math
+R_{2r}(P_r)=Q_r,\qquad R_{2r+1}(R_r)=S_r.\tag{9}
+```
 
 For clarity, one can derive all coefficients in (7) by concatenating the
 runs in (8): appending a zero run of length $a r+b$ multiplies a word
 value by $2^b u^a$, where $u=2^r$; appending a one run also adds
 $2^b u^a-1$. The resulting polynomials are
 
-$$\begin{array}{c|l}
+```math
+\begin{array}{c|l}
 P&\tfrac34u^2+\tfrac94u-3\\
 Q&\tfrac34u^2-\tfrac{15}4u+3\\
 R&\tfrac32u^2+\tfrac32u-3\\
 S&\tfrac32u^2-3u+3.
-\end{array}\tag{10}$$
+\end{array}\tag{10}
+```
 
 This is also the validator's independent symbolic calculation, performed
 with exact rational Laurent polynomials rather than a list of sampled
 indices.
 
-The word for $Z_r$ is $10\,1^{r-2}\,01$. Reversing its digits and summing
+The word for $Z_r$ is $`10\,1^{r-2}\,01`$. Reversing its digits and summing
 the finite geometric progression gives
 
-$$f_r:=F(Z_r)=\frac34-\frac3{2^{r+2}},\qquad
-F(X_r)=2^{2-r}f_r.\tag{11}$$
+```math
+f_r:=F(Z_r)=\frac34-\frac3{2^{r+2}},\qquad
+F(X_r)=2^{2-r}f_r.\tag{11}
+```
 
 Equations (7)--(9) imply
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 F(Q_r)&=\frac{P_r}{2^{2r}}
  =\frac34+\frac9{2^{r+2}}-\frac3{2^{2r}}
  =F(X_r)+f_r,\\
 F(P_r)&=\frac{Q_r}{2^{2r}}
  =\frac34-\frac{15}{2^{r+2}}+\frac3{2^{2r}},\\
 F(P_r)+F(Q_r)&=2f_r=\frac32-\frac3{2^{r+1}}.
-\end{aligned}\tag{12}$$
+\end{aligned}\tag{12}
+```
 
-Since $r\ge4$, the first total is at most $57/64<1$, while the final
-total is at least $45/32>1$. The low-word sums are
-$X_r+Z_r=P_r$ and $P_r+Q_r=2X_r$. Thus (4) gives
+Since $r\ge4$, the first total is at most $`57/64<1`$, while the final
+total is at least $`45/32>1`$. The low-word sums are
+$`X_r+Z_r=P_r`$ and $`P_r+Q_r=2X_r`$. Thus (4) gives
 
-$$U_r\xrightarrow{0}(P_r,Q_r)\xrightarrow{1}V_r.\tag{13}$$
+```math
+U_r\xrightarrow{0}(P_r,Q_r)\xrightarrow{1}V_r.\tag{13}
+```
 
 Similarly,
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 F(S_r)&=\frac{R_r}{2^{2r+1}}
  =\frac34+\frac3{2^{r+2}}-\frac3{2^{2r+1}}
  =F(2X_r)+f_r,\\
 F(R_r)&=\frac{S_r}{2^{2r+1}}
  =\frac34-\frac3{2^{r+1}}+\frac3{2^{2r+1}},\\
 F(R_r)+F(S_r)&=2f_{r+1}=\frac32-\frac3{2^{r+2}}.
-\end{aligned}\tag{14}$$
+\end{aligned}\tag{14}
+```
 
-The first total is at most $51/64<1$; the final total is at least
-$93/64>1$. Also $R_r+S_r=X_{r+1}$. Hence
+The first total is at most $`51/64<1`$; the final total is at least
+$`93/64>1`$. Also $`R_r+S_r=X_{r+1}`$. Hence
 
-$$V_r\xrightarrow{0}(R_r,S_r)\xrightarrow{1}U_{r+1},\tag{15}$$
+```math
+V_r\xrightarrow{0}(R_r,S_r)\xrightarrow{1}U_{r+1},\tag{15}
+```
 
 which proves (6). The table reaches $U_8=(48960,765)$, so the entire
 formal shadow has pair word $DADADD A^\infty$.
@@ -196,7 +230,9 @@ control refutes the proposed extension of (6) to $r=3$.
 **One-step coupling lemma.** Suppose an actual integer has disjoint
 endpoint blocks of width $p$ equal to low $x$ and high $R_p(z)$, with
 
-$$0\le x,z<2^{p-1},\qquad z\text{ odd}.\tag{16}$$
+```math
+0\le x,z<2^{p-1},\qquad z\text{ odd}.\tag{16}
+```
 
 Let $(x',z')$, with overflow $\delta$, be the shadow step (4). Then the
 actual step has the same overflow for every possible carry from the
@@ -205,22 +241,28 @@ $p$ if $\delta=1$, and to width $p-1$ if $\delta=0$.
 
 To prove this, use the exact local high sum
 
-$$S=R_p(x)+R_p(z),\qquad S+h,\quad h\in\{0,1\}.\tag{17}$$
+```math
+S=R_p(x)+R_p(z),\qquad S+h,\quad h\in\{0,1\}.\tag{17}
+```
 
 The inner known bit of both blocks is zero by (16), so both reversals
 are even. Thus $S$ is even. Its overflow threshold is $2^p$, also even,
 and adding $h$ cannot change which side of that threshold $S$ lies on.
-The low block has sum $x+z<2^p$, independently of $h$.
+The low block has sum $`x+z<2^p`$, independently of $h$.
 
 If $\delta=1$, the new high block is
 
-$$\left\lfloor\frac{S+h}{2}\right\rfloor=S/2,$$
+```math
+\left\lfloor\frac{S+h}{2}\right\rfloor=S/2,
+```
 
 so the entire width $p$ is unaffected by the middle carry. If $\delta=0$,
-the new width-$p$ high block is $S+h$, whose final bit can depend on $h$.
+the new width-$`p`$ high block is $S+h$, whose final bit can depend on $h$.
 Discarding that bit gives
 
-$$\left\lfloor\frac{S+h}{2}\right\rfloor=S/2.$$
+```math
+\left\lfloor\frac{S+h}{2}\right\rfloor=S/2.
+```
 
 At common width $p-1$, both the high word and the truncated low word
 therefore agree with (4). This proves the lemma without assuming that
@@ -244,7 +286,9 @@ length $b$ satisfies (16) whenever $m\ge b+1+a$.
 For the first twelve additions, these successive sufficient lower bounds
 on $m$ are
 
-$$4,5,6,7,8,9,10,11,12,13,14,15.\tag{18}$$
+```math
+4,5,6,7,8,9,10,11,12,13,14,15.\tag{18}
+```
 
 There are two nonoverflows in this prefix. Thus $m\ge15$ couples all six
 pairs and leaves common precision $m-2$ at $(6120,765)$.
@@ -253,7 +297,9 @@ Index the following ordinary pairs by $j=0,1,2,\ldots$. Both the source
 of the first raw step and its intermediate target have maximum word
 bit length
 
-$$b_j=13+j.\tag{19}$$
+```math
+b_j=13+j.\tag{19}
+```
 
 For $j=0,1,2$ this is read directly from the last six rows of the table.
 For $j=3+2k$, the pair starts at $U_{8+k}$, whose low word has length
@@ -265,11 +311,15 @@ Before pair $j$, if all preceding pairs have been coupled, the common
 precision is $p=m-2-j$. Its first raw step is therefore forced to be a
 nonoverflow when
 
-$$m-2-j\ge14+j,\quad\text{or}\quad m\ge16+2j.\tag{20}$$
+```math
+m-2-j\ge14+j,\quad\text{or}\quad m\ge16+2j.\tag{20}
+```
 
 Coupling its second raw step as well uses precision $p-1$ and requires
 
-$$m\ge17+2j.\tag{21}$$
+```math
+m\ge17+2j.\tag{21}
+```
 
 For the final pair whose label we need, full second-step coupling is
 unnecessary. A binary integer with even low digit has an odd low digit
@@ -309,7 +359,9 @@ An attempted stronger invariant was motivated by the ordinary-pair
 shadow at some phases: perhaps all first-cluster states satisfy a
 doubled-palindrome relation
 
-$$X\equiv2R_w(Y)\pmod{2^w}.\tag{22}$$
+```math
+X\equiv2R_w(Y)\pmod{2^w}.\tag{22}
+```
 
 The already-saved sparse product graphs refute (22) as a finite-graph
 invariant. For each width, use only retained states with control phase
@@ -342,14 +394,18 @@ argument.
 The exterior condition alone is compatible with immediate palindrome
 formation. With an empty middle, define
 
-$$n_m=3\cdot2^{2m-2}+6,\qquad m\ge16.$$
+```math
+n_m=3\cdot2^{2m-2}+6,\qquad m\ge16.
+```
 
-Its two width-$m$ blocks have precisely the theorem's values. Direct
+Its two width-$`m`$ blocks have precisely the theorem's values. Direct
 reversal gives
 
-$$n_m+R(n_m)=9\bigl(2^{2m-3}+1\bigr),\tag{23}$$
+```math
+n_m+R(n_m)=9\bigl(2^{2m-3}+1\bigr),\tag{23}
+```
 
-whose binary word is $1001\,0^{2m-7}\,1001$, a palindrome. The theorem
+whose binary word is $`1001\,0^{2m-7}\,1001`$, a palindrome. The theorem
 concerns the continued arithmetic iteration even when a palindrome has
 already occurred. It therefore cannot be used as a nonpalindromicity
 certificate.

@@ -6,9 +6,9 @@ No defect was found in the theorem or scope statements in
 [the all-width finite-return package](binary-buffer-return.md). For every
 `w >= 7`, its independent-carry width-w relation has a closed walk at
 
-\[
+```math
 S_w=(6,3\cdot2^{w-2})
-\]
+```
 
 with overflow-pair word `DADADD A^c` for every `c >= 2w-8`. These walks
 survive the stated projection/SCC pruning. Thus the current arbitrary-gap
@@ -34,9 +34,9 @@ graph remain unchanged.
 For a finite integer a and `B=2^w`, splitting its bits at radial depth w
 gives the exact identity
 
-\[
+```math
 BF(a)=R_w(a\bmod B)+F(\lfloor a/B\rfloor).
-\]
+```
 
 The tail fraction is terminating and lies in `[0,1)`. For a shadow source
 `(x,z)`, add the two tail fractions and write their sum as `h+theta`, where
@@ -45,10 +45,10 @@ is therefore the local integer sum H plus theta. The threshold B is an
 integer, so H and `H+theta` have the same overflow indicator. For either
 overflow value delta,
 
-\[
+```math
 \left\lfloor\frac{H+\theta}{2^\delta}\right\rfloor
 =\left\lfloor\frac H{2^\delta}\right\rfloor.
-\]
+```
 
 For delta one, this follows by writing H as `2k` or `2k+1`; theta remains
 strictly below one in both cases. The low sum projects by reduction modulo
@@ -70,18 +70,18 @@ The frozen recurrence reaches `U_8` after six prefix pairs and three A
 pairs, and then alternates `U_r -> V_r -> U_(r+1)` with one A per arrow.
 To reach `V_(w+1)` uses
 
-\[
+```math
 3+2((w+1)-8)+1=2w-10
-\]
+```
 
 A pairs after the six-pair prefix. At the boundary `w=7`, this is four
 A pairs, so the indexing is valid from the theorem's first width.
 
 With `B=2^w`, the full state is
 
-\[
+```math
 V_{w+1}=(B(6B-3),6B-3).
-\]
+```
 
 Its low residue is zero; its high radial residue is `B-3`. The width-w
 word `1^(w-2)01` reverses to `10 1^(w-2)`, of value `3B/4-1`. The landing
@@ -92,9 +92,9 @@ The reset identities can be checked directly with no asymptotics. Let
 overflow. On the second addition, the low sum is B and the high sum is
 `3B/2-1+e`, with `e` either zero or one. Since B is divisible by four,
 
-\[
+```math
 \left\lfloor(3B/2-1+e)/2\right\rfloor=3B/4-1+e.
-\]
+```
 
 Thus carry pair `(1,0)` loops at K, while `(1,1)` reaches J, both with
 overflow word `01`. From J, carry pair `(0,0)` goes through `(3,3B/4)`
@@ -113,9 +113,9 @@ For a width-w state, project to width `w-1` by retaining the low
 inner low bit and z the deleted inner high bit. The induced incoming
 carry is
 
-\[
+```math
 \widehat h=\lfloor(a+z+h)/2\rfloor\in\{0,1\}.
-\]
+```
 
 Writing the wider high sum as twice the narrower high sum plus a
 remainder in `{0,1}` proves that projection preserves the overflow and
@@ -148,10 +148,10 @@ has gap at least `max(4,floor((w-14)/2))`. If its next D appeared sooner,
 repeating that closed segment would put this D inside the forced A
 prefix. Together with the explicit construction,
 
-\[
+```math
 \max(4,\lfloor(w-14)/2\rfloor)
 \le c_{\min}(w)\le2w-8.
-\]
+```
 
 The lower bound tends to infinity, so a fixed finite return gap cannot
 work at this coherent zero-buffer start at all widths. For each fixed
@@ -165,9 +165,9 @@ as an existence proof.
 The separate width-19 witness starts and ends at `(16134,394224)` with
 gap seven. Its high radial value is 32259, and
 
-\[
+```math
 16134-6=63\cdot2^8,\qquad32259-3=63\cdot2^9.
-\]
+```
 
 Its zero-buffer depth is therefore exactly eight, not merely censored by
 the precision. The review replays all 26 raw additions and verifies the

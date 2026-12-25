@@ -12,21 +12,29 @@ The earlier [carry-pumping reduction](width15-carry-pumping.md),
 independently [reviewed here](width15-carry-pumping-review.md), gives
 the necessary integer-center condition
 
-$$C_n\in\{-1,-2305\},$$
+```math
+C_n\in\{-1,-2305\},
+```
 
 where
 
-$$C_{n+3}=-3C_{n+2}+12C_{n+1}+64C_n,\qquad
-(C_0,C_1,C_2)=(-1,-39593,81327).\tag{1}$$
+```math
+C_{n+3}=-3C_{n+2}+12C_{n+1}+64C_n,\qquad
+(C_0,C_1,C_2)=(-1,-39593,81327).\tag{1}
+```
 
 Here n counts the inserted self-loop traversals. The center residual
 is `(C_n b + D_n)/(16384*4^n)`. We prove both target equations completely:
 
-$$C_n=-1\iff n=0,\qquad C_n\ne-2305\quad(n\ge0).\tag{2}$$
+```math
+C_n=-1\iff n=0,\qquad C_n\ne-2305\quad(n\ge0).\tag{2}
+```
 
 In fact the first statement follows from the stronger exact valuation
 
-$$\boxed{v_3(C_n+1)=v_3(n)\quad\text{for every integer }n>0.}\tag{3}$$
+```math
+\boxed{v_3(C_n+1)=v_3(n)\quad\text{for every integer }n>0.}\tag{3}
+```
 
 No finite search cutoff is used in (2) or (3). The conclusion applies
 to this fixed insertion point, fixed loop, and retained suffix. It
@@ -37,7 +45,9 @@ ordinary Lychrel family.
 
 Put `s_n=(C_n,C_(n+1),C_(n+2))^T`. Then `s_(n+1)=T s_n`, with
 
-$$T=\begin{pmatrix}0&1&0\\0&0&1\\64&12&-3\end{pmatrix}.$$
+```math
+T=\begin{pmatrix}0&1&0\\0&0&1\\64&12&-3\end{pmatrix}.
+```
 
 Modulo 19, the complete orbit of the initial state is
 
@@ -59,21 +69,27 @@ Let p be an odd prime, B an integer square matrix, v an integer column,
 and ell an integer row. Suppose `ell B v` is a unit modulo p. Then for
 every integer m > 0,
 
-$$v_p\!\left(\ell((I+pB)^m-I)v\right)=1+v_p(m).\tag{4}$$
+```math
+v_p\!\left(\ell((I+pB)^m-I)v\right)=1+v_p(m).\tag{4}
+```
 
 Indeed the matrix binomial theorem, valid because I commutes with B,
 gives
 
-$$\ell((I+pB)^m-I)v
+```math
+\ell((I+pB)^m-I)v
 =pm\,\ell Bv+
-\sum_{k=2}^{m}p^k\binom mk\ell B^kv.$$
+\sum_{k=2}^{m}p^k\binom mk\ell B^kv.
+```
 
 The first term has valuation exactly `1+v_p(m)`. For a term with
 `2 <= k <= m`, use the exact identity
 `k*binom(m,k)=m*binom(m-1,k-1)`. It yields
 
-$$v_p\!\left(p^k\binom mk\ell B^kv\right)
-\ge v_p(m)+k-v_p(k)\ge v_p(m)+2.$$
+```math
+v_p\!\left(p^k\binom mk\ell B^kv\right)
+\ge v_p(m)+k-v_p(k)\ge v_p(m)+2.
+```
 
 The last inequality holds for every k >= 2 and odd p: if `a=v_p(k)`,
 then either a=0 or `k>=3^a>=a+2`. A zero term has infinite valuation
@@ -89,22 +105,30 @@ knowing `T^h=I mod p` would not be enough.
 Modulo three, T is the cyclic permutation matrix of order three.
 The initial state reduces to `(2,1,0)`, so
 
-$$C_n+1\not\equiv0\pmod3\quad\text{if }3\nmid n.\tag{5}$$
+```math
+C_n+1\not\equiv0\pmod3\quad\text{if }3\nmid n.\tag{5}
+```
 
 Direct integer multiplication gives the exact identity
 
-$$T^3=I+3B,\qquad
+```math
+T^3=I+3B,\qquad
 B=\begin{pmatrix}
 21&4&-1\\-64&9&7\\448&20&-12
-\end{pmatrix}.\tag{6}$$
+\end{pmatrix}.\tag{6}
+```
 
 For `ell=(1,0,0)` and `v=(-1,-39593,81327)^T`,
 
-$$\ell Bv=21(-1)+4(-39593)-81327=-239720\equiv1\pmod3.\tag{7}$$
+```math
+\ell Bv=21(-1)+4(-39593)-81327=-239720\equiv1\pmod3.\tag{7}
+```
 
 If `n=3m>0`, then
 
-$$C_n+1=\ell(T^{3m}-I)v=\ell((I+3B)^m-I)v.$$
+```math
+C_n+1=\ell(T^{3m}-I)v=\ell((I+3B)^m-I)v.
+```
 
 The lifting lemma gives
 `v_3(C_n+1)=1+v_3(m)=v_3(n)`. For `3` not dividing n, (5) gives

@@ -5,30 +5,40 @@
 Keep the two-anchor family of [joint-core-insertions.md](joint-core-insertions.md),
 with integer center equation
 
-$$C_{n,m}B+D_{n,m}=0,$$
+```math
+C_{n,m}B+D_{n,m}=0,
+```
 
 where B is the numeral base. The two fixed-offset directions are
 
-$$\mathcal T_h:(n,m)=(k,k+h),\qquad
-\mathcal E_h:(n,m)=(k+h,k),\qquad h,k\ge0.$$
+```math
+\mathcal T_h:(n,m)=(k,k+h),\qquad
+\mathcal E_h:(n,m)=(k+h,k),\qquad h,k\ge0.
+```
 
 [The previous offset proof](joint-core-offsets.md) established that every
 fixed offset has a nonzero resultant bound. This note factors that
 resultant, removes its large projection factors by a valid divisibility
 argument, and obtains the much smaller all-offset necessary condition
 
-$$\boxed{C_{n,m}\mid5^{5+2\varepsilon_h}V_h,
+```math
+\boxed{C_{n,m}\mid5^{5+2\varepsilon_h}V_h,
 \qquad \varepsilon_h=\begin{cases}1&h\equiv4\pmod5,\\0&\text{otherwise}.
-\end{cases}}\tag{1}$$
+\end{cases}}\tag{1}
+```
 
 The integer sequence V_h depends on direction, is strictly positive,
 and satisfies the same cubic recurrence in both directions:
 
-$$V_{h+3}=33V_{h+2}-528V_{h+1}+4096V_h.\tag{2}$$
+```math
+V_{h+3}=33V_{h+2}-528V_{h+1}+4096V_h.\tag{2}
+```
 
 Its size has explicit uniform bounds
 
-$$23000000\,16^h<V_h<29000000\,16^h.\tag{3}$$
+```math
+23000000\,16^h<V_h<29000000\,16^h.\tag{3}
+```
 
 Thus the possible coefficient magnitudes for an integer center are
 bounded independently of the running index k by
@@ -40,8 +50,10 @@ in the two directions. There are 300 signed divisor targets; 51 complete
 modular orbits containing 915 states eliminate every one. Combined with
 the earlier results, every additional accepting joint pair must satisfy
 
-$$n,m\ge3,\qquad |n-m|\ge9,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad B\equiv n\pmod3.\tag{4}$$
+```math
+n,m\ge3,\qquad |n-m|\ge9,\qquad n\equiv0\text{ or }2\pmod3,
+\qquad B\equiv n\pmod3.\tag{4}
+```
 
 These are only necessary conditions. The known origin remains valid.
 The all-offset bound does not classify arbitrary offsets, and no new
@@ -51,12 +63,16 @@ ordinary Lychrel family is claimed.
 
 To distinguish the two indices, use (S,a,b) for the offset h:
 
-$$S=4^h,\quad (a_0,b_0)=(0,1),\quad
-(a_{h+1},b_{h+1})=(b_h-7a_h,-16a_h).$$
+```math
+S=4^h,\quad (a_0,b_0)=(0,1),\quad
+(a_{h+1},b_{h+1})=(b_h-7a_h,-16a_h).
+```
 
 The letter b in this coordinate pair is not the numeral base B. Set
 
-$$Q(a,b)=16a^2-7ab+b^2=S^2=16^h.\tag{5}$$
+```math
+Q(a,b)=16a^2-7ab+b^2=S^2=16^h.\tag{5}
+```
 
 The identity follows from the determinant of `H^h=a_h H+b_h I`, with
 `H=[[-3,-2],[2,-4]]`. In particular no odd prime divides both a and b.
@@ -77,32 +93,44 @@ d1 = (-1751808,2184694, -369786).
 These are the rows of the two form matrices A_0=(c0,d0) and B_0=(c1,d1).
 For the terminal direction the offset transfer is
 
-$$(A_{h+1},B_{h+1})=(B_h,-16A_h-7B_h).$$
+```math
+(A_{h+1},B_{h+1})=(B_h,-16A_h-7B_h).
+```
 
 Consequently every component of c_h,d_h is a linear form in a,b,
 obtained as `a*row_at_h1+b*row_at_h0`. For the early direction let
 
-$$U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix}.$$
+```math
+U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix}.
+```
 
 Each initial row r=(r0,r1,r2) becomes
 
-$$rU^h=(r0S,\;(-7r1-16r2)a+r1b,\;r1a+r2b).\tag{6}$$
+```math
+rU^h=(r0S,\;(-7r1-16r2)a+r1b,\;r1a+r2b).\tag{6}
+```
 
 If r0,r1 now denote the shifted rows for m=0 and m=1, their quadratic
 coefficient row in the running index is
 
-$$(0,(r1)_0,(r0)_0,(r1)_1,(r1)_2+(r0)_1,(r0)_2).\tag{7}$$
+```math
+(0,(r1)_0,(r0)_0,(r1)_1,(r1)_2+(r0)_1,(r0)_2).\tag{7}
+```
 
 All resulting coefficients are integer linear forms in S,a,b.
 Both directions retain the all-k recurrence
 
-$$X(k+4)=-11X(k+3)-36X(k+2)-2816X(k+1)-65536X(k),\tag{8}$$
+```math
+X(k+4)=-11X(k+3)-36X(k+2)-2816X(k+1)-65536X(k),\tag{8}
+```
 
 proved by row operator identities in the preceding offset package.
 
 The four ordered projections used in this note are
 
-$$(c,d),\quad(d,c),\quad(c+d,d),\quad(c-d,d).\tag{9}$$
+```math
+(c,d),\quad(d,c),\quad(c+d,d),\quad(c-d,d).\tag{9}
+```
 
 Each changes the two row equations by an integer matrix of determinant
 plus or minus one. If an integer center exists, C divides D, and all
@@ -121,30 +149,40 @@ For any projected pair of quadratic rows c,d, normalize the running
 coordinates by the unit s=4^k modulo C and put x=alpha/s, y=beta/s.
 Their conic is `y^2-7xy+16x^2=1`. Reducing the two row equations gives
 
-$$u(x)y+v(x)=0,\qquad w(x)y+z(x)=0\pmod C,$$
+```math
+u(x)y+v(x)=0,\qquad w(x)y+z(x)=0\pmod C,
+```
 
 where ascending coefficient arrays are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 u&=(c_2,c_4+7c_5),&v&=(c_0+c_5,c_1,c_3-16c_5),\\
 w&=(d_2,d_4+7d_5),&z&=(d_0+d_5,d_1,d_3-16d_5).
-\end{aligned}$$
+\end{aligned}
+```
 
 The two univariate eliminants are
 
-$$F=wv-uz,\qquad G=v^2+7xvu+(16x^2-1)u^2.\tag{10}$$
+```math
+F=wv-uz,\qquad G=v^2+7xvu+(16x^2-1)u^2.\tag{10}
+```
 
 Both vanish modulo C. This construction multiplies by u^2; it does not
 invert u. Let the projection cubic be
 
-$$J=u_1^2v_0-u_0u_1v_1+u_0^2v_2
-       =\operatorname{Res}_x(u,v).\tag{11}$$
+```math
+J=u_1^2v_0-u_0u_1v_1+u_0^2v_2
+       =\operatorname{Res}_x(u,v).\tag{11}
+```
 
 For each of the four projections in either direction, exact symbolic
 expansion of the 7-by-7 Sylvester determinant gives
 
-$$\boxed{\operatorname{Res}_x(F,G)
-=-2^{112}3^2 5^5\,Q(a,b)^3\,J(a,b)^2\,V(a,b).}\tag{12}$$
+```math
+\boxed{\operatorname{Res}_x(F,G)
+=-2^{112}3^2 5^5\,Q(a,b)^3\,J(a,b)^2\,V(a,b).}\tag{12}
+```
 
 The early-direction calculation takes place in the integer quotient
 ring `Z[S,a,b]/(S^2-Q(a,b))`; after reduction every displayed factor is
@@ -152,14 +190,18 @@ a polynomial in a,b alone. The terminal calculation needs no S.
 The four cubics J are given explicitly in Appendix A. The quadratic
 factor is
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 V_{\mathcal T}(a,b)&=430260736a^2-194976496ab+27908023b^2,\\
 V_{\mathcal E}(a,b)&=432918391a^2-195735826ab+27908023b^2.
-\end{aligned}\tag{13}$$
+\end{aligned}\tag{13}
+```
 
 In particular
 
-$$V_{\mathcal E}(a,b)=V_{\mathcal T}(a,7a-b).\tag{14}$$
+```math
+V_{\mathcal E}(a,b)=V_{\mathcal T}(a,7a-b).\tag{14}
+```
 
 The raw projection resultants are much larger than V. Formula (12)
 explains why: each contains the square of a cubic projection factor,
@@ -175,7 +217,9 @@ method. In the terminal direction both sides are homogeneous of degree
 identity. In the early direction substitute the rational conic
 parameterization
 
-$$S=t^2-7t+16,\quad a=7-2t,\quad b=16-t^2.\tag{15}$$
+```math
+S=t^2-7t+16,\quad a=7-2t,\quad b=16-t^2.\tag{15}
+```
 
 Both sides have degree at most 28 in t. Equality at 29 distinct integers
 therefore proves equality on the parameterized conic. For any rational
@@ -189,26 +233,34 @@ formula inferred from an unbounded sequence of experimental successes.
 
 Write J_0,J_1,J_+,J_- for the cubics in the order (9), and put
 
-$$g_h=\gcd(J_0(a_h,b_h),J_1(a_h,b_h),J_+(a_h,b_h),J_-(a_h,b_h)).$$
+```math
+g_h=\gcd(J_0(a_h,b_h),J_1(a_h,b_h),J_+(a_h,b_h),J_-(a_h,b_h)).
+```
 
 The integer Sylvester adjugate identity for F,G shows that C divides
 each resultant in (12). Therefore C divides their greatest common
 divisor:
 
-$$C\mid2^{112}3^2 5^5Q^3V_h\,g_h^2.\tag{16}$$
+```math
+C\mid2^{112}3^2 5^5Q^3V_h\,g_h^2.\tag{16}
+```
 
 No division by a possibly nonunit projection factor has occurred.
 
 To control g_h, compute the three binary cubic resultants
 
-$$L_j=\operatorname{Res}_t(J_0(1,t),J_j(1,t)),\quad j=1,+,-.$$
+```math
+L_j=\operatorname{Res}_t(J_0(1,t),J_j(1,t)),\quad j=1,+,-.
+```
 
 Exact integer determinants give
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 \gcd(L_1,L_+,L_-)&=2^{215}3^3 5^7&&\text{in the terminal direction},\\
 \gcd(L_1,L_+,L_-)&=2^{237}3^4 5^7&&\text{in the early direction}.
-\end{aligned}\tag{17}$$
+\end{aligned}\tag{17}
+```
 
 Their full integers are saved in the certificate; no factorization of
 an unverified large residual is used to establish these equalities.
@@ -227,8 +279,10 @@ b is a unit and `J_0(a,b)=2b^3 mod5`, so five does not divide g_h. If a
 is a unit modulo 25, set t=b/a modulo 25. Direct evaluation of the four
 explicit cubic polynomials gives, in both directions,
 
-$$\{t\bmod25:\ J_0(1,t)=J_1(1,t)=J_+(1,t)=J_-(1,t)=0\}
-=\{1,6,11,16,21\}.\tag{18}$$
+```math
+\{t\bmod25:\ J_0(1,t)=J_1(1,t)=J_+(1,t)=J_-(1,t)=0\}
+=\{1,6,11,16,21\}.\tag{18}
+```
 
 But these classes have t=1 modulo five, and
 `Q(1,t)=(t-1)^2 mod5`. They would make Q(a,b) divisible by five,
@@ -239,8 +293,10 @@ The complete (a_h,b_h) orbit modulo five has period ten and closes on
 them all exactly at h=4,9 modulo ten, equivalently h=4 modulo five.
 Combining this complete cycle with (18) proves
 
-$$\text{the part of }g_h\text{ coprime to six}=5^{\varepsilon_h}.
-\tag{19}$$
+```math
+\text{the part of }g_h\text{ coprime to six}=5^{\varepsilon_h}.
+\tag{19}
+```
 
 Finally Q^3 is a power of two, so (16), the unit conditions, and (19)
 give (1). This reduction is valid at every offset, without an offset
@@ -250,7 +306,9 @@ cutoff or a primality assumption on C.
 
 Both quadratic forms in (13) have positive a^2 coefficient and
 
-$$4AC-B^2=10015072072701696>0.$$
+```math
+4AC-B^2=10015072072701696>0.
+```
 
 They are therefore positive definite. The reflection in (14) preserves
 Q and explains their equal determinant. Since (a_h,b_h) is nonzero,
@@ -258,11 +316,15 @@ V_h is strictly positive at every h.
 
 The quadratic coordinate column `(a^2,ab,b^2)` evolves by
 
-$$N=\begin{pmatrix}49&-14&1\\112&-16&0\\256&0&0\end{pmatrix}.$$
+```math
+N=\begin{pmatrix}49&-14&1\\112&-16&0\\256&0&0\end{pmatrix}.
+```
 
 Exact multiplication gives
 
-$$N^3-33N^2+528N-4096I=0,$$
+```math
+N^3-33N^2+528N-4096I=0,
+```
 
 which proves (2) for both quadratic rows. Initial triples are
 

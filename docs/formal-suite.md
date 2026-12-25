@@ -3,14 +3,14 @@
 ## Arithmetic interface
 
 The [arithmetic module](../formal/Ordinary.lean) starts with division
-and remainder. For $b>1$, repeat the following until the quotient is
+and remainder. For $`b>1`$, repeat the following until the quotient is
 zero, starting at $n$ and $r=0$.
-$$
-  (n,r)\longmapsto(\lfloor n/b\rfloor,br+(n\bmod b)).
-$$
+```math
+(n,r)\longmapsto(\lfloor n/b\rfloor,br+(n\bmod b)).
+```
 The final $r$ is `Ordinary.rev b n`. The number of divisions is
 `Ordinary.width b n`. The orbit starts at $x_0=n$ and satisfies
-$x_{t+1}=x_t+\operatorname{rev}_b(x_t)$.
+$`x_{t+1}=x_t+\operatorname{rev}_b(x_t)`$.
 
 The original [word proof](../formal/CodedLychrel.lean) instead
 computes a list of digits, least significant first. A lemma carries
@@ -41,16 +41,16 @@ This implies the starting values are all distinct by taking both
 times zero.
 
 The [counting proof](../formal/OrbitCounts.lean) gives the following
-list sizes for each $n\ge0$. Put $U_0=V_0=1$, with all negative
-indices zero, and for $k>0$ let
-$$
- U_k=U_{k-1}+2U_{k-22},\qquad V_k=V_{k-1}+V_{k-3}+V_{k-4}.
-$$
+list sizes for each $n\ge0$. Put $`U_0=V_0=1`$, with all negative
+indices zero, and for $`k>0`$ let
+```math
+U_k=U_{k-1}+2U_{k-22},\qquad V_k=V_{k-1}+V_{k-3}+V_{k-4}.
+```
 
 | Base | Exact width | Size of constructed list | Proved lower bound |
 | ---: | ---: | ---: | ---: |
 | 3 | $86+2n$ | $U_n$ | $1.136405^n/15$ |
-| 6 | $112+2n$ | $V_{n+1}+V_n$ | $1.618033^n$ |
+| 6 | $112+2n$ | $`V_{n+1}+V_n`$ | $1.618033^n$ |
 
 These are lower bounds on the number of trajectories having an
 entry of the stated width. They do not measure the total number of
@@ -81,11 +81,11 @@ $n+1$ from the first shell to the list of weight $n$ from the second.
 
 For either sequence $F_n$ in the size column write $a,c$ for the
 two larger letter weights minus one and $m=\max(a,c)$. Then
-$F_{n+1}=F_n+F_{n-a}+F_{n-c}$ for $n\ge m$. For a rational $r=x/y$
-with $x,y>0$, check
-$$
- x^{m+1}\le yx^m+y^{a+1}x^{m-a}+y^{c+1}x^{m-c}.
-$$
+$`F_{n+1}=F_n+F_{n-a}+F_{n-c}`$ for $n\ge m$. For a rational $r=x/y$
+with $`x,y>0`$, check
+```math
+x^{m+1}\le yx^m+y^{a+1}x^{m-a}+y^{c+1}x^{m-c}.
+```
 It follows by induction that $x^n\le K y^n F_n$ if this holds
 through $m$. The formal proof checks the inequality with $y=10^6$,
 using $x=1136405,K=15$ or $x=1618033,K=1$. The decimals are exact.

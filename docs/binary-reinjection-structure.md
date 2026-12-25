@@ -32,9 +32,9 @@ No actual infinite completed-return orbit is constructed here.
 Let `R_m` reverse exactly `m` bits, with leading zeroes retained. Since
 `2 = -1 (mod 3)`, reversing the powers in the positional expansion gives
 
-\[
-R_m(M)\equiv(-1)^{m-1}M\pmod3.                         \tag{1}
-\]
+```math
+R_m(M)\equiv(-1)^{m-1}M\pmod3. \tag{1}
+```
 
 Consequently `M+R_m(M)` is zero modulo three at even width, and is
 `2M` modulo three at odd width. This holds also for the empty middle:
@@ -68,9 +68,9 @@ where residues are reduced modulo three. These follow directly from
 (1), subtraction/addition of `C`, and the two width increases. Thus the
 output at `K=(0,95)` satisfies
 
-\[
-\boxed{M\equiv2^m\pmod3.}                              \tag{2}
-\]
+```math
+\boxed{M\equiv2^m\pmod3.} \tag{2}
+```
 
 The invariant requires neither an earlier sixteen-step prefix nor
 palindrome avoidance. For a full successful prefix, those preceding
@@ -78,18 +78,18 @@ steps simply supply an admissible input to this four-step suffix.
 
 At `K`, set
 
-\[
+```math
 U=M+R_m(M)-C,\qquad V=U+R_m(U)+1.
-\]
+```
 
 Under (2), `U=2 (mod 3)` for **both** width parities. For even `m`,
 `V=1 (mod 3)`; for odd `m`, `V=2 (mod 3)`. Hence
 `V=C (mod 3)`. A waiting loop gives middle `C+V` at width `m+1`,
 which satisfies (2) again. A reset instead gives `r=V-C`, so
 
-\[
-r\equiv0\pmod3.                                       \tag{3}
-\]
+```math
+r\equiv0\pmod3. \tag{3}
+```
 
 Every actual reset middle is even by the earlier endpoint proof, so it
 is divisible by six. Recovery forms `q=r+R_n(r)` and then
@@ -111,9 +111,9 @@ temporal consistency.
 
 Fix one of the necessary prefix carry words
 
-\[
+```math
 h_0\ldots h_{19}=0^7 1^{10} b 1 0,\qquad b\in\{0,1\}.
-\]
+```
 
 For each phase `t`, let `alpha_t` be its low incoming carry,
 `delta_t` its width increase, and `e_t` the inserted high middle bit.
@@ -132,7 +132,7 @@ Initially `(c,d,k)=(alpha,h,e)`. At a new radial row choose the initial
 middle's low/high bit pair `(a_0,z_0)`. Process all twenty temporal phases.
 For each phase choose the new inward high carry `q_t` and impose
 
-\[
+```math
 \begin{aligned}
 a_{t+1}&=(a_t+z_t+c_t)\bmod2,\\
 c'_t&=\lfloor(a_t+z_t+c_t)/2\rfloor,\\
@@ -140,8 +140,8 @@ y_t&=a_t+z_t+q_t-2d_t\in\{0,1\},\\
 z_{t+1}&=\begin{cases}y_t,&\delta_t=0,\\k_t,&\delta_t=1,\end{cases}\\
 d'_t&=q_t,\qquad
 k'_t=\begin{cases}0,&\delta_t=0,\\y_t,&\delta_t=1.\end{cases}
-\end{aligned}                                                    \tag{4}
-\]
+\end{aligned} \tag{4}
+```
 
 The terminal bit pair `(a_20,z_20)` is free. There is **no temporal
 cycle condition**: this is a finite prefix, not a periodic orbit. Each
@@ -162,22 +162,22 @@ permitted to choose unrelated central carries at successive times.
 
 For the current phase and current center `(x,ell)`, calculate
 
-\[
-T=x+R_\ell(x)+c_t.                                      \tag{5}
-\]
+```math
+T=x+R_\ell(x)+c_t. \tag{5}
+```
 
 The center joins the two known outer streams precisely when
 
-\[
-\lfloor T/2^\ell\rfloor=d_t.                            \tag{6}
-\]
+```math
+\lfloor T/2^\ell\rfloor=d_t. \tag{6}
+```
 
 If (6) fails, reject this radial path. Otherwise update
 
-\[
+```math
 x'=T\bmod2^\ell+\delta_t k_t2^\ell,\qquad
-\ell'=\ell+\delta_t.                                   \tag{7}
-\]
+\ell'=\ell+\delta_t. \tag{7}
+```
 
 For an empty center, (6) reduces to `c_t=d_t`; (7) inserts the stored
 bit exactly when the width grows. For a one-bit center its reversal is

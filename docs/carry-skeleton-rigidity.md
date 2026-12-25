@@ -39,15 +39,15 @@ For a source of width `L`, let `x_i` denote the unknown digit at position
 `i` counted from the least significant end. Let `y_i` be the corresponding
 successor digit. For every ordinary column,
 
-\[
+```math
 x_i+x_{L-1-i}+c_i=y_i+\beta c_{i+1}.
-\]
+```
 
 Equivalently, its residual is
 
-\[
+```math
 E_i=x_i+x_{L-1-i}-y_i-c_{i+1}\beta+c_i=0. \tag{1}
-\]
+```
 
 If the reference step overflows, the new leading successor digit satisfies
 `y_L = 1`, producing one more equation. On the last phase, the successor
@@ -58,16 +58,16 @@ a different problem.
 The coefficients of these equations are small integers. Exact Gaussian
 elimination over the rationals can leave a row
 
-\[
+```math
 \beta-b_0=0. \tag{2}
-\]
+```
 
 To make the conclusion inspectable independently of the elimination code,
 the tool retains rational weights `lambda_i` satisfying
 
-\[
+```math
 \sum_i\lambda_i E_i=\beta-b_0. \tag{3}
-\]
+```
 
 Replaying this combination cancels **all** unknown digits. Any assignment
 satisfying the preserved addition columns must therefore use base `b_0`.
@@ -120,13 +120,13 @@ combination of 6--25 equations, rather than trusting a reported rank.
 As a small fully explicit example, the binary report numbers its equations
 starting at zero. Its base witness is
 
-\[
+```math
 E_2-E_3+E_5-E_6-E_{14}+E_{15}=\beta-2.
-\]
+```
 
 Using the report's digit-variable indices, those six residuals are
 
-\[
+```math
 \begin{aligned}
 E_2&=x_2+x_5-x_{11},\\
 E_3&=x_2+x_4-x_{10}-\beta,\\
@@ -135,7 +135,7 @@ E_6&=x_2+x_5-x_8-\beta+1,\\
 E_{14}&=x_8+x_{10}-x_{16}+1,\\
 E_{15}&=x_8+x_{11}-x_{16}.
 \end{aligned}
-\]
+```
 
 Substitution gives exactly `beta-2`, independently of any digit bounds.
 The other four witnesses use the identical integer-column argument with

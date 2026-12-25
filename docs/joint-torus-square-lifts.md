@@ -8,7 +8,9 @@ uniform prime obstruction. Both normalized coordinates `R^n` and
 second square condition gives a fixed Galois extension of degree 256
 and a rejected prime set of exact natural density
 
-$$\boxed{\frac{213}{256}=83.203125\%.}\tag{1}$$
+```math
+\boxed{\frac{213}{256}=83.203125\%.}\tag{1}
+```
 
 This improves the explicit filter of
 [joint-galois-characters.md](joint-galois-characters.md), whose density
@@ -28,30 +30,40 @@ searched in this package.
 
 Retain
 
-$$d=-8151,\quad K=\mathbf Q(\sqrt d),\quad
+```math
+d=-8151,\quad K=\mathbf Q(\sqrt d),\quad
 M=\begin{pmatrix}-7&1\\-16&0\end{pmatrix},\quad R=M/4,
-\quad Q(a,b)=16a^2-7ab+b^2.$$
+\quad Q(a,b)=16a^2-7ab+b^2.
+```
 
 The two possible n coordinates of a common zero are the conjugates of
 
-$$u={-214643+9169\sqrt d\over864256},\qquad
-v={1059627+36167\sqrt d\over864256}.$$
+```math
+u={-214643+9169\sqrt d\over864256},\qquad
+v={1059627+36167\sqrt d\over864256}.
+```
 
 At either branch, the C equation has kernel `t*(c0,-c1)`, where
 
-$$c_0={-54912-295552\sqrt d\over211},\qquad
-c_1={-11860608+1145216\sqrt d\over211}.$$
+```math
+c_0={-54912-295552\sqrt d\over211},\qquad
+c_1={-11860608+1145216\sqrt d\over211}.
+```
 
 The previous quantities were
 
-$$\alpha=2v-7u+2,\qquad
-\beta=16c_0^2+7c_0c_1+c_1^2.$$
+```math
+\alpha=2v-7u+2,\qquad
+\beta=16c_0^2+7c_0c_1+c_1^2.
+```
 
 The n square condition requires alpha to be a square modulo p.
 Existence of a norm-one m coordinate requires beta to be a square.
 The two possible m coordinates are
 
-$$Y_\pm=\pm\frac{c_0M-c_1I}{\eta},\qquad\eta^2=\beta.\tag{2}$$
+```math
+Y_\pm=\pm\frac{c_0M-c_1I}{\eta},\qquad\eta^2=\beta.\tag{2}
+```
 
 The earlier filter imposed only these two conditions on a matching
 conjugate branch. The missing condition is that at least one of the
@@ -61,21 +73,29 @@ Since `S=(M+4I)/2` has determinant one and S^2=R, every actual R^m
 is such a square. As before, its trace plus two must therefore be a
 square. Define
 
-$$T=-7c_0-2c_1={24105600-221568\sqrt d\over211}.$$
+```math
+T=-7c_0-2c_1={24105600-221568\sqrt d\over211}.
+```
 
 The two trace-plus-two values in (2) are
 
-$$\mu_+=2+T/\eta,\qquad \mu_-=2-T/\eta.\tag{3}$$
+```math
+\mu_+=2+T/\eta,\qquad \mu_-=2-T/\eta.\tag{3}
+```
 
 An exact identity controls their interaction:
 
-$$T^2-4\beta=-15c_0^2,\qquad
-\mu_+\mu_-={15c_0^2\over\beta}.\tag{4}$$
+```math
+T^2-4\beta=-15c_0^2,\qquad
+\mu_+\mu_-={15c_0^2\over\beta}.\tag{4}
+```
 
 Thus, after beta is a nonzero square modulo p,
 
-$$\left(\frac{\mu_+}{p}\right)
- \left(\frac{\mu_-}{p}\right)=\left(\frac{15}{p}\right).\tag{5}$$
+```math
+\left(\frac{\mu_+}{p}\right)
+ \left(\frac{\mu_-}{p}\right)=\left(\frac{15}{p}\right).\tag{5}
+```
 
 This gives a useful immediate simplification:
 
@@ -90,13 +110,17 @@ The choice of eta in (2) merely exchanges the two tests.
 The old exceptional set is enlarged only by the explicitly derived
 constant prime 8573:
 
-$$\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211,8573\}.\tag{6}$$
+```math
+\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211,8573\}.\tag{6}
+```
 
 Indeed,
 
-$$N_{K/\mathbf Q}(c_0)
+```math
+N_{K/\mathbf Q}(c_0)
  ={3374411808768\over211}
- ={2^{17}\cdot3\cdot7\cdot11\cdot13\cdot8573\over211}.\tag{7}$$
+ ={2^{17}\cdot3\cdot7\cdot11\cdot13\cdot8573\over211}.\tag{7}
+```
 
 Outside E, c0,alpha,beta and all quantities in (3) are nonzero local
 units. The exception is derived from a fixed norm, not from a larger
@@ -107,7 +131,9 @@ For completeness, at these good primes the trace test is also
 sufficient for a norm-one matrix Y to have a norm-one square root.
 If z^2=trace(Y)+2 is nonzero, Cayley-Hamilton gives
 
-$$Z=(Y+I)/z,\qquad Z^2=Y,\qquad\det Z=1.\tag{8}$$
+```math
+Z=(Y+I)/z,\qquad Z^2=Y,\qquad\det Z=1.\tag{8}
+```
 
 The matrix Z belongs to the same two-dimensional commutative algebra
 as Y. Conversely, if Y=Z^2 with det(Z)=1, then
@@ -130,12 +156,16 @@ Use primes to mark K-conjugates, and put j=sqrt(15). From the earlier
 norm identities, the rational square classes of N(alpha),N(beta)
 are
 
-$$e_1=2110=2\cdot5\cdot211,\qquad
-e_2=136306=2\cdot17\cdot19\cdot211.$$
+```math
+e_1=2110=2\cdot5\cdot211,\qquad
+e_2=136306=2\cdot17\cdot19\cdot211.
+```
 
 The five classes
 
-$$\alpha,\alpha',\beta,\beta',15\tag{9}$$
+```math
+\alpha,\alpha',\beta,\beta',15\tag{9}
+```
 
 are independent in `K^*/K^{*2}`. To prove this, take a putative square
 product with exponents a,a',b,b',c in {0,1}. Its rational norm forces
@@ -155,8 +185,10 @@ including the 24 nonsquare-norm cases and seven rational cases.
 
 The standard multiquadratic extension lemma now gives
 
-$$F_0=K(\sqrt\alpha,\sqrt{\alpha'},\eta,\eta',j),
-\qquad [F_0:K]=32.\tag{10}$$
+```math
+F_0=K(\sqrt\alpha,\sqrt{\alpha'},\eta,\eta',j),
+\qquad [F_0:K]=32.\tag{10}
+```
 
 We will also use its square-kernel form: in a field obtained by
 adjoining square roots of independent classes, a base-field element
@@ -170,7 +202,9 @@ square times the corresponding product of the adjoined classes.
 
 Set
 
-$$\mu=2+T/\eta,\qquad \mu'=2+T'/\eta'.$$
+```math
+\mu=2+T/\eta,\qquad \mu'=2+T'/\eta'.
+```
 
 We must prove that mu and mu' remain independent modulo squares in
 F0. Numerical samples or separate degree-four computations would not
@@ -180,7 +214,9 @@ The following relative norms do settle it.
 First work in K(eta). Its nontrivial conjugation sends eta to -eta,
 so
 
-$$N_{K(\eta)/K}(\mu)=15c_0^2/\beta.\tag{11}$$
+```math
+N_{K(\eta)/K}(\mu)=15c_0^2/\beta.\tag{11}
+```
 
 If mu became a square in F0, the square-kernel lemma for F0/K(eta)
 would express its class as a product of classes from K, namely
@@ -194,9 +230,11 @@ generated by square roots of alpha,alpha',15, all in K. If mu*mu'
 were a square in F0, its class in F would equal a class from K.
 Take the norm F/K(eta), conjugating eta' alone. Modulo squares it is
 
-$$N_{F/K(\eta)}(\mu\mu')
+```math
+N_{F/K(\eta)}(\mu\mu')
  =\mu^2\frac{15(c_0')^2}{\beta'}
- \quad\sim\quad15\beta'.\tag{12}$$
+ \quad\sim\quad15\beta'.\tag{12}
+```
 
 This is not a square in K(eta). The quadratic square-kernel lemma
 reduces that assertion to two tests in K:
@@ -207,8 +245,10 @@ reduces that assertion to two tests in K:
 
 This contradiction proves product independence. Hence
 
-$$L=F_0(\sqrt\mu,\sqrt{\mu'}),\qquad
-[L:F_0]=4,\quad[L:K]=128,\quad[L:\mathbf Q]=256.\tag{13}$$
+```math
+L=F_0(\sqrt\mu,\sqrt{\mu'}),\qquad
+[L:F_0]=4,\quad[L:K]=128,\quad[L:\mathbf Q]=256.\tag{13}
+```
 
 This is the essential new independence argument. It explicitly
 includes all earlier alpha and beta square roots in the base field.
@@ -217,13 +257,17 @@ includes all earlier alpha and beta square roots in the base field.
 
 Write q=sqrt(mu), q'=sqrt(mu'), and define
 
-$$\widetilde q={c_0j\over\eta q},\qquad
-\widetilde q'={c_0'j\over\eta' q'}.$$
+```math
+\widetilde q={c_0j\over\eta q},\qquad
+\widetilde q'={c_0'j\over\eta' q'}.
+```
 
 By (4), their squares are `2-T/eta` and its conjugate. The four
 half-trace radicals at one n branch are
 
-$$q,\ \widetilde q,\ -q,\ -\widetilde q.$$
+```math
+q,\ \widetilde q,\ -q,\ -\widetilde q.
+```
 
 Let r0 fix K and j, send eta to -eta, and cycle these four radicals
 in the displayed order. Its square negates q and its fourth power
@@ -236,8 +280,10 @@ commute with these m generators. Finally, the K-conjugation lift tau
 exchanges the two branches, fixes j, and has order two. It exchanges
 a0,a1 and r0,r1, and commutes with s. Thus
 
-$$\operatorname{Gal}(L/\mathbf Q)
-\cong\bigl(C_2^2\times C_4^2\bigr)\rtimes(C_2\times C_2),\tag{14}$$
+```math
+\operatorname{Gal}(L/\mathbf Q)
+\cong\bigl(C_2^2\times C_4^2\bigr)\rtimes(C_2\times C_2),\tag{14}
+```
 
 where s inverts the two C4 factors and tau exchanges the paired
 factors. Its order is 256, agreeing with (13). Equivalently, over K
@@ -278,8 +324,10 @@ Then:
 The last two assertions follow either from (5) or from fixed points
 of the four-cycle action. Consequently a branch passes exactly when
 
-$$a_j=0,\qquad k_j\equiv0\pmod2,\qquad
-(s\_bit=1\ \text{or}\ k_j=0).\tag{15}$$
+```math
+a_j=0,\qquad k_j\equiv0\pmod2,\qquad
+(s\_bit=1\ \text{or}\ k_j=0).\tag{15}
+```
 
 A prime passes if either conjugate branch passes. The four group
 subsets have the following counts:

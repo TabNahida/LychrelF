@@ -28,34 +28,46 @@ and repeat the final carry state `11110011` exactly $n\ge0$ additional
 times before imposing the immediate odd center. At that state the
 coordinate map is
 
-$$p'=\frac{-3p-2t+7b-7}{4},\qquad
-t'=\frac{p-2t+b-1}{2},$$
+```math
+p'=\frac{-3p-2t+7b-7}{4},\qquad
+t'=\frac{p-2t+b-1}{2},
+```
 
 and the center residual is $4t-p-b+1$. The original prefix gives
 
-$$p_0=\frac{64361b+80466}{65536},\qquad
-t_0=\frac{16237b+8282}{32768}.$$
+```math
+p_0=\frac{64361b+80466}{65536},\qquad
+t_0=\frac{16237b+8282}{32768}.
+```
 
 After $n$ inserted self-loops, the residual is
 
-$$\frac{C_n b+D_n}{65536\,4^n},$$
+```math
+\frac{C_n b+D_n}{65536\,4^n},
+```
 
 where both numerator sequences obey
 
-$$X_{n+2}=-7X_{n+1}-16X_n,$$
+```math
+X_{n+2}=-7X_{n+1}-16X_n,
+```
 
 with
 
-$$C_0=-1,\quad C_1=56727,\qquad
-D_0=51326,\quad D_1=849838.                         \tag{1}$$
+```math
+C_0=-1,\quad C_1=56727,\qquad
+D_0=51326,\quad D_1=849838. \tag{1}
+```
 
 The frozen proof establishes the all-index necessary condition
 
-$$b\in\mathbb Z\text{ and }C_nb+D_n=0
-\quad\Longrightarrow\quad C_n\in\{-1,55\}.          \tag{2}$$
+```math
+b\in\mathbb Z\text{ and }C_nb+D_n=0
+\quad\Longrightarrow\quad C_n\in\{-1,55\}. \tag{2}
+```
 
 For context, $C_n\equiv7\pmod8$ makes it odd and nonzero, so an
-integer center base requires $C_n\mid D_n$. The Wronskian forces
+integer center base requires $`C_n\mid D_n`$. The Wronskian forces
 $C_n\mid5\cdot11\cdot101$; an invariant norm excludes the factor
 101, and the mod-eight residue leaves precisely the two targets.
 The earlier independent validator and conceptual review certify that
@@ -66,20 +78,26 @@ ingredients, so the implication used here is inspectable again.
 
 Write
 
-$$v_n=\binom{C_n}{C_{n+1}},\qquad
+```math
+v_n=\binom{C_n}{C_{n+1}},\qquad
 T=\begin{pmatrix}0&1\\-16&-7\end{pmatrix},\qquad
-v_{n+1}=Tv_n.$$
+v_{n+1}=Tv_n.
+```
 
 Modulo 19, the initial state is $(18,12)^T$ and its complete orbit is
 
-$$\binom{18}{12}\longmapsto\binom{12}{8}
-\longmapsto\binom{8}{18}\longmapsto\binom{18}{12}.$$
+```math
+\binom{18}{12}\longmapsto\binom{12}{8}
+\longmapsto\binom{8}{18}\longmapsto\binom{18}{12}.
+```
 
 The closing state is exactly the starting state. Determinism therefore
 makes the first-coordinate residues repeat as $18,12,8$ for every
 nonnegative index. Since $55\equiv17\pmod{19}$,
 
-$$\boxed{C_n\ne55\quad\text{for every }n\ge0.}       \tag{3}$$
+```math
+\boxed{C_n\ne55\quad\text{for every }n\ge0.} \tag{3}
+```
 
 This uses the actual initial-state orbit. It does not require or claim
 that $T^3=I$ on every vector modulo 19.
@@ -89,28 +107,38 @@ that $T^3=I$ on every vector modulo 19.
 The first-coordinate residues of the initial state orbit modulo 17
 are
 
-$$16,15,13,9,1,2,4,8,$$
+```math
+16,15,13,9,1,2,4,8,
+```
 
 and the full pair returns after eight transitions. Only the first
 entry is $-1\equiv16\pmod{17}$. Thus
 
-$$C_n=-1\quad\Longrightarrow\quad n=8k\text{ for some }k\ge0.
-                                                               \tag{4}$$
+```math
+C_n=-1\quad\Longrightarrow\quad n=8k\text{ for some }k\ge0.
+ \tag{4}
+```
 
 This modulus also has a stronger matrix identity, obtained by exact
 integer multiplication:
 
-$$T^8=
+```math
+T^8=
 \begin{pmatrix}52208&26537\\-424592&-133551\end{pmatrix}
-=I+17B,$$
+=I+17B,
+```
 
-$$B=\begin{pmatrix}3071&1561\\-24976&-7856\end{pmatrix}.           \tag{5}$$
+```math
+B=\begin{pmatrix}3071&1561\\-24976&-7856\end{pmatrix}. \tag{5}
+```
 
 Let $\ell=(1,0)$ and $v_0=(-1,56727)^T$. The required first-order
 coefficient is
 
-$$\ell Bv_0=-3071+1561\cdot56727
-=88547776\equiv12\pmod{17}.                         \tag{6}$$
+```math
+\ell Bv_0=-3071+1561\cdot56727
+=88547776\equiv12\pmod{17}. \tag{6}
+```
 
 Its nonzero residue supplies the all-index step that a finite
 recurrence scan cannot supply.
@@ -122,7 +150,9 @@ matrix. Let $v$ be an integer column vector and $\ell$ an integer row
 vector with $\ell Bv\not\equiv0\pmod p$. For every positive integer
 $k$,
 
-$$v_p\!\left(\ell(S^k-I)v\right)=1+v_p(k).           \tag{7}$$
+```math
+v_p\!\left(\ell(S^k-I)v\right)=1+v_p(k). \tag{7}
+```
 
 Here $v_p(a)$ for a nonzero integer $a$ is the exponent of $p$ in
 its factorization. The proof below establishes that the expression
@@ -130,30 +160,38 @@ in (7) is nonzero, so no valuation of zero is taken.
 
 **Proof.** First prove by induction on $r\ge0$ that
 
-$$S^{p^r}=I+p^{r+1}B_r,\qquad B_r\equiv B\pmod p.     \tag{8}$$
+```math
+S^{p^r}=I+p^{r+1}B_r,\qquad B_r\equiv B\pmod p. \tag{8}
+```
 
 For $r=0$, take $B_0=B$. If (8) holds, the binomial theorem applies
 to $I+p^{r+1}B_r$, since the identity commutes with $B_r$. Its first
-nonconstant term in the $p$th power is $p^{r+2}B_r$. For
+nonconstant term in the $`p`$th power is $p^{r+2}B_r$. For
 $2\le j\le p-1$, the term
 
-$$\binom pj p^{j(r+1)}B_r^j$$
+```math
+\binom pj p^{j(r+1)}B_r^j
+```
 
 is divisible entrywise by $p^{r+3}$, because $p\mid\binom pj$
 and $1+j(r+1)\ge r+3$. The last term is also divisible by
 $p^{r+3}$, since $p(r+1)\ge r+3$ for odd $p\ge3$ and $r\ge0$.
-Thus (8) holds at $r+1$, with $B_{r+1}\equiv B_r\equiv B\pmod p$.
+Thus (8) holds at $r+1$, with $`B_{r+1}\equiv B_r\equiv B\pmod p`$.
 
 Now write $k=p^r u$ with $p\nmid u$. Raising (8) to the positive
 integer power $u$ and reducing entrywise modulo $p^{r+2}$ gives
 
-$$S^k-I\equiv u p^{r+1}B_r\pmod{p^{r+2}},$$
+```math
+S^k-I\equiv u p^{r+1}B_r\pmod{p^{r+2}},
+```
 
 because every term of degree at least two contains
 $p^{2(r+1)}$, a multiple of $p^{r+2}$. Applying $\ell$ and $v$,
 
-$$\frac{\ell(S^k-I)v}{p^{r+1}}
-\equiv u\ell B_rv\equiv u\ell Bv\not\equiv0\pmod p.$$
+```math
+\frac{\ell(S^k-I)v}{p^{r+1}}
+\equiv u\ell B_rv\equiv u\ell Bv\not\equiv0\pmod p.
+```
 
 This proves exact divisibility by $p^{r+1}$ and establishes (7).
 The argument requires no eigenvalue estimates, convergence assertion,
@@ -162,23 +200,29 @@ infinite computation, or invertibility over the integers. $\square$
 ## 5. The only occurrence of -1 is at zero
 
 Apply the lemma with $p=17$, $S=T^8$, $B$ from (5), $v=v_0$, and
-$\ell=(1,0)$. Since $\ell v_0=C_0=-1$,
+$\ell=(1,0)$. Since $`\ell v_0=C_0=-1`$,
 
-$$\ell(S^k-I)v_0=C_{8k}+1.$$
+```math
+\ell(S^k-I)v_0=C_{8k}+1.
+```
 
 Equations (6)--(7) therefore prove the exact formula
 
-$$\boxed{v_{17}(C_{8k}+1)=1+v_{17}(k)
-\quad\text{for every }k>0.}                         \tag{9}$$
+```math
+\boxed{v_{17}(C_{8k}+1)=1+v_{17}(k)
+\quad\text{for every }k>0.} \tag{9}
+```
 
 In particular $C_{8k}+1\ne0$ for every positive $k$. Combined with
 (4), this gives
 
-$$\boxed{C_n=-1\quad\Longleftrightarrow\quad n=0
-\quad(n\ge0).}                                      \tag{10}$$
+```math
+\boxed{C_n=-1\quad\Longleftrightarrow\quad n=0
+\quad(n\ge0).} \tag{10}
+```
 
 Equations (2), (3), and (10) settle the complete integer-center
-problem: its only index is zero, with $b=-D_0/C_0=51326$. For every
+problem: its only index is zero, with $`b=-D_0/C_0=51326`$. For every
 positive insertion count the retained center equation has no integer
 base at all. Digit legality need not be checked afterward, because
 even this necessary center condition fails.
@@ -206,8 +250,10 @@ period as though it were a full matrix period. That implication is
 false in general: returning one vector does not imply returning every
 vector. In this very example,
 
-$$T^3\equiv\begin{pmatrix}17&14\\4&14\end{pmatrix}\ne I
-\pmod{19},$$
+```math
+T^3\equiv\begin{pmatrix}17&14\\4&14\end{pmatrix}\ne I
+\pmod{19},
+```
 
 even though it fixes $v_0$ modulo 19. The proof explicitly uses the stronger, verified
 $T^8\equiv I\pmod{17}$ in (5), together with the nonzero coefficient

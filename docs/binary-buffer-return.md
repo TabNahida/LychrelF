@@ -5,8 +5,10 @@
 The binary normalized overflow language remaining after the
 [three-cluster theorem](binary-three-cluster-normal-form.md) is
 
-$$DADADD\,A^{c_0}\;DADADD\,A^{c_1}\cdots,
-\qquad A=01,\quad D=11,\quad c_i\ge4.$$
+```math
+DADADD\,A^{c_0}\;DADADD\,A^{c_1}\cdots,
+\qquad A=01,\quad D=11,\quad c_i\ge4.
+```
 
 Here letters denote pairs of overflow indicators, not numeral digits.
 The [zero-buffer barrier](binary-zero-buffer-barrier.md) provides a
@@ -16,10 +18,12 @@ finite exterior model itself.
 
 **Finite return theorem.** For every width $w\ge7$, put $B=2^w$ and
 $S_w=(6,3B/4)$, using low-block and ordinary high-block coordinates.
-The arbitrary-carry width-$w$ exterior relation has a closed walk at
+The arbitrary-carry width-$`w`$ exterior relation has a closed walk at
 $S_w$ with pair word
 
-$$DADADD\,A^c\qquad\text{for every }c\ge2w-8.\tag{1}$$
+```math
+DADADD\,A^c\qquad\text{for every }c\ge2w-8.\tag{1}
+```
 
 Consequently, the normalized recurrent exterior graph is nonempty at
 **every finite width**. This remains true for the existing complete
@@ -39,45 +43,57 @@ Section 6 explains why their limit can lose recurrence altogether.
 
 At width $w$, write a local state as $(X,Y)$, where $X$ is the low block
 and $Y$ is the high block in ordinary most-significant-first notation.
-The exact local addition, for incoming carry $h\in\{0,1\}$, is
+The exact local addition, for incoming carry $`h\in\{0,1\}`$, is
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 L&=X+R_w(Y),& H&=Y+R_w(X)+h,\\
 \delta&=[H\ge B],&
 (X',Y')&=(L\bmod B,\lfloor H/2^\delta\rfloor).
-\end{aligned}\tag{2}$$
+\end{aligned}\tag{2}
+```
 
 Use the positive finite radial shadow from the prior theorem:
 
-$$F(a)=\sum_{i\ge0}a_i2^{-i-1},\qquad
+```math
+F(a)=\sum_{i\ge0}a_i2^{-i-1},\qquad
 x'=x+z,\quad \delta=[F(x)+F(z)\ge1],\quad
-F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{3}$$
+F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{3}
+```
 
-All fractions use their terminating binary expansions. Its width-$w$
+All fractions use their terminating binary expansions. Its width-$`w`$
 projection is
 
-$$\pi_w(x,z)=(x\bmod B,R_w(z\bmod B)).\tag{4}$$
+```math
+\pi_w(x,z)=(x\bmod B,R_w(z\bmod B)).\tag{4}
+```
 
 **Projection lemma.** Every shadow step (3) projects to a valid local
 step (2), with the particular incoming carry
 
-$$h=\left\lfloor F(\lfloor x/B\rfloor)
-                +F(\lfloor z/B\rfloor)\right\rfloor.\tag{5}$$
+```math
+h=\left\lfloor F(\lfloor x/B\rfloor)
+                +F(\lfloor z/B\rfloor)\right\rfloor.\tag{5}
+```
 
 For the proof, decompose the radial values into their first $w$ digits
 and their tails:
 
-$$BF(x)=R_w(x\bmod B)+\epsilon_x,\qquad
-BF(z)=R_w(z\bmod B)+\epsilon_z,$$
+```math
+BF(x)=R_w(x\bmod B)+\epsilon_x,\qquad
+BF(z)=R_w(z\bmod B)+\epsilon_z,
+```
 
-where $0\le\epsilon_x,\epsilon_z<1$ are the two tail fractions in (5).
-Writing $\epsilon_x+\epsilon_z=h+\theta$, $0\le\theta<1$, gives the
+where $`0\le\epsilon_x,\epsilon_z<1`$ are the two tail fractions in (5).
+Writing $`\epsilon_x+\epsilon_z=h+\theta`$, $`0\le\theta<1`$, gives the
 integer high sum $H$ in (2), plus a fractional part $\theta$. The
 overflow threshold $B$ is integral, so that fraction cannot alter the
 overflow. Also
 
-$$\left\lfloor\frac{H+\theta}{2^\delta}\right\rfloor
- =\left\lfloor\frac H{2^\delta}\right\rfloor.$$
+```math
+\left\lfloor\frac{H+\theta}{2^\delta}\right\rfloor
+ =\left\lfloor\frac H{2^\delta}\right\rfloor.
+```
 
 The low projection is simply $(x+z)\bmod B$. This proves the lemma for
 arbitrary finite shadow word lengths, even when many nonzero digits lie
@@ -91,13 +107,17 @@ The frozen positive-shadow result proves that the trajectory starting
 at $(6,3)$ has pair word $DADADD A^\infty$. After the six-pair prefix
 and three additional $A$ pairs, it reaches
 
-$$U_8=(48960,765).$$
+```math
+U_8=(48960,765).
+```
 
 For all $r\ge4$, it then follows
 
-$$U_r=(2^{r-2}Z_r,Z_r)
+```math
+U_r=(2^{r-2}Z_r,Z_r)
  \xrightarrow{A} V_r=(2^{r-1}Z_r,Z_r)
- \xrightarrow{A} U_{r+1},\qquad Z_r=3(2^r-1).\tag{6}$$
+ \xrightarrow{A} U_{r+1},\qquad Z_r=3(2^r-1).\tag{6}
+```
 
 These are exact all-index word identities, already independently checked
 and reviewed. The new validator rechecks their frozen symbolic and
@@ -106,17 +126,23 @@ finite-prefix certificates rather than inferring (6) from samples.
 For $w\ge7$, follow this shadow to $V_{w+1}$. The number of ordinary
 pairs after the six-pair prefix is
 
-$$3+2((w+1)-8)+1=2w-10.\tag{7}$$
+```math
+3+2((w+1)-8)+1=2w-10.\tag{7}
+```
 
 The total number of raw additions is therefore $4w-8$. At that point
 
-$$V_{w+1}=\bigl(B(6B-3),6B-3\bigr).\tag{8}$$
+```math
+V_{w+1}=\bigl(B(6B-3),6B-3\bigr).\tag{8}
+```
 
 Its low projection is zero, while its high radial projection is $B-3$.
-The width-$w$ word for $B-3$ is $1^{w-2}01$, whose reversal has value
+The width-$`w`$ word for $B-3$ is $1^{w-2}01$, whose reversal has value
 $3B/4-1$. Thus
 
-$$\pi_w(V_{w+1})=K_w:=(0,3B/4-1).\tag{9}$$
+```math
+\pi_w(V_{w+1})=K_w:=(0,3B/4-1).\tag{9}
+```
 
 By the projection lemma, every preceding shadow step is a valid local
 step with the same overflow. This gives a path from $S_w$ to $K_w$
@@ -126,24 +152,30 @@ labelled $DADADD A^{2w-10}$ for every width in the theorem's domain.
 
 Put $J_w=(0,3B/4)$. Three short local identities complete the construction:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 K_w&\xrightarrow{A}K_w &&\text{with raw carries }(1,0),\\
 K_w&\xrightarrow{A}J_w &&\text{with raw carries }(1,1),\\
 J_w&\xrightarrow{A}S_w &&\text{with raw carries }(0,0).
-\end{aligned}\tag{10}$$
+\end{aligned}\tag{10}
+```
 
 Here is the full arithmetic. Since $R_w(3B/4-1)=B-3$, the first step
 from $K_w$, with carry one, is the nonoverflow
 
-$$K_w\longmapsto (B-3,3B/4).$$
+```math
+K_w\longmapsto (B-3,3B/4).
+```
 
 For the second step use $R_w(B-3)=3B/4-1$ and $R_w(3B/4)=3$. The low
-sum is $B$, hence zero modulo $B$. With incoming carry $e\in\{0,1\}$,
+sum is $B$, hence zero modulo $B$. With incoming carry $`e\in\{0,1\}`$,
 the high sum is $3B/2-1+e$, which overflows. Because $B$ is divisible
 by four,
 
-$$\left\lfloor\frac{3B/2-1+e}{2}\right\rfloor
- =3B/4-1+e.$$
+```math
+\left\lfloor\frac{3B/2-1+e}{2}\right\rfloor
+ =3B/4-1+e.
+```
 
 This is $K_w$ for $e=0$ and $J_w$ for $e=1$. Finally, from $J_w$ with
 carry zero, the first addition gives $(3,3B/4)$ without overflow. A
@@ -153,7 +185,9 @@ $S_w$ with overflow. All these inequalities hold throughout $w\ge7$.
 Insert $k\ge0$ self-loops at $K_w$, then use the reset and recovery.
 Combining (7) and (10) gives the gap
 
-$$c=(2w-10)+k+2=2w-8+k,$$
+```math
+c=(2w-10)+k+2=2w-8+k,
+```
 
 which proves (1) for every permitted width and every larger gap. The
 constructed closed walk has $6+c=2w-2+k$ pairs, or $4w-4+2k$ raw steps.
@@ -178,9 +212,9 @@ Every vertex and edge on this closed walk belongs to a strongly connected
 component containing cluster starts. It is not a pure unfinished-gap
 component. Therefore the graph's acceptance condition retains it.
 
-Projection of a width-$w$ local step to a narrower width preserves the
+Projection of a width-$`w`$ local step to a narrower width preserves the
 overflow, inducing an allowed incoming carry at that narrower boundary.
-Thus the complete width-$w$ closed walk projects to an accepted closed
+Thus the complete width-$`w`$ closed walk projects to an accepted closed
 walk at every preceding width. Inductively, every projected vertex and
 edge survives the previous SCC pruning and every required one-bit
 extension remains among the lift candidates. Filtering new edges by
@@ -189,7 +223,7 @@ retained projected edges cannot remove this closed walk either.
 Hence the actual complete lift procedure, not merely an unpruned full
 state space, contains a recurrent cluster cycle at every finite width.
 The same argument applies to the equivalent all-positive-gap macro
-closure: it contains an $S_w$-to-$S_w$ supermacro edge for each gap in
+closure: it contains an $S_w$-to-$`S_w`$ supermacro edge for each gap in
 (1). This proves a limitation of the current proof strategy. It does
 not imply that stronger models with additional interior compatibility
 conditions must remain nonempty.
@@ -207,7 +241,9 @@ argument uses only (2) with arbitrary incoming carries, so it also applies
 to a local closed walk starting at $S_w$. For $w\ge16$, any normalized
 one-segment return there has gap at least
 
-$$\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right).\tag{11}$$
+```math
+\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right).\tag{11}
+```
 
 Indeed, (2) projects to every smaller retained width, and the barrier's
 zero guards force the same initial ordinary pairs for every choice of
@@ -217,8 +253,10 @@ its next $D$ inside this forced $A$ prefix, a contradiction.
 Together with (1), the shortest such gap in the full local relation,
 when denoted $c_{\min}(w)$, satisfies the sufficient bounds
 
-$$\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right)
- \le c_{\min}(w)\le2w-8,\qquad w\ge16.\tag{12}$$
+```math
+\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right)
+ \le c_{\min}(w)\le2w-8,\qquad w\ge16.\tag{12}
+```
 
 Thus return times from the coherent zero-buffer start really do escape
 to infinity as precision increases. No one fixed gap can certify an
@@ -229,7 +267,9 @@ choose $w$ so large that the reset occurs after the window. The projected
 walk in that window then follows the positive shadow exactly. Its
 limiting overflow sequence is
 
-$$DADADD A^\infty,$$
+```math
+DADADD A^\infty,
+```
 
 which never completes even its first following gap. The property
 "cluster starts recur infinitely often" is lost in this limit. This is
@@ -259,16 +299,20 @@ control refutes a stronger proposed finite-graph argument: that each
 normalized return must strictly increase a finite, already-visible
 zero-buffer depth.
 
-For a width-$w$ block state, define its known depth by
+For a width-$`w`$ block state, define its known depth by
 
-$$d_w(X,Y)=\min\bigl(w,v_2(X-6),v_2(R_w(Y)-3)\bigr),\tag{13}$$
+```math
+d_w(X,Y)=\min\bigl(w,v_2(X-6),v_2(R_w(Y)-3)\bigr),\tag{13}
+```
 
 where a zero difference contributes $+\infty$. Bitwise XOR gives the
 same first differing bit and is used in one implementation.
 
 At width 19, the retained state
 
-$$S=(16134,394224),\qquad R_{19}(394224)=32259$$
+```math
+S=(16134,394224),\qquad R_{19}(394224)=32259
+```
 
 has exact depth eight: $16134-6=63\cdot2^8$, while
 $32259-3=63\cdot2^9$. The following local cycle returns to exactly the

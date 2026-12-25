@@ -43,53 +43,53 @@ is needed to prove the negative result. No new positive family was found.
 ## 2. Exact outer block and periodic interface equations
 
 Use radial coordinates from the two outside ends. Let the low and high
-periodic words be \(l_i,h_i\), indexed modulo \(r\). Their raw sums are
-\(s_i=l_i+h_i\). A bulk edge records periodic carry solutions
+periodic words be $`l_i,h_i`$, indexed modulo $r$. Their raw sums are
+$`s_i=l_i+h_i`$. A bulk edge records periodic carry solutions
 
-\[
+```math
 u_i=s_i+c_i-bc_{i+1},\qquad
 v_i=s_i+d_{i+1}-bd_i,
-\]
+```
 
-with \(c_{i+r}=c_i\), \(d_{i+r}=d_i\). Its outside carry labels are
-\((c_0,d_0)\), and its overflow bit is \(\delta\). Its successor words
+with $`c_{i+r}=c_i`$, $`d_{i+r}=d_i`$. Its outside carry labels are
+$`(c_0,d_0)`$, and its overflow bit is $\delta$. Its successor words
 are
 
-\[
-l'_i=u_i,\qquad h'_i=v_{i-\delta}.                 \tag{1}
-\]
+```math
+l'_i=u_i,\qquad h'_i=v_{i-\delta}. \tag{1}
+```
 
-Fix a common exterior width \(m\). The low block has value
-\(X\in[0,b^m)\), and the canonical high block has value
-\(Y\in[b^{m-1},b^m)\). For a carry \(q\) entering the high block, put
+Fix a common exterior width $m$. The low block has value
+$`X\in[0,b^m)`$, and the canonical high block has value
+$`Y\in[b^{m-1},b^m)`$. For a carry $q$ entering the high block, put
 
-\[
+```math
 B=X+R_m(Y),\qquad S=Y+R_m(X)+q,
-\qquad\delta=[S\ge b^m].                           \tag{2}
-\]
+\qquad\delta=[S\ge b^m]. \tag{2}
+```
 
 The exact output blocks are
 
-\[
+```math
 X'=B\bmod b^m,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/b\rfloor,&\delta=1.
-\end{cases}                                       \tag{3}
-\]
+\end{cases} \tag{3}
+```
 
 The interface agrees with the prescribed periodic words precisely when
 
-\[
+```math
 \boxed{
 \lfloor B/b^m\rfloor=c_m,\qquad q=d_m,
 \qquad \delta=0\ \text{or}\ S\bmod b=h'_m.
-}                                                 \tag{4}
-\]
+} \tag{4}
+```
 
 The first equality supplies the correct carry to the first low bulk
 column. If it fails, that column's digit differs from the required one
 by one, even if later columns settle to a periodic carry. The second
 equality supplies the periodic high carry to the outer high block.
-With overflow, the bottom digit of the \((m+1)\)-digit high sum becomes
+With overflow, the bottom digit of the $(m+1)$-digit high sum becomes
 the first high bulk output digit, giving the final condition.
 
 Conversely these equations make every outer block and every adjacent
@@ -97,16 +97,16 @@ periodic column agree with the proposed output. They solve the two
 exterior interfaces. They do not yet solve the central carry source or
 the center's return equation.
 
-The carry values \(c_m,d_m\) depend on \(m\bmod r\). They are obtained
+The carry values $`c_m,d_m`$ depend on $m\bmod r$. They are obtained
 by completing one period in the two opposite directions from
-\((c_0,d_0)\). Treating the outside labels themselves as the interface
-carries for every \(m\) would lose this phase dependence.
+$`(c_0,d_0)`$. Treating the outside labels themselves as the interface
+carries for every $m$ would lose this phase dependence.
 
 ## 3. Lossless graph lifting and why interface filtering comes last
 
-A joint state is \(((l,h),X,Y)\). An edge combines one bulk transition
+A joint state is $((l,h),X,Y)$. An edge combines one bulk transition
 and one exact block transition with the same overflow bit, retaining
-all three carry labels \((q,c_0,d_0)\). At width one, enumerate every
+all three carry labels $`(q,c_0,d_0)`$. At width one, enumerate every
 canonical endpoint pair and every nonconstant recurrent bulk state.
 
 Retain exactly the graph edges that lie on a closed walk containing an
@@ -117,19 +117,19 @@ to visit the positive edge and return. Repeated vertices or edges are
 allowed. A fixed temporal period or a simple-cycle restriction is not
 imposed.
 
-To lift width \(m-1\) to \(m\), extend each state by every digit pair
+To lift width $m-1$ to $m$, extend each state by every digit pair
 
-\[
+```math
 X=x+ab^{m-1},\qquad Y=by+z,
 \qquad0\le a,z<b.
-\]
+```
 
-Project source and target blocks back to width \(m-1\). The projected
+Project source and target blocks back to width $m-1$. The projected
 high carry is
 
-\[
-\widehat q=\lfloor(a+z+q)/b\rfloor.                \tag{5}
-\]
+```math
+\widehat q=\lfloor(a+z+q)/b\rfloor. \tag{5}
+```
 
 The bulk state, its carry labels, and the overflow label are unchanged
 by this radial projection. Retain only edges whose complete labelled
@@ -137,16 +137,16 @@ projection belongs to the previous graph, and repeat the positive
 closed-walk pruning.
 
 Inductively this loses no positive-growth closed walk of the full
-width-\(m\) exterior/bulk graph: every such walk projects to one at the
+width-$`m`$ exterior/bulk graph: every such walk projects to one at the
 previous width. Conversely every retained edge remains a genuine
 joint transition and belongs to a positive closed walk at the current
 width. Thus each completed graph is exact for its stated necessary
 outer-block problem.
 
 **The interface-filtered graph must not be used as the parent of the
-next lift.** A true boundary of width \(m\) can have arbitrary digits
+next lift.** A true boundary of width $m$ can have arbitrary digits
 in its innermost added layer; it need not already agree with the bulk
-at width \(m-1\). Using an empty filtered graph as a lifting parent
+at width $m-1$. Using an empty filtered graph as a lifting parent
 would create a false arbitrary-width exclusion. The implementation
 keeps the unrestricted exterior graph for lifting and tests (4)
 separately at each completed width.
@@ -162,50 +162,50 @@ The exterior graph is useful for synthesis as well as exclusion. When
 a compatible exterior cycle is found, the remaining middle can be
 handled by an exact finite-word map.
 
-For this construction take equal numbers \(k\) of period-\(r\) blocks
-on both sides of a fixed center \(C\) of width \(n\). Both exterior
-boundaries have width \(m\). Let \(a=c_m\) and \(d=d_m\) be the
+For this construction take equal numbers $k$ of period-$`r`$ blocks
+on both sides of a fixed center $C$ of width $n$. Both exterior
+boundaries have width $m$. Let $a=c_m$ and $d=d_m$ be the
 periodic interface carries of the chosen edge. Put
 
-\[
+```math
 D=C+R_n(C)+a.
-\]
+```
 
 The central carry constraint is
 
-\[
-\lfloor D/b^n\rfloor=d.                            \tag{6}
-\]
+```math
+\lfloor D/b^n\rfloor=d. \tag{6}
+```
 
 When (6) holds, the successor center is
 
-\[
+```math
 \boxed{C'=D\bmod b^n+\delta h'_m b^n,
-\qquad n'=n+\delta.}                               \tag{7}
-\]
+\qquad n'=n+\delta.} \tag{7}
+```
 
 The outgoing central carry supplies the high periodic block. If the
 whole numeral overflows, the high periodic output shifts inward by
-one position. After retaining exactly \(kr\) periodic positions, its
+one position. After retaining exactly $kr$ periodic positions, its
 last output digit becomes the new leading center digit. Periodicity
-identifies that digit as \(h'_m\), proving (7). The empty center is
-included: \(b^0=1\), its remainder is zero, and (6) requires \(a=d\).
+identifies that digit as $h'_m$, proving (7). The empty center is
+included: $b^0=1$, its remainder is zero, and (6) requires $a=d$.
 
-Let \(H\) be the conventional high repeated block beginning at radial
-depth \(m\), and let \(L\) be the reversed low radial block beginning
-there. A closed outer cycle with total growth \(g\) must be repeated
-until the growth is a multiple of \(2r\) to seek a return adding the
+Let $H$ be the conventional high repeated block beginning at radial
+depth $m$, and let $L$ be the reversed low radial block beginning
+there. A closed outer cycle with total growth $g$ must be repeated
+until the growth is a multiple of $2r$ to seek a return adding the
 same number of blocks on each side. The smallest such repetition is
 
-\[
+```math
 t=\frac{2r}{\gcd(g,2r)},\qquad s=\frac{tg}{2r}.
-\]
+```
 
 The exact center target is then
 
-\[
-C_{\mathrm{final}}=H^s C L^s.                     \tag{8}
-\]
+```math
+C_{\mathrm{final}}=H^s C L^s. \tag{8}
+```
 
 Failure of one test of (8) does not exclude a return after a larger
 multiple, and a finite center-word enumeration does not cover arbitrary
@@ -214,17 +214,17 @@ because no compatible positive exterior cycle was found at any
 completed width.
 
 For a positive candidate, conversion to the polynomial verifier is
-direct. With \(q=b^{rk}\), \(\alpha=\operatorname{val}(H)/(b^r-1)\),
-and \(\beta=\operatorname{val}(L)/(b^r-1)\), the full word
-\(Y H^k C L^k X\) has coefficients
+direct. With $q=b^{rk}$, $\alpha=\operatorname{val}(H)/(b^r-1)$,
+and $\beta=\operatorname{val}(L)/(b^r-1)$, the full word
+$Y H^k C L^k X$ has coefficients
 
-\[
+```math
 \boxed{
 (Y+\alpha)b^{n+m}q^2
 +(C-\alpha b^n+\beta)b^m q
 +X-\beta b^m.
-}                                                  \tag{9}
-\]
+} \tag{9}
+```
 
 The existing exact periodic-polynomial verifier then checks every
 reversal, a common parameter domain, scaled closure, and
@@ -233,16 +233,16 @@ Lychrel certificate.
 
 ### 4.1 Positive control
 
-For binary constant interiors, take \(m=3\) and the two exterior states
+For binary constant interiors, take $m=3$ and the two exterior states
 
-\[
+```math
 A=((0),(1),0,5),\qquad B=((1),(0),5,6).
-\]
+```
 
 There are exact interface edges
-\(A\to B\) with \((\delta,q,c_0,d_0)=(0,1,0,1)\), and
-\(B\to A\) with \((1,0,1,0)\). Repeating this two-edge cycle twice
-maps the three-digit center \(101_2\) to \(1\,101\,0=11010_2\).
+$A\to B$ with $`(\delta,q,c_0,d_0)=(0,1,0,1)`$, and
+$B\to A$ with $(1,0,1,0)$. Repeating this two-edge cycle twice
+maps the three-digit center $101_2$ to $`1\,101\,0=11010_2`$.
 The polynomial verifier recovers the known four-step binary family.
 This checks that the center mechanism can accept a valid construction;
 constant interiors were excluded only from the new nonconstant search.
@@ -250,11 +250,11 @@ constant interiors were excluded only from the new nonconstant search.
 ## 5. Complete finite exclusions and explicit caps
 
 Each exact interface graph in this experiment has a saved integer rank
-\(R\) on its vertices with
+$R$ on its vertices with
 
-\[
+```math
 R(\text{target})>R(\text{source})
-\]
+```
 
 for every compatible edge. Summing around a purported closed walk is
 impossible. These finite rank certificates give acyclicity directly;
@@ -277,9 +277,9 @@ Unrestricted exterior graphs remain nonempty at every final frontier.
 Their emptiness after interface filtering cannot be propagated to
 wider boundaries without a new argument.
 
-To apply a completed width \(m\), both exterior boundary lengths must
-be at most \(m\) in **every recurring phase**. Absorb adjacent periodic
-digits into shorter boundaries until both have width \(m\), retaining
+To apply a completed width $m$, both exterior boundary lengths must
+be at most $m$ in **every recurring phase**. Absorb adjacent periodic
+digits into shorter boundaries until both have width $m$, retaining
 the global radial phases modulo three. Choose the family parameter
 large enough that both periodic regions still contain arbitrarily
 many complete periods. A genuine return would give a closed walk in

@@ -23,44 +23,46 @@ No literature novelty or decimal Lychrel existence is claimed.
 
 Use the [original folded automaton](core-return-automaton.md) for
 
-$$
+```math
 F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw,
-$$
+```
 
 with both intermediate maps defined at their specified widths. Its state
 is
 
-$$
+```math
 s=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R),
-$$
+```
 
-where $p,t\in\{0,\ldots,b-1\}$ and the other eight entries are bits.
+where $`p,t\in\{0,\ldots,b-1\}`$ and the other eight entries are bits.
 Write $M=b-1$. For new low and high core digits $x,\bar x$, an edge must
 satisfy
 
-$$
+```math
 \begin{aligned}
 z_L&=x+\bar x+c_L-bc'_L,&z_R&=x+\bar x+c'_R-bc_R,\\
 f_L&=z_L+z_R+d_L-bd'_L,&f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&y_R&=f_L+t+e'_R-be_R,\\
 p&=y_L+y_R+h_L-bh'_L,&\bar x&=y_L+y_R+h'_R-bh_R.
-\end{aligned}                                                   \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
 Every displayed $x,z,f,y$ quantity is a digit. Primed carries are bits.
 The new state is
-$(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R)$.
+$`(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R)`$.
 We eliminate choices from the last pair of equations toward the first.
 
 ## 2. The digit-difference lemma
 
 Suppose digits $u,v$ satisfy
 
-$$u-v=a-a'-b(c'-c),\qquad a,a',c,c'\in\{0,1\}.$$
+```math
+u-v=a-a'-b(c'-c),\qquad a,a',c,c'\in\{0,1\}.
+```
 
-If $c'\ne c$, the digit bound $|u-v|\le M$ forces the small carry
+If $c'\ne c$, the digit bound $`|u-v|\le M`$ forces the small carry
 difference to cancel one unit of the base term. Consequently
-$\{u,v\}=\{0,M\}$ and $u+v=M$. Thus, when the sum is not $M$,
+$`\{u,v\}=\{0,M\}`$ and $u+v=M$. Thus, when the sum is not $M$,
 the outgoing carry on the left equals the incoming carry on the right.
 
 When the sum is $M$, the alternative $c'=1-c$ can be legal only when
@@ -75,9 +77,11 @@ digit is now unrestricted.
 
 ## 3. The h layer has two ordinary choices or one boundary choice
 
-Put $A=p-h_L\in[-1,M]$ and $S_y=y_L+y_R$. Equation (1) gives
+Put $`A=p-h_L\in[-1,M]`$ and $`S_y=y_L+y_R`$. Equation (1) gives
 
-$$S_y=A+bh'_L,\qquad \bar x=A+b(h'_L-h_R)+h'_R.$$
+```math
+S_y=A+bh'_L,\qquad \bar x=A+b(h'_L-h_R)+h'_R.
+```
 
 The complete possibilities are:
 
@@ -87,7 +91,7 @@ The complete possibilities are:
 | $A=-1$ | 1 | $h_R$ | $M$ |
 | $A=M$ | 0 | $h_R$ | $M$ |
 
-For the first row, changing $h'_L-h_R$ away from zero would put
+For the first row, changing $`h'_L-h_R`$ away from zero would put
 $\bar x$ outside the digit range. The endpoint rows follow by the same
 inequality, using $0\le S_y\le2M$. In particular, the ordinary row
 never has $S_y=M$.
@@ -96,31 +100,31 @@ never has $S_y=M$.
 
 Adding the two $y$ equations yields
 
-$$
+```math
 S_y=2(f_L+t)+e_L+e'_R-b(e'_L+e_R).
-$$
+```
 
 For each choice of $e'_L$, parity fixes
 
-$$
-e'_R=(S_y-e_L+b(e'_L+e_R))\bmod2.                         \tag{2}
-$$
+```math
+e'_R=(S_y-e_L+b(e'_L+e_R))\bmod2. \tag{2}
+```
 
 The difference lemma gives the choices
 
-$$
+```math
 e'_L=e_R,
 \quad\text{and additionally }e'_L=1-e_R
-\text{ only if }S_y=M\text{ and }e_L\ne e_R.               \tag{3}
-$$
+\text{ only if }S_y=M\text{ and }e_L\ne e_R. \tag{3}
+```
 
 For each choice,
 
-$$
-f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t                     \tag{4}
-$$
+```math
+f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t \tag{4}
+```
 
-is forced. Check $f_L,y_L,y_R$ as digits. The numerator in (4) is even
+is forced. Check $`f_L,y_L,y_R`$ as digits. The numerator in (4) is even
 by (2).
 
 In even bases the base term in (2) disappears. It must be retained in
@@ -133,34 +137,36 @@ together.
 
 ## 5. The d/c layers contribute at most two choices
 
-Let $D=f_L-d_L\in[-1,M]$ and $S_z=z_L+z_R$. From (1),
+Let $`D=f_L-d_L\in[-1,M]`$ and $`S_z=z_L+z_R`$. From (1),
 
-$$S_z=D+bd'_L,\qquad f_R=D+b(d'_L-d_R)+d'_R.$$
+```math
+S_z=D+bd'_L,\qquad f_R=D+b(d'_L-d_R)+d'_R.
+```
 
 The digit range of $f_R$ forces
 
-$$
+```math
 d'_L=\begin{cases}
 1,&D=-1,\\
 0,&D=M,\\
 d_R,&0\le D\le b-2.
-\end{cases}                                                \tag{5}
-$$
+\end{cases} \tag{5}
+```
 
 Thus $S_z$ is fixed before either remaining branch is chosen. Adding
 the $z$ equations gives
 
-$$
+```math
 c'_R=(S_z-c_L+b(c'_L+c_R))\bmod2,\qquad
-x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x.                 \tag{6}
-$$
+x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \tag{6}
+```
 
-The difference lemma gives $c'_L=c_R$, with one extra choice
-$c'_L=1-c_R$ only when $S_z=M$ and $c_L\ne c_R$.
+The difference lemma gives $`c'_L=c_R`$, with one extra choice
+$`c'_L=1-c_R`$ only when $S_z=M$ and $`c_L\ne c_R`$.
 
 If $S_z\ne M$, only one $c'_L$ is possible, and $d'_R$ may be either
 bit subject to $f_R$ being a digit. If $S_z=M$, the expression
-$f_R=M+d'_R-bd_R$ forces $d'_R=d_R$, and only $c'_L$ can branch.
+$`f_R=M+d'_R-bd_R`$ forces $`d'_R=d_R`$, and only $c'_L$ can branch.
 Again the branches are mutually exclusive. This gives at most two
 continuations for each surviving $h/e$ choice, hence at most four edges.
 
@@ -172,13 +178,13 @@ equation in (1). No carry or core digit has been omitted.
 
 The even-center condition remains exactly
 
-$$
+```math
 x=\bar x,\quad(c'_L,c'_R)=(c_R,c_L),\quad
 (d'_L,d'_R)=(d_R,d_L),\quad e'_L=e'_R,\quad h'_L=h'_R.
-$$
+```
 
-At an odd center, put $y=2t+e_L-be_R$ and require
-$c_L=c_R$, $d_L=d_R$, $0\le y<b$, and $2y+h_L-bh_R=p$.
+At an odd center, put $`y=2t+e_L-be_R`$ and require
+$`c_L=c_R`$, $`d_L=d_R`$, $`0\le y<b`$, and $`2y+h_L-bh_R=p`$.
 The recurrence changes neither center condition nor any width constraint.
 The four initialization states are
 [the previously proved all-base formulas](core-base-arithmetic.md#2-four-initial-states-in-every-base).

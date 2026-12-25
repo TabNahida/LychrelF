@@ -73,47 +73,47 @@ digit bounds are imposed.
 Let x be the column `(p,t)`. Every fixed-carry edge has the same linear
 part
 
-\[
+```math
 M=\begin{pmatrix}-3/4&-1/2\\1/2&-1\end{pmatrix},
 \qquad M^2+\tfrac74M+I=0.
-\]
+```
 
 It preserves the positive quadratic form
 
-\[
+```math
 Q(u,v)=4u^2-2uv+4v^2.
-\]
+```
 
 Write A for the early self-loop and B for the terminal self-loop. Their
 affine maps and fixed points are
 
-\[
+```math
 \begin{aligned}
 A(x)&=Mx+((b-1)/2,b-1)^T,&
 f_A&=(2(b-1)/15,8(b-1)/15)^T,\\
 B(x)&=Mx+(3(b-1)/2,0)^T,&
 f_B&=(4(b-1)/5,(b-1)/5)^T.
 \end{aligned}
-\]
+```
 
 The early prefix at depth one is
 `p=(b-2)/16, t=(5b-2)/8`. Its unchanged suffix has even-center functional
 
-\[
+```math
 L_A(p,t,b)=\frac{30233p+4678t-4814b+41294}{16384}.
-\]
+```
 
 After n extra A traversals, the center residual is
 
-\[
+```math
 R_A(n,b)=\frac{C_nb+D_n}{262144\,4^n}.
-\]
+```
 
 Both numerator sequences obey
 
-\[
+```math
 X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n,
-\]
+```
 
 with initial pairs
 
@@ -131,25 +131,25 @@ proves the recurrence at every index.
 
 At terminal depth seven the prefix is
 
-\[
+```math
 p=\frac{50769b-123682}{65536},\qquad
 t=\frac{9461b-27242}{32768}.
-\]
+```
 
 The final B edge has center residual
 
-\[
+```math
 L_B(p,t,b)=-\tfrac74p-\tfrac12t+\tfrac32(b-1).
-\]
+```
 
 It vanishes at `f_B`. After n extra B traversals, the residual is again
 `(C_n b+D_n)/(262144*4^n)`, but now
 
-\[
+```math
 X_{n+2}=-7X_{n+1}-16X_n,
 \qquad (C_0,D_0)=(-11,581526),\quad
 (C_1,D_1)=(99709,-2121594).
-\]
+```
 
 The lower order follows because the functional annihilates the fixed
 affine part. The validator checks this as a row-operator identity, not
@@ -163,36 +163,36 @@ center base requires `C_n | D_n`.
 
 Centering the early prefix at `f_A` gives the coefficient matrix
 
-\[
+```math
 F=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},
 \qquad
 F^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.
-\]
+```
 
 The columns multiply b and one. The suffix functional at the fixed
 point is `(107b+2173)/1024`. Its row on `(p,t)` has dual norm one for
 the inverse of Q. With `E=4^n`, put
 
-\[
+```math
 U=C_n-27392E,\qquad V=D_n-556288E.
-\]
+```
 
 The row `(U,V)F^{-1}` is `262144 E` times the evolving centered suffix
 row `ell_A M^n`, where ell_A is the row on `(p,t)` in L_A. The dual
 quadratic form therefore gives
 
-\[
+```math
 4r_1^2+2r_1r_2+4r_2^2=15\,(262144)^2 E^2,
 \quad (r_1,r_2)=(U,V)F^{-1}.
-\]
+```
 
 Expanding, clearing denominators, and dividing the common integer
 factor yields the exact all-index conic
 
-\[
+```math
 38C^2-29CD+8D^2+14050560CE-8106240DE
  +2008578457600E^2=0. \tag{1}
-\]
+```
 
 The constant is `2^16*5^2*11*13*8573`. If `C | D`, equation (1) and
 oddness imply `C | 5^2*11*13*8573`.
@@ -214,9 +214,9 @@ Two further exact restrictions remove factors:
 Thus C is a signed divisor of 715. Combining this with `C=5 mod8`
 leaves exactly
 
-\[
+```math
 C_n\in\{-715,-11,5,13\}. \tag{2}
-\]
+```
 
 The complete eight-state orbit of `(C_n,C_(n+1),C_(n+2))` modulo 17
 contains none of the targets -715, 5, or 13. Only -11 remains.
@@ -225,27 +225,27 @@ contains none of the targets -715, 5, or 13. Only -11 remains.
 
 Let
 
-\[
+```math
 T=\begin{pmatrix}0&1&0\\0&0&1\\64&12&-3\end{pmatrix},
 \quad v=(-11,85629,1044293)^T,\quad \ell=(1,0,0).
-\]
+```
 
 Modulo three the initial vector is `(1,0,2)` and T rotates its
 coordinates. Thus `C_n=-11` requires `n=0 mod3`. Exact multiplication
 gives
 
-\[
+```math
 T^3=I+3B,\quad
 B=\begin{pmatrix}21&4&-1\\-64&9&7\\448&20&-12\end{pmatrix},
 \quad \ell Bv=-702008=1\pmod3.
-\]
+```
 
 For any odd prime p, integer matrix B, row ell, and vector v with
 `ell*B*v` nonzero modulo p, the binomial theorem gives
 
-\[
+```math
 v_p\bigl(\ell((I+pB)^k-I)v\bigr)=1+v_p(k),\qquad k>0. \tag{3}
-\]
+```
 
 The first term is `pk*ell*B*v`. For each j at least two, the identity
 `j*binom(k,j)=k*binom(k-1,j-1)` bounds the jth term's valuation below
@@ -255,9 +255,9 @@ all positive k, including k=1 with an empty higher sum.
 
 Applying it here proves the stronger identity
 
-\[
+```math
 \boxed{v_3(C_n+11)=v_3(n)\quad(n>0).}
-\]
+```
 
 The other residue classes have valuation zero by the three-state orbit.
 Consequently C_n equals -11 only at n=0. Combining with (2) excludes
@@ -268,14 +268,14 @@ every positive early-loop insertion in every integer base.
 For the terminal quadratic recurrence, direct initial computation and
 one recurrence substitution give, for every n,
 
-\[
+```math
 \begin{aligned}
 C_nD_{n+1}-C_{n+1}D_n
  &=-2^{20}\cdot3\cdot5^2\cdot11\cdot67\cdot16^n,\\
 C_{n+1}^2+7C_nC_{n+1}+16C_n^2
  &=2^{21}\cdot3\cdot1579\cdot16^n.
 \end{aligned} \tag{4}
-\]
+```
 
 If `C_n | D_n`, the odd number C_n divides `3*5^2*11*67` by the
 first identity. Modulo three, the pair `(C_n,C_(n+1))` is constantly
@@ -284,9 +284,9 @@ identity would make a square congruent to `32*16^n mod67`. This is
 impossible: `32^33=66 mod67`, while `16^n` is a nonzero square.
 Thus C_n divides 275. Its residue five modulo eight leaves
 
-\[
+```math
 C_n\in\{-275,-11,5\}.
-\]
+```
 
 The constant residue one modulo three excludes 5. The complete
 eight-state orbit modulo 17 excludes -275 and permits -11 only at
@@ -294,17 +294,17 @@ indices `n=0 mod8`.
 
 For `T=((0,1),(-16,-7))`, exact multiplication gives
 
-\[
+```math
 T^8=I+17B,\qquad
 B=\begin{pmatrix}3071&1561\\-24976&-7856\end{pmatrix}.
-\]
+```
 
 For `v=(-11,99709)^T` and `ell=(1,0)`, the derivative `ell*B*v`
 is three modulo 17. Equation (3) proves
 
-\[
+```math
 v_{17}(C_{8k}+11)=1+v_{17}(k)\quad(k>0).
-\]
+```
 
 The target -11 cannot recur at positive indices. Both terminal and
 early cases therefore have the unique integer-center index n=0, where
@@ -318,21 +318,21 @@ depth seven, retaining the original A traversal and final B edge.
 The bridge from A to B has five edges and affine map
 `F_bridge(x)=M^5*x+d`. Relative to the two fixed points, write
 
-\[
+```math
 u=x_0-f_A=
 \binom{7b/960-71/480}{-61b/480-67/240},
 \quad
 g=F_{bridge}(f_A)-f_B=
 \binom{-83b/768-853/768}{65b/384-137/384}.
-\]
+```
 
 The terminal functional vanishes at f_B. Consequently the full residual
 has the exact identity
 
-\[
+```math
 \boxed{R(n,m)=\ell M^{n+m+5}u+\ell M^m g,\qquad
 \ell=(-7/4,-1/2).} \tag{5}
-\]
+```
 
 This is proved by substituting `A^n(x_0)=f_A+M^n*u` into the bridge,
 then applying `B^m(x)=f_B+M^m(x-f_B)`. It is an all-index algebraic

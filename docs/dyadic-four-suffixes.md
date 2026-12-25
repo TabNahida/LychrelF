@@ -81,7 +81,9 @@ Let `(d0,e0)` be the all-zero free-bit offset and let `v_i` be the
 change caused by setting only free bit i. Then the exact set of forms,
 with multiplicity, is the formal product
 
-$$X^{d_0}Y^{e_0}\prod_i(1+X^{v_{i,1}}Y^{v_{i,2}}).$$
+```math
+X^{d_0}Y^{e_0}\prod_i(1+X^{v_{i,1}}Y^{v_{i,2}}).
+```
 
 Negative exponents are allowed; this is a finite Laurent polynomial.
 Start with one copy of `(d0,e0)` and replace the count table N at each
@@ -110,16 +112,22 @@ center forms are not assumed to have equal digit feasibility.
 
 Write
 
-$$H=4a^2+2ac+4c^2,\quad J=15d+2a+8c,\quad K=15e-2a-8c.$$
+```math
+H=4a^2+2ac+4c^2,\quad J=15d+2a+8c,\quad K=15e-2a-8c.
+```
 
 The preserved quadratic norm about the early-loop fixed point gives
 the necessary center inequality
 
-$$(Jb+K)^2/225-(H/15)(8b^2+29b+38)/120\le0.$$
+```math
+(Jb+K)^2/225-(H/15)(8b^2+29b+38)/120\le0.
+```
 
 Multiplying by 1800 leaves the integer quadratic
 
-$$N(b)=(8J^2-8H)b^2+(16JK-29H)b+(8K^2-38H)\le0.\tag{1}$$
+```math
+N(b)=(8J^2-8H)b^2+(16JK-29H)b+(8K^2-38H)\le0.\tag{1}
+```
 
 For every form with positive leading coefficient, the certificate saves
 an integer B such that N(B+1)>0 and N'(B+1)>0. The leading coefficient
@@ -131,7 +139,9 @@ For three-edge forms the largest B is 169; for four-edge forms it is
 852. In either case the [exact chain theorem](dyadic-chain-acceleration.md)
 then supplies every legal base `b=2 modulo 16` and its maximum index
 
-$$n_{\max}(b)=\left\lfloor\frac{v_2(8b^2+29b+38)-4}{2}\right\rfloor.$$
+```math
+n_{\max}(b)=\left\lfloor\frac{v_2(8b^2+29b+38)-4}{2}\right\rfloor.
+```
 
 The largest such index below 852 is three. All bases in the finite
 necessary range and their exact limits are saved. The center equation
@@ -145,7 +155,9 @@ For the forms with nonpositive leading norm coefficient, use the
 canonical center numerator pairs C_n,D_n from the short-suffix proof.
 Their recurrence is
 
-$$X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n.\tag{2}$$
+```math
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n.\tag{2}
+```
 
 Every canonical C_n is odd. The
 [all-length nondegeneracy theorem](dyadic-suffix-nondegeneracy.md)
@@ -185,7 +197,9 @@ the projected derivative at each anchor is a unit modulo three.
 The modulo-three sequence restricts a target to the anchor's residue
 class. The binomial lifting lemma gives
 
-$$v_3(c_{r+3t}-c_r)=1+v_3(t)\qquad(t>0).\tag{3}$$
+```math
+v_3(c_{r+3t}-c_r)=1+v_3(t)\qquad(t>0).\tag{3}
+```
 
 Thus a negative anchor excludes every nonnegative index in that class;
 a nonnegative anchor is the only possible occurrence. For indices

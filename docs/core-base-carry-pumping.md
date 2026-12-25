@@ -46,7 +46,7 @@ simple-cycle enumeration gives exactly six cycles:
 01100110
 ```
 
-Bits are ordered $(c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)$.
+Bits are ordered $`(c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)`$.
 Each cycle is rotated to any matching insertion state on each saved path.
 An even accepting edge is kept in the fixed suffix. Identical
 prefix/loop/suffix/carry-parity templates are merged. This gives 129
@@ -100,9 +100,9 @@ The first three added edges give the following states and exact domains:
 
 The fourth edge, back to `00001101`, requires the low digit
 
-$$
-x=\frac{-119b+62922}{65536}.                              \tag{1}
-$$
+```math
+x=\frac{-119b+62922}{65536}. \tag{1}
+```
 
 Its integrality refines the base domain to
 $b\equiv25862\pmod{65536}$, $b\ge25862$. But $x\ge0$ requires
@@ -116,33 +116,33 @@ more bases from the base-1286 symbolic prefix.
 After removing initial zero-state padding, all eight start with the
 carry path `10001110 -> 00001100`. At its final state,
 
-$$
+```math
 p_0=\frac{b-2}{16},\qquad t_0=\frac{5b-2}{8},\qquad
-b\equiv2\pmod{16},\quad b\ge2.                           \tag{2}
-$$
+b\equiv2\pmod{16},\quad b\ge2. \tag{2}
+```
 
 Repeat the carry self-loop `00001100`. Write $c=b-1$. Its exact
 digit-coordinate map is
 
-$$
-p'=\frac{2c-3p-2t}{4},\qquad t'=c+\frac p2-t.             \tag{3}
-$$
+```math
+p'=\frac{2c-3p-2t}{4},\qquad t'=c+\frac p2-t. \tag{3}
+```
 
 Its fixed point is $(2c/15,8c/15)$. With
 $u=p-2c/15$, $v=t-8c/15$, equation (3) becomes
 
-$$
+```math
 \binom{u'}{v'}=
 \frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}
 \binom uv.
-$$
+```
 
 The positive definite form $Q(u,v)=4u^2-2uv+4v^2$ is preserved.
 At the initial state (2), direct substitution gives
 
-$$
-\boxed{Q(u,v)=\frac{8c^2+45c+75}{120}.}                    \tag{4}
-$$
+```math
+\boxed{Q(u,v)=\frac{8c^2+45c+75}{120}.} \tag{4}
+```
 
 Unlike a claim about the entire carry graph, this is a genuine invariant
 for this specified fixed-carry self-loop. The three fixed suffixes produce
@@ -177,8 +177,8 @@ suffix continues through the remaining two:
 | 3 | `00101110` | $(13p-66t+66c+64)/64$ | $(33p-10t+42c-32)/32$ |
 | 4 | `00011100` | $(-171p+238t-238c)/256$ | $(-119p-26t+26c+128)/128$ |
 
-Denote these coordinates by $p_j,t_j$. At step two the odd-center
-expression is $4t_2-p_2-3c-1=(-61p+34t-34c)/16$. The high digit
+Denote these coordinates by $`p_j,t_j`$. At step two the odd-center
+expression is $`4t_2-p_2-3c-1=(-61p+34t-34c)/16`$. The high digit
 of step four is $(13p-66t+66c)/64$, so subtracting it from $p_4$
 gives $(-223p+502t-502c)/256$. Setting these expressions to zero
 gives the displayed necessary equalities. These calculations use the
@@ -190,36 +190,36 @@ eliminates the intermediate digit variables.
 The first equality becomes $7u+2v=0$, hence $Q=60u^2$.
 Set $K=15p-2c$, an integer. Equation (4) then gives
 
-$$
+```math
 32K^2=8c^2+45c+75,
-$$
+```
 
 or, after completing a square,
 
-$$
-\boxed{(32K)^2-(16c+45)^2=375.}                           \tag{5}
-$$
+```math
+\boxed{(32K)^2-(16c+45)^2=375.} \tag{5}
+```
 
-Put $Y=16c+45=16b+29>0$. The two positive integers
-$|32K|-Y$ and $|32K|+Y$ multiply to 375. Their difference $2Y$ is
+Put $`Y=16c+45=16b+29>0`$. The two positive integers
+$`|32K|-Y`$ and $`|32K|+Y`$ multiply to 375. Their difference $2Y$ is
 at most $375-1=374$, so $Y\le187$ and $b\le9$.
 The progression in (2) then leaves only $b=2$.
 
 ### 4.2. The two-edge odd suffix: a norm bound
 
 The second equality becomes $-61u+34v=24c$. The inverse matrix of
-$Q$ is $\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}$,
+$Q$ is $`\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}`$,
 so Cauchy--Schwarz in this quadratic form gives
 
-$$
+```math
 (-61u+34v)^2\le1024Q(u,v).
-$$
+```
 
 Using (4) and dividing by 512 yields
 
-$$
-119c^2-90c-150\le0.                                      \tag{6}
-$$
+```math
+119c^2-90c-150\le0. \tag{6}
+```
 
 At $c=2$ the left side is positive and it is strictly increasing for
 $c\ge2$. Since $c$ is a positive integer, only $c=1$, or $b=2$,
@@ -230,15 +230,15 @@ can remain.
 The third equality becomes $-223u+502v=264c$. Its squared dual norm
 is 65536, so
 
-$$
+```math
 (-223u+502v)^2\le65536Q(u,v).
-$$
+```
 
 Substitution and division by 512 give
 
-$$
-15311c^2-5760c-9600\le0.                                 \tag{7}
-$$
+```math
+15311c^2-5760c-9600\le0. \tag{7}
+```
 
 Again the expression is positive at $c=2$ and increases thereafter.
 Only $b=2$ can remain.

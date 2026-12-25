@@ -30,41 +30,41 @@ The finite automaton developed here remains the underlying proof model.
 
 Fix a base $b\ge2$, a prefix width $a\ge2$, and
 
-$$
+```math
 C=b^{a-1},\qquad D=b^a.
-$$
+```
 
-The values $u,p$ represent canonical width-$a$ words $U,P$; the values
+The values $u,p$ represent canonical width-$`a`$ words $U,P$; the values
 $v,t$ represent fixed-width words $V,Q$ of widths $a-1,a$, permitting
 leading zeros in those suffix words. The outer equations are
 
-$$
+```math
 \begin{aligned}
 p&=u+1+b\operatorname{rev}_{b,a-1}(v),\\
 t&=v+\operatorname{rev}_{b,a}(u),\\
 p+\operatorname{rev}_{b,a}(t)+1&=b(u+1),\\
 \operatorname{rev}_{b,a}(p)+\operatorname{rev}_{b,a}(u)&=D.
-\end{aligned}                                                    \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
-The domain is $C\le u,p<D$, $0\le v<C$, and $0\le t<D$.
+The domain is $`C\le u,p<D`$, $`0\le v<C`$, and $`0\le t<D`$.
 As established by digit complementation in the preceding note,
 
-$$
-p=D+C-1-u.                                                       \tag{2}
-$$
+```math
+p=D+C-1-u. \tag{2}
+```
 
 Substituting this into the third equation gives
 
-$$
-\operatorname{rev}_{b,a}(t)=(b+1)u+b-D-C.                         \tag{3}
-$$
+```math
+\operatorname{rev}_{b,a}(t)=(b+1)u+b-D-C. \tag{3}
+```
 
 Its value is less than $D$, so
 
-$$
+```math
 u<\frac{2D+C-b}{b+1}<2C.
-$$
+```
 
 Together with $u\ge C$, this proves that **every admissible $U$ starts
 with digit one**. Equation (2) then proves that $P$ starts with $b-1$.
@@ -73,13 +73,13 @@ This conclusion is independent of the width or any finite search.
 It suffices to recognize the following three integer equations, with their
 stated widths:
 
-$$
-\begin{aligned}
-2u+b\operatorname{rev}_{b,a-1}(v)&=D+C-2,                         \tag{4}\\
-t&=v+\operatorname{rev}_{b,a}(u),                                \tag{5}\\
-(b+1)u-\operatorname{rev}_{b,a}(t)&=D+C-b.                        \tag{6}
-\end{aligned}
-$$
+```math
+\begin{align}
+2u+b\operatorname{rev}_{b,a-1}(v)&=D+C-2, \tag{4}\\
+t&=v+\operatorname{rev}_{b,a}(u), \tag{5}\\
+(b+1)u-\operatorname{rev}_{b,a}(t)&=D+C-b. \tag{6}
+\end{align}
+```
 
 Once these hold and $U$ begins with one, define $p$ by (2). It is canonical,
 and reversing its complemented digits gives the fourth equation of (1).
@@ -88,13 +88,13 @@ Equations (4) and (6) then recover the other outer equations exactly.
 ## 2. Reading mirrored words in the same direction
 
 Write the digits of $U$ **most significant first** as
-$A_0,A_1,\ldots,A_{a-1}$, with $A_0=1$. Read $V$ and $Q$ from their
+$`A_0,A_1,\ldots,A_{a-1}`$, with $A_0=1$. Read $V$ and $Q$ from their
 least significant ends:
 
-$$
+```math
 B_j=\text{digit }j\text{ of }V,\qquad
 Q_j=\text{digit }j\text{ of }Q.
-$$
+```
 
 Set $B_{a-1}=0$ because $V$ has width $a-1$. Reading $U$ forward and
 $V,Q$ backward aligns all three reversed-word relationships locally.
@@ -102,85 +102,85 @@ $V,Q$ backward aligns all three reversed-word relationships locally.
 ### 2.1. Carries for equation (4)
 
 Let $e_i$ be the ordinary least-first carries in (4). They satisfy
-$e_0=0$, $e_a=1$, and $e_i\in\{0,1,2\}$. The last bound follows because
+$e_0=0$, $e_a=1$, and $`e_i\in\{0,1,2\}`$. The last bound follows because
 at most two copies of one digit, one additional digit, and a carry of at
 most two are added in a column. Reverse their indexing:
 
-$$
+```math
 E_j=e_{a-j},\qquad E_0=1,\quad E_a=0.
-$$
+```
 
 The digits of $D+C-2$ below its highest digit are zero at the most
 significant column, $b-1$ in the middle columns, and $b-2$ at the last
 column. Thus
 
-$$
-2A_j+B_j+E_{j+1}=R_j+bE_j,                                     \tag{7}
-$$
+```math
+2A_j+B_j+E_{j+1}=R_j+bE_j, \tag{7}
+```
 
 where
 
-$$
+```math
 R_j=\begin{cases}
 0&j=0,\\
 b-1&1\le j\le a-2,\\
 b-2&j=a-1.
 \end{cases}
-$$
+```
 
 For $a=2$, there are no middle columns.
 
 ### 2.2. Carries for equation (5)
 
-Let $d_j\in\{0,1\}$ be the ordinary carries in the addition defining
-$t$. Its input width and output width are both $a$, so $d_0=d_a=0$.
+Let $`d_j\in\{0,1\}`$ be the ordinary carries in the addition defining
+$t$. Its input width and output width are both $a$, so $`d_0=d_a=0`$.
 With the aligned directions above, its columns are simply
 
-$$
-B_j+A_j+d_j=Q_j+bd_{j+1}.                                      \tag{8}
-$$
+```math
+B_j+A_j+d_j=Q_j+bd_{j+1}. \tag{8}
+```
 
 ### 2.3. Signed carries for equation (6)
 
-Let $u_i$ be the least-first digits of $u$, with $u_{-1}=u_a=0$.
+Let $u_i$ be the least-first digits of $u$, with $`u_{-1}=u_a=0`$.
 Equation (6) has column relation
 
-$$
-u_i+u_{i-1}-Q_{a-1-i}+f_i=K_i+bf_{i+1}.                       \tag{9}
-$$
+```math
+u_i+u_{i-1}-Q_{a-1-i}+f_i=K_i+bf_{i+1}. \tag{9}
+```
 
 Here $K_i$ are the digits of $D+C-b$. The boundary conditions are
-$f_0=f_a=0$: at the highest position, $A_0=1$ already accounts for its
-leading one. All intermediate $f_i$ lie in $\{-1,0,1\}$.
+$`f_0=f_a=0`$: at the highest position, $A_0=1$ already accounts for its
+leading one. All intermediate $f_i$ lie in $`\{-1,0,1\}`$.
 To verify that bound directly, assume it at the previous column. The raw
-quantity $u_i+u_{i-1}-Q_{a-1-i}+f_i-K_i$ is greater than $-2b$ and
+quantity $`u_i+u_{i-1}-Q_{a-1-i}+f_i-K_i`$ is greater than $-2b$ and
 less than $2b$; if it is a multiple of $b$, its quotient is therefore
 $-1$, zero, or one. The base case is $f_0=0$.
 
 Reverse the carry indexing:
 
-$$
+```math
 F_j=f_{a-j},\qquad F_0=F_a=0.
-$$
+```
 
 The most-significant inner digit of $D+C-b$ is zero, its middle digits
 are $b-1$, and its final digit is zero. Taking $A_a=0$, equation (9)
 becomes
 
-$$
-A_j+A_{j+1}-Q_j+F_{j+1}=S_j+bF_j,                              \tag{10}
-$$
+```math
+A_j+A_{j+1}-Q_j+F_{j+1}=S_j+bF_j, \tag{10}
+```
 
-where $S_0=S_{a-1}=0$ and $S_j=b-1$ in the middle.
+where $`S_0=S_{a-1}=0`$ and $S_j=b-1$ in the middle.
 
 ## 3. The finite transducer
 
 A state is the four-tuple
 
-$$
+```math
 (A,E,d,F)\in\{0,\ldots,b-1\}\times\{0,1,2\}
                   \times\{0,1\}\times\{-1,0,1\}.
-$$
+```
 
 There are at most $18b$ states. Start with $(1,1,0,0)$ and apply exactly
 one special first-column transition. Subsequently use any number of
@@ -190,12 +190,12 @@ state.
 For the special transition set $R=S=0$; for every middle transition set
 $R=S=b-1$. From $(A,E,d,F)$:
 
-1. Choose $E'\in\{0,1,2\}$ and define
-   $B=R+bE-2A-E'$. Reject unless $0\le B<b$.
+1. Choose $`E'\in\{0,1,2\}`$ and define
+   $B=R+bE-2A-E'$. Reject unless $`0\le B<b`$.
 2. Compute $(d',Q)$ by division with remainder:
-   $B+A+d=bd'+Q$, $0\le Q<b$.
-3. Choose $F'\in\{-1,0,1\}$ and define
-   $A'=S+bF-A+Q-F'$. Reject unless $0\le A'<b$.
+   $B+A+d=bd'+Q$, $`0\le Q<b`$.
+3. Choose $`F'\in\{-1,0,1\}`$ and define
+   $A'=S+bF-A+Q-F'$. Reject unless $`0\le A'<b`$.
 4. Move to $(A',E',d',F')$. The transition emits the derived $B,Q$
    digits and advances to the next $U$ digit $A'$.
 
@@ -209,21 +209,21 @@ Equation (8) gives $Q=A+d$. Equation (10) becomes
 $0=bF+d$, which, within the carry ranges, requires $F=d=0$.
 Equation (7) then becomes
 
-$$
-2A=b-2+bE.                                                       \tag{11}
-$$
+```math
+2A=b-2+bE. \tag{11}
+```
 
 Consequently the accepting states are precisely
 
-$$
+```math
 (b-1,1,0,0)
-$$
+```
 
 in every base, and also
 
-$$
+```math
 (b/2-1,0,0,0)
-$$
+```
 
 when the base is even. A state must of course be reachable from the
 special first transition before it contributes an accepted word.
@@ -254,41 +254,41 @@ and its canonical one-digit $u=1$ produces $p=2$, which does not fit.
 The automaton gives a universal obstruction stronger than a finite list
 of unsuccessful odd bases. Let
 
-$$
+```math
 T=(b-1,1,0,0)
-$$
+```
 
 be the accepting state present in every base. Consider any middle-column
 transition from $(A,E,d,F)$ to $T$. Its target has $A'=b-1$, $E'=1$,
 $d'=0$, and $F'=0$. The transition equations reduce to
 
-$$
+```math
 B=b-2+bE-2A,\qquad Q=B+A+d,\qquad
 b-1=b-1+bF-A+Q.
-$$
+```
 
 The last equation says $Q=A-bF$. Because both $A$ and $Q$ are legal
-digits, $F=1$ would make $Q<0$, while $F=-1$ would make $Q\ge b$.
+digits, $F=1$ would make $`Q<0`$, while $F=-1$ would make $Q\ge b$.
 Therefore $F=0$ and $Q=A$. The addition equation then gives $B+d=0$;
 both terms are nonnegative, so $B=d=0$. Substituting into the first
 equation gives
 
-$$
+```math
 2A=b-2+bE.
-$$
+```
 
 Thus **every predecessor of $T$ is itself an accepting state**. When
 $b$ is odd, the only solution in the state ranges is $A=b-1,E=1$:
-$E=0$ gives a nonintegral $A$, and $E=2$ gives $A>b-1$.
+$E=0$ gives a nonintegral $A$, and $E=2$ gives $`A>b-1`$.
 Consequently the only possible predecessor of $T$ in an odd base is $T$
 itself.
 
 The special initial transition cannot enter $T$ either. Its initial
 state is $(1,1,0,0)$, and specifying $E'=1,F'=0$ gives
 
-$$
+```math
 B=b-3,\qquad Q=b-2,\qquad A'=b-3,
-$$
+```
 
 which disagrees with the required $A'=b-1$. For odd bases $b\ge3$
 these are the only possible derived digits; base two is outside this
@@ -304,9 +304,9 @@ though other known constructions prove Lychrel numbers in those bases.
 Combining this result with $3u\equiv1\pmod{b-1}$ from the preceding
 note yields the universal necessary base condition
 
-$$
+```math
 \boxed{b\equiv0\ \text{or}\ 2\pmod6.}
-$$
+```
 
 It is not sufficient: the complete graphs for bases such as 6, 8, and 12
 still have no accepted path. In an even base, the predecessor argument
@@ -347,12 +347,12 @@ followed by a self-loop emitting the maximum digit. Its last two states
 accept, and earlier states do not. The saved graph explicitly verifies
 these properties. Consequently its complete prefix language is
 
-$$
+```math
 \boxed{U=U_{\min}(b-1)^j,\qquad j\ge0.}
-$$
+```
 
 The other outer words are precisely the corresponding padding
-$(0^jV_{\min},P_{\min}0^j,(b-1)^jQ_{\min})$.
+$`(0^jV_{\min},P_{\min}0^j,(b-1)^jQ_{\min})`$.
 This proves that longer widths in these bases provide no new outer
 mechanism within this architecture. It upgrades the earlier bounded
 observation through width 16 for base 26 to an all-width classification.
@@ -365,13 +365,13 @@ The full reachable graph has 225 states. Exactly eight can reach an
 accepting state. Starting after the special transition, their unique path
 is
 
-$$
+```math
 \begin{aligned}
 (23,1,0,0)&\to(5,0,1,-1)\to(14,1,0,0)\\
 &\to(21,1,1,0)\to(10,0,1,-1)\to(6,0,0,-1)\\
 &\to(12,0,0,0)\to(25,1,0,0)\to(25,1,0,0)\to\cdots.
 \end{aligned}
-$$
+```
 
 The last two distinct states accept. Prepending the forced leading one,
 the digit labels before the self-loop are `1N5ELA6C`. The loop appends
@@ -451,9 +451,9 @@ possible core width.
 The normalized map removes matched leading `Z` and trailing `0` digits
 using the exact identity
 
-$$
+```math
 A_k(ZW0)=A_{k+1}(W).
-$$
+```
 
 A repeated remaining core with positive accumulated shell growth would
 therefore give an infinite growing orbit. Each core-map step represents
@@ -499,20 +499,20 @@ Sum-nine group: 091 181 271 361 451 541 631 721 811 901
 ```
 
 This grouping has an exact algebraic explanation. For a width-three core
-$W=[a,c,1]$ in base $b=36$,
+$`W=[a,c,1]`$ in base $b=36$,
 
-$$
+```math
 w=ab^2+cb+1,\qquad r=b^2+cb+a.
-$$
+```
 
 Substituting into the core-map central value gives
 
-$$
+```math
 \begin{aligned}
 z&=w-b^3+br+b-1\\
  &=b((b+1)(a+c)+1).
 \end{aligned}
-$$
+```
 
 Thus the central word depends only on $a+c$. All cores with the same sum
 have an identical full first successor $H_k$, and hence coalesce before

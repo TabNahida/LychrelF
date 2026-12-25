@@ -3373,29 +3373,29 @@ path table, including every odd and even center, supplies an unambiguous
 finite grammar. For each useful state, an integer numerator satisfies
 its exact counting equation over the denominator
 
-\[
+```math
 D(x)=1-x-x^{13}-x^{14}.
-\]
+```
 
 Checking all 48 polynomial identities, including terms above the discovery
 window, proves the full-language count
 
-\[
+```math
 T_{146}(x)=x^5/D(x).
-\]
+```
 
 The extra primitive branch yields the constructor
 
-\[
+```math
 K(C)=L\,145\,C\,0\,R,
 \quad L=(36,82,112,49,55,72),\quad R=(72,55,50,111,81,37).
-\]
+```
 
 With the shortest returning word $W=(36,10,92,9,37)$, every
 
-\[
+```math
 U_r=L\,145^{r+1}W0^{r+1}R,\quad r\ge0,
-\]
+```
 
 is a primitive core of width $19+2r$. Its first two digits `(36,82)`
 appear nowhere else, and its endpoint digits differ. Thus it has no
@@ -3422,18 +3422,18 @@ python3 scripts/validate_core_constructor_obstructions.py
 
 The [fixed-context proof](fixed-core-contexts.md) independently explains
 why the new branch preserves every core. It keeps a fixed width $k$ for
-both exterior words. If their values and reversals are $a,c,a^*,c^*$,
+both exterior words. If their values and reversals are $`a,c,a^*,c^*`$,
 and $p=b^k$, the two exact updates are
 
-\[
+```math
 (a,c)\mapsto((a+bc^*+1-p)/b,\ c+ba^*+b-1-(b-1)p)
-\]
+```
 
 and
 
-\[
+```math
 (a,c)\mapsto(a+c^*,\ c+a^*+1-p).
-\]
+```
 
 Starting at $(LM,0R)$, alternate these four times. Require every raw
 quotient to be integral, every result to fit its width, and the final
@@ -3472,10 +3472,10 @@ For the carry-coordinate recurrence in
 the linear part preserves $Q(p,t)=4p^2-2pt+4t^2$. The constant translation
 has coordinates $(C/4,D/4)$ with
 
-\[
+```math
 C=3h_L-4h'_R-2c_L-2c'_R-2d_L-e_L-e'_R,\qquad
 D=-2h_L-4d_L+4d'_R-2e_L-2e'_R.
-\]
+```
 
 Enumerating all 256 independent bit choices gives
 $\max Q(C/4,D/4)=40$, attained for example at $(C,D)=(-12,-8)$.
@@ -3572,11 +3572,11 @@ python3 scripts/validate_raw_plateau_acceptance.py
 The [base-146 context shell proof](base146-context-shell-families.md)
 combines the new returning cores with the previously verified outer
 words of widths 80,79,80,80. Their four shell identities are checked
-again directly. For each $r\ge0$, let $(C_0,C_1,C_2,C_3)$ be the
+again directly. For each $r\ge0$, let $`(C_0,C_1,C_2,C_3)`$ be the
 full context chain of $U_r$. With the verified shell words $U,V,P,Q$,
 the four ordinary phases are
 
-\[
+```math
 \begin{aligned}
 A(r,k)&=U\,145^k C_0 0^k V,\\
 H(r,k)&=P\,0^{k-1}C_1 145^{k-1}Q,\\
@@ -3584,7 +3584,7 @@ C(r,k)&=U\,145^k C_2 0^k V,\\
 J(r,k)&=P\,0^{k-1}C_3 145^{k-1}Q,
 \end{aligned}
 \quad r\ge0,\ k\ge1.
-\]
+```
 
 The four shell identities and the universal core certificate prove
 $A\to H\to C\to J\to A(r,k+1)$ on this one fixed parameter domain.
@@ -3598,7 +3598,7 @@ base-146 digit array and decimal integer encoding are preserved in the
 An independent implementation checks all four shell equations, eight
 context equations and final closure, the shortest core's four equations,
 20 sampled core transitions, and 60 ordinary digit-column transitions
-covering $r\in\{0,1,2,5,20\}$ and $k\in\{1,2,7\}$. These samples
+covering $`r\in\{0,1,2,5,20\}`$ and $`k\in\{1,2,7\}`$. These samples
 also check 120 value/reversal polynomial expressions. They check
 implementation; the all-parameter equations and unequal endpoints
 are the proof. Distinctness of all numerical tails and mathematical
@@ -3710,19 +3710,19 @@ The [new bound](quantitative-core-base-bounds.md) starts with the exact
 affine folded recurrence. Write its digit coordinates as
 `p=alpha*b+beta`, `t=gamma*b+delta`. Its linear part is
 
-\[
+```math
 A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix},\qquad
 Q(x,y)=4x^2-2xy+4y^2,\qquad Q(Av)=Q(v).
-\]
+```
 
 The full affine recurrence is not a Q invariant. Instead, all 256
 assignments of the translation's eight carry bits have squared Q-norm
 at most 40. Initial intercept norms are at most square root six.
 The triangle inequality gives the strict rational estimate
 
-\[
+```math
 \|(\beta_d,\delta_d)\|_Q < (5+13d)/2.
-\]
+```
 
 All coefficients are dyadic. The nonzero initial slope denominator
 has exponent s0=1 or 2, and each inward edge increases its exact
@@ -3737,10 +3737,10 @@ width n=2d+1 its magnitude is below 13d+8. For even width n=2m it is
 below 13m/2, using the last transition's offset bound four. Solving
 the nonzero affine center equation gives
 
-\[
+```math
 b<\begin{cases}(13n+3)2^n,&n\text{ odd},\\13n2^n,&n\text{ even}.
 \end{cases}
-\]
+```
 
 Initial padding-only states can be removed; monotonicity restores the
 same bound at the original width. This covers every exact returning
@@ -3774,9 +3774,9 @@ The [completion analysis](raw-plateau-completion.md) replaces capped
 suffix enumeration by an exact finite-width constraint problem. For a
 low-one word `W=bV+1`, one continuing map is
 
-\[
+```math
 H=V+R_m(V)+1<b^m,\qquad V'=H+R_m(H),\qquad F_b(W)=bV'+1.
-\]
+```
 
 Two standard column additions encode this map, retaining all leading
 zeros and the exact center. In base 1634, unsigned 12-bit variables
@@ -15314,7 +15314,7 @@ congruences in [one-run transport](one-run-transport.md) also explain
 why assuming equal outgoing carries discards examples. The base-44426
 control has a nonzero correction from two events at depth 6208.
 The [active-prime density argument](active-prime-density.md) removes
-gap assumptions when $p>2g$ and $\gcd(g,2^{p-g}-1)=1$. The independent
+gap assumptions when $`p>2g`$ and $\gcd(g,2^{p-g}-1)=1$. The independent
 check includes 24,840 finite edges and 152 further controls. A common
 factor outside that hypothesis and equality $p=2g$ need other ideas.
 
@@ -15481,7 +15481,7 @@ alternating overflows.
 
 The early growth argument used only bases near $8N^3$. Separating
 the two exponents in the reset argument gave the [dyadic estimate](dyadic-growth.md).
-Write $D=i+j+2$. If $2^j+2^m\le 2^D-b<2^{j+1}$ and
+Write $D=i+j+2$. If $`2^j+2^m\le 2^D-b<2^{j+1}`$ and
 $1\le m\le2i$, the rate is at least $2/(2D-m)$. For the explicit
 choice in that note this improves the one-pair estimate for
 $2^{D-2}-2D+4$ bases of bit length $D\ge5$. The finite inequalities

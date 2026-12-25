@@ -42,7 +42,7 @@ tail extinction and the third normalized reset remain open.
 Both 3 and 5 are units modulo N. Indeed the root coordinate 5/2 and
 critical coordinate -3/4 lie on the same multiplicative orbit, so they
 have the same gcd with N. Those gcds divide 5 and 3, respectively, and
-must both be one. The target hypothesis gives 3/5 in H=<g> and -1 in H.
+must both be one. The target hypothesis gives $3/5\in H=\langle g\rangle$ and $-1\in H$.
 Thus both signed roots occur in the critical orbit. Multiplication by
 g^P=-1 interchanges them, so their phases differ by P. Exactly one
 occurs among 0,...,P-1; write its coordinate as

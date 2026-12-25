@@ -1,11 +1,11 @@
 # Exactly three full traversals of the base-19 four-cycle are possible
 
-Use the retained-width auxiliary map \(Q\) in base 19. Suppose the
+Use the retained-width auxiliary map $Q$ in base 19. Suppose the
 first genuine radial pair remains 16, and the second pair follows
 
-\[
+```math
 24\longrightarrow25\longrightarrow27\longrightarrow32\longrightarrow24.
-\]
+```
 
 Across all finite source widths with two genuine radial pairs, a
 consecutive segment can traverse this four-cycle at most **three full
@@ -33,15 +33,15 @@ arbitrary persistent-head histories.
 
 Start with the width-nine low-first digit word
 
-\[
+```math
 [16,18,8,0,12,0,0,7,0].
-\]
+```
 
 Its second radial sums at times zero through twelve are
 
-\[
+```math
 25,27,32,24,25,27,32,24,25,27,32,24,25.
-\]
+```
 
 All thirteen states have head 16, so these are twelve actual consecutive
 cycle maps, closing three full traversals. The next two second sums
@@ -52,14 +52,14 @@ kernel ancestry is asserted.
 Additional actual witnesses attain eleven maps from initial second
 pair 27 and ten from 32. Their width-nine initial words are respectively
 
-\[
+```math
 [16,18,18,18,17,0,6,9,0],\qquad
 [16,18,18,3,7,0,2,14,0].
-\]
+```
 
-The width-seven word \([16,18,10,18,0,6,0]\) attains nine maps from
+The width-seven word $`[16,18,10,18,0,6,0]`$ attains nine maps from
 24. Its second sums are
-\(24,25,27,32,24,25,27,32,24,25\) before it leaves the cycle.
+$24,25,27,32,24,25,27,32,24,25$ before it leaves the cycle.
 These improve the frozen two-traversal control in
 [odd-persistent-head-second-pair.md](odd-persistent-head-second-pair.md).
 The new report retains every digit of all four trajectories through
@@ -69,12 +69,12 @@ their first head change, together with both addition-carry arrays.
 
 For sources with at least five genuine pairs, retain the prefix
 
-\[
+```math
 (16,X,A_2,A_3,A_4),\qquad
 X\in\{24,25,27,32\},\quad0\le A_i\le36.
-\]
+```
 
-This gives exactly \(4\cdot37^3=202{,}612\) vertices. There are no
+This gives exactly $4\cdot37^3=202{,}612$ vertices. There are no
 additional third-pair restrictions and no preceding-image assumption.
 An edge keeps all five output pairs and requires the output second
 pair to be the next phase of the displayed cycle.
@@ -85,9 +85,9 @@ six-bit summary convention of
 [the finite-tail closure lemma](critical-prefix-entry-languages.md),
 the low-first tails
 
-\[
+```math
 [0],\quad[0,10],\quad[1,18],\quad[18]
-\]
+```
 
 have constant summaries `000000`, `011011`, `100100`, `111111`.
 Consequently the union over these four summaries is exactly the
@@ -108,13 +108,13 @@ The resulting graph has exactly 210,826 edges and is acyclic. The
 report supplies one nonnegative integer rank for every vertex. Sinks
 have rank zero; every other rank satisfies
 
-\[
+```math
 r(v)=1+\max_{v\to w}r(w).
-\]
+```
 
 Thus ranks decrease strictly on every edge, and bound the number of
 remaining edges in any path. The largest ranks at initial phases
-\(24,25,27,32\) are respectively \(13,12,11,10\). The report also
+$24,25,27,32$ are respectively $13,12,11,10$. The report also
 retains abstract paths attaining these graph bounds; their complete
 temporal realizability is not claimed.
 
@@ -128,9 +128,9 @@ the width or value of its interior.
 
 For initial widths four through nine, the verifier checks every radial
 profile with the required first two pairs. It ranges over every other
-pair sum in \(0,\ldots,36\), and over every middle digit in
-\(0,\ldots,18\) when the width is odd. One legal digit splitting
-per profile suffices: \(N+R(N)\), hence its actual next \(Q\)
+pair sum in $0,\ldots,36$, and over every middle digit in
+$0,\ldots,18$ when the width is odd. One legal digit splitting
+per profile suffices: $N+R(N)$, hence its actual next $Q$
 word, depends only on these pair sums and the middle digit.
 
 This is exactly 112,560 profiles, with the following maximum numbers

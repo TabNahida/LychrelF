@@ -5,13 +5,13 @@
 Fix $b=2^m$ with $m\ge1$. There is a constructive set of ordinary
 Lychrel integers of each length $9+2k$ and $10+2k$, $k\ge0$.
 The two counts are the same number $N_m(k)$. At fixed $m$,
-$$
- N_m(k)=\Theta_m(\lambda_m^k).
-$$
+```math
+N_m(k)=\Theta_m(\lambda_m^k).
+```
 The exact growth factor of this construction satisfies
-$$
- \boxed{\displaystyle\lambda_m \sim 2^m\sqrt{2m}\quad (m\to\infty).}
-$$
+```math
+\boxed{\displaystyle\lambda_m \sim 2^m\sqrt{2m}\quad (m\to\infty).}
+```
 In fact $\lambda_m^2/4^m=2m+O(\log(m+1))$. Thus the lower
 growth factor per variable digit pair, divided by the base, is
 unbounded even for a construction with only $m+1$ additions before
@@ -34,7 +34,7 @@ Use the words $A_{k+2}$ and $D_{k+2}$ from the
 [power-of-two proof](power-of-two-family.md#2-the-complete-phase-words).
 Take a strip of $k$ opposite pairs immediately inside their first
 and last two digits. Keep the fixed core and ends. At time zero
-they are the words $A_2,D_2$ with the strip inserted. For the first
+they are the words $`A_2,D_2`$ with the strip inserted. For the first
 $m$ additions from either word there is no overflow. At each step
 the variable pairs in the **next** word have high digit zero and
 low digit $n=b-1$. This follows directly from the P, H and Q words
@@ -59,28 +59,28 @@ weighted graph exactly for this window. The derivation in Sections
 ## 3. Complementary incoming carries are forced
 
 At one depth of a closed walk, for times $i=0,\ldots,m-1$, let
-$c_i,C_i$ be the incoming and outgoing low carries. Write
-$H_i,h_i$ for the incoming and outgoing high carries. The outer cut
-stores $(c_i,h_i)$ and the next deeper cut $(C_i,H_i)$. Put
-$q_i=n+d_i$ for the actual sum of opposite digits. The output sum is
-$2q_i+c_i+H_i-b(C_i+h_i)$, giving
-$$
- d_{i+1}=2d_i + b(1-C_i-h_i) + c_i+H_i-1,\qquad d_m=0.
-$$
+$`c_i,C_i`$ be the incoming and outgoing low carries. Write
+$`H_i,h_i`$ for the incoming and outgoing high carries. The outer cut
+stores $`(c_i,h_i)`$ and the next deeper cut $`(C_i,H_i)`$. Put
+$`q_i=n+d_i`$ for the actual sum of opposite digits. The output sum is
+$`2q_i+c_i+H_i-b(C_i+h_i)`$, giving
+```math
+d_{i+1}=2d_i + b(1-C_i-h_i) + c_i+H_i-1,\qquad d_m=0.
+```
 Unroll this recurrence modulo $2^m$. The last term contributes
-$$
- \sum_{i=0}^{m-1}2^{m-1-i}(c_i+H_i-1)\equiv0\pmod{2^m}.
-$$
+```math
+\sum_{i=0}^{m-1}2^{m-1-i}(c_i+H_i-1)\equiv0\pmod{2^m}.
+```
 Its absolute value is at most $2^m-1$. Its first nonzero signed
 digit, if any, dominates all later terms. Hence
-**$H_i=1-c_i$ at every time**.
+**$`H_i=1-c_i`$ at every time**.
 
-If $d_i=0$, then $C_i=c_i,\ h_i=H_i$ and $d_{i+1}=0$.
-Otherwise both outgoing carries equal the indicator of $d_i>0$.
-Thus the nonzero times form an initial interval $[0,t)$, and
-$$
- d_i=b\sum_{j=i}^{t-1}(2h_j-1)2^{i-1-j}\quad(i<t).
-$$
+If $d_i=0$, then $`C_i=c_i,\ h_i=H_i`$ and $d_{i+1}=0$.
+Otherwise both outgoing carries equal the indicator of $`d_i>0`$.
+Thus the nonzero times form an initial interval $`[0,t)`$, and
+```math
+d_i=b\sum_{j=i}^{t-1}(2h_j-1)2^{i-1-j}\quad(i<t).
+```
 Conversely every such signed sum is an integer of absolute value
 strictly between zero and $b$, with sign determined by its first
 term. It gives the required outgoing carries for any incoming bits.
@@ -88,22 +88,22 @@ The lifetime $t=0$ means all deviations are zero.
 
 ## 4. A tree with a carried binary word
 
-Let $E$ be the subset of times for which $c_i=h_i$, and retain
+Let $E$ be the subset of times for which $`c_i=h_i`$, and retain
 the binary word $c$ of the low carries. These data recover $h$.
-Write $P_t=\{0,\ldots,t-1\}$. The edge rule is exactly
-$$
- E\subseteq P_t,\qquad E'=P_t\setminus E,\qquad
- c'=c\mathbin{\rm xor}E'.                                  \tag{1}
-$$
+Write $`P_t=\{0,\ldots,t-1\}`$. The edge rule is exactly
+```math
+E\subseteq P_t,\qquad E'=P_t\setminus E,\qquad
+c'=c\mathbin{\rm xor}E'. \tag{1}
+```
 Here xor flips the bits on the specified subset. Indeed at active
-times the next low bit $C_i=h_i$, so the new equality with
-$H_i=1-c_i$ holds precisely off $E$. At inactive times the bits
+times the next low bit $`C_i=h_i`$, so the new equality with
+$`H_i=1-c_i`$ holds precisely off $E$. At inactive times the bits
 were unequal and remain so. Conversely (1) realizes these choices
 and the signs of the preceding sum give the unique input label
-$$
- q_0=n+b\sum_{i<t}(2c'_i-1)2^{-1-i},\qquad
- w=b-|q_0-n|.                                                \tag{2}
-$$
+```math
+q_0=n+b\sum_{i<t}(2c'_i-1)2^{-1-i},\qquad
+w=b-|q_0-n|. \tag{2}
+```
 The edge weight $w$ counts ordered digit splits. The root is
 $(\varnothing,0)$. By uniqueness of the ordinary steps, closed
 walks with their splits count distinct words, as in the
@@ -116,17 +116,17 @@ the binomial tree with a single loop at the empty set. Indeed
 $T_0$ has only the loop. At stage $j$, the choice $t=j$ connects
 each old vertex to a distinct new leaf containing $j-1$. In the
 order of parents and their respective leaves the adjacency is
-$$
- T_j=\begin{pmatrix}T_{j-1}&I\\ I&0\end{pmatrix}.
-$$
+```math
+T_j=\begin{pmatrix}T_{j-1}&I\\ I&0\end{pmatrix}.
+```
 Use $T_j$ also for the matrix. Its positive eigenvalue with a
 positive eigenvector is $\rho_j$ given by
-$$
- \rho_0=1,\qquad \rho_j-\rho_j^{-1}=\rho_{j-1}.
-$$
+```math
+\rho_0=1,\qquad \rho_j-\rho_j^{-1}=\rho_{j-1}.
+```
 Indeed an eigenvector $v$ for the previous matrix gives
 $(v,v/\rho_j)$ for this one. Therefore
-$\rho_j^2=\rho_{j-1}^2+2-\rho_j^{-2}$. First $\rho_j^2\ge1+j$,
+$`\rho_j^2=\rho_{j-1}^2+2-\rho_j^{-2}`$. First $\rho_j^2\ge1+j$,
 then summation gives $\rho_j^2=2j+O(\log(j+1))$.
 
 The graph with the carry word is strongly connected. A move
@@ -142,11 +142,11 @@ with $\lambda_m$ the spectral radius of the weighted graph.
 ## 5. Matching the leading constant
 
 Every edge has weight at most $b$. Forgetting $c$ in a walk from a
-fixed vertex loses no path information, so $\lambda_m\le b\rho_m$.
+fixed vertex loses no path information, so $`\lambda_m\le b\rho_m`$.
 For $2\le s\le m$ we also have
-$$
- \lambda_m\ \ge\ b(1-2^{1-s})\,\rho_{m-s+1}.
-$$
+```math
+\lambda_m\ \ge\ b(1-2^{1-s})\,\rho_{m-s+1}.
+```
 
 Start at the empty set with a carry word whose first $s$ bits are
 zero followed by $s-1$ ones. This costs at most $2m$ initial moves.

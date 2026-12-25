@@ -78,7 +78,7 @@ The frozen classification includes digit legality and gives
     3/5 in <g>, 5 not in <g>.
 
 All prime divisors of N are at least thirteen and one modulo four.
-If e is the logarithm of 3/5 in <g>, even e gives odd relative root
+If $e$ is the logarithm of $3/5$ in $\langle g\rangle$, even $e$ gives odd relative root
 parity and odd e gives even relative root parity. The two critical
 sites are separated by P columns. Complementing the first site when
 necessary puts it in the critical-A orientation at relative phase zero.

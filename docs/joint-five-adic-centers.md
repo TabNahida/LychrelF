@@ -8,7 +8,9 @@ resultant theorem applied to every offset but retained a large fixed
 power of five. Here the common-zero classes of C,D are classified at
 every five-adic depth, and the necessary divisor bound improves to
 
-$$\boxed{C_{n,m}\mid5V_h.}\tag{1}$$
+```math
+\boxed{C_{n,m}\mid5V_h.}\tag{1}
+```
 
 The two directions remain terminal `(n,m)=(k,k+h)` and early
 `(n,m)=(k+h,k)`, with h,k nonnegative. No additional complete offset
@@ -18,22 +20,28 @@ There is a unique pair `(n_*,m_*)` in the five-adic integers Z_5 defined
 below. Put `s_*=n_*+m_*` and `eta=m_*-n_*`. For every e>=1 and every
 nonnegative n,m,
 
-$$\boxed{5^e\mid C_{n,m},D_{n,m}
+```math
+\boxed{5^e\mid C_{n,m},D_{n,m}
 \iff n\equiv n_*\pmod{5^{e-1}},\quad
-n+m\equiv s_*\pmod{5^e}.}\tag{2}$$
+n+m\equiv s_*\pmod{5^e}.}\tag{2}
+```
 
 Equivalently, with `v5(0)=infinity`,
 
-$$\boxed{v_5(\gcd(C_{n,m},D_{n,m}))
-=\min\{v_5(n-n_*)+1,\ v_5(n+m-s_*)\}.}\tag{3}$$
+```math
+\boxed{v_5(\gcd(C_{n,m},D_{n,m}))
+=\min\{v_5(n-n_*)+1,\ v_5(n+m-s_*)\}.}\tag{3}
+```
 
 For each fixed nonnegative h the exact maximum of this common valuation
 over all running indices k>=0 is
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 \mathcal T_h:&\quad 1+v_5(h-\eta),\\
 \mathcal E_h:&\quad 1+v_5(h+\eta).
-\end{aligned}\tag{4}$$
+\end{aligned}\tag{4}
+```
 
 The maxima are finite and attained. They concern a common prime-power
 divisor, not existence of an integer center or a Lychrel family.
@@ -42,12 +50,14 @@ The offset eta is exactly the terminal V-root in the class 3 modulo5;
 the early root is -eta, in the class 2 modulo5. Thus (4) can be computed
 using ordinary nonzero integers V_h:
 
-$$\max_k v_5(\gcd(C,D))=
+```math
+\max_k v_5(\gcd(C,D))=
 \begin{cases}
 1+v_5(V_h),&\mathcal T_h:\ h\equiv3\pmod5,\\
 1+v_5(V_h),&\mathcal E_h:\ h\equiv2\pmod5,\\
 1,&\text{otherwise}.
-\end{cases}\tag{5}$$
+\end{cases}\tag{5}
+```
 
 An integer center has C dividing D, so its C has the same five-adic
 valuation as this gcd. Formula (5) proves (1) when combined with the
@@ -69,7 +79,9 @@ D forms:
 
 Each coefficient of D-4C is divisible by five. Therefore
 
-$$E_{n,m}=\frac{D_{n,m}-4C_{n,m}}5$$
+```math
+E_{n,m}=\frac{D_{n,m}-4C_{n,m}}5
+```
 
 is an integer coefficient sequence with forms
 
@@ -85,20 +97,26 @@ joint transfer representation as C and D.
 
 Let
 
-$$U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},\quad
+```math
+U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},\quad
 W=\begin{pmatrix}0&1\\-16&-7\end{pmatrix},\quad
-v_0=(1,0,1)^T,\quad e_0=(1,0).$$
+v_0=(1,0,1)^T,\quad e_0=(1,0).
+```
 
 If F_C and F_E denote the displayed 2-by-3 form matrices, then
 
-$$C_{n,m}=e_0W^mF_CU^nv_0,\qquad
-E_{n,m}=e_0W^mF_EU^nv_0.$$
+```math
+C_{n,m}=e_0W^mF_CU^nv_0,\qquad
+E_{n,m}=e_0W^mF_EU^nv_0.
+```
 
 Normalize by the five-adic unit `4^(n+m)` and write
 
-$$A=U/4,\quad T=W/4,\quad
+```math
+A=U/4,\quad T=W/4,\quad
 \mathcal F(n,m)=\binom{c(n,m)}{e(n,m)}
-=4^{-n-m}\binom{C_{n,m}}{E_{n,m}}.$$
+=4^{-n-m}\binom{C_{n,m}}{E_{n,m}}.
+```
 
 The lowercase e(n,m) is a function, while e used as a congruence depth
 is a positive integer. The numeral base is still B. Multiplication by
@@ -110,20 +128,26 @@ For either matrix Z=A,T, let K=Z-I. These matrices have coefficients
 in Z_5, because only powers of four appear in their denominators.
 Exact calculation gives `K^2=0 modulo5`. Hence
 
-$$Z^5=(I+K)^5\equiv I+5K\pmod{25}.$$
+```math
+Z^5=(I+K)^5\equiv I+5K\pmod{25}.
+```
 
 Indeed, the remaining terms are `10K^2+10K^3+5K^4+K^5`.
 The first two are divisible by25, and `K^4,K^5` are themselves
 divisible by25. Induction by taking fifth powers now gives, for every
 r>=1,
 
-$$Z^{5^r}\equiv I+5^rK\pmod{5^{r+1}}.\tag{6}$$
+```math
+Z^{5^r}\equiv I+5^rK\pmod{5^{r+1}}.\tag{6}
+```
 
 All binomial terms of degree at least two acquire valuation at least
 r+2 in the induction step. Thus for integers i,j,
 
-$$A^{i5^r}\equiv I+i5^r(A-I),\qquad
-T^{j5^r}\equiv I+j5^r(T-I)\pmod{5^{r+1}}.\tag{7}$$
+```math
+A^{i5^r}\equiv I+i5^r(A-I),\qquad
+T^{j5^r}\equiv I+j5^r(T-I)\pmod{5^{r+1}}.\tag{7}
+```
 
 The matrices are invertible over Z_5, so the congruence also holds for
 negative i,j. In particular the normalized matrix powers are compatible
@@ -136,19 +160,25 @@ extended, not the unnormalized powers of four.
 Modulo five, `Z^x=I+xK` because `K^2=0`. Expanding the two transfer
 representations gives, exactly,
 
-$$c(n,m)=4+2n+2m,\qquad e(n,m)=4+n+2m\pmod5.\tag{8}$$
+```math
+c(n,m)=4+2n+2m,\qquad e(n,m)=4+n+2m\pmod5.\tag{8}
+```
 
 Both mixed n*m coefficients vanish. The derivative matrix is constant:
 
-$$J=\begin{pmatrix}2&2\\1&2\end{pmatrix},\quad
-\det J=2,\quad J^{-1}=\begin{pmatrix}1&4\\2&1\end{pmatrix}\pmod5.$$
+```math
+J=\begin{pmatrix}2&2\\1&2\end{pmatrix},\quad
+\det J=2,\quad J^{-1}=\begin{pmatrix}1&4\\2&1\end{pmatrix}\pmod5.
+```
 
 Equations (7) and the same transfer expansion prove the stronger
 translation formula
 
-$$\mathcal F(n+i5^r,m+j5^r)
+```math
+\mathcal F(n+i5^r,m+j5^r)
 \equiv\mathcal F(n,m)+5^rJ\binom ij\pmod{5^{r+1}}
-\qquad(r\ge1).\tag{9}$$
+\qquad(r\ge1).\tag{9}
+```
 
 Here the absence of a mixed term in (8) also makes the two derivative
 columns independent of n,m modulo5. Equation (9), rather than an
@@ -159,28 +189,36 @@ assumption based on finite residue tables, supplies the Hensel step.
 Equation (8) has the unique simultaneous zero `(n,m)=(0,3)` modulo5.
 Suppose a unique zero `(n_r,m_r)` has been found modulo `5^r`. Write
 
-$$\mathcal F(n_r,m_r)=5^r(f_r,g_r)\pmod{5^{r+1}}.$$
+```math
+\mathcal F(n_r,m_r)=5^r(f_r,g_r)\pmod{5^{r+1}}.
+```
 
 Its 25 possible lifts are indexed by i,j modulo5. By (9), exactly one
 is zero: its correction solves `J(i,j)^T=-(f_r,g_r)^T`. Explicitly,
 
-$$i=-f_r-4g_r,\qquad j=-2f_r-g_r\pmod5.\tag{10}$$
+```math
+i=-f_r-4g_r,\qquad j=-2f_r-g_r\pmod5.\tag{10}
+```
 
 Every zero at the higher level must reduce to the unique lower zero.
 Induction therefore proves unique compatible root residues at all
 levels, defining `(n_*,m_*)`. It also proves the inverse congruence
 statement
 
-$$c(n,m)=e(n,m)=0\pmod{5^r}
-\iff(n,m)=(n_*,m_*)\pmod{5^r}.\tag{11}$$
+```math
+c(n,m)=e(n,m)=0\pmod{5^r}
+\iff(n,m)=(n_*,m_*)\pmod{5^r}.\tag{11}
+```
 
 This inverse direction is essential for extracting valuations.
 
 The original two equations have unequal precision after the replacement
 of D: since `D=4C+5E`,
 
-$$C=D=0\pmod{5^e}
-\iff c=0\pmod{5^e},\quad e(n,m)=0\pmod{5^{e-1}}.\tag{12}$$
+```math
+C=D=0\pmod{5^e}
+\iff c=0\pmod{5^e},\quad e(n,m)=0\pmod{5^{e-1}}.\tag{12}
+```
 
 For e=1, (8) gives simply `n+m=3 modulo5`, agreeing with (2).
 For e>=2, (12) first forces both c and e(n,m) to vanish modulo
@@ -188,17 +226,23 @@ For e>=2, (12) first forces both c and e(n,m) to vanish modulo
 precision. Choose root representatives `(n_e,m_e)` modulo `5^e`.
 Every remaining pair has
 
-$$n=n_e+i5^{e-1},\qquad m=m_e+j5^{e-1}\pmod{5^e}.$$
+```math
+n=n_e+i5^{e-1},\qquad m=m_e+j5^{e-1}\pmod{5^e}.
+```
 
 The first row of (9) now gives
 
-$$c(n,m)=2(i+j)5^{e-1}\pmod{5^e}.$$
+```math
+c(n,m)=2(i+j)5^{e-1}\pmod{5^e}.
+```
 
 It vanishes precisely when `i+j=0 modulo5`, equivalently
 `n+m=s_* modulo5^e`. Together with the already required root precision,
 this is exactly
 
-$$n=n_*\pmod{5^{e-1}},\qquad n+m=s_*\pmod{5^e}.$$
+```math
+n=n_*\pmod{5^{e-1}},\qquad n+m=s_*\pmod{5^e}.
+```
 
 Conversely these two congruences imply the root precision for both n and
 m, force c to vanish to depth e by the displayed first-row calculation,
@@ -240,7 +284,9 @@ Let `R=M/4`, where `M=[[-7,1],[-16,0]]`, and define normalized offset
 coordinates `(a(x),b(x))=R^x(0,1)^T` for x in Z_5. Section 3 constructs
 these powers too, since `(R-I)^2=0 modulo5`. They satisfy
 
-$$16a(x)^2-7a(x)b(x)+b(x)^2=1.$$
+```math
+16a(x)^2-7a(x)b(x)+b(x)^2=1.
+```
 
 The identity holds for ordinary nonnegative indices after normalization
 and therefore for all five-adic indices by continuity. Write
@@ -257,14 +303,18 @@ resultant is zero.
 
 The frozen exact polynomial factorization for the first projection is
 
-$$0=-2^{112}3^2 5^5Q^3J_0^2\mathcal V_T(\eta).$$
+```math
+0=-2^{112}3^2 5^5Q^3J_0^2\mathcal V_T(\eta).
+```
 
 Here Q=1. Moreover eta=3 modulo5 and its normalized coordinates are
 `(a,b)=(2,3) modulo5`. Direct evaluation of the frozen cubic gives
 `J_0(2,3)=3 modulo5`. Thus J_0 is a unit. Every displayed factor apart
 from mathcal V_T is nonzero in the field Q_5, proving
 
-$$\mathcal V_T(\eta)=0.$$
+```math
+\mathcal V_T(\eta)=0.
+```
 
 This is cancellation in an equality in a field. It does not cancel a
 possibly nonunit factor from a necessary integer divisibility.
@@ -274,7 +324,9 @@ in each of the classes 2 and 3 modulo5. Hence eta is the class-3 root.
 That theorem also gives the exact valuation-distance identity on each
 root branch: for h=3 modulo5,
 
-$$v_5(V_{T,h})=v_5(h-\eta).$$
+```math
+v_5(V_{T,h})=v_5(h-\eta).
+```
 
 This follows by comparing its nested root classes at every depth;
 there is no unproved differentiability assumption. On other h classes
@@ -288,14 +340,18 @@ can equal its corresponding nonnegative integer offset.
 In the terminal direction put `x=k-n_*` and `delta=h-eta`.
 Equation (3) becomes
 
-$$\min\{v_5(x)+1,\ v_5(2x+\delta)\}.\tag{13}$$
+```math
+\min\{v_5(x)+1,\ v_5(2x+\delta)\}.\tag{13}
+```
 
 For it to be at least e, x must be zero modulo `5^(e-1)` and
 `2x+delta` must be zero modulo `5^e`. These are simultaneously solvable
 if and only if `delta=0 modulo5^(e-1)`. If `r=v5(delta)`, the greatest
 possible e is r+1. It is attained on the single running-index class
 
-$$k=(s_*-h)/2\pmod{5^{r+1}}.$$
+```math
+k=(s_*-h)/2\pmod{5^{r+1}}.
+```
 
 That class contains nonnegative integers. At depth r+2 the compatibility
 fails, proving the attained valuation is exactly r+1. The early
@@ -306,7 +362,9 @@ identification in Section 5 proves (5).
 
 Now suppose C divides D. The old universal theorem gives
 
-$$C\mid5^{5+2[h\equiv4\pmod5]}V_h.$$
+```math
+C\mid5^{5+2[h\equiv4\pmod5]}V_h.
+```
 
 For every prime other than five, it already bounds the valuation of C
 by that of V_h. Formula (5) bounds the five valuation by `1+v5(V_h)`.

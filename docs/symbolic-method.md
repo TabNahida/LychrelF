@@ -8,10 +8,10 @@ The method is a proof by explicit algebra and induction. An implementation using
 
 Fix an integer base `b >= 2` and a nonnegative integer parameter `m`. A phase is a most-significant-first run-length encoding
 
-\[
+```math
 F(m)=d_1^{\,u_1+v_1m}d_2^{\,u_2+v_2m}\cdots
 d_r^{\,u_r+v_rm}.
-\]
+```
 
 Here exponentiation of a digit denotes repetition, not arithmetic powering. Require:
 
@@ -25,16 +25,16 @@ These conditions make every instantiated word a positive canonical base-`b` repr
 
 Introduce
 
-\[
+```math
 q=b^m.
-\]
+```
 
 The numerical value of a run consisting of `u+vm` copies of digit `d` is
 
-\[
+```math
 d\frac{b^{u+vm}-1}{b-1}
 =d\frac{b^u q^v-1}{b-1}.
-\]
+```
 
 It is a polynomial in `q` with exact rational coefficients. Its values at `q=b^m` are integers.
 
@@ -42,19 +42,19 @@ It is a polynomial in `q` with exact rational coefficients. Its values at `q=b^m
 
 Suppose a prefix has value polynomial `P(q)`. Appending the run `d^(u+vm)` gives
 
-\[
+```math
 P_{\rm new}(q)
 =P(q)b^u q^v+d\frac{b^u q^v-1}{b-1}. \tag{1}
-\]
+```
 
 Starting from the zero polynomial and applying (1) for each run constructs the phase polynomial exactly.
 
 One can instead use integer coefficients throughout by storing `Q=(b-1)P`:
 
-\[
+```math
 Q_{\rm new}(q)
 =Q(q)b^u q^v+d(b^u q^v-1).
-\]
+```
 
 Both representations are exact. Rational coefficients must use rational arithmetic, not floating-point approximations. Checking coefficients modulo a finite set of primes alone is insufficient unless a separate coefficient bound makes that check conclusive.
 
@@ -62,40 +62,40 @@ To construct the reversal polynomial `R(q)`, reverse the run order, keeping each
 
 For every integer `m >= 0`, the polynomials therefore satisfy
 
-\[
+```math
 P(b^m)=\operatorname{value}_b(F(m)),\qquad
 R(b^m)=R_b(P(b^m)).
-\]
+```
 
 ## Multi-phase closure proves infinitely many transitions
 
 Let `F_0(m),...,F_{p-1}(m)` be a nonempty ordered list of phases, with corresponding value polynomials `P_j` and reversal polynomials `R_j`. Verify the identities
 
-\[
+```math
 P_j(q)+R_j(q)=P_{j+1}(q)
 \qquad (0\le j<p-1), \tag{2}
-\]
+```
 
-\[
+```math
 P_{p-1}(q)+R_{p-1}(q)=P_0(bq). \tag{3}
-\]
+```
 
 These must be polynomial identities: after collecting equal powers, every coefficient of the difference must be exactly zero.
 
 The substitution in (3) is `q -> bq`, because
 
-\[
+```math
 b^{m+1}=b\,b^m.
-\]
+```
 
 It is not `q -> q+1`. In sparse coefficient form, substitution multiplies the coefficient of `q^k` by `b^k`.
 
 Evaluating (2) and (3) at `q=b^m` proves
 
-\[
+```math
 T_b(F_j(m))=F_{j+1}(m),\qquad
 T_b(F_{p-1}(m))=F_0(m+1),
-\]
+```
 
 where the notation identifies a canonical digit word with its numerical value. Canonicality ensures that numerical equality also identifies the next digit representation. Induction now covers every phase of every future cycle; no finite sample is used in that induction.
 
@@ -107,9 +107,9 @@ Canonical run-length encodings are unique. Therefore a phase is a palindrome exa
 
 If the run-digit sequence is asymmetric, the phase is non-palindromic for every parameter. Otherwise each mirrored pair produces the equation
 
-\[
+```math
 (u_i-u_{r+1-i})+(v_i-v_{r+1-i})m=0. \tag{4}
-\]
+```
 
 All these equations must hold at the same nonnegative integer `m` for a palindrome to occur. The central run, when present, adds no constraint. Solve the equations exactly:
 
@@ -129,22 +129,22 @@ A family certificate and a seed certificate are different claims. The family res
 
 For a seed `n_0`, verify a finite prefix exactly:
 
-\[
+```math
 n_{t+1}=T_b(n_t),\qquad 0\le t<r.
-\]
+```
 
 Check that every state from `n_0` through `n_r` is non-palindromic, and check exact equality
 
-\[
+```math
 n_r=F_0(0).
-\]
+```
 
 The family identities then prove, by induction,
 
-\[
+```math
 T_b^{\,r+pm+j}(n_0)=F_j(m)
 \qquad(m\ge0,\ 0\le j<p).
-\]
+```
 
 The finite prefix and the certified infinite tail together prove that this seed never reaches a palindrome. The entry step must be a nonnegative integer. Neither a hash match nor matching a few boundary digits is enough to establish entry.
 
@@ -158,14 +158,15 @@ The same algebra applies to a fixed word repeated an affine number of times. Thi
 
 Let `U` be a fixed base-`b` word of width `ell >= 1`, including any zeros within that fixed width. Let `K` be its numerical value. Repeating `U` exactly `u+vm` times, with integers `u >= 1` and `v >= 0`, gives
 
-\[
+```math
 \begin{aligned}
 \operatorname{value}_b(U^{u+vm})
 &=K\sum_{h=0}^{u+vm-1}b^{\ell h}\\
 &=K\frac{b^{\ell(u+vm)}-1}{b^\ell-1}\\
-&=K\frac{b^{\ell u}q^{\ell v}-1}{b^\ell-1}. \tag{5}
+&=K\frac{b^{\ell u}q^{\ell v}-1}{b^\ell-1}.
 \end{aligned}
-\]
+\tag{5}
+```
 
 For a phase assembled from such segments, append a segment by multiplying the existing prefix polynomial by its length factor `b^(ell*u) q^(ell*v)` and adding (5). Denominators depend only on fixed word widths and the fixed base, so all coefficients remain exact rationals.
 
@@ -173,9 +174,9 @@ Each constituent word and repetition count must remain fixed in form as `m` vari
 
 To reverse a phase, reverse the segment order and replace each fixed word `U` with its digit reversal, retaining the same width and repetition count:
 
-\[
+```math
 \operatorname{reverse}(U^k)=\operatorname{reverse}(U)^k.
-\]
+```
 
 For example, reversing the width-two word `10` gives the width-two word `01`, whose numerical value is one but whose width is still two. Dropping that width before repeating or concatenating would produce an incorrect reversal polynomial.
 
@@ -185,9 +186,9 @@ Phase closure still uses equations (2) and (3). Unlike canonical digit runs, rep
 
 For any canonical phase with exact value and reversal polynomials, define
 
-\[
+```math
 D(q)=P(q)-R(q).
-\]
+```
 
 At parameter `m`, the word is a palindrome exactly when `D(b^m)=0`. The canonical leading-digit assumption is essential to this equivalence.
 
@@ -195,35 +196,35 @@ If `D` is the zero polynomial, every parameter gives a palindrome and the phase 
 
 Otherwise, write
 
-\[
+```math
 D(q)=a_dq^d+\sum_{i=0}^{d-1}a_iq^i,
 \qquad d\ge1,\ a_d\ne0.
-\]
+```
 
 Let
 
-\[
+```math
 S=\sum_{i=0}^{d-1}|a_i|,
 \qquad
 B=2+\left\lceil\frac{S}{|a_d|}\right\rceil.
 \tag{6}
-\]
+```
 
 The coefficients, the sum, and the ceiling must all be calculated exactly. This is a conservative dominant-term root bound. For any real `q >= B`, we have `q >= 1` and `q > S/|a_d|`, so
 
-\[
+```math
 \left|\sum_{i=0}^{d-1}a_iq^i\right|
 \le S q^{d-1}
 <|a_d|q^d.
-\]
+```
 
 The leading term cannot be cancelled. Consequently `D(q) != 0` for every `q >= B`.
 
 Only finitely many parameters remain to be checked:
 
-\[
+```math
 q=b^m<B,\qquad m\in\mathbb Z_{\ge0}.
-\]
+```
 
 Enumerate these values exactly by starting at `q=1` and repeatedly multiplying by `b` while `q<B`; evaluate `D(q)` using exact arithmetic. If any evaluation is zero, reject the phase and report the corresponding parameter. If all are nonzero, the bound proves non-palindromicity at every remaining parameter. The boundary `q=B` is covered by the strict dominant-term inequality above.
 

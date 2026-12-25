@@ -27,35 +27,35 @@ derivation rather than an extension of that bounded candidate enumeration.
 
 Fix $b\ge2$ and write $n=b-1$. Throughout one trajectory use
 
-$$
-q=b^k,\qquad N_k=Aq+C,\qquad A>0.                         \tag{1}
-$$
+```math
+q=b^k,\qquad N_k=Aq+C,\qquad A>0. \tag{1}
+```
 
 The same original $q$ is retained at every phase. The admissible class is
 
-$$
+```math
 nA\in\mathbb Z[1/b],\qquad nC\in\mathbb Z,
 \qquad A b^k+C\in\mathbb Z\text{ for all sufficiently large }k. \tag{2}
-$$
+```
 
-Here $\mathbb Z[1/b]$ allows denominators dividing a power of $b$, including
-partial factors when $b$ is composite. For example, $1/8\in\mathbb Z[1/6]$.
+Here $`\mathbb Z[1/b]`$ allows denominators dividing a power of $b$, including
+partial factors when $b$ is composite. For example, $`1/8\in\mathbb Z[1/6]`$.
 All numbers are exact rationals; floating-point coefficients are rejected.
 
 Every word $U d^k Z$ belongs to this class. If $H$ is the value of $U$,
 $t$ is the width of $Z$, $Z_0$ is its value, and $\alpha=d/n$, then
 
-$$
+```math
 \operatorname{value}_b(Ud^kZ)
- =(H+\alpha)b^t q+(Z_0-\alpha b^t).                       \tag{3}
-$$
+ =(H+\alpha)b^t q+(Z_0-\alpha b^t). \tag{3}
+```
 
 Conversely, every eventually integral rational expression (1) belongs
 to (2). Indeed,
 
-$$
+```math
 N_{k+1}-N_k=A(b-1)b^k
-$$
+```
 
 is integral for all sufficiently large $k$, establishing the first
 condition. After choosing a sufficiently large $k$, $nA b^k$ is an integer;
@@ -70,9 +70,9 @@ $b^k$, not merely a selection of small finite words.
 
 There is a unique integer $r$, possibly negative, such that
 
-$$
-T=nA b^r\in\mathbb Z_{>0},\qquad b\nmid T.                \tag{4}
-$$
+```math
+T=nA b^r\in\mathbb Z_{>0},\qquad b\nmid T. \tag{4}
+```
 
 Existence follows by first multiplying by enough powers of $b$ to clear
 the denominator and then removing every remaining factor of $b$.
@@ -81,21 +81,21 @@ $b$ makes it divisible by $b$, while dividing it by $b$ is not integral.
 
 Initially write
 
-$$
+```math
 T=nH+d,\qquad 0\le d\le b-2,\qquad \alpha=d/n,
-\qquad A b^r=H+\alpha.                                    \tag{5}
-$$
+\qquad A b^r=H+\alpha. \tag{5}
+```
 
-There is one necessary alternate representation. If $d=0$ and $C<0$,
+There is one necessary alternate representation. If $d=0$ and $`C<0`$,
 replace $H$ by $H-1$ and set $d=b-1$, $\alpha=1$. This gives the
 maximum-digit expansion appropriate to a negative constant. Since
-$H+\alpha>0$ is then a positive integer, the adjusted $H$ is nonnegative.
+$`H+\alpha>0`$ is then a positive integer, the adjusted $H$ is nonnegative.
 
 The eventual integrality condition is exactly
 
-$$
-\alpha+C\in\mathbb Z.                                    \tag{6}
-$$
+```math
+\alpha+C\in\mathbb Z. \tag{6}
+```
 
 For sufficiently large $k$, $k-r\ge0$ and $b^{k-r}\equiv1\pmod n$.
 Consequently $(H+\alpha)b^{k-r}+C$ is integral precisely when (6) holds.
@@ -106,44 +106,44 @@ imply integrality.
 
 Choose the least integer $t\ge0$ such that
 
-$$
-Z=\alpha b^t+C\in\mathbb Z,\qquad 0\le Z<b^t.             \tag{7}
-$$
+```math
+Z=\alpha b^t+C\in\mathbb Z,\qquad 0\le Z<b^t. \tag{7}
+```
 
 Integrality holds for every $t\ge0$ by (6). Existence of the inequalities
 has three cases:
 
-* If $0<\alpha<1$, the term $\alpha b^t$ eventually lies farther than
-  $|C|$ from either endpoint.
+* If $`0<\alpha<1`$, the term $\alpha b^t$ eventually lies farther than
+  $`|C|`$ from either endpoint.
 * If $\alpha=0$, the convention above ensures $C\ge0$, and eventually
-  $b^t>C$.
-* If $\alpha=1$, the convention ensures $C<0$, and eventually
+  $`b^t>C`$.
+* If $\alpha=1$, the convention ensures $`C<0`$, and eventually
   $b^t\ge-C$; the strict upper inequality already holds.
 
-Let $U$ be the canonical base-$b$ digits of $H$, with the empty word for
-$H=0$, and put $h=|U|$. Let the suffix word $Z$ contain exactly $t$ digits,
+Let $U$ be the canonical base-$`b`$ digits of $H$, with the empty word for
+$H=0$, and put $`h=|U|`$. Let the suffix word $Z$ contain exactly $t$ digits,
 retaining its leading zeros. The context distinguishes its word and value.
 Then
 
-$$
+```math
 \boxed{N_k=\operatorname{value}_b
  \left(U\,d^{\,k-r-t}\,Z\right),\qquad
- k\ge K_0=\max(0,r+t+1).}                                 \tag{8}
-$$
+ k\ge K_0=\max(0,r+t+1).} \tag{8}
+```
 
 To verify (8), expand the run as a geometric sum:
 
-$$
+```math
 \begin{aligned}
 \operatorname{value}_b(Ud^{k-r-t}Z)
  &=H b^{k-r}+\alpha(b^{k-r-t}-1)b^t+Z\\
  &=(H+\alpha)b^{k-r}+(Z-\alpha b^t)\\
  &=A b^k+C.
-\end{aligned}                                             \tag{9}
-$$
+\end{aligned} \tag{9}
+```
 
 The domain gives at least one growing-run digit. If $U$ is empty, then
-$d>0$, so the representation still has a nonzero leading digit.
+$`d>0`$, so the representation still has a nonzero leading digit.
 
 These boundaries are canonical, rather than arbitrarily padded. If the
 last digit of nonempty $U$ were $d$, then $nH+d$ would be divisible by $b$,
@@ -153,9 +153,9 @@ minimality. Both arguments also apply to $d=0$ and $d=b-1$.
 
 The total digit length on this domain is
 
-$$
-L_k=h+(k-r-t)+t=k-r+h.                                    \tag{10}
-$$
+```math
+L_k=h+(k-r-t)+t=k-r+h. \tag{10}
+```
 
 The integer $r$ describes the boundary decomposition. It is not a change
 of parameter origin: the stored coefficient remains $A$ in the original
@@ -164,25 +164,25 @@ $q=b^k$.
 ## 3. Same-origin reversal and closure of the class
 
 Write $\bar H$ for the value of the reversal of $U$ and $\bar Z$ for
-the value of the reversal of the full width-$t$ suffix. Their leading
+the value of the reversal of the full width-$`t`$ suffix. Their leading
 zeros may disappear numerically, but their source widths remain $h,t$.
 Reversing (8), with $\ell=k-r-t$, gives
 
-$$
+```math
 \begin{aligned}
 R_b(N_k)
  &=\bar Z b^{\ell+h}+\alpha(b^\ell-1)b^h+\bar H\\
  &=b^{h-r-t}(\bar Z+\alpha)q+(\bar H-\alpha b^h).
-\end{aligned}                                             \tag{11}
-$$
+\end{aligned} \tag{11}
+```
 
 Thus the exact coefficient map is
 
-$$
+```math
 \boxed{A_R=b^{h-r-t}(\bar Z+\alpha),\qquad
  C_R=\bar H-\alpha b^h,\qquad
- (A,C)\longmapsto(A+A_R,C+C_R).}                            \tag{12}
-$$
+ (A,C)\longmapsto(A+A_R,C+C_R).} \tag{12}
+```
 
 Negative exponents in (12) are rational powers, never floating-point
 approximations. The formula permits $A_R=0$, as in $R_b(b^k)=1$.
@@ -205,19 +205,20 @@ $h,\alpha$ and $C=Z-\alpha b^t$. The scale coordinate is $r$. Put
 $B=H+\alpha=A b^r$. Multiplying the new leading coefficient in (12) by
 $b^r$ gives the local formula
 
-$$
+```math
 \begin{aligned}
 Q&=B+b^{h-t}(\bar Z+\alpha),\\
-C'&=C+\bar H-\alpha b^h.                                  \tag{13}
+C'&=C+\bar H-\alpha b^h.
 \end{aligned}
-$$
+\tag{13}
+```
 
 Normalize $(Q,C')$ by Section 2, obtaining a new boundary and normalization
 exponent $\rho$. For the original coefficients, the new scale is
 
-$$
-r'=r+\rho.                                               \tag{14}
-$$
+```math
+r'=r+\rho. \tag{14}
+```
 
 Equations (13)–(14) show that the boundary transition is independent of
 $r$. The boundaries evolve autonomously, and $r$ accumulates the change
@@ -226,15 +227,15 @@ finite-state system: $H,Z,h,t$ can grow without bound.
 
 Suppose the same boundary state occurs at steps $j$ and $j+p$, and
 
-$$
-r_{j+p}=r_j-g,\qquad g\ge1.                               \tag{15}
-$$
+```math
+r_{j+p}=r_j-g,\qquad g\ge1. \tag{15}
+```
 
-Then $C_{j+p}=C_j$, $A_{j+p}=b^g A_j$, and
+Then $`C_{j+p}=C_j`$, $`A_{j+p}=b^g A_j`$, and
 
-$$
-T_b^p(N_{j,k})=N_{j,k+g},\qquad T_b(x)=x+R_b(x).           \tag{16}
-$$
+```math
+T_b^p(N_{j,k})=N_{j,k+g},\qquad T_b(x)=x+R_b(x). \tag{16}
+```
 
 Once every phase is nonpalindromic on a common domain $k\ge K$, (16)
 can be iterated indefinitely: $k+g$ stays in that domain. A verified finite
@@ -246,33 +247,33 @@ Equation (10) also gives a useful check. Each actual addition increases
 length by zero or one. Summing those increments over a closed boundary
 cycle gives
 
-$$
+```math
 g=\#\{\text{overflowing steps in the cycle}\},\qquad p\ge g. \tag{17}
-$$
+```
 
 ### Universal nonpalindromicity
 
 At a phase the exact difference is
 
-$$
-N_k-R_b(N_k)=(A-A_R)b^k+(C-C_R).                           \tag{18}
-$$
+```math
+N_k-R_b(N_k)=(A-A_R)b^k+(C-C_R). \tag{18}
+```
 
 If both coefficients vanish, that whole phase is palindromic and no
 nonpalindromic family certificate is issued. A nonzero constant difference
 never vanishes. Otherwise the only possible root is the rational number
 
-$$
-q_*=-\frac{C-C_R}{A-A_R}.                                 \tag{19}
-$$
+```math
+q_*=-\frac{C-C_R}{A-A_R}. \tag{19}
+```
 
-If $q_*$ is not a nonnegative integer power of $b$, the phase is safe for
-all allowed $k$. If $q_*=b^e$ for an integer $e\ge0$, the tail $k\ge e+1$
+If $`q_*`$ is not a nonnegative integer power of $b$, the phase is safe for
+all allowed $k$. If $`q_*=b^e`$ for an integer $e\ge0$, the tail $k\ge e+1$
 is safe. The maximum of these bounds and the boundary bounds is recorded
 once for the whole finite certificate.
 
 For example, in base three, $54\cdot3^k-11$ has the word
-$1\,2^k\,121$. At $k=1$ it is the palindrome $12121_3$; for larger $k$
+$`1\,2^k\,121`$. At $k=1$ it is the palindrome $12121_3$; for larger $k$
 that phase is nonpalindromic. Formula (18) is $3\cdot3^k-9$, so the exact
 exclusion is $k\ge2$. This example illustrates domain handling only and
 is not a growing cycle certificate.
@@ -281,16 +282,16 @@ is not a growing cycle certificate.
 
 The bulk residue obeys the doubling law
 
-$$
-d'\equiv2d\pmod n.                                       \tag{20}
-$$
+```math
+d'\equiv2d\pmod n. \tag{20}
+```
 
 Here is an algebraic derivation that does not assume the next boundary
 width. Choose $s$ large enough that $s\ge0$ and $s+h-t\ge0$. From (13),
 
-$$
+```math
 nQb^s=(nH+d)b^s+(n\bar Z+d)b^{s+h-t}\equiv2d\pmod n.
-$$
+```
 
 Normalizing the leading coefficient removes powers of $b$ from this
 integer. Because $b\equiv1\pmod n$, this does not change its residue.
@@ -300,11 +301,11 @@ represented by either 0 or $n$ according to the sign convention for $C'$.
 ### 5.1 The zero bulk is absorbing with strictly increasing C
 
 If $d=0$, then $\alpha=0$ and $C\ge0$. Since the input has a nonzero
-leading digit, $H>0$, so $\bar H>0$. Formula (12) gives
+leading digit, $`H>0`$, so $`\bar H>0`$. Formula (12) gives
 
-$$
-C'=C+\bar H>C\ge0.                                      \tag{21}
-$$
+```math
+C'=C+\bar H>C\ge0. \tag{21}
+```
 
 By (20) the next bulk has zero residue, and its positive constant selects
 $d'=0$. Thus zero is absorbing and $C$ strictly increases at every step.
@@ -313,19 +314,19 @@ which is impossible.
 
 ### 5.2 The maximum bulk is absorbing with strictly decreasing C
 
-If $d=n$, then $\alpha=1$ and $C<0$. For a width-$h$ prefix,
+If $d=n$, then $\alpha=1$ and $`C<0`$. For a width-$`h`$ prefix,
 $0\le\bar H\le b^h-1$, including $h=0,\bar H=0$. Therefore
 
-$$
-C'=C+\bar H-b^h<C<0.                                    \tag{22}
-$$
+```math
+C'=C+\bar H-b^h<C<0. \tag{22}
+```
 
 The next zero residue is represented by $d'=n$. This bulk is also absorbing,
 and its strictly decreasing $C$ again forbids any boundary return.
 
 The increments in (21) and (22) are nonzero integers. Hence after entering
-either extreme, $|C|$ grows at least linearly with the number of transitions.
-For zero bulk, $C=Z<b^t$; for maximum bulk, $-C=b^t-Z\le b^t$.
+either extreme, $`|C|`$ grows at least linearly with the number of transitions.
+For zero bulk, $`C=Z<b^t`$; for maximum bulk, $-C=b^t-Z\le b^t$.
 Consequently the canonical suffix width $t$ must become unbounded. This
 gives a concrete reason why these trajectories cannot stay in a finite
 set of boundary states.
@@ -340,16 +341,16 @@ bulk digits needed for the base-four control and for the doubling analysis.
 Any closed boundary cycle must therefore stay in $1\le d\le b-2$.
 If it has period $p$, (20) requires
 
-$$
+```math
 (2^p-1)d\equiv0\pmod n.
-$$
+```
 
 Writing $M=n/\gcd(d,n)$, this is equivalent to $M\mid2^p-1$. Thus
 
-$$
+```math
 \boxed{M\text{ is odd},\qquad
-       \operatorname{ord}_M(2)\mid p.}                    \tag{23}
-$$
+       \operatorname{ord}_M(2)\mid p.} \tag{23}
+```
 
 The condition is sufficient for recurrence of the bulk digit alone. It
 does not make the finite boundaries close. If $n=2^a u$ with $u$ odd,
@@ -357,7 +358,7 @@ exactly $u-1$ digits satisfy it: the nonzero multiples of $2^a$ below $n$.
 
 A transient digit has reduced modulus $M=2^e v$, with $v$ odd. After
 exactly $e$ doublings it reaches a nonzero cycle of period
-$\operatorname{ord}_v(2)$ if $v>1$, or zero residue if $v=1$. A digit that
+$\operatorname{ord}_v(2)$ if $`v>1`$, or zero residue if $v=1$. A digit that
 cannot itself lie on a cycle can therefore precede a cycle in some bases.
 The implementation distinguishes this from excluding an eventual cycle.
 
@@ -398,18 +399,18 @@ Its initial word, with a unit run-length parameter, is
 For this word $H=5212171$, $d=2$, $t=12$, $Z=13366764$, and $r=-14$.
 Equations (5) and (7) give
 
-$$
+```math
 A=(5212171+2/3)4^{14}=4197395034275840/3,
 \qquad C=13366764-(2/3)4^{12}=6545860/3.
-$$
+```
 
 The fixed-width reversals are $\bar H=14689009$ and $\bar Z=3891171$.
 Substitution in (12) yields
 
-$$
+```math
 A_R=4^{14}(3891171+2/3)=3133585322147840/3,
 \qquad C_R=14689009-(2/3)4^{12}=10512595/3.
-$$
+```
 
 Adding gives the next pair; repeating the same algebra gives this complete
 boundary table. Leading zeros in the suffix are significant.
@@ -425,7 +426,7 @@ boundary table. Leading zeros in the suffix are significant.
 | 6 | -17 | 103320200023 | 2 | 12 | 302333113230 | k+5 | k+29 | Return |
 
 All six boundary domains include $k=0$. For completeness, the coefficients
-below are multiplied by three to display integers. Each row's $A+A_R,C+C_R$
+below are multiplied by three to display integers. Each row's $`A+A_R,C+C_R`$
 is the next row's $A,C$.
 
 | Phase | 3A | 3C | 3A_R | 3C_R |
@@ -437,15 +438,15 @@ is the next row's $A,C$.
 | 4 | 69265452978667520 | 2400595 | 65059047908311040 | -609905 |
 | 5 | 134324500886978560 | 1790690 | 134308781306675200 | 4755170 |
 
-After six steps, $A_6=4^3 A_0$, $C_6=C_0$. All six nonpalindrome
+After six steps, $`A_6=4^3 A_0`$, $`C_6=C_0`$. All six nonpalindrome
 differences have nonzero slope. Their possible rational roots are between
 zero and one, except the phase-four root, which is negative; none is
 $4^k$ for $k\ge0$. Thus the common certified domain is exactly the stated
 sufficient domain $k\ge0$, and
 
-$$
+```math
 T_4^6(N_{0,k})=N_{0,k+3}
-$$
+```
 
 holds with all six phases nonpalindromic for every integer $k\ge0$.
 There are exactly three overflows, agreeing with (17). The bulk alternates
@@ -467,14 +468,14 @@ literal transfer proposals have short obstructions.
 
 First consider the digit map
 
-$$
+```math
 0\mapsto0,\quad1\mapsto1,\quad2\mapsto b-2,\quad3\mapsto b-1,
 \qquad b\ge3.
-$$
+```
 
 The transferred initial phase starts with 1 and ends with 0. Its next
 leading digit is therefore $1+c$, where the incoming carry $c$ is 0 or 1.
-There is no overflow since $1+c<b$. The prescribed next phase starts with
+There is no overflow since $`1+c<b`$. The prescribed next phase starts with
 $b-2$. For every $b\ge5$, that digit is at least 3, so the first transition
 already contradicts the proposed phasewise transfer.
 
@@ -489,7 +490,7 @@ Second, for $b=3s+1$, transfer a base-four digit $j$ to $sj$. The repeating
 digits $2s,s$ do have the required bulk period two modulo $3s$. But the
 initial leading and trailing digits are $s,0$, so the next leading digit
 is $s+c\le s+1$, while the prescribed next phase starts with $2s$. For
-every $s\ge2$, $2s>s+1$, again contradicting the first transition.
+every $s\ge2$, $`2s>s+1`$, again contradicting the first transition.
 Only $s=1$, the original base four, survives this literal transfer.
 
 These arguments exclude exactly these phasewise digit maps. They do not

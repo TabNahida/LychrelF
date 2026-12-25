@@ -4,10 +4,10 @@
 
 Use the [paired-word model](paired-periods.md) for ordinary reverse-and-add
 $T_b$. The question is whether
-$$
- W(k)=X U^k C V^k Y,\quad |U|=|V|=r>0,\qquad
- T_b^p W(k)=W(k+h),\quad h>0
-$$
+```math
+W(k)=X U^k C V^k Y,\quad |U|=|V|=r>0,\qquad
+T_b^p W(k)=W(k+h),\quad h>0
+```
 for all sufficiently large $k$. There is no upper bound on $p,r,h$ or
 the finite words $X,C,Y$ in the following exclusions.
 
@@ -61,25 +61,25 @@ including base fourteen and every multiple of four.
 
 ## 2. A group of phases and its possible successors
 
-Write $S(M)=[M]+[M^*]$ with fixed-width reversal. With remaining
+Write $`S(M)=[M]+[M^*]`$ with fixed-width reversal. With remaining
 words $M,N$ in two successive phases use
-$$
- S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d.
-$$
+```math
+S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d.
+```
 The ordinary mode O has $(u,d)=(0,0)$, H has $(1,0)$ and L has $(0,1)$.
-At the center the width is $2R+e$ with $e\in\{0,1\}$. Overflow toggles
+At the center the width is $2R+e$ with $`e\in\{0,1\}`$. Overflow toggles
 $e$, using H for an even input and L for an odd one. A neutral strip
 leads to initial coefficients $(b^u c-1,1-b^d(1-c))$. This follows
 by [removing neutral padding](paired-periods.md#3-realigning-at-the-center).
-Complementing all digits in $M$ replaces $S(M)$ by $2(b^{|M|}-1)-S(M)$.
+Complementing all digits in $M$ replaces $S(M)$ by $`2(b^{|M|}-1)-S(M)`$.
 Thus complementing every remaining word replaces the two coefficients
 by $b^u-2-\alpha,2-b^d-\beta$, giving the stated carry symmetry.
 
 A pair of input sum $q$ and next high and low digits $y,x$ leaves
-$$
- A=q+b\alpha-b^u y,\qquad bB=q+\beta-b^d x,\qquad q'=x+y.
-$$
-The ranges are $-1\le A<b^u$ and $1-b^d\le B\le1$, also for the
+```math
+A=q+b\alpha-b^u y,\qquad bB=q+\beta-b^d x,\qquad q'=x+y.
+```
+The ranges are $`-1\le A<b^u`$ and $1-b^d\le B\le1$, also for the
 old coefficients. Group time from each L up to, but excluding, the
 next L. Each group contains one H. A label $a$ records the position
 in the group schedule and the coefficients at each phase in that
@@ -112,12 +112,12 @@ three conditions.
 1. There is a closed walk reading some positive power of the initial
    word. Check for a cycle in the product of $G$ with the initial ring,
    keeping only equal labels.
-2. The subgraph consisting of edges $i\to j$ with $K(a_i)=D(a_j)$ is
+2. The subgraph consisting of edges $i\to j$ with $`K(a_i)=D(a_j)`$ is
    acyclic.
-3. Form raw children $(i,a)$ when $a\in S_{a_i}(D(a_j))$ for some
+3. Form raw children $(i,a)$ when $`a\in S_{a_i}(D(a_j))`$ for some
    $i\to j$, with $V(a)$ nonempty. Put an edge
    $(i,a)\to(j,a')$ precisely when $i\to j$ is present,
-   $a\in S_{a_i}(D(a_j))$ and $D(a')\in V(a)$. Keep every edge
+   $`a\in S_{a_i}(D(a_j))`$ and $D(a')\in V(a)$. Keep every edge
    on a directed cycle. There is a label-preserving graph homomorphism
    from this cyclic part back to $G$.
 
@@ -154,15 +154,15 @@ assume that the cut is identical in each two-step group. It consists
 of $(a,d)$ for O and $(z,c)$ for H, starting with all entries zero.
 To check whether the next cut is also identical, form a graph of
 sums $q$ at the O inputs. For bits $h,k$, the O outputs are
-$$
- y=q+ba+h,\qquad x=(q+d)\bmod b,\qquad s=x+y.
-$$
-The H outputs are $Y=z+k,\ X=(s+c)\bmod b$. Require all digits
+```math
+y=q+ba+h,\qquad x=(q+d)\bmod b,\qquad s=x+y.
+```
+The H outputs are $`Y=z+k,\ X=(s+c)\bmod b`$. Require all digits
 in range, both high digits positive at the outermost layer, and
-$-1\le s-bk<b$. Add an edge $q\to X+Y$ with label
-$$
- (-h,\lfloor(q+d)/b\rfloor,s-bk,\lfloor(s+c)/b\rfloor).
-$$
+$`-1\le s-bk<b`$. Add an edge $q\to X+Y$ with label
+```math
+(-h,\lfloor(q+d)/b\rfloor,s-bk,\lfloor(s+c)/b\rfloor).
+```
 
 In base seven the following is the complete list obtained by retaining
 cyclic edges at each cut. Each entry `q / j` gives a self-loop at sum
@@ -193,7 +193,7 @@ For any two-phase cycle of this kind, choose a common remaining width
 $2R+e_i$ covering the deviations from the strip. At an L step remove
 one extra pair $Y,X$ from the next word. This changes the H coefficients
 $(z,c)$ to $(z-Y,c-X)$, since the old right side is
-$Y b^{|M|}+b[N]+X$. The next three phases O, H, O use the next radial
+$`Y b^{|M|}+b[N]+X`$. The next three phases O, H, O use the next radial
 cut. Repeat around the ring. Either parity and any starting radial
 offset give rotations of this same group word. As the original period
 closes, the number of extra removed pairs is $g/2$, a multiple of
@@ -203,9 +203,9 @@ edges. This proves the all-period alternating exclusion.
 
 The identical alignment excludes the specified base-thirteen exterior
 ring
-$$
- (-1,0,10,1),\ (0,1,4,0),\ (0,0,2,1),\ (0,0,5,1),\ (0,0,-1,1).
-$$
+```math
+(-1,0,10,1),\ (0,1,4,0),\ (0,0,2,1),\ (0,0,5,1),\ (0,0,-1,1).
+```
 It is reachable by the first pair at $q=11$ and gives a 55-vertex,
 117-edge invariant. Here other alternating exteriors have not been
 eliminated.

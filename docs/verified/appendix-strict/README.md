@@ -1,9 +1,11 @@
 # Strict digit growth in the single-run model
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 For every decimal [fixed-ends return](../appendix-decimal/README.md) of period $p$ and total digit growth $g$,
-$$
+```math
 p < 4g .
-$$
+```
 
 The Lean result [`FourPhase.Shape.strict`](DecimalStrict.lean) places no bound on the period or the width. The [orbit appendix](../appendix-orbit/README.md) gives the complementary inequality $2g\le p$. Strictness below is specific to the return model.
 

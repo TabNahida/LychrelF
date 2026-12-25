@@ -7,10 +7,10 @@ and `p(M)` the number of removable outer E pairs. Every middle retains
 its specified width, including leading zeros. If `g>=1` waiting loops
 are defined, then
 
-\[
+```math
 \boxed{p(W^g(M))\ \ge\ p(M)+\left\lfloor\frac{g-1}{2}\right\rfloor.}
 \tag{1}
-\]
+```
 
 This proves the previously observed half-rate pattern for every finite
 input width and every waiting count. It includes the universal five-wait
@@ -35,18 +35,18 @@ even after their normalized middles become periodic.
 
 For value `x` at width `m`, put `C=2^m` and
 
-\[
+```math
 u=x+R_m(x)-C,\qquad v=u+R_m(u)+1.
-\]
+```
 
 A waiting loop is defined exactly when `u>=0` and `v<C`, and then
 `W(x,m)=(C+v,m+1)`. The frozen
 [waiting identities](binary-waiting-loops.md) prove
 
-\[
+```math
 W(E(M))=E(W(M))
 \tag{2}
-\]
+```
 
 with equivalent domains. Padding depth therefore never decreases during
 defined waits. Normalize after each loop and let `a_t>=0` be the number
@@ -66,26 +66,26 @@ the initial middle may start with zero or have width zero.
 
 Let `U` be all finite fixed-width binary words and define
 
-\[
-J=W^2(U),\qquad K=N\setminus J.                         \tag{3}
-\]
+```math
+J=W^2(U),\qquad K=N\setminus J. \tag{3}
+```
 
 Here `J` is a **raw** image: its words have not been normalized and
 no arbitrary padding is inserted or stripped in the image definition.
 The distinction is essential. For a set `L`, write `W^{-1}(L)` for
 the defined preimage under one actual wait. Define
 
-\[
+```math
 A=N\cap W^{-1}(N),\qquad
-Q(L)=N\cap W^{-1}\bigl(E(W^{-1}(L))\bigr).              \tag{4}
-\]
+Q(L)=N\cap W^{-1}\bigl(E(W^{-1}(L))\bigr). \tag{4}
+```
 
 The two all-width language facts proved by the certificate are
 
-\[
+```math
 \boxed{A\cap J=\varnothing,\qquad Q(K)\cap J=\varnothing.}
 \tag{5}
-\]
+```
 
 Since `Q(K)` is a subset of `N`, the second identity is equivalent to
 `Q(K) subset K`. Thus `K` is closed under the backward operation that
@@ -96,9 +96,9 @@ absorbs zero pairs belongs to `A`, hence to `K`. Suppose a normalized
 state `X` first absorbs one pair and then zero pairs, reaching normalized
 state `Y`. If the intermediate normalized state is `Z`, then
 
-\[
-W(X)=E(Z),\qquad W(Z)=Y.                               \tag{6}
-\]
+```math
+W(X)=E(Z),\qquad W(Z)=Y. \tag{6}
+```
 
 If `Y` is in `K`, equation (6) puts `X` in `Q(K)`, hence in `K`.
 Induction now gives
@@ -108,9 +108,9 @@ Induction now gives
 
 It follows that no actual normalized absorption sequence can contain
 
-\[
-0,0,\underbrace{1,0,\ldots,1,0}_{r\text{ pairs}},0.     \tag{7}
-\]
+```math
+0,0,\underbrace{1,0,\ldots,1,0}_{r\text{ pairs}},0. \tag{7}
+```
 
 Indeed, strip the initial source padding using (2). After the first two
 zero-absorption waits the current state is both normalized and an actual
@@ -142,9 +142,9 @@ after position `2j+2` has odd length `2(k-j)-1` and requires at least
 If `j=k-1`, the same upper bound follows from the total `k-1=j`.
 In either case
 
-\[
+```math
 a_{2j+1}=1,\qquad a_{2j+2}=0.
-\]
+```
 
 The remaining last entry is zero. Thus every shortest counterexample
 would have exactly the pattern `0,0,(1,0)^(k-1),0`, forbidden by (7).
@@ -162,9 +162,9 @@ The construction uses the frozen exact forward and backward one-operation
 transducers. For opposite input bits `a,z`, low incoming carry `c`, high
 outgoing carry `d`, and inward high carry `d'`, they impose
 
-\[
-2c'+l=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}.               \tag{8}
-\]
+```math
+2c'+l=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \tag{8}
+```
 
 An L operation requires outgoing high carry one and discards that
 overflow. A P operation requires high carry zero, appends a leading one,
@@ -207,20 +207,20 @@ their reported status fields.
 Every g-step unnormalized output has width `width(M)+g`. Subtracting
 twice (1) gives
 
-\[
+```math
 \operatorname{width}(N(W^g(M)))\le
 \begin{cases}
 m_0+1,&g\text{ odd},\\
 m_0+2,&g\text{ even and positive}.
-\end{cases}                                             \tag{9}
-\]
+\end{cases} \tag{9}
+```
 
 At time zero its normalized width is `m_0`. All normalized images have
 both endpoints one. At widths at most `H=m_0+2`, there are exactly
 
-\[
-1+\sum_{n=2}^{H}2^{n-2}=2^{H-1}=2^{m_0+1}=:B            \tag{10}
-\]
+```math
+1+\sum_{n=2}^{H}2^{n-2}=2^{H-1}=2^{m_0+1}=:B \tag{10}
+```
 
 such words. This is an upper bound on the visited set; many words need
 not lie in the actual waiting image. If `B+1` waits succeed, the `B+1`

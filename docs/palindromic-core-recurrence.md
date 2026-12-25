@@ -17,35 +17,35 @@ carry-only model. No novelty claim is made.
 
 Let the base $b\ge2$ be even, write $M=b-1$, and use the folded state
 
-$$
+```math
 S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R).
-$$
+```
 
-Here $p,t\in\{0,\ldots,M\}$ are digits and every other entry is a bit.
-Assume $(h_L,h_R)$ is either $(1,0)$ or $(0,1)$. This includes every
+Here $`p,t\in\{0,\ldots,M\}`$ are digits and every other entry is a bit.
+Assume $`(h_L,h_R)`$ is either $(1,0)$ or $(0,1)$. This includes every
 state reachable under the palindrome restriction from a valid outer
 boundary. The theorem also covers arbitrary states satisfying these
 conditions, whether reachable or not.
 
 The [folded core equations](core-return-automaton.md) recognize
 
-$$
+```math
 F_{\ell+1}(F_\ell(W))=M W 0,
-$$
+```
 
 where all words retain their fixed widths and every intermediate word
 must fit its prescribed width. In a palindromic transition, the next
 high core digit equals the previous low digit $p$. The two final carry
 bits therefore swap:
 
-$$
+```math
 h'_L=h_R,\qquad h'_R=h_L.
-$$
+```
 
 Writing $x$ for the next low core digit, the remaining column equations
 are exactly
 
-$$
+```math
 \begin{aligned}
 z_L&=x+p+c_L-bc'_L,&
 z_R&=x+p+c'_R-bc_R,\\
@@ -54,14 +54,14 @@ f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&
 y_R&=f_L+t+e'_R-be_R,\\
 y_L+y_R&=p-h_L+bh_R.
-\end{aligned}                                                    \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
-Every $x,z_L,z_R,f_L,f_R,y_L,y_R$ must be a digit. The successor is
+Every $`x,z_L,z_R,f_L,f_R,y_L,y_R`$ must be a digit. The successor is
 
-$$
-S'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h_R,h_L).          \tag{2}
-$$
+```math
+S'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h_R,h_L). \tag{2}
+```
 
 The unequal $h$ pair persists. Even-center acceptance requires equality
 of these two carries, so it remains impossible.
@@ -70,9 +70,9 @@ of these two carries, so it remains impossible.
 
 Suppose $a,a'$ are digits and
 
-$$
+```math
 a-a'=u-v-b(r-s)
-$$
+```
 
 with $u,v,r,s$ bits. If $r\ne s$, the digit-difference bound
 $-M\le a-a'\le M$ forces one of the following two cases:
@@ -85,9 +85,9 @@ $-M\le a-a'\le M$ forces one of the following two cases:
 For example, when $(r,s)=(1,0)$, the right side is at most $1-b=-M$;
 equality is the only legal value. Consequently
 
-$$
-r\ne s\quad\Longrightarrow\quad a+a'=M.                  \tag{3}
-$$
+```math
+r\ne s\quad\Longrightarrow\quad a+a'=M. \tag{3}
+```
 
 This simple boundary fact will eliminate almost all carry choices.
 
@@ -95,51 +95,51 @@ This simple boundary fact will eliminate almost all carry choices.
 
 Set
 
-$$
+```math
 Y=p-h_L+bh_R.
-$$
+```
 
-For $(h_L,h_R)=(1,0)$, the legal range is $0\le Y\le b-2$;
-$p=0$ has no successor. For $(h_L,h_R)=(0,1)$, the legal range is
+For $`(h_L,h_R)=(1,0)`$, the legal range is $0\le Y\le b-2$;
+$p=0$ has no successor. For $`(h_L,h_R)=(0,1)`$, the legal range is
 $b\le Y\le2b-2$; $p=M$ has no successor. In particular,
 
-$$
-Y\ne M.                                                    \tag{4}
-$$
+```math
+Y\ne M. \tag{4}
+```
 
 Subtract the two $y$ equations in (1):
 
-$$
+```math
 y_L-y_R=e_L-e'_R-b(e'_L-e_R).
-$$
+```
 
-By (3) and (4), $e'_L\ne e_R$ is impossible. Hence
+By (3) and (4), $`e'_L\ne e_R`$ is impossible. Hence
 
-$$
+```math
 \boxed{
 e'_L=e_R,\qquad
 e'_R=(Y-e_L)\bmod2,\qquad
 f_L=\frac{Y-e_L-e'_R}{2}+be_R-t.
-}                                                          \tag{5}
-$$
+} \tag{5}
+```
 
-The residue in (5) is the representative in $\{0,1\}$. Thus both
+The residue in (5) is the representative in $`\{0,1\}`$. Thus both
 carries and $f_L$ are unique. If $f_L$ is not a digit, no edge exists.
-Reconstructing $y_L,y_R$ and checking their digit bounds retains exact
+Reconstructing $`y_L,y_R`$ and checking their digit bounds retains exact
 equivalence with (1); the implementation performs these checks explicitly.
 
 ## 4. The new d-left carry and the intermediate sum are unique
 
 Let
 
-$$
+```math
 u=f_L-d_L\in[-1,M],\qquad Z=z_L+z_R=u+bd'_L.
-$$
+```
 
-The conditions $0\le Z\le2M$ and $0\le Z+d'_R-bd_R\le M$
+The conditions $0\le Z\le2M$ and $`0\le Z+d'_R-bd_R\le M`$
 force
 
-$$
+```math
 \boxed{
 d'_L=
 \begin{cases}
@@ -147,66 +147,66 @@ d'_L=
 0,&u=M,\\
 d_R,&0\le u\le b-2.
 \end{cases}
-}                                                          \tag{6}
-$$
+} \tag{6}
+```
 
 For $u=-1$, choosing zero would make $Z$ negative. For $u=M$,
-choosing one would make $Z=2b-1>2M$. In the remaining interval,
-choosing $d'_L\ne d_R$ shifts $f_R=u+b(d'_L-d_R)+d'_R$
+choosing one would make $`Z=2b-1>2M`$. In the remaining interval,
+choosing $`d'_L\ne d_R`$ shifts $`f_R=u+b(d'_L-d_R)+d'_R`$
 outside the digit range for either value of $d'_R$.
 
 Thus $Z$ is fixed. If $Z=M$, the right $f$ digit is
-$M+d'_R-bd_R$, and its digit bound forces
+$`M+d'_R-bd_R`$, and its digit bound forces
 
-$$
-\boxed{d'_R=d_R\quad\text{when }Z=M.}                     \tag{7}
-$$
+```math
+\boxed{d'_R=d_R\quad\text{when }Z=M.} \tag{7}
+```
 
-If $Z\ne M$, test the two possibilities $d'_R\in\{0,1\}$;
-each is retained exactly when $f_R=Z+d'_R-bd_R$ is a digit.
+If $Z\ne M$, test the two possibilities $`d'_R\in\{0,1\}`$;
+each is retained exactly when $`f_R=Z+d'_R-bd_R`$ is a digit.
 The boundary $Z=M$ occurs precisely when
-$(f_L,d_L)=(0,1)$ or $(M,0)$.
+$`(f_L,d_L)=(0,1)`$ or $(M,0)$.
 
 ## 5. The first addition has only one possible boundary exception
 
 Adding the $z$ equations gives
 
-$$
+```math
 Z=2(x+p)+c_L+c'_R-b(c'_L+c_R).
-$$
+```
 
 Because $b$ is even, parity forces
 
-$$
-\boxed{c'_R=(Z-c_L)\bmod2.}                               \tag{8}
-$$
+```math
+\boxed{c'_R=(Z-c_L)\bmod2.} \tag{8}
+```
 
 Subtracting them gives
 
-$$
+```math
 z_L-z_R=c_L-c'_R-b(c'_L-c_R).
-$$
+```
 
-The digit-difference lemma shows that $c'_L=c_R$ unless $Z=M$.
-At $Z=M$, the ordinary candidate $c'_L=c_R$ is still tested.
-There can also be the candidate $c'_L=1-c_R$, but it is possible
-only when $c_L\ne c_R$. More explicitly:
+The digit-difference lemma shows that $`c'_L=c_R`$ unless $Z=M$.
+At $Z=M$, the ordinary candidate $`c'_L=c_R`$ is still tested.
+There can also be the candidate $`c'_L=1-c_R`$, but it is possible
+only when $`c_L\ne c_R`$. More explicitly:
 
-| Old $(c_L,c_R)$ | Exceptional new $(c'_L,c'_R)$ | $(z_L,z_R)$ |
+| Old $`(c_L,c_R)`$ | Exceptional new $`(c'_L,c'_R)`$ | $`(z_L,z_R)`$ |
 | --- | --- | --- |
 | $(1,0)$ | $(1,0)$ | $(0,M)$ |
 | $(0,1)$ | $(0,1)$ | $(M,0)$ |
 
 These are all the exceptions: at $Z=M$, (8) gives
-$c'_R=1-c_L$ because $M$ is odd, and (3) fixes the remaining bits.
+$`c'_R=1-c_L`$ because $M$ is odd, and (3) fixes the remaining bits.
 For each candidate $c'_L$, recover
 
-$$
-\boxed{x=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-p.}                 \tag{9}
-$$
+```math
+\boxed{x=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-p.} \tag{9}
+```
 
 The numerator is even by (8). Retain the candidate exactly when
-$x,z_L,z_R$ are digits.
+$`x,z_L,z_R`$ are digits.
 
 ## 6. The two-successor theorem and the two branching types
 
@@ -217,7 +217,7 @@ recurrence is both sound and complete.
 
 There are only two cases:
 
-1. **Ordinary case, $Z\ne M$.** The carries $c'_L,c'_R,d'_L,e'_L,e'_R$
+1. **Ordinary case, $Z\ne M$.** The carries $`c'_L,c'_R,d'_L,e'_L,e'_R`$
    and digit $x$ are fixed. Only $d'_R$ can branch into two choices.
    If both survive, their next $t$ digits differ by one, and all other
    coordinates except $d'_R$ agree.
@@ -228,15 +228,15 @@ There are only two cases:
 
 Therefore
 
-$$
+```math
 \boxed{\#\{\text{legal palindromic successors of }S\}\le2.}
-$$
+```
 
 In particular, if $1\le f_L\le b-2$, the boundary case is absent and
 
-$$
+```math
 c'_L=c_R,\qquad d'_L=d_R,\qquad e'_L=e_R.
-$$
+```
 
 These are three forced carry shifts. The theorem applies uniformly at
 arbitrary core width and every even base. The separate outer-boundary
@@ -292,9 +292,9 @@ type, including the smallest base where boundary behavior matters.
 The validator additionally constructs the complete restricted reachable
 graphs for the 53 explicitly listed bases
 
-$$
+```math
 \{2,6,10,\ldots,198\}\cup\{482,1286,34706\}.
-$$
+```
 
 All 975 states and 764 edges agree with the independent solver.
 Each of these particular graphs is acyclic, as verified by a complete

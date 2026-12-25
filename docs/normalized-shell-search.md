@@ -18,10 +18,10 @@ remain a separate search problem.
 
 For a width-ell core with value w, put
 
-\[
+```math
 z=w-b^\ell+b\operatorname{rev}_{b,\ell}(w)+b-1,
 \qquad F=z+1+\operatorname{rev}_{b,\ell+1}(z).
-\]
+```
 
 Both z and F must be in `[0,b^(ell+1))`. If either fails, this core
 transition is unavailable; the numerical reverse-and-add trajectory still
@@ -30,9 +30,9 @@ exists, so failure is not evidence of a palindrome.
 When the image word begins with `b-1` and ends with zero, remove those
 two digits and increase the shell parameter by one:
 
-\[
+```math
 A_k((b-1)W0)=A_{k+1}(W). \tag{1}
-\]
+```
 
 Repeat this operation for every such pair. Internal leading zeros remain
 significant; an empty core has value zero and width zero. The concatenation
@@ -43,9 +43,9 @@ nonnegative shell increment. Suppose the same core state repeats after h
 map steps and the accumulated increment increases by g>0. Every map step
 is an exact identity for all k>=1. Equation (1) therefore proves
 
-\[
+```math
 T_b^{2h}(A_k(W))=A_{k+g}(W)
-\]
+```
 
 for the repeated core. A preceding finite core path is valid for the same
 domain because normalization only increases k. To conclude Lychrel behavior,

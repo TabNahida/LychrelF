@@ -1,5 +1,7 @@
 # All the decimal records with twelve visits in the first 53 steps
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Use canonical decimal expansions and positive inputs. Write `T(n)=n+reverse(n)`.
 Continue after every palindrome. Let `H(n,t)` count palindromic outputs at
 times 1 through `t` and let `H0(n,t)` also count the starting term.
@@ -17,7 +19,8 @@ reads the same forwards and backwards, with entries from `{24,26,27,…}`.
 * Both are possible at exactly the widths 5, 29 and every width from 31
   onward. At width 5 the respective starting terms are 10000 and 10001.
   At width 29 the two blocks have **19** zeros between them.
-  There is no solution at width 30, which would need a gap of 25.
+  Width 30 would require a start-to-start distance of 25, or 20 zeros
+  between the two copies. This spacing is excluded.
 
 The universal upper bounds, the first possible times and attainment at
 every width from 31 are proved in Lean in [the record appendix](../appendix-peaks/README.md).
@@ -180,12 +183,10 @@ pair supplies its one, and the outer pair has its one on the high side.
 All other digits vanish. This gives exactly `2^(r−1)` distinct inputs.
 Each placement supplies just one input under the inclusive convention.
 
-Put `D(z)=z^24+z^26/(1−z)`. The generating function by width is
+Put $D(z)=z^{24}+z^{26}/(1-z)$. The generating function by width is
 
-```text
-                z^5 (1 + c D(z))
-F_c(z) =        -----------------
-                  1 − c² D(z²)
+```math
+F_c(z)=\frac{z^5(1+cD(z))}{1-c^2D(z^2)}.
 ```
 
 Use `c=2` for positive time and `c=1` when counting the initial term.

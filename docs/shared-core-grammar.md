@@ -25,24 +25,24 @@ Words are most significant digit first and retain their stated widths.
 Let $M=b-1$, let $\overline C$ complement every digit to $M$, and let
 $\Phi$ denote the partial raw core map
 
-$$
+```math
 Z=w+bR_n(w)+b-1-b^n,\qquad
 \Phi(w)=Z+R_{n+1}(Z)+1,
-$$
+```
 
-with both intermediate width tests. An accepted width-$n$ core satisfies
+with both intermediate width tests. An accepted width-$`n`$ core satisfies
 $\Phi^2(C)=MC0$. Let $\mathcal T$ be the complete language of such
 cores in one of the three specified bases.
 
 Use the following shortest word $W$ and put $F=\Phi(W)$:
 
-| Base | $\ell=|W|$ | $W$, using decimal digit values | Last digit $p$ | Last digit $h$ of $F$ |
+| Base | $\ell=\lvert W\rvert$ | $W$, using decimal digit values | Last digit $p$ | Last digit $h$ of $F$ |
 | ---: | ---: | --- | ---: | ---: |
 | 26 | 3 | `[6,14,7]` | 7 | 13 |
 | 1010 | 15 | `[253,62,898,384,448,851,82,771,82,850,448,384,899,62,253]` | 253 | 505 |
 | 1106 | 12 | `[276,70,708,73,545,907,907,545,73,707,69,277]` | 277 | 553 |
 
-Here $p=(b+2)/4$ and $h=b/2$, and $|F|=\ell+1$. The complete
+Here $p=(b+2)/4$ and $h=b/2$, and $`|F|=\ell+1`$. The complete
 literal $F$ words are saved in the
 [new grammar certificate](../results/shared_core_grammar.json).
 Neither palindromicity of $W$ nor equality of its two endpoint digits
@@ -50,7 +50,9 @@ is needed. In particular, the displayed longer words are not palindromes.
 
 Define the auxiliary literals
 
-$$a=0\overline F,\qquad \beta=0\overline W.                \tag{1}$$
+```math
+a=0\overline F,\qquad \beta=0\overline W. \tag{1}
+```
 
 Their widths are $\ell+2$ and $\ell+1$ respectively. These are word
 constants; the auxiliary language $\mathcal R$ below is not a core
@@ -66,7 +68,7 @@ The complete useful graphs have the following sizes:
 | 1010 | 66 | 72 | 7 | 13 |
 | 1106 | 54 | 60 | 7 | 13 |
 
-The seven junction roles are $P,X_0,Y_0,D,U,R,E$. The first three
+The seven junction roles are $`P,X_0,Y_0,D,U,R,E`$. The first three
 are the useful initial states, with already-emitted final low digits
 $0,p,h$. There are nine single-edge paths:
 
@@ -116,10 +118,10 @@ the graph topology, not distinct numerical reverse-and-add mechanisms.
 
 ## 3. A complete four-language grammar
 
-Define $\mathcal X=K_{X_0}p$, $\mathcal Y=K_{Y_0}h$, and
+Define $`\mathcal X=K_{X_0}p`$, $`\mathcal Y=K_{Y_0}h`$, and
 $\mathcal R=K_R$. The exact language equations are
 
-$$
+```math
 \boxed{\begin{aligned}
 \mathcal T={}&\mathcal X\ \cup\ \mathcal Y\ \cup\ M\mathcal T0,\\
 \mathcal Y={}&F\ \cup\ F\mathcal R MF,\\
@@ -129,8 +131,8 @@ $$
              \ \cup\ aM\mathcal T a
              \ \cup\ \beta M\mathcal Y\beta
              \ \cup\ \beta MM\mathcal T0\beta.
-\end{aligned}}                                               \tag{2}
-$$
+\end{aligned}} \tag{2}
+```
 
 They are least fixed-point equations: start from literal productions
 and use finitely many recursive productions. Every recursive wrapping
@@ -139,27 +141,37 @@ adds positive length, so they enumerate the language in increasing width.
 Here is the elimination explicitly. The three outgoing edges at $P$
 give $K_P=M\mathcal T$. At $D$,
 
-$$K_D=MK_P0\ \cup\ M\mathcal Y
-     =MM\mathcal T0\ \cup\ M\mathcal Y.$$
+```math
+K_D=MK_P0\ \cup\ M\mathcal Y
+     =MM\mathcal T0\ \cup\ M\mathcal Y.
+```
 
 The long $U$ path gives
 
-$$0K_U(h-1)=a\ \cup\ aK_Pa=a\ \cup\ aM\mathcal T a.$$
+```math
+0K_U(h-1)=a\ \cup\ aK_Pa=a\ \cup\ aM\mathcal T a.
+```
 
 Thus the two outgoing edges at $E$ imply
 
-$$K_E=a\ \cup\ aM\mathcal T a\ \cup\ 0\mathcal R M.$$
+```math
+K_E=a\ \cup\ aM\mathcal T a\ \cup\ 0\mathcal R M.
+```
 
 The $X_0$ and $Y_0$ long paths give, after restoring their final low
 digits,
 
-$$\mathcal X=W\ \cup\ WK_E MW,\qquad
-\mathcal Y=F\ \cup\ F\mathcal R MF.$$
+```math
+\mathcal X=W\ \cup\ WK_E MW,\qquad
+\mathcal Y=F\ \cup\ F\mathcal R MF.
+```
 
 Finally, the three outgoing paths at $R$ give
 
-$$\mathcal R=0K_U(h-1)\ \cup\ 0\mathcal R M
-                       \ \cup\ \beta\ \cup\ \beta K_D\beta.$$
+```math
+\mathcal R=0K_U(h-1)\ \cup\ 0\mathcal R M
+                       \ \cup\ \beta\ \cup\ \beta K_D\beta.
+```
 
 Substituting the preceding formulas yields every term of (2).
 This is exact elimination of a completely covered graph, so it proves
@@ -178,35 +190,41 @@ function.
 Use $T,X,Y,R$ for length generating functions of the four languages,
 and put $L=2\ell+3$. From (2),
 
-$$
+```math
 \begin{aligned}
 (1-x^2)T&=X+Y,\\
 Y&=x^{\ell+1}+x^L R,\\
 X&=x^\ell+x^{\ell+L}+x^{2L}T+x^L R,\\
 R&=x^{\ell+1}+x^{\ell+2}+x^2R+2x^{L+2}T+x^L Y.
-\end{aligned}                                                \tag{3}
-$$
+\end{aligned} \tag{3}
+```
 
 Let $D=1-x^2-x^{2L}$ and $A=x^\ell(1+x+x^L)$. Eliminate
 $X,Y$ to obtain
 
-$$DT=A+2x^L R,\qquad DR=xA+2x^{L+2}T.$$
+```math
+DT=A+2x^L R,\qquad DR=xA+2x^{L+2}T.
+```
 
 Subtract $x$ times the first equation from the second:
 
-$$(D+2x^{L+1})(R-xT)=0.$$
+```math
+(D+2x^{L+1})(R-xT)=0.
+```
 
 The first factor has constant coefficient one and is invertible in
 formal power series. Therefore $R=xT$, and
 
-$$
+```math
 T=\frac{x^\ell(1+x+x^L)}{1-x^2-2x^{L+1}-x^{2L}}
- =\frac{x^\ell}{1-x-x^L}.                                  \tag{4}
-$$
+ =\frac{x^\ell}{1-x-x^L}. \tag{4}
+```
 
 The other three series are
 
-$$R=xT,\qquad X=(1-x)T=x^\ell+x^LT,\qquad Y=xX.             \tag{5}$$
+```math
+R=xT,\qquad X=(1-x)T=x^\ell+x^LT,\qquad Y=xX. \tag{5}
+```
 
 Thus the denominator is explained by the shared labeled graph and its
 lengths, without guessing it from initial coefficients. Equation (4)
@@ -222,7 +240,9 @@ ends with $h$, and the third production of $\mathcal T$ ends with
 zero. These digits are distinct. Therefore every accepted core has the
 unique padding decomposition
 
-$$M^jV0^j,\qquad j\ge0,\quad V\in\mathcal X\cup\mathcal Y. \tag{6}$$
+```math
+M^jV0^j,\qquad j\ge0,\quad V\in\mathcal X\cup\mathcal Y. \tag{6}
+```
 
 Removing padding changes the counting series to
 $(1-x^2)T=(1+x)X$. No accepted word begins with zero, because its
@@ -230,7 +250,9 @@ first digit is the first digit of $W$, the first digit of $F$, or $M$.
 
 The existing exact padding identity gives
 
-$$\Phi(MC0)=M\Phi(C)0,$$
+```math
+\Phi(MC0)=M\Phi(C)0,
+```
 
 with the domains preserved. If $C$ returns, applying this identity to
 $\Phi^2(C)=MC0$ shows that $\Phi(C)$ returns too. The map is injective
@@ -238,25 +260,29 @@ on returning words of a fixed width: equal images imply equal second
 images, hence equal padded original words.
 
 For $C\in\mathcal X$, its useful initial carry state has
-$c_L=1,c_R=0,d_L=0$. Its first intermediate $Z$ consequently has
+$`c_L=1,c_R=0,d_L=0`$. Its first intermediate $Z$ consequently has
 low and high digits both $p-1$. The first raw image has last digit
 
-$$f_0=(p-1)+(p-1)+1=2p-1=h.$$
+```math
+f_0=(p-1)+(p-1)+1=2p-1=h.
+```
 
 Thus $\Phi(\mathcal X)\subseteq\mathcal Y$. Equation (5) gives
-$|\mathcal Y_{n+1}|=|\mathcal X_n|$ at every width. Injectivity and
+$`|\mathcal Y_{n+1}|=|\mathcal X_n|`$ at every width. Injectivity and
 these finite per-width cardinalities prove that
 $\Phi:\mathcal X\to\mathcal Y$ is a bijection. Moreover,
 $\Phi^2(\mathcal X)=M\mathcal X0$.
 
 Combining this with (6), every accepted core has a unique representation
 
-$$\boxed{C=\Phi^j(V),\qquad j\ge0,\quad V\in\mathcal X.}  \tag{7}$$
+```math
+\boxed{C=\Phi^j(V),\qquad j\ge0,\quad V\in\mathcal X.} \tag{7}
+```
 
 This is a normal form for the core-step and padding relation. It is
 different from the earlier primitive-root theorem for lift B alone.
 The number of representatives at width $n$ is
-$c_n-c_{n-1}=[n=\ell]+c_{n-L}$.
+$`c_n-c_{n-1}=[n=\ell]+c_{n-L}`$.
 
 There is a direct reduction algorithm. Strip all outer $(M,0)$ pairs,
 leaving $U\in\mathcal X\cup\mathcal Y$. If $U$ ends in $p$, it is
@@ -271,8 +297,10 @@ core relation, not intersections of full ordinary integer trajectories.
 Fix the original source chain beginning at $W$. The run-extended
 blocks for its $W$ phase are
 
-$$A_m=W0^{m+1}\overline F M^{m+1},\qquad
-B_m=W0^{m+2}\overline W M^{m+2},\qquad m\ge0.$$
+```math
+A_m=W0^{m+1}\overline F M^{m+1},\qquad
+B_m=W0^{m+2}\overline W M^{m+2},\qquad m\ge0.
+```
 
 Their widths are $L+2m$ and $L+1+2m$. Thus there is exactly one
 symbol of every width $d\ge L$. Any palindrome of these full symbols,
@@ -293,14 +321,18 @@ arbitrary returning cores.
 Let $S(x)=x^L/(1-x)$ count the block alphabet by width. The generating
 function for palindromic symbol words is
 
-$$P(x)=\frac{1+S(x)}{1-S(x^2)}.$$
+```math
+P(x)=\frac{1+S(x)}{1-S(x^2)}.
+```
 
 The numerator permits an empty center or one central block; each outer
 matching pair contributes $S(x^2)$. Therefore this fixed-source
 sublanguage has series
 
-$$x^\ell P(x)
-=x^\ell\frac{(1+x)(1-x+x^L)}{1-x^2-x^{2L}}.               \tag{8}$$
+```math
+x^\ell P(x)
+=x^\ell\frac{(1+x)(1-x+x^L)}{1-x^2-x^{2L}}. \tag{8}
+```
 
 Compare it with $X=(1-x)x^\ell/(1-x-x^L)$. The coefficients agree
 through width $\ell+2L$. At width $\ell+2L+1=5\ell+7$,
@@ -314,11 +346,15 @@ three blocks already require at least $3L$.
 
 The sole fixed-source run-palindrome word at that width is
 
-$$W0^{\ell+3}\overline F M^{\ell+3}W.$$
+```math
+W0^{\ell+3}\overline F M^{\ell+3}W.
+```
 
 The other two primitive words have uniform formulas:
 
-$$\boxed{WaMF aMW,\qquad W0\beta MF\beta MMW.}             \tag{9}$$
+```math
+\boxed{WaMF aMW,\qquad W0\beta MF\beta MMW.} \tag{9}
+```
 
 The first uses the $WaM\mathcal T aMW$ production with
 $\mathcal T\ni F$. The second uses $W0\mathcal R MMW$ with

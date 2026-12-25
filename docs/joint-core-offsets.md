@@ -6,12 +6,16 @@ Use the two-anchor carry-core family in
 [joint-core-insertions.md](joint-core-insertions.md), whose necessary
 center equation in numeral base B is
 
-$$C_{n,m}B+D_{n,m}=0,\qquad n,m\ge0.$$
+```math
+C_{n,m}B+D_{n,m}=0,\qquad n,m\ge0.
+```
 
 For each nonnegative offset h, consider both directions
 
-$$\mathcal T_h:(n,m)=(k,k+h),\qquad
-\mathcal E_h:(n,m)=(k+h,k),\qquad k\ge0.$$
+```math
+\mathcal T_h:(n,m)=(k,k+h),\qquad
+\mathcal E_h:(n,m)=(k+h,k),\qquad k\ge0.
+```
 
 This note proves two different statements.
 
@@ -31,8 +35,10 @@ Combined with the diagonal theorem in
 and slice results, every additional accepting joint pair would have to
 satisfy
 
-$$n,m\ge3,\qquad |n-m|\ge3,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad B\equiv n\pmod3.\tag{1}$$
+```math
+n,m\ge3,\qquad |n-m|\ge3,\qquad n\equiv0\text{ or }2\pmod3,
+\qquad B\equiv n\pmod3.\tag{1}
+```
 
 These are necessary conditions only. The known origin (0,0,52866)
 remains valid. The all-offset reduction does not classify all offsets:
@@ -44,8 +50,10 @@ family is asserted.
 
 The joint coefficients have the inherited recurrences
 
-$$X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\qquad
-X_{n,m+2}=-7X_{n,m+1}-16X_{n,m}.$$
+```math
+X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\qquad
+X_{n,m+2}=-7X_{n,m+1}-16X_{n,m}.
+```
 
 Their six initial pairs are
 
@@ -64,16 +72,22 @@ search.
 
 For the running index k, put S=4^k and
 
-$$a_0=0,\quad b_0=1,\quad a_{k+1}=b_k-7a_k,
-\quad b_{k+1}=-16a_k.$$
+```math
+a_0=0,\quad b_0=1,\quad a_{k+1}=b_k-7a_k,
+\quad b_{k+1}=-16a_k.
+```
 
 Here b_k is not the numeral base. The column v=(S,a_k,b_k)^T evolves by
 
-$$U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},$$
+```math
+U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},
+```
 
 and its conic identity is
 
-$$b_k^2-7a_kb_k+16a_k^2=S^2.\tag{2}$$
+```math
+b_k^2-7a_kb_k+16a_k^2=S^2.\tag{2}
+```
 
 For H=[[-3,-2],[2,-4]], `H^k=a_k H+b_k I`; taking determinants proves
 (2). The four initial coefficient forms, represented as rows on v,
@@ -90,17 +104,21 @@ Let F_0 be the pair of 2-by-3 matrices whose rows are (c0,d0) and
 (c1,d1), respectively. Define shifted form pairs (A_h,B_h) in each
 direction by
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 \mathcal T:&\quad (A_0,B_0)=F_0,\qquad
 (A_{h+1},B_{h+1})=(B_h,-16A_h-7B_h),\\
 \mathcal E:&\quad (A_0,B_0)=F_0,\qquad
 (A_{h+1},B_{h+1})=(A_hU,B_hU).
-\end{aligned}\tag{3}$$
+\end{aligned}\tag{3}
+```
 
 For either X=C or X=D, take the corresponding rows r0,r1 of A_h,B_h.
 Then the coefficient on its entire offset line is
 
-$$X_h(k)=a_k(r1\,v)+b_k(r0\,v).\tag{4}$$
+```math
+X_h(k)=a_k(r1\,v)+b_k(r0\,v).\tag{4}
+```
 
 For the terminal direction this is the m-recurrence based at m=h;
 for the early direction it is the same recurrence with n=k+h. Thus
@@ -108,7 +126,9 @@ for the early direction it is the same recurrence with n=k+h. Thus
 
 The six quadratic coordinates
 
-$$q_k=(S^2,Sa_k,Sb_k,a_k^2,a_kb_k,b_k^2)^T$$
+```math
+q_k=(S^2,Sa_k,Sb_k,a_k^2,a_kb_k,b_k^2)^T
+```
 
 have initial column q_0=(1,0,1,0,0,1)^T and transfer
 
@@ -123,12 +143,16 @@ T = [16,   0,  0,   0,   0, 0]
 
 Formula (4) gives its coefficient row explicitly as
 
-$$\ell_h=(0,r1_0,r0_0,r1_1,r1_2+r0_1,r0_2).\tag{5}$$
+```math
+\ell_h=(0,r1_0,r0_0,r1_1,r1_2+r0_1,r0_2).\tag{5}
+```
 
 Both C and D satisfy the same fourth-order recurrence at every fixed
 h in both directions:
 
-$$X_h(k+4)=-11X_h(k+3)-36X_h(k+2)-2816X_h(k+1)-65536X_h(k).\tag{6}$$
+```math
+X_h(k+4)=-11X_h(k+3)-36X_h(k+2)-2816X_h(k+1)-65536X_h(k).\tag{6}
+```
 
 Here is an operator proof valid for arbitrary h. Set
 `P(x)=(x^2-17x+256)(x^2+28x+256)`. Exact multiplication gives
@@ -147,23 +171,31 @@ an integer center exists, C divides D. Since C is odd, S is a unit
 modulo |C|. Normalize x=a_k/S and y=b_k/S. The case |C|=1 already
 satisfies every divisor bound and may be separated. Equation (2) is
 
-$$y^2-7xy+16x^2-1=0.$$
+```math
+y^2-7xy+16x^2-1=0.
+```
 
 Reduce c and d on this conic, dividing only by S^2, to obtain
 
-$$u(x)y+v(x)=0,\qquad w(x)y+z(x)=0\pmod C,$$
+```math
+u(x)y+v(x)=0,\qquad w(x)y+z(x)=0\pmod C,
+```
 
 where the coefficient arrays in ascending powers of x are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 u&=(c_2,c_4+7c_5),& v&=(c_0+c_5,c_1,c_3-16c_5),\\
 w&=(d_2,d_4+7d_5),& z&=(d_0+d_5,d_1,d_3-16d_5).
-\end{aligned}\tag{7}$$
+\end{aligned}\tag{7}
+```
 
 Construct the integer polynomials
 
-$$F_h=wv-uz,\qquad
-G_h=v^2+7xvu+(16x^2-1)u^2.\tag{8}$$
+```math
+F_h=wv-uz,\qquad
+G_h=v^2+7xvu+(16x^2-1)u^2.\tag{8}
+```
 
 F_h vanishes by the two linear equations; G_h is the conic multiplied
 by u^2 with uy=-v substituted. There is no division by u, which could
@@ -176,7 +208,9 @@ Sylvester matrix gives integer polynomials A,B with
 `A F_h+B G_h=R_h`, up to a harmless sign according to matrix convention.
 Evaluating modulo C gives
 
-$$C\mid R_h.\tag{9}$$
+```math
+C\mid R_h.\tag{9}
+```
 
 This implication holds over the composite residue ring. The factor
 of R_h supported on primes two and three may be removed, because any
@@ -191,7 +225,9 @@ not on repeated numerical success.
 
 The terminal 2-by-2 transfer W=[[0,1],[-16,-7]] and the early U satisfy
 
-$$W^8=I\pmod{17},\qquad U^8=I\pmod{17}.$$
+```math
+W^8=I\pmod{17},\qquad U^8=I\pmod{17}.
+```
 
 Both complete form-pair orbits start from F_0, have eight distinct
 states, and return to F_0. Therefore, in each direction, the complete
@@ -226,7 +262,9 @@ versions f=F/d_F, g=G/d_G. These divisors contain only two and three,
 so they are units modulo C for every integer center. It clears the
 Euclidean denominators to obtain explicit integer identities
 
-$$A_h f_h+B_h g_h=K_h.$$
+```math
+A_h f_h+B_h g_h=K_h.
+```
 
 The independent checker does not run that Euclidean implementation:
 it multiplies the saved integer polynomials and checks every

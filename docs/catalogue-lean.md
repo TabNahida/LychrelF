@@ -1,5 +1,7 @@
 # Machine-checked examples in 209 bases
 
+[Browse by base](bases.md#kernel-checked-seeds) · [Other constructions](bases.md#four-step-constructions) · [Verification guide](verified/README.md)
+
 The [index](../results/ordinary_catalog.json) selects one ordinary
 Lychrel number in each of 209 distinct integer bases, including 72
 odd bases. These are positive integers whose reverse-and-add
@@ -30,11 +32,13 @@ covers infinitely many bases with one formula.
   growth per return. The [arithmetic interface](formal-suite.md)
   includes a separate proof for the same seed, disjoint orbits
   and quantitative bounds in bases three and six.
-* The proof archive includes `catalogue/starts.tsv`. Each line starts
+* In a checkout, use [the digit table](verified/catalogue/starts.tsv).
+  The proof archive has the same file at `catalogue/starts.tsv`. Each line starts
   with the base in decimal and a tab, followed by decimal digits
   separated by commas, most significant first. Its [reader](../scripts/catalogue_digits.py)
   checks every seed against the index. For example, run
-  `python3 -B scripts/catalogue_digits.py catalogue/starts.tsv --base 3`.
+  `python3 -B scripts/catalogue_digits.py docs/verified/catalogue/starts.tsv --base 3`
+  from the repository root.
 * In the full research tree, `python3 -B scripts/ordinary_catalog.py --base 3`
   checks the original witnesses and prints the selected digits.
   `python3 -B scripts/catalogue_digits.py build/release/catalogue/starts.tsv --make`
@@ -42,7 +46,7 @@ covers infinitely many bases with one formula.
 
 ## Why the checker suffices
 
-Write a phase as $X\,r^k\,Z\,s^k\,Y$, where exponents here denote
+Write a phase as $`X\,r^k\,Z\,s^k\,Y`$, where exponents here denote
 digit repetitions. The end words have the same positive width $w$.
 The fixed middle has width $l$ and can be empty. Allow leading zeros
 in the encoded middle and suffix. Keep all these widths in the
@@ -52,9 +56,9 @@ guarantee canonicity and a mismatch at every parameter $k\ge0$.
 Put $u=b^k-1$, $B=b^w$, $C=b^l$, $v=(b-1)(XC+Z)$ and
 $h=((b-1)X+r)C$, now using integer values of the fixed words.
 Multiplying the value of the phase by $b-1$ gives
-$$
- vB+(b-1)Y+(v+h+s)Bu+hBu^2 .
-$$
+```math
+vB+(b-1)Y+(v+h+s)Bu+hBu^2 .
+```
 Exchanging the runs and reversing the fixed words gives the same
 formula for the reversed value. Splitting a block into halves
 recursively reverses it at a prescribed width. Padding to a power

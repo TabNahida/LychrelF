@@ -35,68 +35,78 @@ digits. Leading zeros are retained. Write $W=bV+1$, where $V$ has
 fixed width $m$, in base $b\ge3$. As proved in
 [Last-digit-one plateaus](one-digit-plateaus.md),
 
-$$H=V+R_m(V)+1,$$
+```math
+H=V+R_m(V)+1,
+```
 
 and a continuing plateau step is
 
-$$V'=H+R_m(H),\quad |V'|=m+1,\quad F(W)=bV'+1.\tag{1}$$
+```math
+V'=H+R_m(H),\quad |V'|=m+1,\quad F(W)=bV'+1.\tag{1}
+```
 
-Continuation is exactly $H<b^m$. Both raw-map domain conditions
+Continuation is exactly $`H<b^m`$. Both raw-map domain conditions
 always hold for $W$, and no padding is absorbed. If $H=b^m+J$,
 the valid raw image instead ends in two:
 
-$$F(W)=b^{m+1}+b(J+R_m(J))+2.\tag{2}$$
+```math
+F(W)=b^{m+1}+b(J+R_m(J))+2.\tag{2}
+```
 
-For $0\le i<m$, define the symmetric opposite sums
+For $`0\le i<m`$, define the symmetric opposite sums
 
-$$s_i=v_i+v_{m-1-i}=s_{m-1-i}.\tag{3}$$
+```math
+s_i=v_i+v_{m-1-i}=s_{m-1-i}.\tag{3}
+```
 
 Only the first $\lceil m/2\rceil$ values need to be stored. Each
-lies in $[0,2b-2]$; an odd center is even. These conditions also
+lies in $`[0,2b-2]`$; an odd center is even. These conditions also
 suffice for realization by at least one digit word: split each pair
 sum into two legal digits, and halve the center. Distinct words
 with the same sums need not have the same numeric value.
 
 Let $c_0=1$ and evaluate the first addition by
 
-$$
+```math
 c_{i+1}=\left\lfloor\frac{s_i+c_i}{b}\right\rfloor,\qquad
 h_i=s_i+c_i-bc_{i+1}.
 \tag{4}
-$$
+```
 
 Continuation is exactly $c_m=0$. On continuation, the pair sums of
 the intermediate word $H$ are
 
-$$
+```math
 k_i=h_i+h_{m-1-i}
 =2s_i+c_i+c_{m-1-i}-b(c_{i+1}+c_{m-i}).
 \tag{5}
-$$
+```
 
 They are symmetric and legal reverse-add input sums. With $d_0=0$,
 the second addition gives
 
-$$
+```math
 d_{i+1}=\left\lfloor\frac{k_i+d_i}{b}\right\rfloor,\quad
 v'_i=k_i+d_i-bd_{i+1}\ (0\le i<m),\quad v'_m=d_m.
 \tag{6}
-$$
+```
 
 The new opposite sums, now at width $m+1$, are therefore
 
-$$s'_0=k_0-bd_1+d_m,\tag{7}$$
+```math
+s'_0=k_0-bd_1+d_m,\tag{7}
+```
 
-and, for $1\le i<m$,
+and, for $`1\le i<m`$,
 
-$$
+```math
 \boxed{s'_i=k_i+k_{i-1}+d_i+d_{m-i}
                   -b(d_{i+1}+d_{m-i+1}).}
 \tag{8}
-$$
+```
 
-Equation (8) follows from $s'_i=v'_i+v'_{m-i}$ and
-$k_{m-i}=k_{i-1}$. Only the first half of these new sums is stored;
+Equation (8) follows from $`s'_i=v'_i+v'_{m-i}`$ and
+$`k_{m-i}=k_{i-1}`$. Only the first half of these new sums is stored;
 the rest follow by symmetry. For $m=1$, there is no interior range
 in (8), and (7) suffices. The empty compressed word $m=0$ exits
 immediately and is handled separately by (2).
@@ -106,7 +116,7 @@ the whole next raw word, the continuation status, and the next
 radial vector whenever the plateau continues. Consequently the
 equivalence relation "same width and same opposite sums" is
 preserved after one continuing map. No information about the
-antisymmetric differences $v_i-v_{m-1-i}$ is needed for future
+antisymmetric differences $`v_i-v_{m-1-i}`$ is needed for future
 plateau dynamics.
 
 The reduction approximately halves the digit-state dimension. It
@@ -119,11 +129,13 @@ for transparent auditing.
 
 Put $a=v_0$, $e=v_{m-1}$, and $A=a+e=s_0$. Assume $m\ge2$
 and $A\le b-2$, so the outermost sum decides continuation and
-$c_1=c_m=0$. The boundary-driving bit is
+$`c_1=c_m=0`$. The boundary-driving bit is
 
-$$c=c_{m-1}.\tag{9}$$
+```math
+c=c_{m-1}.\tag{9}
+```
 
-To determine it, scan $s_1,s_2,\ldots$ from outside inward. The
+To determine it, scan $`s_1,s_2,\ldots`$ from outside inward. The
 first value other than $b-1$ decides:
 
 * below $b-1$ gives $c=0$;
@@ -148,7 +160,9 @@ output of an ordinary reverse-add of a shorter word. Suppose such
 an output $V$ has low digit $a\le b-2$ and width at least two.
 Then its second-highest digit satisfies
 
-$$v_{m-2}=a+\epsilon,\qquad \epsilon\in\{0,1\}.\tag{10}$$
+```math
+v_{m-2}=a+\epsilon,\qquad \epsilon\in\{0,1\}.\tag{10}
+```
 
 To prove this, let $K$ be the common sum of the two outer digits
 in the preceding input, and let $r_j$ be its outgoing carries,
@@ -157,7 +171,7 @@ The previous output's top digit is
 $e=\lfloor(K+r_{m-2})/b\rfloor$. Since $a\ne b-1$, the
 possible increment cannot cross a multiple of $b$, so $e=r_1$.
 The second-highest output digit is consequently
-$K+r_{m-2}-be=a+r_{m-2}$. This proves (10), including its digit
+$`K+r_{m-2}-be=a+r_{m-2}`$. This proves (10), including its digit
 bound. The exclusion $a=b-1$ is essential to this argument.
 
 The relation is a genuine reachability restriction inherited from
@@ -169,27 +183,29 @@ normalized cores or arbitrary words in $L_2$.
 Consider bases $b\ge6$ and a compressed previous-output word of
 width at least three with endpoint pair
 
-$$ (a,e)=(b-4,1),\qquad A=b-3.\tag{11}$$
+```math
+(a,e)=(b-4,1),\qquad A=b-3.\tag{11}
+```
 
 Its current plateau step certainly continues. By (10), define
 
-$$
+```math
 \epsilon=v_{m-2}-(b-4)\in\{0,1\},\qquad
 U=v_1+\epsilon.
 \tag{12}
-$$
+```
 
 The first inner sum is $s_1=b-4+U$. Therefore the entering carry
 and next endpoints obey the exact law
 
-$$
+```math
 \begin{array}{c|c|c}
 U & c & (a',e')\\\hline
 U\ge4 & 1 & (b-4,1)\\
 U\le2 & 0 & (b-5,1)\\
 U=3 & \text{decided deeper} & \text{according to }c.
 \end{array}\tag{13}
-$$
+```
 
 For the endpoint calculation, $S=2b-5+c$ lies between $b$ and
 $2b-2$ for these bases. Its low digit is $b-5+c$ and its final
@@ -201,25 +217,29 @@ last-digit-one plateau.
 ### 5.1 The next inner update still has a deeper forcing bit
 
 When $U\ge4$, let $g=c_{m-2}$, the first-addition carry entering
-the second-highest column. We have $c_1=0$ and $c_2=c_{m-1}=1$.
+the second-highest column. We have $c_1=0$ and $`c_2=c_{m-1}=1`$.
 Applying (5) at $i=1$ gives
 
-$$K=k_1=2(U-4)+g.\tag{14}$$
+```math
+K=k_1=2(U-4)+g.\tag{14}
+```
 
-The outer second-addition sum is $2b-4$, hence $d_1=d_m=1$.
+The outer second-addition sum is $2b-4$, hence $`d_1=d_m=1`$.
 At the next state, the low inner digit is $(K+1)\bmod b$ and
 its near-mirror bit is $d_{m-1}$. If $K\ne b-1$, that bit
 equals $\lfloor(K+1)/b\rfloor$, so
 
-$$
+```math
 \boxed{U'=K+1-(b-1)\left\lfloor\frac{K+1}{b}\right\rfloor.}
 \tag{15}
-$$
+```
 
 At the critical value $K=b-1$, the low inner digit becomes zero
 and the near-mirror bit is still an interior carry. Thus
 
-$$K=b-1\quad\Longrightarrow\quad U'\in\{0,1\}.\tag{16}$$
+```math
+K=b-1\quad\Longrightarrow\quad U'\in\{0,1\}.\tag{16}
+```
 
 Either choice forces the next constant-boundary step to leave by
 (13). Equations (14)--(16) give a precise inner update but retain
@@ -260,9 +280,9 @@ The constant pair $(b-4,1)$ appears for substantial intervals:
 | 1634 | 4546 | 2987 through 5345 | 2359 |
 
 In base 1634, the completed intervals have lengths 901, 719, 2359,
-and 256, at input indices $543$--$1443$, $1794$--$2512$,
-$2987$--$5345$, and $7218$--$7473$. The latest interval has 311
-recorded states, $7879$--$8189$, and is still present at the
+and 256, at input indices $543$--$`1443`$, $1794$--$`2512`$,
+$2987$--$`5345`$, and $7218$--$`7473`$. The latest interval has 311
+recorded states, $7879$--$`8189`$, and is still present at the
 saved terminal state $8190$. Thus 312 consecutive states in that
 latest phase are known, with 311 outgoing maps audited. Its
 permanence is unknown.
@@ -286,16 +306,18 @@ For every input index $t$ from 2987 through 5345, the endpoint
 pair is exactly $(1630,1)$. At $t=5344$ the drive is one; at
 $t=5345$ it is zero. Therefore the endpoint-history sequences
 
-$$
+```math
 (q_{2987},\ldots,q_{5344})
 =(q_{2988},\ldots,q_{5345}),\qquad q_t=(a_t,e_t),
 \tag{17}
-$$
+```
 
 are equal and each has length 2358, but their next endpoint pairs
 are different:
 
-$$q_{5345}=(1630,1),\qquad q_{5346}=(1629,1).\tag{18}$$
+```math
+q_{5345}=(1630,1),\qquad q_{5346}=(1629,1).\tag{18}
+```
 
 This is a direct counterexample to any deterministic stationary
 rule that predicts the next endpoint pair using only the most
@@ -347,7 +369,7 @@ It is not evidence that the drive eventually becomes constant.
 The latest phase, with 311 recorded drive inputs, has several
 earlier, much longer phases that subsequently ended.
 
-A modulo-$b-1$ boundary doubling rule with an unconstrained forcing
+A modulo-$`b-1`$ boundary doubling rule with an unconstrained forcing
 bit was another candidate simplification. The exact next-inner
 formula shows how the forcing is passed to deeper columns. Its
 relaxed self-loops rule out a universal termination argument based

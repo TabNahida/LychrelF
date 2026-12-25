@@ -1,11 +1,11 @@
 # When does the entire inverse orbit avoid palindromes?
 
 For **every** integer base $b\ge2$, let
-$$
- A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
- E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
-$$
-Here $T_b(n)=n+\operatorname{rev}_b(n)$ continues even through a
+```math
+A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
+E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
+```
+Here $`T_b(n)=n+\operatorname{rev}_b(n)`$ continues even through a
 palindrome. This note uses the **strict** test from time zero.
 Under [VanLandingham's convention](positive-steps.md), which tests
 positive steps only, the universal criterion instead requires an
@@ -27,15 +27,15 @@ The [full classification in all bases](five-chains.md) and
 
 Write $b=q2^m$ with $q$ odd and $m\ge0$. If $q=1$, the
 [power-of-two proof](power-entrance.md) gives condition 3, which
-implies 2 by taking time zero. If $q>1$, put $u=(q-1)/2$ and
+implies 2 by taking time zero. If $`q>1`$, put $u=(q-1)/2$ and
 $v=b-1-u$. The integer
-$$
-             [u,v,b-1,v,u]_b
-$$
+```math
+[u,v,b-1,v,u]_b
+```
 is a canonical palindrome. Its outer digit sum is $q-1$ and its
 second sum is $2b-1-q$. From the five-digit row with parameter $t$
 in the power-of-two proof, those sums give the next parameter $2t$
-when $t<b$. This elementary addition is valid also for odd $t$.
+when $`t<b`$. This elementary addition is valid also for odd $t$.
 After $m$ doublings one reaches the row $t=b$, which takes two
 more additions to reach $A_b$. For odd $b$ the initial row already
 has $t=b$. Thus condition 2 implies 1.
@@ -64,23 +64,23 @@ $t=q2^i$, $0\le i\le m$, $t\ge2$. The row $t=1$ would be empty.
 At time $m-i+2$ the number of inputs is $t(t-1)$. The minimum
 is $b^4+b^3-2$ by the same leading-digit comparison. Summing the
 geometric series gives
-$$
- F_b=\sum_{i=0}^{m}q2^i(q2^i-1)=\frac{4b^2-q^2}{3}-2b+q,
- \qquad
- |E_b|=1+b(b-1)^2+F_b
-      =\frac{3b^3-2b^2-3b+3+3q-q^2}{3}.
-$$
+```math
+F_b=\sum_{i=0}^{m}q2^i(q2^i-1)=\frac{4b^2-q^2}{3}-2b+q,
+\qquad
+|E_b|=1+b(b-1)^2+F_b
+     =\frac{3b^3-2b^2-3b+3+3q-q^2}{3}.
+```
 
-When $q>1$ the witness above is the **only** palindrome in $E_b$.
+When $`q>1`$ the witness above is the **only** palindrome in $E_b$.
 The other five-digit rows have odd outer sum and the six-digit row
 has odd second sum. In the exceptional row both pairs must split
 equally, forcing the witness. It occurs at depth $m+2$, the greatest
 possible depth, so no other member can encounter it en route to
 $A_b$. Consequently for $n\in E_b$,
-$$
- n\text{ is Lychrel}\quad\Longleftrightarrow\quad
- n\ne\operatorname{rev}_b(n)\ \text{ and }\ A_b\text{ is Lychrel}.
-$$
+```math
+n\text{ is Lychrel}\quad\Longleftrightarrow\quad
+n\ne\operatorname{rev}_b(n)\ \text{ and }\ A_b\text{ is Lychrel}.
+```
 
 ### Decimal application
 

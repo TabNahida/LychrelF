@@ -2,9 +2,9 @@
 
 This note leaves the base symbolic in the exact two-core-map equation
 
-$$
-F_{b,\ell+1}(F_{b,\ell}(W))=(b-1)W0.                       \tag{1}
-$$
+```math
+F_{b,\ell+1}(F_{b,\ell}(W))=(b-1)W0. \tag{1}
+```
 
 Both intermediate core maps must be defined at their specified widths.
 The earlier [core-base theorem](core-base-arithmetic.md) excludes every
@@ -17,7 +17,7 @@ There are two results:
    satisfy (1).** More strongly, a specified accepting carry path determines
    at most one base. A 2-adic valuation argument proves this for every width.
 2. **At widths at most eleven, the complete set of bases is**
-   $\{2,26,50,146,482,1286,34706\}$. This is an exact symbolic enumeration
+   $`\{2,26,50,146,482,1286,34706\}`$. This is an exact symbolic enumeration
    over all integer bases, rather than a scan through a large base bound.
 
 Base 1286 supplies a width-seven core and satisfies $1286\equiv6\pmod8$.
@@ -35,54 +35,56 @@ of mathematical novelty is made.
 
 Use the folded state from the [core automaton](core-return-automaton.md):
 
-$$
+```math
 (p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R).
-$$
+```
 
 Only $p,t$ are digits; the other eight entries are carry bits. When
 $b\equiv2\pmod4$, the four initial states are
 
-$$
+```math
 \begin{aligned}
 Z={}&(0,b-1,0,1,1,0,0,1,1,0),\\
 P={}&(b/2,b-1,1,1,1,0,0,1,1,0),\\
 Q_0={}&((b+2)/4,(b-2)/2,1,0,0,0,1,1,1,0),\\
 Q_1={}&((b+2)/4,b/2,1,0,0,1,1,1,1,0).
-                                                               \tag{2}
+
 \end{aligned}
-$$
+\tag{2}
+```
 
 Thus both digit coordinates are rational affine functions of $b$. This
 property persists under every fixed choice of the next eight carry bits.
 Write these bits with primes. The new high core digit and the required
 sum of the two $y$ digits are
 
-$$
-S=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R.                  \tag{3}
-$$
+```math
+S=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R. \tag{3}
+```
 
 Eliminating the three pairs of intermediate digits forces the new low
 core digit:
 
-$$
+```math
 4x=S-2\bigl(2\bar x+c_L+c'_R-b(c'_L+c_R)
                    +d_L-bd'_L+t\bigr)
-      -e_L-e'_R+b(e'_L+e_R).                              \tag{4}
-$$
+      -e_L-e'_R+b(e'_L+e_R). \tag{4}
+```
 
 The intermediate digits are then recomputed from the original equations:
 
-$$
+```math
 \begin{aligned}
 z_L&=x+\bar x+c_L-bc'_L,&z_R&=x+\bar x+c'_R-bc_R,\\
 f_L&=z_L+z_R+d_L-bd'_L,&f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&y_R&=f_L+t+e'_R-be_R.
-                                                               \tag{5}
-\end{aligned}
-$$
 
-Every one of $x,\bar x,z_L,z_R,f_L,f_R,y_L,y_R$ must be an integer
-between zero and $b-1$. The new state is $(x,f_R,c'_L,\ldots,h'_R)$.
+\end{aligned}
+\tag{5}
+```
+
+Every one of $`x,\bar x,z_L,z_R,f_L,f_R,y_L,y_R`$ must be an integer
+between zero and $b-1$. The new state is $`(x,f_R,c'_L,\ldots,h'_R)`$.
 There are only $2^8$ carry choices at a symbolic state. No digit or base
 is sampled to construct a transition.
 
@@ -90,9 +92,9 @@ is sampled to construct a transition.
 
 At each path, the legal bases have the form
 
-$$
-b\equiv r\pmod M,\qquad L\le b\le U,                    \tag{6}
-$$
+```math
+b\equiv r\pmod M,\qquad L\le b\le U, \tag{6}
+```
 
 where $U$ may be infinite. Initially $r=2,M=4,L=2$.
 All affine denominators are powers of two. Existing state coordinates are
@@ -103,9 +105,9 @@ only additional integrality condition needed on an edge is for $x$ in
 For an affine expression $(ab+c)/D$, substitute $b=r+Mk$. Its integrality
 becomes
 
-$$
-aMk\equiv-(ar+c)\pmod D.                                 \tag{7}
-$$
+```math
+aMk\equiv-(ar+c)\pmod D. \tag{7}
+```
 
 With $g=\gcd(aM,D)$, this has no solution unless $g\mid ar+c$.
 Otherwise division by $g$ leaves an invertible coefficient modulo $D/g$,
@@ -123,31 +125,33 @@ domain of the form (6) or no edge.
 
 Write the two symbolic digits as
 
-$$
+```math
 p=\alpha b+\beta,\qquad t=\gamma b+\delta.
-$$
+```
 
 Expanding (3)--(5) gives
 
-$$
+```math
 \begin{aligned}
 4p'&=-3p-2t+bK+C,\\
-4t'&=2p-4t+2bJ+D,                                        \tag{8}
+4t'&=2p-4t+2bJ+D,
 \end{aligned}
-$$
+\tag{8}
+```
 
 where $K,J,C,D$ are integers determined solely by the old and new carries.
 In particular,
 
-$$
+```math
 \begin{aligned}
 K={}&-3h'_L+4h_R+2c'_L+2c_R+2d'_L+e'_L+e_R,\\
 J={}&h'_L+2d'_L-2d_R+e'_L+e_R,\\
 C={}&3h_L-4h'_R-2c_L-2c'_R-2d_L-e_L-e'_R,\\
 D={}&-2h_L-4d_L+4d'_R-2e_L-2e'_R.
-                                                               \tag{9}
+
 \end{aligned}
-$$
+\tag{9}
+```
 
 The even factor multiplying $bJ$ matters in the argument below.
 
@@ -156,10 +160,10 @@ $v_2(0)=+\infty$. At $P$, $v_2(\alpha)=-1$ and
 $v_2(\gamma)=0$. At either $Q$ state they are $-2$ and $-1$.
 Suppose at some state
 
-$$
+```math
 v_2(\alpha)=-s,\qquad v_2(\gamma)\ge-s+1,
-\qquad s\ge1.                                             \tag{10}
-$$
+\qquad s\ge1. \tag{10}
+```
 
 For the base coefficients in the first equation of (8), $-3\alpha$
 has valuation $-s$, whereas $-2\gamma$ has valuation at least $-s+2$
@@ -172,10 +176,10 @@ $-4\gamma$ has valuation at least $3-s$, and $2J$ has valuation
 at least one. Again the least term is unique, including the case $s=1$.
 Consequently
 
-$$
+```math
 \boxed{v_2(\alpha')=-s-2,\qquad
-       v_2(\gamma')=-s-1.}                               \tag{11}
-$$
+       v_2(\gamma')=-s-1.} \tag{11}
+```
 
 This proves (10) inductively down every fixed carry path that starts at
 $P$ or $Q_\delta$, independently of the digit inequalities.
@@ -184,11 +188,11 @@ $P$ or $Q_\delta$, independently of the digit inequalities.
 
 At an odd center the last scalar equality is
 
-$$
-4t-p+2e_L+h_L-b(2e_R+h_R)=0.                              \tag{12}
-$$
+```math
+4t-p+2e_L+h_L-b(2e_R+h_R)=0. \tag{12}
+```
 
-Its coefficient of $b$ is $4\gamma-\alpha-2e_R-h_R$.
+Its coefficient of $b$ is $`4\gamma-\alpha-2e_R-h_R`$.
 The term $-\alpha$ has strictly smaller valuation than the other terms,
 by (10), so this coefficient is nonzero. Equation (12) determines at
 most one rational value of $b$; integrality, the domain (6), the equal
@@ -197,9 +201,9 @@ center carries, and the central digit bound decide whether it is accepted.
 At an even center the two core digits must coincide, $p'=\bar x$.
 Using (3), its base coefficient is
 
-$$
+```math
 \alpha'-\alpha-h'_L+h_R.
-$$
+```
 
 By (11), $\alpha'$ has valuation $-s-2$, strictly below every other
 term. This coefficient is also nonzero. The remaining even-center
@@ -228,9 +232,9 @@ cannot succeed for this precise return equation.
 
 The digit-coordinate linear part in (8) is
 
-$$
+```math
 A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.
-$$
+```
 
 It has determinant one and preserves
 $Q(p,t)=4p^2-2pt+4t^2$: direct multiplication gives
@@ -296,7 +300,7 @@ the complete accepted word language.
 
 Start at $Q_1$. The following three carry choices are a complete symbolic
 path. The carry order in the last column is
-$(c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)$.
+$`(c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)`$.
 
 | Depth | $p$ | $t$ | Carry bits |
 | ---: | --- | --- | --- |
@@ -307,31 +311,31 @@ $(c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)$.
 
 The successive exact feasible domains before imposing a center are
 
-$$
+```math
 \begin{array}{ll}
 d=1:& b\equiv6\pmod{16},\quad b\ge6,\\
 d=2:& b\equiv6\pmod{64},\quad b\ge70,\\
 d=3:& b\equiv6\pmod{256},\quad b\ge262.
-\end{array}                                                \tag{13}
-$$
+\end{array} \tag{13}
+```
 
 At the final state, the $c$ and $d$ pairs agree, and (12) reduces to
 
-$$
+```math
 4\frac{109b+114}{128}-\frac{105b+138}{256}+2-3b
-   =\frac{1286-b}{256}=0.                                \tag{14}
-$$
+   =\frac{1286-b}{256}=0. \tag{14}
+```
 
 It forces $b=1286$, which lies in the domain (13). The central $y$ digit
 is $907$, within the base. Unfolding the three high/low pairs yields
 
-$$
+```math
 W(b)=\left[
 \frac{b+2}{4},\frac{9b-22}{16},\frac{b-6}{64},
 \frac{105b+138}{256},\frac{b-6}{64},
 \frac{9b-22}{16},\frac{b+2}{4}
-\right].                                                 \tag{15}
-$$
+\right]. \tag{15}
+```
 
 At the forced base this is the width-seven word in the table. Its value
 and exact core-map intermediate values are

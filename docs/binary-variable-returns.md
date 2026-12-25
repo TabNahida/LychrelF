@@ -7,9 +7,9 @@ more than 29 consecutive copies of one prescribed width-seven return.
 This note allows its waiting segment to vary independently at every
 return. The exact carry-labelled family is
 
-\[
+```math
 W_7(k)=\operatorname{return\_walk}(7,k),\qquad k\ge0,
-\]
+```
 
 with overflow-pair word `DADADD A^(6+k)`. Its 20-step prefix reaches
 `K_7=(0,95)`. Each optional two-step loop stays at `K_7`; a distinct
@@ -43,9 +43,9 @@ closure is interpreted as an exclusion or as a completed spectrum.
 The following identity applies at every exterior width `w >= 3`,
 not only seven. Put `B=2^w`, `C=2^m`, and consider exterior
 
-\[
+```math
 K_w=(0,3B/4-1)
-\]
+```
 
 around an actual finite middle `M` of specified width `m`. Fixed-width
 reversal is denoted by `R_m`, including `R_0(0)=0`.
@@ -53,29 +53,29 @@ reversal is denoted by `R_m`, including `R_0(0)=0`.
 The first raw step has low carry zero. To follow the prescribed
 path from `K_w` to `(B-3,3B/4)`, the middle must satisfy
 
-\[
-M+R_m(M)\ge C.                                           \tag{1}
-\]
+```math
+M+R_m(M)\ge C. \tag{1}
+```
 
 Otherwise the first high carry is zero and the trajectory leaves
 the prescribed path immediately. If (1) holds, define
 
-\[
-U=M+R_m(M)-C,\qquad V=U+R_m(U)+1.                        \tag{2}
-\]
+```math
+U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \tag{2}
+```
 
 There is no overflow on the first step, so `U` still has width `m`.
 The second step has low carry one and always overflows. Its high
 sum is `3B/2-1+h`, with `h=floor(V/C)`. Thus exactly one of the
 following two cases occurs:
 
-\[
+```math
 \begin{array}{c|c|c|c}
 \text{condition}&\text{exterior after the pair}&M'&m'\\ \hline
 V<C&K_w&C+V&m+1\\
 V\ge C&J_w=(0,3B/4)&V-C&m+1.
-\end{array}                                               \tag{3}
-\]
+\end{array} \tag{3}
+```
 
 For the loop, the high sum has last bit one, which becomes the new
 leading middle bit. For the reset it has last bit zero, and that
@@ -109,19 +109,19 @@ Retain the low and high `r` bits of the middle as `(u,v)`, with
 carry `h`, overflow `delta`, and inserted bit `e`, the necessary
 relation from the previous package is
 
-\[
+```math
 u'=(u+R_r(v)+\alpha)\bmod K,
-\]
-\[
+```
+```math
 s=v+R_r(u)+q,\quad q\in\{0,1\},\quad
 \lfloor s/K\rfloor=h,
-\]
-\[
+```
+```math
 v'=\begin{cases}
 s-hK,&\delta=0,\\
 eK/2+\lfloor(s-hK)/2\rfloor,&\delta=1.
-\end{cases}                                               \tag{4}
-\]
+\end{cases} \tag{4}
+```
 
 This follows by taking the two retained end blocks of the exact
 middle addition. The unknown central part contributes `q`.
@@ -140,10 +140,10 @@ The reset starts with the same first control but uses `(1,1,1,0)`
 as its second control. The recovery uses `(0,0,0,0),(0,0,1,0)`.
 Thus the complete variable return relation is
 
-\[
+```math
 \mathcal T_r=Q_r\circ L_r^*\circ P_r,
-\qquad L_r^*=\bigcup_{k\ge0}L_r^k.                        \tag{5}
-\]
+\qquad L_r^*=\bigcup_{k\ge0}L_r^k. \tag{5}
+```
 
 The orientation in (5) is ordinary function-composition notation:
 apply `P`, then the loops, then `Q`. No fixed upper gap is substituted
@@ -163,9 +163,9 @@ because the closure calculation visits a cyclic loop state.
 At width zero use one vertex with its loop. Extend each retained
 width-`r-1` vertex by all four choices
 
-\[
+```math
 (u+a2^{r-1},2v+z),\qquad a,z\in\{0,1\}.
-\]
+```
 
 Compute the complete relation (5) for each candidate source. Keep
 candidate-to-candidate edges whose projection is a retained macro
@@ -212,39 +212,39 @@ then resets and recovers to `S_w`.
 
 **Projection identity.** Including every high carry label,
 
-\[
-\boxed{\pi_7(W_w(j))=W_7\bigl(2(w-7)+j\bigr).}            \tag{6}
-\]
+```math
+\boxed{\pi_7(W_w(j))=W_7\bigl(2(w-7)+j\bigr).} \tag{6}
+```
 
 Here a full width-`w` step with source `(X,Y)` and incoming high
 carry `q` projects to width seven by
 
-\[
+```math
 (X\bmod128,\lfloor Y/2^{w-7}\rfloor),\qquad
 \widehat q=
 \left\lfloor
 \frac{Y\bmod2^{w-7}+R_{w-7}(\lfloor X/128\rfloor)+q}
 {2^{w-7}}
-\right\rfloor.                                           \tag{7}
-\]
+\right\rfloor. \tag{7}
+```
 
 The first 20 projected steps in (6) agree by construction. The
 shadow is then at `V_8`, in the notation of the frozen
 [positive-shadow recurrence](binary-zero-buffer-barrier.md).
 That theorem gives
 
-\[
+```math
 U_s\xrightarrow{01}(P_s,Q_s)\text{ internally}\to V_s,
 \qquad
 V_s\xrightarrow{01}(R_s,S_s)\text{ internally}\to U_{s+1},
-\]
+```
 
 where the two coordinates are low and high **radial** integers.
 More explicitly, each displayed intermediate pair is the state
 after the first raw addition; the second reaches the indicated
 `U` or `V`. The polynomial formulas are
 
-\[
+```math
 \begin{aligned}
 Z_s&=3\,2^s-3,&
 U_s&=(3\,2^{2s-2}-3\,2^{s-2},Z_s),\\
@@ -253,8 +253,8 @@ P_s&=3\,2^{2s-2}+9\,2^{s-2}-3,&
 Q_s&=3\,2^{2s-2}-15\,2^{s-2}+3,\\
 R_s&=3\,2^{2s-1}+3\,2^{s-1}-3,&
 S_s&=3\,2^{2s-1}-3\,2^s+3.
-\end{aligned}                                             \tag{8}
-\]
+\end{aligned} \tag{8}
+```
 
 All nonconstant terms are divisible by 128 for the following
 domains. Thus their residues are proved by divisibility, not by

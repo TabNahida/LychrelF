@@ -26,9 +26,9 @@ temporal-period limit, or interior-word-period limit.
 Consequently a binary return with a genuinely nonconstant outer periodic
 interior must satisfy
 
-$$
-\boxed{p\text{ is even},\qquad g\ge p/2+1.}                     \tag{1}
-$$
+```math
+\boxed{p\text{ is even},\qquad g\ge p/2+1.} \tag{1}
+```
 
 This eliminates the exact minimum-growth route for both surviving
 nonconstant width-three binary bulk components. It does not eliminate
@@ -49,17 +49,17 @@ middle or prove that the trajectory avoids palindromes.
 After one binary reverse-and-add step, the only possible endpoint pairs
 are
 
-$$
+```math
 A=(\text{low},\text{high})=(0,1),\qquad B=(1,1).
-$$
+```
 
 Every edge switches $A$ and $B$. At $B$ overflow is compulsory. At $A$
 either overflow bit is possible. A closed endpoint walk therefore has
 even length $p$, visits each endpoint state $p/2$ times, and satisfies
 
-$$
-g=p/2+\#\{\text{overflow edges starting at }A\}.                \tag{2}
-$$
+```math
+g=p/2+\#\{\text{overflow edges starting at }A\}. \tag{2}
+```
 
 Equality $g=p/2$ forces every outgoing edge at $A$ to have overflow zero.
 The overflow word is then strictly alternating. This deduction uses the
@@ -70,20 +70,20 @@ exact endpoint labels, rather than only the numerical lower bound.
 Let $m\ge4$, and put $P=2^{m-2}$. A local state is $(\epsilon,X,Y)$:
 $X$ is the value of the last $m$ digits, $Y$ is the value of the first
 $m$ digits, and $\epsilon$ is the required outgoing overflow bit. Let
-$q\in\{0,1\}$ be the incoming carry from the middle into the high block.
+$`q\in\{0,1\}`$ be the incoming carry from the middle into the high block.
 Fixed-width reversal is denoted by $R_m$. The complete necessary local
 transition is
 
-$$
+```math
 U=X+R_m(Y),\qquad V=Y+R_m(X)+q,\qquad
 \delta=[V\ge2^m],
-$$
+```
 
-$$
+```math
 X'=U\bmod2^m,\qquad
 Y'=\begin{cases}V,&\delta=0,\\\lfloor V/2\rfloor,&\delta=1.
-\end{cases}                                                     \tag{3}
-$$
+\end{cases} \tag{3}
+```
 
 For alternating paths retain only $\delta=\epsilon$ and change the
 phase to $1-\epsilon$. All carry choices remain unrestricted. The
@@ -101,7 +101,7 @@ for every $m\ge4$:
 
 The complete recurrent carry-labelled edge set is
 
-$$
+```math
 \begin{aligned}
 A_m&\xrightarrow{\delta=0,\ q=1}F_m,
 &F_m&\xrightarrow{\delta=1,\ q=0}A_m,\\
@@ -109,8 +109,8 @@ B_m&\xrightarrow{\delta=0,\ q=0}E_m,
 &E_m&\xrightarrow{\delta=1,\ q=0\text{ or }1}B_m,\\
 C_m&\xrightarrow{\delta=0,\ q=0}D_m,
 &D_m&\xrightarrow{\delta=1,\ q=0}C_m.
-\end{aligned}                                                    \tag{4}
-$$
+\end{aligned} \tag{4}
+```
 
 Substitution proves that these edges exist. Proving that no other
 recurrent states exist requires the induction below; the displayed
@@ -135,20 +135,20 @@ is not used as an all-width proof.
 Each entry is represented by a fixed prefix, a constant repeated digit,
 and a fixed suffix. For example,
 
-$$
+```math
 P-3=00\,1^{m-4}\,01,\qquad
 3P+1=11\,0^{m-3}\,1.
-$$
+```
 
 Here the right-hand sides are fixed-width binary words. Reversing the
 displayed words gives $3P-4$ and $2P+3$, respectively. More generally,
-if a word is $U d^{m-|U|-|V|}V$ with $d\in\{0,1\}$, then
+if a word is $`U d^{m-|U|-|V|}V`$ with $`d\in\{0,1\}`$, then
 
-$$
+```math
 \operatorname{val}(U d^{m-|U|-|V|}V)
 =(\operatorname{val}(U)+d)2^{2-|U|}P
- +\operatorname{val}(V)-d2^{|V|}.                               \tag{5}
-$$
+ +\operatorname{val}(V)-d2^{|V|}. \tag{5}
+```
 
 Interchanging and reversing the fixed prefix and suffix proves every
 reversal formula in the table. The longest combined fixed prefix and
@@ -161,43 +161,43 @@ Every larger recurrent state projects to a recurrent state at the
 previous width. Starting from a row $(\epsilon,X,Y)$ of the six-state
 table, its four candidate extensions are
 
-$$
+```math
 \widetilde X=X+4aP,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.                                          \tag{6}
-$$
+\qquad a,z\in\{0,1\}. \tag{6}
+```
 
 Their reversals obey the exact identities
 
-$$
+```math
 R_{m+1}(\widetilde X)=2R_m(X)+a,\qquad
-R_{m+1}(\widetilde Y)=4zP+R_m(Y).                               \tag{7}
-$$
+R_{m+1}(\widetilde Y)=4zP+R_m(Y). \tag{7}
+```
 
 Thus every sum in (3), now with modulus $8P$, is affine in $P$.
 The incoming carry projected onto the old high block is
 
-$$
-\widehat q=\lfloor(a+z+q)/2\rfloor.                             \tag{8}
-$$
+```math
+\widehat q=\lfloor(a+z+q)/2\rfloor. \tag{8}
+```
 
 Retain only edges whose complete projection is one of (4). This loses
 no larger closed walk: its projected edges themselves lie on a closed
 walk at width $m$.
 
 There are 24 candidate vertices and 48 source/carry cases. For each low
-or high sum $SP+C$, the certificate supplies a quotient $j\in\{0,1\}$
+or high sum $SP+C$, the certificate supplies a quotient $`j\in\{0,1\}`$
 and checks
 
-$$
+```math
 S-8j\ge0,\quad4(S-8j)+C\ge0,
-$$
+```
 
-$$
-8-(S-8j)\ge0,\quad4\bigl(8-(S-8j)\bigr)-C>0.                 \tag{9}
-$$
+```math
+8-(S-8j)\ge0,\quad4\bigl(8-(S-8j)\bigr)-C>0. \tag{9}
+```
 
 These four inequalities imply
-$0\le(S-8j)P+C<8P$ for every $P\ge4$. The 96 such range checks
+$`0\le(S-8j)P+C<8P`$ for every $P\ge4$. The 96 such range checks
 therefore fix every low carry and overflow for the entire induction
 domain. The high slope is even, so overflow division by two gives an
 affine expression with the constant rounded down independently of $P$.
@@ -232,21 +232,21 @@ The six recurrent states at a single width cannot all be the outer
 blocks of a returning family. A family must extend coherently to every
 larger fixed local width. From the last table the one-layer projection is
 
-$$
-(A,B,C,D,E,F)\longmapsto(A,A,B,E,F,F).                           \tag{10}
-$$
+```math
+(A,B,C,D,E,F)\longmapsto(A,A,B,E,F,F). \tag{10}
+```
 
 Two layers give
 
-$$
-(A,B,C,D,E,F)\longmapsto(A,A,A,F,F,F).                           \tag{11}
-$$
+```math
+(A,B,C,D,E,F)\longmapsto(A,A,A,F,F,F). \tag{11}
+```
 
 Fix any $m\ge4$. Choose the family parameter large enough that every
 phase has at least $2(m+2)$ digits and its first and last $m+2$ digits
 have stabilized. The full return gives a closed walk in the width
 $m+2$ alternating local graph. Projecting two layers by (11) forces
-the width-$m$ blocks to be $A_m$ at overflow-zero phases and $F_m$ at
+the width-$`m`$ blocks to be $A_m$ at overflow-zero phases and $F_m$ at
 overflow-one phases. Since this holds for every fixed $m$, their limiting
 tails are exactly those in Section 1. A nonconstant periodic outer word
 would disagree at a finite radial position, giving a contradiction.
@@ -255,7 +255,7 @@ For an eventually alternating actual trajectory, fix $m+2$ similarly
 after the numeral becomes long enough. An infinite path in its finite
 local graph eventually stays within a strongly connected component;
 there are only finitely many edges between different components along
-that path. The same two-layer projection then forces $A_m,F_m$ forever
+that path. The same two-layer projection then forces $`A_m,F_m`$ forever
 after some time depending on $m$. This proves the separate prefix
 convergence statement without claiming a uniform time for all widths.
 
@@ -271,7 +271,7 @@ extensions to all widths**, established by the exact induction.
 This failed filtering route has a uniform explanation. The artifact
 stores an exact twelve-step alternating bulk cycle in each of the two
 components, with every carry label. At every $m\ge4$, either cycle can
-be synchronized with the genuine exterior cycle $A_m\leftrightarrow F_m$
+be synchronized with the genuine exterior cycle $`A_m\leftrightarrow F_m`$
 by overflow alone; projection handles smaller widths. Therefore the
 unrestricted overflow-only exterior/bulk product remains nonempty at
 **every** finite local width for both binary components. Further widening
@@ -279,7 +279,7 @@ that particular filter cannot eliminate either entire component.
 The missing condition is agreement of the periodic digits and carries
 with the true exterior tails, not another overflow-word restriction.
 
-The four extra states $B_m,C_m,D_m,E_m$ illustrate the failed shortcut.
+The four extra states $`B_m,C_m,D_m,E_m`$ illustrate the failed shortcut.
 Each belongs to a valid short local cycle for every width, but they
 cannot extend recurrently through two more layers while preserving
 the same outer blocks. Treating a recurrent state at one arbitrary
@@ -290,9 +290,9 @@ classification: the exterior state with zero-overflow phase has suffix
 zeros and prefix $101111\ldots$, and its other phase has the $F_m$
 tails. Literal checks use the previously certified template
 
-$$
+```math
 101\,1^k\,101\,0^k\,000.
-$$
+```
 
 The theorem does not constrain its finite center or establish a complete
 classification of centers. It therefore does not duplicate the separate
@@ -302,10 +302,10 @@ For a balanced three-digit-word return that adds $s\ge1$ copies on
 each side, the total growth is $g=6s$. Combining (1) with the certified
 binary upper bound $g\le4p/5$ gives
 
-$$
+```math
 2\left\lceil\frac{15s}{4}\right\rceil
-\le p\le12s-2,\qquad p\text{ even}.                            \tag{12}
-$$
+\le p\le12s-2,\qquad p\text{ even}. \tag{12}
+```
 
 For $s=1$, the remaining first targets are precisely $(p,g)=(8,6)$ and
 $(10,6)$. No boundary or center construction for them is asserted here.
@@ -331,7 +331,7 @@ The [certificate](../results/binary_minimum_growth_boundaries.json) and
 - 24 symbolic lift candidates and all 96 affine quotient checks;
 - 112 target-equality checks, including every isolated-root possibility;
 - the 28-edge lifted graph and exact six-vertex/seven-edge recurrent part;
-- the two-layer projection that leaves only $A_m,F_m$;
+- the two-layer projection that leaves only $`A_m,F_m`$;
 - two twelve-step alternating bulk cycles, checked against independently
   regenerated complete binary bulk components;
 - 72 supplemental literal word/reversal checks through width 127.

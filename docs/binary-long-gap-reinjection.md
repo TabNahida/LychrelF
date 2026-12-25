@@ -58,16 +58,16 @@ argument.
 
 The exact partial-operation identity is
 
-\[
-P1(E(X))=E(P1(X)),                                      \tag{2}
-\]
+```math
+P1(E(X))=E(P1(X)), \tag{2}
+```
 
 with equivalent domains. For an n-bit X of value x, the sum before
 P1 on E(X) is
 
-\[
+```math
 2^{n+1}+2(x+R_n(x)+1),
-\]
+```
 
 so its nonoverflow condition is exactly `x+R_n(x)+1<2^n`, proving (2).
 Conversely, a P1 output ending in zero comes from an input whose
@@ -88,9 +88,9 @@ Every positive-width N word has both endpoint bits one, so its sum
 with its reversal overflows its current width. E preserves this L0
 domain: for an n-bit X,
 
-\[
+```math
 E(X)+R_{n+2}(E(X))=2^{n+1}+2(x+R_n(x))+1,
-\]
+```
 
 which is at least `2^(n+2)` exactly when `x+R_n(x)>=2^n`.
 Consequently L0 succeeds after every P1 output. A separate exact product
@@ -107,10 +107,10 @@ those outcomes; no empirical waiting cutoff is needed for this statement.
 Let `B4` be the regular language of finite words without four zero
 guards. The decisive exact inclusion is
 
-\[
+```math
 P1\,W^3\,S(\text{all finite middles})\ \subseteq\ Z^4(U).
 \tag{3}
-\]
+```
 
 Here the initial P1 must be defined. In particular its output can be a
 complete prefix output, a later waiting image, or a normalized version
@@ -136,9 +136,9 @@ equations. The unchanged state cap is 100000.
 For completeness, at a pair `(a,z)` with incoming low carry c and
 outgoing high carry d, the one-row inverse equations are
 
-\[
-2c'+\ell=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}.          \tag{4}
-\]
+```math
+2c'+\ell=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \tag{4}
+```
 
 The high carry d' is enumerated. A growing row emits the buffered high
 digit and retains h for the following inward position. At a center
@@ -163,27 +163,27 @@ Let M be a P1 image, with p initial E pairs. For g=3, remove those
 p pairs. The residual is still a P1 image by Section 2. The exact
 waiting and reset identities preserve the domains and give
 
-\[
-W(E(X))=E(W(X)),\qquad S(E(X))=Z(S(X)).                 \tag{5}
-\]
+```math
+W(E(X))=E(W(X)),\qquad S(E(X))=Z(S(X)). \tag{5}
+```
 
 Apply (3) to the residual and restore the p zero pairs, obtaining p+4.
 
 For g>=4, first execute g-3 waits. The half-rate theorem supplies at
 least
 
-\[
-q=p+\left\lfloor\frac{g-4}{2}\right\rfloor             \tag{6}
-\]
+```math
+q=p+\left\lfloor\frac{g-4}{2}\right\rfloor \tag{6}
+```
 
 E pairs. This intermediate middle is a P1 image, and remains one after
 removing all its E pairs. Its final three waits and S are defined by
 (5), and (3) gives four new zero guards. Restoring the removed pairs
 gives at least
 
-\[
-q+4=p+\lfloor g/2\rfloor+2.                           \tag{7}
-\]
+```math
+q+4=p+\lfloor g/2\rfloor+2. \tag{7}
+```
 
 Together with the separate g=3 case, this proves (1). It is essential
 that normalization preserves the P1 image. Half-rate padding alone
@@ -197,10 +197,10 @@ Retain the low and high ten-bit middle blocks `(u,v)`. For any middle
 X is empty. At every prefix step, retain both possible incoming high
 block carries c in `{0,1}`. With `B=2^10`,
 
-\[
+```math
 u'=(u+R_{10}(v)+\alpha)\bmod B,\qquad
-s=v+R_{10}(u)+c,\qquad h=\lfloor s/B\rfloor.           \tag{8}
-\]
+s=v+R_{10}(u)+c,\qquad h=\lfloor s/B\rfloor. \tag{8}
+```
 
 The high block becomes `floor(s/2)` for F, s for Z, `s-B` for L,
 and `B/2+floor(s/2)` for P. A domain restriction would fail only if
@@ -271,13 +271,14 @@ width `n+16+g`. At g=0,1,2, subtracting the six guard bits supplied
 by the frozen theorem gives widths at most n+10,n+11,n+12.
 At g=3, four guards give at most n+11. At g>=4, (1) gives
 
-\[
+```math
 \begin{aligned}
 \text{zero-stripped output width}
 &\le n+16+g-2(\lfloor g/2\rfloor+2)\\
-&=n+12+(g\bmod2)\le n+13.                             \tag{9}
+&=n+12+(g\bmod2)\le n+13.
 \end{aligned}
-\]
+\tag{9}
+```
 
 Initial waiting E padding only improves (9). The input width n in this
 statement is the complete input middle width, including its zero guards.

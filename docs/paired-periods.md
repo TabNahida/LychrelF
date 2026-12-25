@@ -3,9 +3,9 @@
 ## 1. What is classified
 
 Fix ordinary reverse-and-add $T_b$. Consider a canonical word
-$$
- W(k)=X\,U^k\,C\,V^k\,Y,\qquad |U|=|V|=r\ge1,
-$$
+```math
+W(k)=X\,U^k\,C\,V^k\,Y,\qquad |U|=|V|=r\ge1,
+```
 where all five words are fixed and any of $X,C,Y$ may be empty.
 The blocks need not be primitive, constant or related by reversal.
 Ask whether $T_b^p W(k)=W(k+h)$ for every sufficiently large $k$,
@@ -78,12 +78,12 @@ This is the [periodic carry argument](periodic-bulk-dynamics.md#21-why-periodic-
 applied only finitely many times.
 
 At a common radial depth use one cut entry $(\alpha,\beta)$ per
-phase. Write $S(M)=[M]+[M^*]$ with brackets for positional value
+phase. Write $`S(M)=[M]+[M^*]`$ with brackets for positional value
 and star for digit reversal. If $M,N$ are successive remaining
 words, the column invariant is
-$$
- S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d.      \tag{1}
-$$
+```math
+S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d. \tag{1}
+```
 There are three modes. Here $n=b-1$.
 
 | Mode | $(u,d)$ | $\alpha$ | $\beta$ |
@@ -96,13 +96,13 @@ For the exterior start at $(0,0)$ in every phase. Use O for
 ordinary steps and H for overflows. For input pair sum $q$ and
 next high and low digits $y,x$, the deeper entry $(A,B)$ must
 satisfy
-$$
- A=q+b\alpha-b^u y,\qquad b B=q+\beta-b^d x.                \tag{2}
-$$
+```math
+A=q+b\alpha-b^u y,\qquad b B=q+\beta-b^d x. \tag{2}
+```
 This follows by removing a pair from each word and using
-$S(lMr)=q b^{|M|+1}+b S(M)+q$. Require the indicated domains
+$`S(lMr)=q b^{|M|+1}+b S(M)+q`$. Require the indicated domains
 for both entries. Propagate $q'=x+y$ to the next phase and
-close this walk around time. Require $y>0$ at the outside only.
+close this walk around time. Require $`y>0`$ at the outside only.
 The initial root is distinct from an interior cut with the same
 numeric entries.
 
@@ -127,11 +127,11 @@ such walk consists of repeats of a unique single edge at one
 vertex. This is checked by testing all possible starts of a closed
 walk, including walks that visit a vertex several times. Every
 one of the surviving loops has a carry vector $(c_i)$ with
-$$
- \alpha_i=b^{\delta_i}c_i-1,\qquad \beta_i=c_i.              \tag{3}
-$$
+```math
+\alpha_i=b^{\delta_i}c_i-1,\qquad \beta_i=c_i. \tag{3}
+```
 Here $\delta_i$ is the overflow bit. These entries admit the loop
-$q=n,\ y=n c_i,\ x=n(1-c_i)$ in (2). Uniqueness of the loop label
+$`q=n,\ y=n c_i,\ x=n(1-c_i)`$ in (2). Uniqueness of the loop label
 fixes those actual digits. The two sides of the long strip are now
 known. This reduces the remaining problem to two constant runs
 separated by a fixed but unbounded center.
@@ -139,32 +139,32 @@ separated by a fixed but unbounded center.
 ## 3. Realigning at the center
 
 The parity $e_i$ of the total width at phase $i$ is fixed for all $k$.
-Try both initial parities and update $e_{i+1}=e_i\mathbin{\rm xor}\delta_i$.
+Try both initial parities and update $`e_{i+1}=e_i\mathbin{\rm xor}\delta_i`$.
 Choose one common exterior depth already in the stable strip. Choose
 a radius $R$ large enough to absorb all fixed deviations near the
 center at every phase. The remaining word there has width $2R+e_i$,
 independent of $k$. Between the two cuts the number $t_i$ of neutral
 pairs may vary by phase. Necessarily
-$$
- d_i=\delta_i e_i,\qquad u_i=\delta_i(1-e_i),\qquad
- t_{i+1}=t_i+d_i.
-$$
+```math
+d_i=\delta_i e_i,\qquad u_i=\delta_i(1-e_i),\qquad
+t_{i+1}=t_i+d_i.
+```
 The last relation also applies across the join to $k+h$. For any
 fixed $R$ all padding counts are nonnegative once $k$ is large enough.
 
 On removing the neutral pairs, equation (1) holds for these central
 words with the new initial entries
-$$
- \alpha_i=b^{u_i}c_i-1,\qquad
- \beta_i=1-b^{d_i}(1-c_i).                                   \tag{4}
-$$
+```math
+\alpha_i=b^{u_i}c_i-1,\qquad
+\beta_i=1-b^{d_i}(1-c_i). \tag{4}
+```
 To see this, write the current middle as $a^t M (n-a)^t$ with
 $a=0$ or $n$. Its reflected sum is
-$$
- (b^t-1)b^{|M|+t}+b^t S(M)+(b^t-1).
-$$
+```math
+(b^t-1)b^{|M|+t}+b^t S(M)+(b^t-1).
+```
 Substitute this into (1) with (3) and next word
-$(nc_i)^{t+d_i} N (n-nc_i)^{t+d_i}$. The highest powers cancel,
+$`(nc_i)^{t+d_i} N (n-nc_i)^{t+d_i}`$. The highest powers cancel,
 and division by $b^t$ gives (4). In particular the low-side shift
 in L absorbs exactly one new padding pair. This step allows a common
 radius even when the original exterior words or separators were
@@ -173,9 +173,9 @@ asymmetric.
 Use (2) again, with no leading restriction. A terminal cut, called
 a cap, has just an empty gap at $e_i=0$ or a single digit $z_i$ at
 $e_i=1$. Set $z_i=0$ at an empty gap. The exact closing test is
-$$
- 2z_i+\alpha_i b^{e_i}+\beta_i=b^{d_i} z_{i+1}
-$$
+```math
+2z_i+\alpha_i b^{e_i}+\beta_i=b^{d_i} z_{i+1}
+```
 where $z_{i+1}=0$ at an empty gap. One can start at any H since
 its input is empty. Propagating this equation determines all digits.
 Every fixed center determines a finite path to a cap, so exhaustion of
@@ -222,17 +222,17 @@ this schedule do not admit a cap.
 
 For each successful orientation and parity the
 [primary report](../results/paired_periods.json) gives a list of
-phase tuples $(x,a,M,y)$ representing $x\,a^k M (n-a)^k y$.
+phase tuples $(x,a,M,y)$ representing $`x\,a^k M (n-a)^k y`$.
 There are 26 certificates with 292 phase transitions. These do not
 claim 26 different trajectories. Each has nonzero leading digit
 and no palindrome at $k=0$. At positive $k$ the inserted pairs
 are unequal. To verify every parameter at once, treat $b^k$ as
-a variable. With $s=a/n$, $v=b^{|M|}$ and $w=b^{|y|}$ the three
+a variable. With $s=a/n$, $`v=b^{|M|}`$ and $`w=b^{|y|}`$ the three
 coefficients of the phase value in descending powers are
-$$
- (([x]+s)vw,\quad ([M]-sv+1-s)w,\quad [y]-(1-s)w).
-$$
-The reverse uses $y^*,n-a,M^*,x^*$. Add the triples, and compare
+```math
+(([x]+s)vw,\quad ([M]-sv+1-s)w,\quad [y]-(1-s)w).
+```
+The reverse uses $`y^*,n-a,M^*,x^*`$. Add the triples, and compare
 to the next phase. At the join scale the variable by $b^{g/2}$.
 This works for fixed-width zero blocks and for all trailing zeros.
 The producer instead verifies three distinct integer arguments.

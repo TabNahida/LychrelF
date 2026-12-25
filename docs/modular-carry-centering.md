@@ -21,32 +21,32 @@ finite-base invariants. No all-base criterion follows from these cases.
 
 ## 1. Which equation must be solved?
 
-Use $S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)$ and let $c$ denote its
+Use $`S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)`$ and let $c$ denote its
 eight carry bits. For a palindromic inward edge,
 
-$$
+```math
 v'=Av+\delta_b(c,c'),\qquad
 v=\binom pt,\qquad
 A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.
-$$
+```
 
 The translation, derived from the addition columns, is
 
-$$
+```math
 \begin{aligned}
 4\delta_p={}&-h_L-e_L-e'_R-2d_L-2c_L-2c'_R
  +b(h_R+2e_R+2d'_L+2c'_L+2c_R),\\
 2\delta_t={}&-h_L-e_L-e'_R-2d_L+2d'_R
  +b(h_R+2e_R+2d'_L-2d_R).
 \end{aligned}
-$$
+```
 
 For every even base, 2 and 4 are units modulo the odd number $m=b-1$.
 Since $b\equiv1\pmod m$, the desired substitution $z=v+q(c)$ requires
 
-$$
-q(c')-Aq(c)=-\delta_1(c,c')\pmod m.                 \tag{1}
-$$
+```math
+q(c')-Aq(c)=-\delta_1(c,c')\pmod m. \tag{1}
+```
 
 There are two distinctions to retain. First, the set of reachable carry
 edges still depends on the actual base; setting $b=1$ in the translation
@@ -60,7 +60,7 @@ reduction of one solution need not prove impossibility.
 In base 50, the following is a single path of actual folded states;
 consecutive digit coordinates agree as well as the carries.
 
-| Step | $(p,t)$ | $c_Lc_Rd_Ld_Re_Le_Rh_Lh_R$ |
+| Step | $(p,t)$ | $`c_Lc_Rd_Ld_Re_Le_Rh_Lh_R`$ |
 | ---: | --- | --- |
 | 0 | $(2,31)$ | `00001101` |
 | 1 | $(20,45)$ | `00011110` |
@@ -75,18 +75,18 @@ while the digit vectors differ by $(0,13)$.
 
 Modulo 7,
 
-$$
+```math
 A=\begin{pmatrix}1&3\\4&6\end{pmatrix},\qquad
-A^2=-I,\qquad A^4=I.                              \tag{2}
-$$
+A^2=-I,\qquad A^4=I. \tag{2}
+```
 
 If a carry-only centering existed, applying its homogeneous recurrence
-along this path would give $z_4=A^4z_0=z_0$. Equal endpoint carries
-cancel their centers, forcing $v_4=v_0\pmod7$. Instead,
+along this path would give $`z_4=A^4z_0=z_0`$. Equal endpoint carries
+cancel their centers, forcing $`v_4=v_0\pmod7`$. Instead,
 
-$$
-v_4-v_0=(0,13)\equiv(0,6)\ne(0,0)\pmod7.           \tag{3}
-$$
+```math
+v_4-v_0=(0,13)\equiv(0,6)\ne(0,0)\pmod7. \tag{3}
+```
 
 This is the contradiction. Reduction modulo 7 is a well-defined ring
 homomorphism from arithmetic modulo 49, so it also excludes a centering
@@ -95,11 +95,11 @@ the conjectured forest property.
 
 As a separate check, the exact composed affine translation is
 
-$$
+```math
 D=A^3\delta_0+A^2\delta_1+A\delta_2+\delta_3
  =\binom{-1631/64}{1669/32}
  \equiv\binom06\pmod7.
-$$
+```
 
 This agrees with (2)--(3) and checks the orientation of every edge.
 
@@ -130,9 +130,9 @@ solution are units. The script explicitly checks the reduced solution
 against every actual-base edge, and saves the centers in carry-vertex
 order. The quadratic identity
 
-$$
+```math
 Q(Av)=Q(v),\qquad Q(p,t)=4p^2-2pt+4t^2
-$$
+```
 
 then proves that $Q(v+q(c))\pmod{b-1}$ is invariant along that graph.
 This is an exact statement on the complete finite graph in the stated

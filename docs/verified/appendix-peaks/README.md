@@ -1,5 +1,7 @@
 # Earliest possible times of the first twelve decimal visits
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 For each positive input apply decimal reverse and add without stopping.
 A visit is a palindromic term. Each column below optimizes over all
 positive integers, independently of the other columns.
@@ -31,9 +33,9 @@ as a lower bound on the steps needed for `j` additional visits. Set
 `P_0 = 53`. When a transition from `q` to `z` has prefix match bit
 `M`, every coordinate `1 ≤ j ≤ 12` must satisfy
 
-~~~text
-P_{j−M}(z) ≤ P_j(q) + 1.
-~~~
+```math
+P_{j-M}(z)\le P_j(q)+1.
+```
 
 A false positive mark safely reduces the number of required visits.
 One can therefore induct on the number of steps, replacing `j` by

@@ -8,7 +8,9 @@ Use the two-anchor construction in
 and m extra `11110000` loops at depth seven. The original early loop
 and final even-center edge remain present. Its exact center residual is
 
-$$R(n,m,b)={C_{n,m}b+D_{n,m}\over262144\,4^{n+m}}.$$
+```math
+R(n,m,b)={C_{n,m}b+D_{n,m}\over262144\,4^{n+m}}.
+```
 
 This note proves, for every integer base and without a repetition cap:
 
@@ -23,8 +25,10 @@ need to be checked. They do not assert that all joint insertions fail.
 Together with the previously proved coordinate-axis exclusions and
 the strip `n=1 mod3`, any additional accepting pair would have to satisfy
 
-$$n\ge3,\qquad m\ge3,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad b\equiv n\pmod3.\tag{1}$$
+```math
+n\ge3,\qquad m\ge3,\qquad n\equiv0\text{ or }2\pmod3,
+\qquad b\equiv n\pmod3.\tag{1}
+```
 
 These are only necessary conditions. The known zero-insertion pair
 `(n,m,b)=(0,0,52866)` remains separate. No new ordinary Lychrel family
@@ -40,10 +44,12 @@ test for further fixed-n slices.
 The source proves the following recurrences at all indices, not by
 fitting the initial rectangle:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 X_{n+3,m}&=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\\
 X_{n,m+2}&=-7X_{n,m+1}-16X_{n,m},
-\end{aligned}\tag{2}$$
+\end{aligned}\tag{2}
+```
 
 for either X=C or X=D. The six initial pairs are
 
@@ -57,7 +63,9 @@ Each initial C is five modulo eight. Both recurrences preserve a
 constant sequence modulo eight, since their coefficient sums are one
 modulo eight. Induction first in n and then in m proves
 
-$$C_{n,m}\equiv5\pmod8\quad(n,m\ge0).\tag{3}$$
+```math
+C_{n,m}\equiv5\pmod8\quad(n,m\ge0).\tag{3}
+```
 
 In particular C is always odd and nonzero. An integer center requires
 `C[n,m]` to divide `D[n,m]`; a vanished denominator or an identically
@@ -65,14 +73,18 @@ zero center functional is not an omitted case.
 
 Put S=4^n and introduce integer sequences
 
-$$a_0=0,\quad b_0=1,\qquad
-a_{n+1}=b_n-7a_n,\quad b_{n+1}=-16a_n.\tag{4}$$
+```math
+a_0=0,\quad b_0=1,\qquad
+a_{n+1}=b_n-7a_n,\quad b_{n+1}=-16a_n.\tag{4}
+```
 
 Here b_n is a recurrence coordinate, not the numeral base b.
 For `H=[[-3,-2],[2,-4]]`, the identity `H^2+7H+16I=0` gives
 `H^n=a_n H+b_n I`. Taking determinants yields
 
-$$b_n^2-7a_nb_n+16a_n^2=16^n=S^2.\tag{5}$$
+```math
+b_n^2-7a_nb_n+16a_n^2=16^n=S^2.\tag{5}
+```
 
 In coordinates `(S,a_n,b_n)`, the four first-column forms are
 
@@ -91,28 +103,34 @@ therefore proves these four representations at every n.
 
 For a fixed n define
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 W_n&=C_{n,0}D_{n,1}-C_{n,1}D_{n,0},\\
 Q_n&=C_{n,1}^2+7C_{n,0}C_{n,1}+16C_{n,0}^2.
-\end{aligned}$$
+\end{aligned}
+```
 
 The terminal transfer matrix is `T=[[0,1],[-16,-7]]`. Its determinant
 is 16, and it scales the form `16x^2+7xy+y^2` by 16. Hence, for
 every n,m,
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 C_{n,m}D_{n,m+1}-C_{n,m+1}D_{n,m}&=16^m W_n,\\
 C_{n,m+1}^2+7C_{n,m}C_{n,m+1}+16C_{n,m}^2&=16^m Q_n.
-\end{aligned}\tag{6}$$
+\end{aligned}\tag{6}
+```
 
 Expanding the forms in Section 2 and using (5) gives
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 W_n&=2^{20}S w_n,&
 w_n&=-101120S-180835a_n+45845b_n,\\
 Q_n&=2^{21}S q_n,&
 q_n&=32512S+106985a_n-27775b_n.
-\end{aligned}\tag{7}$$
+\end{aligned}\tag{7}
+```
 
 For transparency, the unscaled quadratic coefficients in the order
 `S^2,S*a,S*b,a^2,a*b,b^2` are
@@ -139,10 +157,12 @@ Neither invariant degenerates. The positive form in (5) has matrix
 `G=[[16,-7/2],[-7/2,1]]` and inverse
 `G^-1=(1/15)*[[4,14],[14,64]]`. Its dual norm gives
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 |-180835a+45845b|^2&\le2212495360S^2,\\
 |106985a-27775b|^2&\le796917760S^2.
-\end{aligned}$$
+\end{aligned}
+```
 
 The exact strict margins are
 
@@ -156,7 +176,9 @@ Since S is positive, (7) proves `w_n<0` and `q_n>0` for every n.
 If C divides D at any pair n,m, the first identity in (6), oddness
 of C, and the power-of-two factors in (7) imply the finite divisor bound
 
-$$\boxed{C_{n,m}\mid w_n.}\tag{8}$$
+```math
+\boxed{C_{n,m}\mid w_n.}\tag{8}
+```
 
 For any odd prime p dividing C, the second identity also requires
 `2q_n` to be a square or zero modulo p: the remaining factor in
@@ -173,8 +195,10 @@ efficient integer-factorization claim is made.
 At n=2 the initial pairs are the last row of the table. Direct exact
 evaluation gives
 
-$$W_2=-2^{24}\,3\,5\,7^3\,211,\qquad
-Q_2=2^{25}\,3\,71899.\tag{9}$$
+```math
+W_2=-2^{24}\,3\,5\,7^3\,211,\qquad
+Q_2=2^{25}\,3\,71899.\tag{9}
+```
 
 Both initial C values are two modulo three; the terminal recurrence
 preserves that constant residue. Thus three cannot divide C.
@@ -205,14 +229,18 @@ original backbone already has an early self-loop between them. For
 the conic calculation use depth one, whose centered initial coefficient
 matrix is
 
-$$F=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},\qquad
-F^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.$$
+```math
+F=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},\qquad
+F^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.
+```
 
 Replaying the unchanged suffix with the one extra terminal loop gives
 the center functional
 
-$$L(p,t,b)={-81343p\over65536}-{39589t\over32768}
-             +{30401b-81281\over32768}.\tag{10}$$
+```math
+L(p,t,b)={-81343p\over65536}-{39589t\over32768}
+             +{30401b-81281\over32768}.\tag{10}
+```
 
 Its value at the early-loop fixed point
 `f_A=(2(b-1)/15,8(b-1)/15)` is `(483b-6843)/4096`. Its `(p,t)` row
@@ -221,19 +249,25 @@ has dual norm one for `Q(u,v)=4u^2-2uv+4v^2`.
 With E=4^n and the center normalization
 `R=(Cb+D)/(1048576 E)`, put
 
-$$U=C-123648E,\qquad V=D+1751808E.$$
+```math
+U=C-123648E,\qquad V=D+1751808E.
+```
 
 The row `(U,V)F^-1` is exactly `1048576 E ell M^n`, where ell is
 the `(p,t)` row of (10) and M is the linear part of the early loop.
 Preservation of the dual norm, followed by expansion and cancellation
 of a common nonzero factor, gives the all-index conic
 
-$$38C^2-29CD+8D^2-60199680CE+31614720DE
-       +30554251264000E^2=0.\tag{11}$$
+```math
+38C^2-29CD+8D^2-60199680CE+31614720DE
+       +30554251264000E^2=0.\tag{11}
+```
 
 Its constant coefficient factors as
 
-$$30554251264000=2^{16}\,5^3\,3729767,$$
+```math
+30554251264000=2^{16}\,5^3\,3729767,
+```
 
 where 3729767 is prime. If C divides D, oddness gives
 `C|5^3*3729767`. Moreover `v_5(C)<=2`: if 125 divided both C and D,
@@ -245,7 +279,9 @@ E is a power of four. It could not be cancelled.
 Consequently `C|25*3729767`. Listing its signed divisors and using
 `C=5 mod8` leaves exactly
 
-$$C\in\{5,-18648835\}.\tag{12}$$
+```math
+C\in\{5,-18648835\}.\tag{12}
+```
 
 The initial C triple is `(99709,1100613,-1880755)`. Modulo 19 its
 complete cubic-state orbit is
@@ -265,16 +301,20 @@ nonnegative n. No infinite-index hitting assumption is used.
 The same centered-prefix calculation works with two extra terminal
 loops. Its independently replayed suffix functional is
 
-$$L(p,t,b)={85673p\over262144}+{239699t\over131072}
-                    +{-174295b+238615\over131072}.$$
+```math
+L(p,t,b)={85673p\over262144}+{239699t\over131072}
+                    +{-174295b+238615\over131072}.
+```
 
 Its dual norm is one and its fixed-point value is
 `(-5093b+13133)/16384`. The normalization is now
 `R=(Cb+D)/(4194304 E)`. Thus the two centered numerators are
 `U=C+1303808E` and `V=D-3362048E`, giving the conic
 
-$$38C^2-29CD+8D^2+196588800CE-91603200DE
-                  +268400307404800E^2=0.\tag{13}$$
+```math
+38C^2-29CD+8D^2+196588800CE-91603200DE
+                  +268400307404800E^2=0.\tag{13}
+```
 
 The constant factors as `2^16*5^2*47*97*35933`, with all four odd
 factors prime. Its 5-adic valuation is two, and each mixed coefficient

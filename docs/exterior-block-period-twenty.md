@@ -19,10 +19,10 @@ Together with the existing exclusions at periods four, eight, twelve,
 and sixteen, and the separate exclusion of extreme one-run boundary
 cycles, the new necessary conditions are
 
-$$
+```math
 \boxed{p\ge24,\qquad4\mid p,\qquad5\mid g,
-       \qquad p/3\le g\le p/2.}                     \tag{1}
-$$
+       \qquad p/3\le g\le p/2.} \tag{1}
+```
 
 At period twenty-four these filters permit only $g=10$. Its existence
 is not decided here. The proof does not exclude complementary growing
@@ -32,21 +32,21 @@ trajectories. No new Lychrel number is claimed.
 ## 2. From one endpoint digit to paired blocks
 
 Fix a block width $m$ and let $B=6^m$. For a sufficiently long canonical
-integer, let $X\in[0,B)$ be its low $m$-digit block and
-$Y\in[B/6,B)$ its high $m$-digit block. Both are numerical block values;
+integer, let $`X\in[0,B)`$ be its low $m$-digit block and
+$`Y\in[B/6,B)`$ its high $m$-digit block. Both are numerical block values;
 leading zeros in $X$ are retained by fixed-width reversal $R_m$.
-Let $h\in\{0,1\}$ be the carry entering the high block from the middle.
+Let $`h\in\{0,1\}`$ be the carry entering the high block from the middle.
 The exact block equations are
 
-$$
+```math
 L=X+R_m(Y),\qquad S=Y+R_m(X)+h,
-$$
+```
 
-$$
+```math
 X'=L\bmod B,\qquad \delta=[S\ge B],\qquad
 Y'=\begin{cases}S,&\delta=0,\\
-\lfloor S/6\rfloor,&\delta=1.\end{cases}             \tag{2}
-$$
+\lfloor S/6\rfloor,&\delta=1.\end{cases} \tag{2}
+```
 
 For an overflow, the sum of the top blocks has $m+1$ digits. Taking its
 first $m$ digits therefore drops the lowest digit, explaining the floor
@@ -61,30 +61,30 @@ total overflow ten, in this block graph.
 
 ### 2.1 Exact lifting by one paired digit
 
-Suppose the width-$m$ state is $(X,Y)$. Every width-$(m+1)$ extension is
+Suppose the width-$`m`$ state is $(X,Y)$. Every width-$`(m+1)`$ extension is
 
-$$
+```math
 \widehat X=X+u6^m,\qquad \widehat Y=6Y+v,
-\qquad u,v\in\{0,1,2,3,4,5\}.                     \tag{3}
-$$
+\qquad u,v\in\{0,1,2,3,4,5\}. \tag{3}
+```
 
 If its innermost high carry is $h$, the carry entering the old high
 block is
 
-$$
+```math
 h_{\rm old}=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \tag{4}
-$$
+```
 
 Indeed, the new lowest column of the high block adds $v+u+h$; its
 outgoing carry is exactly (4). Projection of a state is
 
-$$
+```math
 \pi_m(\widehat X,\widehat Y)
  =(\widehat X\bmod6^m,\lfloor\widehat Y/6\rfloor).
-$$
+```
 
-Equations (2)--(4) show that a width-$(m+1)$ transition projects to the
-corresponding width-$m$ transition with the same overflow bit and high
+Equations (2)--(4) show that a width-$`(m+1)`$ transition projects to the
+corresponding width-$`m`$ transition with the same overflow bit and high
 carry (4). Thus every wider closed twenty-step walk projects to a
 closed twenty-step walk at every smaller width.
 
@@ -140,9 +140,9 @@ edge; it does not treat graph counts or checksums as evidence of closure.
 At width three the states, written as `(low block, high block)` in
 base-six digits, are
 
-$$
+```math
 (214,522),\quad(443,133),\quad(314,522),\quad(543,133).
-$$
+```
 
 They form two two-cycles. The edges are
 
@@ -191,28 +191,28 @@ all remaining widths.
 Consider a fixed-width word value $V$, with an insertion point above
 its lowest $r$ digits. Write
 
-$$
+```math
 V=P6^r+S,\qquad0\le S<6^r.
-$$
+```
 
-Insert $n$ copies of an extreme digit $q\in\{0,5\}$ and put $Q=6^n$.
+Insert $n$ copies of an extreme digit $`q\in\{0,5\}`$ and put $Q=6^n$.
 The new word value is
 
-$$
+```math
 V_n=P6^rQ+q6^r\frac{Q-1}{5}+S
    =A Q+C,
-$$
+```
 
-$$
-\boxed{A=(P+q/5)6^r,\qquad C=S-(q/5)6^r.}          \tag{5}
-$$
+```math
+\boxed{A=(P+q/5)6^r,\qquad C=S-(q/5)6^r.} \tag{5}
+```
 
-These coefficients are integers because $q/5\in\{0,1\}$.
+These coefficients are integers because $`q/5\in\{0,1\}`$.
 In particular,
 
-$$
-A\in6^r\mathbb Z,\qquad -6^r\le C<6^r.             \tag{6}
-$$
+```math
+A\in6^r\mathbb Z,\qquad -6^r\le C<6^r. \tag{6}
+```
 
 Fixed-width reversal reverses the fixed word and moves the insertion
 point from low depth $r$ to low depth $w-r$, where $w$ is the original
@@ -229,7 +229,7 @@ fixed-width reversal are affine in the same $Q$.
 
 Distinct templates remain distinct for every $n$: deleting the inserted
 run at the specified depth recovers their distinct width-thirteen base
-words. Every extension of a retained width-$(12+n)$ state occurs among
+words. Every extension of a retained width-$`(12+n)`$ state occurs among
 these templates.
 
 ## 6. Certifying every transition uniformly for n >= 2
@@ -238,28 +238,28 @@ these templates.
 
 For each candidate and each high carry $h$, the two block sums have
 the form $AQ+C$. Their modulus is $6^{13}Q$. Compute their quotient
-$e\in\{0,1\}$ at $Q_0=36$, corresponding to $n=2$, and set
+$`e\in\{0,1\}`$ at $Q_0=36$, corresponding to $n=2$, and set
 $a=A-e6^{13}$.
 
 The following four integer inequalities prove the same quotient for
 every real $Q\ge36$, and therefore for every $Q=6^n$, $n\ge2$:
 
-$$
+```math
 a\ge0,\quad36a+C\ge0,\quad
-6^{13}-a\ge0,\quad36(6^{13}-a)-C>0.                 \tag{7}
-$$
+6^{13}-a\ge0,\quad36(6^{13}-a)-C>0. \tag{7}
+```
 
-They say exactly $0\le aQ+C<6^{13}Q$. All 195,264 sum/carry checks
+They say exactly $`0\le aQ+C<6^{13}Q`$. All 195,264 sum/carry checks
 pass. Thus the low quotient and the overflow bit are fixed throughout
 the parameter domain.
 
 After removing the low quotient, the low output is affine. For an
 overflowing high output, its slope is divisible by six, so
 
-$$
+```math
 \left\lfloor\frac{AQ+C}{6}\right\rfloor
- =(A/6)Q+\lfloor C/6\rfloor.                       \tag{8}
-$$
+ =(A/6)Q+\lfloor C/6\rfloor. \tag{8}
+```
 
 Consequently every candidate transition has exact affine output
 coefficients for all $n\ge2$.
@@ -276,16 +276,16 @@ slope divisible by $6^7$ to this same lattice. From (6), adding at most
 two constants and a carry gives output/candidate constant differences
 strictly smaller in absolute value than
 
-$$
+```math
 3\cdot6^7=839,808.
-$$
+```
 
 If their slopes differ, the slope contribution to their difference at
 $Q\ge36$ has absolute value at least
 
-$$
-36\cdot6^6=1,679,616>839,808.                        \tag{9}
-$$
+```math
+36\cdot6^6=1,679,616>839,808. \tag{9}
+```
 
 It cannot be cancelled by the constant difference. If slopes agree,
 their values agree exactly when their constants agree. Thus for every
@@ -306,9 +306,9 @@ precisely the width-thirteen insertion image of the width-twelve graph.
 For each retained state, the affine coefficients $(A',C')$ of its
 candidate template satisfy
 
-$$
-\boxed{A'=6A,\qquad C'=C}                           \tag{10}
-$$
+```math
+\boxed{A'=6A,\qquad C'=C} \tag{10}
+```
 
 relative to its width-twelve insertion ancestor, in both coordinates.
 This is one additional insertion: $A'6^n+C'=A6^{n+1}+C$.
@@ -327,7 +327,7 @@ The width-fourteen graph was regenerated by ordinary finite block
 lifting and equals two insertions into the width-twelve graph. This is
 the base case $n=2$.
 
-Assume the width-$(12+n)$ retained graph is the $n$-insertion image,
+Assume the width-$`(12+n)`$ retained graph is the $n$-insertion image,
 where $n\ge2$. Section 5 lists every possible next extension. Sections
 6.1--6.3 prove that its exact candidate graph and twenty-step pruning
 are independent of $n$ and yield precisely the $(n+1)$-insertion image.
@@ -339,28 +339,28 @@ graph sizes.
 
 ## 7. Contradiction with a single constant bulk
 
-For every $m\ge14$, every retained width-$m$ state has $m-12$ inserted
+For every $m\ge14$, every retained width-$`m`$ state has $m-12$ inserted
 pairs at radial depths
 
-$$
+```math
 6,7,\ldots,m-7.
-$$
+```
 
 Each pair is either $(0,5)$ throughout the inserted interval or
 $(5,0)$ throughout it, as selected by the outer six-digit class. In
 particular, the two digits are unequal at every such depth.
 
-Suppose a one-run family $N(k)=[U d^{k+s} V]_6$ had a period-twenty
+Suppose a one-run family $`N(k)=[U d^{k+s} V]_6`$ had a period-twenty
 return. Choose a radial depth $j\ge6$ beyond both fixed words $U,V$.
 Choose a block width $m\ge j+7$, and then choose $k$ sufficiently large
-that both width-$m$ blocks lie within the fixed ends plus the growing
+that both width-$`m`$ blocks lie within the fixed ends plus the growing
 run and remain disjoint. At depth $j$, both sides of the word then
 have digit $d$.
 
 The twenty-step return gives a retained block closed walk at width
 $m$. The induction requires those same paired digits to be $(0,5)$ or
 $(5,0)$, contradicting their equality. Therefore no such family exists.
-There is no upper bound on $|U|$ or $|V|$ anywhere in this argument.
+There is no upper bound on $`|U|`$ or $`|V|`$ anywhere in this argument.
 An eventual boundary cycle after a finite preperiod is covered by
 starting the argument at its first recurring phase.
 

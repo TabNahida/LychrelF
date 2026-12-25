@@ -25,24 +25,30 @@ complete coaccessibility computation, or folded-recognizer enumeration.
 ## 2. Exact finite-width encoding
 
 Retain fixed-width leading zeros. For a low-one word $W=bV+1$ of width
-$n=m+1$, write $V=(v_0,\ldots,v_{m-1})$ least significant first. The
+$n=m+1$, write $`V=(v_0,\ldots,v_{m-1})`$ least significant first. The
 continuing raw map derived in
 [Raw plateau carry depth](raw-plateau-carry-depth.md) is
 
-$$H=V+R_m(V)+1<b^m,\qquad
-  V'=H+R_m(H),\qquad F_b(W)=bV'+1.\tag{1}$$
+```math
+H=V+R_m(V)+1<b^m,\qquad
+  V'=H+R_m(H),\qquad F_b(W)=bV'+1.\tag{1}
+```
 
 Here $H$ has fixed width $m$ and $V'$ has fixed width $m+1$, including a
-possible leading zero. Introduce digits $h_i,v'_i\in\{0,\ldots,b-1\}$
-and carry bits $a_i,c_i\in\{0,1\}$. Exactly one continuing map is
+possible leading zero. Introduce digits $`h_i,v'_i\in\{0,\ldots,b-1\}`$
+and carry bits $`a_i,c_i\in\{0,1\}`$. Exactly one continuing map is
 specified by
 
-$$a_0=1,\quad a_m=0,\qquad
- h_i+b a_{i+1}=v_i+v_{m-1-i}+a_i,\quad 0\le i<m,\tag{2}$$
+```math
+a_0=1,\quad a_m=0,\qquad
+ h_i+b a_{i+1}=v_i+v_{m-1-i}+a_i,\quad 0\le i<m,\tag{2}
+```
 
-$$c_0=0,\qquad
+```math
+c_0=0,\qquad
  v'_i+b c_{i+1}=h_i+h_{m-1-i}+c_i,\quad 0\le i<m,\qquad
- v'_m=c_m.\tag{3}$$
+ v'_m=c_m.\tag{3}
+```
 
 Equation (2) expresses ordinary addition with initial increment one;
 $a_m=0$ is precisely the plateau continuation condition. Equation (3)
@@ -53,22 +59,26 @@ to the existence of an actual 11-step raw predecessor chain ending in
 the specified word.
 
 The search uses unsigned bit vectors of width
-$k=\operatorname{bit\_length}(2b)$. All digit and carry bounds are
+$`k=\operatorname{bit\_length}(2b)`$. All digit and carry bounds are
 explicit. Each side of (2) or (3) is between zero and $2b-1$, while
-$2b-1<2^k$. Consequently bit-vector addition and multiplication cannot
+$`2b-1<2^k`$. Consequently bit-vector addition and multiplication cannot
 wrap, and the equations are ordinary integer equalities. For base 1634,
 $k=12$ suffices. Shared center variables enforce both parities directly;
 there is no relaxed or sampled center condition.
 
 For the final compressed word put
 
-$$s_i=v_i+v_{m-1-i}.\tag{4}$$
+```math
+s_i=v_i+v_{m-1-i}.\tag{4}
+```
 
 The completion query imposes $v_0=b-4$, $v_{m-1}=1$,
-$s_1=s_2=b-1$, and either $s_3>b-1$ or $s_3<b-1$. It additionally fixes
+$`s_1=s_2=b-1`$, and either $`s_3>b-1`$ or $`s_3<b-1`$. It additionally fixes
 the four outer folded pairs of $W$ to
 
-$$(1,1),\quad(1630,1630),\quad(3,3),\quad(1630,1631).\tag{5}$$
+```math
+(1,1),\quad(1630,1630),\quad(3,3),\quad(1630,1631).\tag{5}
+```
 
 All 11 preceding low-one words are solved simultaneously. The initial
 word has width eight and the final word width 19. This replaces the
@@ -127,36 +137,44 @@ heuristics; the saved finite chains are the proof certificates.
 
 Let $a_i$ be the first-addition carries in (2), and let $d$ be the drive
 from the first noncritical inner radial sum. If $s_j\le b-2$, then
-$s_j+a_i<b$ for either incoming bit, forcing the outgoing bit to zero.
+$`s_j+a_i<b`$ for either incoming bit, forcing the outgoing bit to zero.
 If $s_j\ge b$, it forces that bit to one. A critical sum $b-1$ propagates
 the incoming bit unchanged. Therefore the innermost decisive sum among
 the first three layers sets
 
-$$a_{m-1}=d=\mathbf1[s_3>b-1].\tag{6}$$
+```math
+a_{m-1}=d=\mathbf1[s_3>b-1].\tag{6}
+```
 
 Because $s_0=b-3$, the endpoint digits of $H$ are
 
-$$h_0=s_0+1=b-2,\qquad h_{m-1}=s_0+d=b-3+d.\tag{7}$$
+```math
+h_0=s_0+1=b-2,\qquad h_{m-1}=s_0+d=b-3+d.\tag{7}
+```
 
 The compressed output's low digit is consequently
 
-$$v'_0=(h_0+h_{m-1})\bmod b=b-5+d.\tag{8}$$
+```math
+v'_0=(h_0+h_{m-1})\bmod b=b-5+d.\tag{8}
+```
 
 Thus the two certified words give $v'_0=1630$ and $1629$, respectively.
 The scalar validator also computes the complete two output words and
 checks (8) directly.
 
 Formally, define $B_4(W)$ as the ordered first four folded pairs
-$(w_i,w_{|W|-1-i})$, $0\le i<4$. On the class
+$`(w_i,w_{|W|-1-i})`$, $`0\le i<4`$. On the class
 
-$$\{W\in\mathcal P_{11}: |W|=19,\ (v_0,v_{17})=(1630,1)\},\tag{9}$$
+```math
+\{W\in\mathcal P_{11}: |W|=19,\ (v_0,v_{17})=(1630,1)\},\tag{9}
+```
 
-there is no function of $(|W|,B_4(W))$ that determines the next compressed
+there is no function of $`(|W|,B_4(W))`$ that determines the next compressed
 least significant digit. The two words have identical inputs to such a
 function and different required outputs. This remains an obstruction
 when the descriptor additionally records the known predicate
 $W\in\mathcal P_{11}$, the stable endpoints, or the shared radial values
-$s_0,s_1,s_2$.
+$`s_0,s_1,s_2`$.
 
 There is also a direct failure of forward invariance. The drive-zero
 word belongs to $\mathcal P_{11}$ and has compressed endpoints $(1630,1)$;
@@ -176,8 +194,10 @@ The [independent validator](../scripts/validate_raw_plateau_completion.py)
 uses only integer arithmetic. For every edge of each saved chain it
 computes
 
-$$Z=W+bR_n(W)+b-1-b^n,\qquad
- F_b(W)=Z+R_{n+1}(Z)+1,\tag{10}$$
+```math
+Z=W+bR_n(W)+b-1-b^n,\qquad
+ F_b(W)=Z+R_{n+1}(Z)+1,\tag{10}
+```
 
 checks both width bounds, and compares every output digit. It separately
 reconstructs the carry scan in (2), all radial sums, the matching four

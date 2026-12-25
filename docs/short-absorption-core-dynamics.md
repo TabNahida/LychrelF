@@ -6,24 +6,24 @@ A new search for primitive normalized core cycles need not enumerate
 all four-digit cores. In every even base $b=2q\ge4$, a cycle containing
 a four-digit phase that absorbs padding must contain a three-digit word
 
-$$
+```math
 Q_b(d)=\left(d-1+\left\lfloor\frac{2d}{b}\right\rfloor,
                  2d\bmod b,\ d\right),
 \tag{1}
-$$
+```
 
 where $d$ is odd and belongs to the already proved endpoint ladder
-$D_b=\{q,\lceil q/2\rceil,\ldots,1\}$. Thus only $O(\log b)$ seeds
+$`D_b=\{q,\lceil q/2\rceil,\ldots,1\}`$. Thus only $O(\log b)$ seeds
 are needed for this restricted arbitrary-period question. Every digit
 word in this document is written most significant first, including
 leading zeros. Internal code uses the opposite order.
 
 There is also an exact all-parameter reset:
 
-$$
+```math
 \boxed{N_b^2(Q_b(d))=Q_b(7),\qquad b=4d-2,\ d\ge3.}
 \tag{2}
-$$
+```
 
 Both maps are defined; the first absorbs no padding and the second
 absorbs one pair. The specialization $d=7,b=26$ recovers the known
@@ -34,7 +34,7 @@ $Q_b(d)$.
 A complete reduced-seed list in the 223 outer-compatible bases through
 2000 contains 1133 seeds. The initial bounded run found only the known
 binary and base-26 cycles, 1044 terminal failures, and 87 explicitly
-unresolved 1024-step prefixes. All 910 seeds with $d>1$ were resolved:
+unresolved 1024-step prefixes. All 910 seeds with $`d>1`$ were resolved:
 909 failed and $(b,d)=(26,7)$ returned. No such seed took more than ten
 valid maps before its reported outcome. That bound is an observation
 over the stated finite base list, not an all-base theorem.
@@ -45,15 +45,15 @@ cycle was found. The long prefix is not an infinite-orbit certificate.
 
 ## 2. Definitions and cycle phase selection
 
-For a width-$n$ core $W$, let
+For a width-$`n`$ core $W$, let
 
-$$
+```math
 Z=W+bR_n(W)+b-1-b^n,\qquad
 F(W)=Z+R_{n+1}(Z)+1.
 \tag{3}
-$$
+```
 
-The required domain is $0\le Z<b^{n+1}$ and $F(W)<b^{n+1}$.
+The required domain is $`0\le Z<b^{n+1}`$ and $`F(W)<b^{n+1}`$.
 Let $E(W)=(b-1)W0$ and let $N(W)$ normalize $F(W)$ by removing
 every exterior E pair. Leading zeros are retained in all other cases.
 
@@ -61,11 +61,13 @@ The existing [endpoint theorem](core-endpoint-dynamics.md) implies
 that any normalized cycle member has nonzero last digit $d\in D_b$
 and first digit either $d-1$ or $d$. A step that absorbs padding can
 only start with last digit $q$. Every cycle has such a step: summing
-width changes $1-2a$ over a cycle of $m$ maps gives $m=2\sum a>0$.
+width changes $1-2a$ over a cycle of $m$ maps gives $`m=2\sum a>0`$.
 
 Every cycle member also satisfies the previously proved checksum
 
-$$W\equiv(-1)^n\pmod{b+1}.\tag{4}$$
+```math
+W\equiv(-1)^n\pmod{b+1}.\tag{4}
+```
 
 These are necessary conditions only. They are enough to obtain the
 following exact short-phase reduction without fixing the cycle period.
@@ -79,10 +81,10 @@ At width two, the last digit of an absorption phase must be $q$ and
 the first digit $q-1$ or $q$. Equation (4) leaves only $(q-1,q)$.
 Its intermediate word is $(q-1,b-1,q-1)$, so its raw image has last
 digit $b-1$, removes no padding, and cannot have a further valid map
-because $b-1>q$. Thus it is not an absorption phase on a cycle.
+because $`b-1>q`$. Thus it is not an absorption phase on a cycle.
 
 At width three, write a possible word $(h,t,q)$ with
-$h\in\{q-1,q\}$. The checksum is $h-t+q\equiv-1\pmod{b+1}$.
+$`h\in\{q-1,q\}`$. The checksum is $h-t+q\equiv-1\pmod{b+1}$.
 For $h=q-1$ no legal $t$ works. For $h=q$, the only solution is
 $t=0$. The word $(q,0,q)$ also maps without absorption to a word
 ending in $b-1$, so the next map fails.
@@ -97,17 +99,19 @@ exception, retained as a positive computational control.
 
 Write the candidate $(h,a,c,q)$. Reducing modulo $b+1$ gives
 
-$$-h+a-c+q\equiv1\pmod{b+1}.$$
+```math
+-h+a-c+q\equiv1\pmod{b+1}.
+```
 
 For $h=q-1$, the digit bounds force $a=c$. For $h=q$, they force
 $a=c+1$. Thus the entire candidate list is exactly
 
-$$
+```math
 A_t=(q-1,t,t,q),\quad 0\le t<b,
 \qquad
 B_t=(q,t+1,t,q),\quad0\le t<b-1.
 \tag{5}
-$$
+```
 
 The following computation includes the valid-domain carries; it is
 not an inference from a digit pattern observed in a few bases.
@@ -119,44 +123,54 @@ carry one. The next two column totals are $t+q$ and $2t+c_1$,
 where $c_1$ is the carry from $t+q$. The fourth column total is
 $q-1+t+c_2$. Its outgoing carry is one exactly when $t\ge q$.
 
-For $t<q$, that top carry is zero. The two exterior intermediate
+For $`t<q`$, that top carry is zero. The two exterior intermediate
 digits are both $q-1$, so the output last digit is $b-1$ and no
 padding is absorbed. The next map fails by the endpoint bound.
 
 For $t\ge q$, both interior carries are one. The exact intermediate
 word is
 
-$$Z=(q,\ t-q,\ 2t+1-b,\ t-q,\ q-1).\tag{6}$$
+```math
+Z=(q,\ t-q,\ 2t+1-b,\ t-q,\ q-1).\tag{6}
+```
 
-Put $d=2t-b+1$, an odd digit with $1\le d<b$. The second addition
+Put $d=2t-b+1$, an odd digit with $`1\le d<b`$. The second addition
 starts with an exterior sum $b-1$ and incoming increment one, so its
 low digit is zero and its next carry is one. The next digit is $d$,
 with carry zero. Its middle total is $2d$, with carry
 $k=\lfloor2d/b\rfloor$, and the next high digit is $d-1+k$.
 The top digit is $b-1$. Hence
 
-$$F(A_t)=E(Q_b(d)),\qquad N(A_t)=Q_b(d),\quad d=2t-b+1.$$
+```math
+F(A_t)=E(Q_b(d)),\qquad N(A_t)=Q_b(d),\quad d=2t-b+1.
+```
 
-The output has exactly one removable pair because $d>0$.
+The output has exactly one removable pair because $`d>0`$.
 
 ### 4.2 The B branch
 
 Now the first interior totals are $t+q+1$ and $2t+2+c_1$, and the
 fourth total is $q+t+c_2$. Its top carry is one exactly when
-$t\ge q-1$. Below this threshold the same last-digit-$b-1$ failure
+$t\ge q-1$. Below this threshold the same last-digit-$`b-1`$ failure
 occurs. At or above it,
 
-$$Z=(q,\ t-q+1,\ 2t+3-b,\ t-q+1,\ q-1).\tag{7}$$
+```math
+Z=(q,\ t-q+1,\ 2t+3-b,\ t-q+1,\ q-1).\tag{7}
+```
 
 The identical second-addition calculation gives
 
-$$F(B_t)=E(Q_b(d)),\qquad N(B_t)=Q_b(d),\quad d=2t-b+3.$$
+```math
+F(B_t)=E(Q_b(d)),\qquad N(B_t)=Q_b(d),\quad d=2t-b+3.
+```
 
 Again $d$ ranges over the odd digits from one through $b-1$ and
 exactly one pair is removed. Conversely, every such odd $d$ occurs
 in both branches, at
 
-$$t_A=q+(d-1)/2,\qquad t_B=q+(d-3)/2.$$
+```math
+t_A=q+(d-1)/2,\qquad t_B=q+(d-3)/2.
+```
 
 For a cycle, $Q_b(d)$ must itself satisfy the endpoint theorem,
 restricting $d$ further to $D_b$. This proves the logarithmic seed
@@ -167,32 +181,36 @@ the original candidate periodic.
 
 ## 5. Why base 26 appears in the reduced family
 
-For an integer $d\ge3$, put $b=4d-2$ and $q=2d-1$. Since $d<q$,
+For an integer $d\ge3$, put $b=4d-2$ and $q=2d-1$. Since $`d<q`$,
 the input in (1) is $Q_b(d)=(d-1,2d,d)$. Direct first-column addition
 gives
 
-$$Z=(d-1,\ 3d-1,\ 3d,\ d-1).$$
+```math
+Z=(d-1,\ 3d-1,\ 3d,\ d-1).
+```
 
 All four are legal digits because $d\ge3$. The second addition has
 low digit $2d-1$ without a carry; its two middle totals are $6d-1$
 and $6d$, each giving carry one. Its high digit is $2d-1$. Thus
 
-$$
+```math
 N_b(Q_b(d))=(2d-1,\ 2d+2,\ 2d+1,\ 2d-1)=B_{2d+1}.
 \tag{8}
-$$
+```
 
 The last digit is positive, so there is no normalization in this
 first map. Applying the B formula gives
 
-$$2(2d+1)-(4d-2)+3=7,$$
+```math
+2(2d+1)-(4d-2)+3=7,
+```
 
 and proves (2). At $d=7$, the two normalized phases are precisely
 
-$$
+```math
 (6,14,7)\ \longmapsto\ (13,16,15,13)
 \ \longmapsto\ (6,14,7)\qquad(b=26).
-$$
+```
 
 This is a constructive explanation of the existing base-26 cycle.
 It is not an infinite family of successful bases. For example,

@@ -1,0 +1,236 @@
+# Reproducing the experiments
+
+[Project](../README.md) · [Documentation](README.md) · [Verification](verified/README.md)
+
+Run the examples from a checkout. For build requirements and the current
+scanner options see [native searches](native-search.md). The longer
+commands below reproduce individual studies and historical runs.
+
+## Run from the repository root
+
+Use Python 3.10 or later. The reference library needs only the standard
+library. The primary searches use [C++20, GMP and OpenMP](native-search.md).
+The commands below compile their native engine on demand. Add
+`--bin-dir build/native` to a native subcommand to reuse the CMake
+build. All seed arguments are integers written in decimal, even when
+the selected base differs.
+
+```bash
+# Exact digits and carry chains.
+python3 -m lychrelf trace 196 --base 10 --steps 10
+
+# Discover an affine run family and certify every parameter.
+python3 -B scripts/native_scan.py patterns 318 --base 4 --steps 120
+
+# Search repeated words, with an exact root-bound palindrome check.
+python3 -B scripts/native_scan.py block-patterns 22 --base 2 --steps 200 --max-block-width 4
+
+# Generate a certified family in a chosen power-of-two base.
+python3 -m lychrelf power-family --base 8
+
+# Recover and certify published examples in bases 2, 4, 11, 17, and 26.
+python3 -B scripts/native_scan.py examples --output build/known_examples.json
+
+# Re-certify saved seeds and classify their eventual affine families.
+python3 -m lychrelf classify results/multibase_1_1024_steps300.json \
+  --output results/family_catalogue_1_1024.json
+
+# Bounded parallel multibase search; --stop is exclusive.
+python3 -B scripts/native_scan.py study --bases 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 \
+  --start 1 --stop 1025 --steps 300 --pattern-steps 300 --workers 2 \
+  --output build/multibase_1_1024_steps300.json
+
+# Revisit saved unresolved seeds with the repeated-word search.
+python3 -B scripts/native_scan.py followup --all-survivors \
+  --output build/block_followup_all.json
+
+# Reproducible finite checks of the independently proved carry criteria.
+python3 scripts/check_carry_criteria.py
+
+# Compare one structured template in bases 2..36 and 64,128,256.
+python3 scripts/probe_template.py
+
+# Enumerate short cores directly inside growing shells, with exact edges.
+python3 scripts/explore_shells.py
+
+# Check the binary finite-core criterion and certify every accepted family.
+python3 scripts/check_binary_cores.py
+
+# Solve necessary column equations for transferring reference families.
+python3 scripts/analyze_carry_skeletons.py
+
+# Compare compatible outer shells with exact core recurrences.
+python3 scripts/search_shell_core_map.py
+
+# Classify the outer equations at every word length, for bases 2..36.
+python3 scripts/outer_carry_automaton.py
+
+# Use the all-base arithmetic criterion and check an infinite shell family.
+python3 scripts/probe_outer_bases.py --max-base 20000 \
+  --output results/outer_base_arithmetic_bases2_20000.json
+
+# Decide the specified four-step core return without a width cutoff.
+python3 scripts/core_return_automaton.py
+python3 scripts/base26_core_loops.py
+python3 scripts/base26_complete_core_language.py
+python3 scripts/probe_core_base_arithmetic.py
+python3 scripts/certify_extended_base_shells.py
+python3 scripts/parametric_core_bases.py --max-width 11
+python3 scripts/certify_base1286_shell.py
+python3 scripts/certify_universal_core_lifts.py
+python3 scripts/certify_run_core_lifts.py
+python3 scripts/validate_run_core_lifts.py
+python3 scripts/classify_shared_core_languages.py
+python3 scripts/validate_shared_core_languages.py
+python3 scripts/certify_shared_core_grammar.py
+python3 scripts/validate_shared_core_grammar.py
+python3 scripts/certify_universal_core_insertions.py
+python3 scripts/validate_universal_core_insertions.py
+python3 scripts/certify_core_wrappers.py
+python3 scripts/validate_core_wrappers.py
+python3 scripts/certify_shared_core_codec.py
+python3 scripts/validate_shared_core_codec.py
+python3 scripts/audit_unary_core_closure.py
+python3 scripts/certify_core_constructor_obstructions.py
+python3 scripts/validate_core_constructor_obstructions.py
+python3 scripts/certify_core_contexts.py
+python3 scripts/validate_core_contexts.py
+python3 scripts/certify_base146_context_shells.py
+python3 scripts/validate_base146_context_shells.py
+python3 scripts/certify_base146_core_codec.py
+python3 scripts/validate_base146_core_codec.py
+python3 scripts/certify_core_base_bounds.py
+python3 scripts/validate_core_base_bounds.py
+python3 scripts/certify_binary_single_extra_overflow.py
+python3 scripts/review_binary_single_extra_overflow.py
+python3 scripts/core_lift_normal_form.py
+python3 scripts/classify_palindromic_core_bases.py
+python3 scripts/validate_palindromic_core_bases.py
+python3 scripts/check_base1286_tail_separation.py
+python3 scripts/probe_core_carry_pumping.py
+python3 scripts/validate_core_carry_pumping.py
+python3 scripts/check_outer_quadratic_obstructions.py
+python3 scripts/search_core_return_bases.py --min-base 2 --max-base 2000 --state-cap 100000
+python3 scripts/validate_extended_core_search.py
+python3 scripts/certify_discovered_shell_families.py
+python3 scripts/scan_palindromic_core_bases.py
+python3 scripts/validate_palindromic_core_positive_search.py
+python3 scripts/probe_palindromic_forest_invariants.py
+python3 scripts/probe_modular_carry_centering.py
+python3 scripts/probe_short_absorption_cores.py
+python3 scripts/validate_short_absorption_cores.py
+python3 scripts/probe_one_digit_plateaus.py
+python3 scripts/validate_one_digit_plateaus.py
+python3 scripts/probe_reachable_plateau_carries.py
+python3 scripts/validate_reachable_plateau_carries.py
+python3 scripts/probe_raw_plateau_carry_depth.py
+python3 scripts/validate_raw_plateau_carry_depth.py
+python3 scripts/review_raw_plateau_images.py
+python3 scripts/probe_raw_plateau_acceptance.py
+python3 scripts/validate_raw_plateau_acceptance.py
+python3 scripts/validate_raw_plateau_completion.py
+python3 scripts/review_raw_plateau_completions.py
+python3 scripts/certify_periodic_local_obstructions.py
+python3 scripts/validate_periodic_local_obstructions.py
+python3 scripts/certify_binary_minimum_growth.py
+python3 scripts/validate_binary_minimum_growth.py
+python3 scripts/certify_binary_temporal_boundaries.py
+python3 scripts/validate_binary_temporal_boundaries.py
+python3 scripts/certify_binary_overflow_schedules.py
+python3 scripts/validate_binary_overflow_schedules.py
+python3 scripts/certify_binary_two_copy_boundaries.py
+python3 scripts/validate_binary_two_copy_boundaries.py
+
+# Exhaust the eight-step return graphs and compare their full languages.
+python3 scripts/long_core_return_automaton.py --radius 2 --max-seconds 180 \
+  --max-states 200000 --output results/long_core_return_automata_radius2.json
+python3 scripts/validate_long_core_returns.py
+python3 scripts/probe_core_period_congruences.py
+python3 scripts/validate_core_endpoint_dynamics.py
+python3 scripts/search_normalized_core_termination.py
+python3 scripts/validate_normalized_core_termination.py
+python3 scripts/endpoint_pruned_core_returns.py --radius 3 \
+  --output results/endpoint_pruned_radius3_reduced_graphs.json.gz
+python3 scripts/validate_endpoint_pruned_graphs.py
+python3 scripts/image_filtered_core_returns.py --bases 14 20 24 36 \
+  --radius 4 --max-states 10000 --max-seconds 10 \
+  --output results/image_filtered_radius4_graphs.json.gz
+python3 scripts/validate_core_image_language.py
+python3 scripts/validate_core_exact_image.py
+python3 scripts/exact_image_filtered_core_returns.py --bases 14 20 24 36 \
+  --radius 5 --max-states 10000 --max-seconds 10 \
+  --max-short-candidates 1000000 --max-short-seconds 10 \
+  --output results/exact_image_filtered_radius5_graphs.json.gz
+python3 scripts/validate_exact_image_core_graphs.py
+
+# Derive one-run boundaries and arbitrary-degree polynomial reversals.
+python3 scripts/analyze_one_run_boundaries.py
+python3 scripts/probe_one_run_periods.py
+python3 scripts/validate_one_run_periods.py
+python3 scripts/close_one_run_period_twelve.py
+python3 scripts/validate_one_run_period_twelve.py
+python3 scripts/certify_exterior_growth_bounds.py
+python3 scripts/validate_exterior_growth_bounds.py
+python3 scripts/classify_exterior_equality.py
+python3 scripts/validate_exterior_equality.py
+python3 scripts/certify_exterior_block_twenty.py
+python3 scripts/validate_exterior_block_twenty.py
+python3 scripts/review_exterior_block_twenty.py
+python3 scripts/certify_exterior_block_twenty_four.py
+python3 scripts/validate_exterior_block_twenty_four.py
+python3 scripts/probe_multifront_polynomials.py
+python3 scripts/classify_polynomial_results.py
+python3 scripts/followup_multifront_polynomials.py
+python3 scripts/probe_periodic_polynomials.py
+python3 scripts/validate_periodic_polynomials.py
+python3 scripts/review_periodic_supported_denominators.py
+python3 scripts/analyze_periodic_bulk.py
+python3 scripts/probe_three_digit_interiors.py
+python3 scripts/validate_periodic_bulk.py
+python3 scripts/review_periodic_bulk.py
+
+# Vary all internal carries while retaining the base-26 phase layout.
+python3 scripts/search_layout_carries.py
+python3 scripts/classify_carry_results.py
+
+# Recover known cycles directly from their initial quadratic polynomials.
+python3 scripts/recover_coefficient_controls.py
+
+python3 -m unittest discover -s tests -v
+```
+
+Commands emit JSON. `--output` writes it to a file. The exact arithmetic
+core stores digits least significant first; displayed numerals, repeated
+words, and template signatures are most significant first.
+
+The affine detector uses three fitting cycles and at least three additional
+validation cycles by default. Its default bounds are period 12 and entry
+step 64. These bounds limit discovery, not the scope of a successful
+symbolic certificate. The repeated-word detector uses aligned chunks with
+fixed boundary words; it is not a complete parser for every possible block
+decomposition. Its limitations are recorded in the experiment log.
+
+## Evidence levels
+
+| Status | Meaning |
+| --- | --- |
+| `palindrome_found` | Exact calculation reached a palindrome. |
+| `unresolved_within_limit` | No palindrome within the finite limit; no proof follows. |
+| `empirical_pattern` / `empirical_block_pattern` | Finite samples fit a proposed family. |
+| `verified_symbolic_family` / `verified_symbolic_block_family` | Exact identities and non-palindromicity hold for every nonnegative parameter; a seed entry is still required. |
+| `verified_symbolic_orbit` | Universal edges and a positive parameter-shift recurrence prove every member of the starting template, including its symbolic preperiod. |
+| `verified_binary_core` | A finite core satisfies the documented theorem, proving its four-phase shell family for every k >= 2. |
+| `verified_coefficient_family` | Exact quadratic reversals, positive scaled closure, and nonpalindrome bounds prove the family on one explicit common parameter domain. |
+| `verified_polynomial_family` | The same obligations hold for every coefficient of an arbitrary supported polynomial degree, including any symbolic prefix. |
+| `verified_one_run_boundary_family` | Exact canonical boundary recurrence with positive growth and nonpalindromicity proves a one-run family on one common domain. |
+| `verified_constant_drift_obstruction` | An invariant sign region forbids any future finite scaled polynomial return; it does not decide a seed's Lychrel status. |
+| `finite_columns_feasible` | A carry assignment solves the sampled layout; the separate all-parameter certificate must be checked. |
+| `no_assignment_for_sampled_layout` | An exact complete search excludes the specified finite column system, hence that all-parameter layout. |
+| `node_limit_reached` | Carry feasibility remains unresolved within the computational budget. |
+| `proved_by_symbolic_family` / `proved_by_symbolic_block_family` | The infinite family and the specific seed's complete entry path are verified. |
+| `finite_checks_passed` | Regression checks passed; this status alone is not an infinite proof. |
+| `not_verified` / `rejected_seed_prefix` | An obligation failed; eventual palindrome formation is not implied. |
+
+The proofs use explicit algebra and exact integer/rational arithmetic.
+The implementation is not a formally verified theorem-prover kernel.
+Rediscovered published constructions are not claimed as new results.

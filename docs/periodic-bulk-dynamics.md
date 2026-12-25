@@ -34,26 +34,26 @@ sum is s_i=l_i+h_i; it has the same value at the two reflected positions.
 Write c_i for the carry entering low-side column i from smaller radial
 depth. Its output and outgoing carry satisfy
 
-$$
+```math
 u_i=s_i+c_i-bc_{i+1},\qquad
-c_{i+1}=\lfloor(s_i+c_i)/b\rfloor.                 \tag{1}
-$$
+c_{i+1}=\lfloor(s_i+c_i)/b\rfloor. \tag{1}
+```
 
 On the high side, carries run in the opposite radial direction. Write
 d_i for the carry leaving column i toward the outer end. Then
 
-$$
+```math
 v_i=s_i+d_{i+1}-bd_i,\qquad
-d_i=\lfloor(s_i+d_{i+1})/b\rfloor.                 \tag{2}
-$$
+d_i=\lfloor(s_i+d_{i+1})/b\rfloor. \tag{2}
+```
 
 All carries are bits. In the deep periodic interior their indices are
 taken modulo r. The successor low word is u_i. If the complete numeral
 has length increase delta in {0,1}, its high word is
 
-$$
-h'_i=v_{i-\delta}.                                \tag{3}
-$$
+```math
+h'_i=v_{i-\delta}. \tag{3}
+```
 
 An overflow inserts a new outer digit, so every old high-side output
 moves inward by one radial position. This is why only the high word
@@ -91,15 +91,15 @@ Otherwise the one-period carry map is constant, so there is a unique
 periodic carry solution in each direction. Given the low-side solution,
 define d_i=c_{i+1}, with indices modulo two. This satisfies (2), because
 
-$$
-d_i=c_{i+1}=f_{s_i}(c_i)=f_{s_i}(d_{i+1}).          \tag{4}
-$$
+```math
+d_i=c_{i+1}=f_{s_i}(c_i)=f_{s_i}(d_{i+1}). \tag{4}
+```
 
 Uniqueness makes it the high-side solution. Substitution gives
 
-$$
-v_i=s_i+c_i-bc_{i+1}=u_i.                          \tag{5}
-$$
+```math
+v_i=s_i+c_i-bc_{i+1}=u_i. \tag{5}
+```
 
 Every successor therefore has either constant interiors or words
 (u,u) without overflow and (u,swap(u)) with overflow.
@@ -130,15 +130,15 @@ with zero growth. Any nonconstant recurrent state must have equal
 words (u,u): a swapped unequal pair goes to constants and cannot recur.
 Its recurrent outgoing edge must have zero overflow. Write
 
-$$
+```math
 x=u_0+bu_1,\qquad M=b^2-1.
-$$
+```
 
 Summing the two columns of (1) gives
 
-$$
-x'=2x-Mc_0,\qquad x'\equiv2x\pmod M.              \tag{6}
-$$
+```math
+x'=2x-Mc_0,\qquad x'\equiv2x\pmod M. \tag{6}
+```
 
 For nonextreme recurring values, use 0<x<M. The critical value M/2,
 when integral, has equal digits (b-1)/2 and is not a nonconstant word.
@@ -158,15 +158,15 @@ permutation. These observations prove sufficiency of the entire list.
 If oddpart(n) denotes the largest odd divisor, the total recurrent-state
 count is
 
-$$
-\boxed{\operatorname{oddpart}(b^2-1)+3.}            \tag{7}
-$$
+```math
+\boxed{\operatorname{oddpart}(b^2-1)+3.} \tag{7}
+```
 
 The nonconstant states number
 
-$$
+```math
 \operatorname{oddpart}(b^2-1)-\operatorname{oddpart}(b-1), \tag{8}
-$$
+```
 
 because the constant nonextreme digit cycles are precisely the nonzero
 periodic residues for doubling modulo b-1. Every edge within a
@@ -220,18 +220,18 @@ for exact polynomial exploration.
 
 The search uses templates
 
-$$
+```math
 u\,U^k\,v\,V^k\,z,
-$$
+```
 
 with u in {1,b-1}, z in {0,1}, v in the distinct set {0,1,b-2,b-1},
 and U,V each exactly three digits, retaining leading zeros. Only
 nonconstant recurring joint endpoint/bulk states are selected. With
 one fixed digit at each end, radial words (l,h) determine
 
-$$
-U=(h_1,h_2,h_0),\qquad V=(l_0,l_2,l_1).            \tag{9}
-$$
+```math
+U=(h_1,h_2,h_0),\qquad V=(l_0,l_2,l_1). \tag{9}
+```
 
 This alignment is checked against literal concatenation. The
 [periodic polynomial engine](periodic-polynomial-orbits.md) derives

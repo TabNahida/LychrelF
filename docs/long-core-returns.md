@@ -4,9 +4,9 @@ This note extends the [two-map core automaton](core-return-automaton.md)
 to any fixed even number of core maps. A core map represents two ordinary
 reverse-and-add operations. The target equation is
 
-$$
-F^{2r}(W)=E^r(W),\qquad E(W)=(b-1)W0,\qquad r\ge1,          \tag{1}
-$$
+```math
+F^{2r}(W)=E^r(W),\qquad E(W)=(b-1)W0,\qquad r\ge1, \tag{1}
+```
 
 with the core width increased by one at each application of F. Every
 intermediate central value and image must fit its specified width.
@@ -21,36 +21,36 @@ The bounded radius-three experiments below remain as historical records.
 
 Let W have width ell, value w, and fixed-width reverse v. Put
 
-$$
+```math
 z=w+bv+b-1-b^\ell,\qquad f=z+1+R_{\ell+1}(z).
-$$
+```
 
 For every legal w, the upper bound on z is automatic:
 
-$$
+```math
 z\le (b^\ell-1)+b(b^\ell-1)+b-1-b^\ell=b^{\ell+1}-2.
-$$
+```
 
 Thus validity of F requires z>=0 and f<b^(ell+1). For the padded core
 E(W), direct substitution gives
 
-$$
-z_E=bz+b-1.                                                \tag{2}
-$$
+```math
+z_E=bz+b-1. \tag{2}
+```
 
 Its sign is nonnegative exactly when z>=0, including z=-1 as the strict
 failure boundary. When z>=0, its width-(ell+3) word is `0 Z (b-1)`,
 where Z is z at width ell+1. Reversing that word gives
 
-$$
+```math
 R_{\ell+3}(z_E)=(b-1)b^{\ell+2}+bR_{\ell+1}(z).
-$$
+```
 
 Consequently
 
-$$
-F(E(W))=(b-1)b^{\ell+2}+bf=E(F(W)).                        \tag{3}
-$$
+```math
+F(E(W))=(b-1)b^{\ell+2}+bf=E(F(W)). \tag{3}
+```
 
 The right side fits width ell+3 exactly when f<b^(ell+1). Therefore
 F(E(W)) is defined if and only if F(W) is defined, and (3) holds on
@@ -64,9 +64,9 @@ digit and a trailing zero. Let a normalized cycle use m applications of F
 and remove a total of g pairs. Each application adds one to the width;
 each removal subtracts two. Returning to the same width forces
 
-$$
-m=2g.                                                     \tag{4}
-$$
+```math
+m=2g. \tag{4}
+```
 
 Commutation (3), including its domain equivalence, moves every removed
 pair to the end of the calculation. The unnormalized path therefore has
@@ -105,14 +105,15 @@ every Z and output row, but no high input digit. A transition chooses
 x=X^0_i and y=X^0_(L-i). Put h_0=y and h_j=H_j for j>=1.
 Starting with a_0=x, solve each layer in order:
 
-$$
+```math
 \begin{aligned}
 z_l&=a_j+h_j+c_l-bc'_l,&
 z_h&=a_j+h_j+c'_h-bc_h,\\
 a_{j+1}&=z_l+z_h+d_l-bd'_l,&
-H'_{j+1}&=z_l+z_h+d'_h-bd_h.                                \tag{5}
+H'_{j+1}&=z_l+z_h+d'_h-bd_h.
 \end{aligned}
-$$
+\tag{5}
+```
 
 All displayed quantities must be digits and every carry must be binary.
 For each choice of c'_h,d'_h, division with remainder determines the two
@@ -155,10 +156,10 @@ current middle value at width j-1 and append the stored H_j on its
 high side: v*=v+H_j*b^(j-1). The shifted reflection in the first
 map equation pairs this width-j word with its own reverse. Compute
 
-$$
+```math
 z_*=v_*+R_j(v_*)+c_l^j-b^j c_h^j,\qquad
-v'=z_*+R_j(z_*)+d_l^j-b^j d_h^j.                           \tag{6}
-$$
+v'=z_*+R_j(z_*)+d_l^j-b^j d_h^j. \tag{6}
+```
 
 Both must fit width j. The second becomes the middle of X^(j+1).
 At the end the middle has m-1=2r-1 digits. Its required digits,
@@ -171,10 +172,10 @@ by r places in E^r(X^0).
 Let L=2i. At the i-th transition the two chosen input digits refer to
 the same position, so require x=y. The layer-zero carry fronts cross:
 
-$$
+```math
 c'_l=c_h,\quad c'_h=c_l,\quad
-d'_l=d_h,\quad d'_h=d_l.                                  \tag{7}
-$$
+d'_l=d_h,\quad d'_h=d_l. \tag{7}
+```
 
 These constraints also identify the two copies of its central Z and
 output digits. In layer one the new carry fronts simply meet, so require
@@ -240,16 +241,16 @@ transitions from the last layer backward, whereas the generator works
 forward from the input digits. For known output low digit a' and a
 choice of new d_l,d_h, it recovers
 
-$$
+```math
 S=z_l+z_h=a'-d_l+b d'_l,\qquad
 H'=S+d'_h-bd_h.
-$$
+```
 
 Then a choice of c'_l,c'_h gives the input pair sum
 
-$$
-a+h=\frac{S-c_l-c'_h+b(c'_l+c_h)}2.                         \tag{8}
-$$
+```math
+a+h=\frac{S-c_l-c'_h+b(c'_l+c_h)}2. \tag{8}
+```
 
 An integer quotient and the digit bounds recover the preceding layer's
 low input. At layer zero the pair sum is split into its possible two

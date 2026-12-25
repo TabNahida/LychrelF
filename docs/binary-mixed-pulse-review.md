@@ -48,28 +48,38 @@ cluster order and does not identify or constrain the numeral's period.
 
 Write a higher-width state as
 
-$$\widetilde X=X+aB,\qquad\widetilde Y=2Y+z,
-\qquad B=2^w,\quad a,z\in\{0,1\}.$$
+```math
+\widetilde X=X+aB,\qquad\widetilde Y=2Y+z,
+\qquad B=2^w,\quad a,z\in\{0,1\}.
+```
 
 Its low-column sum is
 
-$$\widetilde U=X+R_w(Y)+(a+z)B,$$
+```math
+\widetilde U=X+R_w(Y)+(a+z)B,
+```
 
 so projection to the lowest w bits gives precisely the lower-width low
 update. Its high sum is
 
-$$\widetilde V=2(Y+R_w(X))+(a+z+h).$$
+```math
+\widetilde V=2(Y+R_w(X))+(a+z+h).
+```
 
 Let `h_hat = floor((a+z+h)/2)`, which is a bit. Then
 
-$$\lfloor\widetilde V/2\rfloor=Y+R_w(X)+\widehat h.$$
+```math
+\lfloor\widetilde V/2\rfloor=Y+R_w(X)+\widehat h.
+```
 
 It follows that `V_tilde >= 2B` exactly when the projected high sum is
 at least B. Thus the overflow bit is unchanged. After either possible
 high normalization, projecting the updated high block gives
 
-$$\left\lfloor\frac{\widetilde V}{2^{\delta+1}}\right\rfloor
-=\left\lfloor\frac{Y+R_w(X)+\widehat h}{2^\delta}\right\rfloor.$$
+```math
+\left\lfloor\frac{\widetilde V}{2^{\delta+1}}\right\rfloor
+=\left\lfloor\frac{Y+R_w(X)+\widehat h}{2^\delta}\right\rfloor.
+```
 
 The identity applies at every individual step, including odd-low
 intermediate states. It consequently preserves the entire cluster,

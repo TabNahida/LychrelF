@@ -58,33 +58,33 @@ create a false exclusion.
 
 ## 3. Exact radial digit equations
 
-Fix a temporal overflow word $\delta_0,\ldots,\delta_{p-1}$, with
+Fix a temporal overflow word $`\delta_0,\ldots,\delta_{p-1}`$, with
 indices $t$ taken modulo $p$. At radial depth $j$, let
 
-$$
+```math
 a_t(j)=\text{the low-side digit},\qquad
 z_t(j)=\text{the high-side digit}.
-$$
+```
 
 Both are indexed from the outside toward the middle. Carries run in
 opposite radial directions. Let $c_t(j)$ enter low column $j$ from the
 outside, and let $d_t(j)$ leave high column $j$ toward the outside.
-Writing $s_t(j)=a_t(j)+z_t(j)$ gives
+Writing $`s_t(j)=a_t(j)+z_t(j)`$ gives
 
-$$
+```math
 \begin{aligned}
 a_{t+1}(j)&=s_t(j)+c_t(j)-2c_t(j+1),\\
 h_t(j)&=s_t(j)+d_t(j+1)-2d_t(j),
-\end{aligned}                                                    \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
 where $h_t(j)$ is the high output digit before inserting a possible
 new leading digit. Every digit and carry in (1) is a bit. The high-side
 position shifts exactly when the numeral overflows:
 
-$$
-z_{t+1}(j+\delta_t)=h_t(j).                                     \tag{2}
-$$
+```math
+z_{t+1}(j+\delta_t)=h_t(j). \tag{2}
+```
 
 When $\delta_t=1$, the new leading digit is $z_{t+1}(0)=1$.
 Without overflow, (2) constrains the high digit at the current layer.
@@ -94,21 +94,21 @@ one-layer difference is the only extra memory the radial graph needs.
 ## 4. The finite radial state and every successor
 
 At depth $j$, retain three bit vectors $(c,d,k)$, each indexed by $t$.
-The first two are $c_t(j),d_t(j)$. At an overflowing phase, $k_t$ is
+The first two are $`c_t(j),d_t(j)`$. At an overflowing phase, $k_t$ is
 the already prescribed value of $z_{t+1}(j)$ from the preceding layer.
 At a nonoverflowing phase set $k_t=0$ and do not use it.
 
 For $j\ge1$ and $\delta_t=1$, the meaning of that memory is
 
-$$
-k_t=s_t(j-1)+d_t(j)-2d_t(j-1).                                 \tag{3}
-$$
+```math
+k_t=s_t(j-1)+d_t(j)-2d_t(j-1). \tag{3}
+```
 
 All masks in the artifact use bit $t$ for phase $t$; displayed overflow
 lists are in increasing temporal order. A phase of the successor
-calculation chooses $q_t=d_t(j+1)\in\{0,1\}$ and requires
+calculation chooses $`q_t=d_t(j+1)\in\{0,1\}`$ and requires
 
-$$
+```math
 \begin{aligned}
 a_{t+1}&=(a_t+z_t+c_t)\bmod2,\\
 c'_t&=\left\lfloor(a_t+z_t+c_t)/2\right\rfloor,\\
@@ -116,10 +116,10 @@ h_t&=a_t+z_t+q_t-2d_t\in\{0,1\},\\
 z_{t+1}&=\begin{cases}h_t,&\delta_t=0,\\k_t,&\delta_t=1,\end{cases}\\
 d'_t&=q_t,\qquad
 k'_t=\begin{cases}0,&\delta_t=0,\\h_t,&\delta_t=1.\end{cases}
-\end{aligned}                                                    \tag{4}
-$$
+\end{aligned} \tag{4}
+```
 
-The digit pair $(a_t,z_t)$ has only four possible values. Starting from
+The digit pair $`(a_t,z_t)`$ has only four possible values. Starting from
 each possible pair at $t=0$, traverse (4) for all $p$ phases and retain
 only paths ending at the same pair. Each retained path is one radial
 edge $(c,d,k)\to(c',d',k')$, labelled by its complete low and high digit
@@ -135,9 +135,9 @@ the low and high carry streams. Necessity alone proves the exclusions.
 
 Before the first layer,
 
-$$
-c_t(0)=0,\qquad d_t(0)=\delta_t,\qquad k_t(0)=\delta_t.          \tag{5}
-$$
+```math
+c_t(0)=0,\qquad d_t(0)=\delta_t,\qquad k_t(0)=\delta_t. \tag{5}
+```
 
 The low end has no incoming carry. The high outgoing carry is precisely
 the numeral overflow. The memory in an overflowing phase represents
@@ -202,9 +202,9 @@ Every recorded vertex is reachable from a canonical initial edge. Give
 each initial target depth one, and define the depth of every subsequent
 target as the maximum predecessor depth plus one. The saved ranks satisfy
 
-$$
-R(v)>R(u)\quad\text{for every radial edge }u\to v.               \tag{6}
-$$
+```math
+R(v)>R(u)\quad\text{for every radial edge }u\to v. \tag{6}
+```
 
 The validator independently checks every inequality. It also recomputes
 the longest reachable depth using the saved strict ordering and confirms
@@ -226,18 +226,18 @@ graph. Neither exists. This proves the finite statements and then the
 all-boundary-width family exclusion.
 
 The artifact also retains a maximal-width exterior cycle for each case.
-For its phase blocks $(X_t,Y_t)$ and inward high carry $q_t$, the
+For its phase blocks $`(X_t,Y_t)`$ and inward high carry $q_t$, the
 independent validator checks directly
 
-$$
+```math
 \begin{aligned}
 B_t&=X_t+R_m(Y_t),\\
 S_t&=Y_t+R_m(X_t)+q_t,\\
 \lfloor S_t/2^m\rfloor&=\delta_t,\\
 X_{t+1}&=B_t\bmod2^m,\\
 Y_{t+1}&=\lfloor S_t/2^{\delta_t}\rfloor.
-\end{aligned}                                                    \tag{7}
-$$
+\end{aligned} \tag{7}
+```
 
 These 26 literal block steps confirm the radial indexing against the
 original exterior-block arithmetic. They show that the finite bounds
@@ -249,9 +249,9 @@ center or a numerical orbit for those witnesses.
 For the alternating word `0101`, the reachable graph has ten states
 and seven edges, including the recurrent state
 
-$$
+```math
 (c,d,k)=(10,5,10),
-$$
+```
 
 where the integers are temporal bit masks. Its self-loop emits low mask
 10 and high mask 5. Each temporal phase therefore has constant radial
@@ -261,11 +261,11 @@ conditions would fail this control.
 
 The independently certified ordinary family
 
-$$
+```math
 N_k=\operatorname{val}_2(101\,1^k\,101\,0^k\,000)
-$$
+```
 
-satisfies four reverse-and-add steps $N_k\mapsto N_{k+1}$ with overflow
+satisfies four reverse-and-add steps $`N_k\mapsto N_{k+1}`$ with overflow
 word `0101`. Direct integer checks for six selected $k$ values verify
 24 full-number steps in the independent audit. Those checks supplement
 the existing symbolic positive-family proof.
@@ -274,11 +274,11 @@ The [generator](../scripts/certify_binary_temporal_boundaries.py) uses
 four-state temporal traversal. The
 [independent validator](../scripts/validate_binary_temporal_boundaries.py)
 imports no package code and instead chooses the entire low digit mask
-$A$ first. Let $T(A)_t=A_{t+1}$. The low parity equation forces
+$A$ first. Let $`T(A)_t=A_{t+1}`$. The low parity equation forces
 
-$$
-Z=T(A)\mathbin{\mathrm{xor}}A\mathbin{\mathrm{xor}}C.             \tag{8}
-$$
+```math
+Z=T(A)\mathbin{\mathrm{xor}}A\mathbin{\mathrm{xor}}C. \tag{8}
+```
 
 The validator then checks all high equations and independently enumerates
 their carry choices. This regenerates every labelled edge rather than

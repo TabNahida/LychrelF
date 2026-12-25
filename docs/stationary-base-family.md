@@ -163,9 +163,9 @@ The permutation has a simpler arithmetic representation. Write
 
     r=(x-1)/3, M=4n+5.
 
-Give states with x<b the label y=r, give B_b label y=2n+1, give C_b
-label y=2n+2, and give every state with x>b label y=r+1. These labels are
-exactly 0,1,...,M-2. Direct substitution into the table shows that the
+Give states with $`x<b`$ the label $y=r$, give $B_b$ label $y=2n+1$, give $C_b$
+label $y=2n+2$, and give every state with $`x>b`$ label $y=r+1$. These labels are
+exactly $0,1,\ldots,M-2$. Direct substitution into the table shows that the
 successor is the affine permutation
 
     F(y)=2n-1-2y modulo M

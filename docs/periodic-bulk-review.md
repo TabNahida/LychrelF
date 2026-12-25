@@ -25,18 +25,18 @@ cyclic carry enumeration and a separate component algorithm.
 
 ## Carry direction, overflow, and finite families
 
-For period two, unless both raw sums equal \(b-1\), the cyclic carry
-solution is unique. The relation \(d_i=c_{i+1}\) satisfies the reversed
-direction because \(c_{i+2}=c_i\). Consequently the two unshifted output
-words agree exactly. When both raw sums equal \(b-1\), both output words
+For period two, unless both raw sums equal $b-1$, the cyclic carry
+solution is unique. The relation $`d_i=c_{i+1}`$ satisfies the reversed
+direction because $`c_{i+2}=c_i`$. Consequently the two unshifted output
+words agree exactly. When both raw sums equal $b-1$, both output words
 are already constant, including the independently selected zero and
 maximum-digit outputs.
 
 An overflow changes the high radial index by one. Therefore the two
-successor words are \((u,\operatorname{swap}(u))\), unless they are already
+successor words are $(u,\operatorname{swap}(u))$, unless they are already
 constant. Their next raw sums are constant, and a cyclic carry pattern
 for constant raw sums yields constant outputs in every case. This covers
-the identity carry map at sum \(b-1\), as well as the two unique-carry
+the identity carry map at sum $b-1$, as well as the two unique-carry
 regimes. Constant paired interiors form an absorbing set. A closed walk
 containing any overflow must therefore lie wholly inside that set.
 
@@ -52,51 +52,51 @@ without assuming that the intervening structure has been solved.
 
 ## Complete recurrent-state classification
 
-Any nonconstant recurrent state must be diagonal \((u,u)\), with zero
+Any nonconstant recurrent state must be diagonal $(u,u)$, with zero
 overflow on its recurrent edges. A nondiagonal swapped state maps to
 constants and cannot lie on a nonconstant cycle. Other unequal constant
 pairs either map to a diagonal state or to the four extreme pairs, so
 they do not add further recurrent states.
 
-Write \(x=u_0+bu_1\) and \(M=b^2-1\). The column equations give
+Write $`x=u_0+bu_1`$ and $M=b^2-1$. The column equations give
 
-\[
+```math
 x'=2x-Mc_0.
-\]
+```
 
-For \(0<x<M\), this agrees with doubling modulo \(M\), except that a
-critical \(x=M/2\), when integral, allows the two extreme representatives.
-That critical word has equal digits \((b-1)/2\), and is not a nonconstant
+For $`0<x<M`$, this agrees with doubling modulo $M$, except that a
+critical $x=M/2$, when integral, allows the two extreme representatives.
+That critical word has equal digits $(b-1)/2$, and is not a nonconstant
 recurrent state. It is also absent from the periodic residue list.
 
-Factor \(M=2^\nu m\), with \(m\) odd. A residue can return only if
-\((2^p-1)x\equiv0\pmod M\), which forces \(2^\nu\mid x\). Conversely
-doubling permutes these residues because it is invertible modulo \(m\).
+Factor $M=2^\nu m$, with $m$ odd. A residue can return only if
+$(2^p-1)x\equiv0\pmod M$, which forces $2^\nu\mid x$. Conversely
+doubling permutes these residues because it is invertible modulo $m$.
 The digit carry needed for each of these residue transitions exists:
-choose \(c_0=0\) when \(2x<M\) and \(c_0=1\) when \(2x>M\); ordinary
-two-column addition then returns the terminal carry to \(c_0\).
+choose $c_0=0$ when $`2x<M`$ and $c_0=1$ when $`2x>M`$; ordinary
+two-column addition then returns the terminal carry to $c_0$.
 
-This proves the complete list of \(m-1\) nonzero diagonal residues plus
+This proves the complete list of $m-1$ nonzero diagonal residues plus
 the four ordered pairs of extreme constant words. The same-extreme
 pairs have constant-carry self-loops; the mixed pairs have self-loops
 because the two identity-carry choices are independent.
-Hence there are precisely \(m+3\) recurrent states.
+Hence there are precisely $m+3$ recurrent states.
 
 For the nonconstant count, a constant nonextreme word has
-\(x=d(b+1)\), with \(1\le d\le b-2\). Since
+$x=d(b+1)$, with $1\le d\le b-2$. Since
 
-\[
+```math
 \nu_2(b^2-1)=\nu_2(b-1)+\nu_2(b+1),
-\]
+```
 
 the periodic-residue condition reduces to
-\(2^{\nu_2(b-1)}\mid d\). There are exactly
-\(\operatorname{oddpart}(b-1)-1\) such digits. Subtracting them from
-the \(m-1\) nonzero diagonal states gives
+$2^{\nu_2(b-1)}\mid d$. There are exactly
+$\operatorname{oddpart}(b-1)-1$ such digits. Subtracting them from
+the $m-1$ nonzero diagonal states gives
 
-\[
+```math
 \operatorname{oddpart}(b^2-1)-\operatorname{oddpart}(b-1).
-\]
+```
 
 This verifies the counting formula also in odd bases, where the
 power-of-two divisor is essential.
@@ -111,8 +111,8 @@ still a necessary condition; it does not match all boundary carries.
 
 For a one-digit prefix and suffix around three-digit repeated words,
 the first high bulk digit is at radial depth one. Thus the conventional
-left word is \((h_1,h_2,h_0)\). Reading the conventional right word from
-the least significant side gives \((l_0,l_2,l_1)\). These are the alignments
+left word is $`(h_1,h_2,h_0)`$. Reading the conventional right word from
+the least significant side gives $`(l_0,l_2,l_1)`$. These are the alignments
 used by the probe. Selecting recurrent starting bulk states does not
 cover arbitrary transient seeds; the document correctly preserves this
 limitation, the fixed boundary sizes, and the finite step limit.
@@ -120,15 +120,15 @@ limitation, the fixed boundary sizes, and the finite step limit.
 ## Targeted supplementary checks
 
 The review script uses an independent closed-form transition expression.
-Let \(R=s_0+bs_1\). Outside the critical case \(R=M\), the common unshifted
+Let $`R=s_0+bs_1`$. Outside the critical case $R=M$, the common unshifted
 output has numerical value
 
-\[
+```math
 R-M[R>M],
-\]
+```
 
-with low outer carry \([R>M]\) and high outer carry
-\(\lfloor(s_0+[R>M])/b\rfloor\). At \(R=M\), it enumerates the four
+with low outer carry $`[R>M]`$ and high outer carry
+$`\lfloor(s_0+[R>M])/b\rfloor`$. At $R=M$, it enumerates the four
 independent extreme output pairs. This expression verifies both the
 output digits and the carry labels without invoking the implementation's
 periodic-carry routine.

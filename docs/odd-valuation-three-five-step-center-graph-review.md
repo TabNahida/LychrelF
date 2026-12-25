@@ -49,7 +49,7 @@ The forbidden intervening value t=b-1 closes neither branch. Put
 The exact first digits are [r+a,r+1-a], with 0<=r<=2m-1.
 Their sum is 2r+1, which is odd, so it cannot equal the even
 threshold b-1. Consequently the low and high carries of their
-second addition agree. They are zero for r<m and one for r>=m.
+second addition agree. They are zero for $`r<m`$ and one for $r\ge m$.
 Calling this shared carry f gives
 
     W=2r+1-2mf,
@@ -101,7 +101,7 @@ threshold comparison gives the following exhaustive partition:
 
 | Case | Restrictions | delta | C,J,F |
 | --- | --- | ---: | --- |
-| A | k<h and h>=2k+1 | 0 | 0,0,0 |
+| A | $`k<h`$ and $h\ge2k+1$ | 0 | 0,0,0 |
 | B | k<h and h<=2k | 0 | 0,1,0 |
 | C | k=h | 0 | 1,1,1 |
 | D | k>h and 2k<=3h | 1 | 1,0,1 |

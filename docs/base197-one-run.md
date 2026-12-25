@@ -1,11 +1,15 @@
 # A binary language of ordinary Lychrel numbers in base 197
 
-Let T add a positive integer to its ordinary base-197 reversal.
-There is a family N(s,k) indexed by **every finite binary word** s
-and every integer k >= 0, with
+Let $T$ add a positive integer to its ordinary base-197 reversal.
+There is a family $N(s,k)$ indexed by **every finite binary word** $s$
+and every integer $k\ge0$, with
 
-    T^6(N(s,k)) = N(s,k+3),
-    length(N(s,k)) = 378 + 214 count_0(s) + 256 count_1(s) + k.
+```math
+\begin{aligned}
+T^6(N(s,k)) &= N(s,k+3),\\
+\operatorname{length}(N(s,k)) &= 378+214\operatorname{count}_0(s)+256\operatorname{count}_1(s)+k.
+\end{aligned}
+```
 
 The first and last digits are unequal in every phase. This proves
 ordinary Lychrel existence in base 197. The construction below gives
@@ -160,8 +164,8 @@ and the exit separate at their first different class. Each bit
 adds its width at both ends. This proves the formula in the opening
 statement.
 
-In particular choose s as m successive pairs, each 01 or 10, and
-put k=0. This gives 2^m distinct words of length 378+470m.
+In particular choose $s$ as $m$ successive pairs, each `01` or `10`, and
+put $k=0$. This gives $2^m$ distinct words of length $378+470m$.
 If two trajectories meet, their future overflow sequences agree,
 so the two times have the same parity. The lengths have grown by
 floor(time/2) from equal starting lengths, so the times coincide.

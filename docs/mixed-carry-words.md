@@ -43,11 +43,11 @@ be the self-loop at `00110011` and B the six-edge cycle used in the
 explicit example below. Applying A then B and B then A has the same
 linear part in `(p,t)`, but their difference is the nonzero translation
 
-\[
+```math
 (p_{AB}-p_{BA},t_{AB}-t_{BA})=
 \left(\frac{8924b-32339}{16384},
       \frac{1228b-27583}{8192}\right).
-\]
+```
 
 The two coordinates cannot vanish simultaneously for any real b because
 `8924*27583-1228*32339 = 206438400 != 0`. This exact identity shows why
@@ -77,34 +77,34 @@ are accepting bases. No finite base sampling is used to reject them.
 The symbolic state consists of two rational affine digits p and t,
 together with eight carry bits
 
-\[
+```math
 (c_l,c_r,d_l,d_r,e_l,e_r,h_l,h_r).
-\]
+```
 
 For a specified next carry tuple
 `(c'_l,c'_r,d'_l,d'_r,e'_l,e'_r,h'_l,h'_r)`, first compute
 
-\[
+```math
 s_y=p-h_l+bh'_l,\qquad v=s_y+h'_r-bh_r,
-\]
+```
 
 where v is the new high core digit. The new low core digit is
 
-\[
+```math
 u=\frac{s_y-4v-2t+
  b(2c'_l+2c_r+2d'_l+e'_l+e_r)
  -2c_l-2c'_r-2d_l-e_l-e'_r}{4}.
-\]
+```
 
 The intermediate digits are then
 
-\[
+```math
 \begin{aligned}
 z_l&=u+v+c_l-bc'_l,&z_r&=u+v+c'_r-bc_r,\\
 f_l&=z_l+z_r+d_l-bd'_l,&f_r&=z_l+z_r+d'_r-bd_r,\\
 y_l&=f_l+t+e_l-be'_l,&y_r&=f_l+t+e'_r-be_r.
 \end{aligned}
-\]
+```
 
 Every displayed digit must be integral and lie in `[0,b-1]`. The next
 state is `(u,f_r,next carries)`. The independent checker also verifies
@@ -117,9 +117,9 @@ bound, rounded in the necessary direction. Integrality gives a linear
 congruence. Intersecting a progression `b=r mod M` with
 `a*b+c=0 mod d` reduces to solving
 
-\[
+```math
 aM k\equiv-(ar+c)\pmod d.
-\]
+```
 
 If `gcd(aM,d)` does not divide the right side, the domain is empty.
 Otherwise modular inversion gives the exact refined progression. Empty
@@ -137,9 +137,9 @@ accepted base at the prefix would incorrectly preclude new bases.
 For an odd center the final carry state must have `c_l=c_r,d_l=d_r`.
 The middle digit `2t+e_l-be_r` must be a digit and the exact equation is
 
-\[
+```math
 4t-p+2e_l+h_l-b(2e_r+h_r)=0.
-\]
+```
 
 For an even center, the final edge must meet the reversed boundary-carry
 conditions and have equal low and high core digits. Accordingly, the
@@ -172,9 +172,9 @@ that were accepted at any earlier layer.
 At an anchor with k cycles, exactly k of the `k^d` length-d words are pure
 powers. The exact formal mixed-template count is therefore
 
-\[
+```math
 T_d=\sum_{\text{anchors}}(k^d-k).
-\]
+```
 
 These counts concern construction templates. They do not count distinct
 integers, distinct accepting paths, or distinct base candidates.
@@ -222,22 +222,22 @@ successive targets are
 
 The mixed prefix is legal exactly on the unbounded progression
 
-\[
+```math
 b\equiv7,848,530\pmod{8,388,608},\qquad b\ge7,848,530.
-\]
+```
 
 Its returned affine state is
 
-\[
+```math
 p=\frac{2,694,645b-4,342,394}{8,388,608},\qquad
 t=\frac{1,209,513b-10,514,466}{4,194,304}.
-\]
+```
 
 The frozen suffix `00110110,00111101` reaches the odd center equation
 
-\[
+```math
 \frac{-40,183,421b-114,553,334}{134,217,728}=0.
-\]
+```
 
 Its left side is strictly negative for every positive base, so this
 mixed prefix cannot accept. This gives an explicit example of why a

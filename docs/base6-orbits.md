@@ -22,17 +22,17 @@ Keep the digits of each individual block in the order shown.
 
 With the bar denoting digitwise complementation $d\mapsto5-d$, define
 the following two words for $k\ge0$.
-$$
- A_w(k)=13343\,0^k\,L(w)\,C\,R(w)\,5^k\,52443,
-$$
-$$
- B_w(k)=133535\,5^k\,\overline{L(w)\,C\,R(w)}\,0^k\,003443.
-$$
+```math
+A_w(k)=13343\,0^k\,L(w)\,C\,R(w)\,5^k\,52443,
+```
+```math
+B_w(k)=133535\,5^k\,\overline{L(w)\,C\,R(w)}\,0^k\,003443.
+```
 
 **Theorem.** Each word is an ordinary Lychrel number. For $F=A,B$,
-$$
- T^{12} F_w(k)=F_w(k+3).
-$$
+```math
+T^{12} F_w(k)=F_w(k+3).
+```
 Strip any initial zero symbols from $w$, increasing $k$ by one per
 symbol removed. Two such forward trajectories intersect exactly when
 their family, remaining code and residue of $k$ modulo three coincide.
@@ -72,19 +72,19 @@ $k+\lfloor i/4\rfloor$ extra zero symbols prepended. In both families
 the first and last digits are 1 and 3 or 5 and 4. This proves the
 mismatch once the transitions are checked.
 
-For a string $U$ let $[U]$ be its value, $U^*$ its string reversal and
-$S(U)=[U]+[U^*]$. Write $c=1$ on even phases of A and $0$ on odd
+For a string $U$ let $`[U]`$ be its value, $`U^*`$ its string reversal and
+$`S(U)=[U]+[U^*]`$. Write $c=1$ on even phases of A and $0$ on odd
 phases, exchanging the bits for B. Put $h=1-c$, $u=1$ on phases
 $1\bmod4$ and $d=1$ on phases $3\bmod4$, with both indicators zero
 elsewhere. Define
-$$
- H=h-5uc,\quad B_0=6^d,\qquad D=5hd.
-$$
+```math
+H=h-5uc,\quad B_0=6^d,\qquad D=5hd.
+```
 
-Say a transition from a width-$m$ middle $U$ to $V$ fits if
-$$
- |V|=m+u-d,\qquad S(U)+c=H6^m+B_0[V]+D.                 \tag{1}
-$$
+Say a transition from a width-$`m`$ middle $U$ to $V$ fits if
+```math
+|V|=m+u-d,\qquad S(U)+c=H6^m+B_0[V]+D. \tag{1}
+```
 Here $V$ excludes the extra pair added on phase $3\bmod4$.
 
 **Core.** Start at $C$ for A. At each step add its fixed-width
@@ -99,16 +99,16 @@ complementary row contributes the correction $-5uc$ in $H$.
 
 **Insertion lemma.** If (1) holds, it also holds on surrounding $U$
 with one symbol's blocks $x,y$ and $V$ with the next row's blocks
-$X,Y$. Put $t=6^{|x|}$ with all four lengths equal. Substitution
+$X,Y$. Put $`t=6^{|x|}`$ with all four lengths equal. Substitution
 of (1) in the concatenation formula
-$$
- S(xUy)=([x]+[y^*])t6^m+tS(U)+[y]+[x^*]
-$$
+```math
+S(xUy)=([x]+[y^*])t6^m+tS(U)+[y]+[x^*]
+```
 reduces the assertion to the two equalities
-$$
- [x]+[y^*]+H=Ht+6^u[X],\qquad
- [y]+[x^*]+t(D-c)+c=B_0[Y]+D.                           \tag{2}
-$$
+```math
+[x]+[y^*]+H=Ht+6^u[X],\qquad
+[y]+[x^*]+t(D-c)+c=B_0[Y]+D. \tag{2}
+```
 The block table satisfies both. For example, the transition
 033/533 to 412/304 has $c=1$, $H=D=0$. The first equality is
 $21+131=152$, the second is $201+126-216+1=112$ in decimal.
@@ -119,10 +119,10 @@ letters.
 When $d=1$ the next middle is $V$ surrounded by the next zero block,
 whose left and right values are $5c,5h$. When $d=0$ it is $V$ alone.
 Expanding the ordinary sum gives
-$$
- [x]+[y^*]+H=6^u(B_0[X]+5cd),\qquad
- [y]+[x^*]-ct=[Y].                                      \tag{3}
-$$
+```math
+[x]+[y^*]+H=6^u(B_0[X]+5cd),\qquad
+[y]+[x^*]-ct=[Y]. \tag{3}
+```
 The last two columns of the table satisfy (3). This finishes the step
 and proves the return. The [integer verifier](../scripts/verify_base6_orbits.py)
 checks (1), (2), (3) for every row and both families. Its extra
@@ -149,9 +149,9 @@ code at $k=0$. The lengths are $110+2n$ for A and $112+2n$ for B.
 The generating functions for words of weight $n$ and for disjoint
 orbits by the least weight of a representative in that family are
 respectively
-$$
- F(x)=\frac1{1-x-x^3-x^4},\qquad (1-x^3)F(x).
-$$
+```math
+F(x)=\frac1{1-x-x^3-x^4},\qquad (1-x^3)F(x).
+```
 Indeed, forbidding the prefix 000 selects exactly one word from
 each orbit. Since the denominator factors as
 $(1-x-x^2)(1+x^2)$, both counts are $\Theta(\varphi^n)$,
@@ -160,22 +160,22 @@ distinct, pairwise nonmerging trajectories. It does not follow just
 from the existence of infinitely many starting integers.
 
 For a second count, split each mirrored pair arbitrarily while
-preserving its sum $q$. There are $6-|5-q|$ ordered splits. Exclude
+preserving its sum $q$. There are $`6-|5-q|`$ ordered splits. Exclude
 zero leading digits. At least one odd sum in the fixed part prevents
 an initial palindrome. Every split has exactly the same first image.
 Distinct codes of a fixed weight have disjoint split sets by separation.
 The three blocks contribute factors 6, 60 and 360. For example, the
 sums in the last block are 2, 4, 7, 5. The resulting count per family
 at each weight is the coefficient of
-$$
- \frac{K}{1-6x-60x^3-360x^4},
-$$
+```math
+\frac{K}{1-6x-60x^3-360x^4},
+```
 where $K=693315970856386560000000000000$ for A and
 $K=3327916660110655488000000000000$ for B. These counts allow
 mergers. Consequently the number of ordinary Lychrel integers below
 $6^D$ is $\Omega(\lambda^{D/2})$, where
 $\lambda^4=6\lambda^3+60\lambda+360$ and
-$7.764368<\lambda<7.764369$. For the lower bound, use the first
+$`7.764368<\lambda<7.764369`$. For the lower bound, use the first
 four positive coefficients and induction in the recurrence.
 
 ## 4. Relation to the known families

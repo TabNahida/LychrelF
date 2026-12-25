@@ -1,5 +1,7 @@
 # Exact matrix ranks for a marked closed walk
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 This appendix applies the project's arithmetic tensor geometry
 approach to the [base-six exclusion](../appendix-frontier/README.md).
 Here a tensor entry is indexed by an ordered choice of one arc
@@ -17,11 +19,10 @@ Group by the ordered seam pair `(u,v)`. In each block a half-path
 matters only through the bit indicating whether it contains a mark.
 Ignoring duplicates, the block is a submatrix of
 
-~~~text
-                    right unmarked    right marked
-left unmarked               0               1
-left marked                 1               1
-~~~
+| | Right unmarked | Right marked |
+|---|---:|---:|
+| Left unmarked | 0 | 1 |
+| Left marked | 1 | 1 |
 
 A block contributes zero if it has no ones. Otherwise it contributes
 one, with an additional one exactly when both flags occur on both

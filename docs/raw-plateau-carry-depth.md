@@ -35,17 +35,21 @@ No trajectory steps were added. The existing base-1634 cap remains 8190.
 
 Throughout this section, assume $b\ge3$. Digits below are least
 significant first. Leading zeros and word widths are retained.
-For a width-$n$ word $W$, define the raw two-stage map by
+For a width-$`n`$ word $W$, define the raw two-stage map by
 
-$$Z=W+bR_n(W)+b-1-b^n,\qquad
-F_b(W)=Z+R_{n+1}(Z)+1.\tag{1}$$
+```math
+Z=W+bR_n(W)+b-1-b^n,\qquad
+F_b(W)=Z+R_{n+1}(Z)+1.\tag{1}
+```
 
 Both intermediate values must fit the indicated width $n+1$. No output
 padding is removed. Let $\mathcal P_0$ be all nonempty fixed-width words
 whose least significant digit is one, and define
 
-$$\mathcal P_{k+1}=\{F_b(W):W\in\mathcal P_k,
-                         \ F_b(W)\equiv1\pmod b\}.\tag{2}$$
+```math
+\mathcal P_{k+1}=\{F_b(W):W\in\mathcal P_k,
+                         \ F_b(W)\equiv1\pmod b\}.\tag{2}
+```
 
 Each predecessor in (2) has exactly one fewer digit. These languages are
 different from the padding-saturated normalized image languages $L_k$
@@ -55,8 +59,10 @@ arbitrary padding can be inserted between consecutive predecessors.
 For a last-one word $W=bV+1$, the raw map always satisfies its domain
 conditions. A continuing step is exactly
 
-$$H=V+R_m(V)+1<b^m,\qquad
-F_b(W)=b(H+R_m(H))+1,\quad |V|=m.\tag{3}$$
+```math
+H=V+R_m(V)+1<b^m,\qquad
+F_b(W)=b(H+R_m(H))+1,\quad |V|=m.\tag{3}
+```
 
 Thus (2) describes genuine consecutive last-one plateau maps, not a
 formal relaxation of their arithmetic.
@@ -68,30 +74,36 @@ base from these raw plateau recognizers.
 
 ### 2.1 The first raw image
 
-Put $C=(b-1-W_0,\ldots,b-1-W_{n-1},0)$, with its padded highest
+Put $`C=(b-1-W_0,\ldots,b-1-W_{n-1},0)`$, with its padded highest
 digit fixed to zero. The complement construction of (1) is
 
-$$T=C+R_{n+1}(C)+1,\qquad Z=(b^{n+1}-1)-T,
-\qquad F_b(W)=Z+R_{n+1}(Z)+1.\tag{4}$$
+```math
+T=C+R_{n+1}(C)+1,\qquad Z=(b^{n+1}-1)-T,
+\qquad F_b(W)=Z+R_{n+1}(Z)+1.\tag{4}
+```
 
 Both incremented additions have initial carry one and final carry zero.
 When folded from the two ends, the second-layer carry state starts at
 $(\alpha,\beta)=(1,0)$. The first-layer subset initially contains only
-$(c_L,c_R)=(1,0)$, encoded by the bit mask $2^{2c_L+c_R}=4$.
+$`(c_L,c_R)=(1,0)`$, encoded by the bit mask $`2^{2c_L+c_R}=4`$.
 This is the **unsaturated mask 4**, not the even-base saturated mask 15.
 
 The first output low digit is explicitly forced to one. If $S$ is the
-sum of the two outer digits of $Z$, and $A,B\in\{0,1\}$ are the next
+sum of the two outer digits of $Z$, and $`A,B\in\{0,1\}`$ are the next
 second carries, then
 
-$$1=S+1-bA,\qquad h=S+B.\tag{5}$$
+```math
+1=S+1-bA,\qquad h=S+B.\tag{5}
+```
 
-Since $h$ is a digit, (5) forces $A=0$, $S=0$, and $h=B\in\{0,1\}$.
+Since $h$ is a digit, (5) forces $A=0$, $S=0$, and $`h=B\in\{0,1\}`$.
 Both outer digits of $Z$ are therefore zero, and both outer digits of
 $T$ are $b-1$. If $P$ is the corresponding pair sum of $C$ and $u,v$
 are the inner first carries, then
 
-$$P+1-bu=b-1,\qquad P+v=b-1.\tag{6}$$
+```math
+P+1-bu=b-1,\qquad P+v=b-1.\tag{6}
+```
 
 Consequently $P=b-2$, $u=0$, $v=1$. The padded high digit of $C$ is
 zero, so its low digit is $b-2$, precisely the original input digit one.
@@ -103,14 +115,18 @@ For subsequent pairs, arbitrary legal splits of a first-layer pair sum
 are independent. Given output pair $(l,h)$ and old second carries
 $(\alpha,\beta)$, enumerate bits $A,B$ satisfying
 
-$$S=l-\alpha+bA,\qquad h=S+B-b\beta,\quad 0\le S\le2b-2.\tag{7}$$
+```math
+S=l-\alpha+bA,\qquad h=S+B-b\beta,\quad 0\le S\le2b-2.\tag{7}
+```
 
-For each old first carry pair $(c_L,c_R)$ in the mask and new pair
+For each old first carry pair $`(c_L,c_R)`$ in the mask and new pair
 $(u,v)$, solve
 
-$$2P=2(b-1)-c_L-v+b(u+c_R)-S.\tag{8}$$
+```math
+2P=2(b-1)-c_L-v+b(u+c_R)-S.\tag{8}
+```
 
-The numerator must be even; $P$ must lie in $[0,2b-2]$; and both
+The numerator must be even; $P$ must lie in $`[0,2b-2]`$; and both
 $P+c_L-bu$ and $P+v-bc_R$ must be digits. Retain every resulting
 $(u,v)$. This gives the exact interior transition, with no predecessor
 width bound.
@@ -118,8 +134,10 @@ width bound.
 At an empty center, both additions' carry boundaries must agree. At
 an output center digit $e$, first solve
 
-$$z=(e-\alpha+b\beta)/2,\qquad
-x=(b-1-z-c_L+bc_R)/2.\tag{9}$$
+```math
+z=(e-\alpha+b\beta)/2,\qquad
+x=(b-1-z-c_L+bc_R)/2.\tag{9}
+```
 
 Both $z$ and $x$ must be integer digits for some surviving first carry
 pair. These are the exact center conditions for both parities. The
@@ -129,20 +147,22 @@ separate initial sentinel rejects a one-digit image.
 
 The folded transducer for $\mathcal P_{k+1}$ consumes the output of (1)
 while checking its predecessor against the recognizer for
-$\mathcal P_k$. Its initial raw subset is exactly $\{\mathrm{None}\}$;
+$\mathcal P_k$. Its initial raw subset is exactly $`\{\mathrm{None}\}`$;
 there is no padding-state closure. The first output low digit is again
 forced to one. The second-addition carries $(\alpha,\beta)$ are shared
 by all surviving paths. Equation (7) determines their next values and
 the required pair sum $S$ of $Z$.
 
 At the first raw pair, if $x$ is the low digit of the predecessor and
-$r\in\{0,1\}$ is its high-side first carry, the outer digits of $Z$
+$`r\in\{0,1\}`$ is its high-side first carry, the outer digits of $Z$
 satisfy
 
-$$a=\lfloor(x+b-1)/b\rfloor,\quad z_l=x+b-1-ba,
-\quad z_h=x+r-1.\tag{10}$$
+```math
+a=\lfloor(x+b-1)/b\rfloor,\quad z_l=x+b-1-ba,
+\quad z_h=x+r-1.\tag{10}
+```
 
-Keep every legal choice with $z_l+z_h=S$. The new raw state is
+Keep every legal choice with $`z_l+z_h=S`$. The new raw state is
 $(x,a,r,q_0)$, where $q_0$ is the predecessor recognizer's initial
 sentinel. The digit $x$ is delayed because the predecessor has one
 fewer digit than the output; its matching high digit is encountered
@@ -151,15 +171,19 @@ one folded layer later.
 For an interior raw state $(x_{\rm old},a,r,q)$, choose a matching
 predecessor high digit $y$ and require that its recognizer accepts the
 pair transition $(x_{\rm old},y,q)\mapsto q'$. For new first carries
-$A_1,B_1\in\{0,1\}$, the next low digit $x$ must satisfy
+$`A_1,B_1\in\{0,1\}`$, the next low digit $x$ must satisfy
 
-$$2(x+y)=S-a-B_1+b(A_1+r),\tag{11}$$
+```math
+2(x+y)=S-a-B_1+b(A_1+r),\tag{11}
+```
 
 with legal $x$ and legal intermediate digits
 
-$$z_l=x+y+a-bA_1,\qquad z_h=x+y+B_1-br.\tag{12}$$
+```math
+z_l=x+y+a-bA_1,\qquad z_h=x+y+B_1-br.\tag{12}
+```
 
-Each such choice gives the raw target $(x,A_1,B_1,q')$. The recognizer
+Each such choice gives the raw target $`(x,A_1,B_1,q')`$. The recognizer
 retains their exact set. This delayed-digit construction preserves all
 possible predecessor words, including their center constraints.
 
@@ -168,8 +192,10 @@ $a=r$, and predecessor acceptance of the delayed digit as its center.
 At a digit output center $e$, finish the delayed predecessor pair using
 $y$, require predecessor empty-center acceptance, and impose
 
-$$z_{\rm mid}=2y+a-br\in[0,b-1],\qquad
-e=2z_{\rm mid}+\alpha-b\beta.\tag{13}$$
+```math
+z_{\rm mid}=2y+a-br\in[0,b-1],\qquad
+e=2z_{\rm mid}+\alpha-b\beta.\tag{13}
+```
 
 These rules prove exactness inductively in $k$. They also explain why
 the existing interior transducer can be reused while its normalized
@@ -184,19 +210,23 @@ of each required smaller width are included. No normalization is used.
 
 ## 3. One raw predecessor still permits unbounded decision depth
 
-Let $b\ge6$ be even, $q=b/2$, $k\ge0$, and $d\in\{0,1\}$. A list
+Let $b\ge6$ be even, $q=b/2$, $k\ge0$, and $`d\in\{0,1\}`$. A list
 power below means repetition of the complete displayed block. Define
 the least-first predecessor
 
-$$P_{k,d}=[1,0]\,[2,0]^k\,[2d,q,b-1]\,
-                      [b-3,b-1]^k\,[b-3].\tag{14}$$
+```math
+P_{k,d}=[1,0]\,[2,0]^k\,[2d,q,b-1]\,
+                      [b-3,b-1]^k\,[b-3].\tag{14}
+```
 
 It has width $6+4k$ and least digit one. Define the current word
 $W_{k,d}$ by its folded low/high pairs
 
-$$[(1,1),(b-4,b-4)]\,
+```math
+[(1,1),(b-4,b-4)]\,
   [(3,3),(b-4,b-4)]^k\,
-  \begin{cases}[(0,b-1)],&d=0,\\[(4,3)],&d=1,\end{cases}\tag{15}$$
+  \begin{cases}[(0,b-1)],&d=0,\\{}[(4,3)],&d=1,\end{cases}\tag{15}
+```
 
 and a single center digit $d+1$. Thus its width is $7+4k$. Expanding
 the pairs means listing their low digits, the center, and then the high
@@ -204,15 +234,19 @@ digits in reverse pair order.
 
 **Constructive identity.** For all these parameters,
 
-$$F_b(P_{k,d})=W_{k,d}.\tag{16}$$
+```math
+F_b(P_{k,d})=W_{k,d}.\tag{16}
+```
 
 Both words end in one and no padding is removed. One way to verify
 (16) symbolically is to use (4). The folded pairs of the padded
 complement of (14) are
 
-$$[(b-2,0),(b-1,2)]\,
+```math
+[(b-2,0),(b-1,2)]\,
   [(b-3,0),(b-1,2)]^k\,
-  [(b-1-2d,0)],\tag{17}$$
+  [(b-1-2d,0)],\tag{17}
+```
 
 with center $q-1$. Their sums are respectively $b-2,b+1$, the
 repeating pair $b-3,b+1$, and the final sum $b-1-2d$. These are actual
@@ -238,13 +272,15 @@ two gives $z=1$, $T$ center $b-2$, and first pair $(0,0)$ accepts the
 same complement center. Together with the explicit splits (17), this
 proves (16) for every parameter.
 
-Write $W_{k,d}=bV_{k,d}+1$. Its compressed endpoints are $(b-4,1)$.
+Write $`W_{k,d}=bV_{k,d}+1`$. Its compressed endpoints are $(b-4,1)$.
 The first $2k$ inner opposite sums of $V_{k,d}$ are $b-1$. The next
 sum is $b-4$ if $d=0$, or $b$ if $d=1$. The carry rule in
 [Reachable plateau carries](reachable-plateau-carries.md) therefore gives
 
-$$\text{first noncritical inner depth}=2k+1,
-\qquad \text{boundary drive}=d.\tag{18}$$
+```math
+\text{first noncritical inner depth}=2k+1,
+\qquad \text{boundary drive}=d.\tag{18}
+```
 
 The two words for fixed $b,k$ have equal width and arbitrarily many
 shared boundary digits as $k$ grows, while their drives differ. This
@@ -255,14 +291,18 @@ parameterized derivation above is the all-base proof.
 
 ## 4. The complete critical-prefix graph
 
-Let $W=bV+1\in\mathcal P_k$, with $|V|=m$ and stable compressed
+Let $W=bV+1\in\mathcal P_k$, with $`|V|=m`$ and stable compressed
 endpoints
 
-$$v_0=b-4,\qquad v_{m-1}=1.\tag{19}$$
+```math
+v_0=b-4,\qquad v_{m-1}=1.\tag{19}
+```
 
 The raw folded word starts with pairs
 
-$$ (1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\tag{20}$$
+```math
+(1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\tag{20}
+```
 
 The alternatives for $h$ follow either from the previous-output
 near-mirror relation or directly from the second-addition carry equations.
@@ -273,8 +313,10 @@ Define the graph state to be $(h,q)$, where $h$ is the most recently
 read high digit and $q$ is the exact folded $\mathcal P_k$ state. Its
 outgoing critical edges have
 
-$$l=b-1-h,\qquad q'=\operatorname{step}(l,h',q),\qquad
-                        (h,q)\longrightarrow(h',q').\tag{21}$$
+```math
+l=b-1-h,\qquad q'=\operatorname{step}(l,h',q),\qquad
+                        (h,q)\longrightarrow(h',q').\tag{21}
+```
 
 Every legal matching high digit $h'$ is considered. Rejecting transitions
 give no edge. Starting from all states after (20), breadth-first
@@ -285,11 +327,13 @@ states without accepted finite completions.
 To check the index convention, let $n=m+1$ be the width of $W$. After
 the two initial pairs, the next pair has low digit $w_2$ and the previous
 high digit is $w_{n-2}$. Their sum is
-$v_1+v_{m-2}=s_1$. More generally, an edge reading pair number $j$
+$`v_1+v_{m-2}=s_1`$. More generally, an edge reading pair number $j$
 (counting the first pair as zero) enforces $s_{j-1}=b-1$. Thus a path
 of $L$ edges imposes exactly
 
-$$s_1=s_2=\cdots=s_L=b-1.\tag{22}$$
+```math
+s_1=s_2=\cdots=s_L=b-1.\tag{22}
+```
 
 No inner critical sum was imposed by the two initial pairs themselves.
 
@@ -324,7 +368,9 @@ first noncritical inner sum at depth $r$ has $r-1$ initial critical
 sums. Except for the final compressed center, these sums are exactly
 the graph edges in (22). Hence $r-1\le L$ and
 
-$$r\le L+1.\tag{23}$$
+```math
+r\le L+1.\tag{23}
+```
 
 There are two center cases to check explicitly (here $a\ge2$; the
 shorter words were handled above):
@@ -345,11 +391,13 @@ because the outer sum $s_0=b-3$ has already killed the initial carry.
 In an even base it can only have even compressed width $2a$, and its
 $a-2$ graph edges imply
 
-$$m=2a\le 2L+4.\tag{24}$$
+```math
+m=2a\le 2L+4.\tag{24}
+```
 
 For base 1634 at depth six, $L=12$. Equations (23) and (24) give the
 announced noncritical depth bound 13 and all-critical width bound 28.
-Knowing the width and the available radial sums $s_0,\ldots,s_{13}$
+Knowing the width and the available radial sums $`s_0,\ldots,s_{13}`$
 suffices to determine the drive. This is a finite observation window
 for the drive, not a proof that those radial sums have a closed update
 law independent of deeper digits.
@@ -362,12 +410,14 @@ establish stabilization of the image languages.
 
 The fixed-width identity
 
-$$F_b(01)=021\qquad(b\ge3)\tag{25}$$
+```math
+F_b(01)=021\qquad(b\ge3)\tag{25}
+```
 
 follows directly from (3), or from (1). Let $W_0=021$ and
-$W_{t+1}=F_b(W_t)$. If every step through $W_t$ has remained last-one,
-then $W_t\in\mathcal P_{t+1}$ using (25) and the actual preceding
-states. In particular $W_t\in\mathcal P_6$ for every $t\ge5$ on that
+$`W_{t+1}=F_b(W_t)`$. If every step through $W_t$ has remained last-one,
+then $`W_t\in\mathcal P_{t+1}`$ using (25) and the actual preceding
+states. In particular $`W_t\in\mathcal P_6`$ for every $t\ge5$ on that
 continuing prefix. This is a conditional all-future implication; it
 does not presume that the plateau lasts forever.
 

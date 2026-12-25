@@ -22,73 +22,73 @@ $\operatorname{rev}_4(1)=8$ and $\operatorname{rev}_5(1)=16$.
 
 For a word $W$ of length $\ell$, with value $w$, define
 
-$$
+```math
 A_k(W)=10\,1^k\,W\,0^{k+1},\qquad k\ge2.
-$$
+```
 
 The core may begin with zero or one; its stated width is part of its
 identity. Initially we require that its final bit is one, so $w$ is odd.
 Write $B=2^\ell$, $q=2^k$, and $r=\operatorname{rev}_{\ell}(w)$.
 Concatenating the blocks gives
 
-$$
+```math
 \begin{aligned}
 A_k(W)&=((3q-1)B+w)2q
        =6Bq^2+2(w-B)q,\\
 R_2(A_k(W))&=(rq+(q-1))4+1
        =4(r+1)q-3.
 \end{aligned}
-$$
+```
 
 The reversed terminal zero run contributes no numerical value, but the
 fixed width of $W$ must still be preserved. Set
 
-$$
+```math
 c=w-B+2r+2.
-$$
+```
 
 Because $w$ is odd, $1\le w\le B-1$ and
 $B/2\le r\le B-1$. Consequently
 
-$$
+```math
 3\le c\le2B-1.
-$$
+```
 
 Thus $2c-1$ fits in exactly $\ell+2$ bit positions with leading zeros
 allowed. Adding the preceding two expressions yields
 
-$$
+```math
 T_2(A_k(W))=6Bq^2+2cq-3.
-$$
+```
 
 ## 2. The exact two-step core map
 
-Let $V$ be the width-$(\ell+2)$ word representing $2c-1$, and put
+Let $V$ be the width-$`(\ell+2)`$ word representing $2c-1$, and put
 
-$$
+```math
 v=\operatorname{rev}_{\ell+2}(2c-1).
-$$
+```
 
 There is a concrete valid binary expansion of the first successor:
 
-$$
+```math
 H_k(W)=11\,0^{k-1}\,V\,1^{k-2}\,01.
-$$
+```
 
 Indeed, the initial `11` contributes $6Bq^2$; $V$ contributes
 $(2c-1)q$; the last $k$ bits have value $q-3$. Their sum is exactly
 $6Bq^2+2cq-3$. No carry assertion is being inferred from a sample.
 Reversing this word gives
 
-$$
+```math
 R_2(H_k(W))=10\,1^{k-2}\,V^{\rm rev}\,0^{k-1}\,11.
-$$
+```
 
 The leading block `10` followed by $k-2$ ones has value $3q/4-1$.
 It is shifted by $\ell+k+3$ places; the reversed core is shifted by
 $k+1$ places. Hence
 
-$$
+```math
 \begin{aligned}
 R_2(H_k(W))
 &=(3q/4-1)8Bq+2vq+3\\
@@ -96,21 +96,21 @@ R_2(H_k(W))
 T_2^2(A_k(W))
 &=12Bq^2+2(c+v-4B)q.
 \end{aligned}
-$$
+```
 
 Define the finite core map
 
-$$
+```math
 \boxed{\ F_\ell(w)=c+\operatorname{rev}_{\ell+2}(2c-1)-2B,\quad
 c=w-B+2\operatorname{rev}_{\ell}(w)+2.\ }
-$$
+```
 
-If $0\le F_\ell(w)<2B$, let $W'$ be its width-$(\ell+1)$ word.
+If $`0\le F_\ell(w)<2B`$, let $W'$ be its width-$`(\ell+1)`$ word.
 The preceding polynomial is precisely $A_k(W')$:
 
-$$
+```math
 T_2^2(A_k(W))=A_k(W').
-$$
+```
 
 The range condition matters. Some cores have an image outside that width;
 for example, $W=11$ has $F_2(3)=10\ge8$. Such a case does not satisfy
@@ -118,19 +118,19 @@ this word-level closure. The algebraic two-step expression still holds.
 
 ### A finite criterion proving infinitely many steps
 
-**Theorem.** Let $W$ be a width-$\ell$ odd core, and let
+**Theorem.** Let $W$ be a width-$`\ell`$ odd core, and let
 $f=F_\ell(w)$. If
 
-$$
+```math
 0<f<2B,\qquad f\equiv1\pmod2,\qquad
 F_{\ell+1}(f)=2B+2w,
-$$
+```
 
 then, for every $k\ge2$,
 
-$$
+```math
 T_2^4(A_k(W))=A_{k+1}(W),
-$$
+```
 
 and $A_k(W)$ is a binary Lychrel number.
 
@@ -139,9 +139,9 @@ fits its width, apply the same derivation to $W'$. Its next core has
 width $\ell+2$ and value $2B+2w$, exactly the word `1` $W$ `0`.
 Therefore
 
-$$
+```math
 A_k(1W0)=10\,1^{k+1}\,W\,0^{k+2}=A_{k+1}(W).
-$$
+```
 
 Both even-indexed phases begin with one and end with zero. Both
 odd-indexed phases have the displayed $H$ shape, beginning with `11`
@@ -158,75 +158,75 @@ trajectory iteration and performs exact integer operations on the core.
 
 For every integer $m\ge0$, take
 
-$$
+```math
 W_m=(001)^m0001,\qquad W'_m=01(110)^m011.
-$$
+```
 
 Their lengths are $\ell=3m+4$ and $\ell+1$. The exact core identities are
 
-$$
+```math
 F_\ell(W_m)=W'_m,\qquad
 F_{\ell+1}(W'_m)=1W_m0,
-$$
+```
 
 where applying $F$ to a word means applying it to its fixed-width value.
-Thus $A_k(W_m)$ is Lychrel for **every independent pair**
+Thus $`A_k(W_m)`$ is Lychrel for **every independent pair**
 $k\ge2$, $m\ge0$.
 
 Here is the full calculation. Put $p=8^m$ and $B=16p$. The geometric
 sum of the repeated block gives
 
-$$
+```math
 \begin{aligned}
 w&=16(1+8+\cdots+8^{m-1})+1=(16p-9)/7,\\
 r&=8p+4(1+8+\cdots+8^{m-1})=(60p-4)/7,\\
 c&=(24p-3)/7.
 \end{aligned}
-$$
+```
 
 For $m=0$, the geometric sums are empty, and all formulas remain valid.
 The first central word and its reversal are
 
-$$
+```math
 \begin{aligned}
 V&=000(110)^m101,& |V|&=3m+6,\\
 2c-1&=(48p-13)/7,\\
 V^{\rm rev}&=101(011)^m000,\\
 v&=(304p-24)/7.
 \end{aligned}
-$$
+```
 
 It follows that
 
-$$
+```math
 f=c+v-2B=(104p-27)/7,
-$$
+```
 
 which is the value of $01(110)^m011$. Reversal of that full word is
 $110(011)^m10$, of value $r'=(180p+2)/7$. Its width has power
 $B'=2B=32p$, so
 
-$$
+```math
 c'=f-B'+2r'+2=(240p-9)/7.
-$$
+```
 
 The second central word and its reversal are
 
-$$
+```math
 \begin{aligned}
 V'&=1000(100)^m001,& |V'|&=3m+7,\\
 2c'-1&=(480p-25)/7,\\
 (V')^{\rm rev}&=100(001)^m0001,\\
 v'&=(464p-9)/7.
 \end{aligned}
-$$
+```
 
 Finally,
 
-$$
+```math
 F_{\ell+1}(f)=c'+v'-2B'
 =(256p-18)/7=2B+2w.
-$$
+```
 
 The word $W'_m$ ends in one and has the required width, so all conditions
 of the theorem hold. This proof uses the geometric-sum identity for an
@@ -236,39 +236,39 @@ arbitrary repetition count, rather than fitting a finite number of cores.
 
 Two further core families are
 
-$$
+```math
 \begin{aligned}
 E_s&=01\,0^s\,10\,1^s\,01,\\
 D_s&=01\,0^s\,10\,1^{s-1}\,01,
 \end{aligned}\qquad s\ge2.
-$$
+```
 
-Both give Lychrel numbers $A_k(E_s)$ and $A_k(D_s)$ for all independent
+Both give Lychrel numbers $`A_k(E_s)`$ and $`A_k(D_s)`$ for all independent
 parameters $k\ge2$ and $s\ge2$. Their two-step core transitions are
 
-$$
+```math
 \begin{aligned}
 E_s&\longmapsto1E_s\longmapsto1E_s0,\\
 D_s&\longmapsto1\widetilde D_s\longmapsto1D_s0,\\
 \widetilde D_s&=01\,0^{s-1}\,10\,1^s\,01.
 \end{aligned}
-$$
+```
 
 The middle core in the adjacent-run family exchanges the lengths of the
 zero and one runs; ignoring that change would give a wrong identity.
 
 ### 4.1. General core values before specializing
 
-For $W=01\,0^s\,10\,1^t\,01$, concatenation gives
+For $`W=01\,0^s\,10\,1^t\,01`$, concatenation gives
 
-$$
+```math
 \begin{aligned}
 B&=64\,2^{s+t},\\
 w&=16\,2^{s+t}+12\,2^t-3,\\
 r&=48\,2^{s+t}-12\,2^s+2,\\
 c&=48\,2^{s+t}+12\,2^t-24\,2^s+3.
 \end{aligned}
-$$
+```
 
 These formulas do not themselves assert closure for arbitrary $s,t$.
 The following fixed-width reversal identities establish the two stated
@@ -292,14 +292,14 @@ Put $p=2^s$. The needed quantities are
 | $c'+v'-4B$ | $160p^2+24p-6=2B+2w$ |
 
 To verify the two nontrivial reversals without an unstated carry argument,
-the full width-$\ell+2=2s+8$ and width-$\ell+3=2s+9$ central words are
+the full width-$`\ell+2=2s+8`$ and width-$`\ell+3=2s+9`$ central words are
 
-$$
+```math
 \begin{aligned}
 2c-1 &: \quad010\,1^s\,01\,0^s\,101,\\
 2c'-1 &: \quad1000\,1^{s-2}\,0\,111\,0^{s-2}\,10001.
 \end{aligned}
-$$
+```
 
 Expanding the first word gives $96p^2-24p+5$; expanding the second gives
 $288p^2-72p+17$. Reversing their displayed blocks and expanding gives
@@ -327,12 +327,12 @@ Again put $p=2^s$. Now
 
 The corresponding valid central words are
 
-$$
+```math
 \begin{aligned}
 2c-1 &: \quad010\,1^{s-2}\,0111\,0^{s-1}\,101,\\
 2c'-1 &: \quad1000\,1^{s-1}\,01\,0^{s-2}\,10001.
 \end{aligned}
-$$
+```
 
 Their widths are $2s+7$ and $2s+8$, and their values are respectively
 $48p^2-36p+5$ and $144p^2-24p+17$. Reversing them proves the listed
@@ -348,16 +348,16 @@ the existing catalogue separately certifies each seed's finite entry path.
 | Decimal seed | Core and phase correspondence |
 | --- | --- |
 | 22 | $W=01$; first stored phase is $A_{2+m}(W)$ |
-| 77 | $W_0=0001$; first stored phase is $A_{2+m}(W_0)$ |
-| 442 | $E_9$; first stored phase is $A_{4+m}(E_9)$ |
-| 537 | $D_4$; first stored phase is $A_{2+m}(D_4)$ |
-| 775 | $W_1=0010001$; second stored phase is $A_{3+m}(W_1)$ |
+| 77 | $W_0=0001$; first stored phase is $`A_{2+m}(W_0)`$ |
+| 442 | $E_9$; first stored phase is $`A_{4+m}(E_9)`$ |
+| 537 | $D_4$; first stored phase is $`A_{2+m}(D_4)`$ |
+| 775 | $W_1=0010001$; second stored phase is $`A_{3+m}(W_1)`$ |
 
 For the base core `01`, direct evaluation gives
 
-$$
+```math
 F_2(1)=5\quad(101),\qquad F_3(5)=10\quad(1010).
-$$
+```
 
 Thus it satisfies the same finite criterion. The wider constructions are
 not collapsed to this one by the catalogue's existing phase-rotation and
@@ -439,14 +439,14 @@ Several boundaries prevent overgeneralization:
 - This restriction excludes some shells that nevertheless have the same
   four-step return. For example, `01011` maps to the even core `100010`.
   Word normalization gives
-  $A_k(100010)=A_{k+1}(0001)$, and Section 3 then gives
-  $T_2^4(A_k(01011))=A_{k+1}(01011)$. Thus this excluded core is the
+  $`A_k(100010)=A_{k+1}(0001)`$, and Section 3 then gives
+  $`T_2^4(A_k(01011))=A_{k+1}(01011)`$. Thus this excluded core is the
   other even-indexed phase of the $W_0$ block family. The counts above
   must not be read as counts of every possible four-step shell.
 - An image can exceed its proposed width, as in the `11` example above.
 - In the finite grid $0\le s,t\le15$ for
-  $01\,0^s\,10\,1^t\,01$, the criterion succeeds exactly when
-  $s\ge2$ and $t\in\{s-1,s\}$. This is a finite observation;
+  $`01\,0^s\,10\,1^t\,01`$, the criterion succeeds exactly when
+  $s\ge2$ and $`t\in\{s-1,s\}`$. This is a finite observation;
   the document proves sufficiency for those two infinite subfamilies,
   but does not prove their necessity for all $s,t$.
 - The restriction $s\ge2$ in the two run constructions is substantive:

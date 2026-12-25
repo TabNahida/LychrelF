@@ -3,9 +3,9 @@
 Among palindromic cores of widths at most 21, the exact two-core-map
 return occurs in precisely these bases:
 
-$$
+```math
 \boxed{\{2,50,1286\}.}
-$$
+```
 
 This is an exact symbolic classification over all integer bases, with
 no numerical base cutoff. The word width and the palindrome condition
@@ -27,7 +27,7 @@ have the following features when at least one block is present:
 - the word starts with the source core $W$, followed by digit zero;
 - it ends with digit $b-1$, followed by the same source core $W$.
 
-If the whole word were a palindrome, its outer $|W|$ digits would
+If the whole word were a palindrome, its outer $`|W|`$ digits would
 first force $W$ to be a palindrome. The next inward pair would then
 compare zero with $b-1$, which are unequal for $b\ge2$. This is a
 contradiction. The same comparison also excludes ordinary shell padding
@@ -43,41 +43,41 @@ remaining primitive words.
 
 Use the exact folded state
 
-$$
+```math
 (p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)
-$$
+```
 
 from the [symbolic base classifier](parametric-core-base-classification.md).
 The next high core digit is
 
-$$
-\overline x=p-h_L+bh'_L+h'_R-bh_R.                        \tag{1}
-$$
+```math
+\overline x=p-h_L+bh'_L+h'_R-bh_R. \tag{1}
+```
 
 In a palindromic word it must equal the preceding low digit $p$.
 Consequently
 
-$$
+```math
 b(h'_L-h_R)+(h'_R-h_L)=0.
-$$
+```
 
-The second parenthesis lies in $\{-1,0,1\}$, and $b\ge2$. Therefore
+The second parenthesis lies in $`\{-1,0,1\}`$, and $b\ge2$. Therefore
 
-$$
-\boxed{h'_L=h_R,\qquad h'_R=h_L.}                        \tag{2}
-$$
+```math
+\boxed{h'_L=h_R,\qquad h'_R=h_L.} \tag{2}
+```
 
 Conversely, (2) makes (1) exactly $p$. Applying it at every folded
 edge constructs equal mirrored digits throughout the word. Thus this
 is an exact restriction, not a necessary-condition heuristic.
 
-All initial states have $(h_L,h_R)=(1,0)$. Equation (2) makes the
+All initial states have $`(h_L,h_R)=(1,0)`$. Equation (2) makes the
 pair alternate between $(1,0)$ and $(0,1)$ forever. Even-center
-acceptance requires $h'_L=h'_R$, so it is impossible. Hence
+acceptance requires $`h'_L=h'_R`$, so it is impossible. Hence
 
-$$
+```math
 \boxed{\text{Every palindromic exact-return core has odd width.}}
-$$
+```
 
 The last carry pair is fixed at each step, leaving only six free carry
 bits: 64 next-carry choices instead of 256. The remaining digit and
@@ -100,9 +100,9 @@ The only new transition restriction is (2).
 
 At folded depth $d$, the reconstructed palindrome is
 
-$$
+```math
 p_0p_1\cdots p_{d-1}p_dp_{d-1}\cdots p_1p_0,
-$$
+```
 
 with width $2d+1$. The usual odd-center test then decides acceptance.
 Identical states and domains at a fixed depth can be merged, since

@@ -36,19 +36,27 @@ All digit arrays in this document are least significant first. Widths
 and zeros are retained. For an even base `b >= 4`, write a compressed
 word as
 
-$$V=A\,x^L\,B,\qquad |A|=|B|=p,\quad L\ge4,$$
+```math
+V=A\,x^L\,B,\qquad |A|=|B|=p,\quad L\ge4,
+```
 
 where `x^L` denotes L repeated copies of the digit x. This is word
 concatenation, not exponentiation. Its raw word is `W = [1] + V`.
 A continuing compressed map is
 
-$$H=V+R_m(V)+1,\qquad V'=H+R_m(H),\quad |V'|=m+1.$$
+```math
+H=V+R_m(V)+1,\qquad V'=H+R_m(H),\quad |V'|=m+1.
+```
 
 Define the two stable carry bits and the resulting bulk digit by
 
-$$c=\lfloor2x/b\rfloor,\qquad h=2x-(b-1)c,$$
+```math
+c=\lfloor2x/b\rfloor,\qquad h=2x-(b-1)c,
+```
 
-$$d=\lfloor2h/b\rfloor,\qquad T_b(x)=2h-(b-1)d.\tag{1}$$
+```math
+d=\lfloor2h/b\rfloor,\qquad T_b(x)=2h-(b-1)d.\tag{1}
+```
 
 Every quantity in (1) is a legal digit or bit. Because b is even,
 `2x` and `2h` cannot equal the odd critical value `b - 1`. Therefore
@@ -61,7 +69,9 @@ one column in either constant region resets its incoming carry:
 
 Consequently
 
-$$T_b(x)\equiv4x\pmod{b-1}.\tag{2}$$
+```math
+T_b(x)\equiv4x\pmod{b-1}.\tag{2}
+```
 
 The endpoint digits zero and `b - 1` are fixed separately. If
 `0 < x < b - 1`, then `T_b(x)` is the representative of `4x`
@@ -73,8 +83,10 @@ For fixed A, B, and x, continuation is independent of L as long as
 `L >= 4`. If continuation holds, there are flanks A' and B', each of
 width `p + 2` and independent of L, such that
 
-$$\boxed{F_b([1]+A\,x^L\,B)
-=[1]+A'\,T_b(x)^{L-3}\,B'.}\tag{3}$$
+```math
+\boxed{F_b([1]+A\,x^L\,B)
+=[1]+A'\,T_b(x)^{L-3}\,B'.}\tag{3}
+```
 
 Here F is the raw core map, not canonical ordinary reverse-and-add.
 
@@ -82,14 +94,18 @@ To prove (3), number the compressed input columns `0,...,m-1`, with
 `m = 2p + L`. Its constant center occupies `p,...,p+L-1`. The first
 addition reaches stable carry c after column p, so
 
-$$h_i=h\qquad(p+1\le i\le p+L-1).$$
+```math
+h_i=h\qquad(p+1\le i\le p+L-1).
+```
 
 The lowmost central h digit can be exceptional; every subsequent one
 is h. Pairing H with its reversal gives the constant opposite sum
 `2h` at columns `p+1,...,p+L-2`. The second addition reaches stable
 carry d after column `p+1`. Its output digits are therefore
 
-$$v'_i=T_b(x)\qquad(p+2\le i\le p+L-2).$$
+```math
+v'_i=T_b(x)\qquad(p+2\le i\le p+L-2).
+```
 
 This interval has length `L - 3` and is centered in the new width
 `m + 1`: its endpoint indices sum to m. All lower and higher output
@@ -108,7 +124,9 @@ conditions rather than assuming padding is harmless.
 Suppose a checked k-step chain starts with center length `L >= 3k+1`.
 At phase j, its protected center has
 
-$$p_j=p+2j,\qquad L_j=L-3j,\qquad x_j=T_b^j(x).\tag{4}$$
+```math
+p_j=p+2j,\qquad L_j=L-3j,\qquad x_j=T_b^j(x).\tag{4}
+```
 
 Adding any fixed nonnegative E to the initial center length adds
 exactly E copies of x_j at phase j and leaves every displayed flank
@@ -174,34 +192,46 @@ The unexpanded final word has compressed digit-sum residue
 `r = 550` modulo `M = 1633`, final center digit `x = 390`, and width
 `n = 55`. The required `021` residue at raw width n is
 
-$$q(n)=\frac{2(4^{n-2}-1)}3\pmod M.\tag{5}$$
+```math
+q(n)=\frac{2(4^{n-2}-1)}3\pmod M.\tag{5}
+```
 
 Division in (5) is exact before reduction. Here three is also a unit
 modulo M. The order of four modulo M is exactly 385:
 
-$$4^{385}\equiv1\pmod{1633},$$
+```math
+4^{385}\equiv1\pmod{1633},
+```
 
 and reducing 385 by any prime divisor 5, 7, or 11 fails that equality.
 Thus q has period 385. Moreover
 
-$$\gcd(385\cdot390,1633)=1.$$
+```math
+\gcd(385\cdot390,1633)=1.
+```
 
 An insertion of E digits changes the actual residue to `550 + 390E`,
 while the required residue becomes `q(55+E)`. Write
 
-$$E=s+385t,\qquad0\le s<385.$$
+```math
+E=s+385t,\qquad0\le s<385.
+```
 
 For each s, the exact condition is the linear congruence
 
-$$t\equiv
+```math
+t\equiv
 \bigl(q(55+s)-550-390s\bigr)(385\cdot390)^{-1}
-\pmod{1633}.\tag{6}$$
+\pmod{1633}.\tag{6}
+```
 
 There is one solution class for each s. Evaluating these 385 finite
 congruences gives the smallest nonnegative insertion **E = 1574**, with
 `s = 34` and `t = 4`. In particular,
 
-$$550+390\cdot1574\equiv q(1629)\equiv402\pmod{1633}.\tag{7}$$
+```math
+550+390\cdot1574\equiv q(1629)\equiv402\pmod{1633}.\tag{7}
+```
 
 This is a finite arithmetic classification of insertion lengths, not a
 trajectory search. The minimality claim concerns only this explicit
@@ -209,12 +239,16 @@ constant-center family and this fixed small chain.
 
 The period of the complete matching condition is
 
-$$Q=385\cdot1633=628705.$$
+```math
+Q=385\cdot1633=628705.
+```
 
 Therefore every insertion `E_j = 1574 + 628705j`, `j >= 0`, gives an
 exact eleven-step chain ending at width
 
-$$n_j=1629+628705j.\tag{8}$$
+```math
+n_j=1629+628705j.\tag{8}
+```
 
 Its final protected center is `390^(1578+628705j)`. All final flanks
 remain identical, so every family member has decision depth three and

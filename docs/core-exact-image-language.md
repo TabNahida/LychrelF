@@ -3,7 +3,7 @@
 ## 1. Results and scope
 
 The earlier [four-state language](core-image-language.md) recognizes
-fixed-width values $H_n(z)=z+R_n(z)+1<b^n$. It remembers only the
+fixed-width values $`H_n(z)=z+R_n(z)+1<b^n`$. It remembers only the
 second addition in the core map. Remembering the first addition gives
 an **exact** description of normalized core-map images, uniformly in
 the word width and without fixing a return period.
@@ -12,11 +12,11 @@ The description has at most 64 subset states and exact center rules.
 There is also a finite padding theorem. For every word $W$, including
 leading zeros, the following statements are equivalent in an even base:
 
-$$
+```math
 \exists s\ge0,\ E^s(W)\in\operatorname{im}F
 \quad\Longleftrightarrow\quad
-E^3(W)\in\operatorname{im}F.                         \tag{1}
-$$
+E^3(W)\in\operatorname{im}F. \tag{1}
+```
 
 For odd bases, replace $E^3$ by $E$. Here
 $E(W)=(b-1)W0$ and every use of $F$ requires both intermediate widths
@@ -33,9 +33,9 @@ the earlier normalized endpoint test and the base-plus-one checksum.
 Using the stronger necessary language, the explicitly capped
 radius-five experiment completed in bases 14, 20, 24, and 36:
 
-$$
-\boxed{F^{10}(W)\ne E^5(W)\quad\text{at every core width}.}       \tag{2}
-$$
+```math
+\boxed{F^{10}(W)\ne E^5(W)\quad\text{at every core width}.} \tag{2}
+```
 
 This excludes twenty-step ordinary reverse-add returns inside the
 existing shell-core architecture. Together with the prior radii one
@@ -48,26 +48,26 @@ general Lychrel numbers in these bases.
 ## 2. Rewriting both additions without a signed offset
 
 For an input core $w$ of width $\ell$, put $n=\ell+1$, $B=b^n$,
-and $c=b^\ell-1-w$. Regard $c$ as a width-$n$ word with a leading
+and $c=b^\ell-1-w$. Regard $c$ as a width-$`n`$ word with a leading
 zero. The exact complement calculation gives
 
-$$
+```math
 t=c+R_n(c)+1,
 \qquad z=B-1-t,
-\qquad F(w)=z+R_n(z)+1.                              \tag{3}
-$$
+\qquad F(w)=z+R_n(z)+1. \tag{3}
+```
 
-Indeed $R_n(c)=bR_\ell(c)$, and substituting the digitwise complement
+Indeed $`R_n(c)=bR_\ell(c)`$, and substituting the digitwise complement
 of $w$ gives
 
-$$
+```math
 B-1-t=w+bR_\ell(w)+b-1-b^\ell.
-$$
+```
 
-The first quantity in (3) is at least one. Requiring $t<B$ is exactly
-the original condition $0\le z<B$. Requiring the second incremented
+The first quantity in (3) is at least one. Requiring $`t<B`$ is exactly
+the original condition $`0\le z<B`$. Requiring the second incremented
 addition not to overflow is exactly the remaining F-domain condition.
-Thus a raw F preimage is equivalent to a pair of width-$n$ H additions
+Thus a raw F preimage is equivalent to a pair of width-$`n`$ H additions
 with a digitwise complement between them, and with the original
 $c$ having top digit zero. Both additions have exterior carries
 $(1,0)$.
@@ -79,38 +79,38 @@ path by the earlier H recognizer. At one radial pair, let its carries
 be $(\alpha,\beta)$ outside and $(\alpha',\beta')$ inside, and let
 the output digits be $l,h$. The intermediate pair sum is
 
-$$
-S=z_l+z_h=l-\alpha+b\alpha'.                        \tag{4}
-$$
+```math
+S=z_l+z_h=l-\alpha+b\alpha'. \tag{4}
+```
 
 Now retain a possible first-addition carry pair $(a,c)$, and try an
 inner pair $(a',c')$. Let $T$ be the sum of the two original input
-digits in $c$. Because $t_l=b-1-z_l$ and $t_h=b-1-z_h$,
+digits in $c$. Because $`t_l=b-1-z_l`$ and $`t_h=b-1-z_h`$,
 
-$$
+```math
 t_l=T+a-ba',\qquad t_h=T+c'-bc.
-$$
+```
 
 Subtracting gives
 
-$$
-\Delta=z_l-z_h=c'+ba'-a-bc.                         \tag{5}
-$$
+```math
+\Delta=z_l-z_h=c'+ba'-a-bc. \tag{5}
+```
 
 Consequently every possible local transition is determined exactly by
 
-$$
+```math
 z_l=\frac{S+\Delta}{2},\qquad
 z_h=\frac{S-\Delta}{2},\qquad
-T=b-1-z_l-a+ba'.                                    \tag{6}
-$$
+T=b-1-z_l-a+ba'. \tag{6}
+```
 
 Accept this local choice precisely when the halves are integers,
-$0\le z_l,z_h<b$, and $0\le T\le2b-2$. There are only four
+$`0\le z_l,z_h<b`$, and $0\le T\le2b-2$. There are only four
 possible inner carry pairs to test for each outer carry pair.
 
 These conditions are sufficient: every integer $T$ in the permitted
-range is the sum of two base-$b$ digits, and substituting (6) reproduces
+range is the sum of two base-$`b`$ digits, and substituting (6) reproduces
 both columns of the first addition. Carries shared with neighboring
 pairs are exactly the stored state. No additional cross-pair condition
 is omitted.
@@ -129,9 +129,9 @@ the original top digit of $c$ is zero, so require $T\le b-1$ and
 give the transition multiplicity one. At every subsequent pair, the
 number of original digit choices is
 
-$$
-C_b(T)=\min(T,b-1)-\max(0,T-b+1)+1.                 \tag{7}
-$$
+```math
+C_b(T)=\min(T,b-1)-\max(0,T-b+1)+1. \tag{7}
+```
 
 Propagate counts over the four first-layer carry states, multiplying
 by (7) and summing alternative paths. This counts original F inputs,
@@ -143,16 +143,16 @@ first-layer state must also be diagonal: $(0,0)$ or $(1,1)$.
 
 At an odd output center digit $d$, first require
 
-$$
+```math
 z_{\rm mid}=\frac{d-\alpha+b\beta}{2}\in\{0,\ldots,b-1\}.
-$$
+```
 
-Put $t_{\rm mid}=b-1-z_{\rm mid}$. For a first-layer state $(a,c)$,
+Put $`t_{\rm mid}=b-1-z_{\rm mid}`$. For a first-layer state $(a,c)$,
 the original center exists precisely when
 
-$$
-\frac{t_{\rm mid}-a+bc}{2}\in\{0,\ldots,b-1\}.      \tag{8}
-$$
+```math
+\frac{t_{\rm mid}-a+bc}{2}\in\{0,\ldots,b-1\}. \tag{8}
+```
 
 It is then unique. In the raw width-one case, this original center
 must additionally be zero because it is the padded leading digit.
@@ -187,19 +187,19 @@ At the *first* padding pair, the original high-zero restriction
 $T\le b-1$ must still be imposed. Starting from 10, its possible
 inner states are
 
-$$
+```math
 \{00,10\}\quad(b\text{ even}),\qquad
 \{01,10\}\quad(b\text{ odd}).
-$$
+```
 
 For even bases the successive subsets are therefore
 
-$$
+```math
 \{00,10\}\ \longrightarrow\ \{00,01,10\}
-\ \longrightarrow\ \{00,01,10,11\},               \tag{9}
-$$
+\ \longrightarrow\ \{00,01,10,11\}, \tag{9}
+```
 
-and the last subset is fixed by the table. In odd bases, $\{01,10\}$
+and the last subset is fixed by the table. In odd bases, $`\{01,10\}`$
 is already fixed after the first pair.
 
 Each displayed state is realized by an actual local digit choice, not
@@ -234,19 +234,19 @@ The complete carry-subset exploration exposed the width-six word
 Reading it from outside inward gives output pairs $(1,0),(0,0),(1,1)$.
 The forced second-layer carry path is
 
-$$
+```math
 10\longrightarrow00\longrightarrow00\longrightarrow00,
-$$
+```
 
 with intermediate sums $S=0,0,1$. Its H multiplicity is
-$C_b(0)C_b(0)C_b(1)=2$. In every even base the first-layer subsets are
+$`C_b(0)C_b(0)C_b(1)=2`$. In every even base the first-layer subsets are
 
-$$
+```math
 \{00,01,10,11\}
 \xrightarrow{S=0}\{00,01,11\}
 \xrightarrow{S=0}\{00,11\}
-\xrightarrow{S=1}\{01,10\}.                        \tag{10}
-$$
+\xrightarrow{S=1}\{01,10\}. \tag{10}
+```
 
 There is no diagonal state at the even center, so the exact image
 rejects. The word is already normalized, has leading digit zero and

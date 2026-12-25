@@ -23,20 +23,20 @@ P = P2KB4FJD       Q = CJG5AK2O
 ```
 
 Here the symbol $P$ for the whole outer word is distinguished from the
-single base-26 digit `P`. The widths are $|U|=|P|=|Q|=8$, $|V|=7$.
+single base-26 digit `P`. The widths are $`|U|=|P|=|Q|=8`$, $`|V|=7`$.
 Writing $M=25$ for the maximum digit, the stored phases are
 
-$$
+```math
 \begin{aligned}
 A_k&=U\,M^k\,(6E7)\,0^k\,V,\\
 H_k&=P\,0^{k-1}\,(6KL6)\,M^{k-1}\,Q,\\
 C_k&=U\,M^k\,(DGFD)\,0^k\,V,\\
 J_k&=P\,0^{k-1}\,(D373C)\,M^{k-1}\,Q.
 \end{aligned}
-$$
+```
 
 The catalogue uses $k=3+m$, $m\ge0$, and the fourth transition is
-$J_k\to A_{k+1}$. The calculations below prove these word transitions
+$`J_k\to A_{k+1}`$. The calculations below prove these word transitions
 already for $k\ge1$. Empty repeated blocks at $k=1$ are allowed in words;
 the stored canonical affine-run schema may need a larger parameter origin.
 
@@ -46,92 +46,92 @@ For a general base $b\ge2$, let $M=b-1$, and fix words $U,V$ with widths
 $a,a-1$. Their values are $u,v$, and reversals always retain the specified
 width. Put
 
-$$
+```math
 C=b^{a-1},\quad D=b^a=bC,\quad q=b^k,\quad B=b^\ell.
-$$
+```
 
 A core $W$ has width $\ell$ and value $w$; let
 $r=\operatorname{rev}_{b,\ell}(w)$. Define
 
-$$
+```math
 A_k(W)=U\,M^k\,W\,0^k\,V.
-$$
+```
 
 Concatenation and reversal give, respectively,
 
-$$
+```math
 \begin{aligned}
 A_k(W)&=(u+1)BCq^2+(w-B)Cq+v,\\
 R_b(A_k(W))&=\operatorname{rev}_{b,a-1}(v)BDq^2
                     +(r+1)Dq+\operatorname{rev}_{b,a}(u)-D.
 \end{aligned}
-$$
+```
 
 The constant $-D$ comes from the reversed maximum-digit run and must not
 be omitted. Introduce outer values
 
-$$
+```math
 p=u+1+b\operatorname{rev}_{b,a-1}(v),\qquad
 t=v+\operatorname{rev}_{b,a}(u).
-$$
+```
 
-Require that $p$ is a canonical width-$a$ word and $0\le t<D$. Let $P,Q$
-be their width-$a$ words. Define the central value
+Require that $p$ is a canonical width-$`a`$ word and $`0\le t<D`$. Let $P,Q$
+be their width-$`a`$ words. Define the central value
 
-$$
+```math
 z=w-B+br+b-1.
-$$
+```
 
-If $0\le z<bB$, let $Z$ be its width-$(\ell+1)$ word. Then the first
+If $`0\le z<bB`$, let $Z$ be its width-$`(\ell+1)`$ word. Then the first
 sum is exactly
 
-$$
+```math
 H_k(W)=P\,0^{k-1}\,Z\,M^{k-1}\,Q,
-$$
+```
 
 because
 
-$$
+```math
 H_k(W)=pBCq^2+(z+1)Cq+t-D.
-$$
+```
 
 The reversal of this full word is
 
-$$
+```math
 R_b(H_k(W))=
   (\operatorname{rev}_{b,a}(t)+1)BCq^2
  +(\operatorname{rev}_{b,\ell+1}(z)-bB)Cq
  +\operatorname{rev}_{b,a}(p).
-$$
+```
 
 Suppose the outer words satisfy two further equations:
 
-$$
+```math
 \boxed{
 \begin{aligned}
 p+\operatorname{rev}_{b,a}(t)+1&=b(u+1),\\
 \operatorname{rev}_{b,a}(p)+\operatorname{rev}_{b,a}(u)&=D.
 \end{aligned}}
-$$
+```
 
 The constant term of $H+R(H)$ is then $v$, and its leading coefficient
 is $(u+1)bBC$. Thus the exact two-step core map is
 
-$$
+```math
 \boxed{
 \begin{aligned}
 z&=w-b^\ell+b\operatorname{rev}_{b,\ell}(w)+b-1,\\
 F_{b,\ell}(w)&=z+1+\operatorname{rev}_{b,\ell+1}(z).
 \end{aligned}}
-$$
+```
 
 When $z$ and $F_{b,\ell}(w)$ both fit width $\ell+1$,
 
-$$
+```math
 T_b^2(A_k(W))=A_k(W'),
-$$
+```
 
-where $W'$ is the width-$(\ell+1)$ word of the image. Neither leading
+where $W'$ is the width-$`(\ell+1)`$ word of the image. Neither leading
 zeros nor terminal zeros of a core may be discarded. Both are internal
 digits in the full numeral.
 
@@ -139,16 +139,16 @@ digits in the full numeral.
 
 If two successive map applications are defined and
 
-$$
+```math
 F_{b,\ell+1}(F_{b,\ell}(w))=b((b-1)B+w),
-$$
+```
 
-the final width-$(\ell+2)$ core is $MW0$. Consequently
+the final width-$`(\ell+2)`$ core is $MW0$. Consequently
 
-$$
+```math
 A_k(MW0)=A_{k+1}(W),\qquad
 T_b^4(A_k(W))=A_{k+1}(W).
-$$
+```
 
 For the base-26 outer words, all $A$ phases start with `1` and end with
 `N`, while all $H$ phases start with `P` and end with `O`. These endpoint
@@ -170,14 +170,14 @@ The four outer values are
 
 Here $D=26^8=208,827,064,576$. Direct fixed-width reversal verifies
 
-$$
+```math
 \begin{aligned}
 u+1+26\operatorname{rev}_{26,7}(v)&=201655821159=p,\\
 v+\operatorname{rev}_{26,8}(u)&=102443698108=t,\\
 p+\operatorname{rev}_{26,8}(t)+1&=395279393418=26(u+1),\\
 \operatorname{rev}_{26,8}(p)+\operatorname{rev}_{26,8}(u)&=208827064576=D.
 \end{aligned}
-$$
+```
 
 The core calculation is small despite the large outer values:
 
@@ -193,16 +193,16 @@ all four transitions and the proof for arbitrary $k\ge1$.
 
 There is also a shorter *entry core*, with the same eventual tail:
 
-$$
+```math
 2\longmapsto34\longmapsto6E7
-$$
+```
 
 under the two-step core map. The corresponding odd-phase central words
 are `21` and `373`. Thus
 
-$$
+```math
 A_k(2)\to H_k(2)\to A_k(34)\to H_k(34)\to A_k(6E7).
-$$
+```
 
 Every phase has the same unequal endpoint witnesses, so $A_k(2)$ is
 also Lychrel for $k\ge1$. This shortens the displayed starting word by
@@ -219,66 +219,66 @@ $\operatorname{rev}_{b,a}(u)$ is nonzero. Subtracting that reversal from
 $D$ has no cascading borrow at its final position. Reversing the result
 therefore gives
 
-$$
+```math
 p=D+C-1-u.
-$$
+```
 
 Combining this with the definition of $p$ yields
 
-$$
+```math
 2u+b\operatorname{rev}_{b,a-1}(v)=D+C-2.
-$$
+```
 
 In particular,
 
-$$
+```math
 2(u+1)\equiv0\pmod b.
-$$
+```
 
 For an even base, the last digit of $u$ must be $b/2-1$ or $b-1$.
 For an odd base it must be $b-1$. These are necessary restrictions, not
 sufficient outer constructions.
 
-Now consider the ordinary width-$a$ addition
+Now consider the ordinary width-$`a`$ addition
 
-$$
+```math
 t=v+\operatorname{rev}_{b,a}(u).
-$$
+```
 
-Let $d_0=0,d_1,\ldots,d_a=0$ be its carries, counted from the least
+Let $`d_0=0,d_1,\ldots,d_a=0`$ be its carries, counted from the least
 significant column. Each $d_j$ is zero or one; the last is zero because
-$t<D$. Define
+$`t<D`$. Define
 
-$$
+```math
 \delta=\sum_{j=1}^{a-1}d_jb^{a-1-j}.
-$$
+```
 
 Reversing each output column changes the carry contribution by
 
-$$
+```math
 \sum_{j=1}^{a-1}d_j(b^{a-1-j}-b^{a+1-j})
 =-(b^2-1)\delta.
-$$
+```
 
 Thus reversal of this addition is exactly
 
-$$
+```math
 \operatorname{rev}_{b,a}(t)
 =b\operatorname{rev}_{b,a-1}(v)+u-(b^2-1)\delta.
-$$
+```
 
 Substitute this into $p+\operatorname{rev}(t)+1=b(u+1)$ and use
 $2u+b\operatorname{rev}(v)=D+C-2$. Collecting terms gives
 
-$$
+```math
 \boxed{(b+2)(u+1)=2(D+C)-(b^2-1)\delta.}
-$$
+```
 
-For every binary word $(d_1,\ldots,d_{a-1})$, this equation proposes at
+For every binary word $`(d_1,\ldots,d_{a-1})`$, this equation proposes at
 most one $u$. A complete enumeration at that width is therefore:
 
 1. Compute $\delta$ and the proposed $u$; reject a nonintegral quotient
-   or a noncanonical width-$a$ value.
+   or a noncanonical width-$`a`$ value.
 2. Set $p=D+C-1-u$ and
    $v=\operatorname{rev}_{b,a-1}((p-u-1)/b)$, requiring exact division
    and the stated width.
@@ -298,28 +298,28 @@ Digit reversal preserves residues modulo $b-1$, even with fixed leading
 zeros. Reduce the outer equations modulo $b-1$. From
 $p+u=D+C-1$ one obtains
 
-$$
+```math
 p+u\equiv1.
-$$
+```
 
 From $p=u+1+b\operatorname{rev}(v)$ one obtains
 
-$$
+```math
 2u+v\equiv0.
-$$
+```
 
 Finally, $t=v+\operatorname{rev}(u)$ and
 $p+\operatorname{rev}(t)+1=b(u+1)$ imply
 
-$$
+```math
 p+v\equiv0,\qquad v\equiv u-1.
-$$
+```
 
 Combining these congruences proves
 
-$$
+```math
 \boxed{3u\equiv1\pmod{b-1}.}
-$$
+```
 
 Therefore **no outer shell of this precise type exists whenever
 $b\equiv1\pmod3$**, at any width. In particular, this rules out base ten
@@ -365,9 +365,9 @@ There are no accepted outer shells at widths 2 through 7, and exactly one
 at each width 8 through 16. The width-eight carry word is `0101100`.
 Each longer accepted record in this range is just
 
-$$
+```math
 (U M^j,\;0^jV,\;P0^j,\;M^jQ),\qquad j=a-8.
-$$
+```
 
 This padding does not change the family: its $A_k(W)$ equals the original
 $A_{k+j}(W)$. It is not a new independent outer parameter.

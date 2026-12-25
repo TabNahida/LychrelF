@@ -33,9 +33,9 @@ in the constant denominator cannot be cleared this way and is rejected.
 After normalization, all denominators divide B-1. Since Q=B^k is one
 modulo every such denominator,
 
-$$
+```math
 P(B^k)-P(1)\in\mathbb Z.
-$$
+```
 
 Thus P(1) being an integer is necessary and sufficient for integrality
 at every k on this normalized progression. A failed test is a rejection
@@ -52,28 +52,28 @@ greater than one.
 
 Start with e_0=0. For i=0,...,d-1, define C_i=a_i-e_i and choose
 
-$$
+```math
 e_{i+1}=
 \begin{cases}
 \{-C_i\},&C_i\notin\mathbb Z,\\
 0,&C_i\in\mathbb Z,\ C_i\ge0,\\
 1,&C_i\in\mathbb Z,\ C_i<0.
-\end{cases}                                                   \tag{1}
-$$
+\end{cases} \tag{1}
+```
 
 Here braces denote fractional part in [0,1). In every case
 C_i+e_{i+1} is an integer. Also 0<=e_{i+1}<=1, with denominator dividing
 B-1. Put
 
-$$
+```math
 L_i(q)=e_{i+1}q+C_i,\qquad H=a_d-e_d.
-$$
+```
 
 Expanding and cancelling the adjacent carries proves
 
-$$
-P(q)=Hq^d+\sum_{i=0}^{d-1}L_i(q)q^i.                         \tag{2}
-$$
+```math
+P(q)=Hq^d+\sum_{i=0}^{d-1}L_i(q)q^i. \tag{2}
+```
 
 The high block H is integral: iterating (1) gives
 e_d=-sum_{i<d}a_i modulo one, so H=P(1) modulo one. Normalization
@@ -90,29 +90,29 @@ base-b digits. Zero and maximum blocks are included.
 
 Consider L(q)=lambda*q+C with lambda from (1). Define
 
-$$
+```math
 t=(B-1)\lambda,\qquad m=\lambda+C\in\mathbb Z.
-$$
+```
 
 The integer t lies between zero and B-1 and is an h-digit base-b word,
 padded with leading zeros when necessary. Then
 
-$$
-L(B^k)=t\frac{B^k-1}{B-1}+m.                               \tag{3}
-$$
+```math
+L(B^k)=t\frac{B^k-1}{B-1}+m. \tag{3}
+```
 
 Choose the least r>=0 such that
 
-$$
-0\le X_r=\lambda B^r+C<B^r.                                \tag{4}
-$$
+```math
+0\le X_r=\lambda B^r+C<B^r. \tag{4}
+```
 
 This X_r is integral. For every k>=r, equation (3) has the fixed-width
 digit decomposition
 
-$$
-L(B^k)=[t]^{k-r}[X_r]_{hr}.                               \tag{5}
-$$
+```math
+L(B^k)=[t]^{k-r}[X_r]_{hr}. \tag{5}
+```
 
 The right side concatenates k-r copies of the h-digit word t and an
 hr-digit tail X_r. Equation (4) verifies the tail; the recurrence
@@ -122,18 +122,18 @@ is permitted when r=0.
 Let t*=R_{b,h}(t) and x*=R_{b,hr}(X_r), using fixed-width reversals.
 Reversing the word in (5) gives
 
-$$
+```math
 R_{b,hk}(L(B^k))
 =x^* B^{k-r}+t^*\frac{B^{k-r}-1}{B-1}
-=\alpha q+\beta,                                          \tag{6}
-$$
+=\alpha q+\beta, \tag{6}
+```
 
 where
 
-$$
+```math
 \boxed{\alpha=\frac{x^*+t^*/(B-1)}{B^r},\qquad
-       \beta=-\frac{t^*}{B-1}.}                            \tag{7}
-$$
+       \beta=-\frac{t^*}{B-1}.} \tag{7}
+```
 
 This single formula includes lambda=0 and lambda=1, negative finite
 perturbations, zero tails, and words beginning with zeros. There is no
@@ -145,20 +145,21 @@ Let H have u canonical base-b digits, and let R_b(H) be its reversal.
 For the low-first blocks in (2), obtain (alpha_i,beta_i) from (7).
 Reversing the block order gives
 
-$$
+```math
 R_b(P(q))
 =b^u\sum_{i=0}^{d-1}(\alpha_iq+\beta_i)q^{d-1-i}+R_b(H).
-$$
+```
 
 Consequently the reversed coefficients, in decreasing power order, are
 
-$$
+```math
 \begin{aligned}
 r_d&=b^u\alpha_0,\\
 r_{d-i}&=b^u(\alpha_i+\beta_{i-1}),\quad1\le i<d,\\
-r_0&=b^u\beta_{d-1}+R_b(H).                                \tag{8}
+r_0&=b^u\beta_{d-1}+R_b(H).
 \end{aligned}
-$$
+\tag{8}
+```
 
 The common local domain is k>=max r_i. Every coefficient denominator
 in (8) again divides (B-1) times a power of B, and the constant
@@ -168,16 +169,16 @@ both from the digit identity and from Section 2.
 
 For example, in base ten with h=2,
 
-$$
+```math
 P(q)=q^2+\frac{12}{99}(q-1),\qquad q=100^k
-$$
+```
 
 has low block consisting of k copies of 12 and a zero block above it.
 Its exact reversal is
 
-$$
+```math
 R_{10}(P(q))=\frac{210}{99}(q^2-q)+1.
-$$
+```
 
 The numerator 21 comes from reversing the two-digit word 12. Reversing
 base-100 digits instead would incorrectly retain 12. For the word 01,
@@ -212,9 +213,9 @@ period obtained at h=2 with the same family sampled at h=1.
 
 The first experiment checks templates
 
-$$
+```math
 u\,U^k\,v\,V^k\,z,
-$$
+```
 
 in bases 3,4,6,10,14, with both repeated words of width h=1 or h=2.
 The leading digit u is 1 or b-1, the middle digit v is in the distinct
@@ -228,10 +229,10 @@ Each unique polynomial receives at most 32 exact transitions.
 
 Writing alpha=U/(B-1), gamma=V/(B-1), direct concatenation gives
 
-$$
+```math
 P(q)=b^2(u+\alpha)q^2
-+b(v-b\alpha+\gamma)q+z-b\gamma.                            \tag{9}
-$$
++b(v-b\alpha+\gamma)q+z-b\gamma. \tag{9}
+```
 
 This is the input construction, rather than an interpolation from words.
 
@@ -240,9 +241,9 @@ The search covers 7,804 unique templates and independently compares
 final common parameter bounds. Four certify, all in base four.
 Each enters **exactly** the polynomial
 
-$$
+```math
 A(q)=320q^2-20q
-$$
+```
 
 after two steps. This is the previously proved
 [power-of-two family](power-of-two-family.md), with no coefficient

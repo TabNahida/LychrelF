@@ -76,11 +76,11 @@ All possibilities, with integer h,k, are as follows:
 
 For a=1, z=(u-1)/2; for a=0, z=(u+b)/2. These give respectively
 (h+k,3h+k+2) in the first row and (k,2h+k+2) in the second.
-Every expression is integral. The final carry is F=0 when T<m and
-F=1 when T>=m. For each of the16 choices of c,a,e,F, the checker
+Every expression is integral. The final carry is $F=0$ when $`T<m`$ and
+$F=1$ when $T\ge m$. For each of the 16 choices of $c,a,e,F$, the checker
 forms its exact linear domain in h,k. To prove a digit inequality
 D>=0, it appends D<=-1 and eliminates both rational variables. The
-result is inconsistent in all224 digit-bound checks. Rational
+result is inconsistent in all 224 digit-bound checks. Rational
 infeasibility proves integer infeasibility, so no lattice points or
 unbounded parameter tails are omitted.
 

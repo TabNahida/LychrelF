@@ -17,13 +17,13 @@ mean repetition. No claim of mathematical novelty is made.
 ## 1. The exact minimum bulk period
 
 Let the base be $b\ge3$, write $n=b-1$, and let the common interior digit
-be $d\in\{1,\ldots,b-2\}$. Away from a bounded number of end positions,
+be $`d\in\{1,\ldots,b-2\}`$. Away from a bounded number of end positions,
 each digit is added to another copy of $d$. The carry recurrence is
 
-$$
+```math
 c_{i+1}=\left\lfloor\frac{2d+c_i}{b}\right\rfloor,
 \qquad e_i=2d+c_i-bc_{i+1}.
-$$
+```
 
 If $2d\le b-2$, the carry becomes zero after at most one position and
 the interior output digit is $2d$. If $2d\ge b$, the carry becomes one
@@ -34,30 +34,30 @@ zero or $b-1$ interiors.
 For a cycle that stays within equal, nonextreme interiors, the exceptional
 case is excluded. Its bulk digits therefore obey
 
-$$
+```math
 d_j\equiv 2^j d\pmod n.
-$$
+```
 
 Put
 
-$$
+```math
 g=\gcd(d,n),\qquad M=\frac ng.
-$$
+```
 
 A return after $p$ steps is possible precisely at the level of bulk digits
 when
 
-$$
+```math
 (2^p-1)d\equiv0\pmod n
-\quad\Longleftrightarrow\quad M\mid 2^p-1.                       \tag{1}
-$$
+\quad\Longleftrightarrow\quad M\mid 2^p-1. \tag{1}
+```
 
 Thus $M$ must be odd. Conversely, if $M$ is odd, multiplication by two is
 invertible modulo $M$, and its exact multiplicative order exists:
 
-$$
-\boxed{p_{\mathrm{bulk}}=\operatorname{ord}_M(2).}                 \tag{2}
-$$
+```math
+\boxed{p_{\mathrm{bulk}}=\operatorname{ord}_M(2).} \tag{2}
+```
 
 Every period of a full template cycle must be a multiple of (2). Its
 finite ends, core, carries, and run-length increments still have to close;
@@ -65,7 +65,7 @@ finite ends, core, carries, and run-length increments still have to close;
 
 There is no hidden boundary problem in the converse. A cyclic nonzero
 bulk orbit cannot reach residue zero: that would require the odd integer
-$M>1$ to divide a power of two. Nor can it reach the exceptional digit
+$`M>1`$ to divide a power of two. Nor can it reach the exceptional digit
 $(b-1)/2$, since its next residue would be zero. Therefore the modular
 orbit consists entirely of valid nonextreme digits and agrees with the
 interior carry rule at every phase.
@@ -89,12 +89,12 @@ For a noncyclic starting digit, write its reduced modulus as
 $M=2^a r$, with $r$ odd. Repeated doubling removes exactly one remaining
 factor of two from this reduced modulus at each step. After exactly $a$
 doublings, the residue either reaches zero when $r=1$, or enters a nonzero
-cycle of period $\operatorname{ord}_r(2)$ when $r>1$.
+cycle of period $\operatorname{ord}_r(2)$ when $`r>1`$.
 
 When $r=1$, the immediately preceding bulk digit is $(b-1)/2$; that is
 the carry-propagation boundary, not a claim that the actual numeral becomes
 zero. At that point the simple nonextreme-digit dynamics ceases to apply.
-When $r>1$, the transient can lead to a valid nonextreme bulk cycle, but
+When $`r>1`$, the transient can lead to a valid nonextreme bulk cycle, but
 the present search deliberately starts at cyclic bulk digits only. This
 restriction can miss a short transient template whose eventual phase has
 longer fixed words.
@@ -103,9 +103,9 @@ longer fixed words.
 
 The same argument applies to a word
 
-$$
+```math
 U\,d^k\,Z
-$$
+```
 
 with fixed finite words $U,Z$. As $k$ increases, all but a bounded number
 of positions in the growing run reflect into that same run. The interior
@@ -113,9 +113,9 @@ pair sum is again $2d$, and equations (1)–(2) follow unchanged.
 
 For two runs, the corresponding template is
 
-$$
+```math
 U\,d^k\,V\,d^k\,Z.
-$$
+```
 
 Its two reflected growing intervals may have fixed offsets, but arbitrarily
 long paired interiors remain after removing a bounded number of positions
@@ -159,9 +159,9 @@ closed bulk cycle with minimum bulk period at most 24. In this range the
 largest such period is twelve. Two classes are enumerated:
 
 1. **One run:** $U d^k Z$, where each fixed end is empty or has width one
-   or two. Its alphabet is the set $\{0,1,b-1,d,b-1-d\}$. A nonempty $U$
+   or two. Its alphabet is the set $`\{0,1,b-1,d,b-1-d\}`$. A nonempty $U$
    starts nonzero and ends in a digit other than $d$; a nonempty $Z$ starts
-   with a digit other than $d$. Empty $U$ is valid because $d>0$.
+   with a digit other than $d$. Empty $U$ is valid because $`d>0`$.
 2. **Two runs:** $u d^k v d^k z$, where $u$ is any single nonzero digit,
    $z$ is any single digit, and $v$ is any single digit other than $d$.
    The exclusion $v\ne d$ keeps two separate growing runs. Either outer
@@ -243,9 +243,9 @@ evidence but cannot support a broad nonexistence claim.
 
 For example, the decimal template
 
-$$
+```math
 8\,1^{32+m}\,9
-$$
+```
 
 has 24 certified nonpalindromic symbolic transitions in the saved trace.
 It has no recorded recurrence certificate. The finite trace must not be

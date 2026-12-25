@@ -7,7 +7,9 @@ Keep the two-anchor insertion family of
 `00001100` loops and m additional terminal `11110000` loops on the
 base-52866 backbone. Its center residual is
 
-$$R(n,m,B)=\frac{C_{n,m}B+D_{n,m}}{262144\,4^{n+m}}.$$
+```math
+R(n,m,B)=\frac{C_{n,m}B+D_{n,m}}{262144\,4^{n+m}}.
+```
 
 The letter B denotes the numeral base in this note; b_n below is a
 recurrence coordinate. The following statement has no repetition cap:
@@ -22,8 +24,10 @@ Lychrel family, classify all bases, or exclude all joint insertions.
 Together with the earlier results, any additional accepting pair must
 lie in the still unresolved off-diagonal region
 
-$$n,m\ge3,\quad n\ne m,\quad n\equiv0\text{ or }2\pmod3,
-\quad B\equiv n\pmod3.$$
+```math
+n,m\ge3,\quad n\ne m,\quad n\equiv0\text{ or }2\pmod3,
+\quad B\equiv n\pmod3.
+```
 
 The proof consists of a uniform integer divisor bound, ten complete
 finite modular orbits, and an all-index 3-adic lifting argument. Finite
@@ -35,8 +39,10 @@ infinite conclusion.
 The inherited joint coefficient recurrences, for either X=C or X=D,
 are
 
-$$X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\qquad
-X_{n,m+2}=-7X_{n,m+1}-16X_{n,m}.$$
+```math
+X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\qquad
+X_{n,m+2}=-7X_{n,m+1}-16X_{n,m}.
+```
 
 Their initial rectangle is
 
@@ -62,13 +68,17 @@ excluded and, in every remaining case, C is coprime to three.
 
 Set S=4^n and
 
-$$a_0=0,\quad b_0=1,\qquad a_{n+1}=b_n-7a_n,
-\quad b_{n+1}=-16a_n.$$
+```math
+a_0=0,\quad b_0=1,\qquad a_{n+1}=b_n-7a_n,
+\quad b_{n+1}=-16a_n.
+```
 
 For H=[[-3,-2],[2,-4]], its quadratic identity gives
 `H^n=a_n H+b_n I`. Taking determinants proves the exact conic
 
-$$b_n^2-7a_nb_n+16a_n^2=S^2.\tag{1}$$
+```math
+b_n^2-7a_nb_n+16a_n^2=S^2.\tag{1}
+```
 
 The four inherited coefficient forms in coordinates (S,a_n,b_n) are
 
@@ -83,7 +93,9 @@ They satisfy the n-recurrence because its characteristic polynomial is
 `(x-4)(x^2+7x+16)`, and the three initial values fix each form uniquely.
 The m-recurrence gives
 
-$$X_{n,m}=a_m X_{n,1}+b_m X_{n,0}.$$
+```math
+X_{n,m}=a_m X_{n,1}+b_m X_{n,0}.
+```
 
 Consequently, on the entire diagonal and in the quadratic coordinate
 order `(S^2, S*a, S*b, a^2, a*b, b^2)`, the coefficient rows are
@@ -108,7 +120,9 @@ Writing P(x)=(x^2-17x+256)(x^2+28x+256), exact matrix
 multiplication verifies `ell_C P(T)=ell_D P(T)=0`. It follows that,
 for all n, either diagonal coefficient obeys
 
-$$X_{n+4}=-11X_{n+3}-36X_{n+2}-2816X_{n+1}-65536X_n.\tag{2}$$
+```math
+X_{n+4}=-11X_{n+3}-36X_{n+2}-2816X_{n+1}-65536X_n.\tag{2}
+```
 
 This is an operator identity, not a fit to initial data. The first
 four diagonal pairs are
@@ -125,25 +139,33 @@ Then C divides D. Work in Z/|C|Z, where S is a unit because C is odd,
 and put x=a_n/S, y=b_n/S. If |C|=1 the divisor conclusion below is
 already automatic. Equation (1) becomes
 
-$$y^2-7xy+16x^2-1=0.$$
+```math
+y^2-7xy+16x^2-1=0.
+```
 
 Divide C and D by the unit S^2, and use the conic to eliminate y^2.
 The two resulting congruences are
 
-$$u(x)y+v(x)=0,\qquad w(x)y+z(x)=0,$$
+```math
+u(x)y+v(x)=0,\qquad w(x)y+z(x)=0,
+```
 
 where
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 u(x)&=27392-239699x,\\
 v(x)&=-27403+123648x+1044469x^2,\\
 w(x)&=556288-562906x,\\
 z(x)&=25238-1751808x+1780886x^2.
-\end{aligned}$$
+\end{aligned}
+```
 
 Do not divide by u: it need not be a unit modulo C. Instead use
 
-$$F=wv-uz,\qquad G=v^2+7xvu+16x^2u^2-u^2.$$
+```math
+F=wv-uz,\qquad G=v^2+7xvu+16x^2u^2-u^2.
+```
 
 F vanishes by the two linear equations. To see G vanish, multiply the
 conic by u^2 and substitute uy=-v. All of this works modulo composite
@@ -164,7 +186,9 @@ g = (200915, 366885632, -5905580032, 13662945280, 85899345920).
 
 An exact integer polynomial identity is
 
-$$A(x)f(x)+B(x)g(x)=K,\tag{3}$$
+```math
+A(x)f(x)+B(x)g(x)=K,\tag{3}
+```
 
 with low-first coefficients
 
@@ -186,7 +210,9 @@ integer polynomials and verifies every coefficient. It also verifies
 the displayed prime factorization by trial division and multiplication.
 Equation (3) implies C divides K; coprimality with three gives
 
-$$C\mid K_0=984609544800659882687616147559445=K/3.\tag{4}$$
+```math
+C\mid K_0=984609544800659882687616147559445=K/3.\tag{4}
+```
 
 This bound is independent of n. Exactly 864 signed divisors of K_0
 are five modulo eight, and all of them are saved in the certificate.
@@ -223,7 +249,9 @@ targets, which is a necessary test at every index.
 
 Direct multiplication of the six-coordinate transfer gives
 
-$$T^3=I+3L,$$
+```math
+T^3=I+3L,
+```
 
 where
 
@@ -238,13 +266,17 @@ L = [1365,      0,     0,     0,      0,    0]
 
 The projected first derivative is the 3-adic unit
 
-$$\ell_C L v_0=198915664\equiv1\pmod3.\tag{5}$$
+```math
+\ell_C L v_0=198915664\equiv1\pmod3.\tag{5}
+```
 
 Here is the lifting lemma with its needed hypotheses. Let p be an odd
 prime, L an integer matrix, ell an integer row, and v an integer
 column. If ell L v is not divisible by p, then for every positive k,
 
-$$v_p\bigl(\ell((I+pL)^k-I)v\bigr)=1+v_p(k).\tag{6}$$
+```math
+v_p\bigl(\ell((I+pL)^k-I)v\bigr)=1+v_p(k).\tag{6}
+```
 
 Indeed the binomial sum has first term pk ell L v of precisely that
 valuation. For j>=2, use
@@ -258,12 +290,16 @@ not assume an unproved analytic extension.
 Modulo three, C_n takes residues (1,0,2) by n modulo three. Thus
 C_n=-11 can occur only for n=3k. For k>0 apply (6), (5), and T^3:
 
-$$v_3(C_{3k}+11)=1+v_3(k)=v_3(3k).$$
+```math
+v_3(C_{3k}+11)=1+v_3(k)=v_3(3k).
+```
 
 For n not divisible by three, C_n+11 is already a unit modulo three.
 Combining the two cases gives the useful exact statement
 
-$$\boxed{v_3(C_{n,n}+11)=v_3(n)\quad\text{for every }n>0.}\tag{7}$$
+```math
+\boxed{v_3(C_{n,n}+11)=v_3(n)\quad\text{for every }n>0.}\tag{7}
+```
 
 The right side is finite, so C_n+11 never vanishes at a positive
 index. At n=0 it does vanish, and the center equation is

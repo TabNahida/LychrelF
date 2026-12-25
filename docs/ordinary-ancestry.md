@@ -65,9 +65,9 @@ there is a new leading position.
 For a fixed output word try both possible input widths. Given
 low carry in $c$, high carry out $h$, and the aligned output low
 and high digits $x,y$, the next carries $C,H$ satisfy
-$$
- q=x+bC-c=y+bh-H,\qquad C,H\in\{0,1\}.
-$$
+```math
+q=x+bC-c=y+bh-H,\qquad C,H\in\{0,1\}.
+```
 Here $H$ is the high carry from deeper inside. The two values on
 the right are consecutive, so at most one matches the residue of
 $x-c$. For growth use $h=1$ initially, skip the required leading

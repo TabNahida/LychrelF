@@ -27,10 +27,10 @@ e and h pairs. The independent raw-column reconstruction in
 with independent Boolean variables. Its formal linear expressions
 prove, before any basis evaluation, that the pulled-back offsets are
 
-\[
+```math
 (d,e)=(d_0,e_0)+\sum_{i=1}^q\epsilon_i(u_i,v_i),
 \qquad \epsilon_i\in\{0,1\}. \tag{1}
-\]
+```
 
 This works because the edge's variable matrix is fixed and every
 translation is linear in the old and new carry bits. There are no
@@ -41,31 +41,31 @@ for even centers. The five-edge rows are (a,c)=(1451,3346) and
 The following stronger lattice statement also holds at every finite
 suffix length. For every genuine center suffix from `00001100`,
 
-\[
+```math
 d+e=0\pmod {15}. \tag{2}
-\]
+```
 
 The modulo-three part was proved by the carry potential in
 [the nondegeneracy theorem](dyadic-suffix-nondegeneracy.md). Here is an
 independent modulo-five component. Write the edge as
 `x'=(A*x+u*b+v)/4`, with `A=[[-3,-2],[2,-4]]`, and define
 
-\[
+```math
 R(s)=2c_l-2c_r+6d_l+4d_r+3e_l-3e_r-h_l-4h_r.
-\]
+```
 
 The original carry columns give the exact identity
 
-\[
+```math
 (1,1)(u+v)=R(s')-R(s). \tag{3}
-\]
+```
 
 Modulo five, `(1,1)A=-(1,1)` and 4=-1. At the formal specialization
 b=1, equation (3) therefore says that
 
-\[
+```math
 p+t+R(s)\pmod5
-\]
+```
 
 is preserved by every edge. This is algebraic substitution, not a
 numeral system with base one. For an odd center, c_l=c_r and d_l=d_r
@@ -73,10 +73,10 @@ make its residual congruent to `-(p+t+R(s))`. For an even last edge,
 write its canonical numerator as `-7p-2t+d_*b+e_*` and put
 q=d_*+e_*. Under the genuine even carry equalities, substitution gives
 
-\[
+```math
 q-3R(s)=5(-2c_l+2c_r-4d_l-2d_r-2e_l+2e_r
              +2h_l+4h_r-3h'_l).
-\]
+```
 
 Thus that numerator is three times the same invariant modulo five.
 The initial state has R=0. Pulling either residual to the start and
@@ -90,15 +90,15 @@ has odd first coordinate, so backward substitution gives d=2 modulo
 four. The one-edge even case has the same residue directly from its
 last-edge formula. Consequently every increment in (1) lies in
 
-\[
+```math
 L=\{(u,v):u=0\pmod4,\ u+v=0\pmod {15}\}.
-\]
+```
 
 This subgroup has index 60, with integral coordinates
 
-\[
+```math
 x=u/4,\qquad y=(u+v)/15,\qquad (u,v)=(4x,15y-4x). \tag{4}
-\]
+```
 
 The support is contained in the indicated lattice coset; no claim
 that every point of that coset occurs is made. The reusable routine
@@ -110,16 +110,16 @@ to carries.
 Let H=4a^2+2ac+4c^2 and s=2a+8c. The leading norm coefficient is
 `8((15d+s)^2-H)`. Thus precisely the forms relevant here satisfy
 
-\[
+```math
 (15d+s)^2\le H.
-\]
+```
 
 With r=floor(sqrt(H)), their integer d band is
 
-\[
+```math
 \left\lceil\frac{-r-s}{15}\right\rceil\le d\le
 \left\lfloor\frac{r-s}{15}\right\rfloor. \tag{5}
-\]
+```
 
 The producer derives both displayed bands from (5), then retains
 their 265 and 133 admissible d columns. It does not infer a band
@@ -146,9 +146,9 @@ For each current x, store a polynomial in the second lattice
 coordinate. A row has an integer origin o and nonnegative
 coefficients m_j for y=o+j. Encode it as
 
-\[
+```math
 P=\sum_j m_j B^j,\qquad B=2^w,
-\]
+```
 
 where w is the smallest positive multiple of eight strictly greater
 than the total number q of Boolean variables. No coefficient at any

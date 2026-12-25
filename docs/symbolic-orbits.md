@@ -14,12 +14,12 @@ certify a template does not prove that its individual members terminate.
 
 An input phase has canonical most-first digit runs
 
-\[
+```math
 F(m)=d_1^{a_1+g_1m}\cdots d_h^{a_h+g_hm},\qquad m\ge0,
-\]
+```
 
 where neighboring digits differ, the leading digit is nonzero,
-\(a_i\ge1\), and \(g_i\ge0\). Width is retained when reversing.
+$a_i\ge1$, and $g_i\ge0$. Width is retained when reversing.
 The optional `phase` field of the input must be zero.
 
 For example, the following file describes the binary family
@@ -46,18 +46,18 @@ run symbols must agree; each run length must have the form
 `a, a+g, a+2g`, with `g >= 0`. This proposes a successor; it does not
 prove one. A deliberately counterfeit perfect fit is rejected in the tests.
 
-Putting \(q=b^m\), the exact value of one run is
+Putting $q=b^m$, the exact value of one run is
 
-\[
+```math
 d\frac{b^a q^g-1}{b-1}.
-\]
+```
 
 Concatenation gives a polynomial over the rationals. The complete derivation
 is in [the symbolic method](symbolic-method.md). An edge is accepted only if
 
-\[
+```math
 P_{F_i}(q)+P_{R(F_i)}(q)-P_{F_{i+1}}(q)=0
-\]
+```
 
 coefficient by coefficient. Valid digits and positive run lengths ensure
 that the proposed polynomial represents the stated canonical word for
@@ -73,28 +73,28 @@ propose edges.
 
 ## 2. A growing recurrence proves the entire starting family
 
-Suppose the explorer constructs \(F_0,\ldots,F_L\), proves every edge,
-proves every phase nonpalindromic for every \(m\ge0\), and finds
+Suppose the explorer constructs $`F_0,\ldots,F_L`$, proves every edge,
+proves every phase nonpalindromic for every $m\ge0$, and finds
 
-\[
+```math
 F_L(m)=F_a(m+s),\qquad 0\le a<L,\quad s\ge1.
-\]
+```
 
 The equality is checked directly on canonical runs: symbols and slopes
 agree, constant runs are identical, and every growing run's length
-increases by its slope times the same positive integer \(s\).
+increases by its slope times the same positive integer $s$.
 
-For any starting parameter \(m_0\ge0\), the first \(a\) transitions
-reach \(F_a(m_0)\). Each subsequent block of \(L-a\) transitions moves
-from \(F_a(m_0+js)\) to \(F_a(m_0+(j+1)s)\). All these parameters
+For any starting parameter $m_0\ge0$, the first $a$ transitions
+reach $`F_a(m_0)`$. Each subsequent block of $L-a$ transitions moves
+from $`F_a(m_0+js)`$ to $`F_a(m_0+(j+1)s)`$. All these parameters
 remain in the verified domain; all intervening phases are nonpalindromic.
 Induction proves that **every integer in the initial template** is Lychrel.
 This is the justification for `verified_symbolic_orbit`.
 
 An additional cycle certificate reuses `verify_affine_family`, with slopes
-multiplied by \(s\). Its cycle variable \(z\) represents original
-parameters \(m=sz\), so that certificate by itself covers the zero
-residue class modulo \(s\). The universal edges and recurrence above are
+multiplied by $s$. Its cycle variable $z$ represents original
+parameters $m=sz$, so that certificate by itself covers the zero
+residue class modulo $s$. The universal edges and recurrence above are
 what additionally cover all other starting parameters. The report retains
 both types of evidence instead of conflating their scopes.
 
@@ -115,20 +115,20 @@ means that this separate scalar-seed operation has not yet been performed.
 
 The implementation does not split the parameter domain, move its origin,
 or search repeated multibit words. For example, a run that disappears at
-\(m=0\) can make the current encoding fail even when the tail
-\(m\ge1\) has a uniform encoding. Repeating such domain shifts without
+$m=0$ can make the current encoding fail even when the tail
+$m\ge1$ has a uniform encoding. Repeating such domain shifts without
 a fixed bound would not prove an infinite trajectory for any fixed seed.
 
 ## 4. Direct shell experiments
 
 `scripts/explore_shells.py` enumerates
 
-\[
+```math
 10(b-1)^k W0^{k+1},\qquad k=k_0+m,\quad m\ge0,
-\]
+```
 
-using core digits from the set \(\{0,1,b-2,b-1\}\). It excludes cores
-beginning with \(b-1\) or ending in zero so that the initial core does not
+using core digits from the set $`\{0,1,b-2,b-1\}`$. It excludes cores
+beginning with $b-1$ or ending in zero so that the initial core does not
 merge with the variable boundary runs. This is an explicit restriction on
 the search space, not a generality assumption about all possible cores.
 
@@ -169,9 +169,9 @@ steps but fails the odd-intermediate criterion in
 [the core-map theorem](binary-core-dynamics.md): its first core image is
 the even word `100010`. Normalizing both boundary bits gives
 
-\[
+```math
 A_k(100010)=A_{k+1}(0001).
-\]
+```
 
 It is therefore a different phase of the block family with core `0001`,
 not a contradiction to the sufficient theorem. This comparison motivates

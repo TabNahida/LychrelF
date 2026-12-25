@@ -187,9 +187,9 @@ addition. The complete affine partition is
 | 1 | 1,0,1 | k>=h+1 and 2k<=3h |
 | 1 | 1,1,1 | k>=h+1 and 2k>=3h+1 |
 
-The first two rows partition k<h, the third covers k=h, and the
-last two partition k>h. The final low carry is C=0 when W<m and
-C=1 when W>=m; the final high carry is always F=C. Combining the
+The first two rows partition $`k<h`$, the third covers $k=h$, and the
+last two partition $`k>h`$. The final low carry is $C=0$ when $`W<m`$ and
+$C=1$ when $W\ge m$. The final high carry is always $F=C$. Combining the
 five cells with the eight choices of a,e,f gives 40 affine cases.
 Every source-sum bound, every digit bound, and every column equality
 is checked on its entire unbounded parameter domain. Exact

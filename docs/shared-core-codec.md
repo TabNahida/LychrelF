@@ -17,10 +17,12 @@ all possible reverse-and-add orbits, and makes no novelty claim.
 
 All words are most significant digit first. Intermediate leading zeros
 are retained. Write $M=b-1$, let $\overline C$ complement each digit to
-$M$, and let $\Phi$ be the raw core map. For a width-$n$ word of value
+$M$, and let $\Phi$ be the raw core map. For a width-$`n`$ word of value
 $c$, it is computed as
 
-$$z=c+bR_n(c)+b-1-b^n,\qquad \Phi(c)=z+R_{n+1}(z)+1,$$
+```math
+z=c+bR_n(c)+b-1-b^n,\qquad \Phi(c)=z+R_{n+1}(z)+1,
+```
 
 with the two width-domain checks. The complete returning-core language
 $\mathcal T$ consists of the words satisfying $\Phi^2(C)=MC0$ with
@@ -30,7 +32,7 @@ complete four-carry automata, not a bounded search definition.
 The shortest core $W$, its image $F=\Phi(W)$, and its four-phase chain
 $(W,Z,F,Y)$ are fixed in each base:
 
-| Base | $\ell=|W|$ | $L=2\ell+3$ | $W$ in decimal digit values |
+| Base | $\ell=\lvert W\rvert$ | $L=2\ell+3$ | $W$ in decimal digit values |
 | ---: | ---: | ---: | --- |
 | 26 | 3 | 9 | `[6,14,7]` |
 | 1010 | 15 | 33 | `[253,62,898,384,448,851,82,771,82,850,448,384,899,62,253]` |
@@ -48,8 +50,10 @@ The previous complete grammar proves the following facts at all widths:
 
 In particular,
 
-$$\Phi(\mathcal T)=\mathcal Y\sqcup M\mathcal T0
-                  =\mathcal T\setminus\mathcal X. \tag{1}$$
+```math
+\Phi(\mathcal T)=\mathcal Y\sqcup M\mathcal T0
+                  =\mathcal T\setminus\mathcal X. \tag{1}
+```
 
 These statements already include exact digit words and unique arithmetic
 carry paths. They are stronger than equality of counting coefficients.
@@ -59,43 +63,53 @@ carry paths. They are stronger than equality of counting coefficients.
 Set $a=0\overline F$ and $\beta=0\overline W$. The previous grammar
 has the two equations relevant here:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 \mathcal X={}&W\ \sqcup\ WaMW\ \sqcup\ WaM\mathcal T aMW
                           \ \sqcup\ W0\mathcal R MMW,\\
 \mathcal R={}&a\ \sqcup\ \beta\ \sqcup\ 0\mathcal R M
        \ \sqcup\ aM\mathcal T a
        \ \sqcup\ \beta M\mathcal Y\beta
        \ \sqcup\ \beta MM\mathcal T0\beta.
-\end{aligned} \tag{2}$$
+\end{aligned} \tag{2}
+```
 
 Use (1) to combine the last two productions for $\mathcal R$, then
 iterate its sole self-loop. Since these are least-language equations,
 only a finite number $q$ of self-loop traversals is permitted:
 
-$$\mathcal R=\bigsqcup_{q\ge0}0^q
+```math
+\mathcal R=\bigsqcup_{q\ge0}0^q
   \left(a\ \sqcup\ \beta\ \sqcup\ aM\mathcal T a
-       \ \sqcup\ \beta M\Phi(\mathcal T)\beta\right)M^q. \tag{3}$$
+       \ \sqcup\ \beta M\Phi(\mathcal T)\beta\right)M^q. \tag{3}
+```
 
 Define the single-block leaves
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 A_r(W)&=W0^{r+1}\overline F M^{r+1}W,\\
 B_r(W)&=W0^{r+2}\overline W M^{r+2}W,
-\end{aligned}\qquad r\ge0, \tag{4}$$
+\end{aligned}\qquad r\ge0, \tag{4}
+```
 
 and the two-source wrappers, with the shortest outer core fixed but an
 arbitrary inner core $V\in\mathcal T$:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 I_r(W,V)&=W0^{r+1}\overline F M V0\overline F M^{r+1}W,\\
 II_r(W,V)&=W0^{r+2}\overline W M\Phi(V)0\overline W M^{r+2}W.
-\end{aligned} \tag{5}$$
+\end{aligned} \tag{5}
+```
 
 Substitution of (3) into (2) yields the exact primitive decomposition
 
-$$\boxed{\mathcal X=\{W\}\ \sqcup\
- \bigsqcup_{r\ge0}\{A_r(W),B_r(W)\}\ \sqcup\
- \bigsqcup_{r\ge0}\{I_r(W,V),II_r(W,V):V\in\mathcal T\}.} \tag{6}$$
+```math
+\boxed{\mathcal X=\{W\}\ \sqcup\;
+ \bigsqcup_{r\ge0}\{A_r(W),B_r(W)\}\ \sqcup\;
+ \bigsqcup_{r\ge0}\{I_r(W,V),II_r(W,V):V\in\mathcal T\}.} \tag{6}
+```
 
 Every old production is accounted for explicitly:
 
@@ -117,13 +131,15 @@ end in $p$, so they are primitive.
 
 The widths are
 
-$$\begin{array}{c|c}
+```math
+\begin{array}{c|c}
 \text{Word}&\text{Width}\\\hline
 A_r(W)&\ell+L+2r\\
 B_r(W)&\ell+L+1+2r\\
 I_r(W,V)&|V|+2L+2r\\
 II_r(W,V)&|V|+2L+1+2r.
-\end{array} \tag{7}$$
+\end{array} \tag{7}
+```
 
 In particular, decoding a wrapper strictly decreases the inner width.
 
@@ -143,7 +159,9 @@ $\Phi$ and strip one outer pair $(M,0)$; the result is the primitive
 core and the exponent is $2q+1$. This is the unique normal form from
 Section 1. The inverse of $\Phi$ on its image is consequently
 
-$$\Phi^{-1}(E)=\operatorname{strip}_{M,0}(\Phi(E)), \tag{8}$$
+```math
+\Phi^{-1}(E)=\operatorname{strip}_{M,0}(\Phi(E)), \tag{8}
+```
 
 where exactly one outer pair is stripped. Equation (8) applies even
 when $E$ itself has padding. Stripping all pairs here would lose the
@@ -182,17 +200,21 @@ the symbols are respectively 1 and $L$. The empty code is allowed.
 Every such string has exactly one of these decompositions, where the
 displayed `L` symbols are its first and second occurrences:
 
-$$1^j,\qquad 1^jL1^t,\qquad 1^jL1^tL\gamma. \tag{9}$$
+```math
+1^j,\qquad 1^jL1^t,\qquad 1^jL1^tL\gamma. \tag{9}
+```
 
 Define an encoder $E$ as follows:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 E(1^j)&=\Phi^j(W),\\
 E(1^jL1^{2r})&=\Phi^j(A_r(W)),\\
 E(1^jL1^{2r+1})&=\Phi^j(B_r(W)),\\
 E(1^jL1^{2r}L\gamma)&=\Phi^j(I_r(W,E(\gamma))),\\
 E(1^jL1^{2r+1}L\gamma)&=\Phi^j(II_r(W,E(\gamma))).
-\end{aligned} \tag{10}$$
+\end{aligned} \tag{10}
+```
 
 Every code yields a valid core because its subcodes are shorter and
 all constructors preserve validity. Conversely, normalize an accepted
@@ -203,16 +225,22 @@ codes and the complete language $\mathcal T$.
 
 By (7) and the unit width increase under $\Phi$,
 
-$$\boxed{|E(\gamma)|=\ell+\#_1(\gamma)+L\#_L(\gamma).} \tag{11}$$
+```math
+\boxed{|E(\gamma)|=\ell+\#_1(\gamma)+L\#_L(\gamma).} \tag{11}
+```
 
 This is a constructive explanation of the old generating function
 
-$$T(x)=\frac{x^\ell}{1-x-x^L}. \tag{12}$$
+```math
+T(x)=\frac{x^\ell}{1-x-x^L}. \tag{12}
+```
 
 For comparison, (6) alone gives
 
-$$X=x^\ell+\frac{x^{\ell+L}}{1-x}
-           +\frac{x^{2L}T}{1-x},\qquad T=\frac{X}{1-x}.$$
+```math
+X=x^\ell+\frac{x^{\ell+L}}{1-x}
+           +\frac{x^{2L}T}{1-x},\qquad T=\frac{X}{1-x}.
+```
 
 Multiplication by $1-x$ and cancellation of the factor
 $1-x+x^L$, whose constant coefficient is one, also yields (12).
@@ -229,8 +257,8 @@ For base 26, with $L=9$:
 
 | Code | Word or construction | Width |
 | --- | --- | ---: |
-| empty | $W=[6,14,7]$ | 3 |
-| `1` | $F=[13,16,15,13]$ | 4 |
+| empty | $`W=[6,14,7]`$ | 3 |
+| `1` | $`F=[13,16,15,13]`$ | 4 |
 | `11` | $MW0$ | 5 |
 | `L` | $A_0(W)$ | 12 |
 | `L1` | $B_0(W)$ | 13 |
@@ -249,8 +277,8 @@ arbitrary source phases. The first failure in base 26 is width 23.
 
 Here the earlier unary operations mean exactly the operations in
 [universal-core-insertions.md](universal-core-insertions.md):
-$J_I(C)=I_0(C,\Phi(C))$ and $J_{II}(C)=II_0(C,C)$.
-Both have raw output width $5|C|+7$. Their inner cores are tied to the
+$`J_I(C)=I_0(C,\Phi(C))`$ and $`J_{II}(C)=II_0(C,C)`$.
+Both have raw output width $`5|C|+7`$. Their inner cores are tied to the
 outer source. The new two-source wrappers remove that restriction.
 
 ### 5.1 Why the bounded closure enumeration is exhaustive
@@ -258,7 +286,7 @@ outer source. The new two-source wrappers remove that restriction.
 Let $V$ be primitive of width $n$, and allow the source
 $C=\Phi^j(V)$, of width $n+j$. Both unary insertions and every
 nonempty run lift begin and end with $C$. Write $j=2q+e$ with
-$e\in\{0,1\}$. Since
+$`e\in\{0,1\}`$. Since
 $C=M^q\Phi^e(V)0^q$, exactly $q$ outer pairs strip from the output:
 the next endpoint belongs to $\mathcal X$ if $e=0$, and to
 $\mathcal Y$ if $e=1$. A further inverse step in the latter case
@@ -268,11 +296,15 @@ $j$ digits of total width from these outputs.
 A nonempty run lift has at least one block of width $2(n+j)+3$.
 Its normalized output therefore has width at least
 
-$$3n+2j+3. \tag{13}$$
+```math
+3n+2j+3. \tag{13}
+```
 
 The earlier unary insertions have normalized width
 
-$$5n+4j+7. \tag{14}$$
+```math
+5n+4j+7. \tag{14}
+```
 
 Both strictly exceed $n$. For a bound $N$, only
 $0\le j\le\lfloor(N-3n-3)/2\rfloor$ can contribute a
@@ -287,8 +319,10 @@ There is also a useful exact phase covariance for the run lifts alone.
 If $\gamma+1$ increments every extension in the run-symbol sequence,
 then
 
-$$\operatorname{Lift}_{\gamma}(\Phi(C))
-  =\Phi\bigl(\operatorname{Lift}_{\gamma+1}(C)\bigr). \tag{15}$$
+```math
+\operatorname{Lift}_{\gamma}(\Phi(C))
+  =\Phi\bigl(\operatorname{Lift}_{\gamma+1}(C)\bigr). \tag{15}
+```
 
 Indeed $\overline{MC0}=0\overline C M$. The phase-0 block of
 $A_r$ on the shifted source is

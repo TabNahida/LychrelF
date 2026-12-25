@@ -11,12 +11,12 @@ multiplicities matter under approximation.
 
 Let $W$ be the adjacency matrix on $4^m$ carry states with entries
 counting letters. Thus a sum $q$ contributes weight one for the sum
-alphabet and $b-|b-1-q|$ for the ordered digit pairs. Write
-$$
- W R=\lambda R,\qquad L^\top W=\lambda L^\top,\qquad
- L^\top R=1,\qquad \pi_i=L_iR_i,\qquad
- H=-\sum_i\pi_i\log_2\pi_i .
-$$
+alphabet and $`b-|b-1-q|`$ for the ordered digit pairs. Write
+```math
+W R=\lambda R,\qquad L^\top W=\lambda L^\top,\qquad
+L^\top R=1,\qquad \pi_i=L_iR_i,\qquad
+H=-\sum_i\pi_i\log_2\pi_i .
+```
 Use positive Perron vectors. Split the strip into $3r+1$ blocks
 and assign them successively to $A,B,C,A,\ldots,A$ on the unit
 equilateral triangle. Each site gets the joint input of its blocks.
@@ -27,15 +27,15 @@ The shortest block length tends to infinity as $r\to\infty$,
 of products of pairwise shared indices at the three sites. Let $w$
 be the maximum, over its terms, of the sum of the binary logarithms
 of the index dimensions. Suppose
-$$
- Y=Z+G+E,\quad Z\in 2^{-p}\mathbb Z,\quad G\in2^q\mathbb Z,\quad
- \frac{\|E\|_F}{\|Y\|_F}=o(1),\qquad p/q=o(1),                \tag{1}
-$$
+```math
+Y=Z+G+E,\quad Z\in 2^{-p}\mathbb Z,\quad G\in2^q\mathbb Z,\quad
+\frac{\|E\|_F}{\|Y\|_F}=o(1),\qquad p/q=o(1), \tag{1}
+```
 where lattice membership is entrywise and $p\ge0,q\ge1$ are integers.
 Then
-$$
- \boxed{w+\tfrac32\log_2 s\ \ge\ 3rH-o(r).}                  \tag{2}
-$$
+```math
+\boxed{w+\tfrac32\log_2 s\ \ge\ 3rH-o(r).} \tag{2}
+```
 Conversely a **single** product with $w\le3rH+o(r)$ suffices at
 vanishing relative error, even with $G=0$ and zero-one $Z$.
 The error in (1) is measured on the **entire** array, including
@@ -45,9 +45,9 @@ unnecessary.
 The exact cost is $6mr$ for sufficiently long blocks by
 [the exact triangle theorem](atg-carry-cuts.md#4-a-triangle-inside-actual-digit-strings).
 For either alphabet, on then sending $m$ to infinity,
-$$
- H=m+\frac{(\ln m)^2}{4\ln 2}+O(\ln(m+1)).
-$$
+```math
+H=m+\frac{(\ln m)^2}{4\ln 2}+O(\ln(m+1)).
+```
 The [entropy estimate](atg-digit-entropy.md) proves this even
 with the nonuniform digit weights. The order of limits matters.
 In particular the ratio of the leading approximate and exact
@@ -64,11 +64,11 @@ not depend on it.
 
 The graph is strongly connected and has a loop at its root $0$.
 A word read from a particular source determines its entire path
-when defined. Thus $M=(W^K)_{00}=\|Y\|_F^2$. To sample an accepted
+when defined. Thus $`M=(W^K)_{00}=\|Y\|_F^2`$. To sample an accepted
 word uniformly use the Markov chain
-$$
- P_{ij}=W_{ij}R_j/(\lambda R_i)
-$$
+```math
+P_{ij}=W_{ij}R_j/(\lambda R_i)
+```
 from the root, choosing uniformly among the letters of a transition,
 and condition on a final root. The products telescope, assigning
 every accepted word the same probability. The stationary distribution
@@ -104,23 +104,23 @@ both endpoint states without knowing either in advance, by
 The property is determined by the literal input since a sum reveals
 its lifetime. If $B$ deletes those moves from $W$, the number
 from $i$ to $j$ is
-$$
- U_{ij}(a)=(W^a-B^a)_{ij}.
-$$
-The strict Perron comparison gives $\rho(B)<\lambda$. Therefore
+```math
+U_{ij}(a)=(W^a-B^a)_{ij}.
+```
+The strict Perron comparison gives $`\rho(B)<\lambda`$. Therefore
 both $U_{ij}(a)$ and $(W^a)_{ij}$ are
-$(1+o(1))\lambda^a R_iL_j$ uniformly in $i,j$ and in lengths
+$`(1+o(1))\lambda^a R_iL_j`$ uniformly in $i,j$ and in lengths
 at least the shortest block length $a_0$. This estimate alone
 cannot be multiplied over all blocks at an arbitrary growth rate
 of $a_0$.
 
 Choose an integer $D\to\infty$ so slowly that $D^2=o(\lambda^{a_0})$.
-Set $u_i=\lfloor D R_i\rfloor$, $v_i=\lfloor D L_i\rfloor$.
+Set $`u_i=\lfloor D R_i\rfloor`$, $`v_i=\lfloor D L_i\rfloor`$.
 Eventually all are positive. For each block length take
-$$
- c_a=\min_{i,j}\left\lfloor\frac{U_{ij}(a)}{u_i v_j}\right\rfloor.
-$$
-From each endpoint class select exactly $c_a u_i v_j$ identifying
+```math
+c_a=\min_{i,j}\left\lfloor\frac{U_{ij}(a)}{u_i v_j}\right\rfloor.
+```
+From each endpoint class select exactly $`c_a u_i v_j`$ identifying
 words. At an end keep only classes using the required root. Call
 these selected words regular. Their endpoint labels are unique.
 The selected fraction in each class of **all** legal words tends
@@ -157,14 +157,14 @@ as follows.
 The conditions are local after specifying this data. These products
 are disjoint because regularity and regular endpoints are read from
 the letters. Together they cover $(1-o(1))M$ accepted inputs.
-One has relative Frobenius error at most $(1+o(1))\|E\|_F/\|Y\|_F$,
+One has relative Frobenius error at most $`(1+o(1))\|E\|_F/\|Y\|_F`$,
 by averaging the squared errors. Allowing independent permutations
 of the histogram at the two incident sites is important here.
 It retains the entries of value zero.
 
 In this product, each free wire runs over its full type class
 (the sequences with exactly the prescribed histogram). Its size
-$D_j$ satisfies $\log_2 D_j=rH+o(r)$ by Stirling's formula.
+$D_j$ satisfies $`\log_2 D_j=rH+o(r)`$ by Stirling's formula.
 At each site every assignment of its incident sequences has the
 **same number** of local representatives. Indeed the factors
 $c_a$ are fixed, and the products of $u_i$ and $v_i$ are fixed
@@ -181,8 +181,8 @@ each underlying entry has the same repetition factor. Some literal
 coordinate restriction therefore has relative error $o(1)$.
 It preserves both lattices and never increases the network costs.
 
-The restricted triangle has ATG value $\sum_j\log_2 D_j=3rH+o(r)$
-and $D_1^2 D_2^2 D_3^2$ entries. In the cited theorem the coefficient
+The restricted triangle has ATG value $`\sum_j\log_2 D_j=3rH+o(r)`$
+and $`D_1^2 D_2^2 D_3^2`$ entries. In the cited theorem the coefficient
 $\log_2(1+3\epsilon)+p/(p+q)$ tends to zero, the diameter is one
 and the half-perimeter is $3/2$. Thus the supremum of the compatible
 functionals on the restricted $Z$ is at least $3rH-o(r)$.
@@ -203,8 +203,8 @@ python3 -B scripts/verify_atg_entropy.py
 
 The [native computation](../scripts/atg_entropy.cpp) uses GMP to
 test the balancing step in both alphabets through $m=3$. At
-length $a$ replace $u_i,v_j$ by one plus the integer parts of
-$2^{a/8}(W^a)_{i0}/(W^a)_{00}$ and $2^{a/8}(W^a)_{0j}/(W^a)_{00}$
+length $a$ replace $`u_i,v_j`$ by one plus the integer parts of
+$`2^{a/8}(W^a)_{i0}/(W^a)_{00}`$ and $`2^{a/8}(W^a)_{0j}/(W^a)_{00}`$
 respectively. Use the exact $c_a$ above. The fractions selected
 among all paths, summed over all endpoints, at $m=3$ are
 

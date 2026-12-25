@@ -25,22 +25,22 @@ distinction between minima are separately checkable.
 
 ## Arithmetic bridge
 
-Write $R_b$ for canonical reversal, $T_b(n)=n+R_b(n)$ and
+Write $R_b$ for canonical reversal, $`T_b(n)=n+R_b(n)`$ and
 $P_b(n)$ for $n=R_b(n)$. A positive integer satisfies $L_j$ when
-$P_b(T_b^t(n))$ is false for all $t\ge j$. Then
-$$
- L_0(n)\iff L_1(n)\land\neg P_b(n),\qquad
- L_1(n)\iff L_0(T_b(n)).
-$$
-The latter uses $T_b^{t+1}(n)=T_b^t(T_b(n))$ and $T_b(n)>0$.
+$`P_b(T_b^t(n))`$ is false for all $t\ge j$. Then
+```math
+L_0(n)\iff L_1(n)\land\neg P_b(n),\qquad
+L_1(n)\iff L_0(T_b(n)).
+```
+The latter uses $`T_b^{t+1}(n)=T_b^t(T_b(n))`$ and $`T_b(n)>0`$.
 See [PositiveSteps.lean](../formal/PositiveSteps.lean) for
 `strict_iff`, `next_iff` and `of_strict`. This last implication
 transfers all 209 strict catalogue results to $L_1$, including the
 72 odd bases. The archive keeps the 209 original proof statements
 and a single general implication. It counts each example once.
 
-For the canonical seven-digit target $A_b=[1,0,b-1,b-2,b-1,0,0]_b$,
-put $E_b=\{n>0:T_b^t(n)=A_b\text{ for some }t\ge0\}$. Continue
+For the canonical seven-digit target $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$,
+put $`E_b=\{n>0:T_b^t(n)=A_b\text{ for some }t\ge0\}`$. Continue
 the orbit after every palindrome in defining $E_b$. Membership
 and the least element of $E_b$ are independent of the stopping rule.
 In particular $s=b^4+b^3-2$ is the least element for even $b$.
@@ -78,41 +78,49 @@ reduction.
   additions and ended with 46,096 base-four digits. Independent
   Python integer arithmetic checks this using octets containing four
   digits each. The bounded pattern search found no affine certificate.
+  The [extended audit](verified/appendix-290/README.md) checks
+  4,194,304 additions, reaching 1,930,794 digits without a palindrome.
   These observations leave $L_0(290)$ undecided.
 
 ## Maximal repdigits
 
 [Repdigits.lean](../formal/Repdigits.lean) classifies every length.
-Here $b=2^m$ with $m\ge1$. Put $f=b-1$, $e=b-2$ and use $[f]^a$
+Here $b=2^m$ with $m\ge1$. Put $f=b-1$, $e=b-2$ and use $`[f]^a`$
 for $a$ copies of the digit. The first positive palindrome times of
 $b^\ell-1$ for $\ell\ge1$ are
-$$
+```math
 \begin{array}{c|c}
 \text{condition}&\text{first time}\\ \hline
  b=2\text{ or }\ell=1&2\\
  b\ge4,\ \ell=2,3&m+3\\
  b\ge4,\ \ell\ge4&\text{never}.
 \end{array}
-$$
+```
 The length-zero expression gives zero, outside both predicates.
 
 For the long case, write $\ell=k+4$ and $h=b/2$. The exact meeting is
-$$
- T_b^{3+(m+1)(\ell-3)}(b^\ell-1)
- = T_b^{2+2(m+1)(\ell-3)}(s),\qquad s=b^4+b^3-2.
-$$
+```math
+T_b^{3+(m+1)(\ell-3)}(b^\ell-1)
+= T_b^{2+2(m+1)(\ell-3)}(s),\qquad s=b^4+b^3-2.
+```
 All positive iterates strictly before the meeting are certified
 nonpalindromic. Here are the digit identities used to prove it.
 
-1. The first two additions give $[1][f]^{k+3}[e]$ and
-   $[1,0][f]^{k+2}[e,f]$. The third enters
+1. The first two additions give $`[1][f]^{k+3}[e]`$ and
+   $`[1,0][f]^{k+2}[e,f]`$. The third enters
+
    $$H(t)=[t,0,b-t][f]^{k+1}[b-1-t,f,t-1]$$
+
    at $t=1$. Double $t$ on each addition up to $h$.
-2. The next two states are $[1,0,0,0][f]^k[e,f,f,f]$ and $D(k,1)$,
+2. The next two states are $`[1,0,0,0][f]^k[e,f,f,f]`$ and $D(k,1)$,
    where
+
    $$D(k,n)=[1,0][f]^{n+k+1}[e,f][0]^{n+2}.$$
+
 3. From $D(k+1,n)$ enter the following word at $t=1$,
+
    $$Q(k,n,t)=[t,t][0]^n[b-t,f-t][f]^k[f-t,f-t][f]^n[t-1,t].$$
+
    Double $t$ up to $h$, then obtain $D(k,n+1)$. This consumes
    $m+1$ additions. The outer two digits on the left of $Q$ differ
    from the reverse of the outer two on the right. In $D$ and $H$
@@ -124,9 +132,9 @@ nonpalindromic. Here are the digit identities used to prove it.
 
 For length three remove the middle run of $f$ in $H$. At $t=h$
 the next result is six copies of $f$. For length two replace $H$
-by $[t,0,b-2t,f,t-1]$, whose last addition yields $[f,f,0,f,f]$.
-For length one the two iterates are $[1,e]$ and $[f,f]$. In binary
-and length at least two the second iterate $[1,0][1]^{\ell-2}[0,1]$
+by $`[t,0,b-2t,f,t-1]`$, whose last addition yields $`[f,f,0,f,f]`$.
+For length one the two iterates are $`[1,e]`$ and $`[f,f]`$. In binary
+and length at least two the second iterate $`[1,0][1]^{\ell-2}[0,1]`$
 is already a palindrome. The Lean proof establishes canonical digits
 and each sum identity before composing the finite segments.
 

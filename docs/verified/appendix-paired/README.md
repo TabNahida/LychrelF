@@ -1,9 +1,11 @@
 # Digit order and the tensor of record inputs
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Fix a width `N`. The entries of the two order-`N` tensors are zeros
 and ones. An assignment is a string of decimal digits, most significant
 digit first. Leading zeros give zero entries. Put a one at the assignments
-for which `H(n,53)=12` (positive time, **P**) or `H0(n,52)=12` (including
+for which $H(n,53)=12$ (positive time, **P**) or $H_0(n,52)=12$ (including
 the start, **I**). For a given order and cut, form a matrix with the
 earlier digits as row indices and the remaining digits as column indices.
 All ranks below are ordinary matrix ranks, over **any** field. They
@@ -154,8 +156,8 @@ the block at `d`. Set `S_0=1`. The 154 interval matrices are the
 
 For positive `u,v` with nonzero ranks,
 
-```text
-R_(u+v) ≥ 4 R_u R_v,       S_(u+v) ≥ S_u S_v.
+```math
+R_{u+v}\ge4R_uR_v,\qquad S_{u+v}\ge S_u S_v.
 ```
 
 In the long interval prescribe a block at `u`. At its two bit positions
@@ -184,8 +186,8 @@ contribution is at most `8R_d`. There are two choices at the initial
 block, and at most four at the last one, with independent interior.
 The first block alone contributes at most two. Hence
 
-```text
-R_floor((N−31)/2) ≤ p_N ≤ 2 + 8 Σ_{1≤d≤N/2} R_d.
+```math
+R_{\lfloor(N-31)/2\rfloor}\le p_N\le 2+8\sum_{1\le d\le N/2}R_d.
 ```
 
 This proves `lim p_N^(1/N) = sqrt(λ)`.
@@ -198,14 +200,14 @@ previous start is `i`, then `0≤i<155` and `j−i∈D`. The prefix through
 the suffix contributes `S_(n−j)`. Padding between these factors fixes
 bits to zero. Summing ranks over the split gives
 
-```text
-S_n ≤ Σ_{i=0..154} 4 S_i Σ_{155≤j≤n, j−i∈D} S_(n−j).
+```math
+S_n\le\sum_{i=0}^{154}4S_i\sum_{\substack{155\le j\le n\\ j-i\in D}}S_{n-j}.
 ```
 
 At `z=1/(1.06180)^2` the infinite version of the coefficient sum is
 
-```text
-4 Σ_{i=0..154} S_i z^i ( [i+24≥155] z^24 + z^max(155−i,26)/(1−z) ) < 1.
+```math
+4\sum_{i=0}^{154}S_i z^i\left([i+24\ge155]z^{24}+\frac{z^{\max(155-i,26)}}{1-z}\right)<1.
 ```
 
 The check uses rational arithmetic. Induction bounds `S_n z^n` by the
@@ -249,8 +251,8 @@ The two end intervals have positive rank. Consequently
 `R_(143(k+1)) ≥ 1ᵀ K^(k−1) 1` for `k≥1`. On the integer vector
 `v=K² 1` the verifier checks every coordinate of
 
-```text
-v > 0,                 K v > (1.05213)^286 v.
+```math
+v>0,\qquad Kv>(1.05213)^{286} v.
 ```
 
 Iterating this strict inequality using the minimum coordinate ratio

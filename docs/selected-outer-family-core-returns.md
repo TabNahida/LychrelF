@@ -3,9 +3,9 @@
 The [outer-shell arithmetic derivation](outer-base-arithmetic.md) proves
 that every base
 
-$$
+```math
 b_m=3\cdot2^{2m-1}-4,\qquad m\ge1,
-$$
+```
 
 admits the specified outer shell. The present experiment checks the
 separate core-return condition at **exactly three indices**, $m=3,4,5$,
@@ -27,24 +27,24 @@ scope; the stronger conclusion relies on that additional proof.
 
 ## 1. The exact equation tested
 
-For a width-$\ell$ core value $W$, with leading zeros retained, let
+For a width-$`\ell`$ core value $W$, with leading zeros retained, let
 $R_{b,\ell}$ denote reversal at exactly that width. Define
 
-$$
+```math
 \begin{aligned}
 Z&=W-b^\ell+bR_{b,\ell}(W)+(b-1),\\
 F_\ell(W)&=Z+1+R_{b,\ell+1}(Z).
 \end{aligned}
-$$
+```
 
 The map is defined only when both $Z$ and $F_\ell(W)$ lie in
-$[0,b^{\ell+1})$. The experiment requires both consecutive maps to be
+$`[0,b^{\ell+1})`$. The experiment requires both consecutive maps to be
 defined and tests
 
-$$
+```math
 F_{\ell+1}(F_\ell(W))=(b-1)b^{\ell+1}+bW,
-\qquad \ell\ge1.                                         \tag{1}
-$$
+\qquad \ell\ge1. \tag{1}
+```
 
 The right side is the fixed-width word $(b-1)W0$. The full derivation of
 the corresponding finite folded carry graph is in

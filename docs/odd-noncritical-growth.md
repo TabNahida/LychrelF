@@ -69,7 +69,7 @@ in the previous proof is
 
     a=s+(2d-1)m,       T_i={s,a}.                         (3)
 
-Indeed s<b-1 when d=0 and s>b-1 when d=1. These alternatives are legal
+Indeed $`s<b-1`$ when $d=0$ and $`s>b-1`$ when $d=1$. These alternatives are legal
 radial sums. The reference cycle starts at A(k=1) and its last source
 state is C(k=m); its last symbol is m and the last T set is {0,m}.
 

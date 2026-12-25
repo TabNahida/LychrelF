@@ -5,7 +5,9 @@ bases $b\equiv2\pmod{12}$ with $2\le b\le10^7$. There is no core-width
 cutoff and no incomplete graph in this run. The only accepting bases are
 the already known
 
-$$\boxed{2,\ 50,\ 1286.}$$
+```math
+\boxed{2,\ 50,\ 1286.}
+```
 
 All three satisfy the exact outer-shell criterion. This search did not
 produce a new positive construction. Its structural companion is an
@@ -39,17 +41,17 @@ compatible positive, regardless of its outer shell.
 For $b\equiv2\pmod4$, put $q=b/2$, an odd integer. The three nonzero
 initial states have the closed forms
 
-$$
+```math
 \begin{aligned}
 C&=(q,b-1,1,1,1,0,0,1,1,0),\\
 A&=((q+1)/2,q-1,1,0,0,0,1,1,1,0),\\
 B&=((q+1)/2,q,1,0,0,1,1,1,1,0).
-\end{aligned}                                                    \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
 These are the previously derived symbolic boundary states evaluated
 at a numeric base; the scan does not loop over all possible first
-digits. The fourth, zero boundary state has $p=0$ and $(h_L,h_R)=(1,0)$.
+digits. The fourth, zero boundary state has $p=0$ and $`(h_L,h_R)=(1,0)`$.
 Its required next $y$ sum is negative, and its odd-center test also
 fails, so it can be omitted from this restricted search.
 
@@ -103,89 +105,105 @@ millions of individual states.
 Use the same state notation as the forward recurrence. Suppose the
 target is
 
-$$
+```math
 T=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R),
-$$
+```
 
-with its two digit coordinates in $[0,b-1]$, all other coordinates bits,
-and $h'_L\ne h'_R$. We recover every possible predecessor
+with its two digit coordinates in $`[0,b-1]`$, all other coordinates bits,
+and $`h'_L\ne h'_R`$. We recover every possible predecessor
 
-$$S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R).$$
+```math
+S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R).
+```
 
 The final carry pair must swap, and the forward digit-difference lemma
-forces $e'_L=e_R$. Thus
+forces $`e'_L=e_R`$. Thus
 
-$$h_L=h'_R,\qquad h_R=h'_L,\qquad e_R=e'_L.                 \tag{2}$$
+```math
+h_L=h'_R,\qquad h_R=h'_L,\qquad e_R=e'_L. \tag{2}
+```
 
 Write $M=b-1$ and set
 
-$$v=f_R-d'_R,\qquad Z=z_L+z_R=v+bd_R.$$
+```math
+v=f_R-d'_R,\qquad Z=z_L+z_R=v+bd_R.
+```
 
-Here $-1\le v\le M$. Requiring $Z\in[0,2M]$ and
-$f_L=Z+d_L-bd'_L\in[0,M]$ forces
+Here $-1\le v\le M$. Requiring $`Z\in[0,2M]`$ and
+$`f_L=Z+d_L-bd'_L\in[0,M]`$ forces
 
-$$
+```math
 \boxed{
 d_R=\begin{cases}
 1,&v=-1,\\
 0,&v=M,\\
 d'_L,&0\le v\le b-2.
 \end{cases}}
-                                                               \tag{3}
-$$
+ \tag{3}
+```
 
 This is the reversed version of the forward forced $d'_L$ rule. At
 the lower extreme, $d_R=0$ makes $Z$ negative; at the upper extreme,
-$d_R=1$ makes $Z>2M$. In the interior, choosing $d_R\ne d'_L$
+$d_R=1$ makes $`Z>2M`$. In the interior, choosing $`d_R\ne d'_L`$
 moves $f_L$ outside the digit range for either bit $d_L$.
 Consequently $Z$ is unique. If $Z=M$, digit bounds further force
 
-$$d_L=d'_L.                                                \tag{4}$$
+```math
+d_L=d'_L. \tag{4}
+```
 
 Otherwise $d_L$ has at most the two candidate values zero and one.
 
 The first-addition sum and difference are
 
-$$
+```math
 \begin{aligned}
 Z&=2(x+p)+c_L+c'_R-b(c'_L+c_R),\\
 z_L-z_R&=c_L-c'_R-b(c'_L-c_R).
 \end{aligned}
-$$
+```
 
 For each proposed $c_R$, parity fixes
 
-$$c_L=(Z-c'_R+b(c'_L+c_R))\bmod2.                          \tag{5}$$
+```math
+c_L=(Z-c'_R+b(c'_L+c_R))\bmod2. \tag{5}
+```
 
 The base term can be omitted when $b$ is even. It must be retained
 inside the candidate loop for odd bases: at the exceptional choice it
 has odd multiplier, so the two candidates can have different $c_L$.
 
-The digit-difference lemma fixes $c_R=c'_L$ unless $Z=M$.
+The digit-difference lemma fixes $`c_R=c'_L`$ unless $Z=M$.
 At $Z=M$, the only additional candidate is
 
-$$c_R=1-c'_L,\quad\text{possible only if }c'_L\ne c'_R.     \tag{6}$$
+```math
+c_R=1-c'_L,\quad\text{possible only if }c'_L\ne c'_R. \tag{6}
+```
 
 For each candidate $c_R$, recover
 
-$$p=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-x.                       \tag{7}$$
+```math
+p=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-x. \tag{7}
+```
 
-Require $p,z_L,z_R$ to be digits. Then set
+Require $`p,z_L,z_R`$ to be digits. Then set
 
-$$Y=p-h_L+bh_R,$$
+```math
+Y=p-h_L+bh_R,
+```
 
 and require $0\le Y\le2M$. Since the $h$ pair is unequal, this
 legal sum cannot equal $M$. The remaining two predecessor coordinates
 are forced:
 
-$$
+```math
 \boxed{
 e_L=(Y-e'_R)\bmod2,\qquad
 t=\frac{Y-e_L-e'_R}{2}+be_R-f_L.
-}                                                          \tag{8}
-$$
+} \tag{8}
+```
 
-Reconstruct $f_L,y_L,y_R$ from the column equations and retain the
+Reconstruct $`f_L,y_L,y_R`$ from the column equations and retain the
 candidate precisely when they and $t$ are digits. Every retained
 candidate satisfies all original equations. Conversely, those equations
 force (2)--(8), so no predecessor is omitted.
@@ -193,10 +211,10 @@ force (2)--(8), so no predecessor is omitted.
 If $Z\ne M$, only $d_L$ can branch. If $Z=M$, (4) fixes $d_L$
 and only $c_R$ can branch. Therefore
 
-$$
+```math
 \boxed{\text{Every admissible palindromic state has at most two
 predecessors in every integer base }b\ge2.}
-$$
+```
 
 Together with the previous forward theorem, both indegree and outdegree
 are at most two in every even base. The inverse result additionally
@@ -216,17 +234,23 @@ For targets $A$ and $B$, equation (3) gives $Z=q-1$. Since $q$ is
 odd, (5) gives $c_L=0$; there is no $Z=M$ exception, so $c_R=1$.
 Equation (7) then gives
 
-$$p=\frac{q-1+2b}{2}-\frac{q+1}{2}=b-1.$$
+```math
+p=\frac{q-1+2b}{2}-\frac{q+1}{2}=b-1.
+```
 
-For target $C$, $Z=M$, $c_L=0$, and $c'_L=c'_R=1$ precludes
+For target $C$, $Z=M$, $c_L=0$, and $`c'_L=c'_R=1`$ precludes
 the exceptional choice in (6). Hence $c_R=1$ and again
 
-$$p=\frac{M-1+2b}{2}-q=b-1.$$
+```math
+p=\frac{M-1+2b}{2}-q=b-1.
+```
 
-All three targets have $(h'_L,h'_R)=(1,0)$, so any predecessor
-would have $(h_L,h_R)=(0,1)$. Its required sum would be
+All three targets have $`(h'_L,h'_R)=(1,0)`$, so any predecessor
+would have $`(h_L,h_R)=(0,1)`$. Its required sum would be
 
-$$Y=p+b=2b-1>2M,$$
+```math
+Y=p+b=2b-1>2M,
+```
 
 a contradiction. This source theorem holds at all widths and all
 bases in the stated residue class.
@@ -237,16 +261,18 @@ Every completed numeric graph has three distinct roots from (1).
 They have no incoming edges by the source theorem. Every other vertex
 is reachable from them and must have at least one incoming edge, so
 
-$$E_b\ge V_b-3.                                           \tag{9}$$
+```math
+E_b\ge V_b-3. \tag{9}
+```
 
 The recorded aggregate counts satisfy exactly
 
-$$
+```math
 11{,}666{,}825=14{,}166{,}827-3\cdot833{,}334.
-$$
+```
 
 Since every individual defect in (9) is nonnegative, the zero aggregate
-defect forces $E_b=V_b-3$ for every searched base. Every non-root
+defect forces $`E_b=V_b-3`$ for every searched base. Every non-root
 therefore has precisely one incoming edge. A reachable directed cycle
 would require an extra incoming edge at its first entry, and a merger
 would also give indegree at least two. Both are impossible. Thus every

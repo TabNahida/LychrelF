@@ -8,20 +8,20 @@ re-derived to make the indexing review inspectable.
 
 ## 1. Padding preserves both validity and the image
 
-For a width-$L$ core $W$, let $z$ be the first central value of its core
+For a width-$`L`$ core $W$, let $z$ be the first central value of its core
 map. The exact identity $z_E=bz+b-1$ shows equivalence of the lower
 bound: if $z\le-1$, then $z_E\le-1$; if $z\ge0$, then $z_E\ge0$.
 The universal upper bound $z\le b^{L+1}-2$ follows from the input digit
 bounds, including a core with leading zeros.
 
-The padded central value has the full width-$(L+3)$ representation
+The padded central value has the full width-$`(L+3)`$ representation
 $0Z(b-1)$, retaining its initial zero. Its reversal therefore gives
 
-$$
+```math
 F(E(W))=(b-1)b^{L+2}+bF(W).
-$$
+```
 
-This fits the required width $L+3$ exactly when $F(W)<b^{L+1}$.
+This fits the required width $L+3$ exactly when $`F(W)<b^{L+1}`$.
 Thus the partial maps have the same validity domain; this is stronger
 than an identity only when both sides happen to exist. It also holds
 for width zero under the implementation's explicit empty-core convention.
@@ -54,12 +54,12 @@ For odd input width $L=2i-1$, the first layer has no unprocessed input
 digit, and its two $c$ and $d$ carry fronts must agree. In intermediate
 row $X^j$, the remaining input gap is positions $i$ through $i+j-2$,
 of width $j-1$. The retained high digit is position $i+j-1$.
-Appending that digit on the high side gives the width-$j$ word paired
+Appending that digit on the high side gives the width-$`j`$ word paired
 with its own reversal when forming the remaining central $Z^j$.
 
 The central carry boundaries are separated by exactly $j$ positions,
 so the subtraction term is $b^j$ times the high carry. Reversing and
-adding again produces the width-$j$ middle of $X^{j+1}$. This is the
+adding again produces the width-$`j`$ middle of $X^{j+1}$. This is the
 integer central-triangle formula in the main proof. The final target
 has indices $i-r$ through $i+r-2$ in the original core, exactly the low
 queue followed by the reversed high queue.
@@ -80,7 +80,7 @@ indices in order. For $r=1$, the middle is empty as implemented.
 
 Thus the two center tests account for every missing digit and every
 duplicate column. The warm-up threshold leaves precisely the widths
-$L<2r-1$ for separate finite checking; no other width is omitted.
+$`L<2r-1`$ for separate finite checking; no other width is omitted.
 
 ## 4. Independent arithmetic and accepted-count checks
 

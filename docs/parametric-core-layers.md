@@ -31,9 +31,9 @@ The new search uses no SMT solver and no numerical base cutoff. The
 prior universal theorem excludes odd bases and bases divisible by four.
 For the remaining bases, each state has the form
 
-\[
+```math
 (p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R),
-\]
+```
 
 where p,t are rational affine functions of b and the other entries are
 bits. A domain is exactly one interval intersected with one arithmetic
@@ -51,50 +51,50 @@ the base has been selected.
 All equations use the conventions of the original carry graph. For each
 pair of new h carries, set
 
-\[
+```math
 S_y=p-h_L+bh'_L,\qquad \bar x=S_y+h'_R-bh_R. \tag{1}
-\]
+```
 
 Intersect the domain with the digit bounds on the new high digit
-\(\bar x\). There are four h choices before those bounds.
+$\bar x$. There are four h choices before those bounds.
 
 ### 2.1. The paired-digit exception
 
 Suppose the two y digits satisfy
 
-\[
+```math
 y_L-y_R=e_L-e'_R-b(e'_L-e_R).
-\]
+```
 
-If \(e'_L\ne e_R\), the digit difference can remain in
-\([-(b-1),b-1]\) only when the small carry difference cancels one unit
+If $`e'_L\ne e_R`$, the digit difference can remain in
+$`[-(b-1),b-1]`$ only when the small carry difference cancels one unit
 of the base term. This forces the digits to be 0 and b-1, so their sum
-is b-1; it also requires \(e_L\ne e_R\). Consequently the complete
+is b-1; it also requires $`e_L\ne e_R`$. Consequently the complete
 choices for the new low e carry are
 
-\[
+```math
 e'_L=e_R,
 \quad\hbox{or}\quad
 e'_L=1-e_R\ \hbox{on the exact subdomain }S_y=b-1
 \hbox{ when }e_L\ne e_R. \tag{2}
-\]
+```
 
 The ordinary choice is retained even on the exceptional subdomain.
 The two choices differ in the carry assignment and are not merged.
 No base interval is discarded by a heuristic about generic values.
 
-For each of the two possible \(e'_R\), solve the sum equation:
+For each of the two possible $e'_R$, solve the sum equation:
 
-\[
+```math
 f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t. \tag{3}
-\]
+```
 
 Impose exact integrality and digit bounds on f_L, then reconstruct
 
-\[
+```math
 y_L=f_L+t+e_L-be'_L,\qquad
 y_R=f_L+t+e'_R-be_R
-\]
+```
 
 and impose both digit bounds. This step fixes the allowed parity through
 an arithmetic progression rather than choosing a representative base.
@@ -103,29 +103,29 @@ an arithmetic progression rather than choosing a representative base.
 
 For each of the two new low d carries, put
 
-\[
+```math
 S_z=f_L-d_L+bd'_L.
-\]
+```
 
 Try both new high d carries and require
 
-\[
+```math
 f_R=S_z+d'_R-bd_R
-\]
+```
 
 to be a digit. The same paired-digit argument gives
 
-\[
+```math
 c'_L=c_R,
 \quad\hbox{or}\quad
 c'_L=1-c_R\ \hbox{on }S_z=b-1\hbox{ when }c_L\ne c_R. \tag{4}
-\]
+```
 
 For each new high c carry, solve
 
-\[
+```math
 x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \tag{5}
-\]
+```
 
 Impose integrality and digit bounds, reconstruct z_L,z_R, and check
 their digit bounds. The target is exactly
@@ -203,9 +203,9 @@ Its initial carry state is Q0. Its complete carry sequence is
 
 At the final odd center, the affine equation reduces exactly to
 
-\[
+```math
 \frac{27026-b}{16384}=0. \tag{6}
-\]
+```
 
 The integer base lies in every preceding exact digit domain. The three
 intermediate core words are
@@ -256,22 +256,22 @@ It says nothing about a different shell or a different Lychrel mechanism.
 For base 27026 let a=4497, M=27025. The whole outer word U is specified
 by a finite recurrence, not an unspecified large integer. Start
 
-\[
+```math
 (d_0,e_0,c_0)=(6756,0,0),
-\]
+```
 
 and iterate for j=0,...,4493:
 
-\[
+```math
 (d_{j+1},e_{j+1},c_{j+1})=
 (13513(1+c_j)-e_j-\lceil d_j/2\rceil,\ c_j,\ 1-d_j\bmod2).
-\]
+```
 
 Then
 
-\[
+```math
 U=[1,d_{4494},\ldots,d_0,13512]. \tag{7}
-\]
+```
 
 Its 4495 scalar encodings `2d_j+4e_j-c_j` are distinct, starting at
 13512 and first reaching 54050 at the final state. The complete path
@@ -280,30 +280,30 @@ and the full U digits are saved in
 
 Set `u=value(U)`, `C=b^(a-1)`, `D=b^a`, and define
 
-\[
+```math
 p=D+C-1-u,\qquad
 v=R_{a-1}((p-u-1)/b),\qquad t=v+R_a(u). \tag{8}
-\]
+```
 
 The quotient is an integer in [0,C). The fixed-width words V,P,Q for
 v,p,t have lengths a-1,a,a. Exact arithmetic verifies
 
-\[
+```math
 p=u+1+bR(V),\quad t=v+R(U),\quad
 p+R(Q)+1=b(u+1),\quad R(P)+R(U)=D. \tag{9}
-\]
+```
 
 The reversals here use those specified widths. The endpoint pairs are
 `(U[0],V[-1])=(1,27023)` and `(P[0],Q[-1])=(27025,27024)`.
 
 For every integer k>=1 define
 
-\[
+```math
 \begin{aligned}
 A_k&=UM^kW0^kV,& H_k&=P0^{k-1}ZM^{k-1}Q,\\
 C_k&=UM^kF0^kV,& J_k&=P0^{k-1}YM^{k-1}Q.
 \end{aligned} \tag{10}
-\]
+```
 
 For q=b^k, literal concatenation is polynomial arithmetic: appending
 a fixed word X of width r and value x changes a value polynomial P to
@@ -312,10 +312,10 @@ value `d*(b^o*q-1)/(b-1)`. Reversing the block sequence and each fixed
 block gives the exact reversal polynomial. Applying these identities
 with o=0,-1 to (10), the four core equations and (9) give
 
-\[
+```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
 \longrightarrow A_{k+1}. \tag{11}
-\]
+```
 
 The independent literal validator constructs all eight value/reversal
 polynomials by concatenation, rather than taking the constructor's

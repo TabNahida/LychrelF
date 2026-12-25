@@ -1,16 +1,22 @@
 # Four two-parameter Lychrel families in base thirteen
 
-Write T for ordinary base-13 reverse-and-add, with A, B, C standing
+Write $T$ for ordinary base-13 reverse-and-add, with A, B, C standing
 for 10, 11, 12. Reversal drops leading zeros numerically. A word
 already palindromic at step zero is excluded.
 
 **Theorem.** The four families below obey
 
-    T^10(N(branch, j, k)) = N(branch, j, k+3)       (j,k >= 0).
+```math
+T^{10}(N(\mathrm{branch},j,k))=N(\mathrm{branch},j,k+3)
+\qquad(j,k\ge0).
+```
 
 All ten phases have unequal opposite digits within the first three
 pairs. Thus every displayed integer is Lychrel. Varying the loop
-count j yields infinitely many pairwise disjoint forward orbits.
+count $j$ yields infinitely many pairwise disjoint forward orbits.
+
+[Earlier base-13 families](bases.md#earlier-work) were already known.
+This note focuses on the period-ten classification and the two parameters.
 
 For the [one growing constant run](one-run-period-automaton.md)
 mechanism, the minimum possible period in base 13 is exactly ten.

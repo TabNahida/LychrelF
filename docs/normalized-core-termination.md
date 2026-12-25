@@ -22,17 +22,17 @@ cannot continue; ordinary integer reverse-and-add itself remains defined.
 For a fixed-width word of length $\ell$, value $w$, and base $b\ge2$, let
 $R_\ell$ reverse exactly $\ell$ digits, retaining leading zeros. Set
 
-$$
+```math
 z=w+bR_\ell(w)+b-1-b^\ell,
 \qquad F_{b,\ell}(w)=z+1+R_{\ell+1}(z).
-$$
+```
 
 The map is defined only if both $z$ and its image lie in
-$[0,b^{\ell+1})$. Padding adds an outer pair,
+$`[0,b^{\ell+1})`$. Padding adds an outer pair,
 
-$$
+```math
 E(W)=(b-1)W0.
-$$
+```
 
 Normalize a word by removing every available such pair. Write
 $N(F(W))$ for the normalized image. The padding identity
@@ -44,9 +44,9 @@ If one normalized step removes $a$ pairs, its width changes by $1-2a$.
 On a cycle of $m$ core steps with $g$ removed pairs in total, summing
 width changes gives
 
-$$
-0=m-2g,\qquad m=2g>0.                              \tag{1}
-$$
+```math
+0=m-2g,\qquad m=2g>0. \tag{1}
+```
 
 Consequently every normalized cycle corresponds to an even number of
 core maps and to an equation $F^{2g}(W)=E^g(W)$. Each core map represents
@@ -58,40 +58,40 @@ nonpalindromicity are additional requirements for a Lychrel certificate.
 The [endpoint theorem](core-endpoint-dynamics.md) proves that every
 normalized cycle member has last digit
 
-$$
+```math
 d\in D_b=\{\lceil b/2\rceil,\lceil\lceil b/2\rceil/2\rceil,
 \ldots,1\}
-$$
+```
 
-and first digit $h\in\{d-1,d\}$. These words are already normalized
-because $d>0$. A first digit of zero is allowed and must be retained.
+and first digit $`h\in\{d-1,d\}`$. These words are already normalized
+because $`d>0`$. A first digit of zero is allowed and must be retained.
 The [period-independent checksum](core-period-congruences.md) gives
 
-$$
-w\equiv(-1)^\ell\pmod{b+1}.                         \tag{2}
-$$
+```math
+w\equiv(-1)^\ell\pmod{b+1}. \tag{2}
+```
 
 Width zero has only $w=0$, which cannot satisfy (2). At width one,
-(2) requires $w=b$ modulo $b+1$, outside $0\le w<b$. Thus every cycle
+(2) requires $w=b$ modulo $b+1$, outside $`0\le w<b`$. Thus every cycle
 member has width at least two.
 
 For $\ell\ge2$, write the remaining middle digits as an integer $u$:
 
-$$
+```math
 w=h b^{\ell-1}+bu+d,\qquad 0\le u<b^{\ell-2}.
-$$
+```
 
 Put $s=(-1)^\ell$. Since $b\equiv-1\pmod{b+1}$,
 
-$$
+```math
 w\equiv-hs-u+d\pmod{b+1}.
-$$
+```
 
 Hence (2) is exactly
 
-$$
-\boxed{u\equiv d-(h+1)s\pmod{b+1}.}                 \tag{3}
-$$
+```math
+\boxed{u\equiv d-(h+1)s\pmod{b+1}.} \tag{3}
+```
 
 For each pair $(h,d)$ there is one finite arithmetic progression of
 middle values. Different endpoint pairs are disjoint, and (3) enumerates
@@ -210,14 +210,14 @@ width and independently testing the endpoints.
 It then replays every trajectory by digit-column arithmetic in complement
 coordinates. For $C=b^\ell-1-w$, the exact identities are
 
-$$
+```math
 T=C+bR_\ell(C)+1,\qquad
 z=b^{\ell+1}-1-T,
-$$
+```
 
-$$
+```math
 \overline{F(w)}=T+R_{\ell+1}(T)-b^{\ell+1}.
-$$
+```
 
 The first column addition must fit width $\ell+1$; the second must
 overflow exactly once. Its leading one is removed, the remaining digits

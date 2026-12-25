@@ -10,22 +10,22 @@ wait forever, together with exact padding and reset identities.
 
 For every exterior width `w >= 3`, put `B=2^w` and retain exterior
 
-\[
+```math
 K_w=(\text{low},\text{high})=(0,3B/4-1).
-\]
+```
 
 Each waiting loop consists of two additions with overflow word `01`
 and returns to `K_w`. For `t >= 0`, define the literal middle words
 
-\[
+```math
 A_t=1^t1010^t,\qquad B_t=1^{t+1}1010^t.
-\]
+```
 
 **Actual infinite-loop theorem.** At `K_w`, these middles satisfy
 
-\[
-A_t\longmapsto B_t\longmapsto A_{t+1}                  \tag{1}
-\]
+```math
+A_t\longmapsto B_t\longmapsto A_{t+1} \tag{1}
+```
 
 under successive waiting loops. Every loop has its prescribed
 high carries `(1,0)`. No full integer in these trajectories is a
@@ -59,29 +59,29 @@ The other main results are:
 Let `M` have specified width `m >= 0`, put `C=2^m`, and retain
 leading zeroes in every reversal `R_m`. The full integer is
 
-\[
+```math
 n=(3B/4-1)BC+MB.
-\]
+```
 
 The first step follows the prescribed exterior transition
 `K_w -> (B-3,3B/4)` precisely when `M+R_m(M) >= C`. If it does,
 put
 
-\[
-U=M+R_m(M)-C,\qquad V=U+R_m(U)+1.                       \tag{2}
-\]
+```math
+U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \tag{2}
+```
 
 If `V<C`, the pair is a waiting loop with
 
-\[
-G(M,m)=(C+V,m+1).                                        \tag{3}
-\]
+```math
+G(M,m)=(C+V,m+1). \tag{3}
+```
 
 If `V>=C`, it is instead a reset to `J_w=(0,3B/4)` with
 
-\[
-H(M,m)=(V-C,m+1).                                        \tag{4}
-\]
+```math
+H(M,m)=(V-C,m+1). \tag{4}
+```
 
 The first failure means leaving the specified waiting path; it
 does not mean that ordinary reverse-and-add terminates. Likewise
@@ -93,16 +93,16 @@ the preceding variable-return note.
 
 At width `m+2`, the padded word has value
 
-\[
+```math
 E(M)=2C+2M,
-\qquad R_{m+2}(E(M))=2R_m(M)+1.                          \tag{5}
-\]
+\qquad R_{m+2}(E(M))=2R_m(M)+1. \tag{5}
+```
 
 Consequently its first middle sum is
 
-\[
+```math
 2C+2(M+R_m(M))+1.
-\]
+```
 
 It is at least the new modulus `4C` if and only if
 `M+R_m(M)>=C`. Equality is decided exactly because the middle sum
@@ -110,29 +110,29 @@ is an integer: the failure boundary gives at most `4C-1`.
 
 When the first step is compatible, its new intermediate middle is
 
-\[
+```math
 U_E=2U+1.
-\]
+```
 
 At its required width `m+2`, this is the word `0 U 1`, so
 
-\[
-R_{m+2}(U_E)=2C+2R_m(U),\qquad V_E=2C+2V.               \tag{6}
-\]
+```math
+R_{m+2}(U_E)=2C+2R_m(U),\qquad V_E=2C+2V. \tag{6}
+```
 
 Thus `V_E<4C` exactly when `V<C`. On this identical loop domain,
 
-\[
-\boxed{G(E(M))=E(G(M)).}                                 \tag{7}
-\]
+```math
+\boxed{G(E(M))=E(G(M)).} \tag{7}
+```
 
 Indeed, both sides have value `6C+2V` and width `m+3`.
 If the pair resets instead, (6) gives the output `2(V-C)` at
 width `m+3`, namely
 
-\[
-\boxed{H(E(M))=0\,H(M)\,0.}                             \tag{8}
-\]
+```math
+\boxed{H(E(M))=0\,H(M)\,0.} \tag{8}
+```
 
 Induction extends these identities to every number `p >= 0` of
 padding pairs. In particular, padding cannot postpone a waiting
@@ -195,10 +195,10 @@ reverse-and-add trajectory with no palindrome.
 
 For phase A the complete numeral is
 
-\[
+```math
 10\,1^{w+t-2}\,101\,0^{w+t}
-=101\,1^k\,101\,0^k\,000,\qquad k=w+t-3.                \tag{9}
-\]
+=101\,1^k\,101\,0^k\,000,\qquad k=w+t-3. \tag{9}
+```
 
 The right side is the known four-addition binary shell. This
 identifies exactly what has been recovered. The new role here is
@@ -212,28 +212,28 @@ The correspondence extends beyond the displayed family. Let a
 middle begin with one and write it as `M=1W`, where `W` has width
 `ell`, value `x`, and `b=2^ell`. Thus `M=b+x`, `m=ell+1`, and
 
-\[
+```math
 R_m(M)=2R_\ell(x)+1.
-\]
+```
 
 Its intermediate `U` from (2) is
 
-\[
+```math
 z=x+2R_\ell(x)+1-b.
-\]
+```
 
 The raw binary core map already studied in the repository is
 
-\[
-F_2(x)=z+R_{\ell+1}(z)+1,                                \tag{10}
-\]
+```math
+F_2(x)=z+R_{\ell+1}(z)+1, \tag{10}
+```
 
 defined precisely when `z>=0` and `F_2(x)<2b`; the upper bound
 `z<2b` is automatic. Equations (2)--(3) now give
 
-\[
-\boxed{G(1W)=1F_2(W)}                                    \tag{11}
-\]
+```math
+\boxed{G(1W)=1F_2(W)} \tag{11}
+```
 
 with exactly equivalent domains. A negative `z` is the first-carry
 failure; an image at least `2b` is the reset branch, whose middle
@@ -253,9 +253,9 @@ orbit, if one exists, is not ruled out.
 Suppose the pair resets and put `R=V-C`, at width `n=m+1`.
 Every such reset satisfies
 
-\[
-m\ge2,\qquad R\equiv0\pmod2,\qquad R<2^{m-1}.           \tag{12}
-\]
+```math
+m\ge2,\qquad R\equiv0\pmod2,\qquad R<2^{m-1}. \tag{12}
+```
 
 To prove this, let `a` be the sum of the two endpoint bits of
 `M`. Since its first addition has incoming carry zero and
@@ -273,9 +273,9 @@ so the coincident-column exception cannot be a reset.
 At width `n`, the reset middle `R` therefore begins `00` and ends
 `0`. With `D=2^n`, define
 
-\[
-Q=R+R_n(R),\qquad T=Q+R_n(Q).                            \tag{13}
-\]
+```math
+Q=R+R_n(R),\qquad T=Q+R_n(Q). \tag{13}
+```
 
 Here `R<D/4` and `R_n(R)<D/2`, so `Q<3D/4<D`.
 The first recovery has high carry zero and reaches exterior
@@ -286,9 +286,9 @@ Its high sum is `3B/2+h`; division by two still leaves high
 exterior `3B/4`, while the inserted middle bit is `h`. The exact
 new middle is consequently
 
-\[
+```math
 hD+(T-hD)=T
-\]
+```
 
 at width `n+1`. Thus **every reset reaches visible exterior
 `S_w=(6,3B/4)` after recovery**. The specifically prescribed
@@ -299,9 +299,9 @@ width `n+2p`. Because `Q<D`, its first recovery is `2^p Q`,
 and its second is `2^p T`, at final width `n+2p+1`. Its last
 high carry is
 
-\[
-\left\lfloor\frac{T}{2^{n+p}}\right\rfloor.               \tag{14}
-\]
+```math
+\left\lfloor\frac{T}{2^{n+p}}\right\rfloor. \tag{14}
+```
 
 Since `T<2D`, (14) is zero whenever `p>=1`. One padding pair
 therefore guarantees the prescribed high carry even when the
@@ -320,9 +320,9 @@ have unequal exterior ends and cannot be palindromes. At that
 intermediate state, the full integer is a palindrome precisely
 when
 
-\[
-Q=R_n(Q).                                                \tag{15}
-\]
+```math
+Q=R_n(Q). \tag{15}
+```
 
 Zero padding preserves (15), so it cannot remove or introduce
 this palindrome. The middle `11` resets to zero and encounters
@@ -343,9 +343,9 @@ Each loop adds one bit; removing `a` padding pairs subtracts
 `2a` bits. If a normalized orbit repeats after `p` loops and
 has removed `g` pairs in that cycle, then
 
-\[
+```math
 p=2g>0.
-\]
+```
 
 Moving the padding through the maps by (7) proves the exact
 unnormalized identity `G^p(M)=E^g(M)`. Hence a detected normalized

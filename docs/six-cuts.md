@@ -2,9 +2,9 @@
 
 Use the [six-digit table](six-ancestors.md) to define the
 zero-one tensor of membership in $E_b$ on words
-$[u,v,w,p,q,r]_b$ with $1\le u<b$. The other five digits range
+$`[u,v,w,p,q,r]_b`$ with $`1\le u<b`$. The other five digits range
 from 0 to $b-1$. The three sums are
-$\alpha=u+r,\ \beta=v+q,\ \gamma=w+p$.
+$`\alpha=u+r,\ \beta=v+q,\ \gamma=w+p`$.
 A cut reshapes the same entries into a matrix. It specifies which
 three digits index rows and which three index columns.
 
@@ -47,40 +47,40 @@ For even $b$ only the root is present. The tensor is a product
 of three pair indicators. Its ranks $(N,P,Q,M,I)$ are
 $(R,b-1,b-1,b,b-1)$.
 
-For odd $b=2d+1$ use $[P]$ for a zero-one truth value.
+For odd $b=2d+1$ use $`[P]`$ for a zero-one truth value.
 If $d$ is odd, set $k=\nu_2(b+1)$, $y=((b+1)/2^k-1)/2$
-and $a=k-[y=0]$, the number of A rows. Then
-$$
+and $`a=k-[y=0]`$, the number of A rows. Then
+```math
 \begin{aligned}
  N &= R+ab,\\
  P &= 3d+y,\qquad Q=P+1-[y=1],\\
  M &= (1+a)b+(d+1)[y>1],\\
  I &= b+2d-\max(1,2y)+(b-y)[y>0].
 \end{aligned}
-$$
+```
 If $d$ is even, set $k=\nu_2(b-1)$, $t=(b-1)/2^k$,
 $y=(t-1)/2$. Then
-$$
+```math
 \begin{aligned}
  N &= R+b+3d/2+1,\\
  P &= 3d+2(d-t)+y-[b=9],\qquad Q=P+1-[b=5],\\
  M &= 2b+3(d-t)+k-1+(2d-2y-1)[y>0],\\
  I &= 2b+d+5(d/2-t)+k-2+(3y+2)[y>0].
 \end{aligned}
-$$
+```
 
 ### Natural cut
 
 Use the rows with $w\le b-2$ and columns with $r\ge1,p\le b-2$.
 Relabel the columns by $(b-r,b-1-q,b-2-p)$. This gives an
-$R$-by-$R$ square minor of the form $I_R+U$. The root supplies
-the identity and every other entry has $2u<b<2(b-r)$.
+$R$-by-$`R`$ square minor of the form $I_R+U$. The root supplies
+the identity and every other entry has $`2u<b<2(b-r)`$.
 Thus $U^2=0$ and the minor has determinant one.
 
 In the full matrix write the extra column block as $B$, the extra
 row block as $C$ and their intersection as $D$. The active rows
-of $B$ have $2u<b$. The active relabeled columns of $C$ have
-$2(b-r)>b$. Consequently $C(I_R-U)B=0$, so elimination leaves
+of $B$ have $`2u<b`$. The active relabeled columns of $C$ have
+$`2(b-r)>b`$. Consequently $C(I_R-U)B=0$, so elimination leaves
 $D$ unchanged. Its rows have $w=b-1$. Its column condition
 $p=b-1$ would force the impossible $\gamma=2b-2$. With $r=0$
 we must have a nonroot row with $\gamma\ge b-1$. This leaves
@@ -144,7 +144,7 @@ For each A,B pair the two ranges of $w$ are complementary,
 starting at $2d-x$ for A and ending at $2d-1-x$ for B.
 Hence for R,A,B one can count active columns. A extends the
 root range of $p$ to all $b$ digits. B contributes $2d-\min x$.
-C adds $b-y$. On the even-$d$ branch $\min x=d$ for B.
+C adds $b-y$. On the even-$`d`$ branch $\min x=d$ for B.
 For the D,E groups the $\beta$ values are distinct from one
 another and from the other groups. Count active rows within each
 group. At $x=d/2$ the D and E ranges cover all $b$ rows.
@@ -156,7 +156,7 @@ This yields I.
 The formulas give $Q\ge P$. For odd $d$, $y\le d/4$,
 $P=3d+y$ and $M,I\ge4d$. For even $d$, $P\le5d$,
 $I\ge 2b+d$, and $M-P\ge 2b-3d+(d-t)-y\ge0$.
-In both cases $N\ge R>P$. Thus P minimizes the balanced rank.
+In both cases $`N\ge R>P`$. Thus P minimizes the balanced rank.
 
 For an exact tensor train, the smallest possible maximum bond
 dimension over digit permutations is P for odd bases and $b$
@@ -176,18 +176,18 @@ $v,q$, and the root product forces rank at least $b$ on that cut.
 
 Write $S$ for the total six-digit mass, the squared Frobenius
 norm. Let $S_2$ count just depths one and two, with
-$S_2=R+Q_6(d)$ in odd bases. Here
-$Q_6(x)=x[(d+1)x+2d^2+2d+1]$ is the combined A and B mass.
+$`S_2=R+Q_6(d)`$ in odd bases. Here
+$`Q_6(x)=x[(d+1)x+2d^2+2d+1]`$ is the combined A and B mass.
 Two estimates hold uniformly,
-$$
-             S\le2R,\qquad 3S\le4S_2.
-$$
+```math
+S\le2R,\qquad 3S\le4S_2.
+```
 
 They are immediate for even bases. For $d$ odd, the mass beyond
 depth two is at most
-$$
- \sum_{i\ge1} Q_6(d/2^i)=(7d^3+7d^2+3d)/3 .
-$$
+```math
+\sum_{i\ge1} Q_6(d/2^i)=(7d^3+7d^2+3d)/3 .
+```
 Indeed $x_i\le d/2^i$, and C fits under $Q_6(y)$ at $y\le d/2^k$.
 For $d$ even, the D,E contributions beyond depth two sum to at
 most $9d^3/4+23d^2/6+2d$ by the geometric series in the
@@ -198,15 +198,15 @@ $S_2/3=(11d^3+7d^2+d)/3$ for $d\ge4$.
 For $d=1,2,3$ use the table directly. Finally $Q_6(d)\le R/2$
 for $d\ge2$, and the base-three mass is 19 with $R=12$.
 
-For a real rank-$r$ approximation, any identity block of size
+For a real rank-$`r`$ approximation, any identity block of size
 $m$ costs squared error at least $m-r$, by projection onto
 the approximating column space. In N, split the pivot minor
 into two disjoint diagonal blocks at first coordinate
 $\lfloor b/2\rfloor$. Both are identities and their sizes sum
 to $R$. The allowed error is $S/4$, so
-$$
-                 r\ge (4R-S)/8\ge R/4.
-$$
+```math
+r\ge (4R-S)/8\ge R/4.
+```
 
 For P and Q, restrict the full digit matrix to
 $\beta=b-1,\gamma=b-2$. For M and I restrict to $\alpha=b$.
@@ -214,9 +214,9 @@ These are submatrices retaining precisely the entire root.
 Each is a partial permutation of equal all-ones rectangles.
 There are $m\ge b-1$ nonzero singular values, all with square
 $R/m$. Thus
-$$
-        r\ge m(1-S/(4R))\ge(b-1)/2 .
-$$
+```math
+r\ge m(1-S/(4R))\ge(b-1)/2 .
+```
 Conversely, keep the entries up to depth two and zero the rest.
 The discarded mass is at most $S/4$. In P and Q at most two
 $\beta$ values remain, in M and I at most two $\alpha$ values

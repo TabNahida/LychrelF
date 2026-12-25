@@ -94,13 +94,13 @@ partial-operation domain conditions are present from the initial state.
 Read an **input** pair `(a,z)`, so the input symbol is `a+2z`. Enumerate
 the inward high carry `d'` and impose ordinary binary column addition:
 
-\[
+```math
 \begin{aligned}
 a+z+c&=\ell+2c',\\
 a+z+d'&=h+2d,\qquad h\in\{0,1\}.
 \end{aligned}
 \tag{1}
-\]
+```
 
 For a nongrowing operation, the corresponding output symbol is
 `ell+2h`, and the next stored state is `(c',d',0)`. For a growing
@@ -118,10 +118,10 @@ reads possible **source** words. No output-width range is enumerated.
 At an input terminal, the input center has width `r=0` or `1`, and value
 `x=0` or a bit. Compute
 
-\[
+```math
 T=2x+c,\qquad \lfloor T/2^r\rfloor=d.
 \tag{2}
-\]
+```
 
 Reject if the carry equality fails. Keep the low `r` output digits and,
 if the operation grows, append `k` at the high end. The resulting output
@@ -160,19 +160,19 @@ No conclusion is inferred from an infinite path without a terminal.
 
 For a partial map `F`, write
 
-\[
+```math
 \operatorname{Pre}_F(A)=\{x:F(x)\text{ is defined and lies in }A\}.
 \tag{3}
-\]
+```
 
 Set `B0=Pre_S(U)` and `B_(j+1)=Pre_W(B_j)`. Because operations are
 applied in written order, preimages are computed in reverse order:
 first `F0,Z0,R1,L0` for `S`, and then `P1,L0` for each wait. Consequently
 
-\[
+```math
 B_j=\{x:W^jS(x)\text{ is defined and unsafe}\}.
 \tag{4}
-\]
+```
 
 The complete sizes are:
 

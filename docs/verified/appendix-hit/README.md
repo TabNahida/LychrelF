@@ -1,5 +1,7 @@
 # A test for a palindromic sum in every base
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Take `n > 0` in its canonical base-`b` expansion, `b ≥ 2`. The digits
 `x_j` are read from the right and `y_j` from the left. Pad both streams
 with zeros from the end of the input onwards. Set `q_j = x_j + y_j`,
@@ -8,11 +10,15 @@ including twice the central digit for odd lengths. The sum is
 
 ## The rule
 
-For `b ≥ 3` the sum is palindromic exactly in these two disjoint cases.
+For $b\ge3$ the sum is palindromic exactly in these two disjoint cases.
 
-* **Unchanged length.** All `q_j < b`. The addition is carry-free.
-* **One extra digit.** Every `q_j` is either 0 or `b+1`. The outside
-  sum must equal `b+1`. Every output digit is 0, 1 or 2.
+* **Unchanged length.** All $`q_j<b`$. The addition is carry-free.
+* **One extra digit.** Every $q_j$ is either 0 or $b+1$. The outside
+  sum must equal $b+1$. Every output digit is 0, 1 or 2.
+
+[Ando's Theorem 3.7](https://github.com/nkc-daiki/196-carry-asymmetry#readme)
+states this criterion for $b\ge3$. This appendix supplies Lean proofs
+and a [separate test for base two](#binary).
 
 For example `56 + 65 = 121` falls under the second rule. In base 10
 `196 + 691 = 887` fails both tests. One step says nothing about the
@@ -33,10 +39,12 @@ outgoing carry at the opposite end. The successive pairs start at
 `(0,g)` where `g` is the length change. If the output is palindromic,
 its low digits `p_j` satisfy
 
-~~~text
-q_j + c_j     = b c_{j+1} + p_j
-q_j + h_{j+1} = b h_j     + p_{j+g}.
-~~~
+```math
+\begin{aligned}
+q_j+c_j &= b c_{j+1}+p_j,\\
+q_j+h_{j+1} &= b h_j+p_{j+g}.
+\end{aligned}
+```
 
 For `g = 0` the two zero carries propagate. For `g = 1` the outside
 digit is one. Induct on `p_j = c_j + h_j`. The first equation gives
@@ -54,9 +62,9 @@ separate test. In `110₂ + 011₂ = 1001₂` the pair sums are `1,2,1`.
 A state `s = 4c + 2h + p` consists of three bits. On `d = q_j` go
 from `s` to `v = 4c' + 2h' + p'` exactly when
 
-~~~text
-d+c = 2c'+p         d+h' = 2h+p'.
-~~~
+```math
+d+c=2c'+p,\qquad d+h'=2h+p'.
+```
 
 Start at 3 and require a path eventually staying at state 0 on the
 padded stream. Recover the low carries forwards and the high carries
@@ -82,10 +90,13 @@ counts independently, using these elementary counts for `b ≥ 3`.
 
 For `k = 2m + r`, `m ≥ 1`, `r ∈ {0,1}`, the numbers of inputs are
 
-~~~text
-unchanged   b(b−1)/2 · (b(b+1)/2)^(m−1) · ceil(b/2)^r
-growing     (b−2) · (b−1)^(m−1) · (1 + b mod 2)^r.
-~~~
+```math
+\begin{aligned}
+\text{Unchanged length}\quad &\frac{b(b-1)}{2}
+  \left(\frac{b(b+1)}{2}\right)^{m-1}\left\lceil\frac b2\right\rceil^r,\\
+\text{One extra digit}\quad &(b-2)(b-1)^{m-1}(1+(b\bmod 2))^r.
+\end{aligned}
+```
 
 The factors count the outer pair with nonzero leading digit, the free
 inner pairs and a possible center. At width one the counts are

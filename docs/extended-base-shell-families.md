@@ -5,11 +5,11 @@ can be combined in bases **50, 98, and 146**. For each base, the explicit
 words below and in the saved artifact prove a four-step nonpalindromic
 family for every integer shell parameter $k\ge1$:
 
-$$
+```math
 T_b^4(A_k(W))=A_{k+1}(W).
-$$
+```
 
-Here $T_b(n)=n+R_b(n)$ is ordinary reversal and addition in base $b$.
+Here $`T_b(n)=n+R_b(n)`$ is ordinary reversal and addition in base $b$.
 The first and last digits of every phase differ, which supplies the
 nonpalindrome condition needed to iterate the identity indefinitely.
 
@@ -64,24 +64,25 @@ Base 146:
 These arrays specify all other outer words exactly. Let $u$ be the value
 of $U$, $D=b^a$, and $C=b^{a-1}$. Define
 
-$$
+```math
 p=D+C-1-u,\qquad
 v=R_{b,a-1}\!\left(\frac{p-u-1}{b}\right),\qquad
-t=v+R_{b,a}(u).                                           \tag{1}
-$$
+t=v+R_{b,a}(u). \tag{1}
+```
 
 Use widths $a-1,a,a$ to represent $v,p,t$ as $V,P,Q$, respectively.
-The quotient in (1) is an integer in $[0,C)$. The stored words obey
-$C\le u,p<D$, $0\le v<C$, $0\le t<D$, and
+The quotient in (1) is an integer in $`[0,C)`$. The stored words obey
+$`C\le u,p<D`$, $`0\le v<C`$, $`0\le t<D`$, and
 
-$$
+```math
 \begin{aligned}
 p&=u+1+bR_{b,a-1}(v),\\
 t&=v+R_{b,a}(u),\\
 p+R_{b,a}(t)+1&=b(u+1),\\
-R_{b,a}(p)+R_{b,a}(u)&=D.                                 \tag{2}
+R_{b,a}(p)+R_{b,a}(u)&=D.
 \end{aligned}
-$$
+\tag{2}
+```
 
 The artifact retains the complete digit arrays of $U,V,P,Q$, their exact
 integer values, and the scalar predecessor path producing $U$. Thus no
@@ -91,14 +92,15 @@ unrecorded outer search is required to reconstruct or check a family.
 
 Let $W$ have width $\ell$ and value $w$. Recompute
 
-$$
+```math
 \begin{aligned}
 z&=w+bR_{b,\ell}(w)+(b-1)-b^\ell,\\
 f&=z+R_{b,\ell+1}(z)+1,\\
 y&=f+bR_{b,\ell+1}(f)+(b-1)-b^{\ell+1},\\
-g&=y+R_{b,\ell+2}(y)+1.                                  \tag{3}
+g&=y+R_{b,\ell+2}(y)+1.
 \end{aligned}
-$$
+\tag{3}
+```
 
 The following arrays are the exact results. $Z$ and $F$ have width
 $\ell+1$; $Y$ has width $\ell+2$.
@@ -126,12 +128,12 @@ Y = [73,18,4,119,5,18,72]
 All these arrays contain legal digits in their stated bases, and direct
 integer arithmetic proves
 
-$$
+```math
 0\le z,f<b^{\ell+1},\qquad0\le y,g<b^{\ell+2},\qquad
-g=(b-1)b^{\ell+1}+bw.                                    \tag{4}
-$$
+g=(b-1)b^{\ell+1}+bw. \tag{4}
+```
 
-Thus the final width-$(\ell+2)$ core is exactly the digit $b-1$, then
+Thus the final width-$`(\ell+2)`$ core is exactly the digit $b-1$, then
 $W$, then zero. Its arrays are also stored in the result. These explicit
 finite identities establish core closure; the full accepting paths are
 retained as additional provenance from the all-width core construction.
@@ -140,39 +142,41 @@ retained as additional provenance from the all-width core construction.
 
 Put $M=b-1$, interpreted as a single digit. The exact phases are
 
-$$
+```math
 \begin{aligned}
 A_k&=U\,M^k\,W\,0^k\,V,\\
 H_k&=P\,0^{k-1}\,Z\,M^{k-1}\,Q,\\
 C_k&=U\,M^k\,F\,0^k\,V,\\
-J_k&=P\,0^{k-1}\,Y\,M^{k-1}\,Q.                          \tag{5}
+J_k&=P\,0^{k-1}\,Y\,M^{k-1}\,Q.
 \end{aligned}
-$$
+\tag{5}
+```
 
 The powers in (5) denote repeated digit words. Empty repeats at $k=1$
 are allowed. The outer equations (2), together with the width-valid
 central equations (3)--(4), give
 
-$$
+```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow A_{k+1}.                                \tag{6}
-$$
+\longrightarrow A_{k+1}. \tag{6}
+```
 
 For clarity, write $q=b^k$ and retain $C=b^{a-1}$. The four word values
 are the following quadratic polynomials:
 
-$$
+```math
 \begin{aligned}
 A_k&=(u+1)b^\ell Cq^2+(w-b^\ell)Cq+v,\\
 H_k&=p b^\ell Cq^2+(z+1)Cq+t-D,\\
 C_k&=(u+1)b^{\ell+1}Cq^2+(f-b^{\ell+1})Cq+v,\\
-J_k&=p b^{\ell+1}Cq^2+(y+1)Cq+t-D.                       \tag{7}
+J_k&=p b^{\ell+1}Cq^2+(y+1)Cq+t-D.
 \end{aligned}
-$$
+\tag{7}
+```
 
 Expanding concatenated words gives (7); reversing them and substituting
 (2)--(3) gives each successor in (6). The last core is $MW0$, and
-$A_k(MW0)=A_{k+1}(W)$ completes the cycle. This is an identity for all
+$`A_k(MW0)=A_{k+1}(W)`$ completes the cycle. This is an identity for all
 $k\ge1$, rather than a conclusion inferred from sampled parameters.
 
 The even phases have first/last digits $1,b-3$. The odd phases have

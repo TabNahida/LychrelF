@@ -5,20 +5,20 @@
 Let $b\ge2$, and let a closed reverse-and-add endpoint walk have $p$
 steps and total digit-length growth $g$. Put
 
-$$
+```math
 L=1+\lfloor\log_2 b\rfloor.
-$$
+```
 
 Then
 
-$$
+```math
 \boxed{\frac pL\le g\le U_b p,\qquad
 U_b=\begin{cases}
 1,&b=2,\\
 2/3,&b=3,4,\\
 1/2,&b\ge5.
-\end{cases}}                                                     \tag{1}
-$$
+\end{cases}} \tag{1}
+```
 
 Both endpoints of this interval are attained by walks in the necessary
 endpoint graph, in every base. Therefore no smaller interval can follow
@@ -32,13 +32,13 @@ increase in a template's parameter. In particular, adding one copy to
 each of two words of width $r$ gives length growth $2r$.
 
 The same potentials give a further result for every infinite trajectory
-starting at $n_0>0$ on which reverse-and-add continues, including after
+starting at $`n_0>0`$ on which reverse-and-add continues, including after
 any palindrome:
 
-$$
+```math
 \frac1L\le\liminf_{t\to\infty}\frac{\ell(n_t)}t
-\le\limsup_{t\to\infty}\frac{\ell(n_t)}t\le U_b.                 \tag{2}
-$$
+\le\limsup_{t\to\infty}\frac{\ell(n_t)}t\le U_b. \tag{2}
+```
 
 This does not assert convergence, attainment by actual trajectories, or
 avoidance of palindromes. It concerns digit growth alone.
@@ -46,24 +46,24 @@ avoidance of palindromes. It concerns digit growth alone.
 ## 2. Reduce the endpoint equations to their sum
 
 For a numeral with at least two digits, write $x$ for its last digit,
-$y$ for its first digit, and $h\in\{0,1\}$ for the carry entering the
+$y$ for its first digit, and $`h\in\{0,1\}`$ for the carry entering the
 leading column. Set $s=x+y$, so $1\le s\le2b-2$. The exact endpoint
 transition is
 
-$$
+```math
 x'=s\bmod b,\quad \delta=\lfloor(s+h)/b\rfloor,\quad
 y'=\begin{cases}s+h,&\delta=0,\\1,&\delta=1.\end{cases}
-$$
+```
 
 Consequently the endpoint sum alone has the following transition:
 
-$$
+```math
 s'=\begin{cases}
 2s+h,&\delta=0,\\
 s-b+1,&s\ge b,\\
 b,&s=b-1,\ h=1.
-\end{cases}                                                       \tag{3}
-$$
+\end{cases} \tag{3}
+```
 
 The last case is an exceptional overflow: the low addition has no carry,
 but the high addition does. Omitting it would give an incorrect upper
@@ -72,9 +72,9 @@ both values of $h$ independently only enlarges the set of possibilities.
 
 For an edge cost $a\delta+c$ and potential $P$, the inequality
 
-$$
-a\delta+c+P(s)-P(s')\ge0                                        \tag{4}
-$$
+```math
+a\delta+c+P(s)-P(s')\ge0 \tag{4}
+```
 
 telescopes on any closed walk to $ag+cp\ge0$.
 
@@ -82,30 +82,30 @@ telescopes on any closed walk to $ag+cp\ge0$.
 
 Write $r=\lfloor\log_2 b\rfloor$, so $L=r+1$. Take
 
-$$
+```math
 P_L(s)=-\lfloor\log_2 s\rfloor.
-$$
+```
 
 For a nonoverflow edge, (3) gives
-$\lfloor\log_2(2s+h)\rfloor=1+\lfloor\log_2s\rfloor$.
+$`\lfloor\log_2(2s+h)\rfloor=1+\lfloor\log_2s\rfloor`$.
 Its reduced cost for $L\delta-1$ is exactly zero.
 
 For an ordinary overflow, $s'=s-b+1$. We need
 
-$$
-\lfloor\log_2s\rfloor-\lfloor\log_2(s-b+1)\rfloor\le r.         \tag{5}
-$$
+```math
+\lfloor\log_2s\rfloor-\lfloor\log_2(s-b+1)\rfloor\le r. \tag{5}
+```
 
-If $s<2^{r+1}$, the first term is at most $r$ and the second is
-nonnegative. Otherwise $s<2b\le2^{r+2}$, so the first term is $r+1$;
+If $`s<2^{r+1}`$, the first term is at most $r$ and the second is
+nonnegative. Otherwise $`s<2b\le2^{r+2}`$, so the first term is $r+1$;
 since $b\le2^{r+1}-1$ in this case, $s-b+1\ge2$, and the second term
 is at least one. This proves (5). At the exceptional overflow, $s$ goes
 from $b-1$ to $b$, so its logarithmic rank does not decrease at all.
 Thus every edge satisfies
 
-$$
+```math
 L\delta-1+P_L(s)-P_L(s')\ge0.
-$$
+```
 
 This proves the lower bound for every base, with no period cutoff.
 
@@ -126,22 +126,22 @@ base from $b$ to two.
 
 For $b\ge5$, define
 
-$$
+```math
 P_U(s)=\begin{cases}
 \lfloor\log_2 s\rfloor,&s<b,\\
 1+\lfloor\log_2(s-b+1)\rfloor,&s\ge b.
-\end{cases}                                                       \tag{6}
-$$
+\end{cases} \tag{6}
+```
 
-We prove $1-2\delta+P_U(s)-P_U(s')\ge0$.
+We prove $`1-2\delta+P_U(s)-P_U(s')\ge0`$.
 
 If an edge has no overflow and its successor also lies below $b$,
 the potential rises by exactly one. If its successor is at least $b$,
 then $s+h\le b-1$, giving
 
-$$
+```math
 s'-b+1=2s+h-b+1\le s.
-$$
+```
 
 Equation (6) therefore rises by at most one, as required. At an ordinary
 overflow $s'=s-b+1\le b-1$, so the potential drops by exactly one.
@@ -151,10 +151,10 @@ This proves $2g\le p$ in all these bases.
 
 The two-edge endpoint walk
 
-$$
+```math
 (b-2,1)\xrightarrow{h=0,\delta=0}(b-1,b-1)
 \xrightarrow{h=0,\delta=1}(b-2,1)
-$$
+```
 
 attains equality. It is an endpoint witness, not a family certificate.
 
@@ -162,7 +162,7 @@ attains equality. It is an endpoint witness, not a family certificate.
 
 For $b=3,4$, use edge cost $2-3\delta$ and the following potentials:
 
-| Base | $P_U(1),P_U(2),\ldots,P_U(2b-2)$ |
+| Base | $`P_U(1),P_U(2),\ldots,P_U(2b-2)`$ |
 | --- | --- |
 | 3 | $-3,-1,-2,0$ |
 | 4 | $-3,-1,-1,-2,0,0$ |
@@ -180,23 +180,23 @@ Thus the exceptions in (1) are necessary, not an artifact of the proof.
 
 For an arbitrary path of $t$ steps, let $G_t$ be its accumulated length
 increase. Telescoping (4) leaves the bounded endpoint term
-$P(s_0)-P(s_t)$ instead of zero. If $K=\lfloor\log_2(2b-2)\rfloor$,
-the lower potential takes values in $[-K,0]$, so
+$`P(s_0)-P(s_t)`$ instead of zero. If $K=\lfloor\log_2(2b-2)\rfloor$,
+the lower potential takes values in $`[-K,0]`$, so
 
-$$
-G_t\ge\frac{t-K}{L}.                                             \tag{7}
-$$
+```math
+G_t\ge\frac{t-K}{L}. \tag{7}
+```
 
-For $b\ge5$, the upper potential takes values in $[0,K]$, giving
+For $b\ge5$, the upper potential takes values in $`[0,K]`$, giving
 
-$$
-G_t\le\frac{t+K}{2}.                                             \tag{8}
-$$
+```math
+G_t\le\frac{t+K}{2}. \tag{8}
+```
 
 In bases three and four its range has length three, giving
 $G_t\le(2t+3)/3$; in base two, $G_t\le t$. These bounds apply from
 any initial numeral with at least two digits. A positive one-digit
-start eventually leaves that finite set because $T_b(n)>n$.
+start eventually leaves that finite set because $`T_b(n)>n`$.
 Dividing by $t$ and discarding the finite initial segment proves (2).
 Finite experiments suggested the interval; these potentials establish
 it at every time and in every base.
@@ -207,16 +207,16 @@ Combine (1) with the earlier [digit-sum congruence](one-run-reverse-automaton.md
 In an even base, suppose the sole growing constant digit $d$ is coprime
 to $b-1$. Its return requires
 
-$$
+```math
 \operatorname{ord}_{b-1}(2)\mid p,\qquad (b-1)\mid g.
-$$
+```
 
 For $b\ge6$, $g\le p/2$ therefore forces $p\ge2(b-1)$. More precisely,
 writing $o=\operatorname{ord}_{b-1}(2)$ gives
 
-$$
-p\ge o\left\lceil\frac{2(b-1)}o\right\rceil.                     \tag{9}
-$$
+```math
+p\ge o\left\lceil\frac{2(b-1)}o\right\rceil. \tag{9}
+```
 
 For example, this bound is 18 in base ten, 36 in base fourteen, 40 in
 base eighteen, 54 in base twenty, and 60 in base twenty-six. In base ten
@@ -270,8 +270,7 @@ The implementation is
 [exterior_universal_bounds.py](../lychrelf/exterior_universal_bounds.py).
 The [generator](../scripts/certify_universal_exterior_bounds.py) checks
 both explicit potentials on all scalar edges in bases 2--256, plus
-binary threshold cases in twelve large bases around $2^{10},2^{31},
-2^{63},2^{127}$. It audits 138,780 scalar edges and the universal bulk
+binary threshold cases in twelve large bases around $2^{10},2^{31}, 2^{63},2^{127}$. It audits 138,780 scalar edges and the universal bulk
 cycle in all 267 selected bases.
 
 The [independent validator](../scripts/validate_universal_exterior_bounds.py)

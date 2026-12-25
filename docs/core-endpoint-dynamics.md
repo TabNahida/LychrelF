@@ -8,13 +8,13 @@ Implementation: [`core_endpoints.py`](../lychrelf/core_endpoints.py).
 
 The core map and padding are
 
-$$
+```math
 \begin{aligned}
 z&=w+bR_\ell(w)+b-1-b^\ell,\\
 F_{b,\ell}(w)&=z+1+R_{\ell+1}(z),\\
 E(W)&=(b-1)W0.
 \end{aligned}
-$$
+```
 
 Both z and F must fit their specified width ell+1. Leading zeros in
 cores are retained. Normalization removes every available E pair. The
@@ -25,50 +25,50 @@ quotient with exactly the same domain before and after padding.
 
 Set
 
-$$
+```math
 c=b^\ell-1-w,\qquad B=b^{\ell+1},\qquad
 t=c+bR_\ell(c)+1.
-$$
+```
 
 Digitwise complementation commutes with fixed-width reversal. Substituting
 w=b^ell-1-c and R(w)=b^ell-1-R(c) gives
 
-$$
-z=B-2-c-bR_\ell(c)=B-1-t.                         \tag{1}
-$$
+```math
+z=B-2-c-bR_\ell(c)=B-1-t. \tag{1}
+```
 
 The trailing **+1 in t is necessary**. Omitting it would produce a
 different map and incorrect endpoint recurrences. Thus, whenever the core
 map is defined, the complement of its output is
 
-$$
-c'=B-1-F(w)=t+R_{\ell+1}(t)-B.                    \tag{2}
-$$
+```math
+c'=B-1-F(w)=t+R_{\ell+1}(t)-B. \tag{2}
+```
 
 Equivalently, c is padded to width ell+1 with a leading zero, added to
 its reversal, and incremented by one to form t. The next reverse-add
 must overflow once; its leading one is removed to obtain c'. The exact
 domain is
 
-$$
-1\le t<B,\qquad t+R_{\ell+1}(t)\ge B.             \tag{3}
-$$
+```math
+1\le t<B,\qquad t+R_{\ell+1}(t)\ge B. \tag{3}
+```
 
 The upper bound on the last sum is automatically 2B-2. Complement
 padding is
 
-$$
+```math
 \overline{E(W)}=0\,\overline{W}\,(b-1),\qquad
-c_E=bc+b-1.                                       \tag{4}
-$$
+c_E=bc+b-1. \tag{4}
+```
 
 ## 2. A carry lemma for every overflowing reverse-add
 
 Take any width-n word t whose reverse-add overflows once. Let
 
-$$
+```math
 u=t+R_n(t)-b^n.
-$$
+```
 
 Normalize u by removing paired leading zeros and trailing maximum
 digits. Then the remaining word is nonempty. Its last digit a satisfies
@@ -80,21 +80,21 @@ the raw digit sum is the same number s on both sides, with 0<=s<=2b-2.
 Suppose the outside carry conditions are still low=0 and high=1. The two
 output digits are then
 
-$$
+```math
 u_{\rm low}=s-b\alpha,\qquad
 u_{\rm high}=s+\beta-b,
-\qquad \alpha,\beta\in\{0,1\}.                   \tag{5}
-$$
+\qquad \alpha,\beta\in\{0,1\}. \tag{5}
+```
 
 A removable pair (high,low)=(0,b-1) forces s=b-1, alpha=0,
 beta=1. It therefore preserves exactly the same outside carry conditions
 for the next pair inward. If the pair is not removable, the high digit
 can be nonnegative only when s>=b. Then alpha=1 and
 
-$$
+```math
 u_{\rm low}=s-b\le b-2,\qquad
-u_{\rm high}=u_{\rm low}+\beta.                   \tag{6}
-$$
+u_{\rm high}=u_{\rm low}+\beta. \tag{6}
+```
 
 Removing all pairs from an even-width word would force its single middle
 carry to be both zero and one, which is impossible. With one central
@@ -118,17 +118,20 @@ with no outgoing low carry. If e is the carry into its top column, the
 high digit is a+e, where e is a bit. Hence the raw outer pair sum in the
 second reverse-add is
 
-$$
-s=2a+1+e=2b-1-2d+e.                              \tag{7}
-$$
+```math
+s=2a+1+e=2b-1-2d+e. \tag{7}
+```
 
 There are two valid possibilities.
 
 * **No padding removal:** s>=b, and the last digit of the output core is
-  $$d'=2d-e\in\{2d-1,2d\}.                         \tag{8}$$
+
+  $$d'=2d-e\in\lbrace 2d-1,2d\rbrace. \tag{8}$$
+
 * **At least one padding pair removed:** s=b-1 and the high inward carry
   is one. Equation (7) then gives
-  $$2d=b+e.                                       \tag{9}$$
+
+  $$2d=b+e. \tag{9}$$
 
 Define q=ceil(b/2). Equation (9) says that padding can be removed only
 when d=q. The required e is zero for even b and one for odd b. This is
@@ -142,9 +145,9 @@ core with positive last digit greater than q has no valid next map.
 Without padding removal the last digit never decreases. Equality in
 (8) occurs only at d=1,e=1. For every d>=2,
 
-$$
-d'-1\ge2(d-1).                                    \tag{10}
-$$
+```math
+d'-1\ge2(d-1). \tag{10}
+```
 
 Thus a valid infinite future cannot avoid padding forever after it
 reaches a last digit at least two. A last digit of one can remain one
@@ -155,10 +158,10 @@ plateau or assert that it can last forever in an actual full core orbit.
 
 Define the halving sequence
 
-$$
+```math
 D_b=\{q,\lceil q/2\rceil,\lceil q/4\rceil,\ldots,1\}.
-                                                               \tag{11}
-$$
+ \tag{11}
+```
 
 Every normalized core-map image with an indefinitely defined future has
 last digit in D_b. Consequently this holds for every normalized return,
@@ -168,9 +171,9 @@ For d>=2, (10) forces a future padding removal if the orbit does not
 fail first. Its last digit immediately before that removal is q.
 The predecessor of a known next digit x under (8) is uniquely
 
-$$
-d=\lceil x/2\rceil,\qquad e=x\bmod2.              \tag{12}
-$$
+```math
+d=\lceil x/2\rceil,\qquad e=x\bmod2. \tag{12}
+```
 
 Tracing backwards to the current core gives (11). Digit one is already
 included and requires no claim that padding will eventually occur.
@@ -202,9 +205,9 @@ nonpadding steps, by (12), and hence cannot remove any padding. If d>q
 the next step fails. Otherwise, let K be the first nonnegative integer
 with
 
-$$
-2^K(d-1)+1>q.                                     \tag{13}
-$$
+```math
+2^K(d-1)+1>q. \tag{13}
+```
 
 At most K successive maps can be defined: if they all succeed, the
 resulting last digit exceeds q and the following map fails. This bound
@@ -222,24 +225,24 @@ the number of core maps and g is the total number of removed pairs.
 
 One tempting scalar invariant is
 
-$$
+```math
 J(w,\ell)=\frac{(b^\ell-w)^2}{b^\ell},
-$$
+```
 
 which is unchanged by E. However J after two valid maps can move in
 either direction. In base four, the width-one core w=1 has
 
-$$
+```math
 F(1)=6,\quad F^2(1)=59,\quad
 J(1,1)=9/4>25/64=J(59,3).
-$$
+```
 
 The width-two core w=1 instead has
 
-$$
+```math
 F(1)=9,\quad F^2(1)=101,\quad
 J(1,2)=225/16<24025/256=J(101,4).
-$$
+```
 
 All four steps are width-valid. Thus this natural padding-invariant
 quantity is not a universal monotone for the two-map dynamics. These

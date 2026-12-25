@@ -1,5 +1,7 @@
 # Exclusions for a single growing constant run
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Consider a return with two finite ends, periodic in phase, around a
 single growing run of one repeated digit. The digit may change from
 one phase to the next. A period `p` counts individual reverse-and-add

@@ -23,16 +23,22 @@ All words here are least significant digit first, with their stated
 widths and zeros retained. Put $W=1+bV$, where $V$ has width $m$ and
 $W$ has width $n=m+1$. Fixed-width reversal gives
 
-$$R_n(W)=b^m+R_m(V).$$
+```math
+R_n(W)=b^m+R_m(V).
+```
 
 The intermediate quantity in the original raw map is consequently
 
-$$Z=W+bR_n(W)+b-1-b^n=b\bigl(V+R_m(V)+1\bigr)=bH.$$
+```math
+Z=W+bR_n(W)+b-1-b^n=b\bigl(V+R_m(V)+1\bigr)=bH.
+```
 
-If $H<b^m$, then $Z$ has zero outer digits in its fixed width $m+2$.
-Hence $R_{m+2}(Z)=bR_m(H)$ and
+If $`H<b^m`$, then $Z$ has zero outer digits in its fixed width $m+2$.
+Hence $`R_{m+2}(Z)=bR_m(H)`$ and
 
-$$F_b(W)=1+b\bigl(H+R_m(H)\bigr).$$
+```math
+F_b(W)=1+b\bigl(H+R_m(H)\bigr).
+```
 
 This derives the compressed map from the original integer operation.
 The terminal carry of the first addition is not optional bookkeeping:
@@ -59,7 +65,9 @@ produces the same outgoing carry $c$. The first central output digit
 may depend on the incoming carry, but columns $p+1$ through $p+L-1$
 all equal
 
-$$h=2x+c-bc=2x-(b-1)c.$$
+```math
+h=2x+c-bc=2x-(b-1)c.
+```
 
 The reflected overlap of these guaranteed $h$ digits is only columns
 $p+1$ through $p+L-2$. In the second addition their pair sum is $2h$,
@@ -67,7 +75,9 @@ again noncritical because the base is even. The first such column resets
 the carry to $d=\lfloor2h/b\rfloor$. Thus the guaranteed output
 interval is
 
-$$p+2,\ldots,p+L-2,$$
+```math
+p+2,\ldots,p+L-2,
+```
 
 which has exactly $L-3$ digits, all equal to
 $2h-(b-1)d=T_b(x)$. Its endpoint indices sum to $2p+L=m$, so it
@@ -107,7 +117,9 @@ rather than repeating the owner's exhaustive small-base sweep.
 
 The saved ancestor is
 
-$$[1,0,0,852]\,22^{37}\,[1633,476,892].$$
+```math
+[1,0,0,852]\,22^{37}\,[1633,476,892].
+```
 
 The review reconstructs all eleven original integer raw maps and the
 next output map. It independently verifies the protected centers and
@@ -116,12 +128,14 @@ several insertion lengths, it then proves exact polynomial identities
 for the flank templates.
 
 For arbitrary least-first literal words $P,S$, center digit $x$, and
-length $L$, put $a=|P|$ and $Q=b^E$. The integer value of
+length $L$, put $`a=|P|`$ and $Q=b^E$. The integer value of
 $P x^{L+E} S$ is
 
-$$\left(\operatorname{val}(P)-\frac{x b^a}{b-1}\right)
+```math
+\left(\operatorname{val}(P)-\frac{x b^a}{b-1}\right)
  +Q\left(\frac{x b^{a+L}}{b-1}
-           +b^{a+L}\operatorname{val}(S)\right).\tag{1}$$
+           +b^{a+L}\operatorname{val}(S)\right).\tag{1}
+```
 
 Its fixed-width reversal has the same formula with $P,S$ replaced by
 $\operatorname{rev}(S),\operatorname{rev}(P)$. This remains true with
@@ -130,21 +144,29 @@ unequal flank widths and with literal zeros at either endpoint.
 For each phase, the review computes the unexpanded first sum $H$
 directly as an integer. Its literal template is
 
-$$H=H_{\mathrm{low}}\,h^{L-1}\,H_{\mathrm{high}},
-\qquad |H_{\mathrm{low}}|=p+1,\quad |H_{\mathrm{high}}|=p.$$
+```math
+H=H_{\mathrm{low}}\,h^{L-1}\,H_{\mathrm{high}},
+\qquad |H_{\mathrm{low}}|=p+1,\quad |H_{\mathrm{high}}|=p.
+```
 
 The fixed-width intermediate raw word is therefore represented by
 
-$$Z=[0]\,H_{\mathrm{low}}\,h^{L-1+E}
-                          \,H_{\mathrm{high}}[0].$$
+```math
+Z=[0]\,H_{\mathrm{low}}\,h^{L-1+E}
+                          \,H_{\mathrm{high}}[0].
+```
 
 Its two zero endpoints account for the first terminal carry and the
 raw multiplication by $b$. Applying (1) to the source, intermediate,
 and target templates gives affine rational polynomials in $Q$.
 The audit checks every coefficient of both identities
 
-$$Z(Q)=W(Q)+bR(W)(Q)+b-1-b^{n_0}Q,$$
-$$W'(Q)=Z(Q)+R(Z)(Q)+1,$$
+```math
+Z(Q)=W(Q)+bR(W)(Q)+b-1-b^{n_0}Q,
+```
+```math
+W'(Q)=Z(Q)+R(Z)(Q)+1,
+```
 
 where $n_0$ is the unexpanded source width. All template digits are
 legal, their lengths are correct, and $Z$ has the required zero outer
@@ -171,7 +193,9 @@ At the unexpanded final width 55 the compressed residue is 550 modulo
 1633, and the center digit is 390. Inserting $E$ digits changes the
 actual residue to $550+390E$, while the required seed residue is
 
-$$q(55+E)=\frac{2(4^{53+E}-1)}3\pmod{1633}.$$
+```math
+q(55+E)=\frac{2(4^{53+E}-1)}3\pmod{1633}.
+```
 
 The order of four is 385: the claimed power is one, and dividing 385 by
 each prime factor 5, 7, and 11 gives a nonunit power. Since
@@ -181,7 +205,7 @@ one solution for its remaining quotient modulo 1633. This proves the
 
 The review checks it by a different finite calculation: update the
 required residue by $q\mapsto4q+2$ and the actual residue by
-$r\mapsto r+390$ while scanning every $0\le E<628705$.
+$r\mapsto r+390$ while scanning every $`0\le E<628705`$.
 Both residues return to their starting values after that interval.
 The scan gives exactly the same 385 solutions as the saved congruence
 table, with minimum $E=1574$. This verifies minimality within this one
@@ -192,7 +216,9 @@ protected-center chains.
 The full period $628705=385\cdot1633$ preserves both sides of the
 matching equation. Selecting its smallest solution yields
 
-$$E_j=1574+628705j,\qquad n_j=1629+628705j,\quad j\ge0.$$
+```math
+E_j=1574+628705j,\qquad n_j=1629+628705j,\quad j\ge0.
+```
 
 All 385 residue classes are part of the complete arithmetic
 classification; the displayed family selects one class, rather than
@@ -210,7 +236,7 @@ $\mathcal P_2$ residue argument and does not impose an additional
 reachability condition.
 
 The fixed final flanks retain compressed endpoints $(1630,1)$ and radial
-sums beginning $[1631,1633,1633,2146]$. Thus the first noncritical inner
+sums beginning $`[1631,1633,1633,2146]`$. Thus the first noncritical inner
 depth remains three and its drive remains one. The symbolic next-step
 certificate also preserves the next compressed low digit 1630 for
 every insertion length.
@@ -260,5 +286,5 @@ twelve targeted terminal controls, twelve symbolic flank certificates,
 and one complete finite arithmetic-period scan. The owner's 16,232
 small-base controls are not rerun. The general all-flank insertion lemma
 is assessed by the carry-reset argument in Section 2; the symbolic
-identities provide an additional direct all-$E$ proof for the explicit
+identities provide an additional direct all-$`E`$ proof for the explicit
 family used in the theorem.

@@ -15,16 +15,16 @@ at the first break and $k$ twos at the second.
     2201000
 
 For every integer $k\ge0$ it satisfies
-$$
- T^{20}(W(k))=W(k+6).
-$$
+```math
+T^{20}(W(k))=W(k+6).
+```
 Every iterate is nonpalindromic. In particular the 86-trit integer
 $47106480716982528063238617216632341636176$ (decimal) is Lychrel in
 base three. The numbers $W(k)$ are unbounded.
 
-**Proof.** Set $w_i=T^i(W(0))$ for $0\le i\le20$. Write $w_i=X_i C_i Y_i$
-with $X_i,Y_i$ each seven trits long. Define
-$P_i(k)=X_i a_i^k C_i d_i^k Y_i$ using the following five-row table,
+**Proof.** Set $w_i=T^i(W(0))$ for $0\le i\le20$. Write $`w_i=X_i C_i Y_i`$
+with $`X_i,Y_i`$ each seven trits long. Define
+$`P_i(k)=X_i a_i^k C_i d_i^k Y_i`$ using the following five-row table,
 repeated cyclically. Superscripts on digits mean repetition.
 
 | $i\bmod5$ | $X_i$ | $Y_i$ | $a_i$ | $d_i$ | First unequal pair (outside = 1) |
@@ -43,9 +43,9 @@ two. Leading zeros in the reversed string do not change this argument.
 All forward words start with a nonzero trit.
 
 The twenty equalities
-$$
- P_i(k)+\operatorname{rev}_3(P_i(k))=P_{i+1}(k),\quad 0\le i<20
-$$
+```math
+P_i(k)+\operatorname{rev}_3(P_i(k))=P_{i+1}(k),\quad 0\le i<20
+```
 hold at $k=0,1,2$ by integer addition. The following complete check
 also verifies the table and the last string. The concatenations are
 literal, so internal zeros and trailing zeros are preserved.
@@ -132,9 +132,9 @@ written order inside each block. Denote the resulting word, with the
 seven-trit ends as before, by $U(w)$. In particular $W(k)=U(0^k)$.
 
 **Theorem.** Every $U(w)$ is an ordinary ternary Lychrel number and
-$$
- T^{20} U(w)=U(000000\,w).
-$$
+```math
+T^{20} U(w)=U(000000\,w).
+```
 Two trajectories meet exactly when the codes agree after removing all
 initial zeros and the two numbers of zeros removed agree modulo six.
 
@@ -149,41 +149,41 @@ the initial word and its three single-letter insertions.
 For step $i$ take the overflow bit $\delta_i$ and carry $c_i$ from
 the cyclic strings 00111 and 11010 respectively. Put $e_i$ equal to
 the parity of the number of earlier overflows since step zero, and set
-$$
- u_i=\delta_i(1-e_i),\qquad d_i=\delta_i e_i.
-$$
+```math
+u_i=\delta_i(1-e_i),\qquad d_i=\delta_i e_i.
+```
 The unpadded center length is $72+e_i$. At each phase strip the
-seven-trit ends and take out $\lfloor\sum_{j<i}\delta_j/2\rfloor$
+seven-trit ends and take out $`\lfloor\sum_{j<i}\delta_j/2\rfloor`$
 padding pairs on either side of the center, one trit on each side
 per pair. Doing this for the empty code supplies the core. The
 same operation for each of the single-letter codes leaves one pair
 of blocks around that core.
 
-Use $S(V)=[V]+[V^*]$, where brackets denote value and the star string
+Use $`S(V)=[V]+[V^*]`$, where brackets denote value and the star string
 reversal. With base $b=3$ write
-$$
- a=b^{u_i},\quad t=b^{d_i},\quad
- U=(b-1)c_i u_i,\quad V=c_i,\quad F=1-c_i,\quad G=(b-1)F d_i.
-$$
+```math
+a=b^{u_i},\quad t=b^{d_i},\quad
+U=(b-1)c_i u_i,\quad V=c_i,\quad F=1-c_i,\quad G=(b-1)F d_i.
+```
 For the successive unpadded middle words $M,N$ check
-$$
- b^{|M|}a=b^{|N|}t,\qquad
- S(M)+U b^{|M|}+V=t[N]+F b^{|M|}+G.                    \tag{1}
-$$
+```math
+b^{|M|}a=b^{|N|}t,\qquad
+S(M)+U b^{|M|}+V=t[N]+F b^{|M|}+G. \tag{1}
+```
 These are exact finite checks for each empty core. If a symbol
 has blocks $x,y$ at the current step and $X,Y$ at the next, write
-$r=b^{|x|}$, with the four lengths equal. The two identities
-$$
- [x]+[y^*]+F+Ur=Fr+a[X]+U,\qquad
- [y]+[x^*]+rG+V=t[Y]+G+rV
-$$
+$`r=b^{|x|}`$, with the four lengths equal. The two identities
+```math
+[x]+[y^*]+F+Ur=Fr+a[X]+U,\qquad
+[y]+[x^*]+rG+V=t[Y]+G+rV
+```
 imply (1) again for $xMy,XNY$ by expanding the two concatenations.
 Induct on the code. Finally the exterior ends, denoted by the same
 four lowercase and uppercase letters, satisfy
-$$
- [x]+[y^*]+F=a(t[X]+(b-1)c_i d_i)+U,\qquad
- [y]+[x^*]=[Y]+rV.
-$$
+```math
+[x]+[y^*]+F=a(t[X]+(b-1)c_i d_i)+U,\qquad
+[y]+[x^*]=[Y]+rV.
+```
 Thus the full sum has those next ends and the predicted new middle.
 When $d_i=1$ the additional digits around $N$ are $(b-1)c_i,G$,
 precisely the next zero block. When $d_i=0$ there is no insertion.
@@ -212,25 +212,25 @@ and matching the shorter padding by full periods proves sufficiency.
 Let $n$ count the inserted trit pairs. At length $86+2n$ the count
 of displayed words and the number of distinct trajectories indexed
 by **least** displayed weight have generating functions
-$$
- \frac1{1-x-2x^{22}},\qquad \frac{1-x^6}{1-x-2x^{22}}.
-$$
+```math
+\frac1{1-x-2x^{22}},\qquad \frac{1-x^6}{1-x-2x^{22}}.
+```
 The second counts codes without six initial zeros. Both sequences
 grow as $\Theta(\rho^n)$, where $(\rho-1)\rho^{21}=2$ and
-$1.136405<\rho<1.136406$. The denominator has one simple zero of
+$`1.136405<\rho<1.136406`$. The denominator has one simple zero of
 least modulus by the triangle inequality and the presence of weight
 one. This already supplies exponentially many nonmerging trajectories
 without having to count preimages.
 
 For ordinary integers that may merge, preserve every reflected sum
-$q$ and split it into two trits in $3-|2-q|$ ways, with the leading
+$q$ and split it into two trits in $`3-|2-q|`$ ways, with the leading
 zero excluded. The outside sum one forces a mismatch. The three
 block factors are 3, 331776 and 1327104. Distinct codes of equal
 weight give disjoint sets, since their first images differ. The
 generating function for these split counts is
-$$
- \frac{123834728448}{1-3x-1658880x^{22}}.
-$$
+```math
+\frac{123834728448}{1-3x-1658880x^{22}}.
+```
 This is only one way of counting ancestors.
 
 ## 5. Reproduction and scope

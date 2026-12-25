@@ -133,7 +133,7 @@ An explicit separate stationary cycle occurs at
 For g=-2 the exact local orders are 820 and 35872356, giving a global
 order 7353832980 and half power -1. Two parity characters force any
 putative exponent for `g^e=3` to be simultaneously odd and even.
-A power on the second CRT modulus excludes both 5 and 3/5 from H=<g>.
+A power on the second CRT modulus excludes both 5 and $3/5$ from $H=\langle g\rangle$.
 
 These short certificates prove that the actual Q root is positive with
 zero critical sites, while a distinct legal cycle contains both critical

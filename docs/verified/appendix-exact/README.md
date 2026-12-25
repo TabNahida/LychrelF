@@ -1,14 +1,20 @@
 # The twelfth decimal record, with all certificate hypotheses discharged
 
-Let `H(n,t)` count palindromes at positive times through `t`, and
-`H₀(n,t)` also count the starting term. Iterate after every visit.
-The map is `T(n) = n + reverse(n)` in decimal.
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
+Let $H(n,t)$ count palindromes at positive times through $t$, and let
+$H_0(n,t)$ also count the starting term. Iterate after every visit.
+The map is $T(n)=n+\operatorname{rev}_{10}(n)$ in decimal.
 
 For **every positive integer** `n`, [ExactRecords.lean](ExactRecords.lean)
 proves `FourPhase.Prefix.Exacts.classification`.
 
-* `H₀(n,52) = 12` if and only if `n` is a placement.
-* `H(n,53) = 12` if and only if `T(n)` is a placement.
+```math
+\begin{aligned}
+H_0(n,52)=12 &\iff n \text{ is a placement},\\
+H(n,53)=12 &\iff T(n) \text{ is a placement}.
+\end{aligned}
+```
 
 A placement is a palindrome made entirely of copies of `10001` with
 19 or at least 21 zeros between successive copies. One copy by itself

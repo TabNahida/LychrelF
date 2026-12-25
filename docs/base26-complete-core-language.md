@@ -8,9 +8,9 @@ all padding and both possible center parities. It extends the earlier
 
 The number $c_\ell$ of accepted fixed-width cores has the generating function
 
-$$
-\boxed{\sum_{\ell\ge0}c_\ell x^\ell=\frac{x^3}{1-x-x^9}.}    \tag{1}
-$$
+```math
+\boxed{\sum_{\ell\ge0}c_\ell x^\ell=\frac{x^3}{1-x-x^9}.} \tag{1}
+```
 
 The trimmed graph is one strongly connected component with 18 states and
 24 edges. It has eight simple directed cycles: two self-loops, two
@@ -20,7 +20,7 @@ zero/maximum-digit runs produce families outside the earlier palindromic
 block subset.
 
 These statements concern only
-$F_{26,\ell+1}(F_{26,\ell}(w))=25\cdot26^{\ell+1}+26w$, with
+$`F_{26,\ell+1}(F_{26,\ell}(w))=25\cdot26^{\ell+1}+26w`$, with
 all intermediate width conditions. They do not classify arbitrary
 reverse-and-add orbits or assert mathematical novelty.
 
@@ -66,9 +66,9 @@ K_17 = 0 K_7 C | 0 K_16 P
 There are exactly three coaccessible initial states, with previously
 emitted low digits 0, 7, and `D`. Thus the full core language is
 
-$$
-\mathcal T=K_1\,0\ \cup\ K_3\,7\ \cup\ K_{10}\,D.          \tag{2}
-$$
+```math
+\mathcal T=K_1\,0\ \cup\ K_3\,7\ \cup\ K_{10}\,D. \tag{2}
+```
 
 There are precisely four ways to stop: the odd centers at states 6 and
 11, and the even-center edges $5\to4$ and $12\to13$. No other state or
@@ -106,7 +106,7 @@ cores ending in 7, and $Y$ consists of those ending in `D`; $R$ is an
 auxiliary inner-word language rather than a core language. Eliminating
 the deterministic paths in Section 1 gives
 
-$$
+```math
 \begin{aligned}
 \mathcal T={}&X\ \cup\ Y\ \cup\ P\mathcal T0,\\
 Y={}&d\ \cup\ dRPd,\\
@@ -114,9 +114,10 @@ X={}&c\ \cup\ caPc\ \cup\ caP\mathcal T aPc
                          \ \cup\ c0RPPc,\\
 R={}&a\ \cup\ b\ \cup\ 0RP\ \cup\ aP\mathcal T a
                          \ \cup\ bPYb\ \cup\ bPP\mathcal T0b.
-                                                               \tag{3}
+
 \end{aligned}
-$$
+\tag{3}
+```
 
 These are least fixed-point language equations: start with the displayed
 constant words and apply the productions finitely many times. Every
@@ -125,9 +126,9 @@ enumerator in increasing width.
 
 For example, the path through states $7,5,4,8$ gives
 
-$$
+```math
 K_7=C9A\ \cup\ C9AC K_1 0C9A.
-$$
+```
 
 Equation (2) and the production for $K_1$ imply $K_1=P\mathcal T$.
 Substituting these into the productions for $K_{17}$ and $K_3$ gives
@@ -149,9 +150,9 @@ Every accepted core ending in zero has the form $PW0$, where $W$ is
 another accepted core. This is the third production of $\mathcal T$.
 Thus each accepted core has a unique decomposition
 
-$$
-P^j V0^j,\qquad j\ge0,\quad V\in X\cup Y.                   \tag{4}
-$$
+```math
+P^j V0^j,\qquad j\ge0,\quad V\in X\cup Y. \tag{4}
+```
 
 The padding is significant in the fixed-width core equations, even though
 it can be absorbed into the outer-shell parameter. It is retained in all
@@ -193,14 +194,15 @@ explicit adjacency list, this is a finite exhaustive cycle certificate.
 The self-loop $R\to0RP$ permits arbitrarily long internal paired runs.
 For every $m\ge0$, (3) gives the cores
 
-$$
+```math
 \begin{aligned}
 V_m&=6E7\,0^{m+1}\,C9AC\,P^{m+1}\,6E7,
        &&|V_m|=12+2m,\\
 W_m&=6E7\,0^{m+2}\,JBI\,P^{m+2}\,6E7,
-       &&|W_m|=13+2m.                                     \tag{5}
+       &&|W_m|=13+2m.
 \end{aligned}
-$$
+\tag{5}
+```
 
 For $V_0$ use the constant production $X\supset caPc$. For $m\ge1$,
 use $X\supset c0RPPc$, repeat $R\to0RP$ exactly $m-1$ times,
@@ -223,7 +225,7 @@ palindromic block language was a strict subset.
 
 The core parameter $m$ is independent of the shell parameter $k$. By the
 established outer-shell proof, every core in (3), including (5), gives
-$T_{26}^4(A_k(W))=A_{k+1}(W)$ with unequal endpoint digits in every
+$`T_{26}^4(A_k(W))=A_{k+1}(W)`$ with unequal endpoint digits in every
 phase, for all $k\ge1$.
 
 ## 5. Deriving the exact generating function
@@ -231,30 +233,31 @@ phase, for all $k\ge1$.
 Use the same symbols $T,X,Y,R$ for ordinary generating functions by word
 length. Since the grammar is unambiguous, (3) implies
 
-$$
+```math
 \begin{aligned}
 (1-x^2)T&=X+Y,\\
 Y&=x^4+x^9R,\\
 X&=x^3+x^{12}+x^{18}T+x^9R,\\
-R&=x^4+x^5+x^2R+2x^{11}T+x^9Y.                            \tag{6}
+R&=x^4+x^5+x^2R+2x^{11}T+x^9Y.
 \end{aligned}
-$$
+\tag{6}
+```
 
 Put $D=1-x^2-x^{18}$ and $A=x^3+x^4+x^{12}$. Eliminating $X,Y$ gives
 
-$$
+```math
 DT=A+2x^9R,\qquad DR=xA+2x^{11}T.
-$$
+```
 
 Subtracting $x$ times the first identity from the second gives
 $(D+2x^{10})(R-xT)=0$. Its first factor has constant coefficient one
 and is invertible as a formal power series. Thus $R=xT$, and
 
-$$
+```math
 T=\frac{x^3+x^4+x^{12}}{1-x^2-2x^{10}-x^{18}}
  =\frac{x^3(1+x+x^9)}{(1-x-x^9)(1+x+x^9)}
- =\frac{x^3}{1-x-x^9}.                                   \tag{7}
-$$
+ =\frac{x^3}{1-x-x^9}. \tag{7}
+```
 
 No generating function is inferred from a finite list of counts here.
 It follows from the necessary-and-sufficient grammar.
@@ -278,31 +281,31 @@ $N_s(x)/(1-x-x^9)$. The following numerators solve all graph equations:
 
 For each state, the checker verifies the polynomial identity
 
-$$
+```math
 N_s=[s\text{ accepts odd}](1-x-x^9)
-    +e_s x(1-x-x^9)+x^2\sum_{s\to t}N_t,                  \tag{8}
-$$
+    +e_s x(1-x-x^9)+x^2\sum_{s\to t}N_t, \tag{8}
+```
 
 where $e_s$ is its number of even-center accepting edges, and every
 ordinary edge is included in the sum. Ordinary edges increase length by
 two, so these formal-power-series equations have a unique solution.
-The initial combination is $x(N_1+N_3+N_{10})=x^3$, independently
+The initial combination is $`x(N_1+N_3+N_{10})=x^3`$, independently
 recovering (1) directly from the full graph.
 
 ### 5.2 Counts and closed form
 
 For $\ell\ge3$,
 
-$$
+```math
 c_\ell=\sum_{j=0}^{\lfloor(\ell-3)/9\rfloor}
-           {\ell-3-8j\choose j};                          \tag{9}
-$$
+           {\ell-3-8j\choose j}; \tag{9}
+```
 
 the earlier counts are zero. This follows by expanding
 $1/(1-x-x^9)$ as sequences of weights one and nine; it is a counting
 identity, not an assertion that the digit cores themselves are formed by
 free concatenation of two fixed words. Equivalently,
-$c_\ell=[\ell=3]+c_{\ell-1}+c_{\ell-9}$, with negative indices zero.
+$`c_\ell=[\ell=3]+c_{\ell-1}+c_{\ell-9}`$, with negative indices zero.
 
 | Width | 3--11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -312,9 +315,9 @@ $c_\ell=[\ell=3]+c_{\ell-1}+c_{\ell-9}$, with negative indices zero.
 
 The core map commutes with exact shell padding:
 
-$$
-F(PW0)=PF(W)0.                                             \tag{10}
-$$
+```math
+F(PW0)=PF(W)0. \tag{10}
+```
 
 Indeed if the original first central word is $Z$, the padded input's
 central word is $0ZP$, and reversing it gives the stated output.
@@ -326,9 +329,9 @@ images, hence equal padded original cores. The initial carry conditions
 show that a core in $X$, ending in 7, has image ending in `D`; thus
 $F(X)\subseteq Y$. From (6)--(7),
 
-$$
-X=(1-x)T=x^3+x^9T,\qquad Y=xX.                             \tag{11}
-$$
+```math
+X=(1-x)T=x^3+x^9T,\qquad Y=xX. \tag{11}
+```
 
 Equality of the finite per-width counts and injectivity prove
 $F:X\to Y$ is a bijection. Combining this with (4) and (10), every
@@ -337,12 +340,12 @@ $V\in X$. Thus $X$ supplies one representative for each orbit under
 core stepping and the resulting shell padding. The full count includes
 all such representatives and all their successors:
 
-$$
+```math
 T=\frac{X}{1-x}.
-$$
+```
 
 The number of representatives at width $\ell$ is
-$c_\ell-c_{\ell-1}=[\ell=3]+c_{\ell-9}$. In particular, the
+$`c_\ell-c_{\ell-1}=[\ell=3]+c_{\ell-9}`$. In particular, the
 new width-14 and width-15 cores in (5) are additional representatives,
 not later core steps or shell padding of earlier representatives.
 
@@ -351,19 +354,19 @@ not later core steps or shell padding of earlier representatives.
 All $X$ cores start with 6, and all $Y$ cores start with `D` (value 13).
 For an even shell phase, the invariant used in the earlier loop note is
 
-$$
+```math
 J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}.
-$$
+```
 
 For every core in $X\cup Y$,
 
-$$
-12^2\,26^{\ell-2}<J(w,\ell)\le20^2\,26^{\ell-2}.          \tag{12}
-$$
+```math
+12^2\,26^{\ell-2}<J(w,\ell)\le20^2\,26^{\ell-2}. \tag{12}
+```
 
 These intervals are disjoint for distinct integer widths, since
-$26\cdot12^2>20^2$. At a fixed width, $J$ determines $w$ uniquely
-because $0<w<26^\ell$. Therefore an exact positive parameter scaling
+$`26\cdot12^2>20^2`$. At a fixed width, $J$ determines $w$ uniquely
+because $`0<w<26^\ell`$. Therefore an exact positive parameter scaling
 can match two even shell phases only if their core words are identical.
 The odd phases have a different, negative constant coefficient and
 cannot match an even phase. Distinct representatives in $X$ consequently

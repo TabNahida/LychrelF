@@ -24,15 +24,19 @@ mathematical novelty claim is made.
 
 Words are most significant digit first, with width preserved even when a
 leading digit is zero. Put $M=b-1$, and let $R_n$ reverse exactly $n$
-digits. For a width-$n$ word $C$, define
+digits. For a width-$`n`$ word $C$, define
 
-$$Z=C+bR_n(C)+b-1-b^n,\qquad
-  \Phi(C)=Z+R_{n+1}(Z)+1.$$
+```math
+Z=C+bR_n(C)+b-1-b^n,\qquad
+  \Phi(C)=Z+R_{n+1}(Z)+1.
+```
 
 Both quantities must fit width $n+1$. The language $\mathcal T_b$
 consists of words for which both successive applications are valid and
 
-$$\Phi^2(C)=MC0.$$
+```math
+\Phi^2(C)=MC0.
+```
 
 The source artifact `results/core_constructor_obstructions.json.gz`
 contains complete reachable carry graphs, whose construction and earlier
@@ -54,21 +58,25 @@ states or edges. The languages remain unambiguous.
 
 ## 2. The failed unrestricted-code hypothesis
 
-Write $t_n=|\mathcal T_b\cap\{\text{width }n\}|$ and
-$T(x)=\sum_n t_nx^n$. Let $\ell$ be the minimum width. In these three
+Write $`t_n=|\mathcal T_b\cap\{\text{width }n\}|`$ and
+$`T(x)=\sum_n t_nx^n`$. Let $\ell$ be the minimum width. In these three
 bases $t_\ell=1$. Suppose a bijection existed between all finite words
 over an alphabet $\Sigma$ and $\mathcal T_b$, with
 
-$$|\operatorname{encode}(a_1\cdots a_k)|
-  =\ell+w(a_1)+\cdots+w(a_k),\qquad w(a)>0.$$
+```math
+|\operatorname{encode}(a_1\cdots a_k)|
+  =\ell+w(a_1)+\cdots+w(a_k),\qquad w(a)>0.
+```
 
 Let $m_j$ count symbols of weight $j$. Finiteness of $t_{\ell+j}$ forces
 each $m_j$ to be finite, even if the alphabet is infinite. Because every
 finite symbol string is allowed,
 
-$$F(x):=x^{-\ell}T(x)
+```math
+F(x):=x^{-\ell}T(x)
   =\sum_{k\geq0}\left(\sum_{j\geq1}m_jx^j\right)^k
-  =\frac{1}{1-\sum_{j\geq1}m_jx^j}.$$
+  =\frac{1}{1-\sum_{j\geq1}m_jx^j}.
+```
 
 Consequently **every nonconstant coefficient of $1/F(x)$ must be
 nonpositive**. This necessary condition does not depend on how the code
@@ -76,14 +84,18 @@ acts on digit strings.
 
 The exact original graph recurrence is
 
-$$G_s(x)=o_s+e_sx+x^2\sum_{s\to t\ \mathrm{useful}}G_t(x),
-\qquad T(x)=x\sum_{s\ \mathrm{initial}}G_s(x),$$
+```math
+G_s(x)=o_s+e_sx+x^2\sum_{s\to t\ \mathrm{useful}}G_t(x),
+\qquad T(x)=x\sum_{s\ \mathrm{initial}}G_s(x),
+```
 
 where $o_s$ indicates an odd center and $e_s$ counts even-center edges.
 It determines every coefficient without extrapolation. If
-$F(x)=\sum_{n\geq0}f_nx^n$ with $f_0=1$, its reciprocal satisfies
+$`F(x)=\sum_{n\geq0}f_nx^n`$ with $f_0=1$, its reciprocal satisfies
 
-$$d_0=1,\qquad d_n=-\sum_{j=1}^n f_jd_{n-j}.$$
+```math
+d_0=1,\qquad d_n=-\sum_{j=1}^n f_jd_{n-j}.
+```
 
 The first positive coefficients are:
 
@@ -126,19 +138,25 @@ outgoing edge until the next kept state. At every discarded state the
 continuing edge is unique, so this contraction loses no branching choice.
 There is no requirement that discarded states have in-degree one.
 
-For a contracted path with edges $(h_1,l_1),\ldots,(h_k,l_k)$,
+For a contracted path with edges $`(h_1,l_1),\ldots,(h_k,l_k)`$,
 
-$$L=h_1\cdots h_k,\qquad R=l_k\cdots l_1,$$
+```math
+L=h_1\cdots h_k,\qquad R=l_k\cdots l_1,
+```
 
-and the continuation production is $K_s\supseteq LK_tR$. Also retain
+and the continuation production is $`K_s\supseteq LK_tR`$. Also retain
 every possible center encountered before the next kept state. After $j$
 full edges, an odd center gives
 
-$$h_1\cdots h_jl_j\cdots l_1,$$
+```math
+h_1\cdots h_jl_j\cdots l_1,
+```
 
 while an even center on the following edge gives
 
-$$h_1\cdots h_jh_{j+1}l_j\cdots l_1.$$
+```math
+h_1\cdots h_jh_{j+1}l_j\cdots l_1.
+```
 
 The right literal is reversed in both expressions because the graph is
 read from the exterior toward the center. Omitting intermediate centers
@@ -149,12 +167,16 @@ For each kept state, let $\mathcal Z_s$ be its retained terminal words
 and $\mathcal P_s$ its contracted paths. The resulting exact equations
 are the least-language equations
 
-$$\boxed{K_s=\bigsqcup_{z\in\mathcal Z_s}\{z\}
-  \ \sqcup\!\bigsqcup_{p\in\mathcal P_s}L_pK_{t(p)}R_p.}$$
+```math
+\boxed{K_s=\bigsqcup_{z\in\mathcal Z_s}\{z\}
+  \ \sqcup\!\bigsqcup_{p\in\mathcal P_s}L_pK_{t(p)}R_p.}
+```
 
 If initial $i$ emits final digit $a_i$, then
 
-$$\boxed{\mathcal T_b=\bigsqcup_i K_i a_i.}$$
+```math
+\boxed{\mathcal T_b=\bigsqcup_i K_i a_i.}
+```
 
 All literal productions, initial choices, and state mappings are printed
 in [Complete literal tables](branch-core-literal-tables.md). The JSON
@@ -191,23 +213,33 @@ that macro paths are edge-disjoint.
 
 Use the zero-based state labels in the literal tables. The full language is
 
-$$\mathcal T_{1286}=K_1\,0\ \sqcup\ K_7\,322
-                               \ \sqcup\ K_9\,643.$$
+```math
+\mathcal T_{1286}=K_1\,0\ \sqcup\ K_7\,322
+                               \ \sqcup\ K_9\,643.
+```
 
 Some short rules are
 
-$$K_1=1285K_1\,0\ \sqcup\ 1285K_7\,322
-                       \ \sqcup\ 1285K_9\,643,$$
-$$K_7=[322,722]K_2[20,722],\qquad [20,528]\in\mathcal Z_2.$$
+```math
+K_1=1285K_1\,0\ \sqcup\ 1285K_7\,322
+                       \ \sqcup\ 1285K_9\,643,
+```
+```math
+K_7=[322,722]K_2[20,722],\qquad [20,528]\in\mathcal Z_2.
+```
 
 Initial choice 1, branch choice 0, and terminal choice 0 therefore give
 
-$$[322,722]\,[20,528]\,[20,722]\,[322]
- =[322,722,20,528,20,722,322],$$
+```math
+[322,722]\,[20,528]\,[20,722]\,[322]
+ =[322,722,20,528,20,722,322],
+```
 
 the unique width-7 core. The width of a general code is
 
-$$1+\sum_{\text{chosen paths }p}2|L_p|+|z|.$$
+```math
+1+\sum_{\text{chosen paths }p}2|L_p|+|z|.
+```
 
 The base-1286 graph still has a substantial internal branching component;
 the 18-state codec is not claimed minimal. In particular, finding a
@@ -244,8 +276,10 @@ arbitrary search-depth cutoff and rejects malformed or unaccepted words.
 
 For counting, put
 
-$$P_s(x)=\sum_{z\in\mathcal Z_s}x^{|z|},\qquad
- A_{st}(x)=\sum_{p:s\to t}x^{2|L_p|}.$$
+```math
+P_s(x)=\sum_{z\in\mathcal Z_s}x^{|z|},\qquad
+ A_{st}(x)=\sum_{p:s\to t}x^{2|L_p|}.
+```
 
 Then $G=P+AG$ and $G=(I-A)^{-1}P$ as formal power series. Because
 $A(0)=0$, every coefficient is determined by strictly smaller widths.

@@ -12,7 +12,9 @@ The complete base-146 language is nevertheless described by a finite
 literal grammar: eight junctions and eighteen paths cover all 48 useful
 carry states and all 58 useful edges. Its exact counting series is
 
-$$\boxed{T_{146}(x)=\frac{x^5}{1-x-x^{13}-x^{14}}.} \tag{1}$$
+```math
+\boxed{T_{146}(x)=\frac{x^5}{1-x-x^{13}-x^{14}}.} \tag{1}
+```
 
 This is certified at every width by 48 exact polynomial identities, not
 by extrapolating initial coefficients. The same grammar supplies a new
@@ -60,15 +62,19 @@ and normal-form checks have separate finite bounds stated in Section 8.
 
 Words are written most significant digit first. Their stated widths are
 preserved. In base $b$, put $M=b-1$ and let $R_n$ reverse exactly $n$
-digits. For a width-$n$ word $C$, the raw core map is
+digits. For a width-$`n`$ word $C$, the raw core map is
 
-$$Z=C+bR_n(C)+b-1-b^n,\qquad
-\Phi(C)=Z+R_{n+1}(Z)+1. \tag{2}$$
+```math
+Z=C+bR_n(C)+b-1-b^n,\qquad
+\Phi(C)=Z+R_{n+1}(Z)+1. \tag{2}
+```
 
 Both stages must fit width $n+1$. Let $\mathcal T$ be the complete
 language with all required stages valid and
 
-$$\Phi^2(C)=MC0. \tag{3}$$
+```math
+\Phi^2(C)=MC0. \tag{3}
+```
 
 For the remainder of the proof, $b=146$ and $M=145$. The shortest core,
 its raw image, and two extra context literals are
@@ -80,7 +86,7 @@ A = [36,82,112,49,55,72]
 B = [72,55,50,111,81,37]
 ```
 
-Here $|W|=5$ and $|F|=|A|=|B|=6$. Let $\overline C$ complement
+Here $`|W|=5`$ and $`|F|=|A|=|B|=6`$. Let $\overline C$ complement
 every digit to 145, let $C^-$ delete its final digit, and put
 $\beta=0\overline W$. The useful initial states emit final low digits
 $0$, $37$, $37$, and $73$. The two different quarter-type initial
@@ -105,7 +111,7 @@ convention.
 | $E$ | `(145,73,1,0,0,1,1,1,0,1)` | no |
 
 For a path with left literal $L$, right literal $R_0$, and target $J$,
-the full continuation is $L K_J R_0$, where $K_J$ is the inner-word
+the full continuation is $`L K_J R_0`$, where $K_J$ is the inner-word
 language at the target junction. A terminal entry supplies an alternative
 word at the source, ending partway along the path. A dash means no such
 terminal. The complete path table is:
@@ -134,8 +140,10 @@ terminal. The complete path table is:
 These are least-language productions: use finitely many continuations,
 then a terminal. The full returning-core language is exactly
 
-$$\boxed{\mathcal T=K_P0\ \sqcup\ K_X37\ \sqcup\ K_Q37
-                                 \ \sqcup\ K_Y73.} \tag{4}$$
+```math
+\boxed{\mathcal T=K_P0\ \sqcup\ K_X37\ \sqcup\ K_Q37
+                                 \ \sqcup\ K_Y73.} \tag{4}
+```
 
 All 48 useful vertices are either the eight junctions or interiors of
 exactly one listed path. Every useful ordinary edge is covered exactly
@@ -157,21 +165,27 @@ For each useful original state $s$, let $G_s(x)$ count its inner words.
 Let $o_s$ be its odd-center indicator and $e_s$ the number of even-center
 accepting edges from it. The complete graph gives
 
-$$G_s=o_s+e_sx+x^2\sum_{s\to t\text{ useful}}G_t. \tag{5}$$
+```math
+G_s=o_s+e_sx+x^2\sum_{s\to t\text{ useful}}G_t. \tag{5}
+```
 
 The solution is unique as a vector of formal power series, since every
 recursive term raises degree by two. Set
 
-$$D(x)=1-x-x^{13}-x^{14}. \tag{6}$$
+```math
+D(x)=1-x-x^{13}-x^{14}. \tag{6}
+```
 
 The certificate stores an integer polynomial $N_s$ for each of the 48
 useful states, and independently verifies all exact identities
 
-$$N_s=D(o_s+e_sx)+x^2\sum_{s\to t\text{ useful}}N_t. \tag{7}$$
+```math
+N_s=D(o_s+e_sx)+x^2\sum_{s\to t\text{ useful}}N_t. \tag{7}
+```
 
 Every polynomial coefficient is checked, including any beyond the
 discovery window. Since $D(0)=1$, division is legitimate in formal power
-series, and uniqueness in (5) implies $G_s=N_s/D$ at all degrees.
+series, and uniqueness in (5) implies $`G_s=N_s/D`$ at all degrees.
 The largest numerator degree is 18. Finite coefficients through degree
 202 were used to discover candidate numerators; it is (7), not that
 window, which proves the result.
@@ -188,8 +202,10 @@ The four useful initial numerators are particularly simple:
 They sum to $x^4$. Restoring the already-emitted last digit in (4)
 multiplies by $x$, proving (1). Consequently
 
-$$t_n=\mathbf1_{n=5}+t_{n-1}+t_{n-13}+t_{n-14},
-\qquad t_n=0\ (n<0). \tag{8}$$
+```math
+t_n=\mathbf1_{n=5}+t_{n-1}+t_{n-13}+t_{n-14},
+\qquad t_n=0\ (n<0). \tag{8}
+```
 
 The first counts from widths 18 through 24 are $2,4,6,8,10,12,14$.
 The formula counts as compositions of weights 1, 13, and 14, but this
@@ -202,15 +218,21 @@ generates the full language. That latter hope is excluded below.
 The four outgoing paths at $P$ and equation (4) give the exact word
 identity
 
-$$K_P=M\mathcal T. \tag{9}$$
+```math
+K_P=M\mathcal T. \tag{9}
+```
 
 Restoring the final digit 37 on the $Q\to P$ path gives
 
-$$K_Q37=A K_P0B=AM\mathcal T0B. \tag{10}$$
+```math
+K_Q37=A K_P0B=AM\mathcal T0B. \tag{10}
+```
 
 Thus the operation
 
-$$\boxed{\mathcal K(C)=AM C0B} \tag{11}$$
+```math
+\boxed{\mathcal K(C)=AM C0B} \tag{11}
+```
 
 sends every returning core $C\in\mathcal T$ to a returning core in
 the $Q$ primitive branch. It increases width by 14. This conclusion is
@@ -221,8 +243,10 @@ derives its arithmetic phases without assuming the base-146 grammar.
 Padding $P(C)=MC0$ preserves the returning language, either by (9) or
 by the exact core-map padding identity. Therefore, for every $r\ge0$,
 
-$$\boxed{U_r=A M^{r+1}W0^{r+1}B\in\mathcal T,
-\qquad |U_r|=19+2r.} \tag{12}$$
+```math
+\boxed{U_r=A M^{r+1}W0^{r+1}B\in\mathcal T,
+\qquad |U_r|=19+2r.} \tag{12}
+```
 
 A nonempty proper **border** of a word is a nonempty word that is both
 a prefix and a suffix of it. Every $U_r$ has no such border:
@@ -252,10 +276,12 @@ escapes the repeated-outer-core restriction of the older constructors.
 
 ## 6. Primitive normal forms in the complete base-146 language
 
-Put $\mathcal X=(K_X\cup K_Q)37$ and $\mathcal Y=K_Y73$.
+Put $`\mathcal X=(K_X\cup K_Q)37`$ and $\mathcal Y=K_Y73$.
 The graph gives the disjoint decomposition
 
-$$\mathcal T=\mathcal X\sqcup\mathcal Y\sqcup P(\mathcal T), \tag{13}$$
+```math
+\mathcal T=\mathcal X\sqcup\mathcal Y\sqcup P(\mathcal T), \tag{13}
+```
 
 distinguished by last digits 37, 73, and zero. Words in $\mathcal X$
 start with 36. Words in $\mathcal Y$ start with 72 or 73. Neither
@@ -268,26 +294,30 @@ $\Phi^2(\Phi(C))=\Phi(P(C))=P(\Phi(C))$. The map is injective
 on returning words: equal images imply equal padded second images and
 hence equal original words.
 
-For an input whose last digit is $d>0$, the low digit of $Z$ is $d-1$
-and its high digit is $d-1+c$, with $c\in\{0,1\}$. Hence the image
+For an input whose last digit is $`d>0`$, the low digit of $Z$ is $d-1$
+and its high digit is $d-1+c$, with $`c\in\{0,1\}`$. Hence the image
 ends in $(2d-1+c)\bmod146$. For $d=37$, this is 73 or 74, and only
 73 occurs among the complete language's endpoints. For $d=73$, it is
 145 or zero, and only zero occurs. Padding and commutation handle last
 digit zero. Therefore
 
-$$37\longmapsto73\longmapsto0,\qquad0\longmapsto0. \tag{14}$$
+```math
+37\longmapsto73\longmapsto0,\qquad0\longmapsto0. \tag{14}
+```
 
 Every $Y\in\mathcal Y$ has $\Phi(Y)=P(V)$ for some $V\in\mathcal T$.
 Apply $\Phi$ and commute with padding to obtain
 $P(\Phi(V))=P(Y)$, so $\Phi(V)=Y$. By (14), $V\in\mathcal X$.
 Thus $\Phi:\mathcal X\to\mathcal Y$ is a bijection, and
 
-$$\boxed{C=\Phi^j(V),\quad j\ge0,\quad V\in\mathcal X,} \tag{15}$$
+```math
+\boxed{C=\Phi^j(V),\quad j\ge0,\quad V\in\mathcal X,} \tag{15}
+```
 
 is a unique normal form for every accepted core. One strips all outer
 $(145,0)$ pairs, then, if the remaining word ends in 73, applies
 $\Phi$ and strips exactly one more pair. Each raw map increases width
-by one, so $j=|C|-|V|$. Here “primitive” means precisely membership in
+by one, so $`j=|C|-|V|`$. Here “primitive” means precisely membership in
 $\mathcal X$, or equivalently absence of a returning $\Phi$ predecessor.
 
 Every word $U_r$ in (12) ends in 37 and is therefore primitive. Its
@@ -317,9 +347,11 @@ precisely, its border is the primitive normal form of its outer source.
 **Proof.** Let the outer source be $C=\Phi^j(V)$ with primitive $V$.
 The explicit phase words of all these constructors have the form
 
-$$O_0=C\,H\,C,\qquad O_2=\Phi(C)\,H'\,\Phi(C), \tag{16}$$
+```math
+O_0=C\,H\,C,\qquad O_2=\Phi(C)\,H'\,\Phi(C), \tag{16}
+```
 
-where $O_2=\Phi(O_0)$. The inner words $H,H'$ need not be the same.
+where $`O_2=\Phi(O_0)`$. The inner words $H,H'$ need not be the same.
 The displayed copies are disjoint and separated by positive length.
 This is immediate for both wrapper kinds and for each run block followed
 by the original source tail; the last tail supplies the final copy.
@@ -327,7 +359,9 @@ by the original source tail; the last tail supplies the final copy.
 If $j=2q$, then $C=M^qV0^q$. Removing $q$ outer padding pairs from
 $O_0$ gives
 
-$$V0^qH M^qV. \tag{17}$$
+```math
+V0^qH M^qV. \tag{17}
+```
 
 It ends in 37, so by Section 6 it is already primitive. It has border
 $V$. If $j=2q+1$, then $C=M^q\Phi(V)0^q$, and the first stripping
@@ -336,10 +370,12 @@ $\Phi$ and removes one further pair. Since
 $\Phi(C)=M^{q+1}V0^{q+1}$, commutation of $\Phi$ with padding and
 the second expression in (16) give
 
-$$V0^{q+1}H'M^{q+1}V. \tag{18}$$
+```math
+V0^{q+1}H'M^{q+1}V. \tag{18}
+```
 
 Again it ends in 37 and has border $V$. In both cases the final word
-has width strictly greater than $2|V|$, so the border is proper and
+has width strictly greater than $`2|V|`$, so the border is proper and
 nonempty. The argument allows unequal source widths, every inner core,
 arbitrary source phases, and arbitrary permitted run extensions. $\square$
 

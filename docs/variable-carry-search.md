@@ -17,9 +17,9 @@ not classifications of Lychrel existence in the target bases.
 
 Write each source and target word least-significant-first. A column is
 
-\[
+```math
 x_i+x_{L-1-i}-y_i=b c_{i+1}-c_i.
-\]
+```
 
 The initial carry is zero. The final carry is fixed by the prescribed
 output length: it is one if that length is L+1 and zero if it is L.
@@ -29,9 +29,9 @@ in {0,1}, since two digits and an incoming carry sum to at most 2b-1.
 Using parameter zero in each phase, and parameter one in the closing
 phase's target, write the entire system as
 
-\[
+```math
 M x=r_b(c).
-\]
+```
 
 The matrix M depends only on the layout, and not on the base or carries.
 The base-26 layout has 86 digit variables, 100 equations, rank 86, and
@@ -56,17 +56,17 @@ full column rank, it gives:
 
 A digit expression can be written
 
-\[
+```math
 x_j=\frac{a_{j0}+\sum_i a_{ji}c_i}{d_j},\qquad d_j>0,
-\]
+```
 
 with integer coefficients. It must satisfy
 
-\[
+```math
 0\le a_{j0}+\sum_i a_{ji}c_i\le(b-1)d_j,
 \qquad
 a_{j0}+\sum_i a_{ji}c_i\equiv0\pmod{d_j}.
-\]
+```
 
 For a leading digit, replace the lower bound zero by d_j. These constraints,
 together with the dependent-row equations, are necessary and sufficient
@@ -149,17 +149,17 @@ origin, changing the lengths, changing the period, or another family.
 
 The first phase, in most-significant-first notation, is
 
-\[
+```math
 10\,1^{10+m}\,01\,0^{10+m},\qquad m\ge0.
-\]
+```
 
 All four reconstructed phases pass the universal verifier. Their exact
 comparison with `base2-family1` in the saved catalogue gives rotation two
 and parameter shift seven:
 
-\[
+```math
 C_j(m)=R_{(j+2)\bmod4}\left(m+7+\left\lfloor\frac{j+2}{4}\right\rfloor\right).
-\]
+```
 
 Thus the entire candidate is an already known orbit tail, 30 iterations
 along the catalogue parameterization. It is a genuine cross-base layout
@@ -174,16 +174,16 @@ Before unrestricted Boolean search, a local perturbation experiment tested
 exactly four flips from the base-26 reference carry string. If L is a row
 basis for the left nullspace of M, consistency requires
 
-\[
+```math
 Lr_b(c)=0.
-\]
+```
 
 For each possible flip i, its change contributes a fixed vector v_i to
 this condition. Four flips must satisfy
 
-\[
+```math
 v_i+v_j+v_k+v_l=-Lr_b(c_{\mathrm{reference}}).
-\]
+```
 
 Hash all pair sums. For each pair, look up its complementary pair and
 require i<j<k<l. Every four-element flip set is considered exactly once.

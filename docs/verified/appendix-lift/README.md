@@ -1,5 +1,7 @@
 # Replicating a finite trace at a prescribed width
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Work in any integer base `b≥2`. For `n>0` and a finite horizon `T` let
 `w` be the width of `n` and `k` any upper bound on the width at time `T`.
 Continue reverse-and-add even after a palindrome. The widths never
@@ -9,8 +11,8 @@ decrease, so all terms through time `T` fit in `k` places.
 the same sequence of palindrome and nonpalindrome indicators from
 time 0 through `T`. An explicit choice is
 
-```text
-y = (1 + b^(W−w)) n.
+```math
+y=(1+b^{W-w})n.
 ```
 
 In fact the multiplier carries through the whole finite orbit. The
@@ -24,8 +26,8 @@ the positive multiplier.
 `k+d−1` for `d≥1`, then mirror these gaps around one central gap. Choose
 the central gap to give the exact requested width. For
 
-```text
-W ≥ w + k + 2m(k+d−1)
+```math
+W\ge w+k+2m(k+d-1)
 ```
 
 the central gap is at least `k`. Place one copy at offset 0, and one

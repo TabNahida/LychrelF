@@ -4,28 +4,31 @@
 
 Use ordinary reverse-and-add $T_b$ and write $\ell_b(n)$ for digit
 length. Continue past any palindrome. Fix $D\ge5$ and
-$2^{D-1}\le b<2^D$. Put $P=2^D$ and $d=P-b$. Write
-$$
- 2^j\le d<2^{j+1},\qquad i=D-j-2.
-$$
+$`2^{D-1}\le b<2^D`$. Put $P=2^D$ and $d=P-b$. Write
+```math
+2^j\le d<2^{j+1},\qquad i=D-j-2.
+```
 Assume $i\ge1$ and $d\ge2^j+2$. Set
-$$
- m=\min\big\{2i,\lfloor\log_2(d-2^j)\rfloor\big\}.
-$$
+```math
+m=\min\big\{2i,\lfloor\log_2(d-2^j)\rfloor\big\}.
+```
 
 **Theorem.** On every trajectory from a positive integer,
-$$
- \liminf_{t\to\infty} \frac{\ell_b(T_b^t n)}{t}
-       \ \ge\ \frac{2}{2D-m}.
-$$
+```math
+\liminf_{t\to\infty} \frac{\ell_b(T_b^t n)}{t}
+      \ \ge\ \frac{2}{2D-m}.
+```
 This improves the one-pair bound $1/D$ for every base in the stated
 range. For example, bases 25 and 26 give $2/9$ in place of $1/5$.
 The following finite forms also hold for any integer $m\ge1$ satisfying
 $m\le2i$ and $2^m\le d-2^j$.
 
-* With at least four initial digits and $G_t=\ell_b(T_b^t n)-\ell_b(n)$,
+* With at least four initial digits and $`G_t=\ell_b(T_b^t n)-\ell_b(n)`$,
+
   $$2t\le(2D-m)G_t+2D+m.$$
-* For every $n>0$,
+
+* For every $`n>0`$,
+
   $$2t\le(2D-m)\ell_b(T_b^t n)+2D+m+2\max(0,b^3-n).$$
 
 For a fixed-boundary return with period $p$ and length increment $g$,
@@ -42,13 +45,13 @@ are ordinary consequences of the finite form.
 
 In the block of $2^{D-1}$ bases the admissible distances $d$ are
 the disjoint intervals
-$$
- [2^j+2,\,2^{j+1}-1],\qquad 2\le j\le D-3.
-$$
+```math
+[2^j+2,\,2^{j+1}-1],\qquad 2\le j\le D-3.
+```
 There are exactly
-$$
- \sum_{j=2}^{D-3}(2^j-2)=2^{D-2}-2D+4
-$$
+```math
+\sum_{j=2}^{D-3}(2^j-2)=2^{D-2}-2D+4
+```
 such bases. Their proportion in each complete block tends to $1/2$.
 This is a block proportion. In the initial interval up to a varying
 cutoff the proportion oscillates. Up through $P-1$ the cumulative
@@ -70,7 +73,7 @@ The [earlier band](two-pair-growth.md) is exactly the special choice
 $i=r$, $j=2r+1$, $m=2r$. The rate and finite constants coincide.
 `DyadicGrowth.prior_band` verifies this substitution. For a fixed
 $D$ the largest possible $m$ is $\lfloor 2(D-3)/3\rfloor$, since
-$m\le 2i$ and $m<j$. Conversely, take $i=\lceil m/2\rceil$ and
+$m\le 2i$ and $`m<j`$. Conversely, take $i=\lceil m/2\rceil$ and
 $j=D-i-2$, so $j\ge m+1$ and the interval is nonempty.
 
 ## 3. Why a short reset costs time later
@@ -78,23 +81,23 @@ $j=D-i-2$, so $j\ge m+1$ and the interval is nonempty.
 Let $s,q$ be the two outer pair sums. Use the
 [two-pair equations](two-pair-growth.md#2-the-two-outer-pairs).
 A reset means the state immediately after an overflow. The first
-sum $a$ at a reset satisfies $1\le a\le b$ and $q<b+a$.
+sum $a$ at a reset satisfies $1\le a\le b$ and $`q<b+a`$.
 Let $t$ ordinary steps lead to sum $S$ just before the following
 overflow, whose reset has first sum $c$.
 
-**Key implication.** If $a<2^i$, then $c\ge2^m$. Suppose instead
-$c<2^m$. The exceptional overflow giving $c=b$ is impossible.
+**Key implication.** If $`a<2^i`$, then $c\ge2^m$. Suppose instead
+$`c<2^m`$. The exceptional overflow giving $c=b$ is impossible.
 Since $S=b+c-1$, the interval hypotheses give
-$$
- P-2^{j+1}<S,\qquad S+1+2^j<P.                                   \tag{1}
-$$
+```math
+P-2^{j+1}<S,\qquad S+1+2^j<P. \tag{1}
+```
 Each ordinary step appends a bit in binary, hence
-$a2^t\le S<(a+1)2^t$. If $t\le j+1$ this would give
-$S<2^{i+j+1}=P/2$, impossible. We have $t\ge j+2$ and $2^t\le S<P$.
+$`a2^t\le S<(a+1)2^t`$. If $t\le j+1$ this would give
+$`S<2^{i+j+1}=P/2`$, impossible. We have $t\ge j+2$ and $`2^t\le S<P`$.
 Thus $2^t$ divides $P$, and (1) forces $P=(a+1)2^t$. The first
-appended bit must be one as $S>P-2^{t-1}$.
+appended bit must be one as $`S>P-2^{t-1}`$.
 
-* At $q<b-1$ this bit is unavailable.
+* At $`q<b-1`$ this bit is unavailable.
 * At $q\ge b$ the new second sum is at most $2(a-1)+1$, less
   than the new first sum $2a+1$. All further bits are zero, giving
   $S=P-2^{t-1}$.
@@ -107,30 +110,30 @@ are important. For instance $d=2^j+1$ can give $P-S-1=2^j$ at $c=1$.
 
 ## 4. An integer potential
 
-If $a\ge 2^k$, then $2^{t+k}\le S<2P$. If $S\ge P$ the next
-reset $c$ is at least $2^{m+1}$, since $d\ge2^j+2^m$ with $j>m$.
+If $a\ge 2^k$, then $`2^{t+k}\le S<2P`$. If $S\ge P$ the next
+reset $c$ is at least $2^{m+1}$, since $d\ge2^j+2^m$ with $`j>m`$.
 Consequently
-$$
- t+1+k\le D+\mathbf1_{c\ge2^{m+1}}.
-$$
+```math
+t+1+k\le D+\mathbf1_{c\ge2^{m+1}}.
+```
 Use the doubled credit
-$$
- F(a)=m\,\mathbf1_{a\ge2^m}+2\,\mathbf1_{a\ge2^{m+1}}.
-$$
+```math
+F(a)=m\,\mathbf1_{a\ge2^m}+2\,\mathbf1_{a\ge2^{m+1}}.
+```
 We claim
-$$
- 2(t+1)+F(a)\le2D-m+F(c).                                      \tag{2}
-$$
+```math
+2(t+1)+F(a)\le2D-m+F(c). \tag{2}
+```
 
-For $a\ge2^{m+1}$ take $k=m+1$. For $2^m\le a<2^{m+1}$
+For $a\ge2^{m+1}$ take $k=m+1$. For $`2^m\le a<2^{m+1}`$
 take $k=m$. In the remaining range $F(a)=0$. When $a\ge2^i$
 take $k=i$ and use $2i\ge m$. Otherwise take $k=0$ and apply
 the key implication to give $F(c)\ge m+2\mathbf1_{c\ge2^{m+1}}$.
 Doubling the credits allows odd $m$.
 
 The final unfinished gap satisfies $2t+F(a)\le2D$ by the same
-choices of $k$ and the bound $S<2P$. The initial word may lack
-the reset condition $q<b+a$. With zero initial credit use $k=0$
+choices of $k$ and the bound $`S<2P`$. The initial word may lack
+the reset condition $`q<b+a`$. With zero initial credit use $k=0$
 and add $m$ once to the right side of (2). Summing proves the
 first bound. Shorter positive words strictly increase until reaching
 four digits, at a cost of at most $\max(0,b^3-n)$ steps, giving

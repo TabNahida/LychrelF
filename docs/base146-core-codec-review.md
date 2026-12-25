@@ -18,20 +18,24 @@ counting gap is not used as its proof.
 
 ## 2. Elimination checked against all eighteen literal paths
 
-Let $J_D,J_P,J_X,J_Q,J_U,J_Y,J_R,J_E$ have exactly the meanings in the
+Let $`J_D,J_P,J_X,J_Q,J_U,J_Y,J_R,J_E`$ have exactly the meanings in the
 complete eight-junction grammar. Direct substitution of its four P
 paths gives $J_P=M\mathcal T$. The D paths give
-$J_D=M(J_P0\sqcup J_Y73)=M\Phi(\mathcal T)$, using the previously
+$`J_D=M(J_P0\sqcup J_Y73)=M\Phi(\mathcal T)`$, using the previously
 proved endpoint normal form. The X and Q paths, after restoring the
 initial low digit 37, are respectively
 
-$$J_X37=\{W\}\sqcup WJ_EMW,
-\qquad J_Q37=AM\mathcal T0B.$$
+```math
+J_X37=\{W\}\sqcup WJ_EMW,
+\qquad J_Q37=AM\mathcal T0B.
+```
 
 The U paths, with low digit 72 restored, give
 
-$$J_U72=\{\overline F\}\sqcup
-\overline F M\mathcal T0\overline F\sqcup BJ_EMA.$$
+```math
+J_U72=\{\overline F\}\sqcup
+\overline F M\mathcal T0\overline F\sqcup BJ_EMA.
+```
 
 The two E paths are $0J_U72$ and $0J_RM$. Substitution yields exactly
 the four E alternatives in the codec proof. The R paths consist of
@@ -88,7 +92,9 @@ Those details are consistent in both algorithms and the counting law.
 
 The literal family is
 
-$$H_m=W(0B)^m\alpha(MA)^mMW,\qquad m\ge1.$$
+```math
+H_m=W(0B)^m\alpha(MA)^mMW,\qquad m\ge1.
+```
 
 Its initial pair `(36,10)` occurs only at the first and last copies of
 W. The 36 digits in A are followed by 82; all other blocks have no 36.
@@ -101,9 +107,13 @@ The normalized-border lemma then forces the primitive outer source of
 any old constructor producing $H_m$ to be W. Write its actual outer
 source as $C=\Phi^j(W)$. The reviewed normalized prefixes are
 
-$$W0^{j+r+1}\overline F\quad\text{for run A / wrapper I},$$
+```math
+W0^{j+r+1}\overline F\quad\text{for run A / wrapper I},
+```
 
-$$W0^{j+r+2}\overline W\quad\text{for run B / wrapper II}.$$
+```math
+W0^{j+r+2}\overline W\quad\text{for run B / wrapper II}.
+```
 
 For clarity, the phase arithmetic giving these exponents is:
 

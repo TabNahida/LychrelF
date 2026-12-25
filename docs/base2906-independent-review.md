@@ -29,14 +29,24 @@ or the general polynomial-orbit engine to reconstruct their algebra.
 Let $b=2906$, $M=b-1$, $a=1862$, $C=b^{a-1}$ and $D=b^a$.
 The stored outer words have lengths
 
-$$|U|=|P|=|Q|=a,\qquad |V|=a-1.$$
+```math
+|U|=|P|=|Q|=a,\qquad |V|=a-1.
+```
 
 Writing their values as $u,p,t,v$, the review independently checks
 
-$$p=D+C-1-u,\quad (p-u-1)/b\in\{0,\ldots,C-1\},$$
-$$v=R_{a-1}((p-u-1)/b),\quad t=v+R_a(u),$$
-$$p=u+1+bR_{a-1}(v),\quad p+R_a(t)+1=b(u+1),$$
-$$R_a(p)+R_a(u)=D.$$
+```math
+p=D+C-1-u,\quad (p-u-1)/b\in\{0,\ldots,C-1\},
+```
+```math
+v=R_{a-1}((p-u-1)/b),\quad t=v+R_a(u),
+```
+```math
+p=u+1+bR_{a-1}(v),\quad p+R_a(t)+1=b(u+1),
+```
+```math
+R_a(p)+R_a(u)=D.
+```
 
 The scalar construction of $U$ has 1860 distinct states, from 1452 to
 its first occurrence of 5810. Direct modular exponentiation confirms
@@ -52,21 +62,27 @@ half-steps directly. Each result lies inside its specified width. This
 also verifies the positive model without relying on SMT carries or a
 normalization operation.
 
-For the all-$k$ step, put $q=b^k$. The review builds sparse polynomials by
+For the all-$`k`$ step, put $q=b^k$. The review builds sparse polynomials by
 literal concatenation. A fixed word of width $r$ and value $s$ has scale
 $b^r$ and value $s$. A repeated digit $d$ with run length $k+o$, where
-$o\in\{0,-1\}$, has scale and value
+$`o\in\{0,-1\}`$, has scale and value
 
-$$b^{k+o}=b^o q,\qquad
-\frac{d}{b-1}(b^o q-1).\tag{1}$$
+```math
+b^{k+o}=b^o q,\qquad
+\frac{d}{b-1}(b^o q-1).\tag{1}
+```
 
 Appending a block changes a current polynomial $P$ to
 $P\cdot\mathrm{scale}+\mathrm{value}$. Reversal reverses the block
 order and each fixed block; constant-digit runs stay unchanged. This
 reconstructs all eight value/reversal polynomials directly from
 
-$$UM^kW0^kV,\quad P0^{k-1}ZM^{k-1}Q,$$
-$$UM^kF0^kV,\quad P0^{k-1}YM^{k-1}Q.$$
+```math
+UM^kW0^kV,\quad P0^{k-1}ZM^{k-1}Q,
+```
+```math
+UM^kF0^kV,\quad P0^{k-1}YM^{k-1}Q.
+```
 
 The resulting coefficients agree with the artifact and satisfy all four
 addition identities exactly. The final target is the first polynomial
@@ -82,7 +98,7 @@ reverse-and-add identities iterate indefinitely, with no gap between
 the proven word domain and the starting seed.
 
 The width calculation is
-$2a-1+|W|+2k=3738+2k$. The first seed has 3740 base-2906 digits and its
+$`2a-1+|W|+2k=3738+2k`$. The first seed has 3740 base-2906 digits and its
 stored decimal encoding has 12950 digits. The polynomial engine's
 sufficient threshold 1878 is correctly kept separate from the literal
 word proof's stronger threshold 1.
@@ -118,7 +134,9 @@ cores, or a global shortest ordinary Lychrel seed.
 For a raw half-step, the constant $b-1-b^n$ changes only the low and
 high boundary columns. Starting with zero low carry, the column sums are
 
-$$x_0+b-1,\quad x_i+x_{n-i}+c_i\ (1\le i<n),\quad x_0+c_n-1.$$
+```math
+x_0+b-1,\quad x_i+x_{n-i}+c_i\ (1\le i<n),\quad x_0+c_n-1.
+```
 
 Moving the two subtractions to the opposite sides gives exactly the
 equations emitted by `core_problem`. The middle sums are at most

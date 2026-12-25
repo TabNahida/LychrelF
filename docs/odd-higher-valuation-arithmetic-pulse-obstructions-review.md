@@ -54,8 +54,8 @@ exactly p^(k-1), so the order is d*p^(k-1). The subgroup generated
 by g^d has precisely p^(k-1) elements and lies in the principal-unit
 kernel, which has that same size. It is the entire kernel.
 
-Consequently any unit ratio already in <g> modulo p belongs to
-<g> modulo every p^k: divide by its known initial power of g, then
+Consequently any unit ratio already in $\langle g\rangle$ modulo $p$ belongs to
+$\langle g\rangle$ modulo every $p^k$. Divide by its known initial power of $g$, then
 absorb the resulting principal unit. A lifted logarithm stays congruent
 to its original logarithm modulo d. This proves the lifting used for
 both 3/5 and the boundary landmark, rather than merely observing it

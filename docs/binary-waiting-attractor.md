@@ -6,9 +6,9 @@ Let `G` be the actual binary waiting map and `E(M)=1 M 0`, with literal
 fixed widths and leading zeros retained. The complete set of normalized
 middles satisfying
 
-\[
-G^2(M)=E(M)                                                     \tag{1}
-\]
+```math
+G^2(M)=E(M) \tag{1}
+```
 
 has a **48-state deterministic automaton in the folded pair encoding**.
 Both applications of `G` must be defined as waiting loops. Every member
@@ -25,16 +25,16 @@ much larger language, rather than an exhaustive attractor catalogue.
 
 A directly readable subfamily exhibits independent binary choices. Set
 
-\[
+```math
 H_0=0011001,\qquad H_1=1100001.
-\]
+```
 
 For any `r >= 0` and any sequence `a_1,...,a_r` in `{0,1}`, the middle
 
-\[
+```math
 \boxed{M(a_1,\ldots,a_r)
- =1H_{a_1}\cdots H_{a_r}\,0\,(1010000)^r1}                    \tag{2}
-\]
+ =1H_{a_1}\cdots H_{a_r}\,0\,(1010000)^r1} \tag{2}
+```
 
 has width `14r+3` and satisfies (1). Consequently there are at least
 `2^r` different normalized two-cycles having a member of width `14r+3`.
@@ -52,15 +52,15 @@ a classification of arbitrary binary trajectories, or literature novelty.
 For a middle `M` of width `m`, let `C=2^m` and let `R_m` reverse exactly
 `m` bits. Put
 
-\[
+```math
 U=M+R_m(M)-C,\qquad V=U+R_m(U)+1.
-\]
+```
 
 A waiting loop is defined exactly when `U>=0` and `V<C`; its output is
 
-\[
-G(M,m)=(C+V,m+1).                                             \tag{3}
-\]
+```math
+G(M,m)=(C+V,m+1). \tag{3}
+```
 
 The [waiting-loop proof](binary-waiting-loops.md) establishes
 `G(E(M))=E(G(M))` with equivalent domains. Normalization `N` strips all
@@ -74,9 +74,9 @@ For completeness, every normalized waiting image begins and ends with
 one. To see this, complement `U` at width `m`, writing `t=C-1-U`.
 The complement of `V` is
 
-\[
+```math
 C-1-V=t+R_m(t)-C.
-\]
+```
 
 This is the remainder of an overflowing reverse-and-add. Its incoming
 carry is zero and outgoing carry one. At a mirrored bit pair, equal
@@ -94,16 +94,16 @@ It follows that every normalized cycle member has the form `M=1W`,
 where `W` is odd and has a specified positive width. Writing `x` for
 its value, `ell` for its width, and `b=2^ell`, the exact conjugacy is
 
-\[
+```math
 z=x+2R_{\ell}(x)+1-b,\qquad
-F(x)=z+R_{\ell+1}(z)+1,\qquad G(1W)=1F(W).                    \tag{4}
-\]
+F(x)=z+R_{\ell+1}(z)+1,\qquad G(1W)=1F(W). \tag{4}
+```
 
 Definedness requires `0<=z,F(x)<2b`. Equation (1) is thus equivalent to
 
-\[
-F(F(W))=1W0,                                                 \tag{5}
-\]
+```math
+F(F(W))=1W0, \tag{5}
+```
 
 with both intermediate width constraints retained. An empty `W` cannot
 return: its first image is `1`, whose next image exceeds its width. This
@@ -111,10 +111,10 @@ also follows from the empty-core calculation in the frozen core proof.
 
 Finally, (1) and padding commutation imply inductively
 
-\[
+```math
 G^{2j}(M)=E^j(M),\qquad
-G^{2j+1}(M)=E^j(G(M)),\quad j\ge0.                           \tag{6}
-\]
+G^{2j+1}(M)=E^j(G(M)),\quad j\ge0. \tag{6}
+```
 
 All these maps are defined. At the fixed exterior `K_w`, `w>=3`, the
 two physical reverse-and-add phases have the same unequal endpoint
@@ -206,9 +206,9 @@ the two middles are `78497/17` and `115361/17`.
 Call the padded two-cycle language `T`. The padding identity and (6)
 show that `G(T)` is contained in `T`. One algebraic check is
 
-\[
+```math
 G^2(G(M))=G(E(M))=E(G(M)).
-\]
+```
 
 For every fixed `k>=0`, the exact defined preimage `G^{-k}(T)` is also
 a sufficient infinite-wait set. These preimages can be obtained by

@@ -4,9 +4,9 @@
 
 In each of bases **14, 20, 24, and 36**, no fixed-width core satisfies
 
-$$
-F^6(W)=E^3(W),\qquad E(W)=(b-1)W0,                 \tag{1}
-$$
+```math
+F^6(W)=E^3(W),\qquad E(W)=(b-1)W0, \tag{1}
+```
 
 with all six core maps defined. This excludes a twelve-step ordinary
 reverse-and-add return in this shell-core architecture, at **every core
@@ -53,9 +53,9 @@ Cyclically relabel the normalized phases so phase zero is immediately
 before such an absorption. This changes neither the number of steps nor
 the total absorption count. Its new starting core V again obeys
 
-$$
-F^{2r}(V)=E^r(V).                                      \tag{2}
-$$
+```math
+F^{2r}(V)=E^r(V). \tag{2}
+```
 
 By the [endpoint theorem](core-endpoint-dynamics.md), its last digit is
 q=ceil(b/2), and its first digit is q or q-1. Leading zero remains
@@ -67,15 +67,15 @@ outer digit pair (high,low)=(b-1,0).
 This restriction gives one initial state of the original folded graph.
 For its first core-map layer, the four exterior carry bits are
 
-$$
-(c_l,c_r,d_l,d_r)=(1,\mathbf1_{2\mid b},1,0).           \tag{3}
-$$
+```math
+(c_l,c_r,d_l,d_r)=(1,\mathbf1_{2\mid b},1,0). \tag{3}
+```
 
 For every subsequent layer they are
 
-$$
-(c_l,c_r,d_l,d_r)=(0,1,1,0).                            \tag{4}
-$$
+```math
+(c_l,c_r,d_l,d_r)=(0,1,1,0). \tag{4}
+```
 
 To check (3), the first central low digit is q-1 and the high digit is
 q+c_r-1. Their sum must be b-1 in order to produce output low digit
@@ -97,10 +97,10 @@ accepted by the restricted search.
 Let X^j=F^j(V) be the raw intermediate core, and let V_j be its complete
 normalization. Write
 
-$$
+```math
 X^j=E^{s_j}(V_j),\qquad
-0=s_0\le s_1\le\cdots\le s_{2r}=r.                    \tag{5}
-$$
+0=s_0\le s_1\le\cdots\le s_{2r}=r. \tag{5}
+```
 
 Here s_j is the cumulative number of absorbed pairs in the normalized
 orbit up to phase j. Equation (5) follows inductively from commutation,
@@ -171,14 +171,14 @@ carry bits c_l,c_r,d_l,d_r and a known high input H, except that the
 first layer uses the newly selected sum S. For a candidate incoming
 low digit x, put P=x+H. Its exact local possibilities are
 
-$$
+```math
 \begin{aligned}
 (c_l',z_l)&=\operatorname{divmod}(P+c_l,b),\\
 z_h&=P+c_r'-bc_r,\\
 (d_l',x')&=\operatorname{divmod}(z_l+z_h+d_l,b),\\
 H'&=z_l+z_h+d_r'-bd_r,
-\end{aligned}                                           \tag{6}
-$$
+\end{aligned} \tag{6}
+```
 
 where c_r',d_r' independently range over zero and one, and both z_h
 and H' must be digits. For the first layer replace P by S.
@@ -202,9 +202,9 @@ constraints without treating either as sufficient for a full return.
 
 There is also a useful immediate checksum on the last output pair L,H:
 
-$$
-H-L+d_l+bd_r=d_r'+bd_l'\in\{0,1,b,b+1\}.              \tag{7}
-$$
+```math
+H-L+d_l+bd_r=d_r'+bd_l'\in\{0,1,b,b+1\}. \tag{7}
+```
 
 It follows by subtracting the low equation from the high equation in
 (6). The independent validator uses (7) to reject many dead states

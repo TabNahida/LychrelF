@@ -5,7 +5,9 @@
 Group binary reverse-and-add steps into pairs starting with an even low
 digit. The second step must overflow. Write
 
-$$A=01,\qquad D=11,$$
+```math
+A=01,\qquad D=11,
+```
 
 where the letters specify overflow bits, not numeral digits. A $D$ pair
 contains one optional overflow in addition to the compulsory one.
@@ -14,7 +16,9 @@ contains one optional overflow in addition to the compulsory one.
 reverse-and-add trajectory eventually has no consecutive $D$ pairs.
 If it has infinitely many $D$ pairs, write its tail as
 
-$$D A^{k_0}D A^{k_1}D A^{k_2}\cdots,\qquad k_i\ge1.$$
+```math
+D A^{k_0}D A^{k_1}D A^{k_2}\cdots,\qquad k_i\ge1.
+```
 
 Then $k_i\to\infty$. In particular, no such nonalternating overflow
 schedule can be eventually periodic, regardless of its period or how
@@ -28,7 +32,9 @@ isolated pulses exists. It gives a necessary condition if one exists.
 cannot eventually have infinitely many maximal $D$ runs all of length
 two. More precisely, no tail can have the form
 
-$$D^2 A^{k_0}D^2 A^{k_1}D^2 A^{k_2}\cdots,\qquad k_i\ge1.$$
+```math
+D^2 A^{k_0}D^2 A^{k_1}D^2 A^{k_2}\cdots,\qquad k_i\ge1.
+```
 
 The gap sequence may be nonperiodic and unbounded. This exclusion is
 stronger than an exclusion for any particular repeated word.
@@ -36,10 +42,12 @@ stronger than an exclusion for any particular repeated word.
 **Corollary: every two-pulse word.** For every pair of integers $k,l\ge0$,
 the overflow schedule
 
-$$D A^kD A^l\quad\text{repeated forever}\tag{1}$$
+```math
+D A^kD A^l\quad\text{repeated forever}\tag{1}
+```
 
 is impossible. This includes all digit return periods sharing that
-overflow schedule. If $k,l>0$, use Theorem 1. If exactly one is zero,
+overflow schedule. If $`k,l>0`$, use Theorem 1. If exactly one is zero,
 rotate (1) to $D^2 A^j$ and use Theorem 2. If both are zero, the local
 identity $D^3=\varnothing$ at width three excludes an all-overflow tail.
 
@@ -50,17 +58,23 @@ exterior digits. No exact digit-period filter occurs in the proof.
 
 At width $m$, put $B=2^m$. As in the
 [single-extra theorem](binary-single-extra-overflow.md), a state $(X,Y)$
-satisfies $0\le X<B$ and $B/2\le Y<B$. Reversal uses exactly $m$ bits.
-For either free high carry $h\in\{0,1\}$, compute
+satisfies $`0\le X<B`$ and $`B/2\le Y<B`$. Reversal uses exactly $m$ bits.
+For either free high carry $`h\in\{0,1\}`$, compute
 
-$$U=X+R_m(Y),\quad V=Y+R_m(X)+h,$$
-$$X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{2}$$
+```math
+U=X+R_m(Y),\quad V=Y+R_m(X)+h,
+```
+```math
+X'=U\bmod B,\quad \delta=[V\ge B],\quad
+Y'=\lfloor V/2^\delta\rfloor.\tag{2}
+```
 
 The even-low states form a finite space of size $B^2/4$. Compose the
 exact steps (2) to obtain relations $A$ and $D$ on this space. Define
 
-$$A^+=\bigcup_{k\ge1}A^k,\qquad L_r=D^rA^+.\tag{3}$$
+```math
+A^+=\bigcup_{k\ge1}A^k,\qquad L_r=D^rA^+.\tag{3}
+```
 
 A source-to-target edge of $L_r$ means that **some positive finite gap**
 works. Edges in one cycle may use different gaps. Thus $L_r$ admits
@@ -70,10 +84,12 @@ The infinite union in (3) is evaluated exactly by finite reachability.
 For a source $s$, first compute the complete set $F=D^r(s)$. Start with
 $C_0=A(F)$ and iterate
 
-$$C_{j+1}=C_j\cup A(C_j).\tag{4}$$
+```math
+C_{j+1}=C_j\cup A(C_j).\tag{4}
+```
 
 Because the state space is finite, this increasing sequence stabilizes.
-Induction gives $C_j=\bigcup_{i=1}^{j+1}A^i(F)$; at stabilization the
+Induction gives $`C_j=\bigcup_{i=1}^{j+1}A^i(F)`$; at stabilization the
 set is closed under $A$ and contains every positive power. Consequently
 its final value is exactly $D^rA^+(s)$. There is no bound on the gap
 length and no heuristic stopping criterion. An $A$ cycle is handled by
@@ -90,20 +106,24 @@ language calculation constrain an arbitrary infinite digit trajectory.
 
 Start at width three with all sixteen even-low states. At each width
 retain all vertices on any directed cycle of $L_r$.
-If the retained width-$m$ vertices are known, generate every extension
+If the retained width-$`m`$ vertices are known, generate every extension
 
-$$\widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{5}$$
+```math
+\widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
+\qquad a,z\in\{0,1\}.\tag{5}
+```
 
 Compute each candidate's full reachability closure (4) in the entire
-width-$(m+1)$ state space, then retain macro edges whose targets are
+width-$`(m+1)`$ state space, then retain macro edges whose targets are
 also candidates. Intermediate $A$ or $D$ states are never restricted to
 pulse candidates. Finally recompute the complete recurrent part.
 
-This loses no cycle. A width-$(m+1)$ local step projects to a valid
-width-$m$ step, with high carry
+This loses no cycle. A width-$`(m+1)`$ local step projects to a valid
+width-$`m`$ step, with high carry
 
-$$\widehat h=\lfloor(a+z+h)/2\rfloor.$$
+```math
+\widehat h=\lfloor(a+z+h)/2\rfloor.
+```
 
 A macro edge projects to a macro edge with the same run and the same
 positive gap. A macro cycle therefore projects to a closed walk, all
@@ -128,7 +148,9 @@ The resulting exact counts are small:
 
 At width seven the unique $L_1$ cyclic vertex is
 
-$$S_7=(122,95).\tag{6}$$
+```math
+S_7=(122,95).\tag{6}
+```
 
 The empty $L_2$ graph proves Theorem 2 immediately. Its last nonempty
 width-six recurrent set is the singleton $(62,52)$.
@@ -138,7 +160,9 @@ $2,3,3,3,3$ cyclic vertices at widths three through seven. Thus the
 method preserves genuine alternating behavior. At width six, the $L_1$
 graph retains the two-cycle
 
-$$(46,59)\longrightarrow(54,58)\longrightarrow(46,59),$$
+```math
+(46,59)\longrightarrow(54,58)\longrightarrow(46,59),
+```
 
 as well as $(58,47)$'s self-loop. Keeping only fixed points would be
 incorrect and would lose the all-digit-period conclusion.
@@ -148,7 +172,9 @@ incorrect and would lose the all-digit-period conclusion.
 The finite language calculation is only the starting point for Theorem 1.
 For all $m\ge3$, define
 
-$$S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\tag{7}$$
+```math
+S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\tag{7}
+```
 
 Two all-width carry facts were proved in Sections 3--4 of the
 [single-extra proof](binary-single-extra-overflow.md):
@@ -157,7 +183,7 @@ Two all-width carry facts were proved in Sections 3--4 of the
    $Y+R_m(X)\ge3B/4-1$.
 2. The four extensions of $S_{m-1}$ are
    $T_{a,z}=((1+a)B/2-6,3B/4-2+z)$.
-   Every `01` predecessor of any extension other than $T_{1,1}=S_m$
+   Every `01` predecessor of any extension other than $`T_{1,1}=S_m`$
    has $Y+R_m(X)=3B/4-2$.
 
 Suppose every sufficiently late isolated pulse has prefix $S_{m-1}$.
@@ -176,7 +202,9 @@ the number of pulses, or periodicity of their sequence.
 The coherent endpoint-inward words specified by (7), as 2-adic integers,
 are
 
-$$x=-6,\qquad z=-3.\tag{8}$$
+```math
+x=-6,\qquad z=-3.\tag{8}
+```
 
 Both have eventually-one tails. For these tails, a deep high-column pair
 sum is two, forcing the high carry to be one. Thus their subsequent
@@ -186,13 +214,19 @@ infinite carry tail. Low addition is $x'=x+z$.
 The exact evolution, established by digit values in Section 7 of the
 single-extra proof, is
 
-$$(-6,-3)\xrightarrow{D}(-24,-3),$$
-$$(-3\cdot2^s,-3)\xrightarrow{A}(-3\cdot2^{s+1},-3)
-\qquad(s\ge3).\tag{9}$$
+```math
+(-6,-3)\xrightarrow{D}(-24,-3),
+```
+```math
+(-3\cdot2^s,-3)\xrightarrow{A}(-3\cdot2^{s+1},-3)
+\qquad(s\ge3).\tag{9}
+```
 
 Consequently a segment $DA^k$ from (8) ends with low word
 
-$$-3\cdot2^{k+3}\equiv0\pmod4,$$
+```math
+-3\cdot2^{k+3}\equiv0\pmod4,
+```
 
 whereas the next pulse requires $-6\equiv2\pmod4$.
 
@@ -206,7 +240,7 @@ gives a coherent infinite exterior segment whose endpoints both satisfy
 the displayed mod-four contradiction.
 
 Thus each fixed positive gap occurs only finitely often. For every
-finite $K$, there are only finitely many gaps in $\{1,\ldots,K\}$,
+finite $K$, there are only finitely many gaps in $`\{1,\ldots,K\}`$,
 so $k_i\to\infty$. This proves Theorem 1 without assuming that one
 finite numeral simultaneously has all prefixes (7).
 
@@ -216,7 +250,9 @@ positive gaps imply $d(P)/P\to0$; finitely many optional overflows give
 the same limit. Therefore, for numeral length $\ell_t$ after $t$
 additions,
 
-$$\lim_{t\to\infty}\frac{\ell_t}{t}=\frac12.\tag{10}$$
+```math
+\lim_{t\to\infty}\frac{\ell_t}{t}=\frac12.\tag{10}
+```
 
 For a returning family, take the coherent limit along the family
 parameter instead. Its finite repeating pulse sequence gives endpoint
@@ -232,7 +268,7 @@ If an eventually periodic overflow word is nonalternating, its optional
 overflow sequence must therefore contain **both singleton runs $D$ and
 double runs $D^2$**. A sequence containing only singleton runs is excluded
 by Theorem 1; a sequence containing only double runs is excluded by
-Theorem 2; an all-$D$ sequence is excluded by $D^3=\varnothing$.
+Theorem 2; an all-$`D`$ sequence is excluded by $D^3=\varnothing$.
 This necessary condition permits arbitrarily large periods but requires
 at least three optional overflows per repeating pair word.
 
@@ -243,14 +279,18 @@ mixed singleton and double runs remain the next unresolved class.
 
 A natural next attempt is to take the union
 
-$$L_1\cup L_2=DA^+\cup D^2A^+.$$
+```math
+L_1\cup L_2=DA^+\cup D^2A^+.
+```
 
 The separate restrictions do not imply that its recurrent part is empty
 or has the single forced vertex (6). There is a concrete width-seven
 cycle
 
-$$(2,111)\xrightarrow{D^2A^4}(6,98)
-\xrightarrow{DA}(2,111).\tag{11}$$
+```math
+(2,111)\xrightarrow{D^2A^4}(6,98)
+\xrightarrow{DA}(2,111).\tag{11}
+```
 
 One incoming-high-carry sequence along its sixteen individual steps is
 `0000100010100010`. The certificate stores every intermediate state,

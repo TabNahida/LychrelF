@@ -9,8 +9,10 @@ for their overflow words. A $D$ pair contains one optional overflow.
 **Theorem.** No infinite positive binary reverse-and-add trajectory can
 eventually have the pair sequence
 
-$$D A^{k_0}D^2 A^{l_0}D A^{k_1}D^2 A^{l_1}\cdots,
-\qquad k_i,l_i\ge1.\tag{1}$$
+```math
+D A^{k_0}D^2 A^{l_0}D A^{k_1}D^2 A^{l_1}\cdots,
+\qquad k_i,l_i\ge1.\tag{1}
+```
 
 All gaps may vary independently, be unbounded, and be nonperiodic.
 There is no bound on the number of clusters. The theorem also excludes
@@ -25,7 +27,9 @@ outside this theorem.
 **Three-pulse corollary.** For every $k,l,m\ge0$, the periodically
 repeated word
 
-$$D A^kD A^lD A^m\tag{2}$$
+```math
+D A^kD A^lD A^m\tag{2}
+```
 
 is impossible. If all gaps are positive, the earlier
 [isolated-pulse theorem](binary-multiple-extra-overflows.md) applies.
@@ -43,27 +47,35 @@ run-order pattern is consequently $(1,1,2)$, up to rotation.
 ## 2. Exact local arithmetic and the phase distinction
 
 At exterior width $w$, put $B=2^w$. A low/high state $(X,Y)$ has
-$0\le X<B$, $B/2\le Y<B$, and even $X$ at pair boundaries.
+$`0\le X<B`$, $`B/2\le Y<B`$, and even $X$ at pair boundaries.
 Reversal $R_w$ retains exactly $w$ bits. Each individual step allows
-either incoming high carry $h\in\{0,1\}$ and satisfies
+either incoming high carry $`h\in\{0,1\}`$ and satisfies
 
-$$U=X+R_w(Y),\quad V=Y+R_w(X)+h,$$
-$$X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{3}$$
+```math
+U=X+R_w(Y),\quad V=Y+R_w(X)+h,
+```
+```math
+X'=U\bmod B,\quad \delta=[V\ge B],\quad
+Y'=\lfloor V/2^\delta\rfloor.\tag{3}
+```
 
-Every actual step with disjoint width-$w$ exterior blocks satisfies (3).
+Every actual step with disjoint width-$`w`$ exterior blocks satisfies (3).
 Allowing an arbitrary middle carry overapproximates actual behavior,
 which is valid for an exclusion.
 
 The unrestricted mixed relation is
 
-$$DA^+\ \cup\ D^2A^+,\qquad A^+=\bigcup_{j\ge1}A^j.$$
+```math
+DA^+\ \cup\ D^2A^+,\qquad A^+=\bigcup_{j\ge1}A^j.
+```
 
 It permits either cluster type at every macro step. To describe (1),
-retain a separate phase $p\in\{0,1\}$:
+retain a separate phase $`p\in\{0,1\}`$:
 
-$$p=0:\ DA^+\text{ to phase }1,\qquad
-p=1:\ D^2A^+\text{ to phase }0.\tag{4}$$
+```math
+p=0:\ DA^+\text{ to phase }1,\qquad
+p=1:\ D^2A^+\text{ to phase }0.\tag{4}
+```
 
 A macro edge represents the whole cluster and the positive ordinary gap
 after it. Different edges can have different gap lengths. Phase labels
@@ -76,11 +88,13 @@ passing through both phases many times, is retained.
 For a source state, first apply all allowed branches of $D$ or $D^2$.
 Let the resulting set be $F$. Compute $C_0=A(F)$ and repeatedly enlarge
 
-$$C_{j+1}=C_j\cup A(C_j).\tag{5}$$
+```math
+C_{j+1}=C_j\cup A(C_j).\tag{5}
+```
 
 At fixed width there are only $B^2/4$ even-low states. The increasing
 sequence therefore stabilizes. Induction gives
-$C_j=\bigcup_{i=1}^{j+1}A^i(F)$; once stable, closure under $A$
+$`C_j=\bigcup_{i=1}^{j+1}A^i(F)`$; once stable, closure under $A$
 contains every later power as well. Its final value is exactly
 $\bigcup_{i\ge1}A^i(F)$.
 
@@ -100,19 +114,21 @@ entries are rejected.
 ## 4. Complete recurrent lifting
 
 The width-three seed contains all 32 states $(p,X,Y)$ with two phases,
-$X\in\{0,2,4,6\}$, and $Y\in\{4,5,6,7\}$.
+$`X\in\{0,2,4,6\}`$, and $`Y\in\{4,5,6,7\}`$.
 After computing (4), retain every vertex on any directed cycle.
-Every retained width-$w$ state has all four candidate extensions
+Every retained width-$`w`$ state has all four candidate extensions
 
-$$\widetilde X=X+a2^w,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{6}$$
+```math
+\widetilde X=X+a2^w,\qquad \widetilde Y=2Y+z,
+\qquad a,z\in\{0,1\}.\tag{6}
+```
 
 For each candidate, the next layer computes the entire gap closure in
 the full local state space. Intermediate $A$ and $D$ states are not
 restricted to pulse candidates. Only the macro endpoints are restricted
 to (6), after which the complete recurrent part is recomputed.
 
-To see completeness, project a width-$(w+1)$ step to width $w$.
+To see completeness, project a width-$`(w+1)`$ step to width $w$.
 Equation (3) still holds, with projected high carry
 $\widehat h=\lfloor(a+z+h)/2\rfloor$. A macro edge projects with
 the same cluster type, the same phase change, and the same positive
@@ -137,9 +153,11 @@ The following milestones come from the complete certificate:
 
 The last nonempty recurrent set is
 
-$$\{(0,6,50724863),
+```math
+\{(0,6,50724863),
 (1,33551222,57040894),
-(1,33551222,57040895)\}.$$
+(1,33551222,57040895)\}.
+```
 
 At width 27 the recurrent graph is empty. If an actual trajectory had
 tail (1), its strictly increasing values would eventually have at least
@@ -161,7 +179,9 @@ Before the width-27 exclusion, the width-six recurrent graph already
 imposes a useful local restriction. It has twelve cyclic singleton
 sources. For each one, independently compute
 
-$$DA^2A^*=\bigcup_{j\ge2}DA^j.$$
+```math
+DA^2A^*=\bigcup_{j\ge2}DA^j.
+```
 
 None of these paths returns to a target in the source's strongly
 connected component at the next phase. The validator checks this
@@ -185,8 +205,10 @@ not produce this exclusion. A separately audited union control retains
 $5,12,24,42,75$ cyclic states at widths three through seven. In
 particular, it preserves the known formal local cycle
 
-$$(2,111)\xrightarrow{D^2A^4}(6,98)
-\xrightarrow{DA}(2,111).$$
+```math
+(2,111)\xrightarrow{D^2A^4}(6,98)
+\xrightarrow{DA}(2,111).
+```
 
 That cycle is also consistent with alternating cluster types at width
 seven. It is eliminated only after further lifting. It does not supply

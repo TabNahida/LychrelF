@@ -1,5 +1,7 @@
 # A uniform upper bound of one seventh on decimal visit density
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Use the [counting convention and prefix model](../appendix-density/README.md).
 The counts include visits after earlier visits. They concern a continued
 orbit, with no stopping rule. For every positive decimal input and
@@ -7,8 +9,8 @@ nonnegative time the following bounds hold.
 
 | Convention | Bound | Example attaining equality |
 |---|---|---|
-| Times 1 to t | `7 H(n,t) ≤ t + 59` | `n = 10000, t = 18, H = 11` |
-| Times 0 to t | `7 H₀(n,t) ≤ t + 60` | `n = 10001, t = 17, H₀ = 11` |
+| Times 1 to $t$ | $7H(n,t)\le t+59$ | $n=10000$, $t=18$, $H=11$ |
+| Times 0 to $t$ | $7H_0(n,t)\le t+60$ | $n=10001$, $t=17$, $H_0=11$ |
 
 The first bound also holds on each segment of `t` consecutive outputs.
 These examples make both **additive constants** optimal. Dividing by
@@ -20,15 +22,15 @@ attains this limiting density is a separate question.
 For nonnegative integers `a,b,c` with `b ≤ 7a`, the inequality
 `b H(n,t) ≤ a t + c` for all positive `n` and all `t` is equivalent to
 
-~~~text
-4b ≤ 4a+c        9b ≤ 12a+c        11b ≤ 18a+c.
-~~~
+```math
+4b\le4a+c,\qquad 9b\le12a+c,\qquad 11b\le18a+c.
+```
 
 For `H₀` the equivalent conditions are
 
-~~~text
-b ≤ c       4b ≤ 3a+c       9b ≤ 11a+c       11b ≤ 17a+c.
-~~~
+```math
+b\le c,\qquad 4b\le3a+c,\qquad 9b\le11a+c,\qquad 11b\le17a+c.
+```
 
 See `FourPhase.Prefix.Numeric.classification7` in
 [DecimalSeventh.lean](DecimalSeventh.lean). The inclusive proof can
@@ -38,8 +40,8 @@ no integer has that palindrome as its immediate output. The other
 inequalities are proved by telescoping and bounding on the resulting
 linear envelope. No hypothesis about digits far from the ends is needed.
 
-For **196**, `Numeric.decimal196` proves `7 H(196,t) < t` for every
-`t > 0`, and `7 H(196,t) + 82 ≤ t` when `t ≥ 100`. The proof checks
+For **196**, `Numeric.decimal196` proves $`7H(196,t)<t`$ for every
+positive $t$, and $7H(196,t)+82\le t$ when $t\ge100$. The proof checks
 the first 100 additions and obtains price 18 there, then applies the
 same telescope. This still permits a future palindrome.
 

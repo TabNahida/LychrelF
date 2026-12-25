@@ -35,8 +35,10 @@ compatible recurrence, or Lychrel number is proved.
 Fix an exterior width $w\ge1$, and let the current middle have width
 $m\ge0$. Put $B=2^w$, $C=2^m$. Write the actual integer as
 
-$$n=YBC+MB+X,\quad
-0\le X<B,\quad B/2\le Y<B,\quad0\le M<C.\tag{1}$$
+```math
+n=YBC+MB+X,\quad
+0\le X<B,\quad B/2\le Y<B,\quad0\le M<C.\tag{1}
+```
 
 The total numeral length is $2w+m$. The middle may have leading zeroes;
 $R_m$ always reverses exactly $m$ bits. When $m=0$, $C=1$, $M=0$, and
@@ -44,22 +46,30 @@ $R_0(0)=0$.
 
 The low-block addition and its outgoing carry are
 
-$$X+R_w(Y)=X'+\alpha B,\qquad\alpha\in\{0,1\}.\tag{2}$$
+```math
+X+R_w(Y)=X'+\alpha B,\qquad\alpha\in\{0,1\}.\tag{2}
+```
 
 The actual middle then determines the high incoming carry:
 
-$$T=M+R_m(M)+\alpha,
-\qquad h=\lfloor T/C\rfloor,\qquad U=T-hC.\tag{3}$$
+```math
+T=M+R_m(M)+\alpha,
+\qquad h=\lfloor T/C\rfloor,\qquad U=T-hC.\tag{3}
+```
 
 Since $T\le2C-1$, $h$ is zero or one. The high sum and overflow are
 
-$$H=Y+R_w(X)+h,\qquad\delta=[H\ge B],\qquad
-Y'=\lfloor H/2^\delta\rfloor.\tag{4}$$
+```math
+H=Y+R_w(X)+h,\qquad\delta=[H\ge B],\qquad
+Y'=\lfloor H/2^\delta\rfloor.\tag{4}
+```
 
 Define $e=0$ when $\delta=0$, and $e=H\bmod2$ when $\delta=1$.
 The exact new middle is
 
-$$\boxed{m'=m+\delta,\qquad M'=eC+U.}\tag{5}$$
+```math
+\boxed{m'=m+\delta,\qquad M'=eC+U.}\tag{5}
+```
 
 The bit $e$ must not be lost: on an overflow, the high sum has $w+1$
 bits and only its first $w$ remain in the high block. Its last bit
@@ -69,21 +79,25 @@ length would then give the wrong next step.
 
 To prove (2)--(5), reverse (1) at its full length:
 
-$$R(n)=R_w(X)BC+R_m(M)B+R_w(Y).$$
+```math
+R(n)=R_w(X)BC+R_m(M)B+R_w(Y).
+```
 
 Adding and grouping the low, middle, and high columns gives (2), then
 (3), then (4). On an overflow write $H=2Y'+e$; otherwise $H=Y'$.
 The resulting integer is
 
-$$n+R(n)=Y'\,2^{w+m'}+M'\,2^w+X',$$
+```math
+n+R(n)=Y'\,2^{w+m'}+M'\,2^w+X',
+```
 
 with exactly the middle and length in (5). All bounds follow directly:
-$0\le U<C$, $0\le M'<2^{m'}$, and the high block remains leading.
+$`0\le U<C`$, $`0\le M'<2^{m'}`$, and the high block remains leading.
 This proves the formulas for every width and every finite middle.
 
-**Finite realization criterion.** Suppose a valid width-$w$ local walk
+**Finite realization criterion.** Suppose a valid width-$`w`$ local walk
 prescribes each source and target block, overflow $\delta_t$, and
-incoming high carry $h_t$. Choose an initial finite middle $(M_0,m_0)$.
+incoming high carry $h_t$. Choose an initial finite middle $`(M_0,m_0)`$.
 It realizes that entire walk if and only if the deterministic recurrence
 (2)--(5) produces the prescribed high carry at every step. Once the
 carry agrees, the local relation fixes the same target blocks and
@@ -106,7 +120,9 @@ a generally valid equality $h=\alpha$.
 For disjoint endpoint blocks in (1), the integer is a palindrome
 precisely when
 
-$$X=R_w(Y)\quad\text{and}\quad M=R_m(M).\tag{6}$$
+```math
+X=R_w(Y)\quad\text{and}\quad M=R_m(M).\tag{6}
+```
 
 This allows exact palindrome checks alongside the middle recurrence.
 Realizing a local walk does not alone avoid palindromes. Conversely,
@@ -121,10 +137,11 @@ nonempty middle compatibility cannot simply be dismissed on that basis.
 
 For $w\ge3$, set
 
-$$K_w=(0,3B/4-1),\quad J_w=(0,3B/4),\quad S_w=(6,3B/4).$$
+```math
+K_w=(0,3B/4-1),\quad J_w=(0,3B/4),\quad S_w=(6,3B/4).
+```
 
-The prior local construction uses $K_w\xrightarrow{A}J_w
-\xrightarrow{A}S_w$, with raw high carries $(1,1,0,0)$.
+The prior local construction uses $`K_w\xrightarrow{A}J_w \xrightarrow{A}S_w`$, with raw high carries $(1,1,0,0)$.
 Take the actual initial middle $M=15$, $m=4$, namely `1111`.
 Equations (2)--(5) give the following complete trace, uniformly in $w$:
 
@@ -138,17 +155,23 @@ Equations (2)--(5) give the following complete trace, uniformly in $w$:
 
 The middle sums behind this table are, in order,
 
-$$15+15=30,\quad14+7+1=22,\quad6+12=18,\quad18+9=27.$$
+```math
+15+15=30,\quad14+7+1=22,\quad6+12=18,\quad18+9=27.
+```
 
 The first two are reduced modulo 16, while the last two use width five
 and modulus 32. The inserted high bit is zero at both overflows, so
 leading middle zeroes must be retained. The realized integers begin at
 
-$$n_w=(3B/4-1)B\,16+15B$$
+```math
+n_w=(3B/4-1)B\,16+15B
+```
 
 and end at
 
-$$n'_w=(3B/4)B\,64+27B+6.\tag{7}$$
+```math
+n'_w=(3B/4)B\,64+27B+6.\tag{7}
+```
 
 At the start and after steps 1, 2, and 4, the two endpoint words already
 fail the equality in (6). At step 3, the endpoints match, but the middle
@@ -172,7 +195,9 @@ reset and recovery.
 
 With middle width 14 and middle value 1260, the actual integer is
 
-$$n=96\cdot2^{21}+1260\cdot2^7+6=201487878.$$
+```math
+n=96\cdot2^{21}+1260\cdot2^7+6=201487878.
+```
 
 Its binary decomposition is
 
@@ -183,7 +208,9 @@ Its binary decomposition is
 The exact criterion verifies every prescribed carry in the full walk.
 After 24 additions, it reaches
 
-$$n'=13194577772550,$$
+```math
+n'=13194577772550,
+```
 
 whose exterior blocks are again $(6,96)$. Its middle now has width 30
 and value 3423744. The integer grew from 28 to 44 bits, consistent with
@@ -216,7 +243,9 @@ varying gaps can recur forever.
 For an actual integer $n$ of length $L$ with the required endpoint
 prefixes, define its disjoint zero-buffer depth as
 
-$$d(n)=\min\bigl(v_2(n-6),\,h(n),\,\lfloor L/2\rfloor\bigr),\tag{8}$$
+```math
+d(n)=\min\bigl(v_2(n-6),\,h(n),\,\lfloor L/2\rfloor\bigr),\tag{8}
+```
 
 where $h(n)$ is the first differing high radial bit from the word
 $3$: after the leading `11`, count zeroes until the next one, and add
@@ -247,11 +276,15 @@ The segment from pair 12 to pair 34 has gap 16 and preserves depth 15.
 The segment from pair 84 to pair 106 also has gap 16, but decreases the
 depth from 17 to 15. The latter's exact endpoints are
 
-$$255213113824729109536346965459506954246$$
+```math
+255213113824729109536346965459506954246
+```
 
 and
 
-$$17127538382408550615315932575945860840851177478.$$
+```math
+17127538382408550615315932575945860840851177478.
+```
 
 These are actual arithmetic trajectories with compatible carries, not
 just finite-graph cycles. No palindrome occurs in either segment or in

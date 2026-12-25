@@ -1,5 +1,7 @@
 # Two hundred bases with ordinary Lychrel families
 
+[All bases and credits](bases.md) · [Proof methods](catalogue-lean.md) · [Period bounds](verified/appendix-frontier/README.md)
+
 This collection supplies a reproducible family in **200 distinct
 integer bases**, including **68 odd bases**. The smallest odd
 base here is 13. Each entry proves infinitely many positive
@@ -14,14 +16,14 @@ No priority claim is made. In particular it does not decide whether
 
 ## 1. Try a complete example
 
-In **base 4501** insert k copies of digit 1500 between these
+In **base 4501** insert $k$ copies of digit 1500 between these
 two lines, reading most significant digit first.
 
     35 3934 1457 3456 2966 1476 2942 1535
     1535 2942 1475 2965 3457 1457 3933 35
 
-Write the number as W(k). Then T^8 W(k)=W(k+1) for every
-k>=0, and none of the eight phases can be a palindrome. A
+Write the number as $W(k)$. Then $T^8 W(k)=W(k+1)$ for every
+$k\ge0$, and none of the eight phases can be a palindrome. A
 [standalone integer proof](one-overflow-census.md#1-a-standalone-16-digit-example)
 fits in a short Python program. The [base-9213 example](one-run-period-three.md#1-an-18-digit-example-and-an-elementary-proof)
 takes only three additions per return.
@@ -66,41 +68,44 @@ families than their selected entry.
 * [Base 13](base13-one-run.md) has four branches with two
   arbitrary integer parameters and a verified 101-digit entrance.
 * [Base 197](base197-one-run.md) encodes every finite binary
-  word in a distinct orbit and has a verified 369-digit entrance.
+  word and has a verified 369-digit entrance. Choosing $m$ pairs
+  from `01` and `10` gives $2^m$ disjoint orbits at each fixed $m$.
 * [Fifty further binary codes](lifted-languages.md) separate
   disjoint orbits in the growth-one searches. All 161 useful
   graphs at the three prime periods are classified there.
 * [Multiplicity](one-run-multiplicity.md) gives a lower bound
-  of order (b+1)^(D/2) for the number of D-digit Lychrel integers
+  of order $(b+1)^{D/2}$ for the number of $D$-digit Lychrel integers
   in every selected base. It allows integers on merging trajectories.
   See also the [stronger bounds at bases 13 and 197](odd-one-run-counts.md).
 
 ## 3. Why finite checks prove infinite trajectories
 
-Let b,p,g,w,d and a be the base, period, total growth, common
+Let $b,p,g,w,d$ and $a$ be the base, period, total growth, common
 width on each side, middle digit and seed. Set
 
     A(k) = a[:w] + [d]*k + a[w:].
 
-For each phase i take the word obtained from A(0) and insert k
-copies of d_i=2^i d modulo b-1 at the same cut. The middle already
+For each phase $i$ take the word obtained from $A(0)$ and insert $k$
+copies of $d_i=2^i d$ modulo $b-1$ at the same cut. The middle already
 present has length equal to the preceding number of overflows.
 The [integer verifier](../scripts/verify_short_periods.py) checks
-this middle, the exact phase lengths, and both k=0 and k=1
-identities, including the returns to A(g) and A(g+1). It also
-requires a fixed opposite mismatch within the outer w pairs in
+this middle, the exact phase lengths, and both $k=0$ and $k=1$
+identities, including the returns to $A(g)$ and $A(g+1)$. It also
+requires a fixed opposite mismatch within the outer $w$ pairs in
 every phase.
 
 Both the value and the fixed-width reversal of a proposed phase
-word have form alpha b^k + beta. Indeed the contribution of the
+word have form $\alpha b^k+\beta$. The contribution of the
 inserted run is a fixed place multiplier times
-d_i(b^k-1)/(b-1), and the more significant part gains factor
-b^k. The same argument applies after reversing the complete word,
+$d_i(b^k-1)/(b-1)$, and the more significant part gains factor
+$b^k$. The same argument applies after reversing the complete word,
 even with initial zero digits in the reversal. Equality of two
-such expressions at k=0 and 1 gives equality for every k. The
+such expressions at $k=0$ and $k=1$ gives equality for every $k$. The
 mismatches remain at fixed outer positions. Induction proves
 
-    T^p A(k) = A(k+g)
+```math
+T^p A(k)=A(k+g)
+```
 
 without a palindrome at any time. This criterion can be checked
 from an individual seed without repeating a search. For long

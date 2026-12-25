@@ -32,19 +32,19 @@ outer pairs and has a Lean proof.
 
 ## 1. Sums of reflected digits
 
-For a width $m$ use the sums $q_0,\ldots,q_{m-1}$ of the first $m$
+For a width $m$ use the sums $`q_0,\ldots,q_{m-1}`$ of the first $m$
 pairs from outside to inside, with $1\le q_0\le2b-2$ and
 $0\le q_j\le2b-2$ otherwise. Put
-$$
- L=\sum_{j=0}^{m-1}q_j b^j,\quad H=\sum_{j=0}^{m-1}q_j b^{m-1-j},\quad B=b^m.
-$$
+```math
+L=\sum_{j=0}^{m-1}q_j b^j,\quad H=\sum_{j=0}^{m-1}q_j b^{m-1-j},\quad B=b^m.
+```
 Both values include all carries within their blocks. They may
 exceed $B-1$. For each possible incoming high carry $h$ from the
 center, the output blocks are
-$$
- L'=L\bmod B,\quad \delta=[H+h\ge B],\qquad
- H'=\left\lfloor(H+h)/b^\delta\right\rfloor.
-$$
+```math
+L'=L\bmod B,\quad \delta=[H+h\ge B],\qquad
+H'=\left\lfloor(H+h)/b^\delta\right\rfloor.
+```
 Form the next sums by adding the digits of $L'$ from the low end
 to those of $H'$ from the high end. Distinguish the two values
 of $h$ even if they give the same destination and overflow bit.
@@ -78,10 +78,10 @@ binary arrays emitted by the engine.
    verifier requires no correctness assumption on the algorithm.
    Induction on width shows that every actual trajectory has a tail
    in the retained graph. Every closed local walk also survives.
-2. For a proposed mean $p/q$ with $q>0$, the potential $D$ satisfies
-   $$
-     D(v)-D(u)\ \ge\ \sigma(q\delta-p)
-   $$
+2. For a proposed mean $p/q$ with $`q>0`$, the potential $D$ satisfies
+
+   $$D(v)-D(u)\ \ge\ \sigma(q\delta-p)$$
+
    on every retained edge $u\to v$, with $\sigma=1$ for the upper
    bound and $-1$ for the lower. Sum along a tail, divide by its
    length and use boundedness of $D$. This gives the claimed

@@ -11,9 +11,9 @@ H_B = 6E700JBIPP      (width 10)
 
 For every integer $n\ge0$, both
 
-$$
-W^{(A)}_n=H_A^n\,6E7,\qquad W^{(B)}_n=H_B^n\,6E7              \tag{1}
-$$
+```math
+W^{(A)}_n=H_A^n\,6E7,\qquad W^{(B)}_n=H_B^n\,6E7 \tag{1}
+```
 
 satisfy the exact two-core-map return $F(F(W))=PW0$, where the single
 digit `P` has value 25. The core widths are $9n+3$ and $10n+3$.
@@ -26,7 +26,7 @@ blocks and their palindromic mixtures for every returning core in every
 base. This note retains their original base-26 discovery and derivation.
 
 There is also a larger mixed-block construction: expand **any palindrome
-over the block symbols** $A,B$ into $H_A,H_B$, then append `6E7`.
+over the block symbols** $A,B$ into $`H_A,H_B`$, then append `6E7`.
 Every resulting word is a valid returning core. The palindrome condition
 is on the block-symbol sequence, not on the resulting digit word.
 
@@ -40,9 +40,9 @@ prove disjointness of individual numerical orbits.
 
 States use the ordering
 
-$$
+```math
 (p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)
-$$
+```
 
 from the automaton proof. The following states suffice for the construction:
 
@@ -108,19 +108,19 @@ The high-label word is its corresponding $H$:
 Writing $\operatorname{rev}(L)$ for reversal of these digit strings,
 both satisfy the exact concatenation identity
 
-$$
-6E\,\operatorname{rev}(L)=H\,6E.                            \tag{2}
-$$
+```math
+6E\,\operatorname{rev}(L)=H\,6E. \tag{2}
+```
 
-Now traverse any sequence of full loops $i_1,\ldots,i_r$, where each
+Now traverse any sequence of full loops $`i_1,\ldots,i_r`$, where each
 $i_j$ is $A$ or $B$, then take one center exit. Unfolding reads the
 high labels in traversal order, the center, and the low labels in reverse
 traversal order. Applying (2) repeatedly gives
 
-$$
+```math
 W=H_{i_1}\cdots H_{i_r}\,H_c\,
-       H_{i_r}\cdots H_{i_1}\,6E7,                          \tag{3}
-$$
+       H_{i_r}\cdots H_{i_1}\,6E7, \tag{3}
+```
 
 where $H_c$ is empty, $H_A$, or $H_B$ according to the chosen center.
 Every block-symbol palindrome has exactly this form. Since every path
@@ -142,27 +142,29 @@ independent of the shell parameter.
 
 For the family with block $H_A$, the successive central words are
 
-$$
+```math
 \begin{aligned}
 W_n&=(6E70C9ACP)^n6E7,\\
 Z_n&=(6KL6CMIMD)^n6KL6,\\
 F(W_n)&=(DGFD0JBIP)^nDGFD,\\
 Y_n&=(D373CJ54J)^nD373C,\\
-F(F(W_n))&=P\,W_n\,0.                                      \tag{4}
+F(F(W_n))&=P\,W_n\,0.
 \end{aligned}
-$$
+\tag{4}
+```
 
 For the family with block $H_B$, they are
 
-$$
+```math
 \begin{aligned}
 W_n&=(6E700JBIPP)^n6E7,\\
 Z_n&=(6KL6PJ54J0)^n6KL6,\\
 F(W_n)&=(DGFD0C9ACP)^nDGFD,\\
 Y_n&=(D373CCMIMD)^nD373C,\\
-F(F(W_n))&=P\,W_n\,0.                                      \tag{5}
+F(F(W_n))&=P\,W_n\,0.
 \end{aligned}
-$$
+\tag{5}
+```
 
 Here $Z_n$ is the first central value $z$ and $Y_n$ is the second
 central value $y$ from the core-map equations. The terminal words have
@@ -175,23 +177,23 @@ width. The explicit formulas retain internal and terminal zero digits.
 The intermediate patterns can also be proved without inferring an identity
 from finite samples. Fix block length $L$, let $t=26^L$, and put
 
-$$
+```math
 S_n=1+t+\cdots+t^{n-1}=\frac{t^n-1}{t-1},\qquad S_0=0.
-$$
+```
 
 If block $H$ has value $h$ and fixed tail $C$ has value $c$ and width
 $a$, then
 
-$$
-\operatorname{val}(H^nC)=c+h26^aS_n.                         \tag{6}
-$$
+```math
+\operatorname{val}(H^nC)=c+h26^aS_n. \tag{6}
+```
 
 Its fixed-width reversal has value
 
-$$
+```math
 R_a(c)t^n+R_L(h)S_n
-=R_a(c)+\bigl(R_a(c)(t-1)+R_L(h)\bigr)S_n.                   \tag{7}
-$$
+=R_a(c)+\bigl(R_a(c)(t-1)+R_L(h)\bigr)S_n. \tag{7}
+```
 
 Every term in a core-map equation is consequently affine in $S_n$;
 the subtraction $26^{a+Ln}$ is
@@ -201,12 +203,12 @@ coefficients at each transition. The script checks all eight such
 two-coefficient identities and saves their exact values. For the final
 target, the coefficient pair is
 
-$$
+```math
 \bigl(25\cdot26^4+26\operatorname{val}(6E7),\;
        25\cdot26^4(t-1)+26^4\operatorname{val}(H)\bigr).
-$$
+```
 
-This supplies a second all-$n$ arithmetic verification of (4)--(5).
+This supplies a second all-$`n`$ arithmetic verification of (4)--(5).
 
 ## 4. Restoring the outer shell and its nonpalindrome witnesses
 
@@ -221,21 +223,22 @@ The word symbol $P$ in this display denotes the entire prefix; the
 maximum **digit** is also written `P` in the base-26 alphabet. For any
 returning core $W$ in (3), define
 
-$$
-A_k(W)=U\,25^k\,W\,0^k\,V,\qquad k\ge1,                    \tag{8}
-$$
+```math
+A_k(W)=U\,25^k\,W\,0^k\,V,\qquad k\ge1, \tag{8}
+```
 
 where $25^k$ in this word notation means $k$ copies of digit 25.
 The [outer-shell identities](base26-core-analysis.md) give
 
-$$
+```math
 \begin{aligned}
 A_k(W)&\longrightarrow P\,0^{k-1}\,Z\,25^{k-1}\,Q\\
 &\longrightarrow A_k(F(W))\\
 &\longrightarrow P\,0^{k-1}\,Y\,25^{k-1}\,Q\\
-&\longrightarrow A_{k+1}(W).                               \tag{9}
+&\longrightarrow A_{k+1}(W).
 \end{aligned}
-$$
+\tag{9}
+```
 
 Each arrow is one ordinary base-26 reverse-and-add operation. All even
 phases start with `1` and end with `N`; all odd phases start with digit
@@ -255,15 +258,15 @@ just an exact parameter rescaling and phase rotation of that reference.
 This can be excluded uniformly for the subset (3).
 
 Let $q=26^k$, $c=26^7$, and $u,v$ be the values of $U,V$.
-For a width-$\ell$ core of value $w$, the even-phase polynomial is
+For a width-$`\ell`$ core of value $w$, the even-phase polynomial is
 
-$$
+```math
 \mathcal A q^2+\mathcal Bq+\mathcal C,
 \qquad
 \mathcal A=(u+1)26^\ell c,\quad
 \mathcal B=(w-26^\ell)c,\quad
-\mathcal C=v>0.                                            \tag{10}
-$$
+\mathcal C=v>0. \tag{10}
+```
 
 The two quantities $\mathcal C$ and $\mathcal B^2/\mathcal A$ are
 invariant under any positive parameter scaling $q\mapsto\lambda q$.
@@ -276,17 +279,17 @@ Its two even phases have cores `6E7` and `DGFD`, of widths 3 and 4.
 After cancelling the common positive factor $c/(u+1)$ from
 $\mathcal B^2/\mathcal A$, their invariants are
 
-$$
-J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}<26^\ell\le26^4.     \tag{11}
-$$
+```math
+J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}<26^\ell\le26^4. \tag{11}
+```
 
 Every nonempty block sequence in (3) gives $\ell\ge12$ and a core
 starting with digit 6. Hence
 
-$$
+```math
 w<7\cdot26^{\ell-1},\qquad
-J(w,\ell)>19^2\cdot26^{\ell-2}>26^4.                        \tag{12}
-$$
+J(w,\ell)>19^2\cdot26^{\ell-2}>26^4. \tag{12}
+```
 
 Equations (11)--(12) exclude matching either reference even phase. Thus
 no phase rotation and exact parameter rescaling identifies the full tail

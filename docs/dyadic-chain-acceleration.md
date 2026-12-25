@@ -10,16 +10,16 @@ jump to any legal state, without expanding the intervening graph.
 Let `f(b)=8b^2+29b+38` and let beta be its unique 2-adic integer root.
 For every n>=0, the exact legal domain is
 
-\[
+```math
 \boxed{b\ge2,\qquad b\equiv\beta\pmod{2^{2n+4}}.} \tag{1}
-\]
+```
 
 For an integer base `b=2 mod16`, the maximum number of legal loop
 repetitions is exactly
 
-\[
+```math
 \boxed{N(b)=\left\lfloor{v_2(f(b))-4\over2}\right\rfloor.} \tag{2}
-\]
+```
 
 Other bases cannot enter this particular boundary prefix. Neither
 formula rejects other carry choices or center terminations, and neither
@@ -29,37 +29,37 @@ constructs a returning core or an ordinary Lychrel number.
 
 Put c=b-1. The formal loop, even before integrality is imposed, is
 
-\[
+```math
 p'=(-3p-2t+2c)/4,\qquad t'=(p-2t+2c)/2.
-\]
+```
 
 Center at `(2c/15,8c/15)` and write the displacement as z. Then
 
-\[
+```math
 z'=Az,\quad A={1\over4}\begin{pmatrix}-3&-2\\2&-4\end{pmatrix},
 \quad Q(z)=4z_1^2-2z_1z_2+4z_2^2.
-\]
+```
 
 Direct multiplication gives `A^T Q A=Q`. At the actual initial state
 `p_0=(b-2)/16, t_0=(5b-2)/8`, the displacement is
 
-\[
+```math
 z_0={1\over240}(-17b+2,22b+68),\qquad
 \boxed{Q(z_n)=Q(z_0)={f(b)\over120}.} \tag{3}
-\]
+```
 
 The earlier hierarchy used the invariant only for slopes as b varies.
 Equation (3) retains the constants too, giving bounds at every actual
 base and every formal loop index. The inverse matrix of Q is
 `(1/15)*[[4,1],[1,4]]`. Its dual norm yields
 
-\[
+```math
 \begin{aligned}
 |p-2c/15|&\le\sqrt{f(b)/450},\\
 |t-8c/15|&\le\sqrt{f(b)/450},\\
 |p+p'-4c/15|&\le\sqrt{f(b)/1800}.
 \end{aligned} \tag{4}
-\]
+```
 
 For the last row the centered functional is `z_1/4-z_2/2`.
 The following squared comparisons verify the required real bounds.
@@ -80,9 +80,9 @@ numerators with negative coefficients become respectively
 All comparison right sides before squaring are nonnegative, and those
 used for strict bounds are positive. Thus, at every formal state,
 
-\[
+```math
 -1<p<b-1,\qquad 0\le t<b,\qquad 0\le p+p'<b-1. \tag{5}
-\]
+```
 
 The loop's complete digit list is
 
@@ -138,11 +138,11 @@ one fixed branch, not a bound on the length of a general core path.
 
 Let `M=[[-3,-2],[2,-4]]` and `s=4^n`. Then
 
-\[
+```math
 \binom{p_n}{t_n}
 =\binom{2c/15}{8c/15}
  +{M^n\binom{-17b+2}{22b+68}\over240s}. \tag{6}
-\]
+```
 
 Binary exponentiation evaluates M^n in `O(log(n+1))` integer matrix
 products. This counts products, not bit operations: the output
@@ -152,20 +152,20 @@ logarithmic-bit-cost claim is made.
 If `M^n=[[a,h],[j,d]]`, the canonical coefficient tuple for
 `p_n=(P_n*b+Q_n)/(16s)` and `t_n=(R_n*b+S_n)/(8s)` is
 
-\[
+```math
 \begin{aligned}
 P_n&=(32s-17a+22h)/15,&Q_n&=(-32s+2a+68h)/15,\\
 R_n&=(128s-17j+22d)/30,&S_n&=(-128s+2j+68d)/30.
 \end{aligned} \tag{7}
-\]
+```
 
 These quotients are integral because (6) is exactly the original
 coefficient recurrence with its initial data. That recurrence also
 proves P_n odd. Consequently
 
-\[
+```math
 r_n=-Q_n P_n^{-1}\pmod{16s} \tag{8}
-\]
+```
 
 computes the unique legal residue directly, without successive Hensel
 lifting. Formula (6) or (7), evaluated at a legal base, gives an exact
@@ -177,18 +177,18 @@ The independent [all-exit classification](dyadic-exits.md) proves that
 every possible next carry word is `0 g 0 f 1 e 0 h`. At an integral
 hierarchy state p,t, parity fixes
 
-\[
+```math
 e=1-(p\bmod2),\quad F=b-1-t+\lceil p/2\rceil,
 \quad g=F\bmod2,\quad L_0=\lfloor F/2\rfloor-p.
-\]
+```
 
 The next state is `(L_0-h,F+f)`. The full quadratic invariant makes its
 digit-domain test particularly simple:
 
-\[
+```math
 \boxed{h\in\{0,1\},\ h\le L_0;\qquad
 f\in\{0,1\},\ f\le b-1-F.} \tag{9}
-\]
+```
 
 All other digit constraints hold automatically, and `L_0>=0, 0<=F<b`.
 Thus (9) generates every next edge, including cases where the original
@@ -197,32 +197,32 @@ self-loop is no longer legal. It does not discard non-loop exits.
 Here is the additional bound needed to prove this claim. The squared
 margins
 
-\[
+```math
 \begin{aligned}
 (2c/15+1/2)^2-f(b)/450&=(2b+3)/60>0,\\
 (b-1/2-8c/15)^2-f(b)/450&=(12b^2-2b-5)/60>0
 \end{aligned}
-\]
+```
 
 give `p^*>-1/2` and `t^*<b-1/2` for the next formal loop state.
 The exit formulas are
-`F=t^*+(1-e)/2` and `L_0=p^*+(1-e-2g)/4`. Hence F<b and L_0>-1;
-integrality gives L_0>=0. Also F>=0, and
-`L_0<=floor(F/2)<b`. The remaining digits are `p+h`, `floor(F/2)`,
+$`F=t^*+(1-e)/2`$ and $`L_0=p^*+(1-e-2g)/4`$. Hence $`F<b`$ and
+$`L_0>-1`$. Integrality gives $L_0\ge0$. Also $F\ge0$, and
+$`L_0\le\lfloor F/2\rfloor<b`$. The remaining digits are `p+h`, `floor(F/2)`,
 `ceil(F/2)`, `ceil(p/2)`, and `floor(p/2)`. Equation (5) and
 `0<=F<b` put all of them in range. Only subtracting h from L_0 or
 adding f to F can fail, exactly as (9) states.
 
-For b>=4, the further positive margin
+For $b\ge4$, the further positive margin
 
-\[
+```math
 (b-3/2-8c/15)^2-f(b)/450=(12b^2-58b+51)/60
-\]
+```
 
 gives `F<b-1`, so both f choices are always allowed. The numerator
 after `b=s+4` is `12s^2+38s+11`, and the unsquared comparison is
-positive there. Thus every accessible base b>2 has either two or four
-exits, according to whether L_0 is zero. The two legal base-two states
+positive there. Thus every accessible base $`b>2`$ has either two or four
+exits, according to whether $L_0$ is zero. The two legal base-two states
 have respectively two exits at n=0 and one at n=1. In particular the
 end of the repeated loop is not a dead end in the complete carry graph.
 
@@ -244,23 +244,23 @@ index. The full invariant now settles both, without an index cutoff:
 Indeed, an odd center requires `p=4t-2c`. In centered coordinates this
 is `z_1=4z_2`, so `Q(z)=60z_2^2`. Combining with (3) gives
 
-\[
+```math
 f(b)=32(15t-8c)^2. \tag{10}
-\]
+```
 
 An even center requires the next carries to be the self-loop and
 `7p+2t=2c`. Its centered line is `2z_2=-7z_1`, so instead
 
-\[
+```math
 f(b)=32(15p-2c)^2. \tag{11}
-\]
+```
 
 In either case an integer k satisfies `8b^2+29b+38=32k^2`.
 Completing the square yields
 
-\[
+```math
 (16b+29)^2-(32k)^2=-375.
-\]
+```
 
 For b>=2, put X=16b+29>0 and Y=32|k|>X. Then
 `(Y-X)(Y+X)=375`. The complete positive factor pairs with first factor
@@ -282,9 +282,9 @@ is consistent with the theorem.
 For any bound B>=2, the number of bases through B supporting n loops is
 zero when B<r_n, and otherwise
 
-\[
+```math
 \left\lfloor{B-r_n\over2^{2n+4}}\right\rfloor+1. \tag{12}
-\]
+```
 
 Thus D_n has natural density `1/2^(2n+4)` among all positive bases.
 Conditioned on the accessible boundary class `b=2 mod16`, the limiting

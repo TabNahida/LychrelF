@@ -39,14 +39,18 @@ certificates, and proof documents remain unchanged.
 
 Assume $b\ge3$ and retain all fixed-width leading zeros. The raw map is
 
-$$Z=W+bR_n(W)+b-1-b^n,\qquad
-F_b(W)=Z+R_{n+1}(Z)+1,\tag{1}$$
+```math
+Z=W+bR_n(W)+b-1-b^n,\qquad
+F_b(W)=Z+R_{n+1}(Z)+1,\tag{1}
+```
 
 with both intermediate values required to fit width $n+1$. Let
 $\mathcal P_0$ be all nonempty words ending in one, and let
 
-$$\mathcal P_{d+1}=\{F_b(W):W\in\mathcal P_d,
-                                  \ F_b(W)\equiv1\pmod b\}.\tag{2}$$
+```math
+\mathcal P_{d+1}=\{F_b(W):W\in\mathcal P_d,
+                                  \ F_b(W)\equiv1\pmod b\}.\tag{2}
+```
 
 No padding is inserted or removed. Each predecessor has exactly one
 fewer digit. The exact folded recognizers for these languages and their
@@ -55,15 +59,19 @@ center conditions were derived in
 
 For depth $d\ge2$, an interior recognizer state is
 
-$$q=(\alpha,\beta,S),\tag{3}$$
+```math
+q=(\alpha,\beta,S),\tag{3}
+```
 
 where $\alpha,\beta$ are the common second-addition carries and $S$
 is a finite subset of raw sources. Each noninitial source has the form
 
-$$r=(x,a,c,p).\tag{4}$$
+```math
+r=(x,a,c,p).\tag{4}
+```
 
 Here $x$ is a delayed low digit of the predecessor, $a,c$ are the
-first-addition carries, and $p$ is a folded state in the depth-$(d-1)$
+first-addition carries, and $p$ is a folded state in the depth-$`(d-1)`$
 predecessor language. The opposite predecessor pair has not yet been
 completed: its low digit $x$ must eventually be consumed.
 
@@ -87,7 +95,9 @@ has an unconsumed low digit $x$. Exactly one of the following must hold:
 2. The predecessor's remaining word starts with an opposite pair
    $(x,y)$ for some legal high digit $y$. Its recognizer must have a
    nonrejecting transition
+
    $$p'=\operatorname{step}_{d-1}(x,y,p),\tag{5}$$
+
    and $\mathcal C_{d-1}(p')$ must be nonempty.
 
 This is a necessary condition independent of how many output pairs are
@@ -105,10 +115,12 @@ short or opposite-parity completion escapes the condition.
 
 The possible highs in case 2 form a complete small set. If $p$ is an
 interior state with outer second carries $(u,v)$, enumerate the two
-new carry bits $U,V\in\{0,1\}$ and keep legal digits satisfying
+new carry bits $`U,V\in\{0,1\}`$ and keep legal digits satisfying
 
-$$y=x-u-bv+V+bU,\qquad
-0\le x-u+bU\le2b-2.\tag{6}$$
+```math
+y=x-u-bv+V+bU,\qquad
+0\le x-u+bU\le2b-2.\tag{6}
+```
 
 At the predecessor's initial sentinel, the complete set is $(0,1)$
 when $x=1$, and empty otherwise. The exact lower-depth transition
@@ -124,12 +136,16 @@ Define the reduction $T_d(q)$ as follows.
 * At depth $d\ge2$, process each raw source in (3). Retain an initial
   raw source `None` unchanged.
 * For a source (4), first replace its child by
+
   $$\bar p=T_{d-1}(p).\tag{7}$$
+
   If this is `DEAD`, discard the source.
 * Otherwise retain the source, with $p$ replaced by $\bar p$, if
   `center(x, p_bar)` accepts, or if some high from (6) gives a
   nonrejecting lower transition $p'$ with
+
   $$T_{d-1}(p')\ne\mathrm{DEAD}.\tag{8}$$
+
   Discard it if neither alternative holds.
 * Retain the same outer carries. If no raw sources remain, return
   `DEAD`; otherwise return the state with the retained subset.
@@ -143,7 +159,9 @@ bound or an assumed termination property of an orbit.
 **Reduction theorem.** If $T_d(q)=\mathrm{DEAD}$, then
 $\mathcal C_d(q)=\varnothing$. Otherwise
 
-$$\mathcal C_d(T_d(q))=\mathcal C_d(q).\tag{9}$$
+```math
+\mathcal C_d(T_d(q))=\mathcal C_d(q).\tag{9}
+```
 
 Proof is by induction on $d$. The unchanged base and initial states
 give equality immediately. For a noninitial higher-depth source,
@@ -173,20 +191,24 @@ does not replace the center conditions with a heuristic.
 
 ## 5. Complete critical graphs and the new bounds
 
-Write $W=bV+1$, with $|V|=m$, and suppose the compressed endpoints are
-$(v_0,v_{m-1})=(b-4,1)$. The first two folded pairs of $W$ are
+Write $W=bV+1$, with $`|V|=m`$, and suppose the compressed endpoints are
+$`(v_0,v_{m-1})=(b-4,1)`$. The first two folded pairs of $W$ are
 
-$$ (1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\tag{10}$$
+```math
+(1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\tag{10}
+```
 
 The graph state remains $(h,q)$, where $q$ now includes the sound
 reduction. Every critical edge reads
 
-$$l=b-1-h\tag{11}$$
+```math
+l=b-1-h\tag{11}
+```
 
 and every legal matching high, then applies the exact transition and
 reduction. It enforces the next compressed radial sum
-$s_i=v_i+v_{m-1-i}=b-1$. After the two initial pairs, a path of $L$
-edges imposes precisely $s_1,\ldots,s_L=b-1$.
+$`s_i=v_i+v_{m-1-i}=b-1`$. After the two initial pairs, a path of $L$
+edges imposes precisely $`s_1,\ldots,s_L=b-1`$.
 
 Because pruning preserves the full language, every accepted stable
 word still follows this graph until its first noncritical sum or
@@ -195,9 +217,9 @@ of all outgoing edges, and acyclicity therefore give the same
 all-width implication as before: longest critical path $L$ implies
 first noncritical depth at most $L+1$.
 
-The center cases remain unchanged. For odd width $|W|=2a+1$, the last
+The center cases remain unchanged. For odd width $`|W|=2a+1`$, the last
 compressed radial sum is the output center digit plus the last high
-digit, at depth $a-1$ after $a-2$ graph edges. For even width $|W|=2a$,
+digit, at depth $a-1$ after $a-2$ graph edges. For even width $`|W|=2a`$,
 the last compressed radial sum is twice the last high digit, with the
 same depth convention. In an even base, that doubled center cannot
 equal the odd critical value $b-1$.
@@ -206,7 +228,9 @@ An entirely critical interior has no first noncritical depth. Its
 drive is zero because the outer sum $s_0=b-3$ kills the initial carry.
 It can only have even compressed width, with
 
-$$m\le2L+4.\tag{12}$$
+```math
+m\le2L+4.\tag{12}
+```
 
 Consequently the six-image base-1634 graph, with $L=9$, proves depth
 10 and all-critical width at most 22. The eleven-image graph, with
@@ -223,7 +247,9 @@ The explicit fixed-width identity $F_b(01)=021$ gives an additional
 raw predecessor before the `021` seed. If $W_t$ is the input state
 at step $t$ of a continuing last-one `021` prefix, then
 
-$$W_t\in\mathcal P_{t+1}.\tag{13}$$
+```math
+W_t\in\mathcal P_{t+1}.\tag{13}
+```
 
 Thus the six-image theorem applies for $t\ge5$ and the eleven-image
 theorem for $t\ge10$, whenever the compressed endpoints are $(1630,1)$.
@@ -284,7 +310,7 @@ artifacts, and new results are bound by SHA-256 hashes.
 
 Before selecting the finite recursive obligation, a direct arbitrary-
 suffix breadth-first search started from the six original prefix states
-after $s_1=s_2=b-1$. Its first extension already had 9828 distinct
+after $`s_1=s_2=b-1`$. Its first extension already had 9828 distinct
 successors. After expanding 798 of those successors, it had discovered
 1,302,338 second-layer successors and checked 2,626,668 candidate pair
 transitions. It stopped at its 20-second cap. This was not a complete

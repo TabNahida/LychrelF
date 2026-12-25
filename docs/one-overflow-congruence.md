@@ -116,7 +116,7 @@ the output digits to be both zero or both n. Complement the layer
 if needed so they are both zero, preserving (6). Its two incoming
 carries are both one. During the remaining ell-1 ordinary rows all
 outgoing carries are zero. Indeed after i further rows the sum is
-at most 2(2^i-1), hence at most K-2<n as n>=B.
+at most $2(2^i-1)$, hence at most $`K-2<n`$ as $n\ge B$.
 
 Let a,r be the integers formed by the last ell-1 bits of t',h,
 respectively. From the two zero digits onwards we have q_s=a+r,

@@ -28,9 +28,9 @@ a compulsory overflow is exactly `3B/4-1` at every audited width.
 
 The reversed carry identity has the correct terminal term:
 
-\[
+```math
 L=R_m(b)+3Q+2C.
-\]
+```
 
 It follows by shifting the finite carry sum, including its last carry;
 dropping `2C` would change the inverse proof. For an overflowing

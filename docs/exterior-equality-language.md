@@ -12,7 +12,7 @@ The resulting cyclic overflow language has a simple exact description:
 
 > A word is either strictly alternating, or is a cyclic rotation of a
 > nonempty concatenation of atoms
-> $W(a,t)=0(01)^a0(01)^t11$, where $a\in\{0,1\}$ and $t\ge0$.
+> $W(a,t)=0(01)^a0(01)^t11$, where $`a\in\{0,1\}`$ and $t\ge0$.
 
 Each atom has length $4+2a+2t$ and equally many zeros and ones.
 This classifies all endpoint words at maximal growth, at every even
@@ -27,15 +27,15 @@ No full interior carry graph is expanded in this work.
 
 The upper potential $P_U$ gives, on every endpoint transition $u\to v$,
 
-$$
-\rho(u,v)=1-2\delta+P_U(u)-P_U(v)\ge0.              \tag{1}
-$$
+```math
+\rho(u,v)=1-2\delta+P_U(u)-P_U(v)\ge0. \tag{1}
+```
 
 For a closed walk of period $p$ and growth $g$,
 
-$$
-\sum\rho=p-2g.                                    \tag{2}
-$$
+```math
+\sum\rho=p-2g. \tag{2}
+```
 
 When $g=p/2$, the right side is zero. Every summand is nonnegative, so
 every edge used by the walk must have $\rho=0$. Conversely, a closed
@@ -51,12 +51,12 @@ the seventeen recurrent labelled edges are listed below.
 
 Name the eight-state component as follows:
 
-$$
+```math
 \begin{array}{llll}
 A=(0,1),&B=(1,1),&C=(1,2),&D=(2,3),\\
 E=(3,4),&F=(4,1),&G=(5,1),&H=(5,5).
 \end{array}
-$$
+```
 
 Coordinates are $(\text{last digit},\text{leading digit})$.
 The transitions, with overflow bit $\delta$ and incoming high carry $h$,
@@ -115,10 +115,10 @@ Every such first-return excursion is forced to have four pieces:
 
 Their concatenation is therefore
 
-$$
+```math
 \boxed{W(a,t)=0(01)^a\,0(01)^t\,11,
-       \quad a\in\{0,1\},\ t\ge0.}                 \tag{3}
-$$
+       \quad a\in\{0,1\},\ t\ge0.} \tag{3}
+```
 
 Every permitted pair $(a,t)$ has a path in the displayed transition
 table, so every concatenation in (3) gives a closed endpoint walk.
@@ -146,32 +146,32 @@ are accounted for separately.
 An atom contributes half-length $2+a+t$. For a list of $m$ atoms, the
 period-twenty constraint is
 
-$$
-\sum_{i=1}^m(2+a_i+t_i)=10,\qquad1\le m\le5.        \tag{4}
-$$
+```math
+\sum_{i=1}^m(2+a_i+t_i)=10,\qquad1\le m\le5. \tag{4}
+```
 
 For one atom, the generating function in half-length is
 
-$$
+```math
 A(z)=\sum_{a=0}^1\sum_{t\ge0}z^{2+a+t}
-    =\frac{z^2(1+z)}{1-z}.                          \tag{5}
-$$
+    =\frac{z^2(1+z)}{1-z}. \tag{5}
+```
 
 Nonempty ordered lists have generating function
 
-$$
+```math
 \frac{A(z)}{1-A(z)}
- =\frac{z^2+z^3}{1-z-z^2-z^3}.                     \tag{6}
-$$
+ =\frac{z^2+z^3}{1-z-z^2-z^3}. \tag{6}
+```
 
 For a fixed number $m$ of atoms, choose the $r$ positions with $a_i=1$
 and distribute the remaining $10-2m-r$ units among the nonnegative
 $t_i$. This gives
 
-$$
+```math
 \#_m=\sum_{r=0}^{\min(m,10-2m)}
- \binom mr\binom{9-m-r}{m-1}.                       \tag{7}
-$$
+ \binom mr\binom{9-m-r}{m-1}. \tag{7}
+```
 
 The exact counts are:
 
@@ -219,28 +219,28 @@ remain available for future interior analysis.
 
 The compression is lossless at the first radial layer if all allowed
 high carries in the table are retained. Given a closed critical endpoint
-walk $(x_i,y_i)$ with high-carry labels $h_i'$, define
+walk $`(x_i,y_i)`$ with high-carry labels $h_i'$, define
 
-$$
+```math
 c_i'=\left\lfloor\frac{x_i+y_i}{6}\right\rfloor,
-\qquad O_i=x_i+y_i+h_i'-6\delta_i.                  \tag{8}
-$$
+\qquad O_i=x_i+y_i+h_i'-6\delta_i. \tag{8}
+```
 
 The initial exterior state of the radial automaton has incoming low
 carry zero, outgoing high carry $\delta_i$, and leading buffers one.
 Equation (3) of the endpoint construction gives exactly
 
-$$
+```math
 x_{i+1}=x_i+y_i-6c_i',\qquad
 y_{i+1}=O_i\quad\text{when }\delta_i=0.
-$$
+```
 
 When $\delta_i=1$, the next leading digit is one and $O_i$ is the next
 radial buffer for phase $i+1$. Since all $y_i$ are positive, the canonical
 leading-digit condition holds. Conversely, every first-layer radial edge
 supplies such an endpoint walk and the same high-carry labels.
 
-The mismatch bit at phase $i$ is simply $[x_i\ne y_i]$. Thus (8), the
+The mismatch bit at phase $i$ is simply $`[x_i\ne y_i]`$. Thus (8), the
 critical transition table, and the atom grammar can initialize an exact
 interior search without changing its mathematical language. This work
 does not expand those interior states or infer closure from an endpoint

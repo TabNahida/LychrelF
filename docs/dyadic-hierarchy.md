@@ -11,19 +11,25 @@ not a long finite computation.
 
 Let beta be the unique 2-adic integer root of
 
-$$f(b)=8b^2+29b+38.\tag{1}$$
+```math
+f(b)=8b^2+29b+38.\tag{1}
+```
 
 Start at the symbolic state
 
-$$p_0=(b-2)/16,\qquad t_0=(5b-2)/8,$$
+```math
+p_0=(b-2)/16,\qquad t_0=(5b-2)/8,
+```
 
 with carry word `00001100`, on `b=2 mod16`, `b>=2`. This state is
 reached by the boundary prefix `10001110,00001100`. Repeat the
 `00001100` self-loop n times. There is an explicitly computable finite
 lower bound L_n such that the **exact** legal base domain is
 
-$$\boxed{\mathcal D_n=
-\{b\ge L_n:b\equiv\beta\pmod{2^{2n+4}}\}.}\tag{2}$$
+```math
+\boxed{\mathcal D_n=
+\{b\ge L_n:b\equiv\beta\pmod{2^{2n+4}}\}.}\tag{2}
+```
 
 Consequently every finite prefix has arbitrarily large legal integer
 bases, but no positive integer base supports this loop indefinitely.
@@ -42,8 +48,10 @@ the frozen global density bound `17/192` is claimed.
 
 Put `c=b-1`. The self-loop maps
 
-$$p'={-3p-2t+2c\over4},\qquad
-t'={p-2t+2c\over2}.\tag{3}$$
+```math
+p'={-3p-2t+2c\over4},\qquad
+t'={p-2t+2c\over2}.\tag{3}
+```
 
 Its eight digits reduce to
 
@@ -53,15 +61,19 @@ high=p, low=p', z_L=z_R=p+p', f_L=f_R=t', y_L=y_R=p/2.
 
 Write
 
-$$p_n={P_nb+Q_n\over d_n},\qquad
-t_n={R_nb+S_n\over d_n/2},\qquad d_n=4^{n+2}.$$
+```math
+p_n={P_nb+Q_n\over d_n},\qquad
+t_n={R_nb+S_n\over d_n/2},\qquad d_n=4^{n+2}.
+```
 
 The exact integer recurrences are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 P'&=-3P-4R+2d,&Q'&=-3Q-4S-2d,\\
 R'&=P-4R+2d,&S'&=Q-4S-2d,&d'&=4d,
-\end{aligned}\tag{4}$$
+\end{aligned}\tag{4}
+```
 
 starting from `(P,Q,R,S,d)=(1,-2,5,-2,16)`. In particular every P_n
 is odd, so integrality of p_n specifies exactly one residue modulo d_n.
@@ -93,9 +105,11 @@ The compatible residue classes define a 2-adic integer beta. For any
 fixed n, substituting beta into p_n,t_n gives 2-adic integers because
 the corresponding exact congruences hold. Center the affine map (3):
 
-$$z_n=\binom{p_n}{t_n}-(b-1)\binom{2/15}{8/15},\qquad
+```math
+z_n=\binom{p_n}{t_n}-(b-1)\binom{2/15}{8/15},\qquad
 z_{n+1}=Az_n,\qquad
-A={1\over4}\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.$$
+A={1\over4}\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}.
+```
 
 Let lambda be the odd 2-adic root of `lambda^2+7lambda+16=0`.
 It exists uniquely by lifting the simple root one modulo two.
@@ -104,7 +118,9 @@ Since lambda is odd, multiplication by lambda/4 reduces the 2-adic
 valuation by two at every step. At b=beta, z_n is integral for all n
 (the denominator 15 is odd), so
 
-$$\ell z_0=0.\tag{5}$$
+```math
+\ell z_0=0.\tag{5}
+```
 
 Otherwise the valuation of `ell z_n` would eventually become negative,
 contradicting integrality. This step uses the full infinite family of
@@ -112,19 +128,25 @@ exact congruences, not a finite truncation of the residue list.
 
 The initial centered coordinates are
 
-$$z_0=\binom{(-17b+2)/240}{(11b+34)/120}.$$
+```math
+z_0=\binom{(-17b+2)/240}{(11b+34)/120}.
+```
 
 Thus (5) says
 
-$$ (11\lambda+16)\beta+34\lambda+104=0.\tag{6}$$
+```math
+(11\lambda+16)\beta+34\lambda+104=0.\tag{6}
+```
 
 Eliminate lambda using its quadratic equation. The exact polynomial
 calculation is
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 &(16b+104)^2-7(16b+104)(11b+34)+16(11b+34)^2\\
 &\hspace{20mm}=120(8b^2+29b+38).
-\end{aligned}\tag{7}$$
+\end{aligned}\tag{7}
+```
 
 Equation (6) therefore gives f(beta)=0. Conversely, f has exactly one
 root modulo every power of two: modulo two it is b, and its derivative
@@ -145,15 +167,19 @@ Let a_n and d_n^* denote the coefficients of b in p_n and t_n; this
 notation d_n^* is separate from the denominator d_n. Their affine map
 has fixed point `(2/15,8/15)`. In centered slope coordinates `(u,v)`,
 
-$$Q(u,v)=4u^2-2uv+4v^2={1\over15}$$
+```math
+Q(u,v)=4u^2-2uv+4v^2={1\over15}
+```
 
 is invariant. The matrix of Q is positive definite, with inverse
 `(1/15)*[[4,1],[1,4]]`. Applying its dual norm to each required linear
 functional gives
 
-$$0\le a_n\le4/15,\qquad
+```math
+0\le a_n\le4/15,\qquad
 2/5\le d_n^*\le2/3,\qquad
-1/5\le a_n+a_{n+1}\le1/3.\tag{8}$$
+1/5\le a_n+a_{n+1}\le1/3.\tag{8}
+```
 
 The lower bound on a_n is actually strict. Its numerator P_n is odd
 and its denominator is d_n, so it cannot be zero. Thus every digit
@@ -164,8 +190,10 @@ upper endpoint.
 
 For an affine digit `a*b+k` with `0<a<1`, its exact lower threshold is
 
-$$b\ge\max\left(\left\lceil{-k\over a}\right\rceil,
-                    \left\lceil{k+1\over1-a}\right\rceil\right).\tag{9}$$
+```math
+b\ge\max\left(\left\lceil{-k\over a}\right\rceil,
+                    \left\lceil{k+1\over1-a}\right\rceil\right).\tag{9}
+```
 
 Taking the maximum of (9) over the finite prefix and b>=2, then
 rounding upward to the integrality residue, gives the exact minimum
@@ -174,8 +202,10 @@ silently dropped. For example b=2 permits one insertion but not two.
 
 A useful additional identity explains the observed square numerators:
 
-$$P_n=q_n^2,\qquad q_0=1,\quad q_1=-3,\quad
-q_{n+2}=q_{n+1}-4q_n.\tag{10}$$
+```math
+P_n=q_n^2,\qquad q_0=1,\quad q_1=-3,\quad
+q_{n+2}=q_{n+1}-4q_n.\tag{10}
+```
 
 Both P_n and q_n^2 obey
 `X_(n+3)=-3X_(n+2)+12X_(n+1)+64X_n`, as follows from their exact

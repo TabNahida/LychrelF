@@ -8,11 +8,11 @@ exponentiation; ordinary algebraic formulas use the usual meaning of powers.
 
 For a base $b\ge2$, define
 
-$$
+```math
 T_b(n)=n+R_b(n),
-$$
+```
 
-where $R_b$ reverses the canonical base-$b$ numeral. Any leading zeros
+where $R_b$ reverses the canonical base-$`b`$ numeral. Any leading zeros
 created by reversal do not affect its integer value. A seed proved to avoid
 palindromes forever is a Lychrel number in that base. Finite computation
 alone cannot establish this conclusion.
@@ -57,13 +57,13 @@ computed instances.
 
 For example,
 
-$$
+```math
 \begin{aligned}
 A_k
 &=2\cdot2^{2k+2}+(2^k-1)2^{k+2}+2^k\\
 &=12q^2-3q.
 \end{aligned}
-$$
+```
 
 The stem `10 1^k 01` is a palindrome with value $12q-3$.
 Appending $k$ or $k+1$ zeros gives $A_k$ or $C_k$, respectively,
@@ -74,21 +74,21 @@ reversal entries are identical despite different original word lengths.
 
 Adding the two entries in each table row establishes
 
-$$
+```math
 A_k\longrightarrow B_k\longrightarrow C_k\longrightarrow D_k
 \longrightarrow A_{k+1}.
-$$
+```
 
 In the last transition the sum is
 
-$$
+```math
 48q^2-6q=12(2q)^2-3(2q),
-$$
+```
 
 which is $A_{k+1}$ because incrementing $k$ replaces $q$ by $2q$.
 
-Every phase is nonpalindromic: $A_k,C_k$ begin with `1` and end with `0`;
-$B_k,D_k$ begin with `11` and end with `01`, so their second and
+Every phase is nonpalindromic: $`A_k,C_k`$ begin with `1` and end with `0`;
+$`B_k,D_k`$ begin with `11` and end with `01`, so their second and
 penultimate digits disagree. The latter argument also covers the empty
 blocks at $k=2$.
 
@@ -105,7 +105,7 @@ The seed enters the family through the following exact finite prefix:
 The first, third and fifth words have unequal endpoints. The second and
 fourth have unequal second and penultimate digits. Thus the prefix contains
 no palindrome. Induction through the four-phase closure proves that 22 is
-a binary Lychrel number. It also proves that every $A_k,B_k,C_k,D_k$ is
+a binary Lychrel number. It also proves that every $`A_k,B_k,C_k,D_k`$ is
 one, giving infinitely many examples.
 
 The automatic canonical RLE detector starts this particular seed at step 6,
@@ -166,9 +166,9 @@ Put $q=4^m$. Place-value expansion gives
 | $F_m$ | $655360q^2+9600q-10$ | $655360q^2-10880q+10$ |
 
 For an explicit derivation of the first row, `10` and `23` have base-four
-values 4 and 11, and the run `3^$m+2)` has value (4^{m+2}-1$. Therefore
+values 4 and 11. The run of $m+2$ threes has value $4^{m+2}-1$. Therefore
 
-$$
+```math
 \begin{aligned}
 A_m
 &=4\cdot4^{2m+7}+(4^{m+2}-1)4^{m+5}+11\cdot4^{m+3}\\
@@ -178,7 +178,7 @@ R_4(A_m)
 &=14\cdot4^{m+4}+(4^{m+2}-1)4^2+1\\
 &=3584q+256q-16+1=3840q-15.
 \end{aligned}
-$$
+```
 
 All remaining rows follow by the same finite geometric-sum expansion.
 
@@ -186,19 +186,19 @@ All remaining rows follow by the same finite geometric-sum expansion.
 
 Adding each row proves
 
-$$
+```math
 A_m\to B_m\to C_m\to D_m\to E_m\to F_m\to A_{m+1}.
-$$
+```
 
 The final sum is
 
-$$
+```math
 1310720q^2-1280q=81920(4q)^2-320(4q)=P_A(4q).
-$$
+```
 
-The words $A_m,D_m$ have different first and last digits. The words
-$B_m,E_m$ have second digit `1` and penultimate digit `0`. The words
-$C_m,F_m$ have second digit `2` and penultimate digit `1`. Thus no phase
+The words $`A_m,D_m`$ have different first and last digits. The words
+$`B_m,E_m`$ have second digit `1` and penultimate digit `0`. The words
+$`C_m,F_m`$ have second digit `2` and penultimate digit `1`. Thus no phase
 can be a palindrome for any allowed parameter.
 
 In the finite prefix, words with different endpoints are immediately
@@ -247,8 +247,8 @@ checks the following conditions:
 1. Every phase is a canonical run word with positive initial lengths and
    nonnegative integer growth rates.
 2. With $q=b^m$, its value and reversed value are expanded as exact
-   rational-coefficient polynomials $P_j(q),R_j(q)$.
-3. Every coefficient of $P_j+R_j-P_{j+1}$ vanishes; the final phase uses
+   rational-coefficient polynomials $`P_j(q),R_j(q)`$.
+3. Every coefficient of $`P_j+R_j-P_{j+1}`$ vanishes; the final phase uses
    $P_0(bq)$, expressing $m\mapsto m+1$.
 4. Every possible palindrome parameter is excluded exactly. Canonical RLE
    words are palindromes precisely when their run digits are symmetric and

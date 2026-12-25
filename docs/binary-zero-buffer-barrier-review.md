@@ -7,9 +7,9 @@ No defect was found in the conditional theorem stated in
 integer buffer width `m >= 16`, its endpoint hypothesis forces the next
 overflow-pair word
 
-\[
+```math
 DADADD\,A^{\lfloor(m-14)/2\rfloor},\qquad A=01,\quad D=11.
-\]
+```
 
 This review covers the all-index shadow identity, coupling for arbitrary
 finite middles, precision bookkeeping, and the scope of the conclusions.
@@ -48,19 +48,19 @@ lower endpoint is empty, which is needed at `r = 4`.
 For an interval `[a,b]`, its integer contribution is `2^(b+1)-2^a`.
 Thus, for example,
 
-\[
+```math
 P=1+(2^{r-2}-4)+2^{r+1}
  +(2^{2r}-2^{2r-2})
  =\tfrac34u^2+\tfrac94u-3.
-\]
+```
 
 The same calculation gives
 
-\[
+```math
 Q=\tfrac34u^2-\tfrac{15}4u+3,\quad
 R=\tfrac32u^2+\tfrac32u-3,\quad
 S=\tfrac32u^2-3u+3.
-\]
+```
 
 Every interval length and separation is affine in `r`; checking its slope
 and value at `r = 4` proves validity for all `r >= 4`. Reflecting each
@@ -71,22 +71,22 @@ widths `2r` and `2r+1`, including the empty-run boundary.
 For `Z_r = 3(2^r-1)`, the set-bit positions are `{0}`, `[2,r-1]`, and
 `{r+1}`. Their terminating radial fractions give
 
-\[
+```math
 F(Z_r)=\tfrac12+(\tfrac14-2^{-r})+2^{-r-2}
        =\tfrac34-\tfrac3{2^{r+2}}=:f_r.
-\]
+```
 
 Shifting an integer left by `r-2` divides its radial fraction by
 `2^(r-2)`, so `F(X_r)=2^(2-r)f_r`. The reversed-word identities then
 give the four successive radial totals
 
-\[
+```math
 \tfrac34+\tfrac94t-3t^2,\quad
 \tfrac32-\tfrac32t,\quad
 \tfrac34+\tfrac34t-\tfrac32t^2,\quad
 \tfrac32-\tfrac34t,
 \qquad t=2^{-r}\in(0,1/16].
-\]
+```
 
 The two nonoverflow totals are increasing functions of `t` on this
 interval. Their maxima are `225/256` and `405/512`, respectively, both
@@ -95,9 +95,9 @@ coefficient bounds in the source. The two overflow totals have minima
 `45/32` and `93/64`, both strictly above one. Finally, the integer
 identities `P+Q=2X_r` and `R+S=X_(r+1)` prove
 
-\[
+```math
 U_r\xrightarrow{01}V_r\xrightarrow{01}U_{r+1}
-\]
+```
 
 for every `r >= 4`. The finite prefix reaches `U_8`, which connects this
 identity to the specific shadow starting at `(6,3)`. Recalculation at
@@ -109,9 +109,9 @@ The incoming carry into a high block is always either zero or one in
 binary addition. Disjoint endpoint blocks of width `p` give low sum
 `x+z` and high sum
 
-\[
+```math
 S+h=R_p(x)+R_p(z)+h,\qquad h\in\{0,1\}.
-\]
+```
 
 The assumptions `x,z < 2^(p-1)` make both reversed words even. Therefore
 S and the threshold `2^p` are even; the two consecutive values `S,S+1`
@@ -149,9 +149,9 @@ remaining cases alternate `U_(8+k)` and `V_(8+k)`, whose source and
 intermediate lengths are `16+2k` and `17+2k`; these are exactly `13+j`.
 The guards for the first and second raw step of pair j are consequently
 
-\[
+```math
 m\ge16+2j,\qquad m\ge17+2j.
-\]
+```
 
 For q ordinary pairs, fully coupling the first `q-1` pairs needs at most
 `m >= 13+2q`. The first step of the last pair requires `m >= 14+2q`.
@@ -188,10 +188,10 @@ The source correctly makes these conclusions conditional.
 
 For the empty middle,
 
-\[
+```math
 n_m=3\cdot2^{2m-2}+6,\qquad
 n_m+R(n_m)=9(2^{2m-3}+1).
-\]
+```
 
 The latter word is `1001 0^(2m-7) 1001` and is a palindrome. Continued
 arithmetic iteration still has the theorem's overflow prefix. This

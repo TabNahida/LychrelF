@@ -12,7 +12,7 @@ obstructions to proposed invariants:
 1. In every even base, two distinct successors of a palindromic state
    cannot have a common successor. Thus a two-step merger is impossible,
    even without boundary reachability.
-2. Removing the d carries using the coordinate $r=t+d_L-d_R$ does not
+2. Removing the d carries using the coordinate $`r=t+d_L-d_R`$ does not
    give a closed recurrence on the reachable subset, although it cancels
    those carries from the update of $r$ itself.
 3. Even on the boundary-reachable base-50 graph, no translation depending
@@ -30,32 +30,40 @@ performed for this investigation.
 
 Use the palindromic folded state
 
-$$S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R),$$
+```math
+S=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R),
+```
 
-with digit coordinates $p,t$, carry bits, and $h_L\ne h_R$. Let the
+with digit coordinates $p,t$, carry bits, and $`h_L\ne h_R`$. Let the
 base $b\ge2$ be even. Define the two-bit signature
 
-$$\sigma(S)=(c_L,d_R).                                      \tag{1}$$
+```math
+\sigma(S)=(c_L,d_R). \tag{1}
+```
 
 The [inverse recurrence](palindromic-core-positive-search.md#3-exact-inverse-equations)
 has an immediate consequence: all predecessors of a fixed target have
 the same signature. Indeed, for target
 
-$$T=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R),$$
+```math
+T=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R),
+```
 
-put $v=f_R-d'_R$. The digit bounds uniquely determine $d_R$ by
+put $`v=f_R-d'_R`$. The digit bounds uniquely determine $d_R$ by
 
-$$
+```math
 d_R=\begin{cases}
 1,&v=-1,\\
 0,&v=b-1,\\
 d'_L,&0\le v\le b-2.
 \end{cases}
-$$
+```
 
 Then $Z=v+bd_R$ is fixed, and evenness of the base gives
 
-$$c_L=(Z-c'_R)\bmod2.                                      \tag{2}$$
+```math
+c_L=(Z-c'_R)\bmod2. \tag{2}
+```
 
 Thus neither entry of (1) depends on which predecessor survives.
 
@@ -70,10 +78,10 @@ $T$. Forward separation would give $\sigma(U)\ne\sigma(V)$, whereas
 inverse uniqueness of the signature at $T$ would give
 $\sigma(U)=\sigma(V)$. This contradiction proves
 
-$$
+```math
 \boxed{\text{There are no two distinct length-two paths from the
-same state to the same state in any even base.}}              \tag{3}
-$$
+same state to the same state in any even base.}} \tag{3}
+```
 
 The two occurrences of "same state" in (3) mean a common starting
 state and a common ending state; the start and end need not equal one
@@ -112,39 +120,42 @@ proof must use more than digit admissibility and local degree bounds.
 
 A promising coordinate for the ordinary region is
 
-$$r=t+d_L-d_R.                                             \tag{4}$$
+```math
+r=t+d_L-d_R. \tag{4}
+```
 
-Here "ordinary" means $d'_L=d_R$ and $c'_L=c_R$. Set
+Here "ordinary" means $`d'_L=d_R`$ and $`c'_L=c_R`$. Set
 
-$$
+```math
 Y=p-h_L+bh_R,\qquad
 K=\frac{Y-e_L-e'_R}{2}+be_R.
-$$
+```
 
 The forced e-carry formula gives $f_L=K-t$. Since
-$f_R=f_L-d_L+d'_R$ in the ordinary case,
+$`f_R=f_L-d_L+d'_R`$ in the ordinary case,
 
-$$
+```math
 \begin{aligned}
 r'&=f_R+d'_L-d'_R\\
   &=f_L-d_L+d_R\\
-  &=K-r.                                                  \tag{5}
+  &=K-r.
 \end{aligned}
-$$
+\tag{5}
+```
 
 Thus the d carries cancel from this coordinate's update. However,
 the first-addition sum still obeys
 
-$$
-Z=f_L-d_L+bd_R=r'+(b-1)d_R,                               \tag{6}
-$$
+```math
+Z=f_L-d_L+bd_R=r'+(b-1)d_R, \tag{6}
+```
 
 and hence
 
-$$
+```math
 c'_R=(Z-c_L)\bmod2,\qquad
-p'=\frac{Z-c_L-c'_R+2bc_R}{2}-p.                          \tag{7}
-$$
+p'=\frac{Z-c_L-c'_R+2bc_R}{2}-p. \tag{7}
+```
 
 The old right d carry still affects the next p digit and c carry.
 
@@ -158,19 +169,19 @@ S1 = (2,32,0,0,0,1,1,1,0,1)
 are reachable from the same valid initial state. They have the same
 projection
 
-$$
+```math
 (p,r,c_L,c_R,e_L,e_R,h_L,h_R)=(2,31,0,0,1,1,0,1).
-$$
+```
 
 Every outgoing edge from either source is ordinary. After projection,
 the complete successor sets are nevertheless different:
 
-$$
+```math
 \begin{aligned}
 S_0&:\quad\{(20,44,0,0,1,1,1,0)\},\\
 S_1&:\quad\{(44,44,0,1,1,1,1,0)\}.
 \end{aligned}
-$$
+```
 
 The two projected updates agree in $r'$ exactly as (5) predicts, but
 disagree in $p'$ and $c'_R$. Therefore simply dropping both d bits is
@@ -182,33 +193,37 @@ retains the missing bit or additional history.
 
 Eliminating the local columns gives the affine digit recurrence
 
-$$
+```math
 v'=Av+\delta_b(c,c'),\qquad
 v=\binom pt,\qquad
-A=\begin{pmatrix}-3/4&-1/2\\1/2&-1\end{pmatrix},           \tag{8}
-$$
+A=\begin{pmatrix}-3/4&-1/2\\1/2&-1\end{pmatrix}, \tag{8}
+```
 
 where $c,c'$ denote the eight carry bits. To make its dependence
 explicit, the two translation coordinates are
 
-$$
+```math
 \begin{aligned}
 4\delta_p={}&-h_L-e_L-e'_R-2d_L-2c_L-2c'_R\\
  &+b(h_R+2e_R+2d'_L+2c'_L+2c_R),\\
 2\delta_t={}&-h_L-e_L-e'_R-2d_L+2d'_R\\
  &+b(h_R+2e_R+2d'_L-2d_R).
-\end{aligned}                                             \tag{9}
-$$
+\end{aligned} \tag{9}
+```
 
 The homogeneous part preserves
 
-$$Q(p,t)=4p^2-2pt+4t^2.$$
+```math
+Q(p,t)=4p^2-2pt+4t^2.
+```
 
 A plausible approach to the forest property was to seek a carry-dependent
 translation $z=v+q(c)$ such that every boundary-reachable edge obeyed
 $z'=Az$. At a fixed base this requires
 
-$$q(c')=Aq(c)-\delta_b(c,c').                              \tag{10}$$
+```math
+q(c')=Aq(c)-\delta_b(c,c'). \tag{10}
+```
 
 The earlier all-admissible-state centering obstruction did not decide
 this reachable-only hypothesis. The following counterexample does.
@@ -216,7 +231,7 @@ this reachable-only hypothesis. The following counterexample does.
 ## 5. A reachable-only contradiction in base 50
 
 Use eight-bit strings in the order
-$c_Lc_Rd_Ld_Re_Le_Rh_Lh_R$. Every edge in this table is reachable
+$`c_Lc_Rd_Ld_Re_Le_Rh_Lh_R`$. Every edge in this table is reachable
 from a valid base-50 outer boundary. The two chains have the same
 starting and ending carry strings and the same length three.
 
@@ -237,19 +252,23 @@ No numerical path or merger is asserted by concatenating these edges.
 
 Composing $v'=Av+\delta$ along a carry chain gives
 
-$$v_3=A^3v_0+D,\qquad D=A^2\delta_1+A\delta_2+\delta_3.$$
+```math
+v_3=A^3v_0+D,\qquad D=A^2\delta_1+A\delta_2+\delta_3.
+```
 
 Exact arithmetic gives
 
-$$
+```math
 D_L=\binom{2183/64}{259/32},\qquad
 D_R=\binom{1007/64}{651/32},\qquad
-D_L-D_R=\binom{147/8}{-49/4}\ne0.                         \tag{11}
-$$
+D_L-D_R=\binom{147/8}{-49/4}\ne0. \tag{11}
+```
 
 But (10) on each length-three carry chain would require
 
-$$q(c_{\rm end})=A^3q(c_{\rm start})-D.$$
+```math
+q(c_{\rm end})=A^3q(c_{\rm start})-D.
+```
 
 The two chains have identical endpoints, so their $D$ vectors would
 have to agree. Equation (11) is a contradiction. Therefore no such

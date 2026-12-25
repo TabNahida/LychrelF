@@ -4,9 +4,9 @@
 
 Every base-six one-constant-run boundary cycle satisfies
 
-$$
-\boxed{\frac p3\le g\le\frac p2,}                    \tag{1}
-$$
+```math
+\boxed{\frac p3\le g\le\frac p2,} \tag{1}
+```
 
 where $p$ is its period and $g$ its total digit-length growth.
 Together with the [digit-sum condition](one-run-reverse-automaton.md)
@@ -16,10 +16,10 @@ and none is divisible by five.
 Combining the previously certified exclusions at periods four, eight,
 and twelve with the bulk-period condition $4\mid p$ gives
 
-$$
+```math
 \boxed{p\ge20,\qquad4\mid p,\qquad5\mid g,
-       \qquad p/3\le g\le p/2.}                     \tag{2}
-$$
+       \qquad p/3\le g\le p/2.} \tag{2}
+```
 
 These are necessary conditions for the fixed-boundary, one-growing-run
 mechanism. No new Lychrel family or exclusion of general base-six
@@ -30,18 +30,18 @@ used in (2) has the stated one-constant-run scope.
 
 ## 2. The exact endpoint equations
 
-Take an integer with at least two canonical base-$b$ digits. Write
-$x\in\{0,\ldots,b-1\}$ for its last digit and
-$y\in\{1,\ldots,b-1\}$ for its leading digit. Let
-$h\in\{0,1\}$ be the carry entering the leading column from the
+Take an integer with at least two canonical base-$`b`$ digits. Write
+$`x\in\{0,\ldots,b-1\}`$ for its last digit and
+$`y\in\{1,\ldots,b-1\}`$ for its leading digit. Let
+$`h\in\{0,1\}`$ be the carry entering the leading column from the
 interior during reversal and addition. The exterior low carry is zero,
 so, with $s=x+y$,
 
-$$
+```math
 x'=s\bmod b,\qquad
 \delta=\left\lfloor\frac{s+h}{b}\right\rfloor,\qquad
 y'=\begin{cases}s+h,&\delta=0,\\1,&\delta=1.\end{cases} \tag{3}
-$$
+```
 
 Here $\delta$ is exactly the digit-length increase, either zero or one.
 The sum has no leading zero: if $\delta=0$, then $s+h\ge y\ge1$;
@@ -65,21 +65,21 @@ by starting at the first recurring phase.
 
 Give every endpoint edge $u\to v$ a cost
 
-$$
+```math
 w(u,v)=a\delta+c.
-$$
+```
 
 Suppose an integer-valued potential $P$ satisfies, for every edge,
 
-$$
-w(u,v)+P(u)-P(v)\ge0.                              \tag{4}
-$$
+```math
+w(u,v)+P(u)-P(v)\ge0. \tag{4}
+```
 
 Summing (4) around a closed walk cancels all potential terms. Therefore
 
-$$
-ag+cp\ge0.                                        \tag{5}
-$$
+```math
+ag+cp\ge0. \tag{5}
+```
 
 This is an algebraic certificate on a finite graph. It has no bound on
 the number of radial layers or on the boundary width. Bellman-Ford is
@@ -89,7 +89,7 @@ independent of how they were found.
 ### 3.1 Explicit base-six potentials
 
 Use $a=3,c=-1$ for the lower bound and $a=-2,c=1$ for the upper bound.
-The following table gives the pair $(P_L(x,y),P_U(x,y))$ at all thirty
+The following table gives the pair $`(P_L(x,y),P_U(x,y))`$ at all thirty
 states. Columns are the leading digit $y$ and rows the last digit $x$.
 
 | $x\backslash y$ | 1 | 2 | 3 | 4 | 5 |
@@ -103,10 +103,10 @@ states. Columns are the leading digit $y$ and rows the last digit $x$.
 
 Substituting the sixty transitions (3) into this table gives
 
-$$
+```math
 3\delta-1+P_L(u)-P_L(v)\ge0,\qquad
-1-2\delta+P_U(u)-P_U(v)\ge0.                        \tag{6}
-$$
+1-2\delta+P_U(u)-P_U(v)\ge0. \tag{6}
+```
 
 For example, from $(0,1)$ with $h=1$, the edge is $(0,1)\to(1,2)$
 with $\delta=0$. Both reduced costs in (6) equal zero. From $(3,3)$
@@ -117,18 +117,18 @@ $1-2-1+3=1$.
 Summing (6) proves $3g-p\ge0$ and $p-2g\ge0$, hence (1).
 Both bounds are sharp for the endpoint graph:
 
-$$
+```math
 (0,1)\xrightarrow{h=1,\delta=0}(1,2)
 \xrightarrow{h=0,\delta=0}(3,3)
 \xrightarrow{h=0,\delta=1}(0,1)
-$$
+```
 
 has $(p,g)=(3,1)$, while
 
-$$
+```math
 (3,1)\xrightarrow{h=1,\delta=0}(4,5)
 \xrightarrow{h=0,\delta=1}(3,1)
-$$
+```
 
 has $(p,g)=(2,1)$. These endpoint examples are not asserted to lift to
 full one-run families. They show why no stronger mean-growth interval
@@ -141,12 +141,11 @@ return therefore has $\gcd(2^{16}-1,5)=5$, and the digit-sum theorem
 requires $5\mid g$. Among all $2^{16}-1=65,535$ nonzero overflow
 patterns, the modular filter leaves only
 
-$$
+```math
 g\in\{5,10,15\}.
-$$
+```
 
-There are $\binom{16}{5}+\binom{16}{10}+\binom{16}{15}
-=4368+8008+16=12,392$ such patterns. The other 53,143 are excluded
+There are $\binom{16}{5}+\binom{16}{10}+\binom{16}{15} =4368+8008+16=12,392$ such patterns. The other 53,143 are excluded
 modularly. The endpoint inequalities exclude all 12,392 survivors:
 $g=5$ violates $3g\ge16$, and $g=10,15$ violate $2g\le16$.
 Thus every nonzero pattern is excluded, independently of boundary

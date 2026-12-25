@@ -88,56 +88,56 @@ excluding unequal-growth constructions.
 
 ## 2. A general two-step cancellation mechanism
 
-Let $n$ have $L$ base-$b$ digits, let $y=T_b(n)$ have $L+1$ digits, and
+Let $n$ have $L$ base-$`b`$ digits, let $y=T_b(n)$ have $L+1$ digits, and
 number digits from the least significant end. Consider changing the input
-digit at position $i$ by $s(b-1)$, where $s\in\{-1,1\}$, without changing
+digit at position $i$ by $s(b-1)$, where $`s\in\{-1,1\}`$, without changing
 the canonical input length. Such a change exchanges zero and $b-1$.
 Put $j=L-1-i$. The numerical change in the first sum is
 
-$$
+```math
 \Delta y=s(b-1)(b^i+b^j).
-$$
+```
 
 The following signed digit correction has exactly that value:
 
-$$
-D_i=-s,\quad D_{i+1}=s,\quad D_j=-s,\quad D_{j+1}=s,                 \tag{1}
-$$
+```math
+D_i=-s,\quad D_{i+1}=s,\quad D_j=-s,\quad D_{j+1}=s, \tag{1}
+```
 
 with coincident positions added together. Indeed,
 
-$$
+```math
 -sb^i+sb^{i+1}-sb^j+sb^{j+1}
-=s(b-1)(b^i+b^j).                                               \tag{2}
-$$
+=s(b-1)(b^i+b^j). \tag{2}
+```
 
 Reflection within the **output width $L+1$** takes position $h$ to $L-h$.
 Since $j=L-1-i$, reflection exchanges $i$ with $j+1$ and $i+1$ with $j$.
 It therefore negates the correction vector:
 
-$$
-D_{L-h}=-D_h.                                                    \tag{3}
-$$
+```math
+D_{L-h}=-D_h. \tag{3}
+```
 
 For several input flips indexed by $a$, introduce independent Boolean
-choices $\epsilon_a\in\{0,1\}$ and add their corrections:
+choices $`\epsilon_a\in\{0,1\}`$ and add their corrections:
 
-$$
-D_h(\epsilon)=\sum_a\epsilon_a D_{a,h}.                          \tag{4}
-$$
+```math
+D_h(\epsilon)=\sum_a\epsilon_a D_{a,h}. \tag{4}
+```
 
 Equation (3) remains true. If every corrected output digit
-$y_h+D_h(\epsilon)$ lies in $\{0,\ldots,b-1\}$ and its leading digit
+$`y_h+D_h(\epsilon)`$ lies in $`\{0,\ldots,b-1\}`$ and its leading digit
 remains nonzero, these corrections describe an actual canonical numeral.
 Reversal is then linear on this fixed-width digit vector, so
 
-$$
+```math
 \begin{aligned}
 T_b(y+D(\epsilon))
 &=y+D(\epsilon)+R_b(y)+R_b(D(\epsilon))\\
 &=y+R_b(y).
-\end{aligned}                                                    \tag{5}
-$$
+\end{aligned} \tag{5}
+```
 
 The notation $R_b(D)$ in (5) means linear reflection of a **signed fixed-width
 vector**, not numerical digit reversal of a possibly negative integer.
@@ -197,15 +197,15 @@ $m$.
 For a candidate output column $a+vm$ and a baseline run with least-first
 interval
 
-$$
+```math
 [u+wm,\;u'+w'm-1],
-$$
+```
 
 the script checks all four inequalities
 
-$$
-a-u\ge0,\quad v-w\ge0,\quad u'-1-a\ge0,\quad w'-v\ge0.           \tag{6}
-$$
+```math
+a-u\ge0,\quad v-w\ge0,\quad u'-1-a\ge0,\quad w'-v\ge0. \tag{6}
+```
 
 They prove that the column stays in the same baseline run for **every**
 $m\ge0$. Distinct affine columns are also compared: if their slopes differ,
@@ -219,14 +219,14 @@ bound inferred from a different parameter.
 At a column with baseline digit $d$ and correction coefficients $c_a$,
 the exact extrema over all independent choices are
 
-$$
+```math
 d_{\min}=d+\sum_a\min(0,c_a),\qquad
-d_{\max}=d+\sum_a\max(0,c_a).                                  \tag{7}
-$$
+d_{\max}=d+\sum_a\max(0,c_a). \tag{7}
+```
 
 The complete table is shown in reflected pairs. Digit values and intervals
 in this table are ordinary decimal integers, so the legal interval is
-$[0,16]$. The central column is listed once as a self-pair.
+$`[0,16]`$. The central column is listed once as a self-pair.
 
 | Least-first column | Reflected column | Baseline digits | First corrected range | Reflected corrected range |
 | --- | --- | --- | --- | --- |
@@ -257,10 +257,10 @@ and final output digits remain one and zero; there are no leading-zero
 ambiguities. The table proves the hypotheses of (5) simultaneously for all
 choices, rather than checking each choice separately. Therefore
 
-$$
+```math
 \boxed{T_{17}^2(N_\epsilon(m))=T_{17}^2(N(m))
-\quad\text{for every }m\ge0\text{ and every choice }\epsilon.}    \tag{8}
-$$
+\quad\text{for every }m\ge0\text{ and every choice }\epsilon.} \tag{8}
+```
 
 Every initial word begins with `1` and ends with `G`. Every first successor
 begins with `1` and ends with `0`. Neither can be a palindrome. From the
@@ -306,12 +306,12 @@ P'_2 = 10023AB83E3B983CFGEC556G4G1
 They delete, respectively, fixed prefix position 25 or 26 and fixed suffix
 position zero from the original word. The two families
 
-$$
+```math
 M_{i,r}=P'_i\,0^r\,C\,G^r\,S',\qquad i\in\{1,2\},
-$$
+```
 
 have certified nonpalindromic symbolic prefixes for every $r\ge3$ and
-satisfy $T_{17}^6(M_{i,r})=N_r$, where $N_r=P0^rCG^rS$.
+satisfy $`T_{17}^6(M_{i,r})=N_r`$, where $N_r=P0^rCG^rS$.
 This equality has the same run length on the right; it does not assert that
 the shortened fixed parts persist as a different six-phase cycle.
 

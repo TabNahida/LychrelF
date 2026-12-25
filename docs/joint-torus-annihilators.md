@@ -24,8 +24,10 @@ these inherited facts as new discoveries.
 Combined with the frozen exclusions through h=12, any additional
 accepting pair in this particular construction must satisfy
 
-$$n,m\ge3,\qquad |n-m|\ge17,\qquad
-n\equiv0\text{ or }2\pmod3,\qquad B\equiv n\pmod3.$$
+```math
+n,m\ge3,\qquad |n-m|\ge17,\qquad
+n\equiv0\text{ or }2\pmod3,\qquad B\equiv n\pmod3.
+```
 
 These are necessary conditions only. The known zero-insertion pair
 `(n,m,B)=(0,0,52866)` remains separate. This result neither classifies
@@ -35,23 +37,31 @@ the remaining quadrant nor proves a new ordinary Lychrel family.
 
 Write
 
-$$M=\begin{pmatrix}-7&1\\-16&0\end{pmatrix},\qquad R=M/4,
-\qquad Q(a,b)=16a^2-7ab+b^2.$$
+```math
+M=\begin{pmatrix}-7&1\\-16&0\end{pmatrix},\qquad R=M/4,
+\qquad Q(a,b)=16a^2-7ab+b^2.
+```
 
 The characteristic identity `M^2+7M+16I=0` gives a two-coordinate
 algebra: the pair (a,b) represents `aM+bI`, and
 
-$$(a,b)(c,d)=(-7ac+ad+bc,\ bd-16ac).\tag{1}$$
+```math
+(a,b)(c,d)=(-7ac+ad+bc,\ bd-16ac).\tag{1}
+```
 
 Its determinant is Q(a,b). For any odd prime p, write
 
-$$R^n=uM+vI,\qquad R^m=xM+yI.$$
+```math
+R^n=uM+vI,\qquad R^m=xM+yI.
+```
 
 Since det(R)=1, both Q(u,v)=1 and Q(x,y)=1 in the field F_p.
 Normalizing C and E=(D-4C)/5 by the unit `4^(n+m)` gives
 
-$$c=x c_1(u,v)+y c_0(u,v),\qquad
-e=x e_1(u,v)+y e_0(u,v),\tag{2}$$
+```math
+c=x c_1(u,v)+y c_0(u,v),\qquad
+e=x e_1(u,v)+y e_0(u,v),\tag{2}
+```
 
 where the frozen forms are
 
@@ -80,31 +90,41 @@ order `s^2,s*u,s*v,u^2,u*v,v^2` is
 The last three entries are `2048*Q(u,v)`. Setting s=1 and Q=1
 reduces the determinant to the line
 
-$$9169v-36167u-20224=0.\tag{3}$$
+```math
+9169v-36167u-20224=0.\tag{3}
+```
 
 This is exactly the normalized old invariant `w_n/5`; no new
 determinant identity is being inferred from sampled values.
 
 When 9169 is invertible, substitute
 
-$$v=(20224+36167u)/9169$$
+```math
+v=(20224+36167u)/9169
+```
 
 into Q(u,v)=1. After multiplication by 9169^2, the resulting polynomial
 is exactly three times
 
-$$P(u)=110624768u^2+54948608u+108313205.\tag{4}$$
+```math
+P(u)=110624768u^2+54948608u+108313205.\tag{4}
+```
 
 Its discriminant is
 
-$$\operatorname{disc}(P)=-8151\,(2347264)^2.\tag{5}$$
+```math
+\operatorname{disc}(P)=-8151\,(2347264)^2.\tag{5}
+```
 
 Here 9169=53*173 and 110624768=2^19*211. In each of the twenty-five
 prime certificates below, 2,3,5,9169,110624768 and the discriminant are
 units. The discriminant is a nonzero square, so the complete set of
 n-coordinates consists of exactly two points:
 
-$$u={-54948608\pm2347264\sqrt{-8151}\over221249536},\qquad
-v={20224+36167u\over9169}.\tag{6}$$
+```math
+u={-54948608\pm2347264\sqrt{-8151}\over221249536},\qquad
+v={20224+36167u\over9169}.\tag{6}
+```
 
 This is an algebraic completeness argument, not a scan over n. A
 nonsquare discriminant would immediately exclude a prime, but none of
@@ -117,16 +137,22 @@ class and require separate treatment.
 At each of the two points, the producer and validator explicitly check
 that `(c0,c1)!=(0,0)`. Thus the complete kernel of the C equation is
 
-$$(x,y)=t(c_0,-c_1).$$
+```math
+(x,y)=t(c_0,-c_1).
+```
 
 Set
 
-$$A=Q(c_0,-c_1)=16c_0^2+7c_0c_1+c_1^2.$$
+```math
+A=Q(c_0,-c_1)=16c_0^2+7c_0c_1+c_1^2.
+```
 
 The condition Q(x,y)=1 is `t^2*A=1`. It has no solution if A is zero
 or a nonsquare. If A is a nonzero square, the only two solutions are
 
-$$(x,y)=\pm(c_0,-c_1)/\sqrt A.\tag{7}$$
+```math
+(x,y)=\pm(c_0,-c_1)/\sqrt A.\tag{7}
+```
 
 The E equation follows from the determinant; both implementations also
 check it explicitly. Consequently there are at most four algebraic
@@ -200,7 +226,9 @@ every actual R^n is a square in the norm-one group. For any norm-one
 matrix T, `trace(T^2)+2=trace(T)^2`, so a necessary condition on an
 n point is
 
-$$2v-7u+2\text{ is a square or zero modulo }p.\tag{8}$$
+```math
+2v-7u+2\text{ is a square or zero modulo }p.\tag{8}
+```
 
 This first filter excludes five of the twenty-five primes. Combining
 it with existence of a norm-one m point excludes nine. Requiring (8)
@@ -212,8 +240,10 @@ both square tests and fails the stronger power test.
 One optional algebraic diagnostic is the product of `trace+2` over the
 two n points. From the sum and product of the roots of P it equals
 
-$$\frac{4319742245}{110624768}
-=\frac{5(7\cdot13\cdot17\cdot19)^2}{2^{19}\cdot211}.$$
+```math
+\frac{4319742245}{110624768}
+=\frac{5(7\cdot13\cdot17\cdot19)^2}{2^{19}\cdot211}.
+```
 
 Its rational square class is **2110**. This diagnostic is not needed
 by the certificates, which directly check the two residues.
@@ -252,7 +282,9 @@ to 31, with per-line counts 2,4,8,2,4,2,8,1 in the displayed order.
 
 For each line the frozen all-offset recurrence is
 
-$$X_{k+4}=-11X_{k+3}-36X_{k+2}-2816X_{k+1}-65536X_k.$$
+```math
+X_{k+4}=-11X_{k+3}-36X_{k+2}-2816X_{k+1}-65536X_k.
+```
 
 We enumerate complete recurrence states modulo successive odd primes
 less than 500. A target is impossible when its residue never occurs
@@ -267,8 +299,10 @@ target, exact signed divisors, and all 33 C,D controls are saved.
 The producer embeds 52 recursive Lucas primality certificates, each
 with a complete factorization of N-1 and a witness w satisfying
 
-$$w^{N-1}=1\pmod N,\qquad
-\gcd(w^{(N-1)/q}-1,N)=1\quad\text{for every prime }q\mid N-1.$$
+```math
+w^{N-1}=1\pmod N,\qquad
+\gcd(w^{(N-1)/q}-1,N)=1\quad\text{for every prime }q\mid N-1.
+```
 
 All factor primes are recursively certified; leaves at most 1000 are
 trial-divided. This proves primality, rather than merely reporting a

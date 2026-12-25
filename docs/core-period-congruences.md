@@ -3,9 +3,9 @@
 The [longer-return construction](long-core-returns.md) reduces a normalized
 core cycle to the width-valid equation
 
-$$
+```math
 F^{2r}(W)=E^r(W),\qquad E(W)=(b-1)W0,\qquad r\ge1.
-$$
+```
 
 This note derives necessary congruences for **every** radius r and width
 ell. It also gives an exact arithmetic progression of candidate values,
@@ -16,38 +16,38 @@ Passing these congruences is not a carry certificate or an existence proof.
 
 For a width-ell core of value w, write
 
-$$
+```math
 z=w+bR_\ell(w)+b-1-b^\ell,\qquad F(w)=z+1+R_{\ell+1}(z).
-$$
+```
 
 Every displayed reversal has its specified width, including leading zeros.
 The formula for F is used only when z and F(w) fit width ell+1.
 Modulo q=b-1, reversal preserves the value and every base power is one.
 Thus
 
-$$
-z\equiv2w-1,\qquad F(w)\equiv4w-1\pmod q.                 \tag{1}
-$$
+```math
+z\equiv2w-1,\qquad F(w)\equiv4w-1\pmod q. \tag{1}
+```
 
 Adding or removing a valid E padding pair preserves w modulo q. Hence
 the same affine rule holds along the normalized map even when its width
 changes. After 2r core maps,
 
-$$
+```math
 F^{2r}(w)\equiv16^r w-\frac{16^r-1}{3}\pmod q.
-$$
+```
 
 The target E^r(w) is congruent to w. Put
 
-$$
+```math
 A_r=\frac{16^r-1}{3}.
-$$
+```
 
 Every return therefore satisfies the exact necessary checksum
 
-$$
-\boxed{A_r(3w-1)\equiv0\pmod{b-1}.}                      \tag{2}
-$$
+```math
+\boxed{A_r(3w-1)\equiv0\pmod{b-1}.} \tag{2}
+```
 
 For r=1 this is 15w=5 modulo b-1, recovering the earlier four-step result.
 The transformation x=3w-1 gives x'=4x modulo q, but multiplication by
@@ -58,22 +58,22 @@ invalid cancellation when three divides q.
 
 For a particular w, set
 
-$$
+```math
 D=\frac{b-1}{\gcd(b-1,3w-1)}.
-$$
+```
 
 Condition (2) is equivalent to D dividing A_r, and therefore to
 
-$$
-16^r\equiv1\pmod{3D}.                                    \tag{3}
-$$
+```math
+16^r\equiv1\pmod{3D}. \tag{3}
+```
 
 If D is even, no positive r satisfies (3). If D is odd, the complete set
 of radii allowed by this checksum is
 
-$$
-\boxed{\operatorname{ord}_{3D}(16)\mid r.}                 \tag{4}
-$$
+```math
+\boxed{\operatorname{ord}_{3D}(16)\mid r.} \tag{4}
+```
 
 All even bases have odd D. Odd bases can have either outcome; the
 independent outer-shell theorem already rules out their outer words.
@@ -83,15 +83,15 @@ of the full core map.
 Let a=v_3(b-1). Since 3w-1 is never divisible by three, D retains the
 entire factor 3^a. The lifting-the-exponent identity gives
 
-$$
+```math
 v_3(16^r-1)=v_3(16-1)+v_3(r)=1+v_3(r),
-$$
+```
 
 so every possible return must obey
 
-$$
-\boxed{3^{v_3(b-1)}\mid r.}                              \tag{5}
-$$
+```math
+\boxed{3^{v_3(b-1)}\mid r.} \tag{5}
+```
 
 For example, this core architecture would require radius divisible by 9
 in base ten and by 27 in base 28: ordinary reverse-add periods divisible
@@ -107,34 +107,34 @@ restriction on an otherwise viable decimal shell.
 Modulo b+1, R_j(x)=(-1)^(j-1)x. Substituting into both equations for a
 single F gives
 
-$$
+```math
 F_{\ell}(w)\equiv
 \begin{cases}
 4w-5,&\ell\text{ even},\\
 1,&\ell\text{ odd}
-\end{cases}\pmod{b+1}.                                   \tag{6}
-$$
+\end{cases}\pmod{b+1}. \tag{6}
+```
 
 The next width is ell+1. Consequently, after any even positive number
 of valid maps,
 
-$$
-F^{2r}(w)\equiv(-1)^\ell\pmod{b+1}.                       \tag{7}
-$$
+```math
+F^{2r}(w)\equiv(-1)^\ell\pmod{b+1}. \tag{7}
+```
 
 In fact any trajectory enters the width-dependent residue class after
 two valid steps, whether or not it returns. Padding satisfies
 
-$$
+```math
 E(w)\equiv2(-1)^\ell-w\pmod{b+1}
-$$
+```
 
 and preserves width parity. Thus E^r(w) is w for even r and
 2(-1)^ell-w for odd r. Equating it with (7) yields, in both cases,
 
-$$
-\boxed{w\equiv(-1)^\ell\pmod{b+1}.}                      \tag{8}
-$$
+```math
+\boxed{w\equiv(-1)^\ell\pmod{b+1}.} \tag{8}
+```
 
 Removing padding also preserves this residue condition. Empty cores
 remain within the formulas: width zero fixes w=0, which fails (8), so an
@@ -144,9 +144,9 @@ empty core cannot itself be a returning core at any positive radius.
 
 Let d=gcd(A_r,b-1) and h=(b-1)/d. Reducing (2) by d gives
 
-$$
-3w\equiv1\pmod h.                                        \tag{9}
-$$
+```math
+3w\equiv1\pmod h. \tag{9}
+```
 
 If 3 divides h, no core at any width can pass the checksum. Otherwise
 there is one class w=3^(-1) modulo h. Combine this with (8) using the
@@ -154,9 +154,9 @@ generalized Chinese remainder theorem. The two moduli have gcd dividing
 two. When it is two, the residue in (9) and both residues in (8) are odd,
 so they agree modulo two. The result is exactly one class modulo
 
-$$
-\boxed{\operatorname{lcm}(h,b+1).}                        \tag{10}
-$$
+```math
+\boxed{\operatorname{lcm}(h,b+1).} \tag{10}
+```
 
 For even bases the moduli are coprime and the modulus is h(b+1). Restrict
 the resulting class to 0<=w<b^ell to obtain every candidate of that fixed

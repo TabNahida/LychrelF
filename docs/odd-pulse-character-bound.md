@@ -58,7 +58,7 @@ There is also a uniform order bound
 
 If N=p^a has only one prime divisor, N=5 modulo eight forces p=5
 modulo eight and a odd. Thus v2(phi(N))=2. By (3), the index of
-H=<g> in the unit group is odd. Positivity and -1 in H imply 5 is
+$H=\langle g\rangle$ in the unit group is odd. Positivity and -1 in H imply 5 is
 absent from H: H equals the group of signed powers of two, because
 g=-2 and -1 both belong to it. Therefore H is a proper subgroup,
 its odd index is at least three, and L<=phi(N)/3<N/3.

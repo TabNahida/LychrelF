@@ -32,23 +32,23 @@ the bulk-period restriction and the separate exact family verifier.
 Let phases be indexed cyclically by $i=0,\ldots,p-1$. Their growing
 interior digits satisfy
 
-$$
+```math
 1\le d_i\le b-2,\qquad
 d_{i+1}=2d_i-(b-1)e_i,\qquad
-e_i=\left\lfloor\frac{2d_i}{b-1}\right\rfloor\in\{0,1\}.    \tag{1}
-$$
+e_i=\left\lfloor\frac{2d_i}{b-1}\right\rfloor\in\{0,1\}. \tag{1}
+```
 
 The sequence is cyclic, so it avoids the exceptional residue whose next
 digit is zero. Consequently $2d_i\ne b-1$, and $e_i$ is the unique stable
-carry in a sufficiently long interior. Adding $d_i+d_i+e_i$ gives output
+carry in a sufficiently long interior. Adding $`d_i+d_i+e_i`$ gives output
 digit $d_{i+1}$ and outgoing carry $e_i$.
 
-Write $\delta_i\in\{0,1\}$ for the length increase at phase $i$, and set
+Write $`\delta_i\in\{0,1\}`$ for the length increase at phase $i$, and set
 
-$$
+```math
 s_0=0,\qquad s_i=\sum_{r<i}\delta_r,\qquad
-g=\sum_{i=0}^{p-1}\delta_i.                               \tag{2}
-$$
+g=\sum_{i=0}^{p-1}\delta_i. \tag{2}
+```
 
 A growing return must have $g\ge1$. If every $\delta_i$ were zero, the
 return would preserve the parameter and hence the number itself, whereas
@@ -67,38 +67,38 @@ At depth $j$ from the two ends of a phase word, let
 * $h_i(j)$ be the carry leaving that high column toward the exterior.
 
 If the input length is $L_i$, and ordinary carries are numbered from the
-low end, these are $c_i(j)=c_j$ and $h_i(j)=c_{L_i-j}$. Hence the initial
+low end, these are $`c_i(j)=c_j`$ and $`h_i(j)=c_{L_i-j}`$. Hence the initial
 conditions are
 
-$$
-c_i(0)=0,\qquad h_i(0)=\delta_i.                           \tag{3}
-$$
+```math
+c_i(0)=0,\qquad h_i(0)=\delta_i. \tag{3}
+```
 
 The low-column equation is
 
-$$
-x_{i+1}(j)=x_i(j)+y_i(j)+c_i(j)-b c_i(j+1).                 \tag{4}
-$$
+```math
+x_{i+1}(j)=x_i(j)+y_i(j)+c_i(j)-b c_i(j+1). \tag{4}
+```
 
 For the high column, an overflow inserts a new leading digit and shifts
 the output's depth by one. The exact equation is
 
-$$
+```math
 y_{i+1}(j+\delta_i)
- =x_i(j)+y_i(j)+h_i(j+1)-b h_i(j).                         \tag{5}
-$$
+ =x_i(j)+y_i(j)+h_i(j+1)-b h_i(j). \tag{5}
+```
 
 When $\delta_i=1$, the missing new leading digit is
 $y_{i+1}(0)=1$. When $\delta_i=0$, no such insertion occurs.
-All carries are bits because a column sum is at most $2(b-1)+1<2b$.
+All carries are bits because a column sum is at most $`2(b-1)+1<2b`$.
 
 If the previous phase overflows, equation (5) supplies a high digit for
 the **next radial layer**. Store it in a buffer. Thus a state consists of
 
-$$
+```math
 \left((c_i)_{i=0}^{p-1},(h_i)_{i=0}^{p-1},
-       (y_i)_{\delta_{i-1}=1}\right).                     \tag{6}
-$$
+       (y_i)_{\delta_{i-1}=1}\right). \tag{6}
+```
 
 There are $g$ buffered digits. High digits at phases with
 $\delta_{i-1}=0$ are derived within the current layer from (5), rather
@@ -106,34 +106,34 @@ than stored. The phase rotation ensures that $y_0$ is always buffered.
 
 The unique exterior state is
 
-$$
-I=((0)_i,(\delta_i)_i,(1)_{\delta_{i-1}=1}).                \tag{7}
-$$
+```math
+I=((0)_i,(\delta_i)_i,(1)_{\delta_{i-1}=1}). \tag{7}
+```
 
-Only its first outgoing layer requires every $y_i(0)>0$, ensuring
+Only its first outgoing layer requires every $`y_i(0)>0`$, ensuring
 canonical positive input words in every phase. Later layers allow zero
 digits. Low digits are always allowed to be zero.
 
 ## 3. Exhaustive transition generation
 
-Choose the first low digit $x_0\in\{0,\ldots,b-1\}$. Given current
-$x_i,y_i$, equation (4) forces both the next low carry and the next phase's
+Choose the first low digit $`x_0\in\{0,\ldots,b-1\}`$. Given current
+$`x_i,y_i`$, equation (4) forces both the next low carry and the next phase's
 low digit:
 
-$$
-(c_i',x_{i+1})=\operatorname{divmod}(x_i+y_i+c_i,b).         \tag{8}
-$$
+```math
+(c_i',x_{i+1})=\operatorname{divmod}(x_i+y_i+c_i,b). \tag{8}
+```
 
-For each possible next high carry $h_i'\in\{0,1\}$, compute
+For each possible next high carry $`h_i'\in\{0,1\}`$, compute
 
-$$
-z_i=x_i+y_i+h_i'-b h_i.                                  \tag{9}
-$$
+```math
+z_i=x_i+y_i+h_i'-b h_i. \tag{9}
+```
 
-Reject it unless $0\le z_i<b$. If $\delta_i=0$, set $y_{i+1}=z_i$
+Reject it unless $`0\le z_i<b`$. If $\delta_i=0$, set $`y_{i+1}=z_i`$
 and continue within the layer. If $\delta_i=1$, store $z_i$ in the
 next state's buffer at phase $i+1$ and take the current $y_{i+1}$ from
-the old buffer. After phase $p-1$, require the computed $x_p=x_0$.
+the old buffer. After phase $p-1$, require the computed $`x_p=x_0`$.
 
 This generates every transition: every valid column assignment has one
 of the enumerated $x_0$, the low carries are forced by division, and its
@@ -147,11 +147,11 @@ $b2^p$ complete first-digit/high-carry choices per state before pruning.
 The module also retains a second implementation for verification. It
 enumerates all $2^{2p}$ choices of next low and high carry bits. With those
 fixed, every digit is affine in $x_0$ as the phase equations are traversed:
-$x_i=a_i x_0+b_i$, $y_i=u_i x_0+v_i$. The cyclic equation becomes
+$`x_i=a_i x_0+b_i`$, $`y_i=u_i x_0+v_i`$. The cyclic equation becomes
 
-$$
-(a_p-1)x_0+b_p=0.                                        \tag{10}
-$$
+```math
+(a_p-1)x_0+b_p=0. \tag{10}
+```
 
 It either forces one integral digit, rejects the assignment, or, when
 both coefficients vanish, checks all $b$ possible first digits. The two
@@ -164,17 +164,17 @@ equations directly.
 
 The fixed interior state is
 
-$$
-B=((e_i)_i,(e_i)_i,(d_i)_{\delta_{i-1}=1}).                \tag{11}
-$$
+```math
+B=((e_i)_i,(e_i)_i,(d_i)_{\delta_{i-1}=1}). \tag{11}
+```
 
-At $B$, the choice $x_i=y_i=d_i$ supplies a self-transition by (1).
+At $B$, the choice $`x_i=y_i=d_i`$ supplies a self-transition by (1).
 This is the exact meeting condition for the two carry fronts. It works
 for either parity of the remaining constant-digit interval: every central
 column receives and emits $e_i$.
 
 To exclude palindromes in every phase, append a $p$-bit mark to (6).
-At a layer, mark phase $i$ whenever $x_i\ne y_i$. Marks accumulate by
+At a layer, mark phase $i$ whenever $`x_i\ne y_i`$. Marks accumulate by
 bitwise union. The accepting condition is the state $B$ with every phase
 marked. Since the mismatched positions remain opposite each other for
 every interior length, these are universal nonpalindrome witnesses.
@@ -187,9 +187,9 @@ for the one-run families under consideration; it is not a heuristic test.
 The number of carry-buffer states is at most $4^p b^g$. Including marks
 gives the explicit finite bound
 
-$$
-\#\text{states with marks}\le 8^p b^g.                    \tag{12}
-$$
+```math
+\#\text{states with marks}\le 8^p b^g. \tag{12}
+```
 
 The first-layer canonical restriction is handled by a separate initial
 edge set. Revisiting the same carry-buffer values at a later layer does
@@ -197,20 +197,20 @@ not reimpose the leading-digit restriction.
 
 ## 5. Why an accepting path constructs an infinite family
 
-Suppose an accepting path has $m$ layers. For phase $i$, form the width-$m$
+Suppose an accepting path has $m$ layers. For phase $i$, form the width-$`m`$
 prefix and suffix
 
-$$
+```math
 Y_i=y_i(0)y_i(1)\cdots y_i(m-1),\qquad
 X_i=x_i(m-1)\cdots x_i(1)x_i(0).
-$$
+```
 
 Define, for every integer $k\ge1$,
 
-$$
+```math
 N_{i,k}=\operatorname{value}_b(Y_i\,d_i^{\,k+s_i}\,X_i).
-                                                               \tag{13}
-$$
+ \tag{13}
+```
 
 Its length is $2m+k+s_i$, and its leading digit is nonzero by the first
 layer check. Equations (4)–(5) verify every exterior column. At the path's
@@ -223,22 +223,22 @@ The two fronts do not conflict even if only one central input digit remains.
 
 Therefore the actual integer reverse-and-add equations are
 
-$$
+```math
 T_b(N_{i,k})=N_{i+1,k}\quad(i<p-1),\qquad
-T_b(N_{p-1,k})=N_{0,k+g}.                                 \tag{14}
-$$
+T_b(N_{p-1,k})=N_{0,k+g}. \tag{14}
+```
 
 Every phase has a marked mismatch and is nonpalindromic for every $k\ge1$.
-Since $g>0$, equation (14) iterates indefinitely on that same fixed domain.
+Since $`g>0`$, equation (14) iterates indefinitely on that same fixed domain.
 
 The implementation does not rely solely on this graph interpretation for
-positive claims. With $H_i=\operatorname{value}(Y_i)$,
-$Z_i=\operatorname{value}(X_i)$, and $\alpha_i=d_i/(b-1)$, it computes
+positive claims. With $`H_i=\operatorname{value}(Y_i)`$,
+$`Z_i=\operatorname{value}(X_i)`$, and $`\alpha_i=d_i/(b-1)`$, it computes
 
-$$
+```math
 A_i=(H_i+\alpha_i)b^{m+s_i},\qquad
-C_i=Z_i-\alpha_i b^m,\qquad N_{i,k}=A_i b^k+C_i.           \tag{15}
-$$
+C_i=Z_i-\alpha_i b^m,\qquad N_{i,k}=A_i b^k+C_i. \tag{15}
+```
 
 It passes every phase through the separate exact reversal formula, checks
 all coefficient identities in (14), and invokes the generic one-run
@@ -252,7 +252,7 @@ fixed finite ends and one growing constant-digit run in each phase.
 The [bulk argument](one-run-boundary-dynamics.md) excludes extreme digits
 on a cycle and forces (1). For all sufficiently large parameters the
 length increments are fixed bits $\delta_i$, and the total growth is
-$g>0$.
+$`g>0`$.
 
 Choose a common finite depth $m$ larger than every fixed prefix and suffix.
 Pad the shorter boundaries with their adjacent growing digit. Increasing

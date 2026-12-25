@@ -1,16 +1,16 @@
 # A doubling coordinate for five-digit ancestors
 
-For $b\ge2$, put $T_b(n)=n+\operatorname{rev}_b(n)$ and
-$$
- A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
-$$
+For $b\ge2$, put $`T_b(n)=n+\operatorname{rev}_b(n)`$ and
+```math
+A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
+```
 Here and throughout this calculation, iteration continues through
-palindromes. Use a canonical five-digit word $[u,v,w,p,q]_b$ and set
-$$
- (x,y,z)=(u+q,v+p,w),\qquad a=2b^2-1,\qquad F(x,y,z)=ax+by+z .
-$$
+palindromes. Use a canonical five-digit word $`[u,v,w,p,q]_b`$ and set
+```math
+(x,y,z)=(u+q,v+p,w),\qquad a=2b^2-1,\qquad F(x,y,z)=ax+by+z .
+```
 Thus $z$ is the actual center digit. The valid triples are exactly
-$1\le x\le 2b-2$, $0\le y\le2b-2$, $0\le z<b$. Call a triple
+$1\le x\le 2b-2$, $0\le y\le2b-2$, $`0\le z<b`$. Call a triple
 admitted if some splitting belongs to $E_b$. All splittings then
 belong, since they have the same successor
 $x(b^4+1)+y(b^3+b)+2zb^2$.
@@ -33,9 +33,9 @@ columns of parameters is independent. Exclude nonintegral values.
 
 **Theorem.** A canonical five-digit input reaches $A_b$ at time
 $t$ if and only if some root $(X,Y,Z)$ of depth $r$ satisfies
-$$
-           F(X,Y,Z)=2^i F(x,y,z),\qquad t=i+r,\qquad i\ge0 .
-$$
+```math
+F(X,Y,Z)=2^i F(x,y,z),\qquad t=i+r,\qquad i\ge0 .
+```
 In this equation $X$ refers to the first coordinate of the root.
 The table above uses its own $X$ for the first sum of the next word.
 The root and $i$ are unique. In particular no five-digit tree
@@ -43,16 +43,16 @@ branches backwards at the level of these triples.
 
 For enumeration take every root and divide its code by all $2^i$
 up to the following exact inclusive limit,
-$$
-       i_{\max}=\min\big(\lfloor\log_2 X\rfloor,\nu_2(F(X,Y,Z))\big).
-$$
+```math
+i_{\max}=\min\big(\lfloor\log_2 X\rfloor,\nu_2(F(X,Y,Z))\big).
+```
 Decode each quotient $r$ as
 $(\lfloor r/a\rfloor,\lfloor(r\bmod a)/b\rfloor,r\bmod a\bmod b)$.
 Each decoded triple accounts for $H(x)L(y)$ integers, with $H,L$
 as in the [six-digit table](six-ancestors.md#counting-integers).
 
 For a **point query** only one scale can work. All roots have
-$b-1\le X<2(b-1)$, so their codes lie in $[a(b-1),2a(b-1))$.
+$`b-1\le X<2(b-1)`$, so their codes lie in $`[a(b-1),2a(b-1))`$.
 Scale the input code into this interval using the difference of
 binary lengths and at most one correction by a factor of two.
 Reject inputs already at or above its upper endpoint. Decode once
@@ -78,7 +78,7 @@ $y=v$ or $v+b-1$, and $2z=w$ or $w+b-1$.
 
 * B and F have $v\ge b$. C has $w=d$ odd.
 * A gives $v=2d-X$, $w=2d$. For the larger $y$, the choice
-  $2z=2d$ would require $2z+1<b$, so it drops out.
+  $2z=2d$ would require $`2z+1<b`$, so it drops out.
 * D gives $v=X,w=2X$ and E gives $v=2X,w=3X$.
   In both cases $X\le d/2$. All four integral choices
   satisfy the column tests.
@@ -92,10 +92,10 @@ For an addition preserving width five, use $j,l,m$ for the
 outgoing carries from the lower occurrence of $y$, the center
 and the upper occurrence of $y$. The outer sums do not overflow.
 The output triple obeys
-$$
- X=2x+m,\qquad Y=2y+l-b(j+m),\qquad Z=2z+j-bl.
-$$
-Here $j=[y\ge b]$ and $m=[y+l\ge b]$. If $j=m$, substitution
+```math
+X=2x+m,\qquad Y=2y+l-b(j+m),\qquad Z=2z+j-bl.
+```
+Here $`j=[y\ge b]`$ and $`m=[y+l\ge b]`$. If $j=m$, substitution
 cancels all the carry terms in $F(X,Y,Z)-2F(x,y,z)$.
 There is one possible obstruction, $j=0,m=l=1$. This would
 give $X$ odd and at least three, $Y=b-1$, $Z=2z-b$.
@@ -113,7 +113,7 @@ every admitted triple. Write $D=2b-y$.
 Check the roots first. For (1) the smaller $y$ in each pair of
 rows is too small to satisfy the premise. The high A root has
 maximal center, the high D row still fails the premise and the
-high E root has even $x$. For (2) only a high A root with $X<d$
+high E root has even $x$. For (2) only a high A root with $`X<d`$
 can qualify. There $D=X+2$, $x=b+D-3$, and $d$ is odd, so $b$
 is 3 modulo 4. For (3) only the basic root is relevant.
 
@@ -128,15 +128,15 @@ Otherwise $l=0$, $X=2x$ and $D'=2$, violating (2).
 This proves the invariant and rules out the obstruction.
 
 With the balanced carries the output digits are exactly
-$$
- [x+j,y+l-bj,Z,y-bj,x]_b .
-$$
+```math
+[x+j,y+l-bj,Z,y-bj,x]_b .
+```
 Conversely, if valid triples have $F(X,Y,Z)=2F(x,y,z)$,
 division with remainder first by $a$ and then by $b$ gives
 bits $j,l$ such that
-$$
- X=2x+j,\qquad Y+2bj=2y+l,\qquad Z+bl=2z+j .
-$$
+```math
+X=2x+j,\qquad Y+2bj=2y+l,\qquad Z+bl=2z+j .
+```
 The displayed digits are legal by the bounds on the triples,
 and give the ordinary sum in every splitting. Thus doubling
 is sufficient, even without a promise about the output.
@@ -149,9 +149,9 @@ An unrestricted uniqueness or doubling claim would be false.
 For an admitted triple $(X,Y,Z)$ with even code and $X\ge2$,
 the halved first coordinate is $\lfloor X/2\rfloor$. The new
 remainder is
-$$
-        \frac{a(X\bmod 2)+bY+Z}{2}.
-$$
+```math
+\frac{a(X\bmod 2)+bY+Z}{2}.
+```
 The only way this can be at least $b(2b-1)$, producing a
 forbidden middle sum, is $X$ odd and $Y=2b-2$. In even bases
 $X+Y+2=2b$ rules this out. In odd bases $X\ge3$ and (1)

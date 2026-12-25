@@ -48,12 +48,12 @@ No issue was found in this normalization logic, including composite bases.
 ## 2. Translated bounds are exact integer-domain statements
 
 Suppose a reversal was derived at origin $S_j$ for powers satisfying
-$b^{k_j}>M_j$, with least admissible exponent $K_j$. At the final origin,
-$k_j=k+S-S_j$. Thus the translated lower bound is exactly
+$`b^{k_j}>M_j`$, with least admissible exponent $K_j$. At the final origin,
+$`k_j=k+S-S_j`$. Thus the translated lower bound is exactly
 
-$$
+```math
 k\ge\max(0,K_j-(S-S_j)).
-$$
+```
 
 For each stored phase, the audit independently verifies the strict inequality
 at this translated boundary. If the boundary is positive, the preceding
@@ -72,17 +72,17 @@ The orbit module uses Cauchy's root bound. The audit additionally checks a
 different sufficient argument for the same claimed positive-parameter domain.
 Let
 
-$$
+```math
 \Delta(Q)=a_dQ^d+\cdots+a_0
-$$
+```
 
 be the nonzero difference between a phase and its reversal, and let
 $Q_0=b^K$ be the reported nonpalindrome boundary. The audit checks the exact
 triangle inequality
 
-$$
+```math
 |a_d|Q_0^d>\sum_{i<d}|a_i|Q_0^i.
-$$
+```
 
 Dividing by $Q^d$ shows that each term on the right decreases or stays below
 its value at $Q_0$ as $Q$ increases. Hence the inequality holds for every
@@ -101,12 +101,12 @@ and minimal exponent corresponding to each stored Cauchy bound.
 For every successful report, the audit checks all three exact equations
 for the returned phase:
 
-$$
+```math
 A_{\rm return}=b^{2g}A_s,\qquad
 B_{\rm return}=b^gB_s,\qquad C_{\rm return}=C_s,
-$$
+```
 
-with $g>0$. It follows the actual integers through every prefix and cycle
+with $`g>0`$. It follows the actual integers through every prefix and cycle
 edge at the exact common lower bound and at two larger parameters. After
 the first return, it independently continues for another complete cycle
 using ordinary integer reverse-and-add, comparing the result with phase

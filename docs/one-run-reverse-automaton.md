@@ -12,9 +12,9 @@ Together with the previously certified exclusions at periods four and
 eight and the bulk-digit period condition, this gives the following
 necessary conditions for a base-six one-constant-run boundary cycle:
 
-$$
+```math
 \boxed{p\ge16,\qquad 4\mid p,\qquad 5\mid g,}
-$$
+```
 
 where $p$ is its period and $g$ is its total digit growth per period.
 No assertion about the existence of a period-sixteen cycle follows.
@@ -40,36 +40,36 @@ rotations, their alignment with the specified bulk digits differs, so
 both joint patterns must be considered.
 
 The [forward carry construction](one-run-period-automaton.md) uses, at
-radial depth $j$ and phase $i$, low and high digits $x_i,y_i$, incoming
+radial depth $j$ and phase $i$, low and high digits $`x_i,y_i`$, incoming
 low carry $c_i$, and outgoing high carry $h_i$. A prime denotes the next
 radial state. Its exact equations are
 
-$$
+```math
 x_{i+1}=x_i+y_i+c_i-bc'_i,\qquad
-O_i=x_i+y_i+h'_i-bh_i.                              \tag{1}
-$$
+O_i=x_i+y_i+h'_i-bh_i. \tag{1}
+```
 
-If overflow bit $\delta_i=0$, then $O_i=y_{i+1}$ at the same radial
+If overflow bit $\delta_i=0$, then $`O_i=y_{i+1}`$ at the same radial
 depth. If $\delta_i=1$, $O_i$ is the buffered high digit of phase $i+1$
 in the target state. Indices are cyclic modulo $p$.
 
 ### 2.1 Complete predecessor enumeration
 
 Rotate the phases so $\delta_{p-1}=1$. Given a target state, its carries
-$c'_i,h'_i$ and its new buffers are known. Work backwards from phase
+$`c'_i,h'_i`$ and its new buffers are known. Work backwards from phase
 $p-1$ and choose $x_0$ first. At any phase, the following low digit
 $x_{i+1}$ is already known. The high output $O_i$ is either a known
-target buffer or the already chosen $y_{i+1}$. For each $h_i\in\{0,1\}$,
+target buffer or the already chosen $y_{i+1}$. For each $`h_i\in\{0,1\}`$,
 set
 
-$$
+```math
 s_i=O_i-h'_i+bh_i,\qquad
-c_i=x_{i+1}-s_i+bc'_i.                             \tag{2}
-$$
+c_i=x_{i+1}-s_i+bc'_i. \tag{2}
+```
 
-Retain only $c_i\in\{0,1\}$. Choose a digit $x_i$ and set
-$y_i=s_i-x_i$, retaining the pair exactly when both digits lie in
-$[0,b-1]$. At phase zero require $x_i$ to be the chosen $x_0$.
+Retain only $`c_i\in\{0,1\}`$. Choose a digit $x_i$ and set
+$`y_i=s_i-x_i`$, retaining the pair exactly when both digits lie in
+$`[0,b-1]`$. At phase zero require $x_i$ to be the chosen $x_0$.
 The predecessor buffers are the derived $y_i$ at phases immediately
 following an overflow.
 
@@ -82,16 +82,16 @@ layer only, impose $y_i\ge1$ to ensure canonical leading digits.
 
 Start the backward graph at the stable bulk state
 
-$$
+```math
 B=(e,e,(d_i)_{i\text{ after an overflow}}),\qquad
 e_i=\left\lfloor\frac{2d_i}{b-1}\right\rfloor.
-$$
+```
 
 The canonical exterior state is
 
-$$
+```math
 I=(0,\delta,(1)_{i\text{ after an overflow}}).
-$$
+```
 
 If the backward component is exhausted and contains no edge from $I$
 whose high digits are all positive, no canonical finite boundary can
@@ -118,16 +118,16 @@ for deciding these cases because of the following invariant.
 
 ### 3.1 Reversal modulo the base minus one
 
-Let $n=b-1$, and let $R_b(N)$ reverse the canonical base-$b$ digits of
+Let $n=b-1$, and let $R_b(N)$ reverse the canonical base-$`b`$ digits of
 the positive integer $N$. Since $b\equiv1\pmod n$, both the original
 integer and its reversal equal the sum of their digits modulo $n$.
 Trailing zeros that disappear on reversal do not affect this identity.
-For the reverse-and-add map $T_b(N)=N+R_b(N)$,
+For the reverse-and-add map $`T_b(N)=N+R_b(N)`$,
 
-$$
+```math
 R_b(N)\equiv N\pmod n,\qquad
-T_b^p(N)\equiv2^pN\pmod n.                         \tag{3}
-$$
+T_b^p(N)\equiv2^pN\pmod n. \tag{3}
+```
 
 This holds for every finite positive integer, with arbitrary carries
 and arbitrary intermediate length changes.
@@ -136,44 +136,44 @@ and arbitrary intermediate length changes.
 
 Write a phase-zero family as the canonical word
 
-$$
+```math
 N(k)=[U\,d^{k+s}\,V]_b,
-$$
+```
 
 where $U,V$ are fixed finite digit words, $d$ is the bulk digit, $s$ is
 a fixed integer, and $k$ is large enough that the run is nonempty.
 Suppose
 
-$$
-T_b^p(N(k))=N(k+g),\qquad g\ge1.                    \tag{4}
-$$
+```math
+T_b^p(N(k))=N(k+g),\qquad g\ge1. \tag{4}
+```
 
 Adding $g$ repeated copies of $d$ increases the digit sum by $gd$,
 while leaving the finite boundary words unchanged. Hence
 
-$$
-N(k+g)-N(k)\equiv gd\pmod n.                        \tag{5}
-$$
+```math
+N(k+g)-N(k)\equiv gd\pmod n. \tag{5}
+```
 
 Combining (3)--(5) gives
 
-$$
-\boxed{(2^p-1)N(k)\equiv gd\pmod{b-1}.}             \tag{6}
-$$
+```math
+\boxed{(2^p-1)N(k)\equiv gd\pmod{b-1}.} \tag{6}
+```
 
 For an integer congruence $aX\equiv q\pmod n$ to have any solution,
 $\gcd(a,n)$ must divide $q$. The unknown finite boundary values may
 change $N(k)$, but cannot evade this divisibility condition. Therefore
 
-$$
-\boxed{D\mid gd,\qquad D=\gcd(2^p-1,b-1).}          \tag{7}
-$$
+```math
+\boxed{D\mid gd,\qquad D=\gcd(2^p-1,b-1).} \tag{7}
+```
 
 Equivalently,
 
-$$
-\boxed{\frac{D}{\gcd(D,d)}\mid g.}                  \tag{8}
-$$
+```math
+\boxed{\frac{D}{\gcd(D,d)}\mid g.} \tag{8}
+```
 
 This condition is necessary, not sufficient. It applies uniformly to
 all finite boundary widths and is independent of nonpalindromicity.
@@ -189,9 +189,9 @@ Thus $D\mid gd$ holds at one phase exactly when it holds at every phase.
 
 The familiar bulk-return condition is
 
-$$
-(2^p-1)d\equiv0\pmod{b-1}.                         \tag{9}
-$$
+```math
+(2^p-1)d\equiv0\pmod{b-1}. \tag{9}
+```
 
 It follows either from the bulk doubling law or by subtracting (6)
 for consecutive values of $k$. Equation (7) is an additional condition
@@ -200,9 +200,9 @@ on the growth $g$ and does not follow merely from (9).
 If (7) holds, divide (6) by $D$. With $a=2^p-1$, its permitted residue
 class is
 
-$$
-N(k)\equiv (gd/D)(a/D)^{-1}\pmod{n/D}.              \tag{10}
-$$
+```math
+N(k)\equiv (gd/D)(a/D)^{-1}\pmod{n/D}. \tag{10}
+```
 
 The inverse exists because $\gcd(a/D,n/D)=1$. For $n/D=1$ this is the
 vacuous residue class. The implementation computes $2^p$ modulo $n$
@@ -234,17 +234,17 @@ entries in this table asserts that its finite boundaries can close.
 
 Here $n=5$. Every nonextreme digit lies in the single orbit
 
-$$
+```math
 1\longmapsto2\longmapsto4\longmapsto3\longmapsto1.
-$$
+```
 
 Consequently every one-run period is divisible by four. For every such
-period, $2^p\equiv1\pmod5$, so $D=5$. Since $d\in\{1,2,3,4\}$ is a
+period, $2^p\equiv1\pmod5$, so $D=5$. Since $`d\in\{1,2,3,4\}`$ is a
 unit modulo five, (7) reduces to
 
-$$
-\boxed{5\mid g.}                                   \tag{11}
-$$
+```math
+\boxed{5\mid g.} \tag{11}
+```
 
 At period twelve, the two unresolved alternating patterns have
 $g=6$, violating (11). This excludes both, regardless of their different

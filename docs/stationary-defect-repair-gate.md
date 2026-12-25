@@ -18,39 +18,39 @@ are genuine disjoint radial pairs.
 Let $b=2m+1$ be a stationary-positive odd base, and let $S$ be its
 periodic root word. At cut $k\geq0$, write the stationary raw state as
 
-\[
+```math
 q_k=(a,d,e,f,p),\qquad e=1-a,\quad f=1-d,
-\]
+```
 
-and write $D_*$ for the high first carry in $q_{k+1}$. Root indices
+and write $`D_*`$ for the high first carry in $q_{k+1}$. Root indices
 are periodic. Suppose a finite source has its first $k$ pairs equal to
 
-\[
+```math
 S_0,\ldots,S_{k-1},
-\]
+```
 
 followed by an existing first defective pair $x\ne S_k$. Let $I$ be
 the retained interior **after** this defective pair. Its six-bit summary
 is
 
-\[
+```math
 \Phi(I)=(\epsilon_0,\eta_{00},\eta_{01},
           \epsilon_1,\eta_{10},\eta_{11}).
-\]
+```
 
 Then $Q$ is defined and its first $k+1$ pairs equal $S$ if and
 only if all three conditions hold:
 
-1. For $k>0$, the preceding stationary second sum is not $b-1$.
+1. For $`k>0`$, the preceding stationary second sum is not $b-1$.
 2. $x=S_k+(2d-1)m$.
-3. $\epsilon_d(I)=D_*$.
+3. $`\epsilon_d(I)=D_*`$.
 
 The first condition is vacuous at the root $k=0$. No second-carry
 condition on $I$ is needed. In particular, repaired pairs never have
 
-\[
+```math
 x=b-1\quad\text{or}\quad U=b-1,
-\]
+```
 
 where $U$ is the actual second-addition input sum at the defect.
 The actual high second carry at the cut flips from $f=1-d$ to $d$.
@@ -75,41 +75,41 @@ Every root state is one of
 
 The stationary next low first carry is $d$, and
 
-\[
+```math
 S_k=b(1+d)-p-1-D_*.
 \tag{1}
-\]
+```
 
 The root never visits $C(0)$ or $B(b-1)$: their modular coordinates
 are $1$ and $-1$, so reaching either from the root coordinate
 
-\[
+```math
 (2b+7+5)/2\pmod{2b+7}
-\]
+```
 
 would put $5$ in the signed powers of $2$, contrary to stationary
-positivity. Moreover, $A(0)$ has $D_*=1$, and $D(b-1)$ has
+positivity. Moreover, $A(0)$ has $`D_*=1`$, and $D(b-1)$ has
 
-\[
+```math
 D_*=0.
-\]
+```
 
 Those two states occur immediately after the critical states $A(m)$
 and $D(m)$, respectively. These facts include the base-five root;
 there is no large-base qualification.
 
-Consequently the stationary pair and second sum $U_*$ obey
+Consequently the stationary pair and second sum $`U_*`$ obey
 
-\[
+```math
 \begin{array}{c|c|c}
  & S_k & U_*\\ \hline
 d=0 & m\leq S_k\leq b-2 & b-1\leq U_*\leq2b-3\\
 d=1 & b\leq S_k\leq3m & 1\leq U_*\leq b-1.
 \end{array}
 \tag{2}
-\]
+```
 
-Here $U_*=2S_k+a+D_*-2bd$. The only excluded extreme values in
+Here $`U_*=2S_k+a+D_*-2bd`$. The only excluded extreme values in
 (2) are supplied by $C(0)$ and $B(b-1)$. In particular, no root
 pair equals $b-1$.
 
@@ -120,10 +120,10 @@ require. The retention lemma fixes the actual high first carry at the
 cut to $d$. The low incoming carries are $a,e$. Denote the actual
 high second carry by $h$. The actual raw state is
 
-\[
+```math
 (a,d,e,h,p+h-f),
 \tag{3}
-\]
+```
 
 not necessarily the stationary raw state. To see (3), the first
 addition agrees along the retained exterior. In the last exterior
@@ -136,7 +136,7 @@ giving (3).
 
 For the defective pair define
 
-\[
+```math
 \begin{aligned}
 \gamma&=\lfloor(x+a)/b\rfloor,&
 D&=\epsilon_\gamma(I),\\
@@ -144,21 +144,21 @@ u&=x+a-b\gamma,&v&=x+D-bd,\\
 U&=u+v,&E&=\lfloor(U+e)/b\rfloor,\\
 F&=\eta_{\gamma E}(I),&h&=\lfloor(U+F)/b\rfloor.
 \end{aligned}
-\]
+```
 
 The repaired output pair $Y$ is
 
-\[
+```math
 Y=U+e-bE+p+h-f.
-\]
+```
 
 Subtracting the stationary relation gives the exact equation
 
-\[
+```math
 Y-S_k=2(x-S_k)+(D-D_*)+(h-f)
       -b(\gamma+E-1).
 \tag{4}
-\]
+```
 
 These equations use the summary of $I$ after the defect. Substituting
 the summary of the center that **includes** the defect would be wrong.
@@ -167,25 +167,25 @@ the summary of the center that **includes** the defect would be wrong.
 
 If $x\ne b-1$, the actual high first carry $d$ forces
 
-\[
+```math
 \gamma=d.
-\]
+```
 
 Indeed, all pairs below $b-1$ have both first carries zero and all
 pairs above $b-1$ have both first carries one. If also $U\ne b-1$,
 then $h=E$. Setting $Y=S_k$ in (4) yields
 
-\[
+```math
 2(x-S_k)+(D-D_*)=(b-1)(E-f).
 \tag{5}
-\]
+```
 
-The right side is even, so $D=D_*$. Since $x\ne S_k$, equation
+The right side is even, so $`D=D_*`$. Since $x\ne S_k$, equation
 (5) forces $E=1-f=d$ and
 
-\[
+```math
 x-S_k=(2d-1)m.
-\]
+```
 
 Thus the high second carry flips to $h=d$. If the previous phase is
 critical, retention demands $h=f=1-d$, a contradiction.
@@ -193,10 +193,10 @@ critical, retention demands $h=f=1-d$, a contradiction.
 On retaining nonneutral steps, even when repair fails, the same algebra
 also gives the useful driven-doubling congruence
 
-\[
+```math
 Y-S_k\equiv2(x-S_k)+(D-D_*)\pmod{b-1}.
 \tag{6}
-\]
+```
 
 The $Y$ here is the output at the **same column**, not the new first
 defect after a successful repair. The input bit $D$ still depends on
@@ -206,42 +206,42 @@ the actual tail; (6) is not a closed temporal recurrence.
 
 Here the actual high first carry requires $D=d$, while
 
-\[
+```math
 \gamma=a,\qquad U=(b-1)(2-a-d).
-\]
+```
 
 Substitution into the unreduced output equation gives the complete
 list of necessary conditions:
 
 | Class | Necessary condition for $Y=S_k$ | Why impossible on the root |
 |---|---|---|
-| A | $p=0,\ D_*=0$ | $A(0)$ has $D_*=1$ |
-| B | $p=b-1,\ F+D_*=1$ | $B(b-1)$ is absent |
-| C | $p=0,\ F+D_*=1$ | $C(0)$ is absent |
-| D | $p=b-1,\ D_*=1$ | $D(b-1)$ has $D_*=0$ |
+| A | $`p=0,\ D_*=0`$ | $A(0)$ has $`D_*=1`$ |
+| B | $`p=b-1,\ F+D_*=1`$ | $B(b-1)$ is absent |
+| C | $`p=0,\ F+D_*=1`$ | $C(0)$ is absent |
+| D | $`p=b-1,\ D_*=1`$ | $D(b-1)$ has $`D_*=0`$ |
 
 This rules out every first-neutral repair, including cases that would
 also be second-neutral.
 
-### Second-neutral actual sum: $U=b-1,\ x\ne b-1$
+### Second-neutral actual sum: $`U=b-1,\ x\ne b-1`$
 
 Now $\gamma=d$, and parity in
 
-\[
+```math
 2x+a+D-2bd=b-1
-\]
+```
 
 forces $D=a$. Thus $E=e=1-a$ and $h=F$. Parity in the repair
-equation forces $F=1-D_*$, after which
+equation forces $`F=1-D_*`$, after which
 
-\[
+```math
 x=m+bd-a,\qquad x-S_k=m(d-a)-a+D_*.
 \tag{7}
-\]
+```
 
 All eight possibilities are as follows:
 
-| Class | $D_*$ | Required $x-S_k$ | Consequence |
+| Class | $`D_*`$ | Required $x-S_k$ | Consequence |
 |---|---:|---:|---|
 | A | 0 | 0 | No defect |
 | A | 1 | 1 | $S_k=m-1$, violating (2) |
@@ -260,22 +260,22 @@ neutral-column guard that would otherwise weaken the theorem.
 Suppose the three stated conditions hold. By (2), the candidate pair is
 legal and belongs to the same first-carry band:
 
-\[
+```math
 d=0:\ 0\leq x\leq m-1,\qquad
 d=1:\ 3m+1\leq x\leq4m.
-\]
+```
 
-With $D=D_*$, its second sum is
+With $`D=D_*`$, its second sum is
 
-\[
+```math
 U=U_*+(2d-1)(b-1).
-\]
+```
 
-For $d=0$, this lies in $[0,b-2]$; for $d=1$, it lies in
+For $d=0$, this lies in $`[0,b-2]`$; for $d=1$, it lies in
 
-\[
+```math
 [b,2b-2].
-\]
+```
 
 Consequently $E=h=d$ independently of $F$. The outer prefix is
 retained because its first-carry condition holds and its last phase is
@@ -287,9 +287,9 @@ and the root case is also defined. This proves both directions.
 
 Let a stationary critical site be $j$, so that its second sum is
 
-\[
+```math
 U_{*,j}=b-1,
-\]
+```
 
 and put $r=j+1$. For any finite source whose exact matching prefix
 length is $r$, the next matching prefix cannot exceed $r$.
@@ -317,15 +317,15 @@ In base 515, the critical site is 13 and the forbidden repair cut is
 14. The frozen interval `[1]` center from
 [odd-interval-centers.md](odd-interval-centers.md) has retained widths
 
-\[
+```math
 241\longrightarrow242\longrightarrow243
-\]
+```
 
 and exact matching prefix lengths
 
-\[
+```math
 0\longrightarrow12\longrightarrow120.
-\]
+```
 
 Therefore an **actual Q image** can jump 108 pairs across the cut-14
 barrier. Its first defective pair is 900, satisfying the local repair
@@ -333,9 +333,9 @@ criterion at cut 12. This refutes a universal one-pair growth bound
 (and any uniform bound below 108). It does not establish unbounded
 jumps. It is a long-center witness; reachability from the short kernels
 
-\[
+```math
 K_3(T),\quad K_4(T)
-\]
+```
 
 is neither checked nor asserted. Any stronger obstruction must use
 additional restrictions from those short kernels.
@@ -344,16 +344,16 @@ additional restrictions from those short kernels.
 
 For base 515, the first six defect repair values are
 
-\[
+```math
 255,\ 776,\ 247,\ 791,\ 217,\ 851.
-\]
+```
 
 The two frozen fifth-pair births have defect 217 at cut four and the
 same tail summary 100100. Their raw source state is
 
-\[
+```math
 (1,0,0,0,38),
-\]
+```
 
 whereas the stationary raw state is $(1,0,0,1,39)$. Equation (3)
 accounts exactly for this difference. Both births obey the repair
@@ -362,9 +362,9 @@ criterion; treating the raw source as stationary would miss them.
 For $K_4(225)$, the cut-five defect evolves at source times
 154 through 159 as
 
-\[
+```math
 621,648,702,811,515,436.
-\]
+```
 
 It never reaches the required value 851. At time 159 the existing
 five-pair prefix fails its first-carry retention condition, and the next
@@ -399,9 +399,9 @@ The script checks:
 
 The attainable repair counts are respectively
 
-\[
+```math
 42,24,31,23,34,266,327,953.
-\]
+```
 
 Every repair record is retained, with a compact-JSON SHA-256 digest for
 each base. Source-file hashes bind the new script and frozen inputs.

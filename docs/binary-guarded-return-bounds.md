@@ -68,19 +68,19 @@ no finite-middle realization.
 
 The parent projection is
 
-\[
+```math
 \pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor).
 \tag{1}
-\]
+```
 
 Start at width zero with the zero vertex and its self-loop. At widths
 one, two, and three, the guard condition allows only `(u,v)=(0,0)`.
 At each later width, lift every retained parent vertex in all four ways:
 
-\[
+```math
 (u+a2^{r-1},2v+z),\qquad a,z\in\{0,1\}.
 \tag{2}
-\]
+```
 
 Retain an edge between candidate vertices exactly when it is an edge of
 the frozen complete flexible-return relation and its projection is an
@@ -117,7 +117,7 @@ Suppose the deeper layer has already supplied a bound `d_(r+1)(D)`
 for the length of any supported path ending in its component `D`.
 Assign the width-r component cost
 
-\[
+```math
 c_r(C)=
 \begin{cases}
 \max\bigl(\{0\}\cup\{d_{r+1}(D):p(D)=C\}\bigr),
@@ -125,15 +125,15 @@ c_r(C)=
 0,&C\text{ is an acyclic singleton}.
 \end{cases}
 \tag{3}
-\]
+```
 
 Then process the condensation DAG in topological order:
 
-\[
+```math
 d_r(C)=c_r(C)+
 \max\bigl(\{0\}\cup\{d_r(P)+1:P\longrightarrow C\}\bigr).
 \tag{4}
-\]
+```
 
 At the final layer, all components are acyclic, so their costs are zero;
 (4) is exactly the longest directed-path calculation in that DAG.
@@ -225,10 +225,10 @@ Its output has width at least `11+16=27`, exceeds the required width 18,
 and has three guards. All subsequent return boundaries remain guarded.
 There are at most eight subsequent returns, giving
 
-\[
+```math
 \boxed{1+8=9.}
 \tag{5}
-\]
+```
 
 For gaps zero and one, suppose two returns complete. If the starting
 width is at least 11, their output width is at least `11+16+16=43`.
@@ -237,10 +237,10 @@ so the width after the second return is at least `9+17+16=42`.
 The second output and all subsequent outputs have three guards.
 The remaining sequence contains at most 55 returns, giving
 
-\[
+```math
 \boxed{2+55=57.}
 \tag{6}
-\]
+```
 
 Sequences ending before these initial allowances already satisfy the
 bounds. This proves the claims for every nonnegative initial middle

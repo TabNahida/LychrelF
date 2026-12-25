@@ -1,10 +1,10 @@
 # First palindromes on the way to the seven-digit target
 
-Fix $b\ge2$ and $T_b(n)=n+\operatorname{rev}_b(n)$. Write
-$$
- A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
- E_b=\{n>0:T_b^a(n)=A_b\text{ for some }a\ge0\}.
-$$
+Fix $b\ge2$ and $`T_b(n)=n+\operatorname{rev}_b(n)`$. Write
+```math
+A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
+E_b=\{n>0:T_b^a(n)=A_b\text{ for some }a\ge0\}.
+```
 All paths continue through palindromes. The arrival time $a$ is unique
 because the orbit is strictly increasing. Say the incoming path is
 **clear** if none of steps 1 through $a$ is palindromic. Step zero is
@@ -21,10 +21,10 @@ also tests step zero. See the [definition and minima](positive-steps.md).
 
 Cap the test at $a$. A clear path tells us precisely what remains to
 be checked, via [`SixSteps.continue_iff`](../formal/SixSteps.lean).
-$$
- n\in E_b\quad\Longrightarrow\quad
- L_1(n)\ \iff\ \text{clear path from }n\ \land\ L_0(A_b).
-$$
+```math
+n\in E_b\quad\Longrightarrow\quad
+L_1(n)\ \iff\ \text{clear path from }n\ \land\ L_0(A_b).
+```
 Indeed the path gives all positive times up to arrival, and the orbit
 of $A_b$ gives the rest. This also works for $a=0$ since $A_b$ itself
 is asymmetric. Under $L_0$ add the requirement that $n$ be asymmetric.
@@ -35,14 +35,14 @@ In every even base, all paths from $E_b$ are clear. The
 [even-base classification](even-entrance.md) places any palindromic
 member at the largest possible depth. No other input can reach it
 at a positive time before $A_b$. In an odd base $b=2d+1$ take
-$[d,d,d,0,0]_b$. Its first iterate $[d,d,2d,d,d]_b$ is a palindrome.
+$`[d,d,d,0,0]_b`$. Its first iterate $`[d,d,2d,d,d]_b`$ is a palindrome.
 It belongs to the depth-two class of $E_b$. Thus in every base,
-$$
+```math
 \begin{aligned}
  (\forall n\in E_b,\ L_0(n)) &\iff b\text{ is a power of two},\\
  (\forall n\in E_b,\ L_1(n)) &\iff b\text{ is even and }L_0(A_b).
 \end{aligned}
-$$
+```
 The strict statement is `EvenEntrance.all_safe_iff`. The second is
 [`VanLandingham.all_iff`](../formal/PositiveSteps.lean).
 The fate of $A_b$ for arbitrary even $b$ is left open.
@@ -62,13 +62,13 @@ center digit. At width four it is the inner sum.
 
 | Digits | Parameters | First positive step on the way to $A_b$ |
 | ---: | --- | --- |
-| 3 | $(2d,d)$ | 1, producing $[2d,2d,2d]$ |
+| 3 | $(2d,d)$ | 1, producing $`[2d,2d,2d]`$ |
 | 3 | $(4d,2d)$ | 1 when $b=3$, otherwise clear |
-| 4 | $(d,2d)$ | 1, producing $[d,2d,2d,d]$ |
+| 4 | $(d,2d)$ | 1, producing $`[d,2d,2d,d]`$ |
 | 4 | $(2d,4d)$ | Clear |
 | 4 | $(3d,4d)$ | Clear |
 
-In the second row the next word is $[1,2d,2d,2d-1]$ and has
+In the second row the next word is $`[1,2d,2d,2d-1]`$ and has
 the fourth row's sums. In the last two rows the next five-digit
 word is asymmetric and enters the six-digit A rows through one
 or two further asymmetric steps. [ShortSteps.lean](../formal/ShortSteps.lean)
@@ -86,18 +86,18 @@ is odd. These are counts of clear paths, independent of the fate of $A_b$.
 Use $(x,y,z)$ for the sums of the outer, middle and inner pairs.
 Restrict attention to the [admitted rows](six-ancestors.md) and put
 $d=\lfloor b/2\rfloor$. The path is clear exactly when
-$$
- y=b-1 \quad\lor\quad y=3d+1 \quad\lor\quad
- (2x=d,\ y=3x,\ z=5x).
-$$
+```math
+y=b-1 \quad\lor\quad y=3d+1 \quad\lor\quad
+(2x=d,\ y=3x,\ z=5x).
+```
 This selects R, all A and B rows, and the first E row if present.
 All other admitted rows produce a palindrome at step 1 when
-$\max(x,y,z)<b$, and at step 2 otherwise.
+$`\max(x,y,z)<b`$, and at step 2 otherwise.
 
 For a six-to-six step, all three output pair sums must be even
 if the result is palindromic. In the five transition equations
 only the carry-free one can do this. Conversely if all sums are
-below $b$ the result is $[x,y,z,z,y,x]$. The selected rows send
+below $b$ the result is $`[x,y,z,z,y,x]`$. The selected rows send
 a nonpalindrome to the target or to another selected row. Among
 the other rows the only one that can pass the first test is F.
 Its next sums belong to D and lie below $b$. The proof
@@ -118,18 +118,18 @@ in the following family.
 ## A five-digit family with two prescribed hits
 
 Let $k\ge0$, $h=2^k$, and
-$$
- b=(2h-1)(8h^2+1),\qquad
- n=[1,b+1-8h,8h-3,b-1,0]_b.
-$$
+```math
+b=(2h-1)(8h^2+1),\qquad
+n=[1,b+1-8h,8h-3,b-1,0]_b.
+```
 Then $n$ has five digits, and
-$$
- T_b^{4k+6}(n)=A_b,\qquad
- P_b(T_b^i(n))\iff i\in\{2k+2,3k+3\}\quad(0\le i\le4k+6),
-$$
+```math
+T_b^{4k+6}(n)=A_b,\qquad
+P_b(T_b^i(n))\iff i\in\{2k+2,3k+3\}\quad(0\le i\le4k+6),
+```
 where $P_b$ means palindrome. These are the only two palindromes
 through the target. The first one still has five digits. Starting
-instead at any step $0\le i<2k+2$ gives a nonpalindromic five-digit
+instead at any step $`0\le i<2k+2`$ gives a nonpalindromic five-digit
 input whose first positive hit is at $2k+2-i$. In a **single** base
 this realizes every delay from 1 through $2k+2$.
 
@@ -143,20 +143,20 @@ this realizes every delay from 1 through $2k+2$.
 | 5 | 516,159 | 12 | 18 | 26 |
 
 **Proof.** For this paragraph change coordinates. For a five-digit
-word $[u,v,w,p,q]$ put $(X,Y,Z)=(u+q+1,2b-v-p,w+1)$.
+word $`[u,v,w,p,q]`$ put $(X,Y,Z)=(u+q+1,2b-v-p,w+1)$.
 All splittings have the same next word. The three identities
 used in [FiveDelay.lean](../formal/FiveDelay.lean) follow by carrying
 the sums from the units digit.
 
 | Conditions | Next digits or action | Next triple |
 | --- | --- | --- |
-| $X<b,\ Y\le b,\ 2Z\le b$ | $[X,b-Y,2Z-1,b-Y,X-1]$ | $(2X,2Y,2Z)$ |
-| $X<b,\ Y\le b,\ 2Z>b$ | $[X,b-Y+1,2Z-b-1,b-Y,X-1]$ | $(2X,2Y-1,2Z-b)$ |
-| $X\le b,\ Y>b,\ 2Z\le b+1$ | Palindrome $[X-1,2b-Y,2Z-2,2b-Y,X-1]$ | $(2X-1,2Y-2b,2Z-1)$ |
+| $`X<b,\ Y\le b,\ 2Z\le b`$ | $`[X,b-Y,2Z-1,b-Y,X-1]`$ | $(2X,2Y,2Z)$ |
+| $`X<b,\ Y\le b,\ 2Z>b`$ | $`[X,b-Y+1,2Z-b-1,b-Y,X-1]`$ | $(2X,2Y-1,2Z-b)$ |
+| $`X\le b,\ Y>b,\ 2Z\le b+1`$ | Palindrome $`[X-1,2b-Y,2Z-2,2b-Y,X-1]`$ | $(2X-1,2Y-2b,2Z-1)$ |
 
 At $2Z=b+1$, the last two rows use disjoint conditions on $Y$.
 The first two produce different endpoints. A run of $j$ doublings
-is certified by $2^jX<b,\ 2^jY\le2b,\ 2^jZ\le b$.
+is certified by $`2^jX<b,\ 2^jY\le2b,\ 2^jZ\le b`$.
 
 Start at $(2,8h,8h-2)$. Double $2k$ times, then use the second
 and third rows in sequence. Put $W=8h^2-4h$. The first palindrome
@@ -165,7 +165,7 @@ use the third row, obtaining $(b+W,W+2,b)$ at the second palindrome.
 Substitution of $b=16h^3-8h^2+2h-1$ and $1\le h\le h^2\le h^3$
 checks each inequality, including the empty doubling runs at $k=0$.
 
-The next word is $[1,W,b-W-1,b-1,b-W-1,W-1]$. Its sums are
+The next word is $`[1,W,b-W-1,b-1,b-W-1,W-1]`$. Its sums are
 $(W,b-1,2b-2-W)$ in six-digit coordinates. The relation
 $(b+1)/2=(W+1)2^k$ places it in row A at depth $k+2$.
 It is asymmetric and the six-digit criterion applies. This completes
@@ -187,7 +187,7 @@ predecessor of $A_b$ has at most six. The next two steps suffice
 by the six-digit criterion. Hence the whole path is clear if and
 only if its first $\min(a,m+3)$ steps are clear.
 
-In the example family $2^{3k+3}<b<2^{3k+4}$. Thus the largest
+In the example family $`2^{3k+3}<b<2^{3k+4}`$. Thus the largest
 positive first-hit time through the target, maximizing over bases
 up to $B$ and all their ancestors, grows as $\Theta(\log B)$.
 For the lower bound take the largest $k$ with $2^{3k+4}\le B$.

@@ -96,14 +96,18 @@ For an explicit failed repetition, at depth three of the 27026 path
 insert the loop
 `11100000,10010001,01100011,11010010`. Its third traversal requires
 
-$$f_L=\frac{-2770979b+3331318}{33554432}\ge0,$$
+```math
+f_L=\frac{-2770979b+3331318}{33554432}\ge0,
+```
 
 which forces $b\le1$, whereas the accumulated progression already
 requires $b\ge37624722$. Every third or later repetition is therefore
 impossible. At depth three of the 51326 path, the rotated same cycle
 `11010010,11100000,10010001,01100011` fails on its second traversal:
 
-$$f_L=\frac{-28355b-355334}{524288}<0$$
+```math
+f_L=\frac{-28355b-355334}{524288}<0
+```
 
 for every positive base. Such digit contradictions, with their full
 incoming domains and intermediate states, underlie the failure counts.
@@ -112,39 +116,45 @@ incoming domains and intermediate states, underlie the failure counts.
 
 Every fixed inward carry edge has the coordinate form
 
-$$v'=Av+\delta(b),\qquad
+```math
+v'=Av+\delta(b),\qquad
 A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix},\qquad
-v=\binom pt.$$
+v=\binom pt.
+```
 
 For a self-loop, the translation is constant along the repetition.
 Its fixed point $f(b)=(I-A)^{-1}\delta(b)$ exists, with
 
-$$
+```math
 (I-A)^{-1}=\frac1{15}\begin{pmatrix}8&-2\\2&7\end{pmatrix}.
-$$
+```
 
 The centered coordinates $z=v-f(b)$ obey $z'=Az$. The positive
 definite quadratic form
 
-$$Q(u,v)=4u^2-2uv+4v^2$$
+```math
+Q(u,v)=4u^2-2uv+4v^2
+```
 
-is invariant because $A^T\begin{pmatrix}4&-1\\-1&4\end{pmatrix}A$
+is invariant because $`A^T\begin{pmatrix}4&-1\\-1&4\end{pmatrix}A`$
 equals the same matrix. The initial symbolic state supplies an exact
 quadratic polynomial $Q_0(b)$.
 
 Independently substitute free $p,t,b$ through the fixed suffix. Its
 necessary center equality has the form
 
-$$\alpha p+\beta t+\gamma b+\eta=0.$$
+```math
+\alpha p+\beta t+\gamma b+\eta=0.
+```
 
 After centering it becomes
 $\alpha u+\beta v+\ell(b)=0$. Cauchy--Schwarz in the quadratic form
 gives the necessary inequality
 
-$$
+```math
 \ell(b)^2\le
-\frac{4\alpha^2+2\alpha\beta+4\beta^2}{15}\,Q_0(b).       \tag{1}
-$$
+\frac{4\alpha^2+2\alpha\beta+4\beta^2}{15}\,Q_0(b). \tag{1}
+```
 
 This drops all other digit and carry restrictions, so it can safely
 exclude bases but cannot certify an acceptance. The 25 distinct
@@ -184,16 +194,20 @@ $-u+4v=0$.
 
 Both initial norms equal
 
-$$Q_0=\frac{8c^2+45c+75}{120}.$$
+```math
+Q_0=\frac{8c^2+45c+75}{120}.
+```
 
 In the first orientation $Q=60u^2$; in the second $Q=60v^2$.
 Set respectively $K=15p-2c$ or $K=15t-2c$, both integers. Then
 
-$$32K^2=8c^2+45c+75,
-\qquad (32K)^2-(16c+45)^2=375.                         \tag{2}$$
+```math
+32K^2=8c^2+45c+75,
+\qquad (32K)^2-(16c+45)^2=375. \tag{2}
+```
 
-The two positive factors $|32K|-(16c+45)$ and
-$|32K|+(16c+45)$ have product 375, so their difference is at most
+The two positive factors $`|32K|-(16c+45)`$ and
+$`|32K|+(16c+45)`$ have product 375, so their difference is at most
 374. Hence $16b+29\le187$, or $b\le9$. Their respective initial
 progressions $b\equiv2\pmod{16}$ and $b\equiv2\pmod{32}$ leave
 only base two. This extends the earlier divisor argument to the
@@ -203,26 +217,34 @@ second carry orientation; it is not a new claim about arbitrary loops.
 
 After the shortest prefix, the coordinates at `11110011` are
 
-$$p_0=\frac{64361b+80466}{65536},\qquad
-t_0=\frac{16237b+8282}{32768}.$$
+```math
+p_0=\frac{64361b+80466}{65536},\qquad
+t_0=\frac{16237b+8282}{32768}.
+```
 
 Repeating that self-loop gives
 
-$$p'=\frac{-3p-2t+7b-7}{4},\qquad
-t'=\frac{p-2t+b-1}{2},                              \tag{3}$$
+```math
+p'=\frac{-3p-2t+7b-7}{4},\qquad
+t'=\frac{p-2t+b-1}{2}, \tag{3}
+```
 
 and the retained odd center requires $4t-p-b+1=0$. Its fixed point
 is $(13(b-1)/15,7(b-1)/15)$, which lies on the center line.
 Consequently the center residual is homogeneous after centering.
 Write the residual after $n$ insertions as
 
-$$\frac{C_n b+D_n}{65536\,4^n}.$$
+```math
+\frac{C_n b+D_n}{65536\,4^n}.
+```
 
 The numerator sequences satisfy, for every $n\ge0$,
 
-$$X_{n+2}=-7X_{n+1}-16X_n,\qquad
+```math
+X_{n+2}=-7X_{n+1}-16X_n,\qquad
 (C_0,D_0)=(-1,51326),\quad
-(C_1,D_1)=(56727,849838).                            \tag{4}$$
+(C_1,D_1)=(56727,849838). \tag{4}
+```
 
 This follows from the characteristic polynomial of $4A$; the
 independent checker also verifies the corresponding operator identity
@@ -230,17 +252,15 @@ before using any sample terms. The following reductions apply to
 every repetition count.
 
 1. The recurrence gives $C_n\equiv7\pmod8$, so $C_n$ is nonzero
-   and odd. An integer base requires $C_n\mid D_n$.
+   and odd. An integer base requires $`C_n\mid D_n`$.
 2. The Wronskian satisfies
 
-   $$C_nD_{n+1}-C_{n+1}D_n
-   =-16^n\,2^{19}\cdot5\cdot11\cdot101.$$
+   $$C_nD_{n+1}-C_{n+1}D_n =-16^n\cdot 2^{19}\cdot5\cdot11\cdot101.$$
 
    Therefore any integer-base center must have $C_n\mid5555$.
 3. The recurrence also preserves the scaled norm
 
-   $$C_{n+1}^2+7C_nC_{n+1}+16C_n^2
-     =16^n\,2^{19}\cdot6137.                        \tag{5}$$
+   $$C_{n+1}^2+7C_nC_{n+1}+16C_n^2 =16^n\cdot 2^{19}\cdot6137. \tag{5}$$
 
    Modulo 101, the initial norm is 72 and $72^{50}\equiv-1$.
    If $101\mid C_n$, the left side would be a square, while the
@@ -251,38 +271,50 @@ every repetition count.
 
 Hence the all-index necessary condition is
 
-$$\boxed{C_n=-1\quad\text{or}\quad C_n=55.}           \tag{6}$$
+```math
+\boxed{C_n=-1\quad\text{or}\quad C_n=55.} \tag{6}
+```
 
 Equation (6) is a reduction, not a solution of the two recurrence
 equations. Neither (1) nor (5) bounds the repetition count. The first
 33 exact terms, $0\le n\le32$, have an integral center base only at
 $n=0$. A future solution of (6) would still have to satisfy
-$C_n\mid D_n$, positive even base bounds, and every carry/digit
+$`C_n\mid D_n`$, positive even base bounds, and every carry/digit
 restriction along the entire prefix and suffix.
 
 ## 5. An exact two-target recurrence for the base-27026 loop
 
 The unresolved insertion point is `00001100`, with
 
-$$p_0=(b-2)/16,\qquad t_0=(5b-2)/8.$$
+```math
+p_0=(b-2)/16,\qquad t_0=(5b-2)/8.
+```
 
 Its self-loop is
 
-$$p'=\frac{-3p-2t+2b-2}{4},\qquad
-t'=\frac{p-2t+2b-2}{2},                             \tag{7}$$
+```math
+p'=\frac{-3p-2t+2b-2}{4},\qquad
+t'=\frac{p-2t+2b-2}{2}, \tag{7}
+```
 
 and the retained five-edge suffix requires
 
-$$\frac{1451p+3346t-2182b+2707}{1024}=0.             \tag{8}$$
+```math
+\frac{1451p+3346t-2182b+2707}{1024}=0. \tag{8}
+```
 
 Writing the residual after $n$ insertions as
-$(C_n b+D_n)/(16384\,4^n)$ gives
+$`(C_n b+D_n)/(16384\,4^n)`$ gives
 
-$$X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n,                 \tag{9}$$
+```math
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n, \tag{9}
+```
 
 with initial pairs
 
-$$(-1,27026),\quad(-39593,-26862),\quad(81327,455458).$$
+```math
+(-1,27026),\quad(-39593,-26862),\quad(81327,455458).
+```
 
 The characteristic polynomial is
 $(x-4)(x^2+7x+16)$. Unlike the preceding loop, the retained center
@@ -294,29 +326,39 @@ four is essential. Dropping it would give an incorrect recurrence.
 Center (7) at $f=(2(b-1)/15,8(b-1)/15)$. The two initial coefficient
 columns, ordered by $b$ and the constant term, form the matrix
 
-$$T=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},
-\qquad T^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.$$
+```math
+T=\begin{pmatrix}-17/240&1/120\\11/120&17/60\end{pmatrix},
+\qquad T^{-1}=\begin{pmatrix}-68/5&2/5\\22/5&17/5\end{pmatrix}.
+```
 
 Let $L=(1451/1024,1673/512)$. In centered coordinates (8) becomes
 
-$$Lz-\frac{51}{256}b+\frac{729}{1024}=0.$$
+```math
+Lz-\frac{51}{256}b+\frac{729}{1024}=0.
+```
 
-Set $E=4^n$ and $r=16384E\,LA^n$. Then
+Set $E=4^n$ and $`r=16384E\,LA^n`$. Then
 
-$$U=C_n+3264E,\qquad V=D_n-11664E,\qquad
-r=(U,V)T^{-1}.$$
+```math
+U=C_n+3264E,\qquad V=D_n-11664E,\qquad
+r=(U,V)T^{-1}.
+```
 
 The dual form has matrix
-$Q^{-1}=\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}$.
+$`Q^{-1}=\frac1{15}\begin{pmatrix}4&1\\1&4\end{pmatrix}`$.
 Since $AQ^{-1}A^T=Q^{-1}$ and $LQ^{-1}L^T=4$,
 
-$$rQ^{-1}r^T=4\cdot16384^2 E^2.$$
+```math
+rQ^{-1}r^T=4\cdot16384^2 E^2.
+```
 
 Substitution and expansion give the exact identity
 
-$$\boxed{
+```math
+\boxed{
 38C_n^2-29C_nD_n+8D_n^2+586320C_nE-281280D_nE
- +1758438400E^2=0.}                                 \tag{10}$$
+ +1758438400E^2=0.} \tag{10}
+```
 
 The validator reconstructs $T^{-1}$, checks the dual norm identity,
 and expands all six coefficients; it does not infer (10) from a
@@ -325,10 +367,12 @@ finite list of successful terms.
 ### 5.2. Divisibility and a complete modular orbit
 
 Again $C_n\equiv7\pmod8$, by (9) and its three initial values.
-Thus an integral center base requires a nonzero odd $C_n\mid D_n$.
+Thus an integral center base requires a nonzero odd $`C_n\mid D_n`$.
 Reducing (10) modulo $C_n$, and using $\gcd(C_n,E)=1$, gives
 
-$$C_n\mid25\cdot149\cdot461,$$
+```math
+C_n\mid25\cdot149\cdot461,
+```
 
 because $1758438400=2^{10}\cdot5^2\cdot149\cdot461$.
 
@@ -338,7 +382,9 @@ $r/E=16384LA^n$ modulo 149. It starts at $(23216,53536)$ modulo
 starting row after exactly 25 displayed transitions. Throughout this
 closed period,
 
-$$C_n/E=(r/E)\binom{-17/240}{11/120}-3264\ne0\pmod{149}.$$
+```math
+C_n/E=(r/E)\binom{-17/240}{11/120}-3264\ne0\pmod{149}.
+```
 
 All denominators are units modulo 149. The artifact saves every row
 and nonzero residue, and the validator checks the closing equality.
@@ -346,13 +392,15 @@ This is a finite-period proof covering all indices, not a 25-step
 sample. Hence $149\nmid C_n$.
 
 If $25\mid C_n$, then $25\mid D_n$. In (10), the quadratic terms
-would be divisible by 625, the two linear-in-$E$ terms by 125, but
+would be divisible by 625, the two linear-in-$`E`$ terms by 125, but
 the last term has 5-adic valuation exactly two. This is impossible.
 Therefore an integer center base requires $C_n\mid5\cdot461=2305$.
 Among its signed divisors, the only ones congruent to seven modulo
 eight are $-1$ and $-2305$. Thus
 
-$$\boxed{C_n=-1\quad\text{or}\quad C_n=-2305.}        \tag{11}$$
+```math
+\boxed{C_n=-1\quad\text{or}\quad C_n=-2305.} \tag{11}
+```
 
 As with (6), these target equations remain unresolved in general.
 The exact terms through $n=32$ have an integral center base only at

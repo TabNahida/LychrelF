@@ -6,9 +6,9 @@ The [finite-middle compatibility result](binary-return-compatibility.md)
 exhibits the actual seed `201487878`, whose width-seven exterior follows
 one complete carry-labelled return with pair word
 
-\[
+```math
 W=DADADD\,A^6,\qquad A=01,\quad D=11.
-\]
+```
 
 It consists of 24 additions and increases the middle width by 16. Its
 exterior starts and ends at `(low, high) = (6,96)`. The seed completes
@@ -37,10 +37,10 @@ walk within the stated bound, whether or not it has met a palindrome.
 Let the exterior width be seven, with `B=128`. The exact middle
 recurrence from the previous result is
 
-\[
+```math
 T=M+R_m(M)+\alpha,\quad h=\lfloor T/2^m\rfloor,
-\qquad M'=T-h2^m+e2^m,\quad m'=m+\delta.             \tag{1}
-\]
+\qquad M'=T-h2^m+e2^m,\quad m'=m+\delta. \tag{1}
+```
 
 Here `alpha` is the carry leaving the low exterior block, `h` is the
 carry entering the high exterior block, `delta` records numeral
@@ -92,19 +92,19 @@ the middle is left arbitrary, including an empty central part.
 For a raw step with controls `(alpha,h,delta,e)`, the exact necessary
 boundary relation is
 
-\[
-u'=(u+R_r(v)+\alpha)\bmod K,                             \tag{2}
-\]
-\[
+```math
+u'=(u+R_r(v)+\alpha)\bmod K, \tag{2}
+```
+```math
 s=v+R_r(u)+q,\qquad q\in\{0,1\},\qquad
-\lfloor s/K\rfloor=h,\qquad z=s-hK,                     \tag{3}
-\]
-\[
+\lfloor s/K\rfloor=h,\qquad z=s-hK, \tag{3}
+```
+```math
 v'=\begin{cases}
 z,&\delta=0,\\
 eK/2+\lfloor z/2\rfloor,&\delta=1.
-\end{cases}                                             \tag{4}
-\]
+\end{cases} \tag{4}
+```
 
 To derive (2), take the low `r` columns of (1). The reversed high
 middle block contributes `R_r(v)` there and `alpha` enters its first
@@ -139,17 +139,17 @@ The width-zero graph consists of one vertex and its loop. Given the
 retained graph at width `r-1`, extend every vertex `(u,v)` by all
 four possible inward bits:
 
-\[
-(u+a2^{r-1},\ 2v+z),\qquad a,z\in\{0,1\}.               \tag{5}
-\]
+```math
+(u+a2^{r-1},\ 2v+z),\qquad a,z\in\{0,1\}. \tag{5}
+```
 
 For every resulting candidate source, compute its entire `T_r` image
 using (2)--(4). Keep a return edge only if its target is also a
 candidate and its source-target projection
 
-\[
-\pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor)            \tag{6}
-\]
+```math
+\pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor) \tag{6}
+```
 
 is a retained return edge at width `r-1`. Intermediate raw-step
 states are unrestricted. A previously retained macro edge is not a
@@ -213,19 +213,19 @@ edge between components consumes one complete return.
 
 For each component `C`, define its cost
 
-\[
+```math
 c(C)=\begin{cases}B_{r+1},&C\text{ contains a cycle},\\
 0,&\text{otherwise}.
 \end{cases}
-\]
+```
 
 Evaluate the following recurrence in a topological order:
 
-\[
+```math
 d(C)=c(C)+\max\bigl(\{0\}\cup
 \{d(P)+1:P\longrightarrow C\}\bigr),\qquad
-B_r=\max_C d(C).                                         \tag{7}
-\]
+B_r=\max_C d(C). \tag{7}
+```
 
 At the last layer no cyclic component remains, so all costs are
 zero and (7) is the longest path of its acyclic graph. Here there
@@ -253,9 +253,9 @@ with other behavior in between.
 
 As a coarser check, if `R_r` is the maximum condensation rank, then
 
-\[
+```math
 B_r+1\le (R_r+1)(B_{r+1}+1).
-\]
+```
 
 The product of `R_r+1` across the ten layers is 2880. This gives
 2879 returns after disjointness and 2881 from arbitrary width.

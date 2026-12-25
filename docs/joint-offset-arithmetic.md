@@ -6,12 +6,16 @@ This note continues [joint-offset-resultants.md](joint-offset-resultants.md).
 For the same two-anchor family the integer center equation is
 `C[n,m]*B+D[n,m]=0`, where B is the numeral base. Write
 
-$$\mathcal T_h:(n,m)=(k,k+h),\qquad
-\mathcal E_h:(n,m)=(k+h,k),\qquad h,k\ge0.$$
+```math
+\mathcal T_h:(n,m)=(k,k+h),\qquad
+\mathcal E_h:(n,m)=(k+h,k),\qquad h,k\ge0.
+```
 
 The preceding result proved, for an integer center,
 
-$$C\mid5^{5+2[h\equiv4\pmod5]}V_h.$$
+```math
+C\mid5^{5+2[h\equiv4\pmod5]}V_h.
+```
 
 This note strengthens that necessary condition for every offset:
 
@@ -35,8 +39,10 @@ This note strengthens that necessary condition for every offset:
 Combined with the frozen preceding packages, every additional accepting
 pair must satisfy
 
-$$n,m\ge3,\quad |n-m|\ge13,\quad n\equiv0\text{ or }2\pmod3,
-\quad B\equiv n\pmod3.$$
+```math
+n,m\ge3,\quad |n-m|\ge13,\quad n\equiv0\text{ or }2\pmod3,
+\quad B\equiv n\pmod3.
+```
 
 These are necessary conditions only. The known origin is unchanged;
 arbitrary offsets remain open, and no new ordinary Lychrel family is
@@ -47,21 +53,27 @@ frontier checkpoint are preserved.
 
 Use the offset coordinates from the preceding package:
 
-$$z_h=\binom{a_h}{b_h}=M^h\binom01,\qquad
+```math
+z_h=\binom{a_h}{b_h}=M^h\binom01,\qquad
 M=\begin{pmatrix}-7&1\\-16&0\end{pmatrix},\qquad
-Q(a,b)=16a^2-7ab+b^2=16^h.$$
+Q(a,b)=16a^2-7ab+b^2=16^h.
+```
 
 No odd prime divides both coordinates. The two positive quadratic forms
 are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 V_T(a,b)&=430260736a^2-194976496ab+27908023b^2,\\
 V_E(a,b)&=432918391a^2-195735826ab+27908023b^2.
-\end{aligned}$$
+\end{aligned}
+```
 
 Each coefficient triple is primitive. Its discriminant is
 
-$$\Delta=-10015072072701696=-8151(1108464)^2,$$
+```math
+\Delta=-10015072072701696=-8151(1108464)^2,
+```
 
 where `8151=3*11*13*19` is squarefree and
 `1108464=2^4*3*7*3299`. Since -8151 is 1 modulo 4, it is the
@@ -74,7 +86,9 @@ a quadratic residue. This includes points at infinity: if the leading
 coefficient in the dehomogenized polynomial vanishes, its discriminant
 is a nonzero square. Thus
 
-$$\left(\frac{-8151}{p}\right)=1.$$
+```math
+\left(\frac{-8151}{p}\right)=1.
+```
 
 No factorization conjecture or distribution assumption about the orbit
 is used. The discriminant-dividing primes need a separate argument.
@@ -99,19 +113,25 @@ The certificate verifies the complete root sets and the Euler tests.
 
 For p=11 or 13, write V=`A*a^2+B*a*b+C*b^2`. In both directions,
 
-$$p\nmid A,\quad p\mid B,\quad v_p(C)=1.$$
+```math
+p\nmid A,\quad p\mid B,\quad v_p(C)=1.
+```
 
 Consequently `p | V` if and only if `p | a`. Then b is a unit, and
 
-$$V\equiv Cb^2\pmod{p^2},$$
+```math
+V\equiv Cb^2\pmod{p^2},
+```
 
 which has exact p-adic valuation one. The projective M-orbit of (0:1)
 has period 3 modulo 11 and period 7 modulo 13. The certificate checks
 that the corresponding matrix powers are nonzero scalar matrices and
 that a is nonzero at every intermediate index. Therefore
 
-$$v_{11}(V_h)=[h\equiv0\pmod3],\qquad
-v_{13}(V_h)=[h\equiv0\pmod7].$$
+```math
+v_{11}(V_h)=[h\equiv0\pmod3],\qquad
+v_{13}(V_h)=[h\equiv0\pmod7].
+```
 
 For an integer center these give the same upper bounds on `v11(C)` and
 `v13(C)`. Also `gcd(C,2*3*7*19*3299)=1`; every other odd prime divisor
@@ -123,13 +143,19 @@ does not violate the splitting statement: -8151 is 4 modulo 5.
 
 The frozen joint recurrences are
 
-$$X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},$$
-$$X_{n,m+2}=-7X_{n,m+1}-16X_{n,m},$$
+```math
+X_{n+3,m}=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},
+```
+```math
+X_{n,m+2}=-7X_{n,m+1}-16X_{n,m},
+```
 
 for X=C,D. The corresponding basis transfers are
 
-$$U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},\qquad
-W=\begin{pmatrix}0&1\\-16&-7\end{pmatrix}.$$
+```math
+U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},\qquad
+W=\begin{pmatrix}0&1\\-16&-7\end{pmatrix}.
+```
 
 For each e=1,2,3, exact modular multiplication verifies
 `U^(2*5^e)=I` and `W^(2*5^e)=I modulo5^e`. Thus the complete square of
@@ -155,25 +181,33 @@ Suppose C divides D. If `5^e | C`, both coefficients are zero modulo
 `5^e`, so the table applies. In the terminal direction, h=m-n. Modulo
 25, the n condition implies
 
-$$h=(n+m)-2n\equiv3\pmod5.$$
+```math
+h=(n+m)-2n\equiv3\pmod5.
+```
 
 Modulo 125 it implies
 
-$$h\equiv48-2\cdot10\equiv3\pmod{25}.$$
+```math
+h\equiv48-2\cdot10\equiv3\pmod{25}.
+```
 
 The early direction negates h. Hence, for either direction, define
 
-$$r(h)=\begin{cases}
+```math
+r(h)=\begin{cases}
 1,&h\not\equiv r_5\pmod5,\\
 2,&h\equiv r_5\pmod5\text{ and }h\not\equiv r_{25}\pmod{25},\\
 \infty,&h\equiv r_{25}\pmod{25},
-\end{cases}$$
+\end{cases}
+```
 
 where `(r5,r25)=(3,3)` terminal and `(2,22)` early. Then
 `v5(C)<=r(h)`. This bounds the five-adic exponent for 24 of every 25
 offset classes. For finite r(h), the preceding divisor bound becomes
 
-$$C\mid5^{r(h)}\frac{V_h}{5^{v_5(V_h)}}.$$
+```math
+C\mid5^{r(h)}\frac{V_h}{5^{v_5(V_h)}}.
+```
 
 Factors of two can also be removed because C is odd; V is already
 coprime to three. Taking the minimum with the older five exponent
@@ -185,15 +219,21 @@ valuation is unbounded there.
 
 The coordinate transfer has the exact identity
 
-$$M^5=1904I+305M=1904I+5\cdot61M.$$
+```math
+M^5=1904I+305M=1904I+5\cdot61M.
+```
 
 For every e>=1, write
 
-$$M^{5^e}=b_eI+5^e c_eM.$$
+```math
+M^{5^e}=b_eI+5^e c_eM.
+```
 
 Binomial expansion and `M^2=-7M-16I` prove inductively
 
-$$b_e\equiv4\pmod5,\qquad c_e\equiv1\pmod5.$$
+```math
+b_e\equiv4\pmod5,\qquad c_e\equiv1\pmod5.
+```
 
 Indeed, in the fifth power the first nonscalar term is
 `5^(e+1)*b_e^4*c_e*M`. Terms of binomial degree at least two have
@@ -206,7 +246,9 @@ depends only on h modulo `5^e`.
 
 For either V let
 
-$$L(z)=\nabla V(z)\cdot Mz.$$
+```math
+L(z)=\nabla V(z)\cdot Mz.
+```
 
 Direct calculation at h=0,...,4 gives V=0 modulo5 exactly at h=2,3.
 At these two states the values of L are respectively 3 and 2 modulo5,
@@ -215,8 +257,10 @@ by a multiple of five scale z modulo5, and L is homogeneous quadratic.
 
 If `5^e | V_h`, then for j=0,...,4 the binomial expansion gives
 
-$$V_{h+j5^e}\equiv b_e^{2j}\left(V_h+
-j5^e\frac{c_e}{b_e}L(z_h)\right)\pmod{5^{e+1}}.$$
+```math
+V_{h+j5^e}\equiv b_e^{2j}\left(V_h+
+j5^e\frac{c_e}{b_e}L(z_h)\right)\pmod{5^{e+1}}.
+```
 
 The omitted quadratic error is divisible by `5^(2e)`, hence by
 `5^(e+1)`. Both b_e and L are units modulo5. Dividing the bracket by
@@ -234,8 +278,12 @@ and `{28,52}` modulo125. The corresponding early sets are their
 negatives. To see the reflection at every depth, extend the coordinates
 rationally to negative indices using det(M)=16. Then
 
-$$z_{-h}=16^{-h}(-a_h,b_h-7a_h),$$
-$$V_E(z_h)=16^{2h}V_T(z_{-h}).$$
+```math
+z_{-h}=16^{-h}(-a_h,b_h-7a_h),
+```
+```math
+V_E(z_h)=16^{2h}V_T(z_{-h}).
+```
 
 The scalar is a unit at five, which proves the root-set reflection.
 The certificate saves the first eight lift levels as controls, including
@@ -263,7 +311,9 @@ refined bound that are five modulo eight. Each is eliminated by a
 complete four-coordinate coefficient recurrence orbit modulo a prime.
 The recurrence is the frozen all-offset quartic
 
-$$X_{k+4}=-11X_{k+3}-36X_{k+2}-2816X_{k+1}-65536X_k.$$
+```math
+X_{k+4}=-11X_{k+3}-36X_{k+2}-2816X_{k+1}-65536X_k.
+```
 
 Every actual scanned prime and its period are saved, including scans
 that eliminate nothing. Every excluding state and target change is
@@ -278,8 +328,10 @@ All prime factors have exact primality certificates. Leaves at most
 certificate completely factors N-1 into already certified primes q and
 provides a witness w satisfying
 
-$$w^{N-1}\equiv1\pmod N,\qquad
-\gcd(w^{(N-1)/q}-1,N)=1\quad\text{for every }q\mid N-1.$$
+```math
+w^{N-1}\equiv1\pmod N,\qquad
+\gcd(w^{(N-1)/q}-1,N)=1\quad\text{for every }q\mid N-1.
+```
 
 For any prime divisor p of N these conditions force the order of w
 modulo p to be N-1. Thus N-1 divides p-1, forcing p>=N and N prime.
@@ -297,7 +349,9 @@ under the unchanged scan budget. In the early direction at h=12, all
 This is not just a weak choice of primes. Backward continuation of the
 quartic recurrence gives the exact value
 
-$$k=-7:\qquad(C,D)=(125,27650).$$
+```math
+k=-7:\qquad(C,D)=(125,27650).
+```
 
 The certificate saves all pairs from k=-7 through k=3 and verifies every
 recurrence step. Since the recurrence determinant is a power of two,

@@ -12,9 +12,9 @@ waiting gap**, with no gap cutoff.
 Number prefix additions from zero through nineteen. The necessary
 prefix carry word is
 
-\[
-0^7\,1^{10}\,h\,1\,0,\qquad h\in\{0,1\}.                 \tag{1}
-\]
+```math
+0^7\,1^{10}\,h\,1\,0,\qquad h\in\{0,1\}. \tag{1}
+```
 
 Each waiting pair has carries `(1,0)`. Reset and recovery together have
 the four carries `(1,1,0,0)`. If `h=0`, at least one waiting pair is
@@ -70,18 +70,18 @@ these rows from full integer trajectories.
 
 Retain the lowest and highest three middle bits:
 
-\[
+```math
 u=M\bmod8,\qquad v=\lfloor M/2^{m-3}\rfloor.
-\]
+```
 
 For `m>=6`, these blocks are disjoint, including the case where they
 touch. In the upper retained block allow the incoming carry
 `q` to be either zero or one, independently at every addition. Define
 
-\[
+```math
 u'=(u+R_3(v)+\alpha)\bmod8,\qquad
-s=v+R_3(u)+q,\qquad H=\lfloor s/8\rfloor.                 \tag{2}
-\]
+s=v+R_3(u)+q,\qquad H=\lfloor s/8\rfloor. \tag{2}
+```
 
 `H` is the high middle carry recorded in (1). The upper block update is
 
@@ -105,9 +105,9 @@ correlated. No converse realization assertion is made.
 There are only `8*8=64` boundary states. Compose (2) along `WAIT` to
 obtain a relation `W`. Its reflexive transitive closure
 
-\[
+```math
 W^*=I\cup W\cup W^2\cup\cdots
-\]
+```
 
 is computed to exhaustion on these 64 states. Thus the full macro
 relation `PREFIX ; W* ; SUFFIX` covers all finite gaps; it is not a
@@ -154,9 +154,9 @@ return, and this theorem makes no assertion about it.
 Fix `h`, let `E_h` be the boundary states reached from `C` by the prefix
 with carry 17 equal to `h`, and iterate the deterministic subset map
 
-\[
-E_h(0)=E_h,\qquad E_h(k+1)=W(E_h(k)).                     \tag{3}
-\]
+```math
+E_h(0)=E_h,\qquad E_h(k+1)=W(E_h(k)). \tag{3}
+```
 
 Gap `k` is accepted exactly when `SUFFIX(E_h(k))` meets `C`. A repeated
 subset in (3) proves eventual periodicity without an iteration cutoff.
@@ -238,16 +238,16 @@ The route supplied no exclusion theorem and is not a certificate dependency.
 the first reset step has middle `2^m-2` at width `m`; its reversal is
 `2^(m-1)-1`. The second step therefore resets to
 
-\[
+```math
 r=2^{m-1}-2\quad\text{at width }n=m+1.
-\]
+```
 
 Reversing at width `n` gives `R_n(r)=2^m-4`, hence
 
-\[
+```math
 q=3\cdot2^{m-1}-6,\qquad R_n(q)=q/2,\qquad
-t=9(2^{m-2}-1)\quad\text{at width }m+2.                 \tag{4}
-\]
+t=9(2^{m-2}-1)\quad\text{at width }m+2. \tag{4}
+```
 
 The width-`m+1` word for `q` is `10 1^(m-4) 010`. Its reversal is
 `010 1^(m-4) 01`, which is also its one-bit right shift, proving the

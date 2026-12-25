@@ -9,16 +9,20 @@ not numeral digits.
 
 Consider an infinite trajectory whose tail has cluster order
 
-$$D A^{a_0}D A^{b_0}D^2 A^{c_0}
+```math
+D A^{a_0}D A^{b_0}D^2 A^{c_0}
   D A^{a_1}D A^{b_1}D^2 A^{c_1}\cdots,
-  \qquad a_i,b_i,c_i\ge1.\tag{1}$$
+  \qquad a_i,b_i,c_i\ge1.\tag{1}
+```
 
 The gaps can vary independently, be unbounded, and be nonperiodic.
 
 **Necessary-condition theorem.** If such a trajectory exists, then
 eventually
 
-$$a_i=b_i=1,\qquad c_i\ge4.\tag{2}$$
+```math
+a_i=b_i=1,\qquad c_i\ge4.\tag{2}
+```
 
 Furthermore, its three cluster starts eventually have these exterior
 prefixes. The low block is written in ordinary most-significant-first
@@ -38,8 +42,10 @@ $c_i$ diverges or eventually becomes periodic is made.
 
 One elementary consequence of (2) is
 
-$$\frac12\le\liminf_{t\to\infty}\frac{\ell_t}{t}
-\le\limsup_{t\to\infty}\frac{\ell_t}{t}\le\frac7{10},\tag{3}$$
+```math
+\frac12\le\liminf_{t\to\infty}\frac{\ell_t}{t}
+\le\limsup_{t\to\infty}\frac{\ell_t}{t}\le\frac7{10},\tag{3}
+```
 
 where $\ell_t$ is the numeral length after $t$ additions. A complete
 normalized cluster block has $6+c_i$ pairs and four optional overflows,
@@ -60,13 +66,17 @@ infinite family of periodic candidates; it does not exclude the family.
 ## 2. Exact exterior arithmetic
 
 At exterior width $w$, put $B=2^w$. A pair-boundary state $(X,Y)$ has
-even $X$, $0\le X<B$, and $B/2\le Y<B$. Reversal $R_w$ uses exactly
+even $X$, $`0\le X<B`$, and $`B/2\le Y<B`$. Reversal $R_w$ uses exactly
 $w$ bits, including any leading zeroes in the low block. For either
-incoming high carry $h\in\{0,1\}$, one addition is
+incoming high carry $`h\in\{0,1\}`$, one addition is
 
-$$U=X+R_w(Y),\quad V=Y+R_w(X)+h,$$
-$$X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{4}$$
+```math
+U=X+R_w(Y),\quad V=Y+R_w(X)+h,
+```
+```math
+X'=U\bmod B,\quad \delta=[V\ge B],\quad
+Y'=\lfloor V/2^\delta\rfloor.\tag{4}
+```
 
 Compose two steps and keep overflow words $01$ or $11$ to obtain the
 finite relations $A$ and $D$. Every actual trajectory with disjoint
@@ -85,13 +95,15 @@ affect a tail statement.
 
 Use three separate cluster phases $p=0,1,2$, with macro relations
 
-$$p=0:\ DA^+\to1,\qquad p=1:\ DA^+\to2,\qquad
-p=2:\ D^2A^+\to0.\tag{5}$$
+```math
+p=0:\ DA^+\to1,\qquad p=1:\ DA^+\to2,\qquad
+p=2:\ D^2A^+\to0.\tag{5}
+```
 
 Here $A^+=\bigcup_{j\ge1}A^j$. For a source, apply its $D$ run to
 obtain $F$, then start with $C_0=A(F)$ and repeatedly enlarge
-$C_{j+1}=C_j\cup A(C_j)$. Induction gives
-$C_j=\bigcup_{i=1}^{j+1}A^i(F)$. The state space is finite, so the
+$`C_{j+1}=C_j\cup A(C_j)`$. Induction gives
+$`C_j=\bigcup_{i=1}^{j+1}A^i(F)`$. The state space is finite, so the
 sequence stabilizes; closure under $A$ then proves that the result is
 exactly every positive finite gap. No numerical cutoff on gap lengths
 is used.
@@ -100,16 +112,20 @@ The width-three seed includes all $3\cdot16=48$ phase-labelled states.
 Retain every vertex on every directed macro cycle. At each new width,
 extend every retained state by all four choices
 
-$$\widetilde X=X+a2^w,\qquad\widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{6}$$
+```math
+\widetilde X=X+a2^w,\qquad\widetilde Y=2Y+z,
+\qquad a,z\in\{0,1\}.\tag{6}
+```
 
 All intermediate states used by closure remain unrestricted. Only
 macro endpoints are required to be among the candidate extensions.
 
-For completeness of this lift, a width-$(w+1)$ step projects to (4) at
+For completeness of this lift, a width-$`(w+1)`$ step projects to (4) at
 width $w$ with incoming carry
 
-$$\widehat h=\lfloor(a+z+h)/2\rfloor.$$
+```math
+\widehat h=\lfloor(a+z+h)/2\rfloor.
+```
 
 Projection preserves each overflow, hence every macro's phase and gap
 length. A higher-width cycle projects to a lower-width closed walk;
@@ -166,9 +182,11 @@ Dense macro closure caused the first discovery run to hit its edge cap.
 An exact alternative represents gaps as ordinary finite-state loops.
 There are seven control nodes $(p,j)$:
 
-$$0\le j\le r_p,\qquad (r_0,r_1,r_2)=(1,1,2).$$
+```math
+0\le j\le r_p,\qquad (r_0,r_1,r_2)=(1,1,2).
+```
 
-Node $(p,0)$ is a cluster start. For $j<r_p$, a $D$ edge advances to
+Node $(p,0)$ is a cluster start. For $`j<r_p`$, a $D$ edge advances to
 $(p,j+1)$. From $(p,r_p)$, an $A$ edge may either stay at that control
 node or advance to $((p+1)\bmod3,0)$. Advancing consumes an $A$ too,
 so every completed gap is positive. Staying $k-1$ times then advancing
@@ -219,7 +237,7 @@ frontiers contributes a negative theorem.
    cap after 18,121 pair evaluations and 1,115,638 closure visits; its
    partial layer was discarded.
 2. **Normalized supermacro experiment.** The new gap information led
-   to the exact supermacro $DADADD\,A^+$, where each displayed symbol
+   to the exact supermacro $`DADADD\,A^+`$, where each displayed symbol
    is a pair letter. The two singleton gaps were fixed at one, while
    the double gap remained arbitrary positive. This mechanical
    exploratory adaptation used one phase, a 20,000-candidate cap,
@@ -246,7 +264,7 @@ frontiers contributes a negative theorem.
    not evidence covering other values of $k$.
 
 An attempted broader local explanation also failed: starting from the
-entire even-low width-$w$ state space, first applying either $A$ or
+entire even-low width-$`w`$ state space, first applying either $A$ or
 $D$, then $D A^{\ge2}D^2$, leaves respectively 3, 6, 14, 14, 19, and
 18 states at widths 3--8. Thus this short-segment calculation does not
 justify claiming that every singleton preceding any double cluster has

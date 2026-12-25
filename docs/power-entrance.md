@@ -2,27 +2,27 @@
 
 ## Statement
 
-Take $b=2^m$ with $m\ge1$. Reverse the canonical base-$b$ numeral
+Take $b=2^m$ with $m\ge1$. Reverse the canonical base-$`b`$ numeral
 of a positive integer, retaining zeros for digit comparisons. Write
 $T(n)=n+\operatorname{rev}_b(n)$ and $\ell(n)$ for the digit count.
 All digit lists below are most significant first. Put
-$$
-  s=b^4+b^3-2=[1,0,b-1,b-1,b-2]_b,\qquad
-  A=[1,0,b-1,b-2,b-1,0,0]_b.
-$$
+```math
+s=b^4+b^3-2=[1,0,b-1,b-1,b-2]_b,\qquad
+A=[1,0,b-1,b-2,b-1,0,0]_b.
+```
 
 1. The orbit of $s$ never contains a palindrome, including at time zero.
    It reaches $A$ after two additions. At every $t\ge0$ its width is
-   $$
-        \ell(T^{2+t}(s))=7+\left\lfloor\frac{t}{m+1}\right\rfloor.
-   $$
+
+   $$\ell(T^{2+t}(s))=7+\left\lfloor\frac{t}{m+1}\right\rfloor.$$
+
    Thus the lower asymptotic growth bound $1/(m+1)$ from
    [one pair of digits](universal-exterior-growth.md) is attained by
    an actual Lychrel trajectory in each of these bases.
-2. The set $E=\{n>0:\exists t\ge0,\ T^t(n)=A\}$ contains exactly
-   $$
-        \frac{3b^3-2b^2-3b+5}{3}
-   $$
+2. The set $`E=\{n>0:\exists t\ge0,\ T^t(n)=A\}`$ contains exactly
+
+   $$\frac{3b^3-2b^2-3b+5}{3}$$
+
    distinct integers. Its least member is $s$. The longest time to
    reach $A$ is $m+1$. Every element of $E$ avoids palindromes forever.
    The definition includes $A$ itself and has no bound on $t$.
@@ -43,11 +43,11 @@ studied previously.
 
 ## Forward orbit
 
-The first intermediate word is $[1,0,0,b-2,b-1,b-1]_b$. Its second
+The first intermediate word is $`[1,0,0,b-2,b-1,b-1]_b`$. Its second
 and penultimate digits differ, and its image is $A$. These two
 additions work in every base $b\ge2$.
 
-Use the $A_k,P_{k,t},H_k,D_k,Q_{k,t}$ words from the
+Use the $`A_k,P_{k,t},H_k,D_k,Q_{k,t}`$ words from the
 [phase proof](power-of-two-family.md#2-the-complete-phase-words).
 Their digit identities extend to $k=1$ because a run of length
 $k-1=0$ is empty and its place-value factor is one. The comparisons
@@ -70,15 +70,15 @@ other rows specify **every** canonical splitting of the given sums.
 | Width | Condition | Time to $A$ | Count |
 | ---: | --- | ---: | ---: |
 | 7 | $A$ itself | 0 | 1 |
-| 6 | $(q_0,q_1,q_2)=(b,b-1,b-2)$ | 1 | $b(b-1)^2$ |
-| 5 | $(q_0,q_1,q_2)=(t-1,2b-1-t,2b-2)$, $t=2^i$, $1\le i\le m$ | $m-i+2$ | $t(t-1)$ |
+| 6 | $`(q_0,q_1,q_2)=(b,b-1,b-2)`$ | 1 | $b(b-1)^2$ |
+| 5 | $`(q_0,q_1,q_2)=(t-1,2b-1-t,2b-2)`$, $t=2^i$, $1\le i\le m$ | $m-i+2$ | $t(t-1)$ |
 
 In the last row the middle digit is $b-1$. At $t=b$ every
 splitting produces the six-digit intermediate word above. For
-$t<b$ the image is
-$$
-             [t,b-t,b-1,b-1-t,t-1]_b,
-$$
+$`t<b`$ the image is
+```math
+[t,b-t,b-1,b-1-t,t-1]_b,
+```
 a member of the row with parameter $2t$. In each row either the
 first digits disagree with their opposites or an opposite sum is
 odd. This proves avoidance before arrival. Positive trajectories
@@ -87,7 +87,7 @@ are strictly increasing, so a visit to $A$ is unique.
 To prove completeness, a parent of a $w$-digit target has width
 $w$ or $w-1$, as both summands are below the next power of $b$
 and the sum never decreases. In one column a sum $q$ with incoming
-carry $c$ gives digit $q+c-bC$ with $C\in\{0,1\}$. We use $H$
+carry $c$ gives digit $q+c-bC$ with $`C\in\{0,1\}`$. We use $H$
 for the carry entering the leading column. In every case
 $1\le q_0\le2b-2$.
 
@@ -98,7 +98,7 @@ $1\le q_0\le2b-2$.
 * **A six-digit target in the table.** With a six-digit parent
   there is no overflow. The target outer sum $b$ gives
   $2q_0+H=b$, so $q_0=b/2$ and $H=0$. The next pair has target
-  sum $b-1$. The high column cannot carry out, so $q_1<b$
+  sum $b-1$. The high column cannot carry out, so $`q_1<b`$
   and the low column cannot carry out either. Odd parity forces
   $q_1=b/2-1$ with incoming high carry one. The two central
   columns then have zero incoming low carry and high outgoing
@@ -111,7 +111,7 @@ $1\le q_0\le2b-2$.
   be $b-2$ with a carry, so the center digit is $b-1$.
 * **A five-digit target of parameter $t$.** For equal width,
   $2q_0+H=t-1$ forces $H=1$ and $q_0=t/2-1$. This is positive
-  only for $t>2$. The middle output $b-1$ is odd, so the second
+  only for $`t>2`$. The middle output $b-1$ is odd, so the second
   low column carries. Both second columns now carry out. The odd
   target sum $2b-1-t$ forces high incoming carry one, giving
   $q_1=2b-1-t/2$ and center digit $b-1$. These are precisely

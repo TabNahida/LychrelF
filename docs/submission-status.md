@@ -1,6 +1,34 @@
-# Archive and local verification record
+# Citing the research and reproducing the archives
 
-## Archive verified on 19 December 2026
+## Preliminary results archived on 20 December 2026
+
+**Tab Ye.** *LychrelF — Find Lychrel Number*. Preliminary research,
+20 December 2026. [Source and proofs on GitHub](https://github.com/TabNahida/LychrelF/tree/acf96f3d8bf769a4419f8a003f1cb968daa6aa1d).
+
+| Record | Value |
+|---|---|
+| Revision SWHID | [`swh:1:rev:acf96f3d8bf769a4419f8a003f1cb968daa6aa1d`](https://archive.softwareheritage.org/swh:1:rev:acf96f3d8bf769a4419f8a003f1cb968daa6aa1d/) |
+| Snapshot SWHID | [`swh:1:snp:2a4f9c77c1ed4f4b3126d6c05f0ae763980fe421`](https://archive.softwareheritage.org/swh:1:snp:2a4f9c77c1ed4f4b3126d6c05f0ae763980fe421/) |
+| Visit time | 2026-12-20 01:07:04.719 UTC |
+| Software Heritage | [Request 2782002](https://archive.softwareheritage.org/api/1/origin/save/2782002/) succeeded with a full visit |
+| Root directory | [`4b037a74d44e870c809f6d5ddbe3f216b31e3fcf`](https://archive.softwareheritage.org/api/1/revision/acf96f3d8bf769a4419f8a003f1cb968daa6aa1d/) |
+
+Use this revision for the [209 explicit seeds](catalogue-lean.md) and the
+[first twelve decimal records](verified/appendix-middle/README.md).
+The archive identifies the source at the time of the visit. The
+[verification guide](verified/README.md) describes the mathematical checks.
+The GitHub reading edition has later edits to the documentation.
+The restorer preserves the original text and checksums of the proof package.
+
+## Historical packages
+
+The sections below describe earlier checkpoints. Use the
+[restorer](verified/README.md#restore-a-runnable-copy) for a current
+checkout. Historical scripts that check every source file, including
+Markdown, need the matching files and Git history. For the original
+source package use [da9da84](https://github.com/TabNahida/LychrelF/tree/da9da84de4bebf6241cdb3a88b85be5a00175b89).
+
+### Archive verified on 19 December 2026
 
 Software Heritage accepted [Save Code Now request 2780210](https://archive.softwareheritage.org/api/1/origin/save/2780210/)
 for the [public Git repository](https://github.com/TabNahida/LychrelF).
@@ -18,7 +46,7 @@ See the [archive API](https://archive.softwareheritage.org/api/1/origin/save/doc
 and the [ethical charter](https://www.softwareheritage.org/legal/users-ethical-charter/).
 Archival provides a stable source reference. No result is certified by the archive.
 
-## Reproduce the proof bundle
+### Reproduce the first proof bundle
 
 ~~~sh
 python3 -B scripts/package_coded.py --replay
@@ -47,7 +75,7 @@ Nanoda to reject the unchanged export. See the [machine report](../results/coded
 For inspection use `python3 -B scripts/verify_coded_export.py --keep build/release/lean-export`.
 The export is reproducible from source and omitted from the ZIP.
 
-## Local review only
+### Other platforms
 
 No Zenodo record, DOI, OEIS edit or new sequence was submitted.
 The [evidence review](release-evidence.md) distinguishes the formal
@@ -78,7 +106,7 @@ questions. There is no priority or human-review attestation.
   determine the least ternary Lychrel number. No complete AI-written
   comment or reply to an editor is supplied.
 
-## Local growth and source packages
+### Local growth and source packages
 
 The local [packer](../scripts/package_local.py) also produces a compact
 growth supplement and a full checkpoint. The commands below stay on
@@ -111,11 +139,10 @@ Large census reruns are separate. Building a ZIP with a stale source
 fails before replacing an existing package.
 
 The source archive excludes Git history, draft platform metadata,
-compiled binaries and scratch files. It includes post-archive work
-that has no Software Heritage identifier. The local packages have
-not been submitted to a platform.
+compiled binaries and scratch files. Work added after the first visit
+is included in the 20 December revision listed above.
 
-## Combined local proof archive
+### Combined local proof archive
 
 The combined package includes the [179 named results](formal-suite.md),
 the [209 selected seeds](catalogue-lean.md), all exported dependencies,

@@ -38,13 +38,13 @@ Thus P is even.
 Choose a minimum-width phase `X_0` of a cycle and put `m=width(X_0)`.
 The half-rate theorem applied from that phase gives
 
-\[
+```math
 \operatorname{width}(X_j)\le
 \begin{cases}
 m+1,&j\text{ odd},\\
 m+2,&j>0\text{ even}.
-\end{cases}                                                   \tag{1}
-\]
+\end{cases} \tag{1}
+```
 
 All cycle widths are at least m. If step j absorbs `a_j` pairs, its
 width changes by `1-2a_j`. A value `a_j>=2` would drop the width by at
@@ -54,9 +54,9 @@ moving up for zero absorption and down for one absorption.
 
 Every first-return excursion from level zero has absorption word
 
-\[
-01\quad\text{or}\quad 00(10)^r11,\qquad r\ge0.                 \tag{2}
-\]
+```math
+01\quad\text{or}\quad 00(10)^r11,\qquad r\ge0. \tag{2}
+```
 
 Indeed, after the first upward step a return can happen immediately.
 Otherwise the path reaches level two; it can only alternate between
@@ -72,9 +72,9 @@ removing the leading one has width `n-1`. The frozen arbitrary-period
 [core checksum](core-period-congruences.md) therefore implies that every
 cycle middle of width n has
 
-\[
-M\equiv2^n\pmod3.                                           \tag{3}
-\]
+```math
+M\equiv2^n\pmod3. \tag{3}
+```
 
 For completeness, the core residue is `(-1)^(n-1)`. Adding its leading
 one contributes `2^(n-1)`, so the resulting residue is
@@ -84,25 +84,25 @@ The one-bit candidate `1` fails (3), as does the only endpoint-one
 two-bit word `11`. Thus every cycle has minimum width at least three.
 For `n>=2`, write
 
-\[
+```math
 M=2^{n-1}+2u+1,\qquad 0\le u<2^{n-2}.
-\]
+```
 
 Equation (3) becomes `u=(-1)^n+1 (mod 3)`: residue two for even n,
 residue zero for odd n. Counting this progression exactly gives
 
-\[
-C_n=\frac{2^{n-2}-(-1)^n}{3}.                               \tag{4}
-\]
+```math
+C_n=\frac{2^{n-2}-(-1)^n}{3}. \tag{4}
+```
 
 In a cycle based at minimum width m, every odd-time phase has width
 exactly `m+1`, by (1) and width parity. Distinct phases in a primitive
 cycle are distinct words. Exactly half the P phases therefore occupy
 distinct members of this `C_(m+1)`-element candidate set, proving
 
-\[
-\boxed{P\le2C_{m+1}=\frac{2(2^{m-1}+(-1)^m)}3.}             \tag{5}
-\]
+```math
+\boxed{P\le2C_{m+1}=\frac{2(2^{m-1}+(-1)^m)}3.} \tag{5}
+```
 
 This is a necessary upper bound, not a claim that every checksum candidate
 survives or that the bound is attained. For example, minimum width three
@@ -114,16 +114,16 @@ the specific small minimum widths it completely classified.
 There is a useful reduction that avoids width changes when studying a
 cycle. Define the partial map
 
-\[
-T_q(X)=E^{-1}(W^2(X)),\qquad |X|=q,                         \tag{6}
-\]
+```math
+T_q(X)=E^{-1}(W^2(X)),\qquad |X|=q, \tag{6}
+```
 
 requiring both waits and one removable E pair. Its output has width q.
 In integer coordinates, if `Y=W^2(X)` has width `q+2`, then
 
-\[
+```math
 T_q(X)=\frac{Y-2^{q+1}}2.
-\]
+```
 
 Choose the even phases of a normalized cycle starting at minimum width m.
 Their widths are m or `m+2`. Represent a width-m phase by padding it once,
@@ -151,18 +151,18 @@ intermediate phases have constant normalized width.
 
 For a core x of fixed width ell, let
 
-\[
+```math
 z=x+2R_\ell(x)+1-2^\ell,\qquad
-F(x)=z+R_{\ell+1}(z)+1,                                   \tag{7}
-\]
+F(x)=z+R_{\ell+1}(z)+1, \tag{7}
+```
 
 with both z and F fitting width `ell+1`. The established conjugacy is
 `W(1X)=1F(X)`. Padding commutes with F, with equivalent definedness.
 Every normalized six-wait return is therefore represented by
 
-\[
-F^6(X)=E^3(X).                                             \tag{8}
-\]
+```math
+F^6(X)=E^3(X). \tag{8}
+```
 
 The existing [long-core transducer](long-core-returns.md) recognizes (8)
 for all finite widths. It uses six core layers, retaining both additions
@@ -190,13 +190,13 @@ depends solely on that filter.
 
 Each long-graph inward edge implements the frozen column equations
 
-\[
+```math
 z_l=a_j+h_j+c_l-2c'_l,\quad z_h=a_j+h_j+c'_h-2c_h,
-\]
-\[
+```
+```math
 a_{j+1}=z_l+z_h+d_l-2d'_l,\quad
-H'_{j+1}=z_l+z_h+d'_h-2d_h.                               \tag{9}
-\]
+H'_{j+1}=z_l+z_h+d'_h-2d_h. \tag{9}
+```
 
 Every displayed digit must be binary. The high carries are independently
 chosen and the low carries are determined by ordinary column addition.
@@ -228,9 +228,9 @@ solution of (8) satisfies `F^2(X)=E(X)`. The reverse inclusion follows
 algebraically by iterating `F^2(X)=E(X)` three times and commuting padding.
 Therefore
 
-\[
-\boxed{\{X:F^6(X)=E^3(X)\}=\{X:F^2(X)=E(X)\}.             \tag{10}
-\]
+```math
+\boxed{\{X:F^6(X)=E^3(X)\}=\{X:F^2(X)=E(X)\}}. \tag{10}
+```
 
 Equation (10) excludes primitive normalized waiting period six. The
 positive return witnesses are instances of existing two-cycles; their

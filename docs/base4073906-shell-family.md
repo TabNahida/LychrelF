@@ -58,27 +58,27 @@ bounded logarithm search. It excludes only this outer architecture.
 
 Set `(d_0,e_0,c_0)=(1018476,0,0)`. For `i=0,...,a-4`, define
 
-\[
+```math
 \begin{aligned}
 d_{i+1}&=(b/2)(1+c_i)-e_i-\lceil d_i/2\rceil,\\
 e_{i+1}&=c_i,\\
 c_{i+1}&=1-(d_i\bmod2).
 \end{aligned}
-\]
+```
 
 Then, most significant first,
 
-\[
+```math
 U=[1,d_{a-3},d_{a-4},\ldots,d_0,b/2-1].
-\]
+```
 
 There are a-2 backward states. Their scalar values
 `s_i=2d_i+4e_i-c_i` obey
 
-\[
+```math
 s_0=b/2-1,\qquad
 s_{i+1}={2b-2-s_i+(2b+7)(s_i\bmod2)\over2}.
-\]
+```
 
 They remain in the legal interval and first reach `2b-2` at the final
 state. The modular certificate in Section 1 and the scalar predecessor
@@ -88,26 +88,27 @@ also checks every state explicitly, without using a huge integer.
 Let u be the integer represented by U, and let fixed-width reversal
 be denoted by `R_s`. Define
 
-\[
+```math
 p=b^a+b^{a-1}-1-u,\qquad
 v=R_{a-1}((p-u-1)/b),\qquad t=v+R_a(u).
-\]
+```
 
 Let V, P, Q be the fixed-width digit words for v,p,t at widths a-1,a,a.
 The outer theorem, independently checked here by base-b columns, gives
 
-\[
+```math
 \begin{aligned}
 p&=u+1+bR_{a-1}(v), & t&=v+R_a(u),\\
-p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=b^a. \tag{1}
+p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=b^a.
 \end{aligned}
-\]
+\tag{1}
+```
 
 All digits are legal, and the four relevant endpoints are
 
-\[
+```math
 U_0=1,\quad V_{a-2}=b-3,\quad P_0=b-1,\quad Q_{a-1}=b-2. \tag{2}
-\]
+```
 
 For efficient construction, P is the digitwise `(b-1)` complement of U,
 with its first digit incremented. Subtracting `U+1` from P gives a
@@ -127,21 +128,21 @@ The core W, most significant first, is
 
 Write `ell=17`, `w=value(W)`, and define
 
-\[
+```math
 \begin{aligned}
 z&=w+bR_\ell(w)+b-1-b^\ell,\\
 f&=z+R_{\ell+1}(z)+1,\\
 y&=f+bR_{\ell+1}(f)+b-1-b^{\ell+1},\\
 g&=y+R_{\ell+2}(y)+1.
 \end{aligned}
-\]
+```
 
 The exact integer computation gives
 
-\[
+```math
 0\le z,f<b^{\ell+1},\quad 0\le y,g<b^{\ell+2},\qquad
 g=(b-1)b^{\ell+1}+bw. \tag{3}
-\]
+```
 
 Thus, with Z,F,Y denoting those fixed-width words, the last core word
 is exactly `[b-1]+W+[0]`. The complete intermediate digit arrays are
@@ -152,14 +153,14 @@ their independent carry-path replay do not require constructing u.
 
 For every integer `k>=1`, use these words:
 
-\[
+```math
 \begin{aligned}
 A_0(k)&=U\,(b-1)^k\,W\,0^k\,V,\\
 A_1(k)&=P\,0^{k-1}\,Z\,(b-1)^{k-1}\,Q,\\
 A_2(k)&=U\,(b-1)^k\,F\,0^k\,V,\\
 A_3(k)&=P\,0^{k-1}\,Y\,(b-1)^{k-1}\,Q.
 \end{aligned} \tag{4}
-\]
+```
 
 Zero-length runs at k=1 are empty. To check the identities for every k
 without expanding giant coefficients, set `X=b^k`, `C=b^(a-1)`,
@@ -183,18 +184,18 @@ constant coefficients match the next phase. The definitions in (3)
 make its linear coefficient match as well. For the last phase, the
 linear coefficient is
 
-\[
+```math
 (g-b^{\ell+2})C=b(w-b^\ell)C,
-\]
+```
 
 and the quadratic coefficient is `(u+1)b^(ell+2)C`; the constant is v.
 This is exactly A0 with X replaced by bX. Therefore ordinary
 reverse-and-add satisfies
 
-\[
+```math
 A_0(k)\longrightarrow A_1(k)\longrightarrow A_2(k)
 \longrightarrow A_3(k)\longrightarrow A_0(k+1) \tag{5}
-\]
+```
 
 for every k>=1. These are ordinary numeral reversals: (2) makes the
 leading digit nonzero in every phase. The same endpoints are unequal

@@ -44,14 +44,18 @@ successive complete lift, before removing its nonrecurrent states.
 
 ## 2. Why the overflow period can be fixed without fixing the digit period
 
-Let $\delta=(\delta_0,\ldots,\delta_{q-1})$ be an overflow schedule.
+Let $`\delta=(\delta_0,\ldots,\delta_{q-1})`$ be an overflow schedule.
 At local width $m$, retain a phase $t\in\mathbb Z/q\mathbb Z$, the
 last $m$ digits as an integer $X$, and the first $m$ digits as an integer
-$Y$. Thus $0\le X<2^m$ and $2^{m-1}\le Y<2^m$.
-For either incoming high-block carry $h\in\{0,1\}$, compute
+$Y$. Thus $`0\le X<2^m`$ and $`2^{m-1}\le Y<2^m`$.
+For either incoming high-block carry $`h\in\{0,1\}`$, compute
 
-$$U=X+R_m(Y),\qquad V=Y+R_m(X)+h,\qquad d=[V\ge2^m],$$
-$$X'=U\bmod2^m,\qquad Y'=\lfloor V/2^d\rfloor.\tag{1}$$
+```math
+U=X+R_m(Y),\qquad V=Y+R_m(X)+h,\qquad d=[V\ge2^m],
+```
+```math
+X'=U\bmod2^m,\qquad Y'=\lfloor V/2^d\rfloor.\tag{1}
+```
 
 Retain the edge
 $(t,X,Y)\to(t+1,X',Y')$ exactly when $d=\delta_t$.
@@ -71,11 +75,13 @@ For example, the schedule `0111` has a nonempty recurrent graph through
 width six and an empty one at width seven. At width six its recurrent
 part contains the following eight-cycle, in $(t,X,Y)$ coordinates:
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 (0,2,43)&\to(1,55,59)\to(2,46,59)\to(3,37,44)\\
 &\to(0,50,42)\to(1,7,61)\to(2,54,58)\to(3,13,43)
 \to(0,2,43).
-\end{aligned}$$
+\end{aligned}
+```
 
 One valid incoming-carry sequence is $00000010$. The overflow word
 repeats after four edges, while these local block values return only
@@ -85,7 +91,7 @@ therefore lose the all-multiples conclusion.
 
 ## 3. Complete recurrent lifting and its proof
 
-The width-one graph starts with every $(t,X,1)$ for $X\in\{0,1\}$.
+The width-one graph starts with every $(t,X,1)$ for $`X\in\{0,1\}`$.
 For each width remove all edges between distinct strongly connected
 components (SCCs). An isolated singleton without a self-loop contributes
 no retained vertex. The remaining edges are exactly the edges on cycles.
@@ -93,15 +99,21 @@ no retained vertex. The remaining edges are exactly the edges on cycles.
 Suppose the recurrent graph at width $m$ is known. Every candidate at
 width $m+1$ has the form
 
-$$\widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{2}$$
+```math
+\widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
+\qquad a,z\in\{0,1\}.\tag{2}
+```
 
 All four extensions of every retained vertex are generated. A candidate
 edge is evaluated directly by (1). Its projection to width $m$ is
 
-$$\pi(t,\widetilde X,\widetilde Y)
-=(t,\widetilde X\bmod2^m,\lfloor\widetilde Y/2\rfloor),$$
-$$\widehat h=\lfloor(a+z+h)/2\rfloor.\tag{3}$$
+```math
+\pi(t,\widetilde X,\widetilde Y)
+=(t,\widetilde X\bmod2^m,\lfloor\widetilde Y/2\rfloor),
+```
+```math
+\widehat h=\lfloor(a+z+h)/2\rfloor.\tag{3}
+```
 
 Require the entire projected edge, including $\widehat h$, to belong to
 the previous recurrent graph. Then recompute the complete recurrent
@@ -117,7 +129,7 @@ graph for this schedule at its width.
 
 For an infinite actual trajectory, fix any width $m$. Its values strictly
 increase, so its numeral eventually has at least $2m$ digits. Its local
-states then form an infinite path in the finite width-$m$ graph. Every
+states then form an infinite path in the finite width-$`m`$ graph. Every
 such path eventually remains in an SCC containing a cycle. Therefore an
 empty recurrent graph at any finite width contradicts an eventually
 repeated schedule. Applying this reasoning at successive widths also
@@ -177,60 +189,72 @@ They are useful necessary conditions, but neither yields the unrestricted
 growth obstruction at this checkpoint. The derivation is retained here
 to separate a valid identity from a proposed invariant.
 
-Suppose a period-$p$ stabilized exterior has infinite low and high radial
-bits $a_t(j),z_t(j)$. Write $c_t(j)$ for the low carry entering column
+Suppose a period-$`p`$ stabilized exterior has infinite low and high radial
+bits $`a_t(j),z_t(j)`$. Write $c_t(j)$ for the low carry entering column
 $j$, so $c_t(0)=0$. The low-column relation is
 
-$$a_{t+1}(j)=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1).\tag{4}$$
+```math
+a_{t+1}(j)=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1).\tag{4}
+```
 
 In the 2-adic integers define
-$x_t=\sum_{j\ge0}a_t(j)2^j$ and
-$v_t=\sum_{j\ge0}z_t(j)2^j$. Multiplying (4) by $2^j$ and
+$`x_t=\sum_{j\ge0}a_t(j)2^j`$ and
+$`v_t=\sum_{j\ge0}z_t(j)2^j`$. Multiplying (4) by $2^j$ and
 telescoping the carries gives
 
-$$x_{t+1}=x_t+v_t,\qquad \sum_{t=0}^{p-1}v_t=0
-\quad\text{in }\mathbb Z_2.\tag{5}$$
+```math
+x_{t+1}=x_t+v_t,\qquad \sum_{t=0}^{p-1}v_t=0
+\quad\text{in }\mathbb Z_2.\tag{5}
+```
 
 These are 2-adic values, not nonnegative ordinary real sums. Therefore
 the leading one in every $v_t$ does not make (5) contradictory.
 
 For the real reversed-coordinate values define
 
-$$u_t=\sum_{j\ge0}a_t(j)2^{-j-1},\quad
+```math
+u_t=\sum_{j\ge0}a_t(j)2^{-j-1},\quad
 y_t=\sum_{j\ge0}z_t(j)2^{-j-1},\quad
-C_t=\sum_{j\ge0}c_t(j)2^{-j-1}.$$
+C_t=\sum_{j\ge0}c_t(j)2^{-j-1}.
+```
 
 For the low equation, the shifted carry sum is
-$\sum_{j\ge0}c_t(j+1)2^{-j-1}=2C_t$, because $c_t(0)=0$.
+$`\sum_{j\ge0}c_t(j+1)2^{-j-1}=2C_t`$, because $c_t(0)=0$.
 For the high equation put
-$h_t(j)=a_t(j)+z_t(j)+d_t(j+1)-2d_t(j)$ with
-$d_t(0)=\delta_t$. Its real digit value is
-$H_t=u_t+y_t-\delta_t$. A nonoverflowing output has value
-$y_{t+1}=H_t$; an overflowing output prepends one and has value
-$y_{t+1}=(1+H_t)/2$. Thus absolute convergence and these two carry
+$`h_t(j)=a_t(j)+z_t(j)+d_t(j+1)-2d_t(j)`$ with
+$`d_t(0)=\delta_t`$. Its real digit value is
+$`H_t=u_t+y_t-\delta_t`$. A nonoverflowing output has value
+$`y_{t+1}=H_t`$; an overflowing output prepends one and has value
+$`y_{t+1}=(1+H_t)/2`$. Thus absolute convergence and these two carry
 telescopes give
 
-$$u_{t+1}=u_t+y_t-3C_t,\qquad
-2^{\delta_t}y_{t+1}=u_t+y_t.\tag{6}$$
+```math
+u_{t+1}=u_t+y_t-3C_t,\qquad
+2^{\delta_t}y_{t+1}=u_t+y_t.\tag{6}
+```
 
 Here $1/2\le y_t\le1$, and the endpoint parity alternates between
 $u_t\le1/2$ and $u_t\ge1/2$. Equality cases must be retained: distinct
 infinite bit strings can have the same dyadic real value. Summing and
 multiplying (6) around the temporal cycle yields
 
-$$\sum_tu_t=\sum_t\delta_ty_{t+1},\qquad
+```math
+\sum_tu_t=\sum_t\delta_ty_{t+1},\qquad
 \sum_ty_t=3\sum_tC_t,\qquad
-g=\sum_t\log_2(1+u_t/y_t).\tag{7}$$
+g=\sum_t\log_2(1+u_t/y_t).\tag{7}
+```
 
 The real aggregate conditions, even with the immediate endpoint carry
 bounds, do **not** imply $g=p/2$. An explicit relaxed two-phase example is
 
-$$\delta=(1,1),\quad (u_0,u_1)=(2/5,4/5),\quad
-(y_0,y_1)=(2/3,8/15),\quad (C_0,C_1)=(4/45,14/45).\tag{8}$$
+```math
+\delta=(1,1),\quad (u_0,u_1)=(2/5,4/5),\quad
+(y_0,y_1)=(2/3,8/15),\quad (C_0,C_1)=(4/45,14/45).\tag{8}
+```
 
 It satisfies (6), the alternating endpoint intervals, and
 $0\le C_0\le1/4$, $1/4\le C_1\le1/2$. Its product in (7) is
-$(8/5)(5/2)=4$, giving $g=2>p/2$. It is not a valid exterior trajectory:
+$(8/5)(5/2)=4$, giving $`g=2>p/2`$. It is not a valid exterior trajectory:
 the digits must additionally satisfy every column equation and (5).
 Thus an argument based only on these aggregate real constraints fails.
 

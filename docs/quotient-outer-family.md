@@ -5,18 +5,18 @@ its first member, so the universal core obstruction rules out the exact
 four-step construction there. This investigation constructs an infinite
 outer family inside the necessary residue class `b=2 modulo12`:
 
-\[
+```math
 b_0=26,\qquad b_{j+1}=4096b_j+14490,\qquad j\ge0.
-\]
+```
 
 Every member has a shortest outer prefix of width `8+12j`. Nevertheless,
 **only the first member can have the specified returning core**. The
 stronger all-width result is
 
-\[
+```math
 \boxed{b\equiv26\pmod{128}\text{ admits the exact four-half-step
 returning core if and only if }b=26.}
-\]
+```
 
 The exclusion follows from a complete 48-state symbolic graph for all
 `b=26+128k`, k>=1. It is not an extrapolation of the first two negative
@@ -28,9 +28,9 @@ periods, shell architectures, and Lychrel constructions remain open.
 
 An outer prefix of minimum width a necessarily satisfies
 
-\[
+```math
 2b+7\mid3(-2)^a-1.
-\]
+```
 
 The earlier family takes the entire positive numerator as the modulus,
 which gives bases divisible by four for large even a. To obtain the
@@ -40,16 +40,16 @@ quotient that is five modulo eight changes the modulus to three.
 
 Thirteen is such a quotient, and
 
-\[
+```math
 3\cdot2^8\equiv1\pmod{13},\qquad2^{12}\equiv1\pmod{13}.
-\]
+```
 
 Therefore put
 
-\[
+```math
 a_j=8+12j,\quad M_j=\frac{3\cdot2^{a_j}-1}{13},\quad
 b_j=\frac{M_j-7}{2}=\frac{384\cdot4096^j-46}{13}. \tag{1}
-\]
+```
 
 These are integers, and (1) gives the displayed base recurrence. Its
 first three values are `26, 120986, 495573146`. The recurrence preserves
@@ -66,9 +66,9 @@ progression addressed by the core theorem below.
 
 Let a=8+12j, M=(3*2^a-1)/13, and q=-2. Then M>=59 and
 
-\[
+```math
 3q^a\equiv1\pmod M. \tag{2}
-\]
+```
 
 We must check both minimality and the forbidden boundary in the
 [outer arithmetic criterion](outer-base-arithmetic.md). Membership of
@@ -78,9 +78,9 @@ three in the subgroup alone would be insufficient.
 
 For every a>=8,
 
-\[
+```math
 3\cdot2^{a-4}+1<M.
-\]
+```
 
 Multiplying by thirteen reduces this inequality to
 `14 < 9*2^(a-4)`. Therefore, for `0<=s<=a-4`, neither of the
@@ -93,9 +93,9 @@ give a forbidden minus-one hit. Their nonzero status includes s=0.
 Suppose `3q^(a-r)=1 modulo M`, where r=1,2,3. Subtracting q^r
 times that congruence from (2) forces
 
-\[
+```math
 M\mid q^r-1\in\{-3,3,-9\}.
-\]
+```
 
 All are nonzero and smaller than 59 in absolute value. Thus a is the
 first nonnegative inverse-three exponent.
@@ -103,9 +103,9 @@ first nonnegative inverse-three exponent.
 If instead `q^(a-r)=-1 modulo M`, with r=0,1,2,3, equation (2)
 would force
 
-\[
+```math
 M\mid3q^r+1\in\{4,-5,13,-23\},
-\]
+```
 
 again impossible. Together with the early range, this excludes every
 minus-one hit through exponent a, including a itself.
@@ -153,17 +153,17 @@ counts are preserved in
 
 Use folded state
 
-\[
+```math
 (p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)
-\]
+```
 
 from the [exact core automaton](core-return-automaton.md). The two digit
 coordinates are rational affine functions of b. Initialize all four
 legal boundary classes on the exact domain
 
-\[
+```math
 \mathcal D=\{b\ge154:b\equiv26\pmod{128}\}.
-\]
+```
 
 Apply the exact [symbolic successor recurrence](parametric-core-layers.md)
 until no new state/domain pair appears. A domain remains an arithmetic
@@ -199,9 +199,9 @@ part has only three inward layers. No depth extrapolation is involved.
 
 An odd center requires equal c and d carry pairs and the equation
 
-\[
+```math
 E(b)=4t-p+2e_L+h_L-b(2e_R+h_R)=0.
-\]
+```
 
 Only twelve recorded states pass those carry-pair requirements. Their
 remaining equations, before the intermediate digit bound is imposed,
@@ -217,9 +217,9 @@ are the following triples `(A,C,D)` representing `(A*b+C)/D=0`:
 None has a root at b>=154. Only three edges pass the even-center carry
 requirements. Their low-minus-high expressions are
 
-\[
+```math
 (-3b-2)/16,\qquad(b-26)/32,\qquad(181b+414)/256,
-\]
+```
 
 again nonzero throughout D. Additional digit constraints cannot create
 an acceptance. Thus the complete graph has neither kind of center.

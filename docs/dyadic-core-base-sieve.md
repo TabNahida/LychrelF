@@ -27,15 +27,17 @@ not every possible Lychrel construction in these bases.
 
 Let the fixed-width core map be
 
-$$
+```math
 F_{b,\ell}(w)=z+R_{\ell+1}(z)+1,\qquad
 z=w+bR_\ell(w)+(b-1)-b^\ell,
-$$
+```
 
 where every intermediate quantity has the required digit width and
 `R_j` reverses exactly j digits, including zero padding. We study
 
-$$F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw.\tag{1}$$
+```math
+F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw.\tag{1}
+```
 
 The [universal base argument](core-base-arithmetic.md) proves that (1)
 requires `b=2 mod4` and `b!=1 mod3`. The four complete initial folded
@@ -66,7 +68,9 @@ different states can obscure a finite numeric cycle.
 
 On a singleton domain only, replace
 
-$$p(b),t(b)\quad\text{by}\quad p(\beta),t(\beta).\tag{2}$$
+```math
+p(b),t(b)\quad\text{by}\quad p(\beta),t(\beta).\tag{2}
+```
 
 These are stored as constant affine functions with the same domain
 `{beta}` and the same carry bits. This is exact evaluation, not
@@ -113,7 +117,9 @@ For an odd center the necessary carry equalities are `c_L=c_R` and
 `d_L=d_R`; the middle digit is `2t+e_L-b*e_R`, and the final center
 equation is
 
-$$4t-p+2e_L+h_L-b(2e_R+h_R)=0.\tag{3}$$
+```math
+4t-p+2e_L+h_L-b(2e_R+h_R)=0.\tag{3}
+```
 
 Even centers require the incoming/outgoing carry swaps, equal e and h
 center carries, and equality of the low and high core digit on that
@@ -139,7 +145,9 @@ Combine this with `b!=1 mod3`. Each remaining class modulo 256 has
 exactly two permitted lifts modulo 768, by coprimality of 3 and 256.
 Thus, if C(X) counts bases at most X admitting (1),
 
-$$C(X)\le\frac{68}{768}X+O(1)=\frac{17}{192}X+O(1).\tag{4}$$
+```math
+C(X)\le\frac{68}{768}X+O(1)=\frac{17}{192}X+O(1).\tag{4}
+```
 
 In particular the upper asymptotic density is at most 17/192. No
 existence of a natural density, attainment of this bound, or zero-density

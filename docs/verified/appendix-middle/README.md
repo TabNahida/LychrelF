@@ -1,9 +1,11 @@
 # Which inputs attain the first twelve decimal records?
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Start with a positive integer `n`. Repeatedly add its decimal reversal
 without stopping at palindromes. For the positive-time column set
-`P = n + reverse(n)`. For the inclusive column set `P = n`.
-In **every row** require `P` to be a palindrome. Inspect its canonical
+$P=n+\operatorname{rev}_{10}(n)$. For the inclusive column set $P=n$.
+In **every row** require $P$ to be a palindrome. Inspect its canonical
 decimal expansion, without padding. The table lists necessary and
 sufficient conditions for the indicated visit to occur at the earliest
 possible time. Those times are proved in [PeakRecords.lean](../appendix-peaks/PeakRecords.lean).

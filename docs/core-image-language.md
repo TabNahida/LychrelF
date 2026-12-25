@@ -5,9 +5,9 @@
 There is an exact deterministic four-state recognizer for fixed-width
 words of the form
 
-$$
-H_{b,n}(z)=z+R_n(z)+1<b^n,\qquad0\le z<b^n.             \tag{1}
-$$
+```math
+H_{b,n}(z)=z+R_n(z)+1<b^n,\qquad0\le z<b^n. \tag{1}
+```
 
 It reads opposite digit pairs from the outside inward. It also gives
 the exact number of preimages z as a product of simple integer factors.
@@ -23,10 +23,10 @@ first-addition equation.
 Using the recognizer as an early constraint in the longer-return graph
 completes the radius-four cases in bases **14, 20, 24, and 36**:
 
-$$
+```math
 \boxed{F^8(W)\ne E^4(W)\quad\text{for every core width},
-       \qquad E(W)=(b-1)W0.}                           \tag{2}
-$$
+       \qquad E(W)=(b-1)W0.} \tag{2}
+```
 
 All intermediate maps are required to be defined. Equation (2) excludes
 a sixteen-step ordinary reverse-and-add return in this shell-core
@@ -46,43 +46,43 @@ For (1), the initial carry is k_0=1, accounting for the increment, and
 the terminal carry is k_n=0, accounting for the absence of overflow.
 At inward depth i let
 
-$$
+```math
 (\alpha,\beta)=(k_i,k_{n-i}),\qquad
 (\alpha',\beta')=(k_{i+1},k_{n-1-i}).
-$$
+```
 
 The two opposite input digits have a common raw sum S. If the output
 digits at this pair are l on the low side and h on the high side, then
 
-$$
+```math
 l=S+\alpha-b\alpha',\qquad
-h=S+\beta'-b\beta.                                   \tag{3}
-$$
+h=S+\beta'-b\beta. \tag{3}
+```
 
 Subtracting the equations gives
 
-$$
-D=h-l+\alpha+b\beta=\beta'+b\alpha'.                  \tag{4}
-$$
+```math
+D=h-l+\alpha+b\beta=\beta'+b\alpha'. \tag{4}
+```
 
 There are only four possible values:
 
-$$
-D\in\{0,1,b,b+1\}.                                   \tag{5}
-$$
+```math
+D\in\{0,1,b,b+1\}. \tag{5}
+```
 
 They are distinct for every b>=2, so the next carry pair is uniquely
 determined when it exists. Equivalently,
 
-$$
-(\alpha',\beta')=\operatorname{divmod}(D,b),            \tag{6}
-$$
+```math
+(\alpha',\beta')=\operatorname{divmod}(D,b), \tag{6}
+```
 
 and both entries must be bits. Finally require
 
-$$
-S=l-\alpha+b\alpha',\qquad0\le S\le2b-2.              \tag{7}
-$$
+```math
+S=l-\alpha+b\alpha',\qquad0\le S\le2b-2. \tag{7}
+```
 
 Thus the four states are the carry pairs (0,0), (0,1), (1,0), (1,1),
 with initial state (1,0). A missing transition rejects the word.
@@ -96,9 +96,9 @@ accepted precisely when alpha=beta: the two fronts describe the same
 central carry. For an odd-width word with output center digit d, its
 preimage center digit z_mid must obey
 
-$$
-2z_{\rm mid}=d-\alpha+b\beta.                         \tag{8}
-$$
+```math
+2z_{\rm mid}=d-\alpha+b\beta. \tag{8}
+```
 
 The right side must therefore be even and lie between zero and 2b-2.
 When it exists, z_mid is unique. The empty word is rejected because
@@ -108,18 +108,18 @@ outside width zero directly.
 For an accepted pair with raw sum S, the number of ordered digit pairs
 (z_low,z_high) is
 
-$$
-C_b(S)=\min(S,b-1)-\max(0,S-b+1)+1.                    \tag{9}
-$$
+```math
+C_b(S)=\min(S,b-1)-\max(0,S-b+1)+1. \tag{9}
+```
 
 The carry sequence has already been forced by the output word. Different
 opposite pairs use disjoint digit positions, and every pair choice with
 sum S satisfies the same two column equations. Therefore the exact
 number of fixed-width preimages is
 
-$$
-\boxed{P_b(W)=\prod_{\text{opposite pairs}}C_b(S_i)}     \tag{10}
-$$
+```math
+\boxed{P_b(W)=\prod_{\text{opposite pairs}}C_b(S_i)} \tag{10}
+```
 
 when every pair and the center pass, and zero otherwise. This proves
 sufficiency as well as necessity: independently choose any digit pair
@@ -132,18 +132,18 @@ Leading zero digits are allowed in both W and its preimages.
 The padding E(W) has outer digits h=b-1 and l=0. From initial state
 (alpha,beta)=(1,0), equations (4)--(7) give
 
-$$
+```math
 D=b,\qquad(\alpha',\beta')=(1,0),\qquad S=b-1.
-$$
+```
 
 The padding pair is therefore a self-transition of the initial state,
 with exactly C_b(b-1)=b possible preimage pairs. The remaining word is
 read from exactly the same state as before. Consequently
 
-$$
+```math
 \boxed{P_b(E(W))=bP_b(W),\qquad
-       P_b(E^s(W))=b^sP_b(W).}                         \tag{11}
-$$
+       P_b(E^s(W))=b^sP_b(W).} \tag{11}
+```
 
 This holds also when the count is zero, including empty W. In particular
 membership is equivalent before and after stripping any number of
@@ -151,9 +151,9 @@ padding pairs.
 
 Every defined core-map output is
 
-$$
+```math
 F_{b,\ell}(w)=z+R_{\ell+1}(z)+1<b^{\ell+1}
-$$
+```
 
 for its valid intermediate z. It is therefore an H-image. Equation (11)
 shows that its normalization is still an H-image. This establishes the
@@ -167,9 +167,9 @@ checks all subsequent opposite pairs as well.
 Fix a low output digit l and the current carry pair. Solving (4) for
 the matching high digit gives
 
-$$
-h=l-\alpha-b\beta+\{0,1,b,b+1\}.                      \tag{12}
-$$
+```math
+h=l-\alpha-b\beta+\{0,1,b,b+1\}. \tag{12}
+```
 
 An interval of b consecutive integers can contain at most two members
 of this translated set: any three span at least b, whereas the digit
@@ -195,9 +195,9 @@ read input low digit l_(i-1), while the matching high digit h_(i-1)
 is selected by the next edge. The virtual recognizer has consumed the
 preceding i-1 complete pairs. Therefore it checks
 
-$$
-(l_{i-1},h_{i-1}),                                    \tag{13}
-$$
+```math
+(l_{i-1},h_{i-1}), \tag{13}
+```
 
 using the **last low digit already stored in the source queue**, rather
 than the new low digit l_i selected on that same edge. The new low digit

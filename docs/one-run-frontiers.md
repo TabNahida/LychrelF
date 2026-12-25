@@ -1,12 +1,16 @@
 # Arbitrary-width exclusions in base six and base ten
 
-**Result.** A fixed-boundary return around one growing constant
+**Update.** The [extended search](verified/appendix-frontier/README.md)
+raises the necessary period to **56 in base six** and **52 in decimal**.
+This note proves the earlier bound and documents its finite checks.
+
+**Earlier result.** A fixed-boundary return around one growing constant
 digit run requires period **at least 48 in both base six and base
 ten**. Each period counts individual applications
 of ordinary reverse-and-add. The proof covers eventual returns
 after an arbitrary finite entrance. No bound is placed on either
 fixed end. A different digit at each phase is permitted. At period
-48 the only remaining growth is 20 in base six or 12 in decimal.
+48 this stage left growth 20 in base six and 12 in decimal undecided.
 
 In particular the [width-limited period-24 result](exterior-block-period-twenty-four.md)
 in base six now has an arbitrary-width extension. Larger periods

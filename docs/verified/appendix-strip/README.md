@@ -1,5 +1,7 @@
 # A spatial proof of the 10001 pattern
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 The [time certificate](../appendix-exact/README.md) reduces equality at
 the twelfth decimal record to a palindrome `P` and a plan of 52 further
 additions. Call this condition `Winner P`. The plan prescribes growth

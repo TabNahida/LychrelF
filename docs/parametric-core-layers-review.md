@@ -18,11 +18,15 @@ validator remains the independent all-layer computational check.
 
 Write the two legal output digits of a paired addition as
 
-$$y_L=s+e_L-be'_L,\qquad y_R=s+e'_R-be_R.$$
+```math
+y_L=s+e_L-be'_L,\qquad y_R=s+e'_R-be_R.
+```
 
 Their difference is
 
-$$y_L-y_R=e_L-e'_R-b(e'_L-e_R).$$
+```math
+y_L-y_R=e_L-e'_R-b(e'_L-e_R).
+```
 
 If `e'_L = e_R`, the ordinary branch is retained for both choices of
 `e'_R`, with the reconstructed digit bounds deciding legality. If

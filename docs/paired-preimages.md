@@ -5,7 +5,7 @@ integers in base $b$ that avoid palindromes under reverse-and-add,
 including time zero. Write $T_b$ for that map.
 
 **Theorem, with finite integer certificates.** For every row below,
-$L_b(D)=\Omega_b(\lambda^{D/2})$. This holds at all sufficiently
+$`L_b(D)=\Omega_b(\lambda^{D/2})`$. This holds at all sufficiently
 large lengths of either parity. Equivalently the same construction
 supplies at least order $X^{\log_b(\lambda)/2}$ such integers up
 to $X$, by using the largest fully included length. For example
@@ -51,7 +51,7 @@ equal width and a fixed core $M$ between two runs of length $k$.
 The runs have digits $a,n-a$ with $a=0$ or $n$. When passing a
 period boundary, absorb all new pairs into $M$, keeping $k$ fixed.
 The core and ends can change with time. In all cases
-$X\ne Y^*$, where star is reversal. They exclude a palindrome even
+$`X\ne Y^*`$, where star is reversal. They exclude a palindrome even
 if every pair of the variable strip is changed. The
 [baseline certificates](../results/paired_periods.json) include
 all phases. Only their positive arithmetic identities are needed.
@@ -59,11 +59,11 @@ all phases. Only their positive arithmetic identities are needed.
 During each of $m$ steps allow all $k$ pairs in the strip to change.
 Require the same ends and cores as the baseline at every time.
 Keep its boundary cuts at **both** edges of the strip. For
-$S(M)=[M]+[M^*]$ the inner boundary satisfies
-$$
- S(M)+\alpha b^{|M|}+\beta=[N],\qquad
- (\alpha,\beta)=(b^\delta c-1,c),\qquad |N|=|M|+\delta.
-$$
+$`S(M)=[M]+[M^*]`$ the inner boundary satisfies
+```math
+S(M)+\alpha b^{|M|}+\beta=[N],\qquad
+(\alpha,\beta)=(b^\delta c-1,c),\qquad |N|=|M|+\delta.
+```
 Here $N$ is the next fixed core. These identities are checked
 directly. The same cut also works outside a baseline strip of
 any length, since it has the loop of sum $n$ with output digits
@@ -78,24 +78,24 @@ the window.
 
 ## 2. Counting without duplication
 
-A vertex lists the $m$ cut entries $(\alpha_i,\beta_i)$ in temporal
-order. Every $\beta_i$ is a bit, and $-1\le\alpha_i<b^{\delta_i}$.
+A vertex lists the $m$ cut entries $`(\alpha_i,\beta_i)`$ in temporal
+order. Every $\beta_i$ is a bit, and $`-1\le\alpha_i<b^{\delta_i}`$.
 The root contains the prescribed boundary entries. An edge inwards
-to $(A_i,B_i)$ starts with a label $q_0$ between zero and $2n$.
-Test, for $0\le i<m$,
-$$
- x_i=q_i+\beta_i-bB_i,\qquad
- y_i=(q_i+b\alpha_i-A_i)/b^{\delta_i},\qquad
- q_{i+1}=x_i+y_i.
-$$
-Both $x_i,y_i$ must be integer digits. Require $q_m=n$. These are
+to $`(A_i,B_i)`$ starts with a label $q_0$ between zero and $2n$.
+Test, for $`0\le i<m`$,
+```math
+x_i=q_i+\beta_i-bB_i,\qquad
+y_i=(q_i+b\alpha_i-A_i)/b^{\delta_i},\qquad
+q_{i+1}=x_i+y_i.
+```
+Both $`x_i,y_i`$ must be integer digits. Require $q_m=n$. These are
 the [cut identities](paired-periods.md#2-why-a-finite-graph-suffices-at-the-outside).
 They extend a valid equation at a deeper cut by a digit pair on
-both words, with next high and low digits $y_i,x_i$. Thus each
+both words, with next high and low digits $`y_i,x_i`$. Thus each
 closed root walk gives genuine ordinary additions by expanding
 from the core outwards and reattaching the ends. At the initial
 time allow each ordered digit split of $q_0$. Give the edge weight
-$b-|n-q_0|$ for precisely these choices.
+$`b-|n-q_0|`$ for precisely these choices.
 
 There is no multiplicity from guesses of carries. For fixed initial
 sums and splits the numerical words at every subsequent step are
@@ -122,31 +122,31 @@ trimming preserves all closed walks.
 The following two windows use $m=2$. They require no large search.
 In base three take phase zero, $\delta=00,c=11$. Write a vertex
 as the sequence of $(\alpha,\beta)$ entries. In the order
-$$
- ((0,1),(0,1)),\quad ((-1,0),(0,1)),\quad
- ((0,1),(-1,0)),\quad ((-1,0),(-1,0))
-$$
+```math
+((0,1),(0,1)),\quad ((-1,0),(0,1)),\quad
+((0,1),(-1,0)),\quad ((-1,0),(-1,0))
+```
 the matrix is
-$$
- A=\begin{pmatrix}
- 3&1&0&0\\1&3&2&0\\0&2&3&1\\0&0&1&3
- \end{pmatrix}.
-$$
+```math
+A=\begin{pmatrix}
+3&1&0&0\\1&3&2&0\\0&2&3&1\\0&0&1&3
+\end{pmatrix}.
+```
 It has a positive eigenvector $(1,1+\sqrt2,1+\sqrt2,1)$
 with eigenvalue $4+\sqrt2$. The first four root counts are
 $3,10,36,140$.
 
 In base six take phase one of A, $\delta=10,c=01$. Use the order
-$$
- ((-1,0),(0,1)),\quad ((2,0),(-1,1)),\quad
- ((5,1),(-1,0)),\quad ((2,1),(0,0)).
-$$
+```math
+((-1,0),(0,1)),\quad ((2,0),(-1,1)),\quad
+((5,1),(-1,0)),\quad ((2,1),(0,0)).
+```
 The corresponding matrix is
-$$
- A=\begin{pmatrix}
- 6&0&0&3\\6&0&0&0\\0&3&6&0\\0&0&6&0
- \end{pmatrix}.
-$$
+```math
+A=\begin{pmatrix}
+6&0&0&3\\6&0&0&0\\0&3&6&0\\0&0&6&0
+\end{pmatrix}.
+```
 Its positive eigenvector $(1,\sqrt3-1,1,\sqrt3-1)$ gives
 $\lambda=3+3\sqrt3$. The first four counts are $6,36,216,1620$.
 The exact cut lists and input labels for both examples are checked
@@ -157,9 +157,9 @@ case.
 
 It suffices to exhibit a strongly connected graph with a root loop
 and a nonzero integer vector $w\ge0$ satisfying
-$$
- 1000Aw\ \ge\ t w,\qquad t=1000\lambda.
-$$
+```math
+1000Aw\ \ge\ t w,\qquad t=1000\lambda.
+```
 Indeed, reach a positive coordinate from the root in a fixed number
 of steps. By iteration of the inequality, the total weight of paths
 from there of length $j$ is at least a positive constant times

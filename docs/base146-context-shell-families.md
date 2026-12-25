@@ -5,14 +5,16 @@ base 146** after insertion into the existing compatible outer shell.
 For every pair of independent integers $r\ge0$ and $k\ge1$, the full word
 $A_{r,k}$ below has length
 
-$$|A_{r,k}|=178+2r+2k$$
+```math
+|A_{r,k}|=178+2r+2k
+```
 
-and satisfies $T_{146}^4(A_{r,k})=A_{r,k+1}$. All four intermediate
+and satisfies $`T_{146}^4(A_{r,k})=A_{r,k+1}`$. All four intermediate
 phases have unequal first and last digits, so the ordinary reverse-and-add
 orbit never reaches a palindrome. The first displayed seed, $A_{0,1}$,
 has exactly 180 base-146 digits.
 
-Here $T_b(N)=N+R_b(N)$ uses ordinary integer digit reversal in base $b$.
+Here $`T_b(N)=N+R_b(N)`$ uses ordinary integer digit reversal in base $b$.
 
 This is a consequence of the established core and shell identities.
 No mathematical novelty, minimum-length, decimal Lychrel, or distinct
@@ -25,8 +27,10 @@ All arrays list integer digits most significant first; every entry lies
 between 0 and 145. Put $b=146$, $M=145$, and let $R_n(x)$ reverse
 exactly $n$ digits, preserving internal leading zeros. Write
 
-$$\mathsf U_n(x)=x+bR_n(x)+M-b^n,\qquad
-  \mathsf V_n(x)=x+R_n(x)+1.$$
+```math
+\mathsf U_n(x)=x+bR_n(x)+M-b^n,\qquad
+  \mathsf V_n(x)=x+R_n(x)+1.
+```
 
 These internal maps differ from ordinary reverse-and-add. Their domains
 include the required fixed-width bounds. The shortest returning chain is
@@ -42,14 +46,16 @@ Its four half-steps are $W\to Z\to F\to Y\to MW0$, with raw and
 ordinary internal half-steps alternating. Padding $r$ times gives the
 chain
 
-$$M^rW0^r\ \longrightarrow\ 0^rZM^r\
- \longrightarrow\ M^rF0^r\ \longrightarrow\ 0^rYM^r\
- \longrightarrow\ M^{r+1}W0^{r+1}. \tag{1}$$
+```math
+M^rW0^r\ \longrightarrow\ 0^rZM^r\;
+ \longrightarrow\ M^rF0^r\ \longrightarrow\ 0^rYM^r\;
+ \longrightarrow\ M^{r+1}W0^{r+1}. \tag{1}
+```
 
 For example, the raw padding identity is
-$\mathsf U_{n+2}(Mx0)=0\,\mathsf U_n(x)\,M$.
+$`\mathsf U_{n+2}(Mx0)=0\,\mathsf U_n(x)\,M`$.
 The following ordinary half-step gives
-$\mathsf V_{n+3}(0zM)=M\,\mathsf V_{n+1}(z)\,0$.
+$`\mathsf V_{n+3}(0zM)=M\,\mathsf V_{n+1}(z)\,0`$.
 Induction proves (1), with all widths preserved, for every $r\ge0$.
 
 Let $L=(36,82,112,49,55,72)$ and $R=(72,55,50,111,81,37)$.
@@ -65,18 +71,22 @@ The [fixed-context certificate](fixed-core-contexts.md) supplies:
 
 Applying this certificate to (1) gives the exact four core words
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 C_r&=L_0M^rW0^rR_0=LM^{r+1}W0^{r+1}R,\\
 Z_r&=L_1 0^r ZM^rR_1,\\
 F_r&=L_2M^rF0^rR_2,\\
 Y_r&=L_3 0^r YM^rR_3.
-\end{aligned} \tag{2}$$
+\end{aligned} \tag{2}
+```
 
 Their widths are $\ell,\ell+1,\ell+1,\ell+2$, where $\ell=19+2r$,
 and their next half-step is $MC_r0$. To see the final closure directly,
 
-$$L_4(M^{r+1}W0^{r+1})R_4
- =(ML)(M^{r+1}W0^{r+1})(R0)=MC_r0.$$
+```math
+L_4(M^{r+1}W0^{r+1})R_4
+ =(ML)(M^{r+1}W0^{r+1})(R0)=MC_r0.
+```
 
 The [complete core-language proof](core-constructor-obstructions.md)
 independently proves that every $C_r$ is an unbordered primitive
@@ -101,28 +111,34 @@ Its prefix $U$ has width $a=80$ and is
 ~~~
 
 This one array determines the remaining shell words exactly. Put
-$u=[U]_b$, $D=b^{80}$, $H=b^{79}$, and define
+$`u=[U]_b`$, $D=b^{80}$, $H=b^{79}$, and define
 
-$$p=D+H-1-u,\qquad
+```math
+p=D+H-1-u,\qquad
   v=R_{79}\left(\frac{p-u-1}{b}\right),\qquad
-  t=v+R_{80}(u). \tag{3}$$
+  t=v+R_{80}(u). \tag{3}
+```
 
 Represent $v,p,t$ at widths $79,80,80$ as $V,P,Q$. The quotient in
-(3) is integral and belongs to $[0,H)$. Direct independent integer
+(3) is integral and belongs to $`[0,H)`$. Direct independent integer
 checks give all four exterior identities
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 p&=u+1+bR_{79}(v),\\
 t&=v+R_{80}(u),\\
 p+R_{80}(t)+1&=b(u+1),\\
 R_{80}(p)+R_{80}(u)&=D.
-\end{aligned} \tag{4}$$
+\end{aligned} \tag{4}
+```
 
 All four shell words have legal digits, and their fixed endpoint pairs
 are
 
-$$\bigl(U_{\rm first},V_{\rm last}\bigr)=(1,143),\qquad
-  \bigl(P_{\rm first},Q_{\rm last}\bigr)=(145,144). \tag{5}$$
+```math
+\bigl(U_{\rm first},V_{\rm last}\bigr)=(1,143),\qquad
+  \bigl(P_{\rm first},Q_{\rm last}\bigr)=(145,144). \tag{5}
+```
 
 The new artifact copies all four complete arrays and exact integer
 values from the earlier certificate, then rechecks (4). No outer-shell
@@ -130,31 +146,39 @@ search is repeated.
 
 ## 3. Two universal shell transitions
 
-For an arbitrary width-$n$ internal word $X$ of value $x$, define
+For an arbitrary width-$`n`$ internal word $X$ of value $x$, define
 
-$$\mathsf E_k(X)=UM^kX0^kV,\qquad
-  \mathsf O_k(Z')=P0^{k-1}Z'M^{k-1}Q,\qquad k\ge1.$$
+```math
+\mathsf E_k(X)=UM^kX0^kV,\qquad
+  \mathsf O_k(Z')=P0^{k-1}Z'M^{k-1}Q,\qquad k\ge1.
+```
 
 Assume $Z'=\mathsf U_n(X)$ has width $n+1$, and put
 $F'=\mathsf V_{n+1}(Z')$, also at width $n+1$.
 Let their values be $z,f$, and put $q=b^k$. Concatenation gives
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 [\mathsf E_k(X)]_b
  &=(u+1)b^nHq^2+(x-b^n)Hq+v,\\
-[\mathsf O_k(Z')]_b
- &=p b^nHq^2+(z+1)Hq+t-D. \tag{6}
-\end{aligned}$$
+{}[\mathsf O_k(Z')]_b
+ &=p b^nHq^2+(z+1)Hq+t-D.
+\end{aligned}
+\tag{6}
+```
 
 The reversals of these full words are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 R(\mathsf E_k(X))
  &=R_{79}(v)b^{n+80}q^2+(R_n(x)+1)Dq+R_{80}(u)-D,\\
 R(\mathsf O_k(Z'))
  &=(R_{80}(t)+1)b^nHq^2
-   +(R_{n+1}(z)-b^{n+1})Hq+R_{80}(p). \tag{7}
-\end{aligned}$$
+   +(R_{n+1}(z)-b^{n+1})Hq+R_{80}(p).
+\end{aligned}
+\tag{7}
+```
 
 The outermost digits are nonzero, so these fixed-width reversals equal
 ordinary integer reversal. Adding the first line of (6) to the first
@@ -163,14 +187,18 @@ The linear coefficient becomes
 $H(x+bR_n(x)+b-b^n)=H(z+1)$, and the constant becomes $t-D$.
 Thus
 
-$$T_b(\mathsf E_k(X))=\mathsf O_k(\mathsf U_n(X)). \tag{8}$$
+```math
+T_b(\mathsf E_k(X))=\mathsf O_k(\mathsf U_n(X)). \tag{8}
+```
 
 Adding the second lines, the quadratic coefficient becomes
 $(u+1)b^{n+1}H$; the linear coefficient becomes
 $H(z+R_{n+1}(z)+1-b^{n+1})=H(f-b^{n+1})$; and the constant
 is $t-D+R_{80}(p)=v$. Therefore
 
-$$T_b(\mathsf O_k(Z'))=\mathsf E_k(\mathsf V_{n+1}(Z')). \tag{9}$$
+```math
+T_b(\mathsf O_k(Z'))=\mathsf E_k(\mathsf V_{n+1}(Z')). \tag{9}
+```
 
 These are exact identities for every $k\ge1$ and every width-valid
 inner half-step. Empty runs at $k=1$ cause no exception. Neither identity
@@ -180,21 +208,27 @@ restricts the internal parameter $r$.
 
 Insert (2) into (8)--(9). The four full integer words are
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 A_{r,k}&=UM^kC_r0^kV,\\
 H_{r,k}&=P0^{k-1}Z_rM^{k-1}Q,\\
 B_{r,k}&=UM^kF_r0^kV,\\
 J_{r,k}&=P0^{k-1}Y_rM^{k-1}Q.
-\end{aligned} \tag{10}$$
+\end{aligned} \tag{10}
+```
 
 Their exact ordinary reverse-and-add transitions are
 
-$$A_{r,k}\longrightarrow H_{r,k}\longrightarrow B_{r,k}
- \longrightarrow J_{r,k}\longrightarrow A_{r,k+1}. \tag{11}$$
+```math
+A_{r,k}\longrightarrow H_{r,k}\longrightarrow B_{r,k}
+ \longrightarrow J_{r,k}\longrightarrow A_{r,k+1}. \tag{11}
+```
 
 For the last equality, the core becomes $MC_r0$, and
 
-$$UM^k(MC_r0)0^kV=UM^{k+1}C_r0^{k+1}V.$$
+```math
+UM^k(MC_r0)0^kV=UM^{k+1}C_r0^{k+1}V.
+```
 
 The first two phase lengths are $178+2r+2k$ and the next two are
 $179+2r+2k$; the next seed has length $180+2r+2k$.
@@ -256,7 +290,9 @@ arithmetic.
 
 The audit uses every pair in
 
-$$r\in\{0,1,2,5,20\},\qquad k\in\{1,2,7\}.$$
+```math
+r\in\{0,1,2,5,20\},\qquad k\in\{1,2,7\}.
+```
 
 It verifies four shortest-source transitions, 20 family-core transitions,
 and 60 full ordinary transitions. Another 120 checks compare the full

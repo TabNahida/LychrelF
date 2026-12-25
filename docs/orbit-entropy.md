@@ -23,13 +23,13 @@ Use $I,S,U$ as defined in Section 2. They are finite, graph-dependent
 entropies, in bits. The following statements apply to both variants
 of membership.
 
-* **Real approximation.** If $\|Y-Z\|_F=o(\|Y\|_F)$, where $Y$ is
+* **Real approximation.** If $`\|Y-Z\|_F=o(\|Y\|_F)`$, where $Y$ is
   the table and $Z$ has cost $c$, then $c\ge3rS-o(r)$. A single
   product of cost $3rS+o(r)$ suffices.
 * **Two errors.** Suppose $Y=Z+G+E$, where $Z$ is entrywise in
   $2^{-p}\mathbb Z$, $G$ is entrywise in $2^q\mathbb Z$,
   $p\ge0,q\ge1$ are integers, $p/q=o(1)$ and
-  $\|E\|_F=o(\|Y\|_F)$. Then $c\ge3rI-o(r)$. A zero-one $Z$
+  $`\|E\|_F=o(\|Y\|_F)`$. Then $c\ge3rI-o(r)$. A zero-one $Z$
   of cost at most $3rU+o(r)$ suffices with $G=0$. If in addition
   $q/r\to\infty$, then $c\ge3rS-o(r)$, with a matching construction
   for a choice of $p=O(r)$. This last upper bound does not prescribe
@@ -59,13 +59,13 @@ The power-of-two row uses the same graph for every exponent $m\ge2$.
 The external input is the
 [planar two-error theorem of Arithmetic Tensor Geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L234-L266).
 We use it only on products of equality wires. For such a triangle
-with dimensions $D_1,D_2,D_3$ and $\sum_j\log D_j=O(r)$, two errors
+with dimensions $`D_1,D_2,D_3`$ and $`\sum_j\log D_j=O(r)`$, two errors
 as above imply
-$$
- c\ge\sum_j\log_2 D_j-o(r).
-$$
+```math
+c\ge\sum_j\log_2 D_j-o(r).
+```
 Indeed the diameter is one, the half-perimeter is $3/2$, the
-logarithm of the number of entries is $2\sum_j\log_2 D_j$, and
+logarithm of the number of entries is $`2\sum_j\log_2 D_j`$, and
 both error coefficients in that theorem tend to zero. Direct sum,
 local addition and restriction bound the supremum there by $c$.
 For a real approximation without $G$ we can use the same conclusion.
@@ -84,15 +84,15 @@ There is a word $H$ with $M_H=yx$, where $x$ is a row, $y$ is a
 column, $xy=1$ and $x,y$ are stationary under appending or prepending
 the root-loop letter. The nonzero rows $xM_v$ form the list $l_i$.
 The nonzero columns $M_v y$ form the list $r_j$. Then
-$$
- B_{ij}=l_i r_j\in\{0,1\}.
-$$
+```math
+B_{ij}=l_i r_j\in\{0,1\}.
+```
 For example these are ordinary path counts between fixed root
 contexts at both ends. The rank of $B$ is $R$.
 
-Let $W=\sum_a M_a$ over the individual letters. Use positive
+Let $`W=\sum_a M_a`$ over the individual letters. Use positive
 right and left Perron vectors $f,g^\top$ with $g^\top f=1$ and
-eigenvalue $\lambda>1$. Form the finite automata on the rows
+eigenvalue $`\lambda>1`$. Form the finite automata on the rows
 (append one letter) and columns (prepend one letter), omitting
 zero transitions and counting distinct letters with multiplicity.
 Each automaton is primitive. From a row use a path from any state
@@ -102,15 +102,15 @@ reverses the paths.
 
 The right Perron coordinates of these two automata are respectively
 $l_i f$ and $g^\top r_j$, with the same eigenvalue $\lambda$.
-Normalize their left Perron coordinates $a_i,b_j$ by
-$$
- \sum_i a_i l_i=g^\top,\qquad \sum_j b_j r_j=f .
-$$
+Normalize their left Perron coordinates $`a_i,b_j`$ by
+```math
+\sum_i a_i l_i=g^\top,\qquad \sum_j b_j r_j=f .
+```
 The identities follow up to scale by summing the transition equations.
 In particular the following probabilities sum to one,
-$$
- P_{ij}=a_i b_j B_{ij}.
-$$
+```math
+P_{ij}=a_i b_j B_{ij}.
+```
 
 * $I$ is the mutual information of the two endpoints under $P$.
 * $S$ is the entropy of the squares of the singular values of
@@ -137,11 +137,11 @@ this criterion by one missing edge.
 ## 3. Counting long blocks
 
 Let a good word contain $H$ and have a nonzero matrix. Its matrix
-is $r_j l_i$ for uniquely determined supports. For an interior
+is $`r_j l_i`$ for uniquely determined supports. For an interior
 block of length $n$ the number of good words of this kind satisfies
-$$
- N_{ji}(n)=(1+o(1))\lambda^n b_j a_i.                    \tag{1}
-$$
+```math
+N_{ji}(n)=(1+o(1))\lambda^n b_j a_i. \tag{1}
+```
 The error tends to zero uniformly over the finite lists as the
 minimum length grows.
 
@@ -150,24 +150,24 @@ The number of paths of length $k$ avoiding $H$ is $o(\lambda^k)$.
 Indeed, from each state there is a path of bounded length to
 the root and then the specified word from root to root. In the
 Markov chain assigning an arc from $u$ to $v$ probability
-$f_v/(\lambda f_u)$ this has uniformly positive probability in
+$`f_v/(\lambda f_u)`$ this has uniformly positive probability in
 a bounded window. The avoidance probability decays geometrically.
 Telescoping relates path counts to this probability with bounded
 endpoint factors.
 
 Write $k=\lfloor n/3\rfloor$. For good prefixes of length $k$
-with $M_v=r_j l_t$, the sum of $l_t f$ is
-$(1+o(1))\lambda^k b_j$. To see this, substitute $f=\sum_h b_h r_h$.
+with $`M_v=r_j l_t`$, the sum of $l_t f$ is
+$(1+o(1))\lambda^k b_j$. To see this, substitute $`f=\sum_h b_h r_h`$.
 For each $h$ the nonzero contributions count precisely the good
 words sending $r_h$ to $r_j$ under prepending. Dropping the good
 condition costs $o(\lambda^k)$. The column automaton counts all
 such words by a matrix power, with leading term
-$\lambda^k(g^\top r_h)b_j$. Sum with the factors $b_h$.
+$`\lambda^k(g^\top r_h)b_j`$. Sum with the factors $b_h$.
 Likewise the sum of $g^\top r_s$ over good suffixes with
-$M_v=r_s l_i$ is $(1+o(1))\lambda^k a_i$.
+$`M_v=r_s l_i`$ is $(1+o(1))\lambda^k a_i$.
 For a fixed prefix and suffix the number of suitable middle words
-is $l_t W^{n-2k}r_s$, by unambiguity. Its leading term factors
-as $\lambda^{n-2k}(l_t f)(g^\top r_s)$. Pairs having a literal
+is $`l_t W^{n-2k}r_s`$, by unambiguity. Its leading term factors
+as $`\lambda^{n-2k}(l_t f)(g^\top r_s)`$. Pairs having a literal
 path but missing an occurrence of $H$ in either third contribute
 $o(\lambda^n)$. This proves (1).
 
@@ -180,9 +180,9 @@ first $h$ root loops, as in the [exact proof](orbit-tensor.md).
 Require an occurrence of $H$ after the first $h$ letters of the
 first block. This loses a negligible fraction. A contribution
 starting with the excluded path is exactly the row of its
-length-$h$ deletion, which has the same final row label.
+length-$`h`$ deletion, which has the same final row label.
 Subtracting those words multiplies the left count asymptotically
-by $1-\lambda^{-h}>0$. Unambiguity precludes a second path to
+by $`1-\lambda^{-h}>0`$. Unambiguity precludes a second path to
 any of those same endpoints.
 
 ## 4. Exact regular subsets
@@ -190,12 +190,12 @@ any of those same endpoints.
 We need factored integer counts even when the shortest block grows
 much more slowly than $\log r$. Use the [balancing argument](atg-entropy.md#3-balancing-multiplicities-locally).
 Choose $D\to\infty$ with $D^2=o(\lambda^{n_{\min}})$, and put
-$u_j=\lfloor D b_j\rfloor$, $v_i=\lfloor D a_i\rfloor$.
+$`u_j=\lfloor D b_j\rfloor`$, $`v_i=\lfloor D a_i\rfloor`$.
 For each interior length choose
-$$
- d_n=\min_{j,i}\left\lfloor\frac{N_{ji}(n)}{u_j v_i}\right\rfloor.
-$$
-Select exactly $d_n u_j v_i$ words per class. At the first and
+```math
+d_n=\min_{j,i}\left\lfloor\frac{N_{ji}(n)}{u_j v_i}\right\rfloor.
+```
+Select exactly $`d_n u_j v_i`$ words per class. At the first and
 last blocks use the same recipe with only the factor $v_i$ or $u_j$
 respectively. For large lengths every class is nonempty, and the
 selected fraction tends uniformly to one. Call the selected words
@@ -225,7 +225,7 @@ by a nonzero completion and unambiguity. Every free cut, between
 two regular blocks, now has the matrix $B_D$ obtained by making
 $v_i$ copies of row $i$ and $u_j$ copies of column $j$ in $B$.
 All other indices are local repetition factors. Thus each product
-contains a tensor product of $n_1,n_2,n_3$ copies of this matrix,
+contains a tensor product of $`n_1,n_2,n_3`$ copies of this matrix,
 one collection per orientation, with $n_j=r-o(r)$.
 
 These products together contain $1-o(1)$ of the squared Frobenius
@@ -253,7 +253,7 @@ each site. This costs $o(r)$ additional bits.
 ## 5. A coordinate lower bound from mutual information
 
 Write $T$ for the number of ones in $B_D$. Under a uniformly
-chosen one, the coarse joint law is $P^{(D)}_{ij}=v_i u_j B_{ij}/T$,
+chosen one, the coarse joint law is $`P^{(D)}_{ij}=v_i u_j B_{ij}/T`$,
 which converges to $P$. Conditional on the coarse pair the copy
 indices are uniform and independent. The mutual information $I_D$
 of the expanded endpoints is therefore that of $P^{(D)}$, tending
@@ -262,10 +262,10 @@ to $I$.
 Here is a way to obtain an approximate equality wire without
 linear changes of basis. For a compatible expanded pair let $d_L$
 and $d_R$ be its row and column degrees. Put
-$\mu_L=\mathbb E\log_2 d_L,\ \mu_R=\mathbb E\log_2 d_R$. Then
-$$
- I_D=\log_2 T-\mu_L-\mu_R .
-$$
+$`\mu_L=\mathbb E\log_2 d_L,\ \mu_R=\mathbb E\log_2 d_R`$. Then
+```math
+I_D=\log_2 T-\mu_L-\mu_R .
+```
 For one orientation take $n=r-o(r)$ copies. Call a sequence of
 compatible pairs typical when the two sums of log degrees are at
 most $n(\mu_L+\eta)$ and $n(\mu_R+\eta)$ respectively, with
@@ -273,7 +273,7 @@ $\eta=n^{-1/4}$. Its probability is $1-o(1)$ by Chebyshev's
 inequality. The log degrees after subtracting $\log_2 D$ are
 uniformly bounded by positivity and finiteness of the supports.
 
-For $I>0$ sample independently, **with replacement**, a uniform
+For $`I>0`$ sample independently, **with replacement**, a uniform
 typical pair of endpoint sequences for each of
 $N=\lfloor 2^{n(I_D-3\eta)}\rfloor$ wire labels. For $I=0$ take
 one such pair. Map each endpoint label to its selected literal
@@ -284,9 +284,9 @@ independent. At most $2^{n(\mu_L+\eta)}$ compatible typical pairs
 use any one row sequence, and similarly for columns. Thus the
 probability of any given pair, **even an incompatible one**, is
 at most
-$$
- (1+o(1))\,T^{-n}\,2^{-n(I_D-2\eta)} .
-$$
+```math
+(1+o(1))\,T^{-n}\,2^{-n(I_D-2\eta)} .
+```
 For $I=0$ there are no mismatched choices.
 
 Use independent selections in the three orientations. For one
@@ -329,9 +329,9 @@ number of its copies divided by the total number of ones. The
 expected squared error is therefore the original **relative squared
 error**, including at zeros. Choose a sample with error $o(1)$.
 The target becomes the unit-norm product of matrices
-$$
- Q_D(i,j)=\sqrt{v_i u_j/T}\,B_{ij}\ \longrightarrow\ Q(i,j).
-$$
+```math
+Q_D(i,j)=\sqrt{v_i u_j/T}\,B_{ij}\ \longrightarrow\ Q(i,j).
+```
 The scalar endpoint factors and their reciprocals are bounded.
 For the arithmetic argument we retain this chosen coordinate
 selection and defer all nonintegral maps to the end.

@@ -9,28 +9,28 @@ No reviewed source file was changed by this audit.
 
 ## 1. Canonical normalization
 
-Write $n=b-1$ and $N_k=A b^k+C$, with $A>0$. The normalization
-$T=nA b^r\in\mathbb Z_{>0}$, $b\nmid T$ is unique even for a composite
+Write $n=b-1$ and $N_k=A b^k+C$, with $`A>0`$. The normalization
+$`T=nA b^r\in\mathbb Z_{>0}`$, $b\nmid T$ is unique even for a composite
 base. The denominator-clearing loop correctly permits partial base
 factors: it rejects only when a remaining denominator has no factor in
 common with $b$. Thus, for example, denominators eight in base six are
 handled correctly.
 
-Writing $T=nH+d$ and replacing $(H,0)$ by $(H-1,n)$ when $C<0$
+Writing $T=nH+d$ and replacing $(H,0)$ by $(H-1,n)$ when $`C<0`$
 preserves $T$. The resulting $H$ is nonnegative, and the change selects
 the appropriate extreme expansion rather than altering the family.
 For the chosen $\alpha=d/n$, the eventual integrality condition is exactly
 $\alpha+C\in\mathbb Z$, since $b\equiv1\pmod n$.
 
-The least suffix width $t$ with $0\le\alpha b^t+C<b^t$ exists in all
-three cases $\alpha=0$, $0<\alpha<1$, and $\alpha=1$. Its minimality
+The least suffix width $t$ with $`0\le\alpha b^t+C<b^t`$ exists in all
+three cases $\alpha=0$, $`0<\alpha<1`$, and $\alpha=1$. Its minimality
 prevents the suffix from starting with the bulk digit. Likewise
 $b\nmid T$ prevents a nonempty prefix from ending with that digit:
 $T=nH+d\equiv d-H\pmod b$. These facts establish an actual canonical
 decomposition, including empty boundaries and zero padding.
 
 The lower bound $k\ge\max(0,r+t+1)$ guarantees a nonempty bulk run.
-If the prefix is empty, positivity forces $d>0$, so this domain also
+If the prefix is empty, positivity forces $`d>0`$, so this domain also
 prevents an unintended leading-zero representation. Fixed source widths
 in the reversal formula correctly preserve the effects of suffix zeros.
 
@@ -41,7 +41,7 @@ $Q=B+b^{h-t}(\bar Z+\alpha)$. If its normalization exponent is $\rho$,
 then the original-coordinate exponent is $r'=r+\rho$. Thus the boundary
 map is autonomous without silently changing the parameter origin.
 
-A repeated boundary with $r'=r-g$, $g>0$, gives
+A repeated boundary with $r'=r-g$, $`g>0`$, gives
 $A'=b^g A$ and the same $C$. The maximum of the finitely many phase
 domains and excluded palindrome parameters supplies a sufficient common
 domain. The terminal repeated phase need not receive an independent
@@ -58,15 +58,15 @@ growth coordinate.
 ## 3. Extreme digits and finite preperiods
 
 For zero bulk, $C\ge0$ and the nonempty prefix has $\bar H\ge1$.
-Hence $C'=C+\bar H>C$, the sign remains nonnegative, and the next bulk
-is again zero. For maximum bulk, $C<0$ and
+Hence $`C'=C+\bar H>C`$, the sign remains nonnegative, and the next bulk
+is again zero. For maximum bulk, $`C<0`$ and
 $\bar H\le b^h-1$, including $h=0$; therefore
-$C'=C+\bar H-b^h<C<0$, and the next bulk remains maximum.
+$`C'=C+\bar H-b^h<C<0`$, and the next bulk remains maximum.
 
 Both changes are nonzero integers. Boundary equality would force
 equality of $C=Z-\alpha b^t$, so neither extreme permits a boundary
 cycle. Furthermore, the canonical suffix width must grow without bound:
-at zero bulk $C<b^t$, while at maximum bulk $-C\le b^t$.
+at zero bulk $`C<b^t`$, while at maximum bulk $-C\le b^t$.
 
 For every bulk digit, normalizing the successor preserves the congruence
 $d'\equiv2d\pmod n$, because the removed powers of $b$ are one modulo

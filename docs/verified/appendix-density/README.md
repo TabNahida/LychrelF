@@ -1,5 +1,7 @@
 # Decimal visit bounds by adaptive prefixes
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 Write `H(n,t)` for the number of palindromes at times 1 through `t`
 starting from a positive decimal integer. Continue applying reverse
 and add even after each palindrome. Let `H₀` include time 0 too. The
@@ -12,9 +14,9 @@ In [DecimalMaximum.lean](DecimalMaximum.lean), `Numeric.window` gives
 the following inequalities for the increase `h = H(n,s+t) − H(n,s)`
 on **any** segment of length `t`.
 
-~~~text
-h ≤ t      8h ≤ 5t+12      3h ≤ t+15      6h ≤ t+48
-~~~
+```math
+h\le t,\qquad 8h\le5t+12,\qquad 3h\le t+15,\qquad 6h\le t+48.
+```
 
 The first is immediate by counting. For `a,b,c` nonnegative integers
 with `b ≤ 6a`, `b H(n,t) ≤ a t + c` holds uniformly if and only if it
@@ -32,9 +34,9 @@ Read opposite digits from the outside in. Their sum sequence `q`
 is padded by zeros past the full length. Its first entry is in 1…18
 and subsequent entries are in 0…18. For a prefix of length `k` put
 
-~~~text
-L = Σ q_j 10^j                 R = e + Σ q_j 10^(k−1−j).
-~~~
+```math
+L=\sum_{j=0}^{k-1}q_j10^j,\qquad R=e+\sum_{j=0}^{k-1}q_j10^{k-1-j}.
+```
 
 Here `e` is one of two possible incoming carries at the inner end
 of the high block. The low output stream reads the low `k` digits
@@ -49,9 +51,9 @@ A prefix tree partitions all inputs. Each leaf carries an integer
 price in `[0,C]`. On a prefix too short to select a leaf use the
 maximum in its subtree. For **both** choices of `e` the local test is
 
-~~~text
-b M + price(z) ≤ a + price(q).
-~~~
+```math
+bM+\operatorname{price}(z)\le a+\operatorname{price}(q).
+```
 
 Sum over steps. Intermediate prices cancel, the last is nonnegative
 and the first is at most `C`. This proves `b h ≤ a t + C`.

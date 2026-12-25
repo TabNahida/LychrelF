@@ -43,9 +43,9 @@ without changing any of its source files or claims.
 
 For a middle `(M,m)`, put `C=2^m` and
 
-\[
+```math
 T=M+R_m(M)+\alpha,
-\]
+```
 
 where `R_m` retains exactly `m` bits and `alpha` is the low exterior
 carry. The completed-return proof supplies the following operations:
@@ -80,9 +80,9 @@ operations, in order:
 
 A full visible return is exactly
 
-\[
-\mathrm{PREF}\;(L_0P_1)^k\;L_0R_1Z_0F_0.                 \tag{1}
-\]
+```math
+\mathrm{PREF}\;(L_0P_1)^k\;L_0R_1Z_0F_0. \tag{1}
+```
 
 The `L_0P_1` pair is an actual wait. The suffix `L_0R_1` resets,
 `Z_0` is the first recovery, and `F_0` is the last recovery. In
@@ -101,15 +101,15 @@ central digits are left completely arbitrary.
 
 Every raw operation has the low boundary successor
 
-\[
-u'=(u+R_r(v)+\alpha)\bmod B.                             \tag{2}
-\]
+```math
+u'=(u+R_r(v)+\alpha)\bmod B. \tag{2}
+```
 
 Write its high boundary sum as
 
-\[
-s=v+R_r(u)+q,\qquad q\in\{0,1\}.                        \tag{3}
-\]
+```math
+s=v+R_r(u)+q,\qquad q\in\{0,1\}. \tag{3}
+```
 
 The unknown central part supplies `q`. Both possible values are
 allowed independently at every raw step. They need not both be
@@ -140,9 +140,9 @@ made for a boundary path.
 Compose all raw relations in (1) to obtain `T_(r,k)`. For an allowed
 gap set `G`, use the **union**
 
-\[
-T_{r,G}=\bigcup_{k\in G}T_{r,k}.                         \tag{4}
-\]
+```math
+T_{r,G}=\bigcup_{k\in G}T_{r,k}. \tag{4}
+```
 
 Each edge represents one whole return, regardless of its length.
 A new gap and new free carries may be chosen at every edge. The
@@ -154,18 +154,18 @@ of gaps. No palindrome filter is used.
 The width-zero graph is a single vertex with its self-loop. Given
 retained vertices `(u,v)` at width `r-1`, enumerate all four lifts
 
-\[
-(u+a2^{r-1},\;2v+z),\qquad a,z\in\{0,1\}.               \tag{5}
-\]
+```math
+(u+a2^{r-1},\;2v+z),\qquad a,z\in\{0,1\}. \tag{5}
+```
 
 For every candidate source, compose every relation in (4), including
 all intermediate states. Add an edge if its target is also a candidate
 and the projected endpoint pair is a retained edge at the previous
 width. The projection is
 
-\[
-\pi_r(u,v)=(u\bmod2^{r-1},\;\lfloor v/2\rfloor).          \tag{6}
-\]
+```math
+\pi_r(u,v)=(u\bmod2^{r-1},\;\lfloor v/2\rfloor). \tag{6}
+```
 
 Projection of an actual return is a lower-width return with an allowed
 gap, so this filter loses no actual recurrent path. The graph stores
@@ -240,11 +240,11 @@ It therefore has at most that component's cost. A transition between
 components consumes one return; a condensation path never revisits
 a component. Consequently the exact safe recurrence is
 
-\[
+```math
 d(C)=c(C)+\max\left(\{0\}\cup
 \{d(P)+1:P\longrightarrow C\}\right),\qquad
-B_r=\max_C d(C).                                          \tag{7}
-\]
+B_r=\max_C d(C). \tag{7}
+```
 
 At the final layer there are no cyclic components. Formula (7) is
 then simply the longest path in its DAG: zero for the edgeless
@@ -258,9 +258,9 @@ Two initial returns therefore ensure width at least 20, and three
 ensure width at least 42, even from an empty middle. Discarding those
 initial returns gives
 
-\[
-2+29=31,\qquad3+469=472.                                  \tag{8}
-\]
+```math
+2+29=31,\qquad3+469=472. \tag{8}
+```
 
 The growth also ensures that any hypothetical infinite return tail
 eventually satisfies the disjointness requirement. These are conservative all-length bounds using only growth and the
@@ -296,9 +296,9 @@ have `m>=11`. After that first return its width is at least 27, and
 therefore at least 20. The remaining trajectory permits at most 29
 returns by the complete graph proof. Thus its total is at most
 
-\[
-1+29=30.                                                  \tag{9}
-\]
+```math
+1+29=30. \tag{9}
+```
 
 For gaps zero and one, suppose at least two returns complete. If the
 initial width is at least eleven, those two returns bring it to at
@@ -308,9 +308,9 @@ nine and first gap one. Its width after the first return is then
 case the width threshold of the second graph is reached after two
 returns. The total is consequently at most
 
-\[
-2+469=471.                                                \tag{10}
-\]
+```math
+2+469=471. \tag{10}
+```
 
 A trajectory completing fewer than the specified initial returns
 already satisfies these bounds. The finite lemma supplies a rigorous
@@ -374,9 +374,9 @@ no producer arithmetic and instead embeds each candidate boundary into
 full exterior blocks of width `7+r`. If the old retained state is
 `(u,v)` and the visible exterior is `(X,Y)`, those larger blocks are
 
-\[
+```math
 X+128u,\qquad Y2^r+v.
-\]
+```
 
 It reverses these complete blocks, adds each possible central carry,
 performs any numeral overflow, and retains a result precisely when

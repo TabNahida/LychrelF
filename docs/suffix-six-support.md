@@ -35,10 +35,10 @@ valid-digit bases.
 
 The frozen raw-column derivation proves
 
-\[
+```math
 (d,e)=(d_0,e_0)+\sum_{i=1}^{q}\epsilon_i(u_i,v_i),\qquad
 \epsilon_i\in\{0,1\}.
-\]
+```
 
 There are no products of free bits. The producer uses baseline and
 single-bit evaluations; the validator independently propagates full
@@ -48,17 +48,17 @@ increment and its original bit order are retained.
 Put `H=4a^2+2ac+4c^2`, `s=2a+8c`, `J=15d+s`, `K=15e-s`.
 The necessary norm inequality is
 
-\[
+```math
 N(b)=8(Jb+K)^2-H(8b^2+29b+38)\le0.
-\]
+```
 
 The leading coefficient is nonpositive exactly when `J^2<=H`.
 With `r=floor(sqrt(H))`, the entire integer band is
 
-\[
+```math
 \left\lceil\frac{-r-s}{15}\right\rceil\le d\le
 \left\lfloor\frac{r-s}{15}\right\rfloor.
-\]
+```
 
 Odd: `H=1006632960`, `s=-125610`, raw band 6259 through 10489.
 Even: `H=251658240`, `s=6930`, raw band -1519 through 595.
@@ -76,12 +76,12 @@ point maps back to `d=d_*+4x`, `e=e_*+15y-4x`.
 After i bits, retain only the minimum and maximum y at each reachable
 x, denoted `L_i(x),U_i(x)`. For a new increment `(dx,dy)`:
 
-\[
+```math
 \begin{aligned}
 L_{i+1}(x)&=\min\{L_i(x),L_i(x-dx)+dy\},\\
 U_{i+1}(x)&=\max\{U_i(x),U_i(x-dx)+dy\}.
 \end{aligned}
-\]
+```
 
 Missing predecessors contribute no value. Initially both extrema at
 x=0 are zero. Every subset skips or takes the new bit, and translation
@@ -101,17 +101,17 @@ When `J^2>H`, choose the minimum attainable e for positive J and the
 maximum for negative J, and put `K*=15e*-s`. Once
 `J*(J*b+K*)>0`, every attainable K satisfies
 
-\[
+```math
 (Jb+K)^2\ge(Jb+K_*)^2.
-\]
+```
 
 For negative J both expressions are negative and the largest K is
 closest to zero. The other terms of N do not depend on K. Each saved
 integer B has q=B+1 satisfying the exact tests
 
-\[
+```math
 J(Jq+K_*)>0,\qquad N(q;K_*)>0,\qquad N'(q;K_*)>0.
-\]
+```
 
 The positive leading coefficient makes all three persist for larger b.
 Thus no necessary norm solution in that column has b>B. Integer square
@@ -143,9 +143,9 @@ Python objects and two simultaneous frontiers consume additional memory.
 
 Column word totals are computed by ignoring y and forming
 
-\[
+```math
 P=\prod_i(1+2^{w\,dx_i}),\qquad w=q+1.
-\]
+```
 
 Every formal coefficient is at most `2^q<2^w`, so adjacent fields cannot
 carry. Field x is exactly its word count. Zero vectors double P, and

@@ -29,27 +29,27 @@ itself need not satisfy that limit.
 The existing [modular obstruction](one-run-reverse-automaton.md) and
 [endpoint potentials](exterior-growth-bounds.md) imply
 
-\[
+```math
 4\mid p,\qquad 5\mid g,\qquad p/3\le g\le p/2.
-\]
+```
 
 The [period-twenty induction](exterior-block-period-twenty.md), together
 with the preceding exclusions, leaves twenty-four as the next unresolved
-period. Substituting \(p=24\) gives \(8\le g\le12\), so \(g=10\).
+period. Substituting $p=24$ gives $8\le g\le12$, so $g=10$.
 
-For an endpoint state \(s=(x,y)\), let \(P(s)\) be the certified upper
-potential from the earlier table. Every endpoint edge \(s\to t\) with
-overflow \(\delta\) has nonnegative integer reduced cost
+For an endpoint state $s=(x,y)$, let $P(s)$ be the certified upper
+potential from the earlier table. Every endpoint edge $s\to t$ with
+overflow $\delta$ has nonnegative integer reduced cost
 
-\[
+```math
 \rho(s,t)=1-2\delta+P(s)-P(t)\ge0.
-\]
+```
 
 On a closed walk of length twenty-four and growth ten,
 
-\[
-\sum\rho=24-2\cdot10=4.                    \tag{1}
-\]
+```math
+\sum\rho=24-2\cdot10=4. \tag{1}
+```
 
 Thus at most four edges can have positive cost. Retaining only zero-cost
 edges, as was valid for period twenty, would discard every required walk
@@ -58,26 +58,26 @@ here: its total cost would be zero instead of four.
 ## 3. Exact simultaneous period and growth pruning
 
 For a finite directed multigraph with nonnegative integer edge costs,
-write \(R_{\ell,c}(u,v)\) when a path of exactly \(\ell\) edges and total
-cost exactly \(c\) goes from \(u\) to \(v\). Start with
+write $R_{\ell,c}(u,v)$ when a path of exactly $\ell$ edges and total
+cost exactly $c$ goes from $u$ to $v$. Start with
 
-\[
+```math
 R_{0,0}(u,v)=[u=v],\qquad R_{0,c}(u,v)=0\ (c>0),
-\]
+```
 
 and use the recurrence
 
-\[
+```math
 R_{\ell+1,c}(u,v)=
 \bigvee_{u\xrightarrow{\rho}w,\ \rho\le c}
-R_{\ell,c-\rho}(w,v).                       \tag{2}
-\]
+R_{\ell,c-\rho}(w,v). \tag{2}
+```
 
-An edge \(e:u\to v\) belongs to a required closed walk if and only if
+An edge $e:u\to v$ belongs to a required closed walk if and only if
 
-\[
-R_{23,4-\rho(e)}(v,u)=1.                    \tag{3}
-\]
+```math
+R_{23,4-\rho(e)}(v,u)=1. \tag{3}
+```
 
 The algorithm stores the destination sets as integer bitsets and tracks
 only costs zero through four. Edges between distinct strongly connected
@@ -99,12 +99,12 @@ Applying (3) to all thirty endpoint states and sixty labelled edges leaves
 fourteen states and twenty-eight edges. Twenty-four edges have cost zero.
 The remaining four are:
 
-| Source \((x,y)\) | Target | Overflow \(\delta\) | High carry \(h\) | Cost |
+| Source $(x,y)$ | Target | Overflow $\delta$ | High carry $h$ | Cost |
 | --- | --- | --- | --- | --- |
-| \((2,1)\) | \((3,3)\) | 0 | 0 | 1 |
-| \((2,1)\) | \((3,4)\) | 0 | 1 | 1 |
-| \((3,3)\) | \((0,1)\) | 1 | 0 | 1 |
-| \((3,3)\) | \((0,1)\) | 1 | 1 | 1 |
+| $(2,1)$ | $(3,3)$ | 0 | 0 | 1 |
+| $(2,1)$ | $(3,4)$ | 0 | 1 | 1 |
+| $(3,3)$ | $(0,1)$ | 1 | 0 | 1 |
+| $(3,3)$ | $(0,1)$ | 1 | 1 | 1 |
 
 Consequently every required walk has **exactly four** unit-cost edges,
 with zero-cost paths between them. A counting recurrence finds 6,623,232
@@ -119,110 +119,110 @@ completed through the interior.
 
 ## 4. Exterior blocks and lossless lifting
 
-At width \(m\), let \(M=6^m\), let \(X\in[0,M)\) be the least significant
-block, and let \(Y\in[M/6,M)\) be the most significant block. Let
-\(R_m\) reverse exactly \(m\) digits, retaining internal padding zeros.
-For an interior high carry \(h\in\{0,1\}\), set
+At width $m$, let $M=6^m$, let $`X\in[0,M)`$ be the least significant
+block, and let $`Y\in[M/6,M)`$ be the most significant block. Let
+$R_m$ reverse exactly $m$ digits, retaining internal padding zeros.
+For an interior high carry $`h\in\{0,1\}`$, set
 
-\[
+```math
 B=X+R_m(Y),\quad S=Y+R_m(X)+h,\quad
 \delta=[S\ge M].
-\]
+```
 
 The exact block transition is
 
-\[
+```math
 X'=B\bmod M,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/6\rfloor,&\delta=1.\end{cases}
-                                                               \tag{4}
-\]
+ \tag{4}
+```
 
 The carry remains a label even when both carry choices produce the same
 visible target after overflow truncation.
 
-The endpoint projection of a width-\(m\) state is
-\((X\bmod6,\lfloor Y/6^{m-1}\rfloor)\). Use its potential in (1).
+The endpoint projection of a width-$`m`$ state is
+$(X\bmod6,\lfloor Y/6^{m-1}\rfloor)$. Use its potential in (1).
 Every actual block transition projects to an allowed endpoint edge, so
 the reduced costs remain nonnegative. Because the initial retained graph
 has costs only zero and one, the same is true at every subsequent width.
 
-To lift a width-\(m-1\) state \((x,y)\), enumerate all thirty-six pairs
+To lift a width-$`m-1`$ state $(x,y)$, enumerate all thirty-six pairs
 
-\[
+```math
 (X,Y)=(x+u6^{m-1},\ 6y+v),\qquad 0\le u,v<6.
-\]
+```
 
-If the new high carry is \(h\), the projected high carry is
+If the new high carry is $h$, the projected high carry is
 
-\[
-\widehat h=\left\lfloor\frac{u+v+h}{6}\right\rfloor.       \tag{5}
-\]
+```math
+\widehat h=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \tag{5}
+```
 
-It is not generally equal to \(h\). Retain a lifted edge only if its
+It is not generally equal to $h$. Retain a lifted edge only if its
 target is among the candidate states and its projected labelled edge is
 in the previous graph, then apply (3).
 
-This procedure loses no required width-\(m\) walk: its projection is a
-required width-\(m-1\) walk, so all projected states and labelled edges
+This procedure loses no required width-$`m`$ walk: its projection is a
+required width-$`m-1`$ walk, so all projected states and labelled edges
 survive the previous pruning. Conversely every retained edge is an exact
-width-\(m\) block transition and has a witness closed walk of the required
+width-$`m`$ block transition and has a witness closed walk of the required
 length and growth. Induction therefore identifies the exact edge core of
 the full exterior graph at each completed width, without listing the
-entire \(6^{2m}\)-scale state space.
+entire $6^{2m}$-scale state space.
 
 ## 5. An exact test for closing the boundaries against constant bulk
 
 The nonextreme bulk digit follows
 
-\[
+```math
 1\longrightarrow2\longrightarrow4\longrightarrow3\longrightarrow1.
-\]
+```
 
-For a phase digit \(d\) define
+For a phase digit $d$ define
 
-\[
+```math
 c=\lfloor2d/6\rfloor,\qquad d'=2d-5c.
-\]
+```
 
-Consider the literal word \(Y\,d^k\,X\), with both boundary blocks of
-width \(m\), and \(k\) sufficiently large. An edge (4) gives the exact
+Consider the literal word $`Y\,d^k\,X`$, with both boundary blocks of
+width $m$, and $k$ sufficiently large. An edge (4) gives the exact
 uniform-bulk transition
 
-\[
-Y\,d^k\,X\longmapsto Y'\,(d')^{k+\delta}\,X'             \tag{6}
-\]
+```math
+Y\,d^k\,X\longmapsto Y'\,(d')^{k+\delta}\,X' \tag{6}
+```
 
 if and only if
 
-\[
+```math
 \boxed{\left\lfloor B/M\right\rfloor=h=c,
-\qquad \delta=0\ \text{or}\ S\bmod6=d'.}                \tag{7}
-\]
+\qquad \delta=0\ \text{or}\ S\bmod6=d'.} \tag{7}
+```
 
 To prove necessity, the carry from the low block into the first bulk
-column must be \(c\): otherwise that column differs from \(d'\) by one.
-Every following bulk column has the same stable carry \(c\), so the carry
-entering the high block is \(h=c\). When \(\delta=1\), the high sum has
-\(m+1\) digits. Its bottom digit is discarded when retaining the top
-\(m\) digits and becomes the extra bulk digit in (6), forcing
-\(S\bmod6=d'\). When \(\delta=0\), no digit is discarded.
+column must be $c$: otherwise that column differs from $d'$ by one.
+Every following bulk column has the same stable carry $c$, so the carry
+entering the high block is $h=c$. When $\delta=1$, the high sum has
+$m+1$ digits. Its bottom digit is discarded when retaining the top
+$m$ digits and becomes the extra bulk digit in (6), forcing
+$S\bmod6=d'$. When $\delta=0$, no digit is discarded.
 
-For sufficiency, the low block produces \(X'\) and carry \(c\); each
-bulk column then produces \(d'\) and preserves \(c\); the high block
-produces \(Y'\), with precisely the required additional bulk digit in the
-overflow case. This proves (6) for every positive \(k\).
+For sufficiency, the low block produces $X'$ and carry $c$; each
+bulk column then produces $d'$ and preserves $c$; the high block
+produces $Y'$, with precisely the required additional bulk digit in the
+overflow case. This proves (6) for every positive $k$.
 
-Implement (7) by expanding each block state to \(((X,Y),i)\), where
-\(i\in\mathbb Z/4\mathbb Z\) selects the bulk digit. Every edge advances
-\(i\) by one. Applying (3) to this filtered graph finds all twenty-four-step,
+Implement (7) by expanding each block state to $((X,Y),i)$, where
+$i\in\mathbb Z/4\mathbb Z$ selects the bulk digit. Every edge advances
+$i$ by one. Applying (3) to this filtered graph finds all twenty-four-step,
 growth-ten constant-bulk closures. It finds none at any completed width
 from one through thirty-two.
 
 The scope of the width bound requires care. Any one-run cycle with both
-boundaries of length at most \(m\) **in every phase** can be written with
-both boundaries of length exactly \(m\) by absorbing adjacent bulk digits
+boundaries of length at most $m$ **in every phase** can be written with
+both boundaries of length exactly $m$ by absorbing adjacent bulk digits
 into the boundaries. Choose the run parameter large enough to do this at
-all phases. The remaining bulk length increases by exactly \(\delta\)
+all phases. The remaining bulk length increases by exactly $\delta$
 at each step, so the cycle is represented by (6) and (7). It would supply
 a closed walk in the filtered graph, contradicting its emptiness.
 
@@ -276,9 +276,9 @@ states after strongly connected component pruning, with requested maximum
 width thirty-three. At width thirty-three the next candidate set would
 have
 
-\[
+```math
 36\cdot8615=310140>300000
-\]
+```
 
 states. The program stops before constructing it. This is a computational
 cap, not a proven maximum possible boundary width.

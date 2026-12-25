@@ -5,7 +5,7 @@
 Three conclusions refine the preceding
 [eleven-predecessor completion result](raw-plateau-completion.md).
 
-1. In every even base $b\ge4$, a width-$n$ word with the maximum possible
+1. In every even base $b\ge4$, a width-$`n`$ word with the maximum possible
    $n-2$ consecutive raw plateau predecessors has a unique width-two
    ancestor. Its compressed residue modulo $b-1$ identifies that ancestor.
    One specified residue therefore selects exactly the continuing `021`
@@ -36,26 +36,34 @@ from the unchanged main trajectory cap.
 ## 2. A width-dependent residue invariant
 
 Words are least significant first and retain leading zeros. For a
-continuing low-one word $W=bV+1$, write $|V|=m$ and
+continuing low-one word $W=bV+1$, write $`|V|=m`$ and
 
-$$H=V+R_m(V)+1<b^m,\qquad V'=H+R_m(H).\tag{1}$$
+```math
+H=V+R_m(V)+1<b^m,\qquad V'=H+R_m(H).\tag{1}
+```
 
 Modulo $B=b-1$, fixed-width reversal preserves value. Consequently
 
-$$V'\equiv4V+2\pmod B.\tag{2}$$
+```math
+V'\equiv4V+2\pmod B.\tag{2}
+```
 
 After k continuing raw maps from any compressed ancestor d,
 
-$$V_k\equiv4^k d+q_k\pmod B,\qquad
-q_k=2\sum_{j=0}^{k-1}4^j=\frac{2(4^k-1)}3.\tag{3}$$
+```math
+V_k\equiv4^k d+q_k\pmod B,\qquad
+q_k=2\sum_{j=0}^{k-1}4^j=\frac{2(4^k-1)}3.\tag{3}
+```
 
 The quotient in (3) is an integer before reduction. No inverse of three
 modulo B is assumed. In particular, for the `021` input at step t,
 whose compressed width is $t+2$,
 
-$$V_t\equiv\frac{8\cdot4^t-2}3\pmod{b-1}.\tag{4}$$
+```math
+V_t\equiv\frac{8\cdot4^t-2}3\pmod{b-1}.\tag{4}
+```
 
-This is also the modulo-$b-1$ consequence of the exact carry-corrected
+This is also the modulo-$`b-1`$ consequence of the exact carry-corrected
 polynomial recurrence in
 [Last-digit-one plateaus](one-digit-plateaus.md): every carry changes the
 digit sum by a multiple of $b-1$.
@@ -75,26 +83,34 @@ its raw image is the fixed-width two-digit word `12`, ending in two.
 Therefore it supplies no continuing raw predecessor chain. Since every
 raw map adds exactly one digit,
 
-$$\mathcal P_k\cap\{\text{width }n\}=\varnothing
-\quad\text{when }k\ge n-1.\tag{5}$$
+```math
+\mathcal P_k\cap\{\text{width }n\}=\varnothing
+\quad\text{when }k\ge n-1.\tag{5}
+```
 
-For a width-$n$ word in $\mathcal P_{n-2}$, its initial ancestor has
+For a width-$`n`$ word in $\mathcal P_{n-2}$, its initial ancestor has
 width two and must be $W_0=1+bd$ for a digit d. Its compressed word
 has width one, so the first continuation condition is
 
-$$2d+1<b.\tag{6}$$
+```math
+2d+1<b.\tag{6}
+```
 
 For even b this means
 
-$$0\le d\le b/2-1.\tag{7}$$
+```math
+0\le d\le b/2-1.\tag{7}
+```
 
 These are exactly the possible continuing width-two ancestors. Let
 $k=n-2$. Because B is odd, $4^k$ is invertible modulo B. Equation (3)
 therefore recovers d uniquely modulo B:
 
-$$d\equiv4^{-k}(V-q_k)\pmod B.\tag{8}$$
+```math
+d\equiv4^{-k}(V-q_k)\pmod B.\tag{8}
+```
 
-The interval (7) lies inside $[0,B-1]$, so it contains at most one
+The interval (7) lies inside $`[0,B-1]`$, so it contains at most one
 representative. Two different width-two ancestors cannot merge at a
 later common width: their residues are already different. There are
 at most b/2 words of each width in the maximal-history class, with fewer
@@ -103,7 +119,9 @@ when some ancestor chains have ceased to continue.
 **Exact seed-selector theorem.** Let b be even, $b\ge4$, and $n\ge3$.
 For a width-n word $W=bV+1$ known to belong to $\mathcal P_{n-2}$,
 
-$$V\equiv q_{n-2}\pmod{b-1}\tag{9}$$
+```math
+V\equiv q_{n-2}\pmod{b-1}\tag{9}
+```
 
 holds if and only if its width-two ancestor is `01`. Equivalently, W
 is the corresponding continuing `021` state, since $F_b(01)=021$.
@@ -130,8 +148,10 @@ the previous compressed word U has odd width and residue zero. Thus
 $U+R(U)+1\equiv1$, and its reverse-add output has residue two. Therefore
 all words in $\mathcal P_2$, with compressed width $m\ge3$, obey
 
-$$V\equiv\begin{cases}0,&m\text{ odd},\\2,&m\text{ even}\end{cases}
-\pmod{b+1}.\tag{10}$$
+```math
+V\equiv\begin{cases}0,&m\text{ odd},\\2,&m\text{ even}\end{cases}
+\pmod{b+1}.\tag{10}
+```
 
 This parity residue is already automatic in both $\mathcal P_{11}$ and
 $\mathcal P_{12}$; it cannot distinguish the displayed counterexamples
@@ -189,7 +209,7 @@ The frozen [acceptance-aware graph](raw-plateau-acceptance.md) has 42
 states and longest critical path seven for base 1634 and image depth
 11. Exactly six states lie after seven critical edges: certificate
 indices 36 through 41. Reaching any of them has consumed nine folded
-pairs and imposed $s_1,\ldots,s_7=1633$.
+pairs and imposed $`s_1,\ldots,s_7=1633`$.
 
 The new audit exhaustively checks every possible next pair at those
 six states, using the original exact transition followed by the proved
@@ -205,12 +225,16 @@ outer prefix is
 
 Its last high digit is 2. Its complete set of nonrejecting next pairs is
 
-$$\{(l,l),(l,l+1):33\le l\le850\}.\tag{11}$$
+```math
+\{(l,l),(l,l+1):33\le l\le850\}.\tag{11}
+```
 
 There are exactly 1,636 such pairs. None is assumed to have an eventual
 accepted completion. At every one of them,
 
-$$s_8=l+2\in[35,852]<1633.\tag{12}$$
+```math
+s_8=l+2\in[35,852]<1633.\tag{12}
+```
 
 All six frontier states reject an empty or one-digit center, and all
 1,636 successor states also reject both center parities.
@@ -219,10 +243,12 @@ The center enumeration is exact. At depth $d\ge2$, for a raw source
 $(x,a,c,p)$ inside a state $(\alpha,\beta,S)$, any possible digit center
 has the form
 
-$$h=2y+a-bc,\qquad e=2h+\alpha-b\beta,\tag{13}$$
+```math
+h=2y+a-bc,\qquad e=2h+\alpha-b\beta,\tag{13}
+```
 
 where y is one of the complete legal matching highs for delayed digit x
-in the lower recognizer, and $0\le h,e<b$. The audit enumerates these
+in the lower recognizer, and $`0\le h,e<b`$. The audit enumerates these
 candidates and then applies the full exact center predicate, including
 all lower-center obligations. Empty centers are checked separately.
 A direct scan of every base digit at the original six states additionally

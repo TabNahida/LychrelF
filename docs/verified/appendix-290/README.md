@@ -1,5 +1,7 @@
 # Base four, seed 290, through 4,194,304 additions
 
+[Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
+
 **Finite audit.** None of the 4,194,305 states from step zero through
 step $2^{22}$ is palindromic. The last state contains 1,930,794
 base-four digits. The question after that step remains open. Neither

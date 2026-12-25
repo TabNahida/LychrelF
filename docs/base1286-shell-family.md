@@ -10,9 +10,9 @@ combines with a compatible outer word of width 1204 to give an explicit
 Lychrel family in base 1286. Its smallest shell parameter k=1 yields a
 2416-digit seed in that base. Every k>=1 satisfies
 
-$$
+```math
 T_{1286}^4(A_k)=A_{k+1},
-$$
+```
 
 and every intermediate phase has unequal first and last digits. This
 proves infinite nonpalindromicity in the stated base. It is not a claim
@@ -30,9 +30,9 @@ which keeps the base variable and imposes a finite core-width bound.
 
 For b=1286, the [outer arithmetic theorem](outer-base-arithmetic.md) uses
 
-$$
+```math
 M=2b+7=2579,\qquad q=-2\pmod M.
-$$
+```
 
 Exact modular iteration gives ord_M(q)=1289 and q^85=3 modulo M.
 The element -1 is absent from the subgroup: its order would be two,
@@ -43,21 +43,21 @@ integer arithmetic verifies the original outer equations.
 
 Put u=value(U), D=b^a, C=b^(a-1), and define
 
-$$
+```math
 p=D+C-1-u,\qquad
 v=R_{a-1}\!\left(\frac{p-u-1}{b}\right),\qquad
 t=v+R_a(u).
-$$
+```
 
 The quotient is an integer of width at most a-1. Let V,P,Q be the
 fixed-width words for v,p,t, of widths a-1,a,a. The four identities are
 
-$$
+```math
 \begin{aligned}
 p&=u+1+bR_{a-1}(v), & t&=v+R_a(u),\\
 p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=D.
-\end{aligned}                                              \tag{1}
-$$
+\end{aligned} \tag{1}
+```
 
 All widths and digit ranges are checked. The
 [saved certificate](../results/base1286_shell_family.json) retains every
@@ -75,14 +75,14 @@ outer equations.
 Let ell=7 and w=value(W). Using fixed-width reversal in base 1286,
 compute
 
-$$
+```math
 \begin{aligned}
 z&=w+bR_\ell(w)+b-1-b^\ell,\\
 f&=z+1+R_{\ell+1}(z),\\
 y&=f+bR_{\ell+1}(f)+b-1-b^{\ell+1},\\
 g&=y+1+R_{\ell+2}(y).
-\end{aligned}                                              \tag{2}
-$$
+\end{aligned} \tag{2}
+```
 
 Every array below lists integer digits most significant first:
 
@@ -96,9 +96,9 @@ G = [1285, 322, 722, 20, 528, 20, 722, 322, 0]
 Z and F have width eight, Y and G width nine. Their values are
 nonnegative and below their respective powers of b. In particular,
 
-$$
+```math
 g=(b-1)b^{\ell+1}+bw,
-$$
+```
 
 so G is exactly `(b-1) W 0`. This verifies both core-map domains and
 their exact return directly, independently of the symbolic search that
@@ -108,36 +108,36 @@ found W.
 
 Write M=b-1=1285 as a single digit. For every integer k>=1, define
 
-$$
+```math
 \begin{aligned}
 A_k&=U\,M^k\,W\,0^k\,V,\\
 H_k&=P\,0^{k-1}\,Z\,M^{k-1}\,Q,\\
 C_k&=U\,M^k\,F\,0^k\,V,\\
 J_k&=P\,0^{k-1}\,Y\,M^{k-1}\,Q.
-\end{aligned}                                              \tag{3}
-$$
+\end{aligned} \tag{3}
+```
 
 Exponents on digits denote repetition, so k=1 allows empty repeats in
 the odd phases. Substituting (1) and (2) in the concatenation and reversal
 equations gives
 
-$$
+```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow A_{k+1}.                                  \tag{4}
-$$
+\longrightarrow A_{k+1}. \tag{4}
+```
 
 The detailed expansion is the same all-base calculation in
 [the extended-shell proof](extended-base-shell-families.md), equations
 (5)--(7). Explicitly, with x=b^k, the four phase values are
 
-$$
+```math
 \begin{aligned}
 A_k&=(u+1)b^\ell Cx^2+(w-b^\ell)Cx+v,\\
 H_k&=p b^\ell Cx^2+(z+1)Cx+t-D,\\
 C_k&=(u+1)b^{\ell+1}Cx^2+(f-b^{\ell+1})Cx+v,\\
 J_k&=p b^{\ell+1}Cx^2+(y+1)Cx+t-D.
-\end{aligned}                                              \tag{5}
-$$
+\end{aligned} \tag{5}
+```
 
 The even phases have endpoints (1,1283); the odd phases have endpoints
 (1285,1284). Every pair differs. Equation (4) and induction on k prove

@@ -10,15 +10,15 @@ made, and the obstruction does not prove termination at a palindrome.
 
 ## 1. Precise drift statement
 
-Let $P(q)=\sum_{i=0}^d a_iq^i$, $d\ge1$, with positive $a_d$ and
+Let $`P(q)=\sum_{i=0}^d a_iq^i`$, $d\ge1$, with positive $a_d$ and
 integral coefficients. Let $C=a_0$. Define $s(P)$ to be the sign of the
 highest-power nonzero coefficient **below** $a_d$, including $C$; set
 $s(P)=0$ when all those coefficients are zero. Define two regions:
 
-$$
+```math
 \mathcal C_+=\{P:C\ge0,\ s(P)\ge0\},\qquad
 \mathcal C_-=\{P:C<0,\ s(P)<0\}.
-$$
+```
 
 Every exact reverse-and-add polynomial successor preserves either region
 once entered. Within $\mathcal C_+$ the constant coefficient increases
@@ -27,7 +27,7 @@ The statement includes supported rational coefficients after normalization
 by $q=b^tQ$: this preserves all coefficient signs and leaves $C$ unchanged.
 
 Therefore no two phases after entry into either region can satisfy
-$P_j(q)=P_i(b^gq)$ for an integer $g>0$. More generally this rules out
+$`P_j(q)=P_i(b^gq)`$ for an integer $`g>0`$. More generally this rules out
 any equality under a positive parameter scaling, since scaling never
 changes a constant coefficient. A finite prefix before entry does not
 evade the obstruction: an earlier phase outside the region remains outside
@@ -38,60 +38,60 @@ constant drift.
 
 For integral coefficients use the existing definitions
 
-$$
+```math
 D_i=a_i-e_i,\qquad e_0=0,\qquad e_{i+1}=[D_i<0].
-$$
+```
 
-A nonzero integral $a_i>0$ resets the outgoing borrow to zero, regardless
+A nonzero integral $`a_i>0`$ resets the outgoing borrow to zero, regardless
 of the incoming bit. A negative $a_i$ sets it to one. A zero coefficient
 passes the incoming borrow unchanged. Thus if $a_j$ is the highest-power
 nonzero coefficient below $a_d$, its sign determines $e_d$:
 
-$$
+```math
 e_d=[s(P)<0].
-$$
+```
 
 If all lower coefficients vanish, every borrow is zero. This argument
 uses integrality; for rational coefficients it is applied only after the
 documented common-origin normalization. If $a_d=1$ and $e_d=1$, the
 extra normalization shift supplies a positive high block
-$H=a_d-e_d\ge1$ without changing the sign conditions.
+$`H=a_d-e_d\ge1`$ without changing the sign conditions.
 
 ## 3. The reversed lower vector has a prescribed sign
 
 Write $h=\operatorname{len}_b(H)$ and use the exact reversal coefficients
 
-$$
+```math
 r_{d-i}=b^h(\sigma_b(a_i-e_i)-e_i)\quad(1\le i<d),\qquad
 r_0=R_b(H)-b^he_d.
-$$
+```
 
 The leading reversal coefficient is nonnegative. The argument concerns
 the lower coefficient vector in decreasing-power, or lexicographic, order.
 
-If $C\ge0$, then $e_1=0$. While $a_1,a_2,\ldots$ vanish, the borrows
-remain zero and the corresponding $r_{d-1},r_{d-2},\ldots$ vanish.
-At the first nonzero $a_i$, the coefficient is $b^h\sigma_b(a_i)>0$.
+If $C\ge0$, then $e_1=0$. While $`a_1,a_2,\ldots`$ vanish, the borrows
+remain zero and the corresponding $`r_{d-1},r_{d-2},\ldots`$ vanish.
+At the first nonzero $a_i$, the coefficient is $`b^h\sigma_b(a_i)>0`$.
 This is positive for **either sign** of nonzero $a_i$: positive arguments
-have $0<\rho_b(a_i)<1$, while negative arguments have
-$0<1-\rho_b(-a_i-1)\le1$. If no such nonconstant lower coefficient
-exists, the constant $r_0=R_b(H)>0$ ends the scan. Consequently the
+have $`0<\rho_b(a_i)<1`$, while negative arguments have
+$`0<1-\rho_b(-a_i-1)\le1`$. If no such nonconstant lower coefficient
+exists, the constant $`r_0=R_b(H)>0`$ ends the scan. Consequently the
 reversed lower vector is lexicographically positive whenever $P$ lies
 in $\mathcal C_+$.
 
-If $C<0$, then $e_1=1$. While the subsequent $a_i$ vanish, the adjusted
+If $`C<0`$, then $e_1=1$. While the subsequent $a_i$ vanish, the adjusted
 value is $-1$, whose $\sigma_b$ value is one. Thus the corresponding
 reversal coefficient is zero and the borrow remains one. At the first
 nonzero $a_i$, the coefficient is
 
-$$
+```math
 b^h(\sigma_b(a_i-1)-1)<0.
-$$
+```
 
-For $a_i>0$, the argument is nonnegative and its $\sigma_b$ value is
-strictly less than one. For $a_i<0$, the argument is at most $-2$ and
+For $`a_i>0`$, the argument is nonnegative and its $\sigma_b$ value is
+strictly less than one. For $`a_i<0`$, the argument is at most $-2$ and
 its $\sigma_b$ value is again strictly less than one. If all nonconstant
-lower coefficients vanish, $r_0=R_b(H)-b^h<0$ ends the scan. Thus the
+lower coefficients vanish, $`r_0=R_b(H)-b^h<0`$ ends the scan. Thus the
 reversed lower vector is lexicographically negative in $\mathcal C_-$.
 
 This covers $d=1$ too: then there is no intermediate scan and the constant
@@ -107,17 +107,17 @@ sign condition for the successor.
 
 In $\mathcal C_+$, Section 2 gives $e_d=0$, so
 
-$$
+```math
 C'=C+R_b(H)>C\ge0.
-$$
+```
 
 In $\mathcal C_-$, it gives $e_d=1$, so
 
-$$
+```math
 C'=C+R_b(H)-b^h<C<0.
-$$
+```
 
-The inequalities use $1\le R_b(H)<b^h$ for the positive canonical
+The inequalities use $`1\le R_b(H)<b^h`$ for the positive canonical
 $h$-digit integer $H$. Positive coefficient rescaling during normalization
 preserves membership and leaves the constant unchanged. Induction proves
 the theorem for arbitrarily many exact symbolic steps; no uniform bound
@@ -142,11 +142,11 @@ therefore positive, or the residual is identically zero: $s(P)\ge0$.
 If the first growing run consists of maximum digits, the usual geometric
 sum raises the leading fixed prefix by one, and subtracting that leading
 term leaves a strictly negative residual. The following lower word has
-value smaller than the subtracted place value. Thus $s(P)<0$.
+value smaller than the subtracted place value. Thus $`s(P)<0`$.
 
-Let the suffix have width $t$ and value $z$, $0\le z<b^t$. The last
+Let the suffix have width $t$ and value $z$, $`0\le z<b^t`$. The last
 growing zero run gives $C=z\ge0$; the last growing maximum-digit run
-gives $C=z-b^t<0$. Empty suffixes are included with $t=0,z=0$.
+gives $`C=z-b^t<0`$. Empty suffixes are included with $t=0,z=0$.
 
 Therefore, if the first and last growing runs use the **same** extreme
 digit, the polynomial lies in one of the two drift regions. This excludes
@@ -170,7 +170,7 @@ The audit uses the public reversal API, independently evaluates each
 polynomial at three domain parameters, and compares its claimed reversal
 with ordinary integer digit reversal. It checks a complete integral grid
 over bases 2 through 12, degrees 1 through 4, leading coefficients 1, 2,
-and 7, and every lower coefficient in $\{-2,-1,0,1,2\}$. An additional
+and 7, and every lower coefficient in $`\{-2,-1,0,1,2\}`$. An additional
 300 deterministically sampled supported rational polynomials cover degrees
 through eight and bases through 36. Every case lying in either drift
 region is checked for region preservation, the reversal's lower sign,

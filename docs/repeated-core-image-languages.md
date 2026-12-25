@@ -12,18 +12,18 @@ their shared carries, and their unequal input/output widths.
 There is a particularly small second-image result. In every even base
 $b\ge4$, five raw padding states suffice, and
 
-$$
+```math
 W\in L_2\quad\Longleftrightarrow\quad E^3(W)\in F(L_1).
 \tag{1}
-$$
+```
 
 For width two this yields a uniform strict obstruction:
 
-$$
+```math
 \boxed{\quad(d-1,d)\in L_2\quad\Longleftrightarrow\quad
 4\nmid d,\qquad 1\le d<b,\ b\text{ even}.\quad}
 \tag{2}
-$$
+```
 
 Here digits are written most significant first. All these words belong
 to $L_1$. In bases 14, 20, 24, and 36, complete third-image recognizers
@@ -42,42 +42,46 @@ every core width follows from these computations.
 ## 2. Raw and normalized domains
 
 Words retain their declared width, including leading zeros. Let $R_n$
-reverse a width-$n$ word and let $E(W)=(b-1)W0$. For input $V$ of width
+reverse a width-$`n`$ word and let $E(W)=(b-1)W0$. For input $V$ of width
 $m$, the raw map is
 
-$$
+```math
 Z=V+bR_m(V)+b-1-b^m,\qquad
 F(V)=Z+R_{m+1}(Z)+1.
 \tag{3}
-$$
+```
 
-Both inequalities $0\le Z<b^{m+1}$ and $F(V)<b^{m+1}$ are required.
+Both inequalities $`0\le Z<b^{m+1}`$ and $`F(V)<b^{m+1}`$ are required.
 Thus $F$ is a partial map from width $m$ to width $m+1$.
 Normalization removes every possible exterior $(b-1),0$ pair. Put
 $N(V)=\operatorname{normalize}(F(V))$ on normalized inputs in its domain.
 The earlier domain-preserving identity
 
-$$F(E(V))=E(F(V))\tag{4}$$
+```math
+F(E(V))=E(F(V))\tag{4}
+```
 
 means that either both sides are defined or neither is defined.
 
-Let $I_0$ be all normalized words, $I_{k+1}=N(I_k)$, and define the
+Let $I_0$ be all normalized words, $`I_{k+1}=N(I_k)`$, and define the
 padding-closed language
 
-$$L_k=\{W:\operatorname{normalize}(W)\in I_k\}.$$
+```math
+L_k=\{W:\operatorname{normalize}(W)\in I_k\}.
+```
 
-Then $I_{k+1}\subseteq I_k$. Every member of a normalized cycle lies
+Then $`I_{k+1}\subseteq I_k`$. Every member of a normalized cycle lies
 in every $I_k$, since its cycle supplies arbitrarily many predecessors.
 That statement does not assert that every initial word of an infinite
 forward orbit has an arbitrarily long backward history.
 
 The exact raw characterization used by the program is
 
-$$
+```math
 L_{k+1}=\{W:\exists s\ge0,\ \exists V\in L_k,
 \ F(V)=E^s(W)\}.
 \tag{5}
-$$
+```
 
 For necessity, a normalized predecessor produces a padded version of
 the normalized target; pad the predecessor further if the requested
@@ -98,53 +102,59 @@ Its output digits determine its next carry pair uniquely, by the
 existing H-image recognizer. If the output pair is $(l,h)$ and the
 next carries are $(\alpha',\beta')$, then the intermediate digit sum is
 
-$$S=Z_l+Z_h=l-\alpha+b\alpha'.\tag{6}$$
+```math
+S=Z_l+Z_h=l-\alpha+b\alpha'.\tag{6}
+```
 
 These second-addition carries are common to all possible predecessors.
 The raw nondeterministic state is either a start sentinel, or
 
-$$\rho=(d,c_l,c_r,q),\tag{7}$$
+```math
+\rho=(d,c_l,c_r,q),\tag{7}
+```
 
-where $d$ is the delayed input low digit, $c_l,c_r$ are first-addition
+where $d$ is the delayed input low digit, $`c_l,c_r`$ are first-addition
 carries, and $q$ is the predecessor recognizer state. Keeping $d$ is
 essential: synchronously pairing input and output digits would lose
 the one-column shift in (3).
 
 ### 3.1 First output pair
 
-Choose the input low digit $d$ and the inward high carry $c_r\in\{0,1\}$.
+Choose the input low digit $d$ and the inward high carry $`c_r\in\{0,1\}`$.
 The first and last columns of the first addition give
 
-$$
+```math
 c_l=\left\lfloor\frac{d+b-1}{b}\right\rfloor,
 \quad Z_l=(d+b-1)\bmod b,
 \quad Z_h=d+c_r-1.
 \tag{8}
-$$
+```
 
-Require both intermediate digits to be legal and $Z_l+Z_h=S$.
-The resulting raw state is $(d,c_l,c_r,q_0)$. The top-column subtraction
+Require both intermediate digits to be legal and $`Z_l+Z_h=S`$.
+The resulting raw state is $`(d,c_l,c_r,q_0)`$. The top-column subtraction
 of one in (8) accounts for the $-b^m$ in (3); it is not an assumed digit
 of the input.
 
 ### 3.2 Interior output pair
 
-From $(d,c_l,c_r,q)$, choose the previous input high digit $y$ and
+From $`(d,c_l,c_r,q)`$, choose the previous input high digit $y$ and
 advance $q'=\delta_L(q,(d,y))$. A rejected pair contributes no path.
 Let the next input low digit be $x$ and put $P=x+y$. For candidate
-new first carries $c_l',c_r'$, the forward equations are
+new first carries $`c_l',c_r'`$, the forward equations are
 
-$$
+```math
 Z_l=P+c_l-bc_l',\qquad Z_h=P+c_r'-bc_r.
 \tag{9}
-$$
+```
 
 Adding and solving gives
 
-$$2P=S-c_l-c_r'+b(c_l'+c_r).\tag{10}$$
+```math
+2P=S-c_l-c_r'+b(c_l'+c_r).\tag{10}
+```
 
-Require integer $P$, legal digits in (9), and $x=P-y\in\{0,\ldots,b-1\}$.
-The successor is $(x,c_l',c_r',q')$. Equation (10) is an optimization:
+Require integer $P$, legal digits in (9), and $`x=P-y\in\{0,\ldots,b-1\}`$.
+The successor is $`(x,c_l',c_r',q')`$. Equation (10) is an optimization:
 the independent validator enumerates $x,y$ and evaluates the forward
 columns (9), rather than using the inverse formula.
 
@@ -156,18 +166,22 @@ transition. A general folded language could instead enumerate all $y$.
 ### 3.3 Centers and degenerate widths
 
 When the output has even width, require $\alpha=\beta$. The input has
-one unpaired center digit $d$, so require $c_l=c_r$ and acceptance of
+one unpaired center digit $d$, so require $`c_l=c_r`$ and acceptance of
 the center $d$ by the predecessor state $q$.
 
 When the output has odd width and center digit $e$, the input has a
 remaining pair $(d,y)$. Advance the predecessor recognizer by this pair
 and require its empty-center test to accept. The intermediate center is
 
-$$Z_{\mathrm{mid}}=2y+c_l-bc_r,$$
+```math
+Z_{\mathrm{mid}}=2y+c_l-bc_r,
+```
 
 which must be a base digit, and the output must satisfy
 
-$$e=2Z_{\mathrm{mid}}+\alpha-b\beta.\tag{11}$$
+```math
+e=2Z_{\mathrm{mid}}+\alpha-b\beta.\tag{11}
+```
 
 For output width one, a sentinel path comes from empty input. Directly
 substituting $m=0,V=0$ into (3) gives $Z=b-2$ and output $2b-3$.
@@ -184,13 +198,15 @@ necessity and sufficiency for the raw transducer.
 For an exterior E pair, $(l,h)=(0,b-1)$, the second-addition carries
 remain $(1,0)$ and (6) gives $S=b-1$. Build the directed graph of raw
 states reached from the sentinel by zero or more transitions with that
-sum. If the predecessor recognizer has $|Q|$ states, at most
+sum. If the predecessor recognizer has $`|Q|`$ states, at most
 
-$$1+4b|Q|\tag{12}$$
+```math
+1+4b|Q|\tag{12}
+```
 
 raw states are possible. Hence this graph is finite. Let $K$ be its
 largest shortest-path distance from the sentinel. Then
-$K\le4b|Q|$, and every reachable raw state has a prefix of at most $K$
+$`K\le4b|Q|`$, and every reachable raw state has a prefix of at most $K$
 padding pairs.
 
 Here $Q$ includes every state reachable in the predecessor recognizer
@@ -200,17 +216,17 @@ padding closure can already have read non-padding input pairs.
 
 Initializing the subset recognizer with **all** these reachable states
 recognizes the union over all padding lengths in (5). There are at most
-$4\cdot2^{1+4b|Q|}$ deterministic carry/subset states; this coarse bound
+$`4\cdot2^{1+4b|Q|}`$ deterministic carry/subset states; this coarse bound
 is only a finiteness argument, not a practical complexity estimate.
 Induction therefore gives a finite folded recognizer for every $L_k$.
 
 If $L$ is E-invariant, this also gives an exact sufficient-padding test:
 
-$$
+```math
 \exists s\ge0:\ E^s(W)\in F(L)
 \quad\Longleftrightarrow\quad E^K(W)\in F(L).
 \tag{13}
-$$
+```
 
 Indeed a successful path can start at the same raw state after some
 $s\le K$ padding pairs. Its predecessor can then be padded $K-s$ more
@@ -272,14 +288,14 @@ The graph has eight edges. Its maximum shortest distance is three
 with the one-image bound gives a useful two-step raw representation:
 for normalized $W$ of width $n$,
 
-$$
+```math
 W\in L_2\quad\Longrightarrow\quad
 F^2(V)=E^6(W)\quad\text{for some }|V|=n+10.
 \tag{14}
-$$
+```
 
-First choose $U\in L_1$ with $F(U)=E^3(W)$, so $|U|=n+5$.
-Then choose $V$ with $F(V)=E^3(U)$, so $|V|=n+10$; apply (4).
+First choose $U\in L_1$ with $F(U)=E^3(W)$, so $`|U|=n+5`$.
+Then choose $V$ with $F(V)=E^3(U)$, so $`|V|=n+10`$; apply (4).
 The converse also holds: normalizing $F(V)$ gives the necessary
 one-image predecessor of $W$.
 
@@ -292,7 +308,7 @@ padding bound of three; the predecessor restrictions have changed.
 ## 6. Exact two-digit classification
 
 The H carry equations and the full first-layer mask show that the
-width-two words in $L_1$ are precisely $(d-1,d)$, $1\le d<b$.
+width-two words in $L_1$ are precisely $(d-1,d)$, $`1\le d<b`$.
 Their second-layer carries end at 00 and their intermediate sum is
 $S=d-1$. An even output center requires equal first carries. Apply
 this to each source of the five-state table:
@@ -317,7 +333,7 @@ center digits. This again gives $d\equiv2\pmod4$.
 
 For B, the equal first carries must be 11. Equation (10) becomes
 $P=b+(d-3)/2$, which requires odd $d$. Choose
-$y\in\{q-1,q\}$ with the same parity as $P$. Then $x=P-y$ is an even
+$`y\in\{q-1,q\}`$ with the same parity as $P$. Then $x=P-y$ is an even
 legal digit. After predecessor pair $(q,y)$, the carry state is either
 00 or 01 with full mask; either accepts that even center. Thus every
 odd $d$ is attained, not merely permitted by a necessary parity test.
@@ -346,7 +362,9 @@ order; no minimality claim is made for these witnesses.
 The last two exploratory values are the same digit word `1321`. In
 fact, for every even $b=2q\ge4$,
 
-$$\boxed{1321_b\in L_1\setminus L_2.}\tag{15}$$
+```math
+\boxed{1321_b\in L_1\setminus L_2.}\tag{15}
+```
 
 Its first-image recognizer goes through states $(0,1,11)$ and
 $(1,1,13)$ after its outer and inner digit pairs, then accepts the
@@ -354,17 +372,19 @@ empty center. These masks follow by direct substitution at sums zero
 and $b+2$. Its low digit one is always in the endpoint ladder, its high
 digit is also one, and its value obeys
 
-$$b^3+3b^2+2b+1\equiv-1+3-2+1=1\pmod{b+1}.$$
+```math
+b^3+3b^2+2b+1\equiv-1+3-2+1=1\pmod{b+1}.
+```
 
 For the second-image recognizer, the outer pair $(l,h)=(1,1)$ has
 intermediate sum zero. Applying (8)--(10) to the five padding states
 leaves exactly
 
-$$
-\{(1,1,0,(1,0,15)),\ (q,1,1,(0,0,15)),\
+```math
+\{(1,1,0,(1,0,15)),\ (q,1,1,(0,0,15)),\;
   (q-1,1,1,(0,1,15))\}.
 \tag{16}
-$$
+```
 
 The sentinel gives the first state. A gives that same state: its
 predecessor high digit is $b-1$, $P=b$, and the new first carries are
@@ -381,11 +401,11 @@ and predecessor mask 11. From the second state, only first carries
 the bound on the new low digit. The third state would give a new low
 digit at least $b$, so has no successors. The exact final subset is
 
-$$
-\{(q,0,1,(0,0,11)),\ (q-1,0,1,(0,1,11)),\
+```math
+\{(q,0,1,(0,0,11)),\ (q-1,0,1,(0,1,11)),\;
   (b-1,1,1,(0,1,15))\}.
 \tag{17}
-$$
+```
 
 The first two states fail the even-center first-carry equality.
 The last has equal carries, but its predecessor center $b-1$ is odd
@@ -450,7 +470,7 @@ counts. The durable survey separately checks the common exact witness
 
 The controls include binary cores `(width,value)` equal to $(2,1)$,
 $(3,5)$, and $(8,115)$, and base-26 cores $(3,4427)$ and $(4,239707)$.
-All belong to $L_1,L_2,L_3$. This protects against a construction that
+All belong to $`L_1,L_2,L_3`$. This protects against a construction that
 incorrectly removes every known cycle.
 
 ## 8. Reproduction and implementation audit
@@ -479,7 +499,7 @@ Its independent and compositional checks include:
 - 3278 additional exhaustive raw-output comparisons for depth three
   in the selected bases, at output widths at most three and populations
   at most 1500.
-- 28803 exhaustive checks each of $L_2\subseteq L_1$ and E-invariance,
+- 28803 exhaustive checks each of $`L_2\subseteq L_1`$ and E-invariance,
   bases two through ten, widths zero through four, population cap 10000.
 - 2500 width-two classifications in every even base through 100, and
   the exact five-state table and both exact `1321` intermediate subsets

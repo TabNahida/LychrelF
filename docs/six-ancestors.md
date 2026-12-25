@@ -1,12 +1,12 @@
 # Six-digit ancestors in every base
 
 Let $b\ge2$ be an integer. The target and its incoming set are
-$$
- A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
- E_b=\{n>0:T_b^t(n)=A_b\text{ for some }t\ge0\}.
-$$
-Here $T_b(n)=n+\operatorname{rev}_b(n)$ continues through palindromes.
-For six digits $[u,v,w,p,q,r]_b$ put
+```math
+A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
+E_b=\{n>0:T_b^t(n)=A_b\text{ for some }t\ge0\}.
+```
+Here $`T_b(n)=n+\operatorname{rev}_b(n)`$ continues through palindromes.
+For six digits $`[u,v,w,p,q,r]_b`$ put
 $(x,y,z)=(u+r,v+q,w+p)$. A class is the set of canonical splittings
 of one triple. All have exactly the same next integer,
 $x(b^5+1)+y(b^4+b)+z(b^3+b^2)$.
@@ -25,7 +25,7 @@ at $A_b$.
 | A | $(x,2d,4d-x)$ | $x=(d+1)/2^i-1$ integral, $i\ge0$ | $i+2$ |
 | B | $(x,3d+1,2d-1-x)$ | Same as A | $i+2$ |
 | C | $(y,d,2d-y)$ | $d$ odd, $k=\nu_2(b+1)$, $y=((b+1)/2^k-1)/2$ | $k+2$ |
-| D | $(x,2x,3x)$ | $d$ even, $k=\nu_2(b-1)$, $x=d/2^i$, $1\le i<k$ | $i+2$ |
+| D | $(x,2x,3x)$ | $d$ even, $k=\nu_2(b-1)$, $x=d/2^i$, $`1\le i<k`$ | $i+2$ |
 | E | $(x,3x,5x)$ | Same as D | $i+2$ |
 | F | $(y,b+2y+1,3y+1)$ | $d$ even, $k=\nu_2(b-1)$, $y=((b-1)/2^k-1)/2$ | $k+2$ |
 
@@ -72,11 +72,11 @@ has no six-digit predecessor since $X$ and $Z$ are even and
 $Y$ is odd. In odd bases, substitute a row into these equations
 and require $1\le x\le2b-2$, $0\le y,z\le2b-2$.
 
-* R has predecessors A$(d)$ and B$(d)$.
-* A$(X)$ for odd $X$ has A and B at $(X-1)/2$.
-  B$(X)$ for odd $X$ has none.
+* R has predecessors A$`(d)`$ and B$`(d)`$.
+* A$`(X)`$ for odd $X$ has A and B at $(X-1)/2$.
+  B$`(X)`$ for odd $X$ has none.
 * When $X=d$ is even, A and B have respectively D and E at $X/2$.
-  When $X<d$ is even in the A or B sequence, $d$ is odd.
+  When $`X<d`$ is even in the A or B sequence, $d$ is odd.
   A has C at $X/2$, and B has none.
 * D and E at an even $X$ continue to the same type at $X/2$.
   At an odd $X$, only D continues, to F at $(X-1)/2$.
@@ -96,22 +96,22 @@ for a Lean proof with the exact time parameter.
 
 For a given sum $s$ the numbers of splittings with and without a
 positive leading digit are
-$$
- H(s)=\min(s,2b-1-s),\qquad L(s)=\min(s+1,2b-1-s).
-$$
+```math
+H(s)=\min(s,2b-1-s),\qquad L(s)=\min(s+1,2b-1-s).
+```
 The row mass is $H(x)L(y)L(z)$. Put $R=b(b-1)^2$ for the mass
 of the root. Denote the total six-digit mass by $S$. In addition
 to $R$, sum the following entries over the applicable indices.
 
 | Rows | Combined mass |
 | --- | ---: |
-| A and B at $x$ | $Q(x)=x[(d+1)x+2d^2+2d+1]$ |
+| A and B at $x$ | $`Q(x)=x[(d+1)x+2d^2+2d+1]`$ |
 | C | $y(d+1)(2d+1-y)$ |
 | D and E at $i=1$ | $15x^3+11x^2+2x$ |
 | D and E at $i\ge2$ | $21x^3+13x^2+2x$ |
 | F | $y(2d-2y-1)(3y+2)$ |
 
-For D and E the exception at $i=1$ is due to $5x>b-1$.
+For D and E the exception at $i=1$ is due to $`5x>b-1`$.
 See [integer counts across bases](ancestor-counts.md) for
 the full asymptotics and [tensor cuts](six-cuts.md) for an
 application where the position of each splitting matters.
@@ -123,18 +123,18 @@ and inverts each class. For an input of width $w$ consider output
 width $w$ and $w+1$. Index columns from zero at the right, with
 $c_0=0$ and $c_w$ fixed to zero or one according to growth.
 Try the $2^{w-1}$ assignments of internal carries. Put
-$o_i=c_i-bc_{i+1}$ and let $s_i$ be the sum of the two opposite
-input digits. The candidate output digit is $s_i+o_i$.
+$`o_i=c_i-bc_{i+1}`$ and let $s_i$ be the sum of the two opposite
+input digits. The candidate output digit is $`s_i+o_i`$.
 Store twice the center digit when the width is odd.
 
 Given target sums $r_i$, the same-width equations reduce to
-$2s_i=r_i-o_i-o_{w-1-i}$. In the growth case work inwards,
-$$
- s_0=r_0-o_0-1,\qquad
- s_i=r_i-o_i-s_{i-1}-o_{w-i}\quad(i>0).
-$$
+$`2s_i=r_i-o_i-o_{w-1-i}`$. In the growth case work inwards,
+```math
+s_0=r_0-o_0-1,\qquad
+s_i=r_i-o_i-s_{i-1}-o_{w-i}\quad(i>0).
+```
 For even input width with growth also check
-$r_{w/2}=2(s_{w/2-1}+o_{w/2})$. Reject nonintegral sums, illegal
+$`r_{w/2}=2(s_{w/2-1}+o_{w/2})`$. Reject nonintegral sums, illegal
 splittings, inconsistent digits and a leading zero. Every surviving
 class determines its actual carries and successor, so distinct paths
 cannot duplicate a class. The search terminates because the

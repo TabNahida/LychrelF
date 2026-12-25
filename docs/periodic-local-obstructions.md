@@ -46,15 +46,15 @@ Short exterior blocks also strengthen the earlier universal endpoint
 bounds in three selected bases. For any positive infinite trajectory
 on which reverse-and-add continues, including after palindromes,
 
-$$
+```math
 \begin{array}{c|c}
 b & \text{interval containing }
  [\liminf\ell(n_t)/t,\ \limsup\ell(n_t)/t]\\\hline
 2 &[1/2,\,4/5]\\
 3 &[5/9,\,5/8]\\
 4 &[1/3,\,3/5]
-\end{array}                                                      \tag{4}
-$$
+\end{array} \tag{4}
+```
 
 These are certified bounds, not claims of convergence or attainment by
 actual trajectories. They apply without any periodic-interior assumption.
@@ -64,25 +64,25 @@ Section 5.1 gives complete finite-path potentials and their limitations.
 
 Fix a base $b$ and a local width $m$. In a numeral of length at least
 $2m$, let $X$ be its last $m$ digits and $Y$ its first $m$ digits, both
-read as conventional base-$b$ integers. Thus
+read as conventional base-$`b`$ integers. Thus
 
-$$
+```math
 0\le X<b^m,\qquad b^{m-1}\le Y<b^m.
-$$
+```
 
 Let $R_m$ reverse exactly $m$ digits, retaining padding zeros. If $q$ is
 the carry entering the leading block from the middle, then
 
-$$
+```math
 B=X+R_m(Y),\quad S=Y+R_m(X)+q,\quad
 \delta=[S\ge b^m],
-$$
+```
 
-$$
+```math
 X'=B\bmod b^m,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/b\rfloor,&\delta=1.
-\end{cases}                                                     \tag{1}
-$$
+\end{cases} \tag{1}
+```
 
 Allowing both $q=0$ and $q=1$ gives a complete necessary local graph.
 The middle may constrain $q$ further, but cannot introduce another
@@ -92,12 +92,12 @@ Every closed exterior walk survives this operation.
 
 Let $C$ be one complete nonconstant bulk component of the
 [periodic carry graph](periodic-bulk-dynamics.md). Form the graph
-$E_{b,m}\times_\delta C$: a product edge consists of an exterior edge
+$`E_{b,m}\times_\delta C`$: a product edge consists of an exterior edge
 and a bulk edge with the **same overflow bit**. All other carry labels
 remain independent. In particular, the carry $q$ is not equated to a
 bulk carry at depth $m$.
 
-**Local product theorem.** If $E_{b,m}\times_\delta C$ is acyclic, no
+**Local product theorem.** If $`E_{b,m}\times_\delta C`$ is acyclic, no
 full fixed-boundary growing return can have its recurring bulk in $C$,
 regardless of the lengths of its actual exterior boundaries.
 
@@ -119,18 +119,18 @@ them, because every larger boundary still has the same outer projection.
 ## 3. Complete exterior graphs and finite certificates
 
 The recurrent exterior graph can be constructed without enumerating
-every possible word at every width. Extend a width-$(m-1)$ state $(x,y)$
+every possible word at every width. Extend a width-$`(m-1)`$ state $(x,y)$
 by arbitrary digits $a,z$:
 
-$$
+```math
 X=x+ab^{m-1},\qquad Y=by+z.
-$$
+```
 
 An incoming carry $q$ induces the outer projected carry
 
-$$
-\widehat q=\left\lfloor\frac{a+z+q}{b}\right\rfloor.             \tag{2}
-$$
+```math
+\widehat q=\left\lfloor\frac{a+z+q}{b}\right\rfloor. \tag{2}
+```
 
 Keep the exact edge (1) only when its complete labelled projection
 belongs to the preceding recurrent graph, and retain its recurrent
@@ -141,9 +141,9 @@ There is no fixed-period or interface filter in this construction.
 For each excluded component the artifact stores a nonnegative integer
 rank $P$ on **every** product vertex, satisfying
 
-$$
-P(v)>P(u)\qquad\hbox{on every product edge }u\longrightarrow v.  \tag{3}
-$$
+```math
+P(v)>P(u)\qquad\hbox{on every product edge }u\longrightarrow v. \tag{3}
+```
 
 A purported closed walk would strictly increase its rank and return to
 its starting rank. Equation (3) is therefore a finite certificate for
@@ -202,11 +202,11 @@ In base three, a putative alternating closed walk has only four possible
 phase/endpoint states. At width two its recurrent projection consists
 of the unique two-edge cycle
 
-$$
+```math
 (\epsilon,X,Y)=(0,01_3,11_3)
 \longrightarrow(1,12_3,21_3)
 \longrightarrow(0,01_3,11_3),
-$$
+```
 
 both with incoming carry zero. Extending this cycle to width three
 gives 18 candidate vertices and 18 projected edges, with no directed
@@ -220,7 +220,7 @@ For example, eight of the excluded base-four bulk components force
 alternation: the six two-state components and the two six-state
 components in the table. They can never acquire finite boundaries of
 any length. Their growth rate $1/2$ lies within the one-digit necessary
-growth interval $[1/3,2/3]$, so a scalar mean-growth comparison alone
+growth interval $`[1/3,2/3]`$, so a scalar mean-growth comparison alone
 does not detect this obstruction.
 
 ## 5. Intermediate attempts and limits of the argument
@@ -282,10 +282,10 @@ recovers the maximum. If $D_j(v)$ is the minimum cost of a $j$-edge path
 ending at $v$, with all vertices allowed as starting points at zero
 cost, the computation uses
 
-$$
+```math
 \lambda_{\min}=\min_v\max_{0\le j<N}
        \frac{D_N(v)-D_j(v)}{N-j},
-$$
+```
 
 where $N$ is the graph's number of vertices. The subsequent certificate
 does not depend on trusting this discovery calculation.
@@ -294,10 +294,10 @@ Write the discovered lower and upper rates in reduced form as $a/d$
 and $A/D$. On the **complete unpruned** local graph, the generator finds
 integer potentials satisfying
 
-$$
+```math
 d\delta-a+P_L(u)-P_L(v)\ge0,\qquad
-A-D\delta+P_U(u)-P_U(v)\ge0.                                    \tag{5}
-$$
+A-D\delta+P_U(u)-P_U(v)\ge0. \tag{5}
+```
 
 One construction initializes every potential to zero and relaxes
 $P(v)\le P(u)+w(u,v)$ for the corresponding integer edge costs.
@@ -308,24 +308,24 @@ bounds are sharp for the stated necessary local graph. Such a witness
 may still fail the digit constraints of an actual infinite trajectory.
 
 For an arbitrary $t$-edge path, let $G_t$ be the number of overflows and
-let $K_L,K_U$ be the spans of the two potentials. Telescoping (5) yields
+let $`K_L,K_U`$ be the spans of the two potentials. Telescoping (5) yields
 
-$$
-\frac{at-K_L}{d}\le G_t\le\frac{At+K_U}{D}.                     \tag{6}
-$$
+```math
+\frac{at-K_L}{d}\le G_t\le\frac{At+K_U}{D}. \tag{6}
+```
 
 There is no initial recurrence assumption because the potential arrays
 include every transient local vertex. Using the strongest rows gives
 
-$$
+```math
 \begin{array}{c|c|c|c}
 b & \text{required starting length} & \text{lower bound on }G_t
   & \text{upper bound on }G_t\\\hline
 2 &10 &(t-1)/2 &(4t+5)/5\\
 3 &8 &(5t-13)/9 &(5t+11)/8\\
 4 &4 &(t-2)/3 &(3t+7)/5
-\end{array}                                                      \tag{7}
-$$
+\end{array} \tag{7}
+```
 
 A positive integer strictly increases under reverse-and-add, so any
 infinite continuation eventually reaches each fixed length threshold.
@@ -337,7 +337,7 @@ For completeness, the scalar approach's failure on the two larger
 excluded components is recorded with explicit bulk cycles: each has
 one cycle consisting entirely of zero-overflow edges and another
 consisting entirely of unit-overflow edges. These certify the bulk
-mean interval $[0,1]$. Their presence cannot certify a boundary, and
+mean interval $`[0,1]`$. Their presence cannot certify a boundary, and
 their average interval does not detect the incompatibility of the
 complete synchronized overflow language.
 

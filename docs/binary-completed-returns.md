@@ -28,17 +28,17 @@ all-width classification, or binary Lychrel existence theorem is claimed.
 
 Write the full integer as
 
-\[
+```math
 N=Y2^{7+m}+M2^7+X,\qquad C=2^m.
-\]
+```
 
 All reversals `R_m` retain the specified width, including leading zeroes.
 Put
 
-\[
+```math
 \alpha=\lfloor(X+R_7(Y))/128\rfloor,\qquad
 T=M+R_m(M)+\alpha=hC+U,
-\]
+```
 
 and let `H_0=Y+R_7(X)`. The high sum is `H_0+h`. When it
 overflows, the new high exterior is `floor((H_0+h)/2)` and the
@@ -48,9 +48,9 @@ inserted leading middle bit is `(H_0+h) mod 2`.
 `h` overflow, both choices have the same new high exterior. The
 inserted middle bit equals `h`, so the new middle is exactly
 
-\[
-U+hC=T,\qquad m'=m+1.                                      \tag{1}
-\]
+```math
+U+hC=T,\qquad m'=m+1. \tag{1}
+```
 
 Thus a free visible carry must be absorbed into the full middle sum;
 it must not be replaced by a preferred fixed carry. Conversely, if
@@ -121,32 +121,32 @@ The initial `S` and final `K` are themselves nonpalindromic.
 At `K`, write its leading-one middle as `M=1W`. If `W` has value
 `x`, width `ell`, and `b=2^ell`, then `M=b+x`, `m=ell+1`. Set
 
-\[
-z=x+2R_\ell(x)+1-b.                                       \tag{2}
-\]
+```math
+z=x+2R_\ell(x)+1-b. \tag{2}
+```
 
 If `z<0`, the first prescribed high carry fails and the trajectory
 leaves the waiting/reset interface. Otherwise `0<=z<2b`, and put
 
-\[
-f=z+R_{\ell+1}(z)+1.                                     \tag{3}
-\]
+```math
+f=z+R_{\ell+1}(z)+1. \tag{3}
+```
 
 If `f<2b`, the actual pair is a waiting loop. Its next middle is
 `1F_2(W)`, where `F_2(W)` has value `f` and width `ell+1`.
 This is the existing exact raw-core conjugacy. If `f>=2b`, the pair
 instead resets to `J=(0,96)` with
 
-\[
-r=f-2b,\qquad n=\ell+2.                                 \tag{4}
-\]
+```math
+r=f-2b,\qquad n=\ell+2. \tag{4}
+```
 
 For every such actual reset, the frozen endpoint argument gives
 `r` even and `r<2^(n-2)`. Define
 
-\[
-q=r+R_n(r),\qquad t=q+R_n(q).                             \tag{5}
-\]
+```math
+q=r+R_n(r),\qquad t=q+R_n(q). \tag{5}
+```
 
 The recovery first reaches `(3,96)` with middle `q` of width `n`,
 then `S` with middle `t` of width `n+1`. Here `q<3*2^n/4`, while

@@ -22,18 +22,20 @@ ordinary Lychrel family is unique. No literature novelty is claimed.
 ## 1. Symbolic coordinates and source paths
 
 Use folded state
-$(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)$ from
+$`(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R)`$ from
 [Parametric core-base classification](parametric-core-base-classification.md).
 The two digit coordinates are affine rational functions of the base.
 Fixing the next eight carries determines the next two digits uniquely.
-All eight intermediate digits must be integral and lie in $[0,b-1]$.
+All eight intermediate digits must be integral and lie in $`[0,b-1]`$.
 The exact legal base domain is one arithmetic progression intersected
 with an interval. No numerical base cutoff is imposed.
 
 For an odd center, equal $c$ and $d$ carry pairs are necessary, and the
 remaining equality is
 
-$$E(b)=4t-p+2e_L+h_L-b(2e_R+h_R)=0.$$
+```math
+E(b)=4t-p+2e_L+h_L-b(2e_R+h_R)=0.
+```
 
 The two shortest source paths are read from the saved BFS witnesses,
 without rebuilding or changing their minimum-width certificates. Carry
@@ -75,8 +77,10 @@ $b\equiv r\pmod M$, $b\ge L$, with no finite upper bound.
 
 At depth seven,
 
-$$E(b)=\frac{-49b+142394}{65536}
-      =\frac{49(2906-b)}{65536}.$$
+```math
+E(b)=\frac{-49b+142394}{65536}
+      =\frac{49(2906-b)}{65536}.
+```
 
 Hence this path accepts precisely $b=2906$. The reconstructed word is
 
@@ -90,13 +94,17 @@ four integer half-steps at the resulting base.
 
 For comparison, the base-1010 path ends at
 
-$$p=\frac{50049b-21234}{65536},\qquad
-t=\frac{22757b-145274}{32768},$$
+```math
+p=\frac{50049b-21234}{65536},\qquad
+t=\frac{22757b-145274}{32768},
+```
 
 and its center equation is
 
-$$E(b)=\frac{935b-944350}{65536}
-      =\frac{935(b-1010)}{65536}.$$
+```math
+E(b)=\frac{935b-944350}{65536}
+      =\frac{935(b-1010)}{65536}.
+```
 
 Equal width and equal dyadic denominator therefore do not identify the
 two arithmetic mechanisms. The fixed-path rigidity theorem already
@@ -116,7 +124,7 @@ pairs. Their odd-center equations are:
 | 7 | 15 | $49(2906-b)/65536$ | 2906 |
 
 At depth one the word is
-$[(b-2)/4,(9b-10)/16,(b+2)/4]$, which becomes $[6,14,7]$ in base 26.
+$`[(b-2)/4,(9b-10)/16,(b+2)/4]`$, which becomes $`[6,14,7]`$ in base 26.
 This is an exact shared symbolic prefix, not a numerical resemblance.
 The table concerns odd termination of this one path; it is not an
 enumeration of all paths of those widths.
@@ -131,7 +139,9 @@ digits or scanning bases.
 For the 1010-prefix/2906-suffix splice, the next carry state is
 `11001000`; the following edge to `11000000` forces
 
-$$z_L=\frac{-1251b+17302}{16384}.$$
+```math
+z_L=\frac{-1251b+17302}{16384}.
+```
 
 The retained prefix already requires $b\equiv1010\pmod{1024}$ and
 $b\ge1010$. Nonnegativity of $z_L$ would instead require $b\le13$.
@@ -140,7 +150,9 @@ The splice is impossible before reaching a center.
 For the 2906-prefix/1010-suffix splice, the next carry state is
 `10011100`; the following edge to `00111101` forces
 
-$$z_L=\frac{1029b-130}{1024}.$$
+```math
+z_L=\frac{1029b-130}{1024}.
+```
 
 The upper digit bound $z_L\le b-1$ becomes
 $5b\le-894$, impossible for every $b\ge2$. Thus neither direction of
@@ -193,7 +205,9 @@ digits follow the unmodified symbolic prefix. At depth two, its first
 cycle must traverse
 `01101100 -> 10011100 -> 01101100`. The return edge forces
 
-$$z_L=\frac{1029b-642}{1024}.$$
+```math
+z_L=\frac{1029b-642}{1024}.
+```
 
 The bound $z_L\le b-1$ gives $5b\le-382$, impossible for positive
 bases. Thus not even one such traversal is legal.
@@ -201,7 +215,9 @@ bases. Thus not even one such traversal is legal.
 At depth seven, the first cycle must start
 `00111001 -> 00100110 -> 00001101`. Its second edge already forces
 
-$$p'=\frac{-30807b+265110}{1048576}.$$
+```math
+p'=\frac{-30807b+265110}{1048576}.
+```
 
 Nonnegativity requires $b\le8$. The original depth-seven prefix has
 $b\equiv2906\pmod{65536}$ and hence $b\ge2906$; in fact the
@@ -267,7 +283,7 @@ The second word is
 [6,14,7,0,0,0,19,11,18,25,25,25,6,14,7]
 ```
 
-With $W=[6,14,7]$, $M=25$, and digitwise complement $\overline W$,
+With $`W=[6,14,7]`$, $M=25$, and digitwise complement $\overline W$,
 it is exactly $W0^3\overline W M^3W$, a known run construction.
 Its carry path shares the first two edges of the 2906 path and then
 changes all five remaining positions. The nearest accepted alternative
