@@ -36,6 +36,11 @@ each needed binary separately in a temporary folder with g++. An
 explicit directory must already contain the requested programs. Rebuild
 after editing a native source or header.
 
+If you extract the source ZIP inside another xmake project, pin the
+build to the extracted directory with `xmake f -P . -m release`,
+`xmake -P . -j4` and `xmake test -P .`. The archive's replay script
+does this automatically.
+
 ## Search
 
 ~~~sh

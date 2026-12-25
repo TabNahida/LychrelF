@@ -19,6 +19,11 @@ GROWTH = ("LICENSE", "docs/two-pair-growth.md", "docs/growth-means.md",
           "scripts/native.py", "scripts/growth_means.cpp", "scripts/verify_growth_export.py",
           "scripts/verify_growth_means.py", "results/growth_means.json", "results/growth_export.json")
 NAME = "LychrelF-growth"
+# The replay directory may be nested under the original checkout's build/.
+# Pin each command to the extracted xmake.lua, even when a parent has .xmake/.
+NATIVE_BUILD = (("xmake", "f", "-P", ".", "-m", "release"),
+                ("xmake", "-P", ".", "-j4"),
+                ("xmake", "test", "-P", "."))
 CONTROLS = ("power_ancestors", "entrance_tensor", "short_ancestors", "entrance_times",
             "six_cuts", "five_chains", "inverse_interval", "positive_steps")
 AI = ("OpenAI Codex assisted with the mathematics, development, formalization, verification and "
@@ -302,6 +307,7 @@ def source_paths():
 
 
 def source_notes():
+    build_commands = "\n".join(" ".join(command) for command in NATIVE_BUILD)
     return f"""# Local research snapshot
 
 This snapshot contains tracked project files listed in SHA256SUMS.
@@ -313,9 +319,7 @@ identifier is implied for these files.
 
 ~~~sh
 sha256sum -c SHA256SUMS
-xmake f -m release
-xmake -j4
-xmake test
+{build_commands}
 python3 -B scripts/replay_ordinary.py --bin-dir build/native
 python3 -B scripts/replay_ordinary.py --groups lean
 python3 -B scripts/replay_ordinary.py --groups catalogue_lean
@@ -385,9 +389,8 @@ def replay(archive, bundle, workers=1):
 
         run("sha256sum", "--quiet", "-c", "SHA256SUMS")
         if bundle == "source":
-            run("xmake", "f", "-m", "release")
-            run("xmake", "-j4")
-            run("xmake", "test")
+            for command in NATIVE_BUILD:
+                run(*command)
             run(sys.executable, "-I", "-B", "scripts/replay_ordinary.py", "--bin-dir", "build/native")
             run(sys.executable, "-I", "-B", "scripts/replay_ordinary.py", "--groups",
                 "lean", "catalogue_lean", "--workers", str(workers))

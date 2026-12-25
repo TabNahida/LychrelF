@@ -23,6 +23,8 @@ python3 -B scripts/replay_ordinary.py --bin-dir build/native
 
 省略 `--bin-dir` 时，Python 按需调用 g++，在临时目录单独编译相应程序。显式指定目录时，所需的可执行文件应已位于该目录。修改 C++ 源文件或头文件后，请再运行一次 `xmake`。
 
+如果把源码包解压到另一个 xmake 项目内部，请在解压目录运行 `xmake f -P . -m release`、`xmake -P . -j4` 和 `xmake test -P .`，以确保构建的是刚解压的代码。打包脚本在复算时会自动指定当前目录。
+
 ## 运行搜索
 
 ~~~sh
