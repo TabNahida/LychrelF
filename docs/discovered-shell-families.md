@@ -68,12 +68,12 @@ modulo $2b+7$, including its forbidden-boundary condition. Its report is
 retained for each base. Independently, the scalar predecessor map
 reconstructs the digit word $U$ of width $a$.
 
-Put $u=\operatorname{value}(U)$, $C=b^{a-1}$, and $D=b^a$. Define
+Put $u=\mathrm{value}(U)$, $C=b^{a-1}$, and $D=b^a$. Define
 
 ```math
 p=D+C-1-u,\qquad
 v=R_{a-1}\left(\frac{p-u-1}{b}\right),\qquad
-t=v+R_a(u). \tag{1}
+t=v+R_a(u). \qquad\text{(1)}
 ```
 
 The quotient is an integer in $`[0,C)`$; the stored digit arrays verify
@@ -84,7 +84,7 @@ width-$`(a-1),a,a`$ words for $v,p,t$. The four exact outer equations are
 \begin{aligned}
 p&=u+1+bR_{a-1}(v), & t&=v+R_a(u),\\
 p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=D.
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 All four are checked directly as integer equalities. This matters because
@@ -100,7 +100,7 @@ z&=w+bR_\ell(w)+b-1-b^\ell,\\
 f&=z+1+R_{\ell+1}(z),\\
 y&=f+bR_{\ell+1}(f)+b-1-b^{\ell+1},\\
 g&=y+1+R_{\ell+2}(y).
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 The recorded arrays $Z,F,Y,G$ are the respective width-
@@ -109,7 +109,7 @@ verifies
 
 ```math
 0\le z,f<b^{\ell+1},\quad0\le y,g<b^{\ell+2},\quad
-g=(b-1)b^{\ell+1}+bw. \tag{4}
+g=(b-1)b^{\ell+1}+bw. \qquad\text{(4)}
 ```
 
 Thus $G$ is precisely $(b-1)W0$. Both width constraints are essential:
@@ -127,7 +127,7 @@ A_k&=U M^k W 0^k V,\\
 H_k&=P0^{k-1}Z M^{k-1}Q,\\
 C_k&=U M^k F 0^k V,\\
 J_k&=P0^{k-1}Y M^{k-1}Q.
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 Here exponents denote digit repetition. To show every intermediate
@@ -139,16 +139,16 @@ Use the abbreviations
 u^*=R_a(u),\quad v^*=R_{a-1}(v),\quad p^*=R_a(p),\quad t^*=R_a(t).
 ```
 
-Expanding a run of $M$ digits by $\operatorname{value}(M^k)=q-1$ gives
+Expanding a run of $M$ digits by $\mathrm{value}(M^k)=q-1$ gives
 
 ```math
 \begin{aligned}
-\operatorname{value}(UM^kX0^kV)
+\mathrm{value}(UM^kX0^kV)
   &=(u+1)b^mCq^2+(x-b^m)Cq+v,\\
-R_b(\operatorname{value}(UM^kX0^kV))
+R_b(\mathrm{value}(UM^kX0^kV))
   &=v^*b^{m+1}Cq^2+(R_m(x)+1)bCq+u^*-D.
 \end{aligned}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The second line comes from the exact reversed word
@@ -166,15 +166,15 @@ v+u^*-D&=t-D.
 Therefore the sum has the word value
 
 ```math
-\operatorname{value}(P0^{k-1}Z_xM^{k-1}Q)
-   =pb^mCq^2+(z_x+1)Cq+t-D. \tag{7}
+\mathrm{value}(P0^{k-1}Z_xM^{k-1}Q)
+   =pb^mCq^2+(z_x+1)Cq+t-D. \qquad\text{(7)}
 ```
 
 Conversely, reversing the word in (7) gives
 $R(Q)M^{k-1}R(Z_x)0^{k-1}R(P)$, with value
 
 ```math
-(t^*+1)b^mCq^2+(R_{m+1}(z_x)-b^{m+1})Cq+p^*. \tag{8}
+(t^*+1)b^mCq^2+(R_{m+1}(z_x)-b^{m+1})Cq+p^*. \qquad\text{(8)}
 ```
 
 Adding (7) and (8), use $`p+t^*+1=b(u+1)`$,
@@ -193,7 +193,7 @@ the widths just used, so
 
 ```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow UM^k(MW0)0^kV=A_{k+1}. \tag{9}
+\longrightarrow UM^k(MW0)0^kV=A_{k+1}. \qquad\text{(9)}
 ```
 
 No numerical sampling is used in deriving (6)--(9).

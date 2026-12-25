@@ -76,7 +76,7 @@ Ordering the two disjoint ranges first gives
 ```math
 M_b\ \simeq\;
 \begin{pmatrix} I_{d_h}&M_h\\0&I_{d_h}\end{pmatrix}
-       \oplus I_{b^2/2}. \tag{1}
+       \oplus I_{b^2/2}. \qquad\text{(1)}
 ```
 Here and below $\simeq$ allows independent permutations of rows
 and columns. This identity also gives a second proof of full rank.
@@ -94,7 +94,7 @@ side of the two identity blocks. Induction therefore gives
 ```math
 M_b\simeq\bigoplus_{j=0}^{m-1}
     T_j^{\oplus\, b^2/(2\cdot4^j)}
-           \ \oplus\ T_m^{\oplus\, q(q-1)}. \tag{2}
+           \ \oplus\ T_m^{\oplus\, q(q-1)}. \qquad\text{(2)}
 ```
 These are the same looped binomial trees that occur in the
 [carry-window enumeration](power-of-two-preimages.md#4-a-tree-with-a-carried-binary-word).
@@ -105,7 +105,7 @@ $`\rho_{j+1}-1/\rho_{j+1}=\rho_j`$.
 Let $S_j$ be the multiset of squared singular values of $T_j$.
 Start with $`S_0=\{1\}`$. Each $x\in S_j$ gives two children
 ```math
-f_\pm(x)=\frac{x+2\pm\sqrt{x^2+4x}}{2},\qquad f_- f_+=1. \tag{3}
+f_\pm(x)=\frac{x+2\pm\sqrt{x^2+4x}}{2},\qquad f_- f_+=1. \qquad\text{(3)}
 ```
 Indeed the block extension on an eigenvector with eigenvalue
 $\lambda$ acts by $`\left(\begin{smallmatrix}\lambda&1\\1&0\end{smallmatrix}\right)`$.
@@ -137,7 +137,7 @@ $A\le r\le F_b/4$. We cannot discard the entire unit block since
 $`F_b/4<b^2/2`$. Consequently
 ```math
 R_{1/2}=\left\lceil d_b-r-F_b/4+A\right\rceil
-       =\left\lceil (5b^2+q^2-3q)/12+A\right\rceil. \tag{4}
+       =\left\lceil (5b^2+q^2-3q)/12+A\right\rceil. \qquad\text{(4)}
 ```
 
 A useful bound requires no numerical spectral estimates. Put

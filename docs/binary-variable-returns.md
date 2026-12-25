@@ -8,7 +8,7 @@ This note allows its waiting segment to vary independently at every
 return. The exact carry-labelled family is
 
 ```math
-W_7(k)=\operatorname{return\_walk}(7,k),\qquad k\ge0,
+W_7(k)=\mathrm{return\_walk}(7,k),\qquad k\ge0,
 ```
 
 with overflow-pair word `DADADD A^(6+k)`. Its 20-step prefix reaches
@@ -54,14 +54,14 @@ The first raw step has low carry zero. To follow the prescribed
 path from `K_w` to `(B-3,3B/4)`, the middle must satisfy
 
 ```math
-M+R_m(M)\ge C. \tag{1}
+M+R_m(M)\ge C. \qquad\text{(1)}
 ```
 
 Otherwise the first high carry is zero and the trajectory leaves
 the prescribed path immediately. If (1) holds, define
 
 ```math
-U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \tag{2}
+U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \qquad\text{(2)}
 ```
 
 There is no overflow on the first step, so `U` still has width `m`.
@@ -74,7 +74,7 @@ following two cases occurs:
 \text{condition}&\text{exterior after the pair}&M'&m'\\ \hline
 V<C&K_w&C+V&m+1\\
 V\ge C&J_w=(0,3B/4)&V-C&m+1.
-\end{array} \tag{3}
+\end{array} \qquad\text{(3)}
 ```
 
 For the loop, the high sum has last bit one, which becomes the new
@@ -120,7 +120,7 @@ s=v+R_r(u)+q,\quad q\in\{0,1\},\quad
 v'=\begin{cases}
 s-hK,&\delta=0,\\
 eK/2+\lfloor(s-hK)/2\rfloor,&\delta=1.
-\end{cases} \tag{4}
+\end{cases} \qquad\text{(4)}
 ```
 
 This follows by taking the two retained end blocks of the exact
@@ -142,7 +142,7 @@ Thus the complete variable return relation is
 
 ```math
 \mathcal T_r=Q_r\circ L_r^*\circ P_r,
-\qquad L_r^*=\bigcup_{k\ge0}L_r^k. \tag{5}
+\qquad L_r^*=\bigcup_{k\ge0}L_r^k. \qquad\text{(5)}
 ```
 
 The orientation in (5) is ordinary function-composition notation:
@@ -213,7 +213,7 @@ then resets and recovers to `S_w`.
 **Projection identity.** Including every high carry label,
 
 ```math
-\boxed{\pi_7(W_w(j))=W_7\bigl(2(w-7)+j\bigr).} \tag{6}
+\boxed{\pi_7(W_w(j))=W_7\bigl(2(w-7)+j\bigr).} \qquad\text{(6)}
 ```
 
 Here a full width-`w` step with source `(X,Y)` and incoming high
@@ -225,7 +225,7 @@ carry `q` projects to width seven by
 \left\lfloor
 \frac{Y\bmod2^{w-7}+R_{w-7}(\lfloor X/128\rfloor)+q}
 {2^{w-7}}
-\right\rfloor. \tag{7}
+\right\rfloor. \qquad\text{(7)}
 ```
 
 The first 20 projected steps in (6) agree by construction. The
@@ -253,7 +253,7 @@ P_s&=3\,2^{2s-2}+9\,2^{s-2}-3,&
 Q_s&=3\,2^{2s-2}-15\,2^{s-2}+3,\\
 R_s&=3\,2^{2s-1}+3\,2^{s-1}-3,&
 S_s&=3\,2^{2s-1}-3\,2^s+3.
-\end{aligned} \tag{8}
+\end{aligned} \qquad\text{(8)}
 ```
 
 All nonconstant terms are divisible by 128 for the following

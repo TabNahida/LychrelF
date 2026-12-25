@@ -45,7 +45,7 @@ the four widths in either column are $N,N+1,N+1,N+2$, where
 
 ```math
 \boxed{N_{\mathcal I}=4\ell+m+6+2r,\qquad
-       N_{\mathcal {II}}=4\ell+m+7+2r.} \tag{1}
+       N_{\mathcal {II}}=4\ell+m+7+2r.} \qquad\text{(1)}
 ```
 
 **Theorem.** Each column is a valid exact core chain: the fourth
@@ -68,7 +68,7 @@ outer source defects
 \varepsilon_2&=f-z-z^*-1,\\
 \varepsilon_3&=y-f-bf^*-M+bB,\\
 \varepsilon_4&=y+y^*+1-MbB-bw,
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 and independent inner defects
@@ -79,7 +79,7 @@ and independent inner defects
 \eta_2&=e-d-d^*-1,\\
 \eta_3&=h-e-be^*-M+bQ,\\
 \eta_4&=h+h^*+1-MbQ-bv.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 Validity of the supplied chains means that all eight defects vanish.
@@ -97,7 +97,7 @@ at phase $i$. Define its actual four residuals by
 \Delta_1&=x_1+x_1^*+1-x_2,\\
 \Delta_2&=x_2+bx_2^*+M-b^{N+1}-x_3,\\
 \Delta_3&=x_3+x_3^*+1-Mb^{N+1}-bx_0.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 The phase-0 powers are respectively $b^6B^4Qu^2$ and
@@ -113,7 +113,7 @@ The exact operations are
 \begin{aligned}
 (a,a^*,p)(c,c^*,q)&=(aq+c,\ c^*p+a^*,\ pq),\\
 \overline{(a,a^*,p)}&=(p-1-a,\ p-1-a^*,\ p).
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 The run triples are $0^r=(0,0,u)$ and
@@ -129,7 +129,7 @@ The collected coefficients are
 \beta&=b^4B^2Qu+bBu,\\
 \gamma&=b^3B^2u,\\
 \delta&=b^7B^3Qu^2-b^5B^2Qu-b^2Bu+1.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 For example, splitting the phase-0 word of $\mathcal I_r$ into its
@@ -138,7 +138,7 @@ gives
 
 ```math
 x_0=\alpha w-\beta f+\gamma v+C_I,\qquad
-C_I=\beta(bB-1)+M\gamma Q+B(bu-1). \tag{7}
+C_I=\beta(bB-1)+M\gamma Q+B(bu-1). \qquad\text{(7)}
 ```
 
 The first $W$ contributes $b^6B^3Qu^2w$ and the final $W$
@@ -149,7 +149,7 @@ Reversing the literal segments gives
 
 ```math
 x_0^*=\alpha w^*-\beta f^*+\gamma v^*+C_I^*,\qquad
-C_I^*=\beta(bB-1)+(bu-1)b^5B^3Qu+Mb^2B^2u. \tag{8}
+C_I^*=\beta(bB-1)+(bu-1)b^5B^3Qu+Mb^2B^2u. \qquad\text{(8)}
 ```
 
 For the second wrapper, the two complemented $W$ words combine with
@@ -160,7 +160,7 @@ the two uncompensated $W$ words. Its first value is
 x_0&=\delta w+\gamma e+C_{II},\\
 C_{II}&=(b^5B^2Qu+b^2Bu)(B-1)
               +Mb^4B^2Qu+B(b^2u-1).
-\end{aligned} \tag{9}
+\end{aligned} \qquad\text{(9)}
 ```
 
 Applying (5) to the other rows and collecting terms in (4) gives all
@@ -172,7 +172,7 @@ four identities for the first wrapper:
 \Delta_1&=-\alpha\varepsilon_2-\beta\varepsilon_4-\gamma\eta_2,\\
 \Delta_2&=b\beta\varepsilon_1-\alpha\varepsilon_3-\gamma\eta_3,\\
 \Delta_3&=b\beta\varepsilon_2+\alpha\varepsilon_4+\gamma\eta_4.
-\end{aligned}} \tag{10}
+\end{aligned}} \qquad\text{(10)}
 ```
 
 The corresponding identities for the second wrapper are
@@ -183,7 +183,7 @@ The corresponding identities for the second wrapper are
 \Delta_1&=-\delta\varepsilon_2+\gamma\eta_4,\\
 \Delta_2&=-\delta\varepsilon_3-b\gamma\eta_1,\\
 \Delta_3&=\delta\varepsilon_4-b\gamma\eta_2.
-\end{aligned}} \tag{11}
+\end{aligned}} \qquad\text{(11)}
 ```
 
 These are polynomial identities before imposing any source equation.
@@ -202,7 +202,7 @@ assume domain preservation from the final equality alone.
 If $\mathsf S=(W,Z,F,Y)$ is valid, its one-core-step shift is
 
 ```math
-\Phi\mathsf S=(F,Y,MW0,0ZM). \tag{12}
+\Phi\mathsf S=(F,Y,MW0,0ZM). \qquad\text{(12)}
 ```
 
 The first two equations for (12) are the last two source equations.
@@ -210,14 +210,14 @@ For $G=MW0$, its value and reversed value are
 $g=MbB+bw$ and $`g^*=bw^*+M`$. Hence its next first intermediate is
 
 ```math
-g+bg^*+M-b^2B=bz+M=\operatorname{val}(0ZM).
+g+bg^*+M-b^2B=bz+M=\mathrm{val}(0ZM).
 ```
 
 The reversed value of $0ZM$, retained at width $\ell+3$, is
 $`Mb^2B+bz^*`$. Therefore its second operation gives
 
 ```math
-bz+M+Mb^2B+bz^*+1=Mb^2B+bf=\operatorname{val}(MF0).
+bz+M+Mb^2B+bz^*+1=Mb^2B+bf=\mathrm{val}(MF0).
 ```
 
 This proves (12), including its literal widths. It also explains
@@ -225,7 +225,7 @@ exactly how the earlier insertions fit into the new theorem:
 
 ```math
 I(\mathsf S)=\mathcal I_0(\mathsf S,\Phi\mathsf S),\qquad
-II(\mathsf S)=\mathcal {II}_0(\mathsf S,\mathsf S). \tag{13}
+II(\mathsf S)=\mathcal {II}_0(\mathsf S,\mathsf S). \qquad\text{(13)}
 ```
 
 The first uses inner width $m=\ell+1$, and the second uses

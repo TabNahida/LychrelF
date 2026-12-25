@@ -26,7 +26,7 @@ rescaling $q\mapsto\lambda q$. After canceling the common positive
 factor $c/(u+1)$, this ratio is
 
 ```math
-J(w,\ell)=\frac{(b^\ell-w)^2}{b^\ell}. \tag{1}
+J(w,\ell)=\frac{(b^\ell-w)^2}{b^\ell}. \qquad\text{(1)}
 ```
 
 Suppose two valid fixed-width words have equal $J$, and write their
@@ -34,7 +34,7 @@ widths as $\ell$ and $\ell+d$, with $d\ge0$. Their positive deficits
 $`\delta_1=b^\ell-w_1`$ and $`\delta_2=b^{\ell+d}-w_2`$ satisfy
 
 ```math
-\frac{\delta_2}{\delta_1}=b^{d/2}. \tag{2}
+\frac{\delta_2}{\delta_1}=b^{d/2}. \qquad\text{(2)}
 ```
 
 Since 1286 has exactly one factor of two, it is not a rational square.
@@ -48,7 +48,7 @@ w_2=b^{\ell+2t}-b^{\ell+t}+b^tw_1.
 In words, this is exactly
 
 ```math
-W_2=(b-1)^tW_10^t. \tag{3}
+W_2=(b-1)^tW_10^t. \qquad\text{(3)}
 ```
 
 Thus equality of $J$ means equality of the words when their widths
@@ -86,7 +86,7 @@ It follows that all values
 ```
 
 are pairwise distinct. The odd phases have constant polynomial
-coefficient $`\operatorname{val}(Q)-b^{1204}<0`$, while the even phases
+coefficient $`\mathrm{val}(Q)-b^{1204}<0`$, while the even phases
 have the positive constant $v$. A positive rescaling cannot change
 this sign. Thus, in any proposed phase-rotated equality between two
 full tails, the initial even phase must match an even phase. The
@@ -112,7 +112,7 @@ Section 2 makes it a count of pairwise inequivalent exact tails. Adding
 the fixed seven-digit core tail gives
 
 ```math
-\boxed{C(x)=\frac{x^7(1+x^{17}+x^{18})}{1-x^{34}-x^{36}}.} \tag{4}
+\boxed{C(x)=\frac{x^7(1+x^{17}+x^{18})}{1-x^{34}-x^{36}}.} \qquad\text{(4)}
 ```
 
 For the shell at $k=1$, the fixed outer words and two single-digit

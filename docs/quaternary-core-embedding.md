@@ -31,7 +31,7 @@ The compressed last-digit-one plateau map is
 
 ```math
 h=x+R_m(x)+1,\qquad
-P(x,m)=(h+R_m(h),m+1),\quad h<4^m. \tag{1}
+P(x,m)=(h+R_m(h),m+1),\quad h<4^m. \qquad\text{(1)}
 ```
 
 The output is retained at width `m+1`, including its possible leading
@@ -45,13 +45,13 @@ The raw core map used in the repository is
 z&=x+4R_n(x)+3-4^n,\\
 F(x,n)&=(z+R_{n+1}(z)+1,n+1).
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Its source domain requires BOTH
 
 ```math
-0\le z<4^{n+1},\qquad z+R_{n+1}(z)+1<4^{n+1}. \tag{3}
+0\le z<4^{n+1},\qquad z+R_{n+1}(z)+1<4^{n+1}. \qquad\text{(3)}
 ```
 
 The upper bound on `z` is automatic from `0 <= x < 4^n`, since
@@ -69,13 +69,13 @@ Define the literal six-digit wrapper
 
 ```math
 C(X)=113\,X\,101,
-\quad C(x,m)=(23\,4^{m+3}+64x+17,m+6). \tag{4}
+\quad C(x,m)=(23\,4^{m+3}+64x+17,m+6). \qquad\text{(4)}
 ```
 
 The frozen stationary-wrapper identity is
 
 ```math
-P(C(X))=C(P(X))\quad\text{whenever }P(X)\text{ is defined}. \tag{5}
+P(C(X))=C(P(X))\quad\text{whenever }P(X)\text{ is defined}. \qquad\text{(5)}
 ```
 
 It is a one-sided identity: `P(C(X))` is always defined, even when
@@ -89,13 +89,13 @@ x+R_m(x)+1=A+j,\qquad 0\le j<A.
 Set
 
 ```math
-Y=(A+j+R_m(j),m+1),\qquad D(Y)=113\,Y\,201. \tag{6}
+Y=(A+j+R_m(j),m+1),\qquad D(Y)=113\,Y\,201. \qquad\text{(6)}
 ```
 
 Then
 
 ```math
-\boxed{P(C(X))=D(Y).} \tag{7}
+\boxed{P(C(X))=D(Y).} \qquad\text{(7)}
 ```
 
 Here `Y` is a valid retained-width word because
@@ -109,14 +109,14 @@ C(x,m)+R_{m+6}(C(x,m))+1
 &=40\,4^{m+3}+64(x+R_m(x)+1)+7\\
 &=41\,4^{m+3}+64j+7\\
 &=221\,J\,013.
-\end{aligned} \tag{8}
+\end{aligned} \qquad\text{(8)}
 ```
 
 Its reverse-add is
 
 ```math
 93\,4^{m+3}+64(j+R_m(j))+33
-=23\,4^{m+4}+64(A+j+R_m(j))+33, \tag{9}
+=23\,4^{m+4}+64(A+j+R_m(j))+33, \qquad\text{(9)}
 ```
 
 which is exactly `D(Y)` at width `m+7`. In radial opposite-pair sums,
@@ -126,7 +126,7 @@ If `P` has finite lifetime `T` from `X`, let `X_T` be the first failing
 center and define `Y_T` by (6). Repeated use of (5), then (7), gives
 
 ```math
-L_P(C(X))=T+L_P(C(X_T))=T+1+L_P(D(Y_T)). \tag{10}
+L_P(C(X))=T+L_P(C(X_T))=T+1+L_P(D(Y_T)). \qquad\text{(10)}
 ```
 
 This identity does not give a constant wrapper overhead: the new center
@@ -140,18 +140,18 @@ Put `B=b^k`, `A=b^m`, and represent the full word as
 
 ```math
 V=L\,X\,R=LBA+Bx+R,
-\quad 0\le L,R<B,\quad 0\le x<A. \tag{11}
+\quad 0\le L,R<B,\quad 0\le x<A. \qquad\text{(11)}
 ```
 
 Use reversals at the displayed widths and define, sequentially,
 
 ```math
 \begin{aligned}
-(\alpha,l)&=\operatorname{divmod}(R+R_k(L)+1,B),\\
-(\delta,z)&=\operatorname{divmod}(x+R_m(x)+\alpha,A),\\
+(\alpha,l)&=\mathrm{divmod}(R+R_k(L)+1,B),\\
+(\delta,z)&=\mathrm{divmod}(x+R_m(x)+\alpha,A),\\
 H&=L+R_k(R)+\delta.
 \end{aligned}
-\tag{12}
+\qquad\text{(12)}
 ```
 
 The first incremented reverse-add is `H B A + B z + l`. Therefore
@@ -159,18 +159,18 @@ The first incremented reverse-add is `H B A + B z + l`. Therefore
 
 ```math
 \begin{aligned}
-(\beta,r')&=\operatorname{divmod}(l+R_k(H),B),\\
-(\epsilon,y)&=\operatorname{divmod}(z+R_m(z)+\beta,A),\\
-(L',s)&=\operatorname{divmod}(H+R_k(l)+\epsilon,b).
+(\beta,r')&=\mathrm{divmod}(l+R_k(H),B),\\
+(\epsilon,y)&=\mathrm{divmod}(z+R_m(z)+\beta,A),\\
+(L',s)&=\mathrm{divmod}(H+R_k(l)+\epsilon,b).
 
 \end{aligned}
-\tag{13}
+\qquad\text{(13)}
 ```
 
 The next word has the same flank width and center width increased by one:
 
 ```math
-P(V)=L'\,X'\,r',\qquad X'=(sA+y,m+1). \tag{14}
+P(V)=L'\,X'\,r',\qquad X'=(sA+y,m+1). \qquad\text{(14)}
 ```
 
 All four carry quantities `alpha, delta, beta, epsilon` are bits. This
@@ -191,13 +191,13 @@ edges. The graph never reaches `C=(23,17)` again. Its only cyclic
 vertex is
 
 ```math
-K=(23,1),\qquad K(X)=113\,X\,001. \tag{15}
+K=(23,1),\qquad K(X)=113\,X\,001. \qquad\text{(15)}
 ```
 
 Its only cyclic edge is the self-loop with
 
 ```math
-(\alpha,\delta,\beta,\epsilon,s)=(0,1,1,0,3). \tag{16}
+(\alpha,\delta,\beta,\epsilon,s)=(0,1,1,0,3). \qquad\text{(16)}
 ```
 
 Deleting that self-loop leaves a DAG. A nonnegative integer rank
@@ -230,7 +230,7 @@ On the self-loop (16), a center `(u,m)` evolves by
 ```math
 z=u+R_m(u)-4^m,\qquad
 v=z+R_m(z)+1,\qquad
-u'=3\,4^m+v. \tag{17}
+u'=3\,4^m+v. \qquad\text{(17)}
 ```
 
 The loop conditions are precisely `z>=0` and `v<4^m`. Every output
@@ -246,7 +246,7 @@ Then (17) becomes
 
 ```math
 z=x+4R_n(x)+3-4^n,
-\qquad v=z+R_{n+1}(z)+1=F(x,n)_{\rm value}. \tag{18}
+\qquad v=z+R_{n+1}(z)+1=F(x,n)_{\mathrm{value}}. \qquad\text{(18)}
 ```
 
 Consequently define
@@ -255,14 +255,14 @@ Consequently define
 \begin{aligned}
 Q(X)&=1133\,X\,001,\\
 Q(x,n)&=(95\,4^{n+3}+64x+1,n+7).
-\end{aligned} \tag{19}
+\end{aligned} \qquad\text{(19)}
 ```
 
 The exact embedding is
 
 ```math
 \boxed{P(Q(X))=Q(F(X))\quad\text{whenever }F(X)
-\text{ is defined}.} \tag{20}
+\text{ is defined}.} \qquad\text{(20)}
 ```
 
 More precisely, `P(Q(X))` follows the unique self-loop if and only if
@@ -281,7 +281,7 @@ keep the exact Q representation. At the next attempted F map:
 Thus, without any bounded-input assumption,
 
 ```math
-T+1\le L_P(Q(X))\le T+5. \tag{21}
+T+1\le L_P(Q(X))\le T+5. \qquad\text{(21)}
 ```
 
 For central-domain failure the exact value is `T+2`. The graph also
@@ -301,7 +301,7 @@ Conversely, if a finite-width `V=(v,m)` has an indefinitely defined P
 orbit, set `W=(4v+1,m+1)`. Direct substitution in (2) gives
 
 ```math
-F(4v+1,m+1)=(4P(v,m)_{\rm value}+1,m+2) \tag{22}
+F(4v+1,m+1)=(4P(v,m)_{\mathrm{value}}+1,m+2) \qquad\text{(22)}
 ```
 
 whenever `P(V)` is defined. For the calculation, with
@@ -400,13 +400,13 @@ Consequently
 
 ```math
 Q_0(X)=113\,X\,01,
-\qquad Q_0(x,n)=(23\,4^{n+2}+16x+1,n+5) \tag{23}
+\qquad Q_0(x,n)=(23\,4^{n+2}+16x+1,n+5) \qquad\text{(23)}
 ```
 
 satisfies
 
 ```math
-P(Q_0(X))=Q_0(F(X))\quad\text{on the full domain of }F. \tag{24}
+P(Q_0(X))=Q_0(F(X))\quad\text{on the full domain of }F. \qquad\text{(24)}
 ```
 
 The entire necessary flank graph reachable from `(5,1)` has 15 states
@@ -452,7 +452,7 @@ Exactly two P maps succeed after this central failure.
 The short and long embeddings are related by the exact word identity
 
 ```math
-Q(X)=Q_0(E(X)),\qquad E(X)=3X0. \tag{25}
+Q(X)=Q_0(E(X)),\qquad E(X)=3X0. \qquad\text{(25)}
 ```
 
 This relation explains why the short graph is sufficient for the
@@ -498,14 +498,14 @@ Since the requested loop has `delta=1`, equation (12) also says
 `H=L+R_k(R)+1`. Hence
 
 ```math
-2L+R_k(R)=B-2. \tag{26}
+2L+R_k(R)=B-2. \qquad\text{(26)}
 ```
 
 An unchanged high flank with offset `b-1` requires
 `H+R_k(l)=bL+b-1`, or equivalently
 
 ```math
-R_k(l)=(b+1)L+b-B. \tag{27}
+R_k(l)=(b+1)L+b-B. \qquad\text{(27)}
 ```
 
 Conversely, (26)-(27), `0<=L,R<B`, and `l<B` force all the requested

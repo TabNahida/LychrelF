@@ -21,7 +21,7 @@ cycles, the new necessary conditions are
 
 ```math
 \boxed{p\ge24,\qquad4\mid p,\qquad5\mid g,
-       \qquad p/3\le g\le p/2.} \tag{1}
+       \qquad p/3\le g\le p/2.} \qquad\text{(1)}
 ```
 
 At period twenty-four these filters permit only $g=10$. Its existence
@@ -45,7 +45,7 @@ L=X+R_m(Y),\qquad S=Y+R_m(X)+h,
 ```math
 X'=L\bmod B,\qquad \delta=[S\ge B],\qquad
 Y'=\begin{cases}S,&\delta=0,\\
-\lfloor S/6\rfloor,&\delta=1.\end{cases} \tag{2}
+\lfloor S/6\rfloor,&\delta=1.\end{cases} \qquad\text{(2)}
 ```
 
 For an overflow, the sum of the top blocks has $m+1$ digits. Taking its
@@ -65,14 +65,14 @@ Suppose the width-$`m`$ state is $(X,Y)$. Every width-$`(m+1)`$ extension is
 
 ```math
 \widehat X=X+u6^m,\qquad \widehat Y=6Y+v,
-\qquad u,v\in\{0,1,2,3,4,5\}. \tag{3}
+\qquad u,v\in\{0,1,2,3,4,5\}. \qquad\text{(3)}
 ```
 
 If its innermost high carry is $h$, the carry entering the old high
 block is
 
 ```math
-h_{\rm old}=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \tag{4}
+h_{\mathrm{old}}=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \qquad\text{(4)}
 ```
 
 Indeed, the new lowest column of the high block adds $v+u+h$; its
@@ -204,14 +204,14 @@ V_n=P6^rQ+q6^r\frac{Q-1}{5}+S
 ```
 
 ```math
-\boxed{A=(P+q/5)6^r,\qquad C=S-(q/5)6^r.} \tag{5}
+\boxed{A=(P+q/5)6^r,\qquad C=S-(q/5)6^r.} \qquad\text{(5)}
 ```
 
 These coefficients are integers because $`q/5\in\{0,1\}`$.
 In particular,
 
 ```math
-A\in6^r\mathbb Z,\qquad -6^r\le C<6^r. \tag{6}
+A\in6^r\mathbb Z,\qquad -6^r\le C<6^r. \qquad\text{(6)}
 ```
 
 Fixed-width reversal reverses the fixed word and moves the insertion
@@ -246,7 +246,7 @@ every real $Q\ge36$, and therefore for every $Q=6^n$, $n\ge2$:
 
 ```math
 a\ge0,\quad36a+C\ge0,\quad
-6^{13}-a\ge0,\quad36(6^{13}-a)-C>0. \tag{7}
+6^{13}-a\ge0,\quad36(6^{13}-a)-C>0. \qquad\text{(7)}
 ```
 
 They say exactly $`0\le aQ+C<6^{13}Q`$. All 195,264 sum/carry checks
@@ -258,7 +258,7 @@ overflowing high output, its slope is divisible by six, so
 
 ```math
 \left\lfloor\frac{AQ+C}{6}\right\rfloor
- =(A/6)Q+\lfloor C/6\rfloor. \tag{8}
+ =(A/6)Q+\lfloor C/6\rfloor. \qquad\text{(8)}
 ```
 
 Consequently every candidate transition has exact affine output
@@ -284,7 +284,7 @@ If their slopes differ, the slope contribution to their difference at
 $Q\ge36$ has absolute value at least
 
 ```math
-36\cdot6^6=1,679,616>839,808. \tag{9}
+36\cdot6^6=1,679,616>839,808. \qquad\text{(9)}
 ```
 
 It cannot be cancelled by the constant difference. If slopes agree,
@@ -307,7 +307,7 @@ For each retained state, the affine coefficients $(A',C')$ of its
 candidate template satisfy
 
 ```math
-\boxed{A'=6A,\qquad C'=C} \tag{10}
+\boxed{A'=6A,\qquad C'=C} \qquad\text{(10)}
 ```
 
 relative to its width-twelve insertion ancestor, in both coordinates.

@@ -4,7 +4,7 @@ Every genuine fixed suffix beginning at `00001100` has a canonical
 center numerator C_n. For any two distinct integer hierarchy indices,
 
 ```math
-\boxed{v_3(C_m-C_n)=v_3(m-n).} \tag{1}
+\boxed{v_3(C_m-C_n)=v_3(m-n).} \qquad\text{(1)}
 ```
 
 In particular a fixed target can occur at most once, even when the
@@ -28,7 +28,7 @@ center residual is `(a*p+c*t+d*b+e)/4^k`. Odd centers allow k=0;
 even centers require k>=1. The carry proof supplies
 
 ```math
-(a,c)=(2,1)\pmod3,\qquad d+e=0\pmod3. \tag{2}
+(a,c)=(2,1)\pmod3,\qquad d+e=0\pmod3. \qquad\text{(2)}
 ```
 
 At hierarchy index n the numerator pair is
@@ -57,14 +57,14 @@ Consequently
 Both sequences obey the exact recurrence
 
 ```math
-X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n. \tag{3}
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n. \qquad\text{(3)}
 ```
 
 Modulo three it reduces to X_(n+3)=X_n. Substituting (2) in the
 three initial pairs proves the universal formulas
 
 ```math
-\boxed{C_n=d-n,\qquad D_n=1-d+n\pmod3.} \tag{4}
+\boxed{C_n=d-n,\qquad D_n=1-d+n\pmod3.} \qquad\text{(4)}
 ```
 
 Thus C_n+D_n=1 modulo three. An integer center requires C_n to divide
@@ -112,7 +112,7 @@ B=\begin{pmatrix}21&4&-1\\-64&9&7\\448&20&-12\end{pmatrix}.
 With ell=(1,0,0), formula (4) implies at every integer r that
 
 ```math
-\ell Bv_r\equiv C_{r+1}-C_{r+2}\equiv1\pmod3. \tag{5}
+\ell Bv_r\equiv C_{r+1}-C_{r+2}\equiv1\pmod3. \qquad\text{(5)}
 ```
 
 The equality here is a congruence: the exact expression is
@@ -132,7 +132,7 @@ below by v_3(k)+j-v_3(j), which is at least v_3(k)+2 for j>=2.
 Hence the first term cannot cancel, and
 
 ```math
-v_3(C_{r+3k}-C_r)=1+v_3(k). \tag{6}
+v_3(C_{r+3k}-C_r)=1+v_3(k). \qquad\text{(6)}
 ```
 
 If two indices are distinct modulo three, (4) instead makes their
@@ -146,7 +146,7 @@ Once a residue modulo three is fixed, the higher-digit slope is plus
 one. Explicitly, for every integer n, r>=1 and t in {0,1,2},
 
 ```math
-C_{n+t3^r}=C_n+t3^r\pmod{3^{r+1}}. \tag{7}
+C_{n+t3^r}=C_n+t3^r\pmod{3^{r+1}}. \qquad\text{(7)}
 ```
 
 For r=1 this follows directly from
@@ -168,7 +168,7 @@ and, for r>=1,
 
 ```math
 t_r=\frac{z-C_{n_r}}{3^r}\pmod3,\qquad
-n_{r+1}=n_r+t_r3^r,\quad0\le t_r<3. \tag{8}
+n_{r+1}=n_r+t_r3^r,\quad0\le t_r<3. \qquad\text{(8)}
 ```
 
 Only C_(n_r) modulo 3^(r+1) is required. Modular matrix exponentiation
@@ -184,7 +184,7 @@ For an integer normalized target z, the correct lifting formulas are
 
 ```math
 n_1=d-u^{-1}z\pmod3,\qquad
-t_r=u^{-1}\frac{z-\widehat C_{n_r}}{3^r}\pmod3. \tag{9}
+t_r=u^{-1}\frac{z-\widehat C_{n_r}}{3^r}\pmod3. \qquad\text{(9)}
 ```
 
 All inverses are of proven units. This includes removing powers of

@@ -27,7 +27,7 @@ the strip `n=1 mod3`, any additional accepting pair would have to satisfy
 
 ```math
 n\ge3,\qquad m\ge3,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad b\equiv n\pmod3.\tag{1}
+\qquad b\equiv n\pmod3.\qquad\text{(1)}
 ```
 
 These are only necessary conditions. The known zero-insertion pair
@@ -48,7 +48,7 @@ fitting the initial rectangle:
 \begin{aligned}
 X_{n+3,m}&=-3X_{n+2,m}+12X_{n+1,m}+64X_{n,m},\\
 X_{n,m+2}&=-7X_{n,m+1}-16X_{n,m},
-\end{aligned}\tag{2}
+\end{aligned}\qquad\text{(2)}
 ```
 
 for either X=C or X=D. The six initial pairs are
@@ -64,7 +64,7 @@ constant sequence modulo eight, since their coefficient sums are one
 modulo eight. Induction first in n and then in m proves
 
 ```math
-C_{n,m}\equiv5\pmod8\quad(n,m\ge0).\tag{3}
+C_{n,m}\equiv5\pmod8\quad(n,m\ge0).\qquad\text{(3)}
 ```
 
 In particular C is always odd and nonzero. An integer center requires
@@ -75,7 +75,7 @@ Put S=4^n and introduce integer sequences
 
 ```math
 a_0=0,\quad b_0=1,\qquad
-a_{n+1}=b_n-7a_n,\quad b_{n+1}=-16a_n.\tag{4}
+a_{n+1}=b_n-7a_n,\quad b_{n+1}=-16a_n.\qquad\text{(4)}
 ```
 
 Here b_n is a recurrence coordinate, not the numeral base b.
@@ -83,7 +83,7 @@ For `H=[[-3,-2],[2,-4]]`, the identity `H^2+7H+16I=0` gives
 `H^n=a_n H+b_n I`. Taking determinants yields
 
 ```math
-b_n^2-7a_nb_n+16a_n^2=16^n=S^2.\tag{5}
+b_n^2-7a_nb_n+16a_n^2=16^n=S^2.\qquad\text{(5)}
 ```
 
 In coordinates `(S,a_n,b_n)`, the four first-column forms are
@@ -118,7 +118,7 @@ every n,m,
 \begin{aligned}
 C_{n,m}D_{n,m+1}-C_{n,m+1}D_{n,m}&=16^m W_n,\\
 C_{n,m+1}^2+7C_{n,m}C_{n,m+1}+16C_{n,m}^2&=16^m Q_n.
-\end{aligned}\tag{6}
+\end{aligned}\qquad\text{(6)}
 ```
 
 Expanding the forms in Section 2 and using (5) gives
@@ -129,7 +129,7 @@ W_n&=2^{20}S w_n,&
 w_n&=-101120S-180835a_n+45845b_n,\\
 Q_n&=2^{21}S q_n,&
 q_n&=32512S+106985a_n-27775b_n.
-\end{aligned}\tag{7}
+\end{aligned}\qquad\text{(7)}
 ```
 
 For transparency, the unscaled quadratic coefficients in the order
@@ -177,7 +177,7 @@ If C divides D at any pair n,m, the first identity in (6), oddness
 of C, and the power-of-two factors in (7) imply the finite divisor bound
 
 ```math
-\boxed{C_{n,m}\mid w_n.}\tag{8}
+\boxed{C_{n,m}\mid w_n.}\qquad\text{(8)}
 ```
 
 For any odd prime p dividing C, the second identity also requires
@@ -197,7 +197,7 @@ evaluation gives
 
 ```math
 W_2=-2^{24}\,3\,5\,7^3\,211,\qquad
-Q_2=2^{25}\,3\,71899.\tag{9}
+Q_2=2^{25}\,3\,71899.\qquad\text{(9)}
 ```
 
 Both initial C values are two modulo three; the terminal recurrence
@@ -239,7 +239,7 @@ the center functional
 
 ```math
 L(p,t,b)={-81343p\over65536}-{39589t\over32768}
-             +{30401b-81281\over32768}.\tag{10}
+             +{30401b-81281\over32768}.\qquad\text{(10)}
 ```
 
 Its value at the early-loop fixed point
@@ -260,7 +260,7 @@ of a common nonzero factor, gives the all-index conic
 
 ```math
 38C^2-29CD+8D^2-60199680CE+31614720DE
-       +30554251264000E^2=0.\tag{11}
+       +30554251264000E^2=0.\qquad\text{(11)}
 ```
 
 Its constant coefficient factors as
@@ -280,7 +280,7 @@ Consequently `C|25*3729767`. Listing its signed divisors and using
 `C=5 mod8` leaves exactly
 
 ```math
-C\in\{5,-18648835\}.\tag{12}
+C\in\{5,-18648835\}.\qquad\text{(12)}
 ```
 
 The initial C triple is `(99709,1100613,-1880755)`. Modulo 19 its
@@ -313,7 +313,7 @@ Its dual norm is one and its fixed-point value is
 
 ```math
 38C^2-29CD+8D^2+196588800CE-91603200DE
-                  +268400307404800E^2=0.\tag{13}
+                  +268400307404800E^2=0.\qquad\text{(13)}
 ```
 
 The constant factors as `2^16*5^2*47*97*35933`, with all four odd

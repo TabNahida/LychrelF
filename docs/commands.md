@@ -1,18 +1,21 @@
 # Reproducing the experiments
 
+**English** · [简体中文](commands.zh-CN.md)
+
 [Project](../README.md) · [Documentation](README.md) · [Verification](verified/README.md)
 
 Run the examples from a checkout. For build requirements and the current
 scanner options see [native searches](native-search.md). The longer
-commands below reproduce individual studies and historical runs.
+commands below reproduce individual studies and historical runs. Some
+write to `results/`. Use a separate copy to preserve archived reports.
 
 ## Run from the repository root
 
 Use Python 3.10 or later. The reference library needs only the standard
 library. The primary searches use [C++20, GMP and OpenMP](native-search.md).
 The commands below compile their native engine on demand. Add
-`--bin-dir build/native` to a native subcommand to reuse the CMake
-build. All seed arguments are integers written in decimal, even when
+`--bin-dir build/native` to a native subcommand to reuse the binaries from
+`xmake -j4`. All seed arguments are integers written in decimal, even when
 the selected base differs.
 
 ```bash

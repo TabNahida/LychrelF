@@ -5,7 +5,7 @@ to any fixed even number of core maps. A core map represents two ordinary
 reverse-and-add operations. The target equation is
 
 ```math
-F^{2r}(W)=E^r(W),\qquad E(W)=(b-1)W0,\qquad r\ge1, \tag{1}
+F^{2r}(W)=E^r(W),\qquad E(W)=(b-1)W0,\qquad r\ge1, \qquad\text{(1)}
 ```
 
 with the core width increased by one at each application of F. Every
@@ -35,7 +35,7 @@ Thus validity of F requires z>=0 and f<b^(ell+1). For the padded core
 E(W), direct substitution gives
 
 ```math
-z_E=bz+b-1. \tag{2}
+z_E=bz+b-1. \qquad\text{(2)}
 ```
 
 Its sign is nonnegative exactly when z>=0, including z=-1 as the strict
@@ -49,7 +49,7 @@ R_{\ell+3}(z_E)=(b-1)b^{\ell+2}+bR_{\ell+1}(z).
 Consequently
 
 ```math
-F(E(W))=(b-1)b^{\ell+2}+bf=E(F(W)). \tag{3}
+F(E(W))=(b-1)b^{\ell+2}+bf=E(F(W)). \qquad\text{(3)}
 ```
 
 The right side fits width ell+3 exactly when f<b^(ell+1). Therefore
@@ -65,7 +65,7 @@ and remove a total of g pairs. Each application adds one to the width;
 each removal subtracts two. Returning to the same width forces
 
 ```math
-m=2g. \tag{4}
+m=2g. \qquad\text{(4)}
 ```
 
 Commutation (3), including its domain equivalence, moves every removed
@@ -112,7 +112,7 @@ z_h&=a_j+h_j+c'_h-bc_h,\\
 a_{j+1}&=z_l+z_h+d_l-bd'_l,&
 H'_{j+1}&=z_l+z_h+d'_h-bd_h.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 All displayed quantities must be digits and every carry must be binary.
@@ -158,7 +158,7 @@ map equation pairs this width-j word with its own reverse. Compute
 
 ```math
 z_*=v_*+R_j(v_*)+c_l^j-b^j c_h^j,\qquad
-v'=z_*+R_j(z_*)+d_l^j-b^j d_h^j. \tag{6}
+v'=z_*+R_j(z_*)+d_l^j-b^j d_h^j. \qquad\text{(6)}
 ```
 
 Both must fit width j. The second becomes the middle of X^(j+1).
@@ -174,7 +174,7 @@ the same position, so require x=y. The layer-zero carry fronts cross:
 
 ```math
 c'_l=c_h,\quad c'_h=c_l,\quad
-d'_l=d_h,\quad d'_h=d_l. \tag{7}
+d'_l=d_h,\quad d'_h=d_l. \qquad\text{(7)}
 ```
 
 These constraints also identify the two copies of its central Z and
@@ -249,7 +249,7 @@ H'=S+d'_h-bd_h.
 Then a choice of c'_l,c'_h gives the input pair sum
 
 ```math
-a+h=\frac{S-c_l-c'_h+b(c'_l+c_h)}2. \tag{8}
+a+h=\frac{S-c_l-c'_h+b(c'_l+c_h)}2. \qquad\text{(8)}
 ```
 
 An integer quotient and the digit bounds recover the preceding layer's

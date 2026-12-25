@@ -29,14 +29,14 @@ q=\left\lfloor\frac{m-14}{2}\right\rfloor.
 Then the next $6+q$ overflow pairs are exactly
 
 ```math
-D A D A D^2 A^q.\tag{1}
+D A D A D^2 A^q.\qquad\text{(1)}
 ```
 
 Thus, if this integer occurs at the first-singleton start of a normalized
 returning cluster segment, its double-cluster gap obeys
 
 ```math
-c\ge\max\left(4,\left\lfloor\frac{m-14}{2}\right\rfloor\right).\tag{2}
+c\ge\max\left(4,\left\lfloor\frac{m-14}{2}\right\rfloor\right).\qquad\text{(2)}
 ```
 
 The bound is sufficient; no optimality is claimed. This is a conditional
@@ -55,7 +55,7 @@ exactly $p$ bits. Define the terminating dyadic map
 
 ```math
 F(a)=\sum_{i\ge0} a_i2^{-i-1}.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 The choice of the terminating expansion is essential: an eventually-one
@@ -67,7 +67,7 @@ by
 
 ```math
 x'=x+z,\qquad \delta=[F(x)+F(z)\ge1],\qquad
-F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{4}
+F(z')=\frac{F(x)+F(z)}{2^\delta}.\qquad\text{(4)}
 ```
 
 The right side is a terminating dyadic fraction in $`[1/2,1)`$, and so it
@@ -111,13 +111,13 @@ For every integer $r\ge4$, put
 
 ```math
 Z_r=3(2^r-1),\qquad X_r=2^{r-2}Z_r,\qquad
-U_r=(X_r,Z_r),\qquad V_r=(2X_r,Z_r).\tag{5}
+U_r=(X_r,Z_r),\qquad V_r=(2X_r,Z_r).\qquad\text{(5)}
 ```
 
 We prove the exact two-pair recurrence
 
 ```math
-U_r\xrightarrow{A}V_r\xrightarrow{A}U_{r+1}.\tag{6}
+U_r\xrightarrow{A}V_r\xrightarrow{A}U_{r+1}.\qquad\text{(6)}
 ```
 
 Let
@@ -128,7 +128,7 @@ P_r&=X_r+Z_r=3\cdot2^{2r-2}+9\cdot2^{r-2}-3,\\
 Q_r&=X_r-Z_r=3\cdot2^{2r-2}-15\cdot2^{r-2}+3,\\
 R_r&=2X_r+Z_r=3\cdot2^{2r-1}+3\cdot2^{r-1}-3,\\
 S_r&=3\cdot2^{2r-1}-3\cdot2^r+3.
-\end{aligned}\tag{7}
+\end{aligned}\qquad\text{(7)}
 ```
 
 Their ordinary most-significant-first words are:
@@ -139,7 +139,7 @@ P_r&=11\,0^{r-4}\,1\,000\,1^{r-4}\,01,\\
 Q_r&=10\,1^{r-4}\,000\,1\,0^{r-4}\,11,\\
 R_r&=11\,0^{r-2}\,1\,0\,1^{r-3}\,01,\\
 S_r&=10\,1^{r-3}\,0\,1\,0^{r-2}\,11.
-\end{aligned}\tag{8}
+\end{aligned}\qquad\text{(8)}
 ```
 
 Runs of length zero are empty, so these identities include $r=4$.
@@ -147,7 +147,7 @@ The first two words have width $2r$; the last two have width $2r+1$.
 They visibly give
 
 ```math
-R_{2r}(P_r)=Q_r,\qquad R_{2r+1}(R_r)=S_r.\tag{9}
+R_{2r}(P_r)=Q_r,\qquad R_{2r+1}(R_r)=S_r.\qquad\text{(9)}
 ```
 
 For clarity, one can derive all coefficients in (7) by concatenating the
@@ -161,7 +161,7 @@ P&\tfrac34u^2+\tfrac94u-3\\
 Q&\tfrac34u^2-\tfrac{15}4u+3\\
 R&\tfrac32u^2+\tfrac32u-3\\
 S&\tfrac32u^2-3u+3.
-\end{array}\tag{10}
+\end{array}\qquad\text{(10)}
 ```
 
 This is also the validator's independent symbolic calculation, performed
@@ -173,7 +173,7 @@ the finite geometric progression gives
 
 ```math
 f_r:=F(Z_r)=\frac34-\frac3{2^{r+2}},\qquad
-F(X_r)=2^{2-r}f_r.\tag{11}
+F(X_r)=2^{2-r}f_r.\qquad\text{(11)}
 ```
 
 Equations (7)--(9) imply
@@ -186,7 +186,7 @@ F(Q_r)&=\frac{P_r}{2^{2r}}
 F(P_r)&=\frac{Q_r}{2^{2r}}
  =\frac34-\frac{15}{2^{r+2}}+\frac3{2^{2r}},\\
 F(P_r)+F(Q_r)&=2f_r=\frac32-\frac3{2^{r+1}}.
-\end{aligned}\tag{12}
+\end{aligned}\qquad\text{(12)}
 ```
 
 Since $r\ge4$, the first total is at most $`57/64<1`$, while the final
@@ -194,7 +194,7 @@ total is at least $`45/32>1`$. The low-word sums are
 $`X_r+Z_r=P_r`$ and $`P_r+Q_r=2X_r`$. Thus (4) gives
 
 ```math
-U_r\xrightarrow{0}(P_r,Q_r)\xrightarrow{1}V_r.\tag{13}
+U_r\xrightarrow{0}(P_r,Q_r)\xrightarrow{1}V_r.\qquad\text{(13)}
 ```
 
 Similarly,
@@ -207,14 +207,14 @@ F(S_r)&=\frac{R_r}{2^{2r+1}}
 F(R_r)&=\frac{S_r}{2^{2r+1}}
  =\frac34-\frac3{2^{r+1}}+\frac3{2^{2r+1}},\\
 F(R_r)+F(S_r)&=2f_{r+1}=\frac32-\frac3{2^{r+2}}.
-\end{aligned}\tag{14}
+\end{aligned}\qquad\text{(14)}
 ```
 
 The first total is at most $`51/64<1`$; the final total is at least
 $`93/64>1`$. Also $`R_r+S_r=X_{r+1}`$. Hence
 
 ```math
-V_r\xrightarrow{0}(R_r,S_r)\xrightarrow{1}U_{r+1},\tag{15}
+V_r\xrightarrow{0}(R_r,S_r)\xrightarrow{1}U_{r+1},\qquad\text{(15)}
 ```
 
 which proves (6). The table reaches $U_8=(48960,765)$, so the entire
@@ -231,7 +231,7 @@ control refutes the proposed extension of (6) to $r=3$.
 endpoint blocks of width $p$ equal to low $x$ and high $R_p(z)$, with
 
 ```math
-0\le x,z<2^{p-1},\qquad z\text{ odd}.\tag{16}
+0\le x,z<2^{p-1},\qquad z\text{ odd}.\qquad\text{(16)}
 ```
 
 Let $(x',z')$, with overflow $\delta$, be the shadow step (4). Then the
@@ -242,7 +242,7 @@ $p$ if $\delta=1$, and to width $p-1$ if $\delta=0$.
 To prove this, use the exact local high sum
 
 ```math
-S=R_p(x)+R_p(z),\qquad S+h,\quad h\in\{0,1\}.\tag{17}
+S=R_p(x)+R_p(z),\qquad S+h,\quad h\in\{0,1\}.\qquad\text{(17)}
 ```
 
 The inner known bit of both blocks is zero by (16), so both reversals
@@ -287,7 +287,7 @@ For the first twelve additions, these successive sufficient lower bounds
 on $m$ are
 
 ```math
-4,5,6,7,8,9,10,11,12,13,14,15.\tag{18}
+4,5,6,7,8,9,10,11,12,13,14,15.\qquad\text{(18)}
 ```
 
 There are two nonoverflows in this prefix. Thus $m\ge15$ couples all six
@@ -298,7 +298,7 @@ of the first raw step and its intermediate target have maximum word
 bit length
 
 ```math
-b_j=13+j.\tag{19}
+b_j=13+j.\qquad\text{(19)}
 ```
 
 For $j=0,1,2$ this is read directly from the last six rows of the table.
@@ -312,13 +312,13 @@ precision is $p=m-2-j$. Its first raw step is therefore forced to be a
 nonoverflow when
 
 ```math
-m-2-j\ge14+j,\quad\text{or}\quad m\ge16+2j.\tag{20}
+m-2-j\ge14+j,\quad\text{or}\quad m\ge16+2j.\qquad\text{(20)}
 ```
 
 Coupling its second raw step as well uses precision $p-1$ and requires
 
 ```math
-m\ge17+2j.\tag{21}
+m\ge17+2j.\qquad\text{(21)}
 ```
 
 For the final pair whose label we need, full second-step coupling is
@@ -360,7 +360,7 @@ shadow at some phases: perhaps all first-cluster states satisfy a
 doubled-palindrome relation
 
 ```math
-X\equiv2R_w(Y)\pmod{2^w}.\tag{22}
+X\equiv2R_w(Y)\pmod{2^w}.\qquad\text{(22)}
 ```
 
 The already-saved sparse product graphs refute (22) as a finite-graph
@@ -402,7 +402,7 @@ Its two width-$`m`$ blocks have precisely the theorem's values. Direct
 reversal gives
 
 ```math
-n_m+R(n_m)=9\bigl(2^{2m-3}+1\bigr),\tag{23}
+n_m+R(n_m)=9\bigl(2^{2m-3}+1\bigr),\qquad\text{(23)}
 ```
 
 whose binary word is $`1001\,0^{2m-7}\,1001`$, a palindrome. The theorem

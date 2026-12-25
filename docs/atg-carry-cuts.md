@@ -57,7 +57,7 @@ as its mask. From $(E,c)$ choose any $t$ with $E\subseteq P_t$.
 The edge goes to
 ```math
 (E',c')=(P_t+E,\ c+E'),\qquad
-q=b-1+b\sum_{i<t}(2c'_i-1)2^{-i-1}. \tag{1}
+q=b-1+b\sum_{i<t}(2c'_i-1)2^{-i-1}. \qquad\text{(1)}
 ```
 The label $q$ is the initial sum at that pair. The start and
 accepting state is $(0,0)$. If $q=b-1$, then $t=0$. Otherwise
@@ -80,7 +80,7 @@ path by removing such backtracks and root loops. Thus the distances
 from and to the full root are exactly
 ```math
 d_+(E,c)=\nu(E)+2\nu(c+f(E)),\qquad
-d_-(E,c)=\nu(E)+2\nu(c+f(E)+E). \tag{2}
+d_-(E,c)=\nu(E)+2\nu(c+f(E)+E). \qquad\text{(2)}
 ```
 For necessity each needed basis bit takes at least one backtrack.
 For sufficiency perform them all at the empty mask, where every
@@ -235,7 +235,7 @@ this matrix and $`0\le\epsilon<1`$, the preprint's
 [two-error rank theorem](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L457-L478)
 gives the lower bound
 ```math
-\operatorname{rank}Z\ \ge\;
+\mathrm{rank}\,Z\ \ge\;
 (1-\epsilon^2)R\,
 \frac{q-\log_2(1+\epsilon/\sqrt{1-\epsilon^2})}{q+p}.
 ```

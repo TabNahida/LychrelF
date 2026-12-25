@@ -35,7 +35,7 @@ interior digits satisfy
 ```math
 1\le d_i\le b-2,\qquad
 d_{i+1}=2d_i-(b-1)e_i,\qquad
-e_i=\left\lfloor\frac{2d_i}{b-1}\right\rfloor\in\{0,1\}. \tag{1}
+e_i=\left\lfloor\frac{2d_i}{b-1}\right\rfloor\in\{0,1\}. \qquad\text{(1)}
 ```
 
 The sequence is cyclic, so it avoids the exceptional residue whose next
@@ -47,7 +47,7 @@ Write $`\delta_i\in\{0,1\}`$ for the length increase at phase $i$, and set
 
 ```math
 s_0=0,\qquad s_i=\sum_{r<i}\delta_r,\qquad
-g=\sum_{i=0}^{p-1}\delta_i. \tag{2}
+g=\sum_{i=0}^{p-1}\delta_i. \qquad\text{(2)}
 ```
 
 A growing return must have $g\ge1$. If every $\delta_i$ were zero, the
@@ -71,13 +71,13 @@ low end, these are $`c_i(j)=c_j`$ and $`h_i(j)=c_{L_i-j}`$. Hence the initial
 conditions are
 
 ```math
-c_i(0)=0,\qquad h_i(0)=\delta_i. \tag{3}
+c_i(0)=0,\qquad h_i(0)=\delta_i. \qquad\text{(3)}
 ```
 
 The low-column equation is
 
 ```math
-x_{i+1}(j)=x_i(j)+y_i(j)+c_i(j)-b c_i(j+1). \tag{4}
+x_{i+1}(j)=x_i(j)+y_i(j)+c_i(j)-b c_i(j+1). \qquad\text{(4)}
 ```
 
 For the high column, an overflow inserts a new leading digit and shifts
@@ -85,7 +85,7 @@ the output's depth by one. The exact equation is
 
 ```math
 y_{i+1}(j+\delta_i)
- =x_i(j)+y_i(j)+h_i(j+1)-b h_i(j). \tag{5}
+ =x_i(j)+y_i(j)+h_i(j+1)-b h_i(j). \qquad\text{(5)}
 ```
 
 When $\delta_i=1$, the missing new leading digit is
@@ -97,7 +97,7 @@ the **next radial layer**. Store it in a buffer. Thus a state consists of
 
 ```math
 \left((c_i)_{i=0}^{p-1},(h_i)_{i=0}^{p-1},
-       (y_i)_{\delta_{i-1}=1}\right). \tag{6}
+       (y_i)_{\delta_{i-1}=1}\right). \qquad\text{(6)}
 ```
 
 There are $g$ buffered digits. High digits at phases with
@@ -107,7 +107,7 @@ than stored. The phase rotation ensures that $y_0$ is always buffered.
 The unique exterior state is
 
 ```math
-I=((0)_i,(\delta_i)_i,(1)_{\delta_{i-1}=1}). \tag{7}
+I=((0)_i,(\delta_i)_i,(1)_{\delta_{i-1}=1}). \qquad\text{(7)}
 ```
 
 Only its first outgoing layer requires every $`y_i(0)>0`$, ensuring
@@ -121,13 +121,13 @@ $`x_i,y_i`$, equation (4) forces both the next low carry and the next phase's
 low digit:
 
 ```math
-(c_i',x_{i+1})=\operatorname{divmod}(x_i+y_i+c_i,b). \tag{8}
+(c_i',x_{i+1})=\mathrm{divmod}(x_i+y_i+c_i,b). \qquad\text{(8)}
 ```
 
 For each possible next high carry $`h_i'\in\{0,1\}`$, compute
 
 ```math
-z_i=x_i+y_i+h_i'-b h_i. \tag{9}
+z_i=x_i+y_i+h_i'-b h_i. \qquad\text{(9)}
 ```
 
 Reject it unless $`0\le z_i<b`$. If $\delta_i=0$, set $`y_{i+1}=z_i`$
@@ -150,7 +150,7 @@ fixed, every digit is affine in $x_0$ as the phase equations are traversed:
 $`x_i=a_i x_0+b_i`$, $`y_i=u_i x_0+v_i`$. The cyclic equation becomes
 
 ```math
-(a_p-1)x_0+b_p=0. \tag{10}
+(a_p-1)x_0+b_p=0. \qquad\text{(10)}
 ```
 
 It either forces one integral digit, rejects the assignment, or, when
@@ -165,7 +165,7 @@ equations directly.
 The fixed interior state is
 
 ```math
-B=((e_i)_i,(e_i)_i,(d_i)_{\delta_{i-1}=1}). \tag{11}
+B=((e_i)_i,(e_i)_i,(d_i)_{\delta_{i-1}=1}). \qquad\text{(11)}
 ```
 
 At $B$, the choice $`x_i=y_i=d_i`$ supplies a self-transition by (1).
@@ -188,7 +188,7 @@ The number of carry-buffer states is at most $4^p b^g$. Including marks
 gives the explicit finite bound
 
 ```math
-\#\text{states with marks}\le 8^p b^g. \tag{12}
+\#\text{states with marks}\le 8^p b^g. \qquad\text{(12)}
 ```
 
 The first-layer canonical restriction is handled by a separate initial
@@ -208,8 +208,8 @@ X_i=x_i(m-1)\cdots x_i(1)x_i(0).
 Define, for every integer $k\ge1$,
 
 ```math
-N_{i,k}=\operatorname{value}_b(Y_i\,d_i^{\,k+s_i}\,X_i).
- \tag{13}
+N_{i,k}=\mathrm{value}_b(Y_i\,d_i^{\,k+s_i}\,X_i).
+ \qquad\text{(13)}
 ```
 
 Its length is $2m+k+s_i$, and its leading digit is nonzero by the first
@@ -225,19 +225,19 @@ Therefore the actual integer reverse-and-add equations are
 
 ```math
 T_b(N_{i,k})=N_{i+1,k}\quad(i<p-1),\qquad
-T_b(N_{p-1,k})=N_{0,k+g}. \tag{14}
+T_b(N_{p-1,k})=N_{0,k+g}. \qquad\text{(14)}
 ```
 
 Every phase has a marked mismatch and is nonpalindromic for every $k\ge1$.
 Since $`g>0`$, equation (14) iterates indefinitely on that same fixed domain.
 
 The implementation does not rely solely on this graph interpretation for
-positive claims. With $`H_i=\operatorname{value}(Y_i)`$,
-$`Z_i=\operatorname{value}(X_i)`$, and $`\alpha_i=d_i/(b-1)`$, it computes
+positive claims. With $`H_i=\mathrm{value}(Y_i)`$,
+$`Z_i=\mathrm{value}(X_i)`$, and $`\alpha_i=d_i/(b-1)`$, it computes
 
 ```math
 A_i=(H_i+\alpha_i)b^{m+s_i},\qquad
-C_i=Z_i-\alpha_i b^m,\qquad N_{i,k}=A_i b^k+C_i. \tag{15}
+C_i=Z_i-\alpha_i b^m,\qquad N_{i,k}=A_i b^k+C_i. \qquad\text{(15)}
 ```
 
 It passes every phase through the separate exact reversal formula, checks

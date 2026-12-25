@@ -22,7 +22,7 @@ The arbitrary-carry width-$`w`$ exterior relation has a closed walk at
 $S_w$ with pair word
 
 ```math
-DADADD\,A^c\qquad\text{for every }c\ge2w-8.\tag{1}
+DADADD\,A^c\qquad\text{for every }c\ge2w-8.\qquad\text{(1)}
 ```
 
 Consequently, the normalized recurrent exterior graph is nonempty at
@@ -50,7 +50,7 @@ The exact local addition, for incoming carry $`h\in\{0,1\}`$, is
 L&=X+R_w(Y),& H&=Y+R_w(X)+h,\\
 \delta&=[H\ge B],&
 (X',Y')&=(L\bmod B,\lfloor H/2^\delta\rfloor).
-\end{aligned}\tag{2}
+\end{aligned}\qquad\text{(2)}
 ```
 
 Use the positive finite radial shadow from the prior theorem:
@@ -58,14 +58,14 @@ Use the positive finite radial shadow from the prior theorem:
 ```math
 F(a)=\sum_{i\ge0}a_i2^{-i-1},\qquad
 x'=x+z,\quad \delta=[F(x)+F(z)\ge1],\quad
-F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{3}
+F(z')=\frac{F(x)+F(z)}{2^\delta}.\qquad\text{(3)}
 ```
 
 All fractions use their terminating binary expansions. Its width-$`w`$
 projection is
 
 ```math
-\pi_w(x,z)=(x\bmod B,R_w(z\bmod B)).\tag{4}
+\pi_w(x,z)=(x\bmod B,R_w(z\bmod B)).\qquad\text{(4)}
 ```
 
 **Projection lemma.** Every shadow step (3) projects to a valid local
@@ -73,7 +73,7 @@ step (2), with the particular incoming carry
 
 ```math
 h=\left\lfloor F(\lfloor x/B\rfloor)
-                +F(\lfloor z/B\rfloor)\right\rfloor.\tag{5}
+                +F(\lfloor z/B\rfloor)\right\rfloor.\qquad\text{(5)}
 ```
 
 For the proof, decompose the radial values into their first $w$ digits
@@ -116,7 +116,7 @@ For all $r\ge4$, it then follows
 ```math
 U_r=(2^{r-2}Z_r,Z_r)
  \xrightarrow{A} V_r=(2^{r-1}Z_r,Z_r)
- \xrightarrow{A} U_{r+1},\qquad Z_r=3(2^r-1).\tag{6}
+ \xrightarrow{A} U_{r+1},\qquad Z_r=3(2^r-1).\qquad\text{(6)}
 ```
 
 These are exact all-index word identities, already independently checked
@@ -127,13 +127,13 @@ For $w\ge7$, follow this shadow to $V_{w+1}$. The number of ordinary
 pairs after the six-pair prefix is
 
 ```math
-3+2((w+1)-8)+1=2w-10.\tag{7}
+3+2((w+1)-8)+1=2w-10.\qquad\text{(7)}
 ```
 
 The total number of raw additions is therefore $4w-8$. At that point
 
 ```math
-V_{w+1}=\bigl(B(6B-3),6B-3\bigr).\tag{8}
+V_{w+1}=\bigl(B(6B-3),6B-3\bigr).\qquad\text{(8)}
 ```
 
 Its low projection is zero, while its high radial projection is $B-3$.
@@ -141,7 +141,7 @@ The width-$`w`$ word for $B-3$ is $1^{w-2}01$, whose reversal has value
 $3B/4-1$. Thus
 
 ```math
-\pi_w(V_{w+1})=K_w:=(0,3B/4-1).\tag{9}
+\pi_w(V_{w+1})=K_w:=(0,3B/4-1).\qquad\text{(9)}
 ```
 
 By the projection lemma, every preceding shadow step is a valid local
@@ -157,7 +157,7 @@ Put $J_w=(0,3B/4)$. Three short local identities complete the construction:
 K_w&\xrightarrow{A}K_w &&\text{with raw carries }(1,0),\\
 K_w&\xrightarrow{A}J_w &&\text{with raw carries }(1,1),\\
 J_w&\xrightarrow{A}S_w &&\text{with raw carries }(0,0).
-\end{aligned}\tag{10}
+\end{aligned}\qquad\text{(10)}
 ```
 
 Here is the full arithmetic. Since $R_w(3B/4-1)=B-3$, the first step
@@ -242,7 +242,7 @@ to a local closed walk starting at $S_w$. For $w\ge16$, any normalized
 one-segment return there has gap at least
 
 ```math
-\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right).\tag{11}
+\max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right).\qquad\text{(11)}
 ```
 
 Indeed, (2) projects to every smaller retained width, and the barrier's
@@ -255,7 +255,7 @@ when denoted $c_{\min}(w)$, satisfies the sufficient bounds
 
 ```math
 \max\left(4,\left\lfloor\frac{w-14}{2}\right\rfloor\right)
- \le c_{\min}(w)\le2w-8,\qquad w\ge16.\tag{12}
+ \le c_{\min}(w)\le2w-8,\qquad w\ge16.\qquad\text{(12)}
 ```
 
 Thus return times from the coherent zero-buffer start really do escape
@@ -302,7 +302,7 @@ zero-buffer depth.
 For a width-$`w`$ block state, define its known depth by
 
 ```math
-d_w(X,Y)=\min\bigl(w,v_2(X-6),v_2(R_w(Y)-3)\bigr),\tag{13}
+d_w(X,Y)=\min\bigl(w,v_2(X-6),v_2(R_w(Y)-3)\bigr),\qquad\text{(13)}
 ```
 
 where a zero difference contributes $+\infty$. Bitwise XOR gives the

@@ -44,7 +44,7 @@ z_L&=x+\bar x+c_L-bc'_L,&z_R&=x+\bar x+c'_R-bc_R,\\
 f_L&=z_L+z_R+d_L-bd'_L,&f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&y_R&=f_L+t+e'_R-be_R,\\
 p&=y_L+y_R+h_L-bh'_L,&\bar x&=y_L+y_R+h'_R-bh_R.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 Every displayed $x,z,f,y$ quantity is a digit. Primed carries are bits.
@@ -107,7 +107,7 @@ S_y=2(f_L+t)+e_L+e'_R-b(e'_L+e_R).
 For each choice of $e'_L$, parity fixes
 
 ```math
-e'_R=(S_y-e_L+b(e'_L+e_R))\bmod2. \tag{2}
+e'_R=(S_y-e_L+b(e'_L+e_R))\bmod2. \qquad\text{(2)}
 ```
 
 The difference lemma gives the choices
@@ -115,13 +115,13 @@ The difference lemma gives the choices
 ```math
 e'_L=e_R,
 \quad\text{and additionally }e'_L=1-e_R
-\text{ only if }S_y=M\text{ and }e_L\ne e_R. \tag{3}
+\text{ only if }S_y=M\text{ and }e_L\ne e_R. \qquad\text{(3)}
 ```
 
 For each choice,
 
 ```math
-f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t \tag{4}
+f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t \qquad\text{(4)}
 ```
 
 is forced. Check $`f_L,y_L,y_R`$ as digits. The numerator in (4) is even
@@ -150,7 +150,7 @@ d'_L=\begin{cases}
 1,&D=-1,\\
 0,&D=M,\\
 d_R,&0\le D\le b-2.
-\end{cases} \tag{5}
+\end{cases} \qquad\text{(5)}
 ```
 
 Thus $S_z$ is fixed before either remaining branch is chosen. Adding
@@ -158,7 +158,7 @@ the $z$ equations gives
 
 ```math
 c'_R=(S_z-c_L+b(c'_L+c_R))\bmod2,\qquad
-x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \tag{6}
+x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \qquad\text{(6)}
 ```
 
 The difference lemma gives $`c'_L=c_R`$, with one extra choice

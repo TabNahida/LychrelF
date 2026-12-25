@@ -9,7 +9,7 @@ all padding and both possible center parities. It extends the earlier
 The number $c_\ell$ of accepted fixed-width cores has the generating function
 
 ```math
-\boxed{\sum_{\ell\ge0}c_\ell x^\ell=\frac{x^3}{1-x-x^9}.} \tag{1}
+\boxed{\sum_{\ell\ge0}c_\ell x^\ell=\frac{x^3}{1-x-x^9}.} \qquad\text{(1)}
 ```
 
 The trimmed graph is one strongly connected component with 18 states and
@@ -67,7 +67,7 @@ There are exactly three coaccessible initial states, with previously
 emitted low digits 0, 7, and `D`. Thus the full core language is
 
 ```math
-\mathcal T=K_1\,0\ \cup\ K_3\,7\ \cup\ K_{10}\,D. \tag{2}
+\mathcal T=K_1\,0\ \cup\ K_3\,7\ \cup\ K_{10}\,D. \qquad\text{(2)}
 ```
 
 There are precisely four ways to stop: the odd centers at states 6 and
@@ -116,7 +116,7 @@ R={}&a\ \cup\ b\ \cup\ 0RP\ \cup\ aP\mathcal T a
                          \ \cup\ bPYb\ \cup\ bPP\mathcal T0b.
 
 \end{aligned}
-\tag{3}
+\qquad\text{(3)}
 ```
 
 These are least fixed-point language equations: start with the displayed
@@ -151,7 +151,7 @@ another accepted core. This is the third production of $\mathcal T$.
 Thus each accepted core has a unique decomposition
 
 ```math
-P^j V0^j,\qquad j\ge0,\quad V\in X\cup Y. \tag{4}
+P^j V0^j,\qquad j\ge0,\quad V\in X\cup Y. \qquad\text{(4)}
 ```
 
 The padding is significant in the fixed-width core equations, even though
@@ -201,7 +201,7 @@ V_m&=6E7\,0^{m+1}\,C9AC\,P^{m+1}\,6E7,
 W_m&=6E7\,0^{m+2}\,JBI\,P^{m+2}\,6E7,
        &&|W_m|=13+2m.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 For $V_0$ use the constant production $X\supset caPc$. For $m\ge1$,
@@ -240,7 +240,7 @@ Y&=x^4+x^9R,\\
 X&=x^3+x^{12}+x^{18}T+x^9R,\\
 R&=x^4+x^5+x^2R+2x^{11}T+x^9Y.
 \end{aligned}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 Put $D=1-x^2-x^{18}$ and $A=x^3+x^4+x^{12}$. Eliminating $X,Y$ gives
@@ -256,7 +256,7 @@ and is invertible as a formal power series. Thus $R=xT$, and
 ```math
 T=\frac{x^3+x^4+x^{12}}{1-x^2-2x^{10}-x^{18}}
  =\frac{x^3(1+x+x^9)}{(1-x-x^9)(1+x+x^9)}
- =\frac{x^3}{1-x-x^9}. \tag{7}
+ =\frac{x^3}{1-x-x^9}. \qquad\text{(7)}
 ```
 
 No generating function is inferred from a finite list of counts here.
@@ -283,7 +283,7 @@ For each state, the checker verifies the polynomial identity
 
 ```math
 N_s=[s\text{ accepts odd}](1-x-x^9)
-    +e_s x(1-x-x^9)+x^2\sum_{s\to t}N_t, \tag{8}
+    +e_s x(1-x-x^9)+x^2\sum_{s\to t}N_t, \qquad\text{(8)}
 ```
 
 where $e_s$ is its number of even-center accepting edges, and every
@@ -298,7 +298,7 @@ For $\ell\ge3$,
 
 ```math
 c_\ell=\sum_{j=0}^{\lfloor(\ell-3)/9\rfloor}
-           {\ell-3-8j\choose j}; \tag{9}
+           {\ell-3-8j\choose j}; \qquad\text{(9)}
 ```
 
 the earlier counts are zero. This follows by expanding
@@ -316,7 +316,7 @@ $`c_\ell=[\ell=3]+c_{\ell-1}+c_{\ell-9}`$, with negative indices zero.
 The core map commutes with exact shell padding:
 
 ```math
-F(PW0)=PF(W)0. \tag{10}
+F(PW0)=PF(W)0. \qquad\text{(10)}
 ```
 
 Indeed if the original first central word is $Z$, the padded input's
@@ -330,7 +330,7 @@ show that a core in $X$, ending in 7, has image ending in `D`; thus
 $F(X)\subseteq Y$. From (6)--(7),
 
 ```math
-X=(1-x)T=x^3+x^9T,\qquad Y=xX. \tag{11}
+X=(1-x)T=x^3+x^9T,\qquad Y=xX. \qquad\text{(11)}
 ```
 
 Equality of the finite per-width counts and injectivity prove
@@ -361,7 +361,7 @@ J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}.
 For every core in $X\cup Y$,
 
 ```math
-12^2\,26^{\ell-2}<J(w,\ell)\le20^2\,26^{\ell-2}. \tag{12}
+12^2\,26^{\ell-2}<J(w,\ell)\le20^2\,26^{\ell-2}. \qquad\text{(12)}
 ```
 
 These intervals are disjoint for distinct integer widths, since

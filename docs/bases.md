@@ -1,5 +1,7 @@
 # Lychrel numbers by base
 
+**English** · [简体中文](bases.zh-CN.md)
+
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
 **222 distinct bases** have an explicit example in the two lists below.

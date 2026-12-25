@@ -28,14 +28,14 @@ derivation rather than an extension of that bounded candidate enumeration.
 Fix $b\ge2$ and write $n=b-1$. Throughout one trajectory use
 
 ```math
-q=b^k,\qquad N_k=Aq+C,\qquad A>0. \tag{1}
+q=b^k,\qquad N_k=Aq+C,\qquad A>0. \qquad\text{(1)}
 ```
 
 The same original $q$ is retained at every phase. The admissible class is
 
 ```math
 nA\in\mathbb Z[1/b],\qquad nC\in\mathbb Z,
-\qquad A b^k+C\in\mathbb Z\text{ for all sufficiently large }k. \tag{2}
+\qquad A b^k+C\in\mathbb Z\text{ for all sufficiently large }k. \qquad\text{(2)}
 ```
 
 Here $`\mathbb Z[1/b]`$ allows denominators dividing a power of $b$, including
@@ -46,8 +46,8 @@ Every word $U d^k Z$ belongs to this class. If $H$ is the value of $U$,
 $t$ is the width of $Z$, $Z_0$ is its value, and $\alpha=d/n$, then
 
 ```math
-\operatorname{value}_b(Ud^kZ)
- =(H+\alpha)b^t q+(Z_0-\alpha b^t). \tag{3}
+\mathrm{value}_b(Ud^kZ)
+ =(H+\alpha)b^t q+(Z_0-\alpha b^t). \qquad\text{(3)}
 ```
 
 Conversely, every eventually integral rational expression (1) belongs
@@ -71,7 +71,7 @@ $b^k$, not merely a selection of small finite words.
 There is a unique integer $r$, possibly negative, such that
 
 ```math
-T=nA b^r\in\mathbb Z_{>0},\qquad b\nmid T. \tag{4}
+T=nA b^r\in\mathbb Z_{>0},\qquad b\nmid T. \qquad\text{(4)}
 ```
 
 Existence follows by first multiplying by enough powers of $b$ to clear
@@ -83,7 +83,7 @@ Initially write
 
 ```math
 T=nH+d,\qquad 0\le d\le b-2,\qquad \alpha=d/n,
-\qquad A b^r=H+\alpha. \tag{5}
+\qquad A b^r=H+\alpha. \qquad\text{(5)}
 ```
 
 There is one necessary alternate representation. If $d=0$ and $`C<0`$,
@@ -94,7 +94,7 @@ $`H+\alpha>0`$ is then a positive integer, the adjusted $H$ is nonnegative.
 The eventual integrality condition is exactly
 
 ```math
-\alpha+C\in\mathbb Z. \tag{6}
+\alpha+C\in\mathbb Z. \qquad\text{(6)}
 ```
 
 For sufficiently large $k$, $k-r\ge0$ and $b^{k-r}\equiv1\pmod n$.
@@ -107,7 +107,7 @@ imply integrality.
 Choose the least integer $t\ge0$ such that
 
 ```math
-Z=\alpha b^t+C\in\mathbb Z,\qquad 0\le Z<b^t. \tag{7}
+Z=\alpha b^t+C\in\mathbb Z,\qquad 0\le Z<b^t. \qquad\text{(7)}
 ```
 
 Integrality holds for every $t\ge0$ by (6). Existence of the inequalities
@@ -126,20 +126,20 @@ retaining its leading zeros. The context distinguishes its word and value.
 Then
 
 ```math
-\boxed{N_k=\operatorname{value}_b
+\boxed{N_k=\mathrm{value}_b
  \left(U\,d^{\,k-r-t}\,Z\right),\qquad
- k\ge K_0=\max(0,r+t+1).} \tag{8}
+ k\ge K_0=\max(0,r+t+1).} \qquad\text{(8)}
 ```
 
 To verify (8), expand the run as a geometric sum:
 
 ```math
 \begin{aligned}
-\operatorname{value}_b(Ud^{k-r-t}Z)
+\mathrm{value}_b(Ud^{k-r-t}Z)
  &=H b^{k-r}+\alpha(b^{k-r-t}-1)b^t+Z\\
  &=(H+\alpha)b^{k-r}+(Z-\alpha b^t)\\
  &=A b^k+C.
-\end{aligned} \tag{9}
+\end{aligned} \qquad\text{(9)}
 ```
 
 The domain gives at least one growing-run digit. If $U$ is empty, then
@@ -154,7 +154,7 @@ minimality. Both arguments also apply to $d=0$ and $d=b-1$.
 The total digit length on this domain is
 
 ```math
-L_k=h+(k-r-t)+t=k-r+h. \tag{10}
+L_k=h+(k-r-t)+t=k-r+h. \qquad\text{(10)}
 ```
 
 The integer $r$ describes the boundary decomposition. It is not a change
@@ -173,7 +173,7 @@ Reversing (8), with $\ell=k-r-t$, gives
 R_b(N_k)
  &=\bar Z b^{\ell+h}+\alpha(b^\ell-1)b^h+\bar H\\
  &=b^{h-r-t}(\bar Z+\alpha)q+(\bar H-\alpha b^h).
-\end{aligned} \tag{11}
+\end{aligned} \qquad\text{(11)}
 ```
 
 Thus the exact coefficient map is
@@ -181,7 +181,7 @@ Thus the exact coefficient map is
 ```math
 \boxed{A_R=b^{h-r-t}(\bar Z+\alpha),\qquad
  C_R=\bar H-\alpha b^h,\qquad
- (A,C)\longmapsto(A+A_R,C+C_R).} \tag{12}
+ (A,C)\longmapsto(A+A_R,C+C_R).} \qquad\text{(12)}
 ```
 
 Negative exponents in (12) are rational powers, never floating-point
@@ -210,14 +210,14 @@ $b^r$ gives the local formula
 Q&=B+b^{h-t}(\bar Z+\alpha),\\
 C'&=C+\bar H-\alpha b^h.
 \end{aligned}
-\tag{13}
+\qquad\text{(13)}
 ```
 
 Normalize $(Q,C')$ by Section 2, obtaining a new boundary and normalization
 exponent $\rho$. For the original coefficients, the new scale is
 
 ```math
-r'=r+\rho. \tag{14}
+r'=r+\rho. \qquad\text{(14)}
 ```
 
 Equations (13)–(14) show that the boundary transition is independent of
@@ -228,13 +228,13 @@ finite-state system: $H,Z,h,t$ can grow without bound.
 Suppose the same boundary state occurs at steps $j$ and $j+p$, and
 
 ```math
-r_{j+p}=r_j-g,\qquad g\ge1. \tag{15}
+r_{j+p}=r_j-g,\qquad g\ge1. \qquad\text{(15)}
 ```
 
 Then $`C_{j+p}=C_j`$, $`A_{j+p}=b^g A_j`$, and
 
 ```math
-T_b^p(N_{j,k})=N_{j,k+g},\qquad T_b(x)=x+R_b(x). \tag{16}
+T_b^p(N_{j,k})=N_{j,k+g},\qquad T_b(x)=x+R_b(x). \qquad\text{(16)}
 ```
 
 Once every phase is nonpalindromic on a common domain $k\ge K$, (16)
@@ -248,7 +248,7 @@ length by zero or one. Summing those increments over a closed boundary
 cycle gives
 
 ```math
-g=\#\{\text{overflowing steps in the cycle}\},\qquad p\ge g. \tag{17}
+g=\#\{\text{overflowing steps in the cycle}\},\qquad p\ge g. \qquad\text{(17)}
 ```
 
 ### Universal nonpalindromicity
@@ -256,7 +256,7 @@ g=\#\{\text{overflowing steps in the cycle}\},\qquad p\ge g. \tag{17}
 At a phase the exact difference is
 
 ```math
-N_k-R_b(N_k)=(A-A_R)b^k+(C-C_R). \tag{18}
+N_k-R_b(N_k)=(A-A_R)b^k+(C-C_R). \qquad\text{(18)}
 ```
 
 If both coefficients vanish, that whole phase is palindromic and no
@@ -264,7 +264,7 @@ nonpalindromic family certificate is issued. A nonzero constant difference
 never vanishes. Otherwise the only possible root is the rational number
 
 ```math
-q_*=-\frac{C-C_R}{A-A_R}. \tag{19}
+q_*=-\frac{C-C_R}{A-A_R}. \qquad\text{(19)}
 ```
 
 If $`q_*`$ is not a nonnegative integer power of $b$, the phase is safe for
@@ -283,7 +283,7 @@ is not a growing cycle certificate.
 The bulk residue obeys the doubling law
 
 ```math
-d'\equiv2d\pmod n. \tag{20}
+d'\equiv2d\pmod n. \qquad\text{(20)}
 ```
 
 Here is an algebraic derivation that does not assume the next boundary
@@ -304,7 +304,7 @@ If $d=0$, then $\alpha=0$ and $C\ge0$. Since the input has a nonzero
 leading digit, $`H>0`$, so $`\bar H>0`$. Formula (12) gives
 
 ```math
-C'=C+\bar H>C\ge0. \tag{21}
+C'=C+\bar H>C\ge0. \qquad\text{(21)}
 ```
 
 By (20) the next bulk has zero residue, and its positive constant selects
@@ -318,7 +318,7 @@ If $d=n$, then $\alpha=1$ and $`C<0`$. For a width-$`h`$ prefix,
 $0\le\bar H\le b^h-1$, including $h=0,\bar H=0$. Therefore
 
 ```math
-C'=C+\bar H-b^h<C<0. \tag{22}
+C'=C+\bar H-b^h<C<0. \qquad\text{(22)}
 ```
 
 The next zero residue is represented by $d'=n$. This bulk is also absorbing,
@@ -349,7 +349,7 @@ Writing $M=n/\gcd(d,n)$, this is equivalent to $M\mid2^p-1$. Thus
 
 ```math
 \boxed{M\text{ is odd},\qquad
-       \operatorname{ord}_M(2)\mid p.} \tag{23}
+       \mathrm{ord}_M(2)\mid p.} \qquad\text{(23)}
 ```
 
 The condition is sufficient for recurrence of the bulk digit alone. It
@@ -358,7 +358,7 @@ exactly $u-1$ digits satisfy it: the nonzero multiples of $2^a$ below $n$.
 
 A transient digit has reduced modulus $M=2^e v$, with $v$ odd. After
 exactly $e$ doublings it reaches a nonzero cycle of period
-$\operatorname{ord}_v(2)$ if $`v>1`$, or zero residue if $v=1$. A digit that
+$\mathrm{ord}_v(2)$ if $`v>1`$, or zero residue if $v=1$. A digit that
 cannot itself lie on a cycle can therefore precede a cycle in some bases.
 The implementation distinguishes this from excluding an eventual cycle.
 
@@ -453,8 +453,8 @@ There are exactly three overflows, agreeing with (17). The bulk alternates
 2 and 1, with period two; the full boundary needs three bulk periods to
 return.
 
-The stored older certificate uses $q_{\rm old}=4^m$ and a cubic monomial
-$q_{\rm old}^3$. Replacing that monomial by the new $q=4^k$ corresponds to
+The stored older certificate uses $q_{\mathrm{old}}=4^m$ and a cubic monomial
+$q_{\mathrm{old}}^3$. Replacing that monomial by the new $q=4^k$ corresponds to
 $k=3m$ and gives the same coefficients. The script compares all eighteen
 input/reversal/successor polynomial pairs to that independent stored
 certificate. It also uses direct digit arithmetic at $k=0,1,2,7,19$.
@@ -521,7 +521,7 @@ this is exact rational verification in Python, not a proof-assistant kernel.
 
 The next structural target is the autonomous boundary map (13) for an
 admissible nonextreme bulk cycle. One can search or reason over its return
-map after $\operatorname{ord}_M(2)$ steps, seeking either an invariant
+map after $\mathrm{ord}_M(2)$ steps, seeking either an invariant
 bounded region of boundary states with a growing return or a quantity
 that prevents return. The base-four example shows that the full boundary
 period can exceed the bulk period. The extreme-digit argument supplies

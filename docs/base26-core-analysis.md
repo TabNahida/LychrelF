@@ -51,7 +51,7 @@ C=b^{a-1},\quad D=b^a=bC,\quad q=b^k,\quad B=b^\ell.
 ```
 
 A core $W$ has width $\ell$ and value $w$; let
-$r=\operatorname{rev}_{b,\ell}(w)$. Define
+$r=\mathrm{rev}_{b,\ell}(w)$. Define
 
 ```math
 A_k(W)=U\,M^k\,W\,0^k\,V.
@@ -62,8 +62,8 @@ Concatenation and reversal give, respectively,
 ```math
 \begin{aligned}
 A_k(W)&=(u+1)BCq^2+(w-B)Cq+v,\\
-R_b(A_k(W))&=\operatorname{rev}_{b,a-1}(v)BDq^2
-                    +(r+1)Dq+\operatorname{rev}_{b,a}(u)-D.
+R_b(A_k(W))&=\mathrm{rev}_{b,a-1}(v)BDq^2
+                    +(r+1)Dq+\mathrm{rev}_{b,a}(u)-D.
 \end{aligned}
 ```
 
@@ -71,8 +71,8 @@ The constant $-D$ comes from the reversed maximum-digit run and must not
 be omitted. Introduce outer values
 
 ```math
-p=u+1+b\operatorname{rev}_{b,a-1}(v),\qquad
-t=v+\operatorname{rev}_{b,a}(u).
+p=u+1+b\mathrm{rev}_{b,a-1}(v),\qquad
+t=v+\mathrm{rev}_{b,a}(u).
 ```
 
 Require that $p$ is a canonical width-$`a`$ word and $`0\le t<D`$. Let $P,Q$
@@ -99,9 +99,9 @@ The reversal of this full word is
 
 ```math
 R_b(H_k(W))=
-  (\operatorname{rev}_{b,a}(t)+1)BCq^2
- +(\operatorname{rev}_{b,\ell+1}(z)-bB)Cq
- +\operatorname{rev}_{b,a}(p).
+  (\mathrm{rev}_{b,a}(t)+1)BCq^2
+ +(\mathrm{rev}_{b,\ell+1}(z)-bB)Cq
+ +\mathrm{rev}_{b,a}(p).
 ```
 
 Suppose the outer words satisfy two further equations:
@@ -109,8 +109,8 @@ Suppose the outer words satisfy two further equations:
 ```math
 \boxed{
 \begin{aligned}
-p+\operatorname{rev}_{b,a}(t)+1&=b(u+1),\\
-\operatorname{rev}_{b,a}(p)+\operatorname{rev}_{b,a}(u)&=D.
+p+\mathrm{rev}_{b,a}(t)+1&=b(u+1),\\
+\mathrm{rev}_{b,a}(p)+\mathrm{rev}_{b,a}(u)&=D.
 \end{aligned}}
 ```
 
@@ -120,8 +120,8 @@ is $(u+1)bBC$. Thus the exact two-step core map is
 ```math
 \boxed{
 \begin{aligned}
-z&=w-b^\ell+b\operatorname{rev}_{b,\ell}(w)+b-1,\\
-F_{b,\ell}(w)&=z+1+\operatorname{rev}_{b,\ell+1}(z).
+z&=w-b^\ell+b\mathrm{rev}_{b,\ell}(w)+b-1,\\
+F_{b,\ell}(w)&=z+1+\mathrm{rev}_{b,\ell+1}(z).
 \end{aligned}}
 ```
 
@@ -172,10 +172,10 @@ Here $D=26^8=208,827,064,576$. Direct fixed-width reversal verifies
 
 ```math
 \begin{aligned}
-u+1+26\operatorname{rev}_{26,7}(v)&=201655821159=p,\\
-v+\operatorname{rev}_{26,8}(u)&=102443698108=t,\\
-p+\operatorname{rev}_{26,8}(t)+1&=395279393418=26(u+1),\\
-\operatorname{rev}_{26,8}(p)+\operatorname{rev}_{26,8}(u)&=208827064576=D.
+u+1+26\mathrm{rev}_{26,7}(v)&=201655821159=p,\\
+v+\mathrm{rev}_{26,8}(u)&=102443698108=t,\\
+p+\mathrm{rev}_{26,8}(t)+1&=395279393418=26(u+1),\\
+\mathrm{rev}_{26,8}(p)+\mathrm{rev}_{26,8}(u)&=208827064576=D.
 \end{aligned}
 ```
 
@@ -215,7 +215,7 @@ Searching arbitrary outer words costs roughly $b^a$. The equations above
 reduce this to $2^{a-1}$ candidates for each base and width.
 
 Because $u$ has a nonzero leading digit, the last digit of
-$\operatorname{rev}_{b,a}(u)$ is nonzero. Subtracting that reversal from
+$\mathrm{rev}_{b,a}(u)$ is nonzero. Subtracting that reversal from
 $D$ has no cascading borrow at its final position. Reversing the result
 therefore gives
 
@@ -226,7 +226,7 @@ p=D+C-1-u.
 Combining this with the definition of $p$ yields
 
 ```math
-2u+b\operatorname{rev}_{b,a-1}(v)=D+C-2.
+2u+b\mathrm{rev}_{b,a-1}(v)=D+C-2.
 ```
 
 In particular,
@@ -242,7 +242,7 @@ sufficient outer constructions.
 Now consider the ordinary width-$`a`$ addition
 
 ```math
-t=v+\operatorname{rev}_{b,a}(u).
+t=v+\mathrm{rev}_{b,a}(u).
 ```
 
 Let $`d_0=0,d_1,\ldots,d_a=0`$ be its carries, counted from the least
@@ -263,12 +263,12 @@ Reversing each output column changes the carry contribution by
 Thus reversal of this addition is exactly
 
 ```math
-\operatorname{rev}_{b,a}(t)
-=b\operatorname{rev}_{b,a-1}(v)+u-(b^2-1)\delta.
+\mathrm{rev}_{b,a}(t)
+=b\mathrm{rev}_{b,a-1}(v)+u-(b^2-1)\delta.
 ```
 
-Substitute this into $p+\operatorname{rev}(t)+1=b(u+1)$ and use
-$2u+b\operatorname{rev}(v)=D+C-2$. Collecting terms gives
+Substitute this into $p+\mathrm{rev}(t)+1=b(u+1)$ and use
+$2u+b\mathrm{rev}(v)=D+C-2$. Collecting terms gives
 
 ```math
 \boxed{(b+2)(u+1)=2(D+C)-(b^2-1)\delta.}
@@ -280,9 +280,9 @@ most one $u$. A complete enumeration at that width is therefore:
 1. Compute $\delta$ and the proposed $u$; reject a nonintegral quotient
    or a noncanonical width-$`a`$ value.
 2. Set $p=D+C-1-u$ and
-   $v=\operatorname{rev}_{b,a-1}((p-u-1)/b)$, requiring exact division
+   $v=\mathrm{rev}_{b,a-1}((p-u-1)/b)$, requiring exact division
    and the stated width.
-3. Set $t=v+\operatorname{rev}_{b,a}(u)$, require $p,t$ to fit their
+3. Set $t=v+\mathrm{rev}_{b,a}(u)$, require $p,t$ to fit their
    specified widths, and check all original outer equations exactly.
 4. Recompute the carries of that addition and require the proposed carry
    word to agree.
@@ -302,14 +302,14 @@ $p+u=D+C-1$ one obtains
 p+u\equiv1.
 ```
 
-From $p=u+1+b\operatorname{rev}(v)$ one obtains
+From $p=u+1+b\mathrm{rev}(v)$ one obtains
 
 ```math
 2u+v\equiv0.
 ```
 
-Finally, $t=v+\operatorname{rev}(u)$ and
-$p+\operatorname{rev}(t)+1=b(u+1)$ imply
+Finally, $t=v+\mathrm{rev}(u)$ and
+$p+\mathrm{rev}(t)+1=b(u+1)$ imply
 
 ```math
 p+v\equiv0,\qquad v\equiv u-1.

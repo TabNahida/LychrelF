@@ -77,7 +77,7 @@ For H=[[-3,-2],[2,-4]], its quadratic identity gives
 `H^n=a_n H+b_n I`. Taking determinants proves the exact conic
 
 ```math
-b_n^2-7a_nb_n+16a_n^2=S^2.\tag{1}
+b_n^2-7a_nb_n+16a_n^2=S^2.\qquad\text{(1)}
 ```
 
 The four inherited coefficient forms in coordinates (S,a_n,b_n) are
@@ -121,7 +121,7 @@ multiplication verifies `ell_C P(T)=ell_D P(T)=0`. It follows that,
 for all n, either diagonal coefficient obeys
 
 ```math
-X_{n+4}=-11X_{n+3}-36X_{n+2}-2816X_{n+1}-65536X_n.\tag{2}
+X_{n+4}=-11X_{n+3}-36X_{n+2}-2816X_{n+1}-65536X_n.\qquad\text{(2)}
 ```
 
 This is an operator identity, not a fit to initial data. The first
@@ -187,7 +187,7 @@ g = (200915, 366885632, -5905580032, 13662945280, 85899345920).
 An exact integer polynomial identity is
 
 ```math
-A(x)f(x)+B(x)g(x)=K,\tag{3}
+A(x)f(x)+B(x)g(x)=K,\qquad\text{(3)}
 ```
 
 with low-first coefficients
@@ -211,7 +211,7 @@ the displayed prime factorization by trial division and multiplication.
 Equation (3) implies C divides K; coprimality with three gives
 
 ```math
-C\mid K_0=984609544800659882687616147559445=K/3.\tag{4}
+C\mid K_0=984609544800659882687616147559445=K/3.\qquad\text{(4)}
 ```
 
 This bound is independent of n. Exactly 864 signed divisors of K_0
@@ -267,7 +267,7 @@ L = [1365,      0,     0,     0,      0,    0]
 The projected first derivative is the 3-adic unit
 
 ```math
-\ell_C L v_0=198915664\equiv1\pmod3.\tag{5}
+\ell_C L v_0=198915664\equiv1\pmod3.\qquad\text{(5)}
 ```
 
 Here is the lifting lemma with its needed hypotheses. Let p be an odd
@@ -275,7 +275,7 @@ prime, L an integer matrix, ell an integer row, and v an integer
 column. If ell L v is not divisible by p, then for every positive k,
 
 ```math
-v_p\bigl(\ell((I+pL)^k-I)v\bigr)=1+v_p(k).\tag{6}
+v_p\bigl(\ell((I+pL)^k-I)v\bigr)=1+v_p(k).\qquad\text{(6)}
 ```
 
 Indeed the binomial sum has first term pk ell L v of precisely that
@@ -298,7 +298,7 @@ For n not divisible by three, C_n+11 is already a unit modulo three.
 Combining the two cases gives the useful exact statement
 
 ```math
-\boxed{v_3(C_{n,n}+11)=v_3(n)\quad\text{for every }n>0.}\tag{7}
+\boxed{v_3(C_{n,n}+11)=v_3(n)\quad\text{for every }n>0.}\qquad\text{(7)}
 ```
 
 The right side is finite, so C_n+11 never vanishes at a positive

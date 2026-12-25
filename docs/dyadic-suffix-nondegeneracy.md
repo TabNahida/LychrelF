@@ -27,7 +27,7 @@ An edge from s to s' acts on x=(p,t)^T by
 
 ```math
 x'=\frac{Ax+ub+v}{4},\qquad
-A=\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}. \tag{1}
+A=\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}. \qquad\text{(1)}
 ```
 
 An odd center after k edges has residual
@@ -61,17 +61,17 @@ Their conic has coefficients in the order C^2, CD, D^2, CE, DE, E^2:
 ```math
 \begin{aligned}
 \mathcal Q={}&225(38C^2-29CD+8D^2)\\
-&+240(-76J+29K)CE+240(29J-16K)DE+Z_{\rm raw}E^2,\\
-Z_{\rm raw}={}&256(38J^2-29JK+8K^2)-3000H.
+&+240(-76J+29K)CE+240(29J-16K)DE+Z_{\mathrm{raw}}E^2,\\
+Z_{\mathrm{raw}}={}&256(38J^2-29JK+8K^2)-3000H.
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 The quadratic identity in the short-suffix proof gives
 $`\mathcal Q(C_n,D_n,4^n)=0`$ at every n. The result proved here is
 
 ```math
-\boxed{v_3(Z_{\rm raw})=2.} \tag{3}
+\boxed{v_3(Z_{\mathrm{raw}})=2.} \qquad\text{(3)}
 ```
 
 We use v_3(0)=infinity when describing the other summand of (2).
@@ -97,7 +97,7 @@ gives AMA^T=16M. Therefore the dual row norm is
 H=\begin{cases}
 60\,16^k,&\text{odd center},\\
 15\,16^k,&\text{even center}.
-\end{cases} \tag{4}
+\end{cases} \qquad\text{(4)}
 ```
 
 In both cases v_3(H)=1. The scalar 2a+8c is divisible by 15 for every
@@ -111,7 +111,7 @@ Their first two values are 30,-90 for odd rows and -30,210 for even
 rows. Induction proves the divisibility, and consequently
 
 ```math
-J=15j,\qquad K=15h,\qquad j+h=d+e, \tag{5}
+J=15j,\qquad K=15h,\qquad j+h=d+e, \qquad\text{(5)}
 ```
 
 for integers j,h. Here j and h denote scalar offsets, not carry bits.
@@ -138,7 +138,7 @@ u_1={}&-3h'_l+4h_r+2c'_l+2c_r+2d'_l+e'_l+e_r,\\
 u_2={}&2h'_l+4d'_l-4d_r+2e'_l+2e_r,\\
 v_1={}&3h_l-4h'_r-2c_l-2c'_r-2d_l-e_l-e'_r,\\
 v_2={}&-2h_l-4d_l+4d'_r-2e_l-2e'_r.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 Substitution gives the exact integer identity
@@ -150,7 +150,7 @@ Substitution gives the exact integer identity
 Thus, after setting the formal base variable to one,
 
 ```math
-\ell(u+v)=P(s')-P(s)\pmod3. \tag{7}
+\ell(u+v)=P(s')-P(s)\pmod3. \qquad\text{(7)}
 ```
 
 This substitution is algebraic; it does not posit a numeral system
@@ -178,7 +178,7 @@ Hence q=-P(s) modulo three. Pulling back all k edges telescopes their
 potential differences and gives
 
 ```math
-d+e=-P(s_0)=0\pmod3. \tag{8}
+d+e=-P(s_0)=0\pmod3. \qquad\text{(8)}
 ```
 
 This includes k=0: there is an empty telescoping sum and the initial
@@ -240,7 +240,7 @@ valuation exactly two. The mixed coefficients have a factor
 has exactly two by (3). It follows that
 
 ```math
-v_3(g)=2,\qquad v_3(Z_{\rm raw}/g)=0. \tag{9}
+v_3(g)=2,\qquad v_3(Z_{\mathrm{raw}}/g)=0. \qquad\text{(9)}
 ```
 
 Thus the primitive constant Z=Z_raw/g is nonzero and coprime to three.

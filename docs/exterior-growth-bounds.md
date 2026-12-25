@@ -5,7 +5,7 @@
 Every base-six one-constant-run boundary cycle satisfies
 
 ```math
-\boxed{\frac p3\le g\le\frac p2,} \tag{1}
+\boxed{\frac p3\le g\le\frac p2,} \qquad\text{(1)}
 ```
 
 where $p$ is its period and $g$ its total digit-length growth.
@@ -18,7 +18,7 @@ and twelve with the bulk-period condition $4\mid p$ gives
 
 ```math
 \boxed{p\ge20,\qquad4\mid p,\qquad5\mid g,
-       \qquad p/3\le g\le p/2.} \tag{2}
+       \qquad p/3\le g\le p/2.} \qquad\text{(2)}
 ```
 
 These are necessary conditions for the fixed-boundary, one-growing-run
@@ -40,7 +40,7 @@ so, with $s=x+y$,
 ```math
 x'=s\bmod b,\qquad
 \delta=\left\lfloor\frac{s+h}{b}\right\rfloor,\qquad
-y'=\begin{cases}s+h,&\delta=0,\\1,&\delta=1.\end{cases} \tag{3}
+y'=\begin{cases}s+h,&\delta=0,\\1,&\delta=1.\end{cases} \qquad\text{(3)}
 ```
 
 Here $\delta$ is exactly the digit-length increase, either zero or one.
@@ -72,13 +72,13 @@ w(u,v)=a\delta+c.
 Suppose an integer-valued potential $P$ satisfies, for every edge,
 
 ```math
-w(u,v)+P(u)-P(v)\ge0. \tag{4}
+w(u,v)+P(u)-P(v)\ge0. \qquad\text{(4)}
 ```
 
 Summing (4) around a closed walk cancels all potential terms. Therefore
 
 ```math
-ag+cp\ge0. \tag{5}
+ag+cp\ge0. \qquad\text{(5)}
 ```
 
 This is an algebraic certificate on a finite graph. It has no bound on
@@ -105,7 +105,7 @@ Substituting the sixty transitions (3) into this table gives
 
 ```math
 3\delta-1+P_L(u)-P_L(v)\ge0,\qquad
-1-2\delta+P_U(u)-P_U(v)\ge0. \tag{6}
+1-2\delta+P_U(u)-P_U(v)\ge0. \qquad\text{(6)}
 ```
 
 For example, from $(0,1)$ with $h=1$, the edge is $(0,1)\to(1,2)$

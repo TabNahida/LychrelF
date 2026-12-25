@@ -72,14 +72,14 @@ For adjacent vertices $x,y$, set $t=D_y$. There are two possibilities.
    $`q_1=x_0+y_0`$, $`q_2=2q_1+J_1`$, $`q_3=q_2+J_2`$ and
    $`t=2q_3+J_3`$. In particular
 
-   $$4x_0=t-4y_0-2(J_1+J_2)-J_3. \tag{1}$$
+   $$4x_0=t-4y_0-2(J_1+J_2)-J_3. \qquad\text{(1)}$$
 
    Require integrality. The other three high digits are
    $`y_1=q_1+bi+h_1`$, $`y_2=u+h_2`$ and $`y_3=q_3+bj+h_3`$.
    The low digits are $`q_2-y_1,q_3-y_2,t-y_3`$. All eight digits
    must be in range and $`-1\le q_2-bh_2\le b-1`$. The child label is
 
-   $$\left((-h_0,(q+d)/b-x_0),\ (-h_1,c_1),\ (q_2-bh_2,c_2),\ (-h_3,c_3)\right). \tag{2}$$
+   $$\left((-h_0,(q+d)/b-x_0),\ (-h_1,c_1),\ (q_2-bh_2,c_2),\ (-h_3,c_3)\right). \qquad\text{(2)}$$
 
 The rules follow by comparing the high and low digit coefficients
 in each mode. In particular the first digit choice has been eliminated

@@ -39,20 +39,20 @@ Words are least significant first and retain leading zeros. For a
 continuing low-one word $W=bV+1$, write $`|V|=m`$ and
 
 ```math
-H=V+R_m(V)+1<b^m,\qquad V'=H+R_m(H).\tag{1}
+H=V+R_m(V)+1<b^m,\qquad V'=H+R_m(H).\qquad\text{(1)}
 ```
 
 Modulo $B=b-1$, fixed-width reversal preserves value. Consequently
 
 ```math
-V'\equiv4V+2\pmod B.\tag{2}
+V'\equiv4V+2\pmod B.\qquad\text{(2)}
 ```
 
 After k continuing raw maps from any compressed ancestor d,
 
 ```math
 V_k\equiv4^k d+q_k\pmod B,\qquad
-q_k=2\sum_{j=0}^{k-1}4^j=\frac{2(4^k-1)}3.\tag{3}
+q_k=2\sum_{j=0}^{k-1}4^j=\frac{2(4^k-1)}3.\qquad\text{(3)}
 ```
 
 The quotient in (3) is an integer before reduction. No inverse of three
@@ -60,7 +60,7 @@ modulo B is assumed. In particular, for the `021` input at step t,
 whose compressed width is $t+2$,
 
 ```math
-V_t\equiv\frac{8\cdot4^t-2}3\pmod{b-1}.\tag{4}
+V_t\equiv\frac{8\cdot4^t-2}3\pmod{b-1}.\qquad\text{(4)}
 ```
 
 This is also the modulo-$`b-1`$ consequence of the exact carry-corrected
@@ -85,7 +85,7 @@ raw map adds exactly one digit,
 
 ```math
 \mathcal P_k\cap\{\text{width }n\}=\varnothing
-\quad\text{when }k\ge n-1.\tag{5}
+\quad\text{when }k\ge n-1.\qquad\text{(5)}
 ```
 
 For a width-$`n`$ word in $\mathcal P_{n-2}$, its initial ancestor has
@@ -93,13 +93,13 @@ width two and must be $W_0=1+bd$ for a digit d. Its compressed word
 has width one, so the first continuation condition is
 
 ```math
-2d+1<b.\tag{6}
+2d+1<b.\qquad\text{(6)}
 ```
 
 For even b this means
 
 ```math
-0\le d\le b/2-1.\tag{7}
+0\le d\le b/2-1.\qquad\text{(7)}
 ```
 
 These are exactly the possible continuing width-two ancestors. Let
@@ -107,7 +107,7 @@ $k=n-2$. Because B is odd, $4^k$ is invertible modulo B. Equation (3)
 therefore recovers d uniquely modulo B:
 
 ```math
-d\equiv4^{-k}(V-q_k)\pmod B.\tag{8}
+d\equiv4^{-k}(V-q_k)\pmod B.\qquad\text{(8)}
 ```
 
 The interval (7) lies inside $`[0,B-1]`$, so it contains at most one
@@ -120,7 +120,7 @@ when some ancestor chains have ceased to continue.
 For a width-n word $W=bV+1$ known to belong to $\mathcal P_{n-2}$,
 
 ```math
-V\equiv q_{n-2}\pmod{b-1}\tag{9}
+V\equiv q_{n-2}\pmod{b-1}\qquad\text{(9)}
 ```
 
 holds if and only if its width-two ancestor is `01`. Equivalently, W
@@ -150,7 +150,7 @@ all words in $\mathcal P_2$, with compressed width $m\ge3$, obey
 
 ```math
 V\equiv\begin{cases}0,&m\text{ odd},\\2,&m\text{ even}\end{cases}
-\pmod{b+1}.\tag{10}
+\pmod{b+1}.\qquad\text{(10)}
 ```
 
 This parity residue is already automatic in both $\mathcal P_{11}$ and
@@ -226,14 +226,14 @@ outer prefix is
 Its last high digit is 2. Its complete set of nonrejecting next pairs is
 
 ```math
-\{(l,l),(l,l+1):33\le l\le850\}.\tag{11}
+\{(l,l),(l,l+1):33\le l\le850\}.\qquad\text{(11)}
 ```
 
 There are exactly 1,636 such pairs. None is assumed to have an eventual
 accepted completion. At every one of them,
 
 ```math
-s_8=l+2\in[35,852]<1633.\tag{12}
+s_8=l+2\in[35,852]<1633.\qquad\text{(12)}
 ```
 
 All six frontier states reject an empty or one-digit center, and all
@@ -244,7 +244,7 @@ $(x,a,c,p)$ inside a state $(\alpha,\beta,S)$, any possible digit center
 has the form
 
 ```math
-h=2y+a-bc,\qquad e=2h+\alpha-b\beta,\tag{13}
+h=2y+a-bc,\qquad e=2h+\alpha-b\beta,\qquad\text{(13)}
 ```
 
 where y is one of the complete legal matching highs for delayed digit x

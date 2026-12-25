@@ -101,14 +101,14 @@ Put $j=L-1-i$. The numerical change in the first sum is
 The following signed digit correction has exactly that value:
 
 ```math
-D_i=-s,\quad D_{i+1}=s,\quad D_j=-s,\quad D_{j+1}=s, \tag{1}
+D_i=-s,\quad D_{i+1}=s,\quad D_j=-s,\quad D_{j+1}=s, \qquad\text{(1)}
 ```
 
 with coincident positions added together. Indeed,
 
 ```math
 -sb^i+sb^{i+1}-sb^j+sb^{j+1}
-=s(b-1)(b^i+b^j). \tag{2}
+=s(b-1)(b^i+b^j). \qquad\text{(2)}
 ```
 
 Reflection within the **output width $L+1$** takes position $h$ to $L-h$.
@@ -116,14 +116,14 @@ Since $j=L-1-i$, reflection exchanges $i$ with $j+1$ and $i+1$ with $j$.
 It therefore negates the correction vector:
 
 ```math
-D_{L-h}=-D_h. \tag{3}
+D_{L-h}=-D_h. \qquad\text{(3)}
 ```
 
 For several input flips indexed by $a$, introduce independent Boolean
 choices $`\epsilon_a\in\{0,1\}`$ and add their corrections:
 
 ```math
-D_h(\epsilon)=\sum_a\epsilon_a D_{a,h}. \tag{4}
+D_h(\epsilon)=\sum_a\epsilon_a D_{a,h}. \qquad\text{(4)}
 ```
 
 Equation (3) remains true. If every corrected output digit
@@ -136,7 +136,7 @@ Reversal is then linear on this fixed-width digit vector, so
 T_b(y+D(\epsilon))
 &=y+D(\epsilon)+R_b(y)+R_b(D(\epsilon))\\
 &=y+R_b(y).
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 The notation $R_b(D)$ in (5) means linear reflection of a **signed fixed-width
@@ -204,7 +204,7 @@ interval
 the script checks all four inequalities
 
 ```math
-a-u\ge0,\quad v-w\ge0,\quad u'-1-a\ge0,\quad w'-v\ge0. \tag{6}
+a-u\ge0,\quad v-w\ge0,\quad u'-1-a\ge0,\quad w'-v\ge0. \qquad\text{(6)}
 ```
 
 They prove that the column stays in the same baseline run for **every**
@@ -221,7 +221,7 @@ the exact extrema over all independent choices are
 
 ```math
 d_{\min}=d+\sum_a\min(0,c_a),\qquad
-d_{\max}=d+\sum_a\max(0,c_a). \tag{7}
+d_{\max}=d+\sum_a\max(0,c_a). \qquad\text{(7)}
 ```
 
 The complete table is shown in reflected pairs. Digit values and intervals
@@ -259,7 +259,7 @@ choices, rather than checking each choice separately. Therefore
 
 ```math
 \boxed{T_{17}^2(N_\epsilon(m))=T_{17}^2(N(m))
-\quad\text{for every }m\ge0\text{ and every choice }\epsilon.} \tag{8}
+\quad\text{for every }m\ge0\text{ and every choice }\epsilon.} \qquad\text{(8)}
 ```
 
 Every initial word begins with `1` and ends with `G`. Every first successor

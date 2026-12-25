@@ -39,7 +39,7 @@ recurrence from the previous result is
 
 ```math
 T=M+R_m(M)+\alpha,\quad h=\lfloor T/2^m\rfloor,
-\qquad M'=T-h2^m+e2^m,\quad m'=m+\delta. \tag{1}
+\qquad M'=T-h2^m+e2^m,\quad m'=m+\delta. \qquad\text{(1)}
 ```
 
 Here `alpha` is the carry leaving the low exterior block, `h` is the
@@ -93,17 +93,17 @@ For a raw step with controls `(alpha,h,delta,e)`, the exact necessary
 boundary relation is
 
 ```math
-u'=(u+R_r(v)+\alpha)\bmod K, \tag{2}
+u'=(u+R_r(v)+\alpha)\bmod K, \qquad\text{(2)}
 ```
 ```math
 s=v+R_r(u)+q,\qquad q\in\{0,1\},\qquad
-\lfloor s/K\rfloor=h,\qquad z=s-hK, \tag{3}
+\lfloor s/K\rfloor=h,\qquad z=s-hK, \qquad\text{(3)}
 ```
 ```math
 v'=\begin{cases}
 z,&\delta=0,\\
 eK/2+\lfloor z/2\rfloor,&\delta=1.
-\end{cases} \tag{4}
+\end{cases} \qquad\text{(4)}
 ```
 
 To derive (2), take the low `r` columns of (1). The reversed high
@@ -140,7 +140,7 @@ retained graph at width `r-1`, extend every vertex `(u,v)` by all
 four possible inward bits:
 
 ```math
-(u+a2^{r-1},\ 2v+z),\qquad a,z\in\{0,1\}. \tag{5}
+(u+a2^{r-1},\ 2v+z),\qquad a,z\in\{0,1\}. \qquad\text{(5)}
 ```
 
 For every resulting candidate source, compute its entire `T_r` image
@@ -148,7 +148,7 @@ using (2)--(4). Keep a return edge only if its target is also a
 candidate and its source-target projection
 
 ```math
-\pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor) \tag{6}
+\pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor) \qquad\text{(6)}
 ```
 
 is a retained return edge at width `r-1`. Intermediate raw-step
@@ -224,7 +224,7 @@ Evaluate the following recurrence in a topological order:
 ```math
 d(C)=c(C)+\max\bigl(\{0\}\cup
 \{d(P)+1:P\longrightarrow C\}\bigr),\qquad
-B_r=\max_C d(C). \tag{7}
+B_r=\max_C d(C). \qquad\text{(7)}
 ```
 
 At the last layer no cyclic component remains, so all costs are

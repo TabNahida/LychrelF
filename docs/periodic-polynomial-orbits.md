@@ -58,7 +58,7 @@ e_{i+1}=
 \{-C_i\},&C_i\notin\mathbb Z,\\
 0,&C_i\in\mathbb Z,\ C_i\ge0,\\
 1,&C_i\in\mathbb Z,\ C_i<0.
-\end{cases} \tag{1}
+\end{cases} \qquad\text{(1)}
 ```
 
 Here braces denote fractional part in [0,1). In every case
@@ -72,7 +72,7 @@ L_i(q)=e_{i+1}q+C_i,\qquad H=a_d-e_d.
 Expanding and cancelling the adjacent carries proves
 
 ```math
-P(q)=Hq^d+\sum_{i=0}^{d-1}L_i(q)q^i. \tag{2}
+P(q)=Hq^d+\sum_{i=0}^{d-1}L_i(q)q^i. \qquad\text{(2)}
 ```
 
 The high block H is integral: iterating (1) gives
@@ -98,20 +98,20 @@ The integer t lies between zero and B-1 and is an h-digit base-b word,
 padded with leading zeros when necessary. Then
 
 ```math
-L(B^k)=t\frac{B^k-1}{B-1}+m. \tag{3}
+L(B^k)=t\frac{B^k-1}{B-1}+m. \qquad\text{(3)}
 ```
 
 Choose the least r>=0 such that
 
 ```math
-0\le X_r=\lambda B^r+C<B^r. \tag{4}
+0\le X_r=\lambda B^r+C<B^r. \qquad\text{(4)}
 ```
 
 This X_r is integral. For every k>=r, equation (3) has the fixed-width
 digit decomposition
 
 ```math
-L(B^k)=[t]^{k-r}[X_r]_{hr}. \tag{5}
+L(B^k)=[t]^{k-r}[X_r]_{hr}. \qquad\text{(5)}
 ```
 
 The right side concatenates k-r copies of the h-digit word t and an
@@ -125,14 +125,14 @@ Reversing the word in (5) gives
 ```math
 R_{b,hk}(L(B^k))
 =x^* B^{k-r}+t^*\frac{B^{k-r}-1}{B-1}
-=\alpha q+\beta, \tag{6}
+=\alpha q+\beta, \qquad\text{(6)}
 ```
 
 where
 
 ```math
 \boxed{\alpha=\frac{x^*+t^*/(B-1)}{B^r},\qquad
-       \beta=-\frac{t^*}{B-1}.} \tag{7}
+       \beta=-\frac{t^*}{B-1}.} \qquad\text{(7)}
 ```
 
 This single formula includes lambda=0 and lambda=1, negative finite
@@ -158,7 +158,7 @@ r_d&=b^u\alpha_0,\\
 r_{d-i}&=b^u(\alpha_i+\beta_{i-1}),\quad1\le i<d,\\
 r_0&=b^u\beta_{d-1}+R_b(H).
 \end{aligned}
-\tag{8}
+\qquad\text{(8)}
 ```
 
 The common local domain is k>=max r_i. Every coefficient denominator
@@ -231,7 +231,7 @@ Writing alpha=U/(B-1), gamma=V/(B-1), direct concatenation gives
 
 ```math
 P(q)=b^2(u+\alpha)q^2
-+b(v-b\alpha+\gamma)q+z-b\gamma. \tag{9}
++b(v-b\alpha+\gamma)q+z-b\gamma. \qquad\text{(9)}
 ```
 
 This is the input construction, rather than an interpolation from words.

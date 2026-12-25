@@ -59,7 +59,7 @@ argument.
 The exact partial-operation identity is
 
 ```math
-P1(E(X))=E(P1(X)), \tag{2}
+P1(E(X))=E(P1(X)), \qquad\text{(2)}
 ```
 
 with equivalent domains. For an n-bit X of value x, the sum before
@@ -109,7 +109,7 @@ guards. The decisive exact inclusion is
 
 ```math
 P1\,W^3\,S(\text{all finite middles})\ \subseteq\ Z^4(U).
-\tag{3}
+\qquad\text{(3)}
 ```
 
 Here the initial P1 must be defined. In particular its output can be a
@@ -137,7 +137,7 @@ For completeness, at a pair `(a,z)` with incoming low carry c and
 outgoing high carry d, the one-row inverse equations are
 
 ```math
-2c'+\ell=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \tag{4}
+2c'+\ell=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \qquad\text{(4)}
 ```
 
 The high carry d' is enumerated. A growing row emits the buffered high
@@ -164,7 +164,7 @@ p pairs. The residual is still a P1 image by Section 2. The exact
 waiting and reset identities preserve the domains and give
 
 ```math
-W(E(X))=E(W(X)),\qquad S(E(X))=Z(S(X)). \tag{5}
+W(E(X))=E(W(X)),\qquad S(E(X))=Z(S(X)). \qquad\text{(5)}
 ```
 
 Apply (3) to the residual and restore the p zero pairs, obtaining p+4.
@@ -173,7 +173,7 @@ For g>=4, first execute g-3 waits. The half-rate theorem supplies at
 least
 
 ```math
-q=p+\left\lfloor\frac{g-4}{2}\right\rfloor \tag{6}
+q=p+\left\lfloor\frac{g-4}{2}\right\rfloor \qquad\text{(6)}
 ```
 
 E pairs. This intermediate middle is a P1 image, and remains one after
@@ -182,7 +182,7 @@ removing all its E pairs. Its final three waits and S are defined by
 gives at least
 
 ```math
-q+4=p+\lfloor g/2\rfloor+2. \tag{7}
+q+4=p+\lfloor g/2\rfloor+2. \qquad\text{(7)}
 ```
 
 Together with the separate g=3 case, this proves (1). It is essential
@@ -199,7 +199,7 @@ block carries c in `{0,1}`. With `B=2^10`,
 
 ```math
 u'=(u+R_{10}(v)+\alpha)\bmod B,\qquad
-s=v+R_{10}(u)+c,\qquad h=\lfloor s/B\rfloor. \tag{8}
+s=v+R_{10}(u)+c,\qquad h=\lfloor s/B\rfloor. \qquad\text{(8)}
 ```
 
 The high block becomes `floor(s/2)` for F, s for Z, `s-B` for L,
@@ -277,7 +277,7 @@ At g=3, four guards give at most n+11. At g>=4, (1) gives
 &\le n+16+g-2(\lfloor g/2\rfloor+2)\\
 &=n+12+(g\bmod2)\le n+13.
 \end{aligned}
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Initial waiting E padding only improves (9). The input width n in this

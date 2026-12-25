@@ -19,8 +19,8 @@ remain a separate search problem.
 For a width-ell core with value w, put
 
 ```math
-z=w-b^\ell+b\operatorname{rev}_{b,\ell}(w)+b-1,
-\qquad F=z+1+\operatorname{rev}_{b,\ell+1}(z).
+z=w-b^\ell+b\mathrm{rev}_{b,\ell}(w)+b-1,
+\qquad F=z+1+\mathrm{rev}_{b,\ell+1}(z).
 ```
 
 Both z and F must be in `[0,b^(ell+1))`. If either fails, this core
@@ -31,7 +31,7 @@ When the image word begins with `b-1` and ends with zero, remove those
 two digits and increase the shell parameter by one:
 
 ```math
-A_k((b-1)W0)=A_{k+1}(W). \tag{1}
+A_k((b-1)W0)=A_{k+1}(W). \qquad\text{(1)}
 ```
 
 Repeat this operation for every such pair. Internal leading zeros remain

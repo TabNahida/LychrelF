@@ -49,14 +49,14 @@ when
 
 ```math
 (2^p-1)d\equiv0\pmod n
-\quad\Longleftrightarrow\quad M\mid 2^p-1. \tag{1}
+\quad\Longleftrightarrow\quad M\mid 2^p-1. \qquad\text{(1)}
 ```
 
 Thus $M$ must be odd. Conversely, if $M$ is odd, multiplication by two is
 invertible modulo $M$, and its exact multiplicative order exists:
 
 ```math
-\boxed{p_{\mathrm{bulk}}=\operatorname{ord}_M(2).} \tag{2}
+\boxed{p_{\mathrm{bulk}}=\mathrm{ord}_M(2).} \qquad\text{(2)}
 ```
 
 Every period of a full template cycle must be a multiple of (2). Its
@@ -89,7 +89,7 @@ For a noncyclic starting digit, write its reduced modulus as
 $M=2^a r$, with $r$ odd. Repeated doubling removes exactly one remaining
 factor of two from this reduced modulus at each step. After exactly $a$
 doublings, the residue either reaches zero when $r=1$, or enters a nonzero
-cycle of period $\operatorname{ord}_r(2)$ when $`r>1`$.
+cycle of period $\mathrm{ord}_r(2)$ when $`r>1`$.
 
 When $r=1$, the immediately preceding bulk digit is $(b-1)/2$; that is
 the carry-propagation boundary, not a claim that the actual numeral becomes

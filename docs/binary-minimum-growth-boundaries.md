@@ -27,7 +27,7 @@ Consequently a binary return with a genuinely nonconstant outer periodic
 interior must satisfy
 
 ```math
-\boxed{p\text{ is even},\qquad g\ge p/2+1.} \tag{1}
+\boxed{p\text{ is even},\qquad g\ge p/2+1.} \qquad\text{(1)}
 ```
 
 This eliminates the exact minimum-growth route for both surviving
@@ -58,7 +58,7 @@ either overflow bit is possible. A closed endpoint walk therefore has
 even length $p$, visits each endpoint state $p/2$ times, and satisfies
 
 ```math
-g=p/2+\#\{\text{overflow edges starting at }A\}. \tag{2}
+g=p/2+\#\{\text{overflow edges starting at }A\}. \qquad\text{(2)}
 ```
 
 Equality $g=p/2$ forces every outgoing edge at $A$ to have overflow zero.
@@ -82,7 +82,7 @@ U=X+R_m(Y),\qquad V=Y+R_m(X)+q,\qquad
 ```math
 X'=U\bmod2^m,\qquad
 Y'=\begin{cases}V,&\delta=0,\\\lfloor V/2\rfloor,&\delta=1.
-\end{cases} \tag{3}
+\end{cases} \qquad\text{(3)}
 ```
 
 For alternating paths retain only $\delta=\epsilon$ and change the
@@ -109,7 +109,7 @@ B_m&\xrightarrow{\delta=0,\ q=0}E_m,
 &E_m&\xrightarrow{\delta=1,\ q=0\text{ or }1}B_m,\\
 C_m&\xrightarrow{\delta=0,\ q=0}D_m,
 &D_m&\xrightarrow{\delta=1,\ q=0}C_m.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 Substitution proves that these edges exist. Proving that no other
@@ -145,9 +145,9 @@ displayed words gives $3P-4$ and $2P+3$, respectively. More generally,
 if a word is $`U d^{m-|U|-|V|}V`$ with $`d\in\{0,1\}`$, then
 
 ```math
-\operatorname{val}(U d^{m-|U|-|V|}V)
-=(\operatorname{val}(U)+d)2^{2-|U|}P
- +\operatorname{val}(V)-d2^{|V|}. \tag{5}
+\mathrm{val}(U d^{m-|U|-|V|}V)
+=(\mathrm{val}(U)+d)2^{2-|U|}P
+ +\mathrm{val}(V)-d2^{|V|}. \qquad\text{(5)}
 ```
 
 Interchanging and reversing the fixed prefix and suffix proves every
@@ -163,21 +163,21 @@ table, its four candidate extensions are
 
 ```math
 \widetilde X=X+4aP,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}. \tag{6}
+\qquad a,z\in\{0,1\}. \qquad\text{(6)}
 ```
 
 Their reversals obey the exact identities
 
 ```math
 R_{m+1}(\widetilde X)=2R_m(X)+a,\qquad
-R_{m+1}(\widetilde Y)=4zP+R_m(Y). \tag{7}
+R_{m+1}(\widetilde Y)=4zP+R_m(Y). \qquad\text{(7)}
 ```
 
 Thus every sum in (3), now with modulus $8P$, is affine in $P$.
 The incoming carry projected onto the old high block is
 
 ```math
-\widehat q=\lfloor(a+z+q)/2\rfloor. \tag{8}
+\widehat q=\lfloor(a+z+q)/2\rfloor. \qquad\text{(8)}
 ```
 
 Retain only edges whose complete projection is one of (4). This loses
@@ -193,7 +193,7 @@ S-8j\ge0,\quad4(S-8j)+C\ge0,
 ```
 
 ```math
-8-(S-8j)\ge0,\quad4\bigl(8-(S-8j)\bigr)-C>0. \tag{9}
+8-(S-8j)\ge0,\quad4\bigl(8-(S-8j)\bigr)-C>0. \qquad\text{(9)}
 ```
 
 These four inequalities imply
@@ -233,13 +233,13 @@ blocks of a returning family. A family must extend coherently to every
 larger fixed local width. From the last table the one-layer projection is
 
 ```math
-(A,B,C,D,E,F)\longmapsto(A,A,B,E,F,F). \tag{10}
+(A,B,C,D,E,F)\longmapsto(A,A,B,E,F,F). \qquad\text{(10)}
 ```
 
 Two layers give
 
 ```math
-(A,B,C,D,E,F)\longmapsto(A,A,A,F,F,F). \tag{11}
+(A,B,C,D,E,F)\longmapsto(A,A,A,F,F,F). \qquad\text{(11)}
 ```
 
 Fix any $m\ge4$. Choose the family parameter large enough that every
@@ -304,7 +304,7 @@ binary upper bound $g\le4p/5$ gives
 
 ```math
 2\left\lceil\frac{15s}{4}\right\rceil
-\le p\le12s-2,\qquad p\text{ even}. \tag{12}
+\le p\le12s-2,\qquad p\text{ even}. \qquad\text{(12)}
 ```
 
 For $s=1$, the remaining first targets are precisely $(p,g)=(8,6)$ and

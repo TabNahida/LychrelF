@@ -60,13 +60,13 @@ P(q)=Hq^2+(D+fq)q+(C+eq)
 ```
 
 is a valid decomposition into a canonical high block and two k-digit
-low blocks. Let $h=\operatorname{len}_b(H)$, and define
+low blocks. Let $h=\mathrm{len}_b(H)$, and define
 
 ```math
 \sigma_b(x)=
 \begin{cases}
-R_b(x)/b^{\operatorname{len}_b(x)},&x\ge0,\\
-1-R_b(-x-1)/b^{\operatorname{len}_b(-x-1)},&x<0,
+R_b(x)/b^{\mathrm{len}_b(x)},&x\ge0,\\
+1-R_b(-x-1)/b^{\mathrm{len}_b(-x-1)},&x<0,
 \end{cases}
 ```
 
@@ -75,7 +75,7 @@ of each low block gives
 
 ```math
 R_b(P(q))=b^h\sigma_b(C)q^2+
-b^h(\sigma_b(D)-e)q+R_b(H)-b^hf. \tag{1}
+b^h(\sigma_b(D)-e)q+R_b(H)-b^hf. \qquad\text{(1)}
 ```
 
 The module stores the two borrow bits, D, H, h, the input and reversal
@@ -101,7 +101,7 @@ Suppose a coefficient denominator requires replacing the current q by
 $b^tQ$. Every saved phase and every saved reversal is transformed by
 
 ```math
-(A,B,C)\longmapsto(b^{2t}A,b^tB,C). \tag{2}
+(A,B,C)\longmapsto(b^{2t}A,b^tB,C). \qquad\text{(2)}
 ```
 
 Applying (2) only to the current phase would invalidate all earlier
@@ -124,7 +124,7 @@ $S_j$, together with its coefficients in the final common Q. If its
 derivation originally required $`k_j\ge K_j`$, its final requirement is
 
 ```math
-k\ge\max(0,K_j-(S-S_j)). \tag{3}
+k\ge\max(0,K_j-(S-S_j)). \qquad\text{(3)}
 ```
 
 Indeed, the original derivation parameter equals $k+(S-S_j)$.
@@ -176,7 +176,7 @@ positive integer g satisfies all three exact equations
 ```math
 A_{\mathrm{return}}=b^{2g}A_s,\qquad
 B_{\mathrm{return}}=b^gB_s,\qquad
-C_{\mathrm{return}}=C_s. \tag{4}
+C_{\mathrm{return}}=C_s. \qquad\text{(4)}
 ```
 
 Equality of constant terms, a partial boundary recurrence, or scaling just

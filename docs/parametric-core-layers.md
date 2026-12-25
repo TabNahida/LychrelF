@@ -52,7 +52,7 @@ All equations use the conventions of the original carry graph. For each
 pair of new h carries, set
 
 ```math
-S_y=p-h_L+bh'_L,\qquad \bar x=S_y+h'_R-bh_R. \tag{1}
+S_y=p-h_L+bh'_L,\qquad \bar x=S_y+h'_R-bh_R. \qquad\text{(1)}
 ```
 
 Intersect the domain with the digit bounds on the new high digit
@@ -74,9 +74,9 @@ choices for the new low e carry are
 
 ```math
 e'_L=e_R,
-\quad\hbox{or}\quad
-e'_L=1-e_R\ \hbox{on the exact subdomain }S_y=b-1
-\hbox{ when }e_L\ne e_R. \tag{2}
+\quad\text{or}\quad
+e'_L=1-e_R\ \text{on the exact subdomain }S_y=b-1
+\text{ when }e_L\ne e_R. \qquad\text{(2)}
 ```
 
 The ordinary choice is retained even on the exceptional subdomain.
@@ -86,7 +86,7 @@ No base interval is discarded by a heuristic about generic values.
 For each of the two possible $e'_R$, solve the sum equation:
 
 ```math
-f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t. \tag{3}
+f_L=\frac{S_y-e_L-e'_R+b(e'_L+e_R)}2-t. \qquad\text{(3)}
 ```
 
 Impose exact integrality and digit bounds on f_L, then reconstruct
@@ -117,14 +117,14 @@ to be a digit. The same paired-digit argument gives
 
 ```math
 c'_L=c_R,
-\quad\hbox{or}\quad
-c'_L=1-c_R\ \hbox{on }S_z=b-1\hbox{ when }c_L\ne c_R. \tag{4}
+\quad\text{or}\quad
+c'_L=1-c_R\ \text{on }S_z=b-1\text{ when }c_L\ne c_R. \qquad\text{(4)}
 ```
 
 For each new high c carry, solve
 
 ```math
-x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \tag{5}
+x=\frac{S_z-c_L-c'_R+b(c'_L+c_R)}2-\bar x. \qquad\text{(5)}
 ```
 
 Impose integrality and digit bounds, reconstruct z_L,z_R, and check
@@ -204,7 +204,7 @@ Its initial carry state is Q0. Its complete carry sequence is
 At the final odd center, the affine equation reduces exactly to
 
 ```math
-\frac{27026-b}{16384}=0. \tag{6}
+\frac{27026-b}{16384}=0. \qquad\text{(6)}
 ```
 
 The integer base lies in every preceding exact digit domain. The three
@@ -270,7 +270,7 @@ and iterate for j=0,...,4493:
 Then
 
 ```math
-U=[1,d_{4494},\ldots,d_0,13512]. \tag{7}
+U=[1,d_{4494},\ldots,d_0,13512]. \qquad\text{(7)}
 ```
 
 Its 4495 scalar encodings `2d_j+4e_j-c_j` are distinct, starting at
@@ -282,7 +282,7 @@ Set `u=value(U)`, `C=b^(a-1)`, `D=b^a`, and define
 
 ```math
 p=D+C-1-u,\qquad
-v=R_{a-1}((p-u-1)/b),\qquad t=v+R_a(u). \tag{8}
+v=R_{a-1}((p-u-1)/b),\qquad t=v+R_a(u). \qquad\text{(8)}
 ```
 
 The quotient is an integer in [0,C). The fixed-width words V,P,Q for
@@ -290,7 +290,7 @@ v,p,t have lengths a-1,a,a. Exact arithmetic verifies
 
 ```math
 p=u+1+bR(V),\quad t=v+R(U),\quad
-p+R(Q)+1=b(u+1),\quad R(P)+R(U)=D. \tag{9}
+p+R(Q)+1=b(u+1),\quad R(P)+R(U)=D. \qquad\text{(9)}
 ```
 
 The reversals here use those specified widths. The endpoint pairs are
@@ -302,7 +302,7 @@ For every integer k>=1 define
 \begin{aligned}
 A_k&=UM^kW0^kV,& H_k&=P0^{k-1}ZM^{k-1}Q,\\
 C_k&=UM^kF0^kV,& J_k&=P0^{k-1}YM^{k-1}Q.
-\end{aligned} \tag{10}
+\end{aligned} \qquad\text{(10)}
 ```
 
 For q=b^k, literal concatenation is polynomial arithmetic: appending
@@ -314,7 +314,7 @@ with o=0,-1 to (10), the four core equations and (9) give
 
 ```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow A_{k+1}. \tag{11}
+\longrightarrow A_{k+1}. \qquad\text{(11)}
 ```
 
 The independent literal validator constructs all eight value/reversal

@@ -12,7 +12,6 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/"build/release"
-CHECKPOINT = "results/one_run_checkpoint_verification.json"
 REFERENCE = "45c0a7e1795537237495476398fbc65dc23498c8"
 BASE = "https://github.com/TabNahida/LychrelF/blob/"+REFERENCE+"/docs/"
 GROWTH = ("LICENSE", "docs/two-pair-growth.md", "docs/growth-means.md",
@@ -286,25 +285,27 @@ def content_tag(paths):
 
 
 def source_paths():
-    data = json.loads((ROOT/CHECKPOINT).read_bytes())
-    paths = {CHECKPOINT: hashed((ROOT/CHECKPOINT).read_bytes())}
-    for key in ("inherited_non_overview_files_sha256", "new_files_sha256", "overview_documents_sha256"):
-        for path, digest in data[key].items():
-            parts = member(path).parts
-            check(parts[0] in ("docs", "formal", "lychrelf", "results", "scripts", "tests")
-                  or path in ("README.md", "CMakeLists.txt", ".gitignore", "LICENSE", "pyproject.toml"),
-                  "outside source directories")
-            check(path not in paths and (ROOT/path).resolve() == ROOT/path, "unexpected source path")
-            paths[path] = digest
-    check(len(paths) == data["inventory_size_excluding_this_manifest"]+1, "manifest size")
+    """Bind the current source tree without rewriting the historical research manifest."""
+    roots = ("docs", "formal", "lychrelf", "results", "scripts", "tests",
+             "README.md", "README.zh-CN.md", "xmake.lua", ".gitignore", "LICENSE", "pyproject.toml")
+    names = subprocess.check_output(["git", "ls-tree", "-rz", "--name-only", "HEAD", "--", *roots],
+                                    cwd=ROOT, text=True)
+    paths = {}
+    for name in names.removesuffix("\0").split("\0"):
+        path = ROOT/member(name)
+        check(path.resolve() == path and path.is_file(), "unexpected source path "+name)
+        paths[name] = hashed(path.read_bytes())
+    check("xmake.lua" in paths and "README.md" in paths, "incomplete source tree")
+    check(subprocess.run(["git", "diff", "--quiet", "HEAD", "--", *roots], cwd=ROOT).returncode == 0,
+          "tracked sources differ from HEAD")
     return paths
 
 
 def source_notes():
     return f"""# Local research snapshot
 
-This is a working-tree checkpoint. Its source inventory is given in
-{CHECKPOINT}. The [research entry point](README.md)
+This snapshot contains tracked project files listed in SHA256SUMS.
+The [research entry point](README.md) ([中文](README.zh-CN.md))
 links the theorems, computational scope and limitations. The public
 archive identified in [the status note](docs/submission-status.md)
 describes only the older revision named there. No publication or
@@ -312,9 +313,9 @@ identifier is implied for these files.
 
 ~~~sh
 sha256sum -c SHA256SUMS
-cmake -S . -B build/native -DCMAKE_BUILD_TYPE=Release
-cmake --build build/native --parallel 4
-ctest --test-dir build/native --output-on-failure
+xmake f -m release
+xmake -j4
+xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native
 python3 -B scripts/replay_ordinary.py --groups lean
 python3 -B scripts/replay_ordinary.py --groups catalogue_lean
@@ -384,9 +385,9 @@ def replay(archive, bundle, workers=1):
 
         run("sha256sum", "--quiet", "-c", "SHA256SUMS")
         if bundle == "source":
-            run("cmake", "-S", ".", "-B", "build/native", "-DCMAKE_BUILD_TYPE=Release")
-            run("cmake", "--build", "build/native", "--parallel", "4")
-            run("ctest", "--test-dir", "build/native", "--output-on-failure")
+            run("xmake", "f", "-m", "release")
+            run("xmake", "-j4")
+            run("xmake", "test")
             run(sys.executable, "-I", "-B", "scripts/replay_ordinary.py", "--bin-dir", "build/native")
             run(sys.executable, "-I", "-B", "scripts/replay_ordinary.py", "--groups",
                 "lean", "catalogue_lean", "--workers", str(workers))
@@ -422,7 +423,7 @@ def main():
         paths = source_paths()
         info = source_notes()
         paths["LOCAL-REPLAY.md"] = hashed(info)
-        archive = build(args.output, "LychrelF-research-"+paths[CHECKPOINT][:12], paths,
+        archive = build(args.output, "LychrelF-research-"+content_tag(paths), paths,
                         lambda path: info if path == "LOCAL-REPLAY.md" else (ROOT/path).read_bytes())
     elif args.bundle == "proofs":
         files = proof_files(args.artifacts)

@@ -37,7 +37,7 @@ satisfy
 
 ```math
 n,m\ge3,\qquad |n-m|\ge3,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad B\equiv n\pmod3.\tag{1}
+\qquad B\equiv n\pmod3.\qquad\text{(1)}
 ```
 
 These are necessary conditions only. The known origin (0,0,52866)
@@ -86,7 +86,7 @@ U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix},
 and its conic identity is
 
 ```math
-b_k^2-7a_kb_k+16a_k^2=S^2.\tag{2}
+b_k^2-7a_kb_k+16a_k^2=S^2.\qquad\text{(2)}
 ```
 
 For H=[[-3,-2],[2,-4]], `H^k=a_k H+b_k I`; taking determinants proves
@@ -110,14 +110,14 @@ direction by
 (A_{h+1},B_{h+1})=(B_h,-16A_h-7B_h),\\
 \mathcal E:&\quad (A_0,B_0)=F_0,\qquad
 (A_{h+1},B_{h+1})=(A_hU,B_hU).
-\end{aligned}\tag{3}
+\end{aligned}\qquad\text{(3)}
 ```
 
 For either X=C or X=D, take the corresponding rows r0,r1 of A_h,B_h.
 Then the coefficient on its entire offset line is
 
 ```math
-X_h(k)=a_k(r1\,v)+b_k(r0\,v).\tag{4}
+X_h(k)=a_k(r1\,v)+b_k(r0\,v).\qquad\text{(4)}
 ```
 
 For the terminal direction this is the m-recurrence based at m=h;
@@ -144,14 +144,14 @@ T = [16,   0,  0,   0,   0, 0]
 Formula (4) gives its coefficient row explicitly as
 
 ```math
-\ell_h=(0,r1_0,r0_0,r1_1,r1_2+r0_1,r0_2).\tag{5}
+\ell_h=(0,r1_0,r0_0,r1_1,r1_2+r0_1,r0_2).\qquad\text{(5)}
 ```
 
 Both C and D satisfy the same fourth-order recurrence at every fixed
 h in both directions:
 
 ```math
-X_h(k+4)=-11X_h(k+3)-36X_h(k+2)-2816X_h(k+1)-65536X_h(k).\tag{6}
+X_h(k+4)=-11X_h(k+3)-36X_h(k+2)-2816X_h(k+1)-65536X_h(k).\qquad\text{(6)}
 ```
 
 Here is an operator proof valid for arbitrary h. Set
@@ -187,14 +187,14 @@ where the coefficient arrays in ascending powers of x are
 \begin{aligned}
 u&=(c_2,c_4+7c_5),& v&=(c_0+c_5,c_1,c_3-16c_5),\\
 w&=(d_2,d_4+7d_5),& z&=(d_0+d_5,d_1,d_3-16d_5).
-\end{aligned}\tag{7}
+\end{aligned}\qquad\text{(7)}
 ```
 
 Construct the integer polynomials
 
 ```math
 F_h=wv-uz,\qquad
-G_h=v^2+7xvu+(16x^2-1)u^2.\tag{8}
+G_h=v^2+7xvu+(16x^2-1)u^2.\qquad\text{(8)}
 ```
 
 F_h vanishes by the two linear equations; G_h is the conic multiplied
@@ -209,7 +209,7 @@ Sylvester matrix gives integer polynomials A,B with
 Evaluating modulo C gives
 
 ```math
-C\mid R_h.\tag{9}
+C\mid R_h.\qquad\text{(9)}
 ```
 
 This implication holds over the composite residue ring. The factor

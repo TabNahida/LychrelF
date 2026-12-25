@@ -17,7 +17,7 @@ and put $M=b-1$. Let $\overline W$ denote digitwise complement to $M$.
 For any word $W$ and integer $n\ge0$, define
 
 ```math
-\mathcal B_n(W)=(W00\overline WMM)^nW. \tag{1}
+\mathcal B_n(W)=(W00\overline WMM)^nW. \qquad\text{(1)}
 ```
 
 Write $\mathcal C_b(W)$ for the exact return condition: both core-map
@@ -26,7 +26,7 @@ $MW0$. Then
 
 ```math
 \boxed{\mathcal C_b(\mathcal B_n(W))
-       \quad\Longleftrightarrow\quad\mathcal C_b(W).} \tag{2}
+       \quad\Longleftrightarrow\quad\mathcal C_b(W).} \qquad\text{(2)}
 ```
 
 The forward-preservation direction was proved earlier. The reverse
@@ -43,14 +43,14 @@ core will reduce to the empty word.
 
 ## 2. Exact scaling of the four intermediate expressions
 
-Let $`\ell=|W|`$, $B=b^\ell$, $w=\operatorname{val}(W)$, and define
+Let $`\ell=|W|`$, $B=b^\ell$, $w=\mathrm{val}(W)$, and define
 
 ```math
 \begin{aligned}
 r&=b^{2\ell+4}=b^4B^2, & T&=r-b^2B,\\
 S&=1+r+\cdots+r^{n-1}, & a&=1+TS,\\
 C&=b^2B^2-B, & D&=b^3B^2-bB.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 For $n=0$, set $S=0$. In every case $`a>0`$. Write $x$ for the value
@@ -58,7 +58,7 @@ of $X=\mathcal B_n(W)$, whose width is $d=\ell+n(2\ell+4)$.
 Using the block and reversal formulas for lift B gives
 
 ```math
-x=aw+CS,\qquad R_d(x)=aR_\ell(w)+TS. \tag{4}
+x=aw+CS,\qquad R_d(x)=aR_\ell(w)+TS. \qquad\text{(4)}
 ```
 
 Define the source expressions in their natural order:
@@ -69,7 +69,7 @@ z&=w+bR_\ell(w)+b-1-B,\\
 f&=z+1+R_{\ell+1}(z),\\
 y&=f+bR_{\ell+1}(f)+b-1-bB,\\
 g&=y+1+R_{\ell+2}(y).
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 A line using reversal is used only once its argument fits that stated
@@ -79,7 +79,7 @@ Successive substitution gives
 ```math
 \boxed{
 z_X=az+TS,\quad f_X=af+DS,\quad
-y_X=ay+TS,\quad g_X=ag+TS.} \tag{6}
+y_X=ay+TS,\quad g_X=ag+TS.} \qquad\text{(6)}
 ```
 
 The necessary reversal identities at the intermediate stages are
@@ -89,7 +89,7 @@ The necessary reversal identities at the intermediate stages are
 R_{d+1}(z_X)&=aR_{\ell+1}(z)+DS,\\
 R_{d+1}(f_X)&=aR_{\ell+1}(f)+TS,\\
 R_{d+2}(y_X)&=aR_{\ell+2}(y)+TS.
-\end{aligned} \tag{7}
+\end{aligned} \qquad\text{(7)}
 ```
 
 They follow from the valid fixed-width words
@@ -118,7 +118,7 @@ When $z\ge0$, the first word in (7) supplies the upper width bound
 for $z_X$ and justifies its reversal. At this point $f\ge1$, and
 
 ```math
-f_X-b^{d+1}=a(f-bB). \tag{8}
+f_X-b^{d+1}=a(f-bB). \qquad\text{(8)}
 ```
 
 Consequently $f_X$ has the required width if and only if $f$ does.
@@ -130,7 +130,7 @@ in (7) valid, so the second central reversal is now justified.
 Finally $g\ge1$, and the second image-width test is reflected by
 
 ```math
-g_X-b^{d+2}=a(g-b^2B). \tag{9}
+g_X-b^{d+2}=a(g-b^2B). \qquad\text{(9)}
 ```
 
 Equations (8)--(9) follow using $r^n=1+(r-1)S$ and
@@ -143,7 +143,7 @@ Let $E(w)=(b-1)bB+bw$ and $E(x)=(b-1)b^{d+1}+bx$ be the required
 return values. Equation (4) gives $E(x)=aE(w)+TS$. Therefore
 
 ```math
-\boxed{g_X-E(x)=a\bigl(g-E(w)\bigr).} \tag{10}
+\boxed{g_X-E(x)=a\bigl(g-E(w)\bigr).} \qquad\text{(10)}
 ```
 
 Since $`a>0`$, the return equality holds on one side exactly when it
@@ -159,7 +159,7 @@ be replaced by its strictly shorter source when $n\ge1$.
 Append two zeros and set $S_W=W00$. Equation (1) becomes
 
 ```math
-\mathcal B_n(W)00=(S_W\overline {S_W})^nS_W. \tag{11}
+\mathcal B_n(W)00=(S_W\overline {S_W})^nS_W. \qquad\text{(11)}
 ```
 
 This is an odd alternating power with exponent $2n+1$. Alternating
@@ -168,7 +168,7 @@ composing two such powers multiplies their odd exponents:
 
 ```math
 \boxed{\mathcal B_m(\mathcal B_n(W))
-       =\mathcal B_{2mn+m+n}(W).} \tag{12}
+       =\mathcal B_{2mn+m+n}(W).} \qquad\text{(12)}
 ```
 
 For example, two successive single-block lifts equal one four-block
@@ -176,7 +176,7 @@ lift. All lift-B compositions on a fixed source commute by (12).
 Their widths satisfy
 
 ```math
-|\mathcal B_n(W)|+2=(2n+1)(|W|+2). \tag{13}
+|\mathcal B_n(W)|+2=(2n+1)(|W|+2). \qquad\text{(13)}
 ```
 
 This identifies the redundant odd-factor directions in a search that
@@ -201,7 +201,7 @@ The shift by $`m=q|P|/2`$ is a shift by $`|P|/2`$ modulo $`|P|`$.
 It follows that
 
 ```math
-P=U\overline U,\qquad W00=(U\overline U)^{(q-1)/2}U. \tag{14}
+P=U\overline U,\qquad W00=(U\overline U)^{(q-1)/2}U. \qquad\text{(14)}
 ```
 
 Because $W00$ ends in two zeros, $U$ does too. A one-digit $U$
@@ -209,7 +209,7 @@ would make its last two alternating digits $M,0$, so $`|U|\ge2`$.
 Write $`U=W_0\,00`$. Then
 
 ```math
-\boxed{W=\mathcal B_{(q-1)/2}(W_0).} \tag{15}
+\boxed{W=\mathcal B_{(q-1)/2}(W_0).} \qquad\text{(15)}
 ```
 
 The unique ordinary primitive root $P$ determines $U$, $W_0$, and

@@ -1,6 +1,6 @@
 # First palindromes on the way to the seven-digit target
 
-Fix $b\ge2$ and $`T_b(n)=n+\operatorname{rev}_b(n)`$. Write
+Fix $b\ge2$ and $`T_b(n)=n+\mathrm{rev}_b(n)`$. Write
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
 E_b=\{n>0:T_b^a(n)=A_b\text{ for some }a\ge0\}.

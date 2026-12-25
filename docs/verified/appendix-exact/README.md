@@ -4,7 +4,7 @@
 
 Let $H(n,t)$ count palindromes at positive times through $t$, and let
 $H_0(n,t)$ also count the starting term. Iterate after every visit.
-The map is $T(n)=n+\operatorname{rev}_{10}(n)$ in decimal.
+The map is $T(n)=n+\mathrm{rev}_{10}(n)$ in decimal.
 
 For **every positive integer** `n`, [ExactRecords.lean](ExactRecords.lean)
 proves `FourPhase.Prefix.Exacts.classification`.

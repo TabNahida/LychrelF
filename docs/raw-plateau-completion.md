@@ -31,7 +31,7 @@ continuing raw map derived in
 
 ```math
 H=V+R_m(V)+1<b^m,\qquad
-  V'=H+R_m(H),\qquad F_b(W)=bV'+1.\tag{1}
+  V'=H+R_m(H),\qquad F_b(W)=bV'+1.\qquad\text{(1)}
 ```
 
 Here $H$ has fixed width $m$ and $V'$ has fixed width $m+1$, including a
@@ -41,13 +41,13 @@ specified by
 
 ```math
 a_0=1,\quad a_m=0,\qquad
- h_i+b a_{i+1}=v_i+v_{m-1-i}+a_i,\quad 0\le i<m,\tag{2}
+ h_i+b a_{i+1}=v_i+v_{m-1-i}+a_i,\quad 0\le i<m,\qquad\text{(2)}
 ```
 
 ```math
 c_0=0,\qquad
  v'_i+b c_{i+1}=h_i+h_{m-1-i}+c_i,\quad 0\le i<m,\qquad
- v'_m=c_m.\tag{3}
+ v'_m=c_m.\qquad\text{(3)}
 ```
 
 Equation (2) expresses ordinary addition with initial increment one;
@@ -59,7 +59,7 @@ to the existence of an actual 11-step raw predecessor chain ending in
 the specified word.
 
 The search uses unsigned bit vectors of width
-$`k=\operatorname{bit\_length}(2b)`$. All digit and carry bounds are
+$`k=\mathrm{bit\_length}(2b)`$. All digit and carry bounds are
 explicit. Each side of (2) or (3) is between zero and $2b-1$, while
 $`2b-1<2^k`$. Consequently bit-vector addition and multiplication cannot
 wrap, and the equations are ordinary integer equalities. For base 1634,
@@ -69,7 +69,7 @@ there is no relaxed or sampled center condition.
 For the final compressed word put
 
 ```math
-s_i=v_i+v_{m-1-i}.\tag{4}
+s_i=v_i+v_{m-1-i}.\qquad\text{(4)}
 ```
 
 The completion query imposes $v_0=b-4$, $v_{m-1}=1$,
@@ -77,7 +77,7 @@ $`s_1=s_2=b-1`$, and either $`s_3>b-1`$ or $`s_3<b-1`$. It additionally fixes
 the four outer folded pairs of $W$ to
 
 ```math
-(1,1),\quad(1630,1630),\quad(3,3),\quad(1630,1631).\tag{5}
+(1,1),\quad(1630,1630),\quad(3,3),\quad(1630,1631).\qquad\text{(5)}
 ```
 
 All 11 preceding low-one words are solved simultaneously. The initial
@@ -143,19 +143,19 @@ the incoming bit unchanged. Therefore the innermost decisive sum among
 the first three layers sets
 
 ```math
-a_{m-1}=d=\mathbf1[s_3>b-1].\tag{6}
+a_{m-1}=d=\mathbf1[s_3>b-1].\qquad\text{(6)}
 ```
 
 Because $s_0=b-3$, the endpoint digits of $H$ are
 
 ```math
-h_0=s_0+1=b-2,\qquad h_{m-1}=s_0+d=b-3+d.\tag{7}
+h_0=s_0+1=b-2,\qquad h_{m-1}=s_0+d=b-3+d.\qquad\text{(7)}
 ```
 
 The compressed output's low digit is consequently
 
 ```math
-v'_0=(h_0+h_{m-1})\bmod b=b-5+d.\tag{8}
+v'_0=(h_0+h_{m-1})\bmod b=b-5+d.\qquad\text{(8)}
 ```
 
 Thus the two certified words give $v'_0=1630$ and $1629$, respectively.
@@ -166,7 +166,7 @@ Formally, define $B_4(W)$ as the ordered first four folded pairs
 $`(w_i,w_{|W|-1-i})`$, $`0\le i<4`$. On the class
 
 ```math
-\{W\in\mathcal P_{11}: |W|=19,\ (v_0,v_{17})=(1630,1)\},\tag{9}
+\{W\in\mathcal P_{11}: |W|=19,\ (v_0,v_{17})=(1630,1)\},\qquad\text{(9)}
 ```
 
 there is no function of $`(|W|,B_4(W))`$ that determines the next compressed
@@ -196,7 +196,7 @@ computes
 
 ```math
 Z=W+bR_n(W)+b-1-b^n,\qquad
- F_b(W)=Z+R_{n+1}(Z)+1,\tag{10}
+ F_b(W)=Z+R_{n+1}(Z)+1,\qquad\text{(10)}
 ```
 
 checks both width bounds, and compares every output digit. It separately

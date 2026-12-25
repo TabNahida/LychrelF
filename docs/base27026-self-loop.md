@@ -20,20 +20,20 @@ where
 
 ```math
 C_{n+3}=-3C_{n+2}+12C_{n+1}+64C_n,\qquad
-(C_0,C_1,C_2)=(-1,-39593,81327).\tag{1}
+(C_0,C_1,C_2)=(-1,-39593,81327).\qquad\text{(1)}
 ```
 
 Here n counts the inserted self-loop traversals. The center residual
 is `(C_n b + D_n)/(16384*4^n)`. We prove both target equations completely:
 
 ```math
-C_n=-1\iff n=0,\qquad C_n\ne-2305\quad(n\ge0).\tag{2}
+C_n=-1\iff n=0,\qquad C_n\ne-2305\quad(n\ge0).\qquad\text{(2)}
 ```
 
 In fact the first statement follows from the stronger exact valuation
 
 ```math
-\boxed{v_3(C_n+1)=v_3(n)\quad\text{for every integer }n>0.}\tag{3}
+\boxed{v_3(C_n+1)=v_3(n)\quad\text{for every integer }n>0.}\qquad\text{(3)}
 ```
 
 No finite search cutoff is used in (2) or (3). The conclusion applies
@@ -70,7 +70,7 @@ and ell an integer row. Suppose `ell B v` is a unit modulo p. Then for
 every integer m > 0,
 
 ```math
-v_p\!\left(\ell((I+pB)^m-I)v\right)=1+v_p(m).\tag{4}
+v_p\!\left(\ell((I+pB)^m-I)v\right)=1+v_p(m).\qquad\text{(4)}
 ```
 
 Indeed the matrix binomial theorem, valid because I commutes with B,
@@ -106,7 +106,7 @@ Modulo three, T is the cyclic permutation matrix of order three.
 The initial state reduces to `(2,1,0)`, so
 
 ```math
-C_n+1\not\equiv0\pmod3\quad\text{if }3\nmid n.\tag{5}
+C_n+1\not\equiv0\pmod3\quad\text{if }3\nmid n.\qquad\text{(5)}
 ```
 
 Direct integer multiplication gives the exact identity
@@ -115,13 +115,13 @@ Direct integer multiplication gives the exact identity
 T^3=I+3B,\qquad
 B=\begin{pmatrix}
 21&4&-1\\-64&9&7\\448&20&-12
-\end{pmatrix}.\tag{6}
+\end{pmatrix}.\qquad\text{(6)}
 ```
 
 For `ell=(1,0,0)` and `v=(-1,-39593,81327)^T`,
 
 ```math
-\ell Bv=21(-1)+4(-39593)-81327=-239720\equiv1\pmod3.\tag{7}
+\ell Bv=21(-1)+4(-39593)-81327=-239720\equiv1\pmod3.\qquad\text{(7)}
 ```
 
 If `n=3m>0`, then

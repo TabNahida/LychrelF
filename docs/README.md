@@ -1,5 +1,7 @@
 # LychrelF research guide
 
+**English** · [简体中文](README.zh-CN.md)
+
 [Find Lychrel Number](../README.md) · **Tab Ye** · Preliminary results
 
 A finite search can find a palindrome. To certify a Lychrel number we

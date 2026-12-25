@@ -83,7 +83,7 @@ H=h-5uc,\quad B_0=6^d,\qquad D=5hd.
 
 Say a transition from a width-$`m`$ middle $U$ to $V$ fits if
 ```math
-|V|=m+u-d,\qquad S(U)+c=H6^m+B_0[V]+D. \tag{1}
+|V|=m+u-d,\qquad S(U)+c=H6^m+B_0[V]+D. \qquad\text{(1)}
 ```
 Here $V$ excludes the extra pair added on phase $3\bmod4$.
 
@@ -107,7 +107,7 @@ S(xUy)=([x]+[y^*])t6^m+tS(U)+[y]+[x^*]
 reduces the assertion to the two equalities
 ```math
 [x]+[y^*]+H=Ht+6^u[X],\qquad
-[y]+[x^*]+t(D-c)+c=B_0[Y]+D. \tag{2}
+[y]+[x^*]+t(D-c)+c=B_0[Y]+D. \qquad\text{(2)}
 ```
 The block table satisfies both. For example, the transition
 033/533 to 412/304 has $c=1$, $H=D=0$. The first equality is
@@ -121,7 +121,7 @@ whose left and right values are $5c,5h$. When $d=0$ it is $V$ alone.
 Expanding the ordinary sum gives
 ```math
 [x]+[y^*]+H=6^u(B_0[X]+5cd),\qquad
-[y]+[x^*]-ct=[Y]. \tag{3}
+[y]+[x^*]-ct=[Y]. \qquad\text{(3)}
 ```
 The last two columns of the table satisfy (3). This finishes the step
 and proves the return. The [integer verifier](../scripts/verify_base6_orbits.py)

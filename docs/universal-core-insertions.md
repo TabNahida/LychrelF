@@ -28,7 +28,7 @@ z&=w+bw^*+M-B,\\
 f&=z+z^*+1,\\
 y&=f+bf^*+M-bB,\\
 y+y^*+1&=MbB+bw.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 After these four arithmetic operations the returned core is $G=MW0$.
@@ -41,7 +41,7 @@ definition. Define
 \begin{aligned}
 I(W)&=W0\overline F M\,F0\overline F M\,W,\\
 II(W)&=W00\overline W M\,F0\overline W MM\,W.
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 The notation includes the uniquely determined source chain, not just a
@@ -81,8 +81,8 @@ specified width.
 For a word $C$, store the triple
 
 ```math
-(v_C,r_C,p_C)=(\operatorname{val}(C),
-                 \operatorname{val}(C^{\rm rev}),b^{|C|}).
+(v_C,r_C,p_C)=(\mathrm{val}(C),
+                 \mathrm{val}(C^{\mathrm{rev}}),b^{|C|}).
 ```
 
 Concatenation and complement obey
@@ -93,7 +93,7 @@ Concatenation and complement obey
   &=(v_Ap_B+v_B,\ r_Bp_A+r_A,\ p_Ap_B),\\
 (v_{\overline A},r_{\overline A},p_{\overline A})
   &=(p_A-1-v_A,\ p_A-1-r_A,\ p_A).
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 These identities apply to zero digits, maximum digits, and words with
@@ -110,7 +110,7 @@ E_1&=z-w-bw^*-M+B,\\
 E_2&=f-z-z^*-1,\\
 E_3&=y-f-bf^*-M+bB,\\
 E_4&=y+y^*+1-MbB-bw.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 They vanish on precisely the four source equations (1). Let $`v_i,r_i`$
@@ -122,7 +122,7 @@ be the values and reversals of the new phase words, and set
 \Delta_1&=v_1+r_1+1-v_2,\\
 \Delta_2&=v_2+br_2+M-b^{N+1}-v_3,\\
 \Delta_3&=v_3+r_3+1-Mb^{N+1}-bv_0.
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 The powers in (5) are $b^N=b^7B^5$ and $b^{N+1}=b^8B^5$.
@@ -174,7 +174,7 @@ Substitution into (5) gives the exact polynomial identities
 \Delta_1&=-\rho E_2-\eta E_4,\\
 \Delta_2&=b\eta E_1-\rho E_3,\\
 \Delta_3&=b\eta E_2+\rho E_4.
-\end{aligned}} \tag{6}
+\end{aligned}} \qquad\text{(6)}
 ```
 
 For an explicit first-row check,
@@ -239,7 +239,7 @@ With the same defects and residuals as (4)--(5), these expressions give
 \Delta_1&=-\delta E_2+\iota E_4,\\
 \Delta_2&=-b\iota E_1-\delta E_3,\\
 \Delta_3&=-b\iota E_2+\delta E_4.
-\end{aligned}} \tag{7}
+\end{aligned}} \qquad\text{(7)}
 ```
 
 Equations (6) and (7) are identities in the free integer polynomial
@@ -270,7 +270,7 @@ of $n$ choices, the core widths obey
 
 ```math
 \ell_{n+1}=5\ell_n+7,\qquad
-4\ell_n+7=5^n(4\ell_0+7). \tag{8}
+4\ell_n+7=5^n(4\ell_0+7). \qquad\text{(8)}
 ```
 
 This produces unbounded widths from each existing source. It does not

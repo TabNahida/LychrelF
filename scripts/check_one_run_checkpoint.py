@@ -54,7 +54,7 @@ def hashes(names):
 def new_sources():
     fresh = inventory()-prior()
     return hashes(f for f in fresh if f.endswith((".py", ".cpp", ".hpp", ".lean"))
-                  or f == "CMakeLists.txt")
+                  or f == "xmake.lua")
 
 
 def test_summary(text, inputs):
@@ -169,7 +169,7 @@ def expected():
     additions = names-old
     check_text(additions | OVERVIEWS)
     for f in additions:
-        if f.endswith((".lean", ".hpp")) or f == "CMakeLists.txt":
+        if f.endswith((".lean", ".hpp")) or f == "xmake.lua":
             check(not re.search(r"[ \t]+$", (ROOT/f).read_text(), re.M), f)
     subprocess.run(["git", "diff", "--check"], cwd=ROOT, check=True)
     count = preserve(read(BASELINE))

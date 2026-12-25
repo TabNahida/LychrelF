@@ -41,7 +41,7 @@ Assume $b\ge3$ and retain all fixed-width leading zeros. The raw map is
 
 ```math
 Z=W+bR_n(W)+b-1-b^n,\qquad
-F_b(W)=Z+R_{n+1}(Z)+1,\tag{1}
+F_b(W)=Z+R_{n+1}(Z)+1,\qquad\text{(1)}
 ```
 
 with both intermediate values required to fit width $n+1$. Let
@@ -49,7 +49,7 @@ $\mathcal P_0$ be all nonempty words ending in one, and let
 
 ```math
 \mathcal P_{d+1}=\{F_b(W):W\in\mathcal P_d,
-                                  \ F_b(W)\equiv1\pmod b\}.\tag{2}
+                                  \ F_b(W)\equiv1\pmod b\}.\qquad\text{(2)}
 ```
 
 No padding is inserted or removed. Each predecessor has exactly one
@@ -60,14 +60,14 @@ center conditions were derived in
 For depth $d\ge2$, an interior recognizer state is
 
 ```math
-q=(\alpha,\beta,S),\tag{3}
+q=(\alpha,\beta,S),\qquad\text{(3)}
 ```
 
 where $\alpha,\beta$ are the common second-addition carries and $S$
 is a finite subset of raw sources. Each noninitial source has the form
 
 ```math
-r=(x,a,c,p).\tag{4}
+r=(x,a,c,p).\qquad\text{(4)}
 ```
 
 Here $x$ is a delayed low digit of the predecessor, $a,c$ are the
@@ -96,7 +96,7 @@ has an unconsumed low digit $x$. Exactly one of the following must hold:
    $(x,y)$ for some legal high digit $y$. Its recognizer must have a
    nonrejecting transition
 
-   $$p'=\operatorname{step}_{d-1}(x,y,p),\tag{5}$$
+   $$p'=\mathrm{step}_{d-1}(x,y,p),\qquad\text{(5)}$$
 
    and $\mathcal C_{d-1}(p')$ must be nonempty.
 
@@ -119,7 +119,7 @@ new carry bits $`U,V\in\{0,1\}`$ and keep legal digits satisfying
 
 ```math
 y=x-u-bv+V+bU,\qquad
-0\le x-u+bU\le2b-2.\tag{6}
+0\le x-u+bU\le2b-2.\qquad\text{(6)}
 ```
 
 At the predecessor's initial sentinel, the complete set is $(0,1)$
@@ -137,14 +137,14 @@ Define the reduction $T_d(q)$ as follows.
   raw source `None` unchanged.
 * For a source (4), first replace its child by
 
-  $$\bar p=T_{d-1}(p).\tag{7}$$
+  $$\bar p=T_{d-1}(p).\qquad\text{(7)}$$
 
   If this is `DEAD`, discard the source.
 * Otherwise retain the source, with $p$ replaced by $\bar p$, if
   `center(x, p_bar)` accepts, or if some high from (6) gives a
   nonrejecting lower transition $p'$ with
 
-  $$T_{d-1}(p')\ne\mathrm{DEAD}.\tag{8}$$
+  $$T_{d-1}(p')\ne\mathrm{DEAD}.\qquad\text{(8)}$$
 
   Discard it if neither alternative holds.
 * Retain the same outer carries. If no raw sources remain, return
@@ -160,7 +160,7 @@ bound or an assumed termination property of an orbit.
 $\mathcal C_d(q)=\varnothing$. Otherwise
 
 ```math
-\mathcal C_d(T_d(q))=\mathcal C_d(q).\tag{9}
+\mathcal C_d(T_d(q))=\mathcal C_d(q).\qquad\text{(9)}
 ```
 
 Proof is by induction on $d$. The unchanged base and initial states
@@ -195,14 +195,14 @@ Write $W=bV+1$, with $`|V|=m`$, and suppose the compressed endpoints are
 $`(v_0,v_{m-1})=(b-4,1)`$. The first two folded pairs of $W$ are
 
 ```math
-(1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\tag{10}
+(1,1),\qquad (b-4,h),\quad h\in\{b-4,b-3\}.\qquad\text{(10)}
 ```
 
 The graph state remains $(h,q)$, where $q$ now includes the sound
 reduction. Every critical edge reads
 
 ```math
-l=b-1-h\tag{11}
+l=b-1-h\qquad\text{(11)}
 ```
 
 and every legal matching high, then applies the exact transition and
@@ -229,7 +229,7 @@ drive is zero because the outer sum $s_0=b-3$ kills the initial carry.
 It can only have even compressed width, with
 
 ```math
-m\le2L+4.\tag{12}
+m\le2L+4.\qquad\text{(12)}
 ```
 
 Consequently the six-image base-1634 graph, with $L=9$, proves depth
@@ -248,7 +248,7 @@ raw predecessor before the `021` seed. If $W_t$ is the input state
 at step $t$ of a continuing last-one `021` prefix, then
 
 ```math
-W_t\in\mathcal P_{t+1}.\tag{13}
+W_t\in\mathcal P_{t+1}.\qquad\text{(13)}
 ```
 
 Thus the six-image theorem applies for $t\ge5$ and the eleven-image

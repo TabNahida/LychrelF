@@ -352,7 +352,7 @@ this note's phases are
 
 ```math
 (A_k,H_k,D_k,Q_{k,1})
-=(C_k^{\rm binary},D_k^{\rm binary},A_{k+1}^{\rm binary},B_{k+1}^{\rm binary}).
+=(C_k^{\mathrm{binary}},D_k^{\mathrm{binary}},A_{k+1}^{\mathrm{binary}},B_{k+1}^{\mathrm{binary}}).
 ```
 
 For example, $k=2$ gives the exact decimal values

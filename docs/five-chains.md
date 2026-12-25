@@ -1,6 +1,6 @@
 # A doubling coordinate for five-digit ancestors
 
-For $b\ge2$, put $`T_b(n)=n+\operatorname{rev}_b(n)`$ and
+For $b\ge2$, put $`T_b(n)=n+\mathrm{rev}_b(n)`$ and
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
 ```
@@ -180,8 +180,8 @@ of the chains.
   [carry inversion](six-ancestors.md#inverse-search).
 
 ~~~sh
-cmake -S . -B build/native -DCMAKE_BUILD_TYPE=Release
-cmake --build build/native --target five_chains short_ancestors
+xmake build five_chains
+xmake build short_ancestors
 printf '10 0\n7 1\n10 2 27972\n' | build/native/five_chains
 python3 -B scripts/verify_five_chains.py --bin-dir build/native
 ~~~

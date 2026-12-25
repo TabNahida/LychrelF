@@ -40,24 +40,24 @@ leading zeros in those suffix words. The outer equations are
 
 ```math
 \begin{aligned}
-p&=u+1+b\operatorname{rev}_{b,a-1}(v),\\
-t&=v+\operatorname{rev}_{b,a}(u),\\
-p+\operatorname{rev}_{b,a}(t)+1&=b(u+1),\\
-\operatorname{rev}_{b,a}(p)+\operatorname{rev}_{b,a}(u)&=D.
-\end{aligned} \tag{1}
+p&=u+1+b\mathrm{rev}_{b,a-1}(v),\\
+t&=v+\mathrm{rev}_{b,a}(u),\\
+p+\mathrm{rev}_{b,a}(t)+1&=b(u+1),\\
+\mathrm{rev}_{b,a}(p)+\mathrm{rev}_{b,a}(u)&=D.
+\end{aligned} \qquad\text{(1)}
 ```
 
 The domain is $`C\le u,p<D`$, $`0\le v<C`$, and $`0\le t<D`$.
 As established by digit complementation in the preceding note,
 
 ```math
-p=D+C-1-u. \tag{2}
+p=D+C-1-u. \qquad\text{(2)}
 ```
 
 Substituting this into the third equation gives
 
 ```math
-\operatorname{rev}_{b,a}(t)=(b+1)u+b-D-C. \tag{3}
+\mathrm{rev}_{b,a}(t)=(b+1)u+b-D-C. \qquad\text{(3)}
 ```
 
 Its value is less than $D$, so
@@ -74,11 +74,11 @@ It suffices to recognize the following three integer equations, with their
 stated widths:
 
 ```math
-\begin{align}
-2u+b\operatorname{rev}_{b,a-1}(v)&=D+C-2, \tag{4}\\
-t&=v+\operatorname{rev}_{b,a}(u), \tag{5}\\
-(b+1)u-\operatorname{rev}_{b,a}(t)&=D+C-b. \tag{6}
-\end{align}
+\begin{aligned}
+2u+b\mathrm{rev}_{b,a-1}(v)&=D+C-2, \qquad\text{(4)}\\
+t&=v+\mathrm{rev}_{b,a}(u), \qquad\text{(5)}\\
+(b+1)u-\mathrm{rev}_{b,a}(t)&=D+C-b. \qquad\text{(6)}
+\end{aligned}
 ```
 
 Once these hold and $U$ begins with one, define $p$ by (2). It is canonical,
@@ -115,7 +115,7 @@ significant column, $b-1$ in the middle columns, and $b-2$ at the last
 column. Thus
 
 ```math
-2A_j+B_j+E_{j+1}=R_j+bE_j, \tag{7}
+2A_j+B_j+E_{j+1}=R_j+bE_j, \qquad\text{(7)}
 ```
 
 where
@@ -137,7 +137,7 @@ $t$. Its input width and output width are both $a$, so $`d_0=d_a=0`$.
 With the aligned directions above, its columns are simply
 
 ```math
-B_j+A_j+d_j=Q_j+bd_{j+1}. \tag{8}
+B_j+A_j+d_j=Q_j+bd_{j+1}. \qquad\text{(8)}
 ```
 
 ### 2.3. Signed carries for equation (6)
@@ -146,7 +146,7 @@ Let $u_i$ be the least-first digits of $u$, with $`u_{-1}=u_a=0`$.
 Equation (6) has column relation
 
 ```math
-u_i+u_{i-1}-Q_{a-1-i}+f_i=K_i+bf_{i+1}. \tag{9}
+u_i+u_{i-1}-Q_{a-1-i}+f_i=K_i+bf_{i+1}. \qquad\text{(9)}
 ```
 
 Here $K_i$ are the digits of $D+C-b$. The boundary conditions are
@@ -168,7 +168,7 @@ are $b-1$, and its final digit is zero. Taking $A_a=0$, equation (9)
 becomes
 
 ```math
-A_j+A_{j+1}-Q_j+F_{j+1}=S_j+bF_j, \tag{10}
+A_j+A_{j+1}-Q_j+F_{j+1}=S_j+bF_j, \qquad\text{(10)}
 ```
 
 where $`S_0=S_{a-1}=0`$ and $S_j=b-1$ in the middle.
@@ -210,7 +210,7 @@ $0=bF+d$, which, within the carry ranges, requires $F=d=0$.
 Equation (7) then becomes
 
 ```math
-2A=b-2+bE. \tag{11}
+2A=b-2+bE. \qquad\text{(11)}
 ```
 
 Consequently the accepting states are precisely

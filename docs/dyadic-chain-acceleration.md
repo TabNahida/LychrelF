@@ -11,14 +11,14 @@ Let `f(b)=8b^2+29b+38` and let beta be its unique 2-adic integer root.
 For every n>=0, the exact legal domain is
 
 ```math
-\boxed{b\ge2,\qquad b\equiv\beta\pmod{2^{2n+4}}.} \tag{1}
+\boxed{b\ge2,\qquad b\equiv\beta\pmod{2^{2n+4}}.} \qquad\text{(1)}
 ```
 
 For an integer base `b=2 mod16`, the maximum number of legal loop
 repetitions is exactly
 
 ```math
-\boxed{N(b)=\left\lfloor{v_2(f(b))-4\over2}\right\rfloor.} \tag{2}
+\boxed{N(b)=\left\lfloor{v_2(f(b))-4\over2}\right\rfloor.} \qquad\text{(2)}
 ```
 
 Other bases cannot enter this particular boundary prefix. Neither
@@ -45,7 +45,7 @@ Direct multiplication gives `A^T Q A=Q`. At the actual initial state
 
 ```math
 z_0={1\over240}(-17b+2,22b+68),\qquad
-\boxed{Q(z_n)=Q(z_0)={f(b)\over120}.} \tag{3}
+\boxed{Q(z_n)=Q(z_0)={f(b)\over120}.} \qquad\text{(3)}
 ```
 
 The earlier hierarchy used the invariant only for slopes as b varies.
@@ -58,7 +58,7 @@ base and every formal loop index. The inverse matrix of Q is
 |p-2c/15|&\le\sqrt{f(b)/450},\\
 |t-8c/15|&\le\sqrt{f(b)/450},\\
 |p+p'-4c/15|&\le\sqrt{f(b)/1800}.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 For the last row the centered functional is `z_1/4-z_2/2`.
@@ -81,7 +81,7 @@ All comparison right sides before squaring are nonnegative, and those
 used for strict bounds are positive. Thus, at every formal state,
 
 ```math
--1<p<b-1,\qquad 0\le t<b,\qquad 0\le p+p'<b-1. \tag{5}
+-1<p<b-1,\qquad 0\le t<b,\qquad 0\le p+p'<b-1. \qquad\text{(5)}
 ```
 
 The loop's complete digit list is
@@ -141,7 +141,7 @@ Let `M=[[-3,-2],[2,-4]]` and `s=4^n`. Then
 ```math
 \binom{p_n}{t_n}
 =\binom{2c/15}{8c/15}
- +{M^n\binom{-17b+2}{22b+68}\over240s}. \tag{6}
+ +{M^n\binom{-17b+2}{22b+68}\over240s}. \qquad\text{(6)}
 ```
 
 Binary exponentiation evaluates M^n in `O(log(n+1))` integer matrix
@@ -156,7 +156,7 @@ If `M^n=[[a,h],[j,d]]`, the canonical coefficient tuple for
 \begin{aligned}
 P_n&=(32s-17a+22h)/15,&Q_n&=(-32s+2a+68h)/15,\\
 R_n&=(128s-17j+22d)/30,&S_n&=(-128s+2j+68d)/30.
-\end{aligned} \tag{7}
+\end{aligned} \qquad\text{(7)}
 ```
 
 These quotients are integral because (6) is exactly the original
@@ -164,7 +164,7 @@ coefficient recurrence with its initial data. That recurrence also
 proves P_n odd. Consequently
 
 ```math
-r_n=-Q_n P_n^{-1}\pmod{16s} \tag{8}
+r_n=-Q_n P_n^{-1}\pmod{16s} \qquad\text{(8)}
 ```
 
 computes the unique legal residue directly, without successive Hensel
@@ -187,7 +187,7 @@ digit-domain test particularly simple:
 
 ```math
 \boxed{h\in\{0,1\},\ h\le L_0;\qquad
-f\in\{0,1\},\ f\le b-1-F.} \tag{9}
+f\in\{0,1\},\ f\le b-1-F.} \qquad\text{(9)}
 ```
 
 All other digit constraints hold automatically, and `L_0>=0, 0<=F<b`.
@@ -245,14 +245,14 @@ Indeed, an odd center requires `p=4t-2c`. In centered coordinates this
 is `z_1=4z_2`, so `Q(z)=60z_2^2`. Combining with (3) gives
 
 ```math
-f(b)=32(15t-8c)^2. \tag{10}
+f(b)=32(15t-8c)^2. \qquad\text{(10)}
 ```
 
 An even center requires the next carries to be the self-loop and
 `7p+2t=2c`. Its centered line is `2z_2=-7z_1`, so instead
 
 ```math
-f(b)=32(15p-2c)^2. \tag{11}
+f(b)=32(15p-2c)^2. \qquad\text{(11)}
 ```
 
 In either case an integer k satisfies `8b^2+29b+38=32k^2`.
@@ -283,7 +283,7 @@ For any bound B>=2, the number of bases through B supporting n loops is
 zero when B<r_n, and otherwise
 
 ```math
-\left\lfloor{B-r_n\over2^{2n+4}}\right\rfloor+1. \tag{12}
+\left\lfloor{B-r_n\over2^{2n+4}}\right\rfloor+1. \qquad\text{(12)}
 ```
 
 Thus D_n has natural density `1/2^(2n+4)` among all positive bases.

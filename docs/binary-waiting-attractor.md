@@ -7,7 +7,7 @@ fixed widths and leading zeros retained. The complete set of normalized
 middles satisfying
 
 ```math
-G^2(M)=E(M) \tag{1}
+G^2(M)=E(M) \qquad\text{(1)}
 ```
 
 has a **48-state deterministic automaton in the folded pair encoding**.
@@ -33,7 +33,7 @@ For any `r >= 0` and any sequence `a_1,...,a_r` in `{0,1}`, the middle
 
 ```math
 \boxed{M(a_1,\ldots,a_r)
- =1H_{a_1}\cdots H_{a_r}\,0\,(1010000)^r1} \tag{2}
+ =1H_{a_1}\cdots H_{a_r}\,0\,(1010000)^r1} \qquad\text{(2)}
 ```
 
 has width `14r+3` and satisfies (1). Consequently there are at least
@@ -59,7 +59,7 @@ U=M+R_m(M)-C,\qquad V=U+R_m(U)+1.
 A waiting loop is defined exactly when `U>=0` and `V<C`; its output is
 
 ```math
-G(M,m)=(C+V,m+1). \tag{3}
+G(M,m)=(C+V,m+1). \qquad\text{(3)}
 ```
 
 The [waiting-loop proof](binary-waiting-loops.md) establishes
@@ -96,13 +96,13 @@ its value, `ell` for its width, and `b=2^ell`, the exact conjugacy is
 
 ```math
 z=x+2R_{\ell}(x)+1-b,\qquad
-F(x)=z+R_{\ell+1}(z)+1,\qquad G(1W)=1F(W). \tag{4}
+F(x)=z+R_{\ell+1}(z)+1,\qquad G(1W)=1F(W). \qquad\text{(4)}
 ```
 
 Definedness requires `0<=z,F(x)<2b`. Equation (1) is thus equivalent to
 
 ```math
-F(F(W))=1W0, \tag{5}
+F(F(W))=1W0, \qquad\text{(5)}
 ```
 
 with both intermediate width constraints retained. An empty `W` cannot
@@ -113,7 +113,7 @@ Finally, (1) and padding commutation imply inductively
 
 ```math
 G^{2j}(M)=E^j(M),\qquad
-G^{2j+1}(M)=E^j(G(M)),\quad j\ge0. \tag{6}
+G^{2j+1}(M)=E^j(G(M)),\quad j\ge0. \qquad\text{(6)}
 ```
 
 All these maps are defined. At the fixed exterior `K_w`, `w>=3`, the

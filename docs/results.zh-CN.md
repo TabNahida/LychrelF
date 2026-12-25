@@ -1,0 +1,84 @@
+# 研究成果与证明
+
+[English](results.md) · **简体中文**
+
+[项目首页](../README.zh-CN.md) · [研究导航](README.zh-CN.md) · [验证指南](verified/README.zh-CN.md)
+
+[进制表](bases.zh-CN.md)标出了 Tab Ye 在 LychrelF 中找到的实例和已有工作的关系。这里按数学问题整理命题、适用条件、证明和复现方法。
+
+## 形式化证明与计算证书
+
+[验证指南](verified/README.zh-CN.md)汇集 Lean 源码、C++20 搜索、独立 Python 核查、证明导出文件及日志。基础研究版本为 [da9da84](https://github.com/TabNahida/LychrelF/commit/da9da84de4bebf6241cdb3a88b85be5a00175b89)，附录还收录了后续结果。
+
+- **十进制回文出现时间**。遇到回文后继续迭代。从第 1 步计数时，第十二次回文最早出现在第 53 步。计入起点时，最早是第 52 步。[前十二次的分类表](verified/appendix-middle/README.md)列出达到各项最早时间的全部输入。[第十二次的完整判据](verified/appendix-exact/README.md)刻画了所有等号情形。
+- **频率上界**。对十进制的任意正整数，前 $t$ 次加法至多产生 $\lfloor(t+59)/7\rfloor$ 个回文。参见[最优加法常数](verified/appendix-seventh/README.md)与[对 196 的限制](verified/appendix-orbit/README.md)。**196 是否会出现回文仍是开放问题。**
+- **一步回文与周期排除**。[一步判据](verified/appendix-hit/README.md)适用于任意进制及两种检查约定。[周期排除结果](verified/appendix-frontier/README.md)只适用于规定的单段增长模型。在四进制中，对 290 的[扩展检查](verified/appendix-290/README.md)覆盖 4,194,304 步，严格定义下的最小值仍未确定。
+
+使用 Python 3.11 或更高版本在仓库根目录执行 `python3 -I -B docs/verified/restore.py`，即可还原和核对研究包。重新运行证明内核的步骤见[验证指南](verified/README.zh-CN.md)。
+
+## 各进制中的利克瑞尔数
+
+下列结果针对普通正整数的实际反转相加轨道。满足严格定义的例子也都满足从第 1 步开始检查的定义。
+
+- **二进制与四进制**。按[从第 1 步检查的定义](positive-steps.zh-CN.md)，两者的最小正整数分别是 22 和 255，数值均以十进制书写。四进制的 $`255=[3,3,3,3]_4`$ 本身是回文。按严格定义，四进制最小值为 **290 或 318**。[扩展计算](verified/appendix-290/README.md)在 4,194,304 步内未见回文。对于 $b=2^m$， $m\ge1$，每位均为最大数字的 $b^\ell-1$（其中 $\ell\ge1$）在所有正步数都避开回文，当且仅当 $m\ge2$ 且 $\ell\ge4$。详见 [Lean 分类](../formal/Repdigits.lean)。
+- **三进制**。63 位起点 `381698223879930462812214215217`（十进制值）在 55 步后到达 $W(5)$。[初等证明](ternary-lychrel.zh-CN.md)验证 $T_3^{20}W(k)=W(k+6)$，并为每个阶段给出一对固定的不相等数位。[反向搜索](ordinary-ancestry.md)证明它是能避开回文并到达这个指定目标的最小起点。全局最小值仍未知。
+- **三进制与六进制**。在三个符号组成的字母表上，有限编码描述无穷多条两两不相交的正向轨道。[六进制的两族构造](base6-orbits.md)都在十二步后返回。[Lean 证明](../formal/CodedLychrel.lean)覆盖具体整数、三进制短起点和两族六进制轨道的分离。在位数分别为 $86+2n$ 和 $112+2n$ 时，[已验证的下界](formal-suite.md)分别给出至少 $1.136405^n/15$ 和 $1.618033^n$ 条不相交轨道。另见[与前人工作的对照](release-evidence.md)。
+- **所有 2 的幂进制**。当 $b=2^m$ 且 $m\ge1$ 时，[五位起点](power-entrance.md) $s=b^4+b^3-2$ 永远避开回文。第 $2+t$ 步的位数恰为 $7+\lfloor t/(m+1)\rfloor$。能够到达其第二次迭代值的正整数共有 $(3b^3-2b^2-3b+5)/3$ 个，含目标自身，最小者为 $s$。[Lean 计数证明](../formal/PowerCount.lean)给出了无重复枚举和成员判据。当且仅当进制是 2 的幂时，[七位目标没有回文前驱](even-entrance.md)。在十进制中，目标 1,098,900 连同自身共有 921 个正整数前驱，均在 13 步内出现回文。
+- **有限目录**。[目录数据](../results/ordinary_catalog.json)核验了 231 个见证，在 **209 个进制中各选择一个，其中 72 个是奇数进制**。200 个来自单段增长，另有六个来自成对增长（3、6、8、9、11、16），三个采用已有实例（2、17、26）。还复核了 4 和 11 进制的已有实例。[形式化目录](catalogue-lean.md)中每个选定起点的证明均经过 Lean 和 Nanoda 复查。
+- **四步返回**。[另外 13 个进制](bases.zh-CN.md#四步返回构造)各有明确的 $A_k$，对每个 $k\ge1$ 都满足 $T_b^4(A_k)=A_{k+1}$。证明逐一核对四个阶段的外围数位。其中[最长的起点](base4073906-shell-family.md)在 4073906 进制下有 1,583,958 位。
+
+## 七位目标的全部前驱
+
+令 $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$。允许经过回文后继续相加，也把 $A_b$ 自身计入前驱。对每个 $b\ge2$，[`FiveRoots.complete`](../formal/FiveRoots.lean) 都用数位和与整数方程分类了能到达目标的全部正整数。
+
+- [三位或四位前驱](mersenne-ancestors.md)存在当且仅当 $b=2^k-1$ 且 $k\ge2$。没有更短的前驱。
+- [五位前驱的各类](five-chains.md)组成互不相交的链。将数位记为 $`[u,v,w,p,q]_b`$，在链上从五位到五位的每一步中，坐标 $(2b^2-1)(u+q)+b(v+p)+w$ 都会翻倍。[六位表](six-ancestors.md)给出其余更长的真前驱。[精确计数](ancestor-counts.md)包括 2 的幂两侧的闭式公式。[独立核查](../results/inverse_interval.json)比较了截至 1,048,576 进制的 23,066,610 个类。
+- 这些路径若有[正步数下的第一次回文](entrance-times.md)，至迟在第 $\lceil\log_2 b\rceil+3$ 步出现。进制变化时，等待时间没有统一上界。在十进制中，正步数下的首次回文恰在抵达目标十步后出现。例如 27972 在两种约定下的首次回文时间分别为 0 和 13。
+- 按严格定义，所有前驱都避开回文的充要条件是进制为 2 的幂。若从第 1 步检查，充要条件变为 $b$ 是偶数，且 $A_b$ 本身在每一步都避开回文。
+
+~~~sh
+python3 -B scripts/verify_ternary.py
+python3 -B scripts/ordinary_catalog.py --base 3
+python3 -B scripts/ordinary_catalog.py
+~~~
+
+第二条命令按最高位在前的顺序打印精确数位，第三条检查所有返回与进入路径，包括同一进制的不同构造。数位哈希对应的输入用逗号分隔十进制数位，不含空格或末尾换行。
+
+## 搜索范围与界
+
+- **两段等速增长的周期串**。允许任意有限长度的两端和中心时，[周期普查](paired-periods.md)给出三进制最短周期 20、六进制最短周期 12，并排除了十进制中不超过 23 的所有这类周期。[时序图](temporal-center.md)排除了七进制中任意周期的严格交替溢出，还排除了其他进制中的一些溢出与进位组合。若溢出和中性区进位均交替，[全周期同余式](alternating-groups.md)排除 256 个进制同余类中的 199 个。剩下的奇数类只有模 256 余 9 的一类。
+- **位数增长**。令 $N=2^r$， $r\ge1$。当 $`8N^3-4N^2<b\le8N^3-3N^2`$ 时，[最外两对数位](two-pair-growth.md)给出所有正整数轨道的位数增长率下界 $1/(2r+3)$，包括遇到回文后继续的轨道。[Lean 源码](../formal/EndpointGrowth.lean)证明了有限时间的不等式。对二进制位数为 $D$ 的进制，若 $D\ge5$，[二进分层的推广](dyadic-growth.md)改进了其中 $2^{D-2}-2D+4$ 个进制的单对数位下界。[局部循环均值](growth-means.md)还给出十个小进制的独立界。
+- **轨道与算术张量几何**。[插入闭游走](paired-orbits.md)用于数不相交的轨道，[原像计数](paired-preimages.md)则允许轨道合并。[2 的幂进制的原像](power-of-two-preimages.md)导出精确的[切分秩](atg-carry-cuts.md)与[近似代价](atg-entropy.md)，也覆盖[有序数位对](atg-digit-entropy.md)。对[五位前驱张量](entrance-tensor.md)，任意偶数进制中自然切分的秩为 $b(b-1)$。若 $b=2^m$，镜像配对切分的秩为 $m$。相对 Frobenius 误差为 $1/2$ 时，两者所需的最小实矩阵秩分别至少为 $b^2/2$ 和恰为 1。[六位张量](six-cuts.md)的十种均衡切分均有精确公式。即使允许一半相对误差，自然切分与最佳配对切分的代价仍分别为 $\Theta(b^3)$ 和 $\Theta(b)$。轨道编码另见[精确秩](orbit-tensor.md)和[谱熵](orbit-entropy.md)。这些结论针对指定的成员关系表，不能推出一般搜索时间下界。
+
+[构建与核验指南](native-search.zh-CN.md)说明如何复现计算。[归档记录](submission-status.md)列出两个公开快照。
+
+## 200 个进制中的单段增长
+
+[单段增长目录](ordinary-one-run-families.md)在 **200 个不同进制**中给出利克瑞尔数的无穷族，其中 **68 个为奇数进制**。以 **4501 进制**为例，在下列两行之间插入 $k$ 个数位 1500。
+
+    35 3934 1457 3456 2966 1476 2942 1535
+    1535 2942 1475 2965 3457 1457 3933 35
+
+所得 $W(k)$ 对所有 $k\ge0$ 都满足 $T^8 W(k)=W(k+1)$，每个阶段都有固定的不等数位对。参见 [16 位实例的证明](one-overflow-census.md#1-a-standalone-16-digit-example)和 [9213 进制的 18 位证明](one-run-period-three.md#1-an-18-digit-example-and-an-elementary-proof)。
+
+```sh
+python3 -B scripts/one_run_catalog.py
+python3 -B scripts/one_run_catalog.py 4501 --short
+python3 -B scripts/lifted_orbit.py 608818487 0101
+```
+
+这种构造在中间保留一段相同的数字，每个阶段都带有固定的有限两端。周期按单次相加计。最早五个可实现周期的最小进制如下。
+
+| 周期 | 最小进制 | 证明 |
+|---:|---:|---|
+| 3 | 3,921 | [最优周期及长度](one-overflow-ends.md) |
+| 4 | 2,076 | [不超过 100,001 的全部 30 个进制](period-four.md) |
+| 5 | 1,634,662 | [短周期的最小进制](short-period-minima.md) |
+| 6 | 4 | [不超过 200 进制的全部返回](short-period-minima.md) |
+| 7 | 5,348,360,272 | [所有增长量与任意有限宽度](period-seven.md) |
+
+[十三进制](base13-one-run.md)有四个达到最短周期 10 的双参数族。[197 进制](base197-one-run.md)中，选取 $m$ 个 `01` 或 `10` 组成的 $2^m$ 个编码，在每个固定的 $m$ 下给出两两不相交的轨道。上述两个进制中经核验的较短起点分别有 101 和 369 位。[重数定理](one-run-multiplicity.md)和[两个更强的界](odd-one-run-counts.md)则允许轨道合并，统计不同的利克瑞尔数。
+
+若每次返回恰增加一位，则[所有周期中的最小进制](one-overflow-census.md)为 3921。利用[提升的同余条件](one-overflow-congruence.md)和两种精确搜索，得到[十亿以内允许三步返回的全部 148 个进制](lifted-one-overflow.md)。[完整语言](lifted-languages.md)还包括周期三、五、七下的另外 50 个二元轨道编码。对每个固定周期，允许增长一位的进制集合的[自然密度为零](one-overflow-density.md)。它是否有无穷多个元素仍未知。
+
+[第二个进位同余式](one-run-transport.md)适用于任意增长量，包括不对称进位事件。固定 $`p>2g`$ 且 $\gcd(g,2^{p-g}-1)=1$ 时，[活跃素数论证](active-prime-density.md)给出密度零。[交替情形的障碍](one-run-alternating-obstruction.md)与[任意宽度搜索](one-run-frontiers.md)曾将六进制和十进制的周期下界都提高到 48。[扩展排除结果](verified/appendix-frontier/README.md)进一步将下界提高到**六进制 56、十进制 52**。更大的周期或其他内部结构仍有可能。这些结果没有解决 196 问题，也不主张文献首创。

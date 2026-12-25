@@ -24,7 +24,7 @@ finite certificates, and exploratory observations are identified separately.
 For an integer base $b\ge2$, ordinary reverse-and-add is
 
 ```math
-T_b(n)=n+\operatorname{reverse}_b(n),
+T_b(n)=n+\mathrm{reverse}_b(n),
 ```
 
 where the digits of $n$ are its canonical base-$`b`$ representation.
@@ -48,7 +48,7 @@ exactly these $n$ digits. The odd-base auxiliary map is
 
 ```math
 v=c+R_n(c),\qquad
-Q_b(c,n)=(v+R_n(v)+1,n+1),\qquad v<b^n. \tag{1}
+Q_b(c,n)=(v+R_n(v)+1,n+1),\qquad v<b^n. \qquad\text{(1)}
 ```
 
 The inequality is the domain condition. Each defined map increases
@@ -59,7 +59,7 @@ The second auxiliary map uses base 122. With $M=122^n$, define
 
 ```math
 h=c+R_n(c)+1-M,\qquad
-\widehat F(c,n)=(113M-1-h-R_n(h),n+1),\quad 0\le h<M. \tag{2}
+\widehat F(c,n)=(113M-1-h-R_n(h),n+1),\quad 0\le h<M. \qquad\text{(2)}
 ```
 
 The narrower map $F$ additionally requires $h+R_n(h)\ge M$.
@@ -89,17 +89,17 @@ $(A,D,E,F)$ give
 \begin{aligned}
 u&=x+a-bA,&v&=x+D-bd,\\
 \mathrm{low}&=u+v+e-bE,&p'&=u+v+F-bf.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 All four intermediate values must be digits. The output is
 $y=\mathrm{low}+p$, and the next row is $(A,D,E,F,p')$.
 The two exterior roots are $(0,0,1,0,0)$ and $(0,0,1,1,1)$.
-The relation $X\to Y$, or $X\in\operatorname{Pre}(Y)$, means a
+The relation $X\to Y$, or $X\in\mathrm{Pre}(Y)$, means a
 complete necessary length-$`L`$ path with either root and unrestricted
 terminal carries. Every actual map whose source has at least $2L$
 digits supplies such an edge. A necessary edge need not admit a finite
-center. Powers of $\operatorname{Pre}$ retain this distinction.
+center. Powers of $\mathrm{Pre}$ retain this distinction.
 
 ### 2.2 Stationary positivity
 
@@ -107,7 +107,7 @@ The [stationary-ray theorem](auxiliary-stationary-rays.md) proves that,
 for every odd $b\ge3$, a necessary stationary ray exists precisely when
 
 ```math
-5\notin\{\pm2^j\pmod {2b+7}:j\ge0\}. \tag{4}
+5\notin\{\pm2^j\pmod {2b+7}:j\ge0\}. \qquad\text{(4)}
 ```
 
 Call such a base **stationary-positive**. The proof conjugates ordinary
@@ -124,7 +124,7 @@ $b-1$. There are at most two on a positive root cycle. Let $S$ be
 the emitted word and $L$ its length. With $r=k+d-c$,
 
 ```math
-S_j=r_j+r_{j+1},\qquad r_0=r_L=1. \tag{5}
+S_j=r_j+r_{j+1},\qquad r_0=r_L=1. \qquad\text{(5)}
 ```
 
 The same theorem proves an exact padding identity: while an outside
@@ -144,7 +144,7 @@ $`\ell\in\{0,\ldots,\nu\}`$, and set
 
 ```math
 h_j=\sigma(-1)^{i-j}\quad(i-\ell+1\le j\le i),\qquad
-P_j=S_j+m(h_j+h_{j+1}), \tag{6}
+P_j=S_j+m(h_j+h_{j+1}), \qquad\text{(6)}
 ```
 
 with height zero elsewhere, $\sigma=-1$ at $A$ and $+1$ at $D$.
@@ -164,7 +164,7 @@ odd, because retained reversal preserves parity and (1) adds one.
 Second, on **every** complete necessary path into an interval word,
 
 ```math
-a_L+d_L\equiv m\sum\ell\pmod2. \tag{7}
+a_L+d_L\equiv m\sum\ell\pmod2. \qquad\text{(7)}
 ```
 
 This identity includes allowed first-carry switches; it is not restricted
@@ -183,7 +183,7 @@ retained width $n$ and any defined iterate,
 ```math
 S\text{-depth}\ge d\ge1
 \quad\Longrightarrow\quad
-n\ge2L+(2L-3)(d-1). \tag{8}
+n\ge2L+(2L-3)(d-1). \qquad\text{(8)}
 ```
 
 No source narrower than $2L$ ever acquires $S$. From width at least
@@ -201,8 +201,8 @@ The imported [single-critical depth theorem](odd-single-critical-depth.md)
 establishes the unrestricted necessary-language statements
 
 ```math
-\operatorname{Pre}^2(P_2)=\varnothing,\qquad
-\operatorname{Pre}^3(P_1)=\varnothing. \tag{9}
+\mathrm{Pre}^2(P_2)=\varnothing,\qquad
+\mathrm{Pre}^3(P_1)=\varnothing. \qquad\text{(9)}
 ```
 
 Its proof resets arbitrary inverse carry stacks before the unique
@@ -215,7 +215,7 @@ These parameter calculations have no base cutoff.
 Combining (9) with interval classification gives the stronger assertion
 
 ```math
-W_4\to W_3\to W_2\to W_1\to S\quad\Longrightarrow\quad W_1=S. \tag{10}
+W_4\to W_3\to W_2\to W_1\to S\quad\Longrightarrow\quad W_1=S. \qquad\text{(10)}
 ```
 
 Indeed $`W_1=P_1`$ supplies three forbidden predecessor edges; $`W_1=P_2`$
@@ -240,14 +240,14 @@ The middle equations are
 
 ```math
 u=2z+a-bd,\qquad \mathrm{low}=2u+e-bf,
-\qquad 0\le z,u,\mathrm{low},p<b. \tag{11}
+\qquad 0\le z,u,\mathrm{low},p<b. \qquad\text{(11)}
 ```
 
 Its final output pair is $\mathrm{low}+p$. Replace $z$ by the
 synthetic pair sum $x=2z$, and use target row
 
 ```math
-(A,D,E,F,p')=(d,a,f,e,\mathrm{low}). \tag{12}
+(A,D,E,F,p')=(d,a,f,e,\mathrm{low}). \qquad\text{(12)}
 ```
 
 In (3), both first digits then equal $u$ and both second digits equal
@@ -261,8 +261,8 @@ word. Its full-width integer is even, whereas an actual $Q_b$ output
 is odd. We have proved the universal short-boundary lemma
 
 ```math
-\text{no actual width-}(2L-1)\text{ source maps into }\operatorname{Pre}(S).
- \tag{13}
+\text{no actual width-}(2L-1)\text{ source maps into }\mathrm{Pre}(S).
+ \qquad\text{(13)}
 ```
 
 This part needs only stationary positivity and odd $`b>5`$.
@@ -273,7 +273,7 @@ Suppose a width-$`(2L-1)`$ source eventually acquires $S$. Its first
 image $Y$ has width $2L$; the three-map conditional entry bound
 leaves exactly times $1,2,3,4$ from the short source.
 
-At times one or two, $Y\in\operatorname{Pre}(S)$; at time one use
+At times one or two, $Y\in\mathrm{Pre}(S)$; at time one use
 the self-edge $S\to S$. Equation (13) excludes both. At time four,
 reflection supplies four necessary edges ending in $S$. Equation (10)
 forces the preceding actual word already to contain $S$, contradicting
@@ -281,7 +281,7 @@ first entry.
 
 For time three, write $`X^*\to Y\to Z\to S`$. Classification gives
 $Z=P_1$ or $P_2$, since $Z\ne S$. If $Z=P_2$, the first two
-edges contradict $\operatorname{Pre}^2(P_2)=\varnothing$. If $Z=P_1$,
+edges contradict $\mathrm{Pre}^2(P_2)=\varnothing$. If $Z=P_1$,
 the actual source $Y$ has exactly $2L$ digits. Equation (7) forces
 $`a_L+d_L\equiv m\equiv1\pmod2`$, but its empty center requires
 $`a_L=d_L`$. This contradiction excludes the remaining case.
@@ -301,7 +301,7 @@ Strip that block at first entry. The padding identity gives an actual
 residual trajectory starting at width
 
 ```math
-n'=n+j-2L\le n-(2L-3)<n. \tag{14}
+n'=n+j-2L\le n-(2L-3)<n. \qquad\text{(14)}
 ```
 
 Here $L\ge2$: a length-one root cycle would require $2b+7\mid15$,
@@ -396,7 +396,7 @@ Use (3) with $b=122$, replacing $p$ by $k$ and $p'$ by
 $\mathrm{high}$. The output is now complemented:
 
 ```math
-y=242-\mathrm{low}-k,\qquad q'=(A,D,E,F,\mathrm{high}). \tag{15}
+y=242-\mathrm{low}-k,\qquad q'=(A,D,E,F,\mathrm{high}). \qquad\text{(15)}
 ```
 
 The exterior roots are $(1,1,0,f,9+f)$, $f=0,1$. The complete raw
@@ -426,14 +426,14 @@ $\mathrm{high}-\mathrm{low}=F-e+122(E-f)$. Substitution in (15) yields
 the exact identity
 
 ```math
-y=242-r-r'+123(E-f),\qquad -1\le r,r'\le122. \tag{16}
+y=242-r-r'+123(E-f),\qquad -1\le r,r'\le122. \qquad\text{(16)}
 ```
 
 When $A=d,E=f$, the additional identities are
 
 ```math
 \mathrm{high}-D-F=2x+a-244d-122f,\quad
-y+D=242-2x-k-a-e+244d+122f. \tag{17}
+y+D=242-2x-k-a-e+244d+122f. \qquad\text{(17)}
 ```
 
 The scalar $r$ does not determine a complete carry column; the bits
@@ -450,7 +450,7 @@ With $z=x-121,z'=y-121$, equations (15)--(17) reduce to
 
 ```math
 z'=113-2z+121f-D,\qquad
-q'=(1,D,f,F,2z-1+D+F-122f),\qquad r'=112-z'. \tag{18}
+q'=(1,D,f,F,2z-1+D+F-122f),\qquad r'=112-z'. \qquad\text{(18)}
 ```
 
 Of 486 root columns, 450 also have $y\ge121$. Their symbol graph has
@@ -474,7 +474,7 @@ Let $V$ be a real lookup function on all 1952 rows and $W$ one on all
 243 symbols. Suppose
 
 ```math
-V(q')+W(y)-V(q)-W(x)=0 \tag{19}
+V(q')+W(y)-V(q)-W(x)=0 \qquad\text{(19)}
 ```
 
 for every legal raw column. Its integer matrix has 2195 variables.
@@ -542,7 +542,7 @@ periodic temporal shift $T$, eliminating the radial input gives
 \begin{aligned}
 (2I+T)k'={}&484-2k-2e-244f+T(a-122d-122f)\\
            &+244E+2F+T(D-122A+F).
-\end{aligned} \tag{20}
+\end{aligned} \qquad\text{(20)}
 ```
 
 Although $2I+T$ is invertible, its pending-digit transfer has spectral

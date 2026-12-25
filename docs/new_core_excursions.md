@@ -191,7 +191,7 @@ factor yields the exact all-index conic
 
 ```math
 38C^2-29CD+8D^2+14050560CE-8106240DE
- +2008578457600E^2=0. \tag{1}
+ +2008578457600E^2=0. \qquad\text{(1)}
 ```
 
 The constant is `2^16*5^2*11*13*8573`. If `C | D`, equation (1) and
@@ -215,7 +215,7 @@ Thus C is a signed divisor of 715. Combining this with `C=5 mod8`
 leaves exactly
 
 ```math
-C_n\in\{-715,-11,5,13\}. \tag{2}
+C_n\in\{-715,-11,5,13\}. \qquad\text{(2)}
 ```
 
 The complete eight-state orbit of `(C_n,C_(n+1),C_(n+2))` modulo 17
@@ -244,7 +244,7 @@ For any odd prime p, integer matrix B, row ell, and vector v with
 `ell*B*v` nonzero modulo p, the binomial theorem gives
 
 ```math
-v_p\bigl(\ell((I+pB)^k-I)v\bigr)=1+v_p(k),\qquad k>0. \tag{3}
+v_p\bigl(\ell((I+pB)^k-I)v\bigr)=1+v_p(k),\qquad k>0. \qquad\text{(3)}
 ```
 
 The first term is `pk*ell*B*v`. For each j at least two, the identity
@@ -274,7 +274,7 @@ C_nD_{n+1}-C_{n+1}D_n
  &=-2^{20}\cdot3\cdot5^2\cdot11\cdot67\cdot16^n,\\
 C_{n+1}^2+7C_nC_{n+1}+16C_n^2
  &=2^{21}\cdot3\cdot1579\cdot16^n.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 If `C_n | D_n`, the odd number C_n divides `3*5^2*11*67` by the
@@ -331,7 +331,7 @@ has the exact identity
 
 ```math
 \boxed{R(n,m)=\ell M^{n+m+5}u+\ell M^m g,\qquad
-\ell=(-7/4,-1/2).} \tag{5}
+\ell=(-7/4,-1/2).} \qquad\text{(5)}
 ```
 
 This is proved by substituting `A^n(x_0)=f_A+M^n*u` into the bridge,

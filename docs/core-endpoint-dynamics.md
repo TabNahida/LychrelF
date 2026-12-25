@@ -34,7 +34,7 @@ Digitwise complementation commutes with fixed-width reversal. Substituting
 w=b^ell-1-c and R(w)=b^ell-1-R(c) gives
 
 ```math
-z=B-2-c-bR_\ell(c)=B-1-t. \tag{1}
+z=B-2-c-bR_\ell(c)=B-1-t. \qquad\text{(1)}
 ```
 
 The trailing **+1 in t is necessary**. Omitting it would produce a
@@ -42,7 +42,7 @@ different map and incorrect endpoint recurrences. Thus, whenever the core
 map is defined, the complement of its output is
 
 ```math
-c'=B-1-F(w)=t+R_{\ell+1}(t)-B. \tag{2}
+c'=B-1-F(w)=t+R_{\ell+1}(t)-B. \qquad\text{(2)}
 ```
 
 Equivalently, c is padded to width ell+1 with a leading zero, added to
@@ -51,7 +51,7 @@ must overflow once; its leading one is removed to obtain c'. The exact
 domain is
 
 ```math
-1\le t<B,\qquad t+R_{\ell+1}(t)\ge B. \tag{3}
+1\le t<B,\qquad t+R_{\ell+1}(t)\ge B. \qquad\text{(3)}
 ```
 
 The upper bound on the last sum is automatically 2B-2. Complement
@@ -59,7 +59,7 @@ padding is
 
 ```math
 \overline{E(W)}=0\,\overline{W}\,(b-1),\qquad
-c_E=bc+b-1. \tag{4}
+c_E=bc+b-1. \qquad\text{(4)}
 ```
 
 ## 2. A carry lemma for every overflowing reverse-add
@@ -81,9 +81,9 @@ Suppose the outside carry conditions are still low=0 and high=1. The two
 output digits are then
 
 ```math
-u_{\rm low}=s-b\alpha,\qquad
-u_{\rm high}=s+\beta-b,
-\qquad \alpha,\beta\in\{0,1\}. \tag{5}
+u_{\mathrm{low}}=s-b\alpha,\qquad
+u_{\mathrm{high}}=s+\beta-b,
+\qquad \alpha,\beta\in\{0,1\}. \qquad\text{(5)}
 ```
 
 A removable pair (high,low)=(0,b-1) forces s=b-1, alpha=0,
@@ -92,8 +92,8 @@ for the next pair inward. If the pair is not removable, the high digit
 can be nonnegative only when s>=b. Then alpha=1 and
 
 ```math
-u_{\rm low}=s-b\le b-2,\qquad
-u_{\rm high}=u_{\rm low}+\beta. \tag{6}
+u_{\mathrm{low}}=s-b\le b-2,\qquad
+u_{\mathrm{high}}=u_{\mathrm{low}}+\beta. \qquad\text{(6)}
 ```
 
 Removing all pairs from an even-width word would force its single middle
@@ -119,19 +119,19 @@ high digit is a+e, where e is a bit. Hence the raw outer pair sum in the
 second reverse-add is
 
 ```math
-s=2a+1+e=2b-1-2d+e. \tag{7}
+s=2a+1+e=2b-1-2d+e. \qquad\text{(7)}
 ```
 
 There are two valid possibilities.
 
 * **No padding removal:** s>=b, and the last digit of the output core is
 
-  $$d'=2d-e\in\lbrace 2d-1,2d\rbrace. \tag{8}$$
+  $$d'=2d-e\in\lbrace 2d-1,2d\rbrace. \qquad\text{(8)}$$
 
 * **At least one padding pair removed:** s=b-1 and the high inward carry
   is one. Equation (7) then gives
 
-  $$2d=b+e. \tag{9}$$
+  $$2d=b+e. \qquad\text{(9)}$$
 
 Define q=ceil(b/2). Equation (9) says that padding can be removed only
 when d=q. The required e is zero for even b and one for odd b. This is
@@ -146,7 +146,7 @@ Without padding removal the last digit never decreases. Equality in
 (8) occurs only at d=1,e=1. For every d>=2,
 
 ```math
-d'-1\ge2(d-1). \tag{10}
+d'-1\ge2(d-1). \qquad\text{(10)}
 ```
 
 Thus a valid infinite future cannot avoid padding forever after it
@@ -160,7 +160,7 @@ Define the halving sequence
 
 ```math
 D_b=\{q,\lceil q/2\rceil,\lceil q/4\rceil,\ldots,1\}.
- \tag{11}
+ \qquad\text{(11)}
 ```
 
 Every normalized core-map image with an indefinitely defined future has
@@ -172,7 +172,7 @@ fail first. Its last digit immediately before that removal is q.
 The predecessor of a known next digit x under (8) is uniquely
 
 ```math
-d=\lceil x/2\rceil,\qquad e=x\bmod2. \tag{12}
+d=\lceil x/2\rceil,\qquad e=x\bmod2. \qquad\text{(12)}
 ```
 
 Tracing backwards to the current core gives (11). Digit one is already
@@ -206,7 +206,7 @@ the next step fails. Otherwise, let K be the first nonnegative integer
 with
 
 ```math
-2^K(d-1)+1>q. \tag{13}
+2^K(d-1)+1>q. \qquad\text{(13)}
 ```
 
 At most K successive maps can be defined: if they all succeed, the

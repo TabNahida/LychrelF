@@ -4,12 +4,12 @@
 
 In the [full-table approximation theorem](atg-entropy.md) the
 relevant entropy is that of the stationary state at a cut. Let
-$H_m^{\rm pair}$ and $H_m^{\rm sum}$ refer respectively to ordered
+$H_m^{\mathrm{pair}}$ and $H_m^{\mathrm{sum}}$ refer respectively to ordered
 digit pairs and to their sums in base $2^m$. We prove
 ```math
 \boxed{\displaystyle
-H_m^{\rm pair}=H_m^{\rm sum}+O(\ln(m+1))
-      = m+\frac{(\ln m)^2}{4\ln 2}+O(\ln(m+1)).} \tag{1}
+H_m^{\mathrm{pair}}=H_m^{\mathrm{sum}}+O(\ln(m+1))
+      = m+\frac{(\ln m)^2}{4\ln 2}+O(\ln(m+1)).} \qquad\text{(1)}
 ```
 The logarithms in entropy are binary. The natural logarithm is
 written $\ln$. This result uses no external tensor theorem.
@@ -47,7 +47,7 @@ a permutation of $z$. Thus in the sum alphabet $z$ is uniform
 and the bits of $e$ are independent, with probabilities
 $`p_j=1/(1+\rho_j^2)`$. Writing $h_2$ for binary entropy,
 ```math
-H_m^{\rm sum}=m+\sum_{j=1}^m h_2(p_j).
+H_m^{\mathrm{sum}}=m+\sum_{j=1}^m h_2(p_j).
 ```
 The [tree recurrence](power-of-two-preimages.md#4-a-tree-with-a-carried-binary-word)
 gives $\rho_j^2=2j+O(\ln(j+1))$. In particular
@@ -80,7 +80,7 @@ D_j=\frac{1}{2\rho_j}\sum_{e\subseteq[1,j-1],\,z}
 Then
 ```math
 D:=\rho-v^\top T v=\sum_{j=1}^m D_j,\qquad
-                    \rho D=O(\ln(m+1)). \tag{2}
+                    \rho D=O(\ln(m+1)). \qquad\text{(2)}
 ```
 For the identity, the cross terms are the upward and downward
 arcs. At a nonempty set of maximum $k$ the squared coefficient
@@ -104,7 +104,7 @@ $`1+\rho_i^{-2}\le(1-\rho_i^{-2})^{-1}=\rho_i/\rho_{i-1}`$.
 Write $\sum_t'$ for $t=1,2,4,\ldots$ strictly below $m$.
 We claim
 ```math
-\sum_t' t\,\|v-g_t\|_2^2=O(\rho D). \tag{3}
+\sum_t' t\,\|v-g_t\|_2^2=O(\rho D). \qquad\text{(3)}
 ```
 
 Fix $t$ and $u=\min(2t,m)$. Restrict $`h=g_u-g_t`$ temporarily
@@ -122,7 +122,7 @@ For each fixed $z$ and low subset, the cross terms are minus the
 quadratic form of the tree on the $u-t$ upper coordinates with
 the root value zero. Its largest eigenvalue is at most
 $\rho_{u-t}$. Consequently the left side is at least
-$`(\rho_u-\rho_{u-t})\|h_{\rm restricted}\|_2^2`$.
+$`(\rho_u-\rho_{u-t})\|h_{\mathrm{restricted}}\|_2^2`$.
 The gap is at least $t/\rho_u$, by summing the last $t$
 increments of the recurrence. Extending back to all $e$ multiplies
 the squared norm by $K_u$. We obtain
@@ -165,7 +165,7 @@ display bounds this conditional deficit by the corresponding
 squared norm times a constant. By the chain rule and reduction
 of entropy under conditioning,
 ```math
-H(z\mid e)=m-O(\ln(m+1)). \tag{4}
+H(z\mid e)=m-O(\ln(m+1)). \qquad\text{(4)}
 ```
 
 ## 6. Entropy of the ordered subset
@@ -175,12 +175,12 @@ For distributions $p,q$ on $N$ outcomes with $`q>0`$, put
 $`\delta=\|\sqrt p-\sqrt q\|_2`$ and $S=-\log_2 q$.
 With an absolute constant $C$,
 ```math
-\begin{split}
+\begin{aligned}
 -2\delta\sqrt{\mathbb E_q S^2}-C
 &\le H(p)-H(q)\\
 &\le 2\delta\sqrt{\mathbb E_q S^2}
       + C\delta+\delta^2\log_2(N/\delta^2).
-\end{split} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 Use the continuous value at $\delta=0$. For the lower bound
 put $`\mu_i=\min(p_i,q_i)`$ with mass $M$. Concavity gives

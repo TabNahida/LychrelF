@@ -1,5 +1,7 @@
 # When does the palindrome test start?
 
+**English** · [简体中文](positive-steps.zh-CN.md)
+
 [VanLandingham's definitions](https://p196.org/html/definitions.html)
 explicitly allow a Lychrel number to be a palindrome itself. The
 first test under this convention is performed **after one addition**.

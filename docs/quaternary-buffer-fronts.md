@@ -15,7 +15,7 @@ frozen [stationary-buffer theorem](stationary-plateau-buffers.md) supplies
 the lower bound, and the new finite-defect argument supplies the upper:
 
 ```math
-\boxed{3k\le L(k)\le9k-10\quad(k\ge7).} \tag{1}
+\boxed{3k\le L(k)\le9k-10\quad(k\ge7).} \qquad\text{(1)}
 ```
 
 The six smaller seeds have exact lifetimes `12,19,26,33,39,46`.
@@ -28,7 +28,7 @@ The compressed map is
 ```math
 H=V+R_m(V)+1,
 \qquad P(V)=H+R_m(H)\text{ at width }m+1,
-\qquad H<4^m. \tag{2}
+\qquad H<4^m. \qquad\text{(2)}
 ```
 
 Its [core interpretation](one-digit-plateaus.md) is the raw core map on
@@ -58,9 +58,9 @@ For input pair sum s and inward high carries d',f', the equations are
 
 ```math
 \begin{aligned}
-c',u&=\operatorname{divmod}(s+c,4),&v&=s+d'-4d,\\
-e',a&=\operatorname{divmod}(u+v+e,4),&z&=u+v+f'-4f.
-\end{aligned} \tag{3}
+c',u&=\mathrm{divmod}(s+c,4),&v&=s+d'-4d,\\
+e',a&=\mathrm{divmod}(u+v+e,4),&z&=u+v+f'-4f.
+\end{aligned} \qquad\text{(3)}
 ```
 
 All four displayed digits must be in `0,...,3`. The emitted radial sum
@@ -104,7 +104,7 @@ same residual relation as representatives `R=6+(p mod 3)`.
 This also proves an exact identity on complete finite radial words:
 
 ```math
-\boxed{P(SR)=S\,P(R)} \tag{4}
+\boxed{P(SR)=S\,P(R)} \qquad\text{(4)}
 ```
 
 provided R has at least one disjoint pair and its first sum is two.
@@ -195,7 +195,7 @@ can be at most two zero decreases before each of its p unit decreases.
 The actual-root graph then adds at most one. Thus
 
 ```math
-\text{remaining successful plateau maps}\le3p+1. \tag{5}
+\text{remaining successful plateau maps}\le3p+1. \qquad\text{(5)}
 ```
 
 This includes an unfinished final block: a path stopping before its next
@@ -221,14 +221,14 @@ For every k>=7, equation (4) transports this entire computation through
 the extra `S^(k-7)` prefix. At time 52 the state therefore has exactly
 
 ```math
-p=3k-21,\qquad m=6k+53,\qquad D=3311. \tag{6}
+p=3k-21,\qquad m=6k+53,\qquad D=3311. \qquad\text{(6)}
 ```
 
 The first defect is exact because 3 differs from the next expected sum 2.
 The four retained defect pairs are safely separated from the center:
 
 ```math
-m-2p=95\ge8. \tag{7}
+m-2p=95\ge8. \qquad\text{(7)}
 ```
 
 After a map with decrease a in `{0,1}`, m grows by one and p decreases

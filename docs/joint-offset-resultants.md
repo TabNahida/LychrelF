@@ -24,20 +24,20 @@ argument, and obtains the much smaller all-offset necessary condition
 ```math
 \boxed{C_{n,m}\mid5^{5+2\varepsilon_h}V_h,
 \qquad \varepsilon_h=\begin{cases}1&h\equiv4\pmod5,\\0&\text{otherwise}.
-\end{cases}}\tag{1}
+\end{cases}}\qquad\text{(1)}
 ```
 
 The integer sequence V_h depends on direction, is strictly positive,
 and satisfies the same cubic recurrence in both directions:
 
 ```math
-V_{h+3}=33V_{h+2}-528V_{h+1}+4096V_h.\tag{2}
+V_{h+3}=33V_{h+2}-528V_{h+1}+4096V_h.\qquad\text{(2)}
 ```
 
 Its size has explicit uniform bounds
 
 ```math
-23000000\,16^h<V_h<29000000\,16^h.\tag{3}
+23000000\,16^h<V_h<29000000\,16^h.\qquad\text{(3)}
 ```
 
 Thus the possible coefficient magnitudes for an integer center are
@@ -52,7 +52,7 @@ the earlier results, every additional accepting joint pair must satisfy
 
 ```math
 n,m\ge3,\qquad |n-m|\ge9,\qquad n\equiv0\text{ or }2\pmod3,
-\qquad B\equiv n\pmod3.\tag{4}
+\qquad B\equiv n\pmod3.\qquad\text{(4)}
 ```
 
 These are only necessary conditions. The known origin remains valid.
@@ -71,7 +71,7 @@ S=4^h,\quad (a_0,b_0)=(0,1),\quad
 The letter b in this coordinate pair is not the numeral base B. Set
 
 ```math
-Q(a,b)=16a^2-7ab+b^2=S^2=16^h.\tag{5}
+Q(a,b)=16a^2-7ab+b^2=S^2=16^h.\qquad\text{(5)}
 ```
 
 The identity follows from the determinant of `H^h=a_h H+b_h I`, with
@@ -107,21 +107,21 @@ U=\begin{pmatrix}4&0&0\\0&-7&1\\0&-16&0\end{pmatrix}.
 Each initial row r=(r0,r1,r2) becomes
 
 ```math
-rU^h=(r0S,\;(-7r1-16r2)a+r1b,\;r1a+r2b).\tag{6}
+rU^h=(r0S,\;(-7r1-16r2)a+r1b,\;r1a+r2b).\qquad\text{(6)}
 ```
 
 If r0,r1 now denote the shifted rows for m=0 and m=1, their quadratic
 coefficient row in the running index is
 
 ```math
-(0,(r1)_0,(r0)_0,(r1)_1,(r1)_2+(r0)_1,(r0)_2).\tag{7}
+(0,(r1)_0,(r0)_0,(r1)_1,(r1)_2+(r0)_1,(r0)_2).\qquad\text{(7)}
 ```
 
 All resulting coefficients are integer linear forms in S,a,b.
 Both directions retain the all-k recurrence
 
 ```math
-X(k+4)=-11X(k+3)-36X(k+2)-2816X(k+1)-65536X(k),\tag{8}
+X(k+4)=-11X(k+3)-36X(k+2)-2816X(k+1)-65536X(k),\qquad\text{(8)}
 ```
 
 proved by row operator identities in the preceding offset package.
@@ -129,7 +129,7 @@ proved by row operator identities in the preceding offset package.
 The four ordered projections used in this note are
 
 ```math
-(c,d),\quad(d,c),\quad(c+d,d),\quad(c-d,d).\tag{9}
+(c,d),\quad(d,c),\quad(c+d,d),\quad(c-d,d).\qquad\text{(9)}
 ```
 
 Each changes the two row equations by an integer matrix of determinant
@@ -165,7 +165,7 @@ w&=(d_2,d_4+7d_5),&z&=(d_0+d_5,d_1,d_3-16d_5).
 The two univariate eliminants are
 
 ```math
-F=wv-uz,\qquad G=v^2+7xvu+(16x^2-1)u^2.\tag{10}
+F=wv-uz,\qquad G=v^2+7xvu+(16x^2-1)u^2.\qquad\text{(10)}
 ```
 
 Both vanish modulo C. This construction multiplies by u^2; it does not
@@ -173,15 +173,15 @@ invert u. Let the projection cubic be
 
 ```math
 J=u_1^2v_0-u_0u_1v_1+u_0^2v_2
-       =\operatorname{Res}_x(u,v).\tag{11}
+       =\mathrm{Res}_x(u,v).\qquad\text{(11)}
 ```
 
 For each of the four projections in either direction, exact symbolic
 expansion of the 7-by-7 Sylvester determinant gives
 
 ```math
-\boxed{\operatorname{Res}_x(F,G)
-=-2^{112}3^2 5^5\,Q(a,b)^3\,J(a,b)^2\,V(a,b).}\tag{12}
+\boxed{\mathrm{Res}_x(F,G)
+=-2^{112}3^2 5^5\,Q(a,b)^3\,J(a,b)^2\,V(a,b).}\qquad\text{(12)}
 ```
 
 The early-direction calculation takes place in the integer quotient
@@ -194,13 +194,13 @@ factor is
 \begin{aligned}
 V_{\mathcal T}(a,b)&=430260736a^2-194976496ab+27908023b^2,\\
 V_{\mathcal E}(a,b)&=432918391a^2-195735826ab+27908023b^2.
-\end{aligned}\tag{13}
+\end{aligned}\qquad\text{(13)}
 ```
 
 In particular
 
 ```math
-V_{\mathcal E}(a,b)=V_{\mathcal T}(a,7a-b).\tag{14}
+V_{\mathcal E}(a,b)=V_{\mathcal T}(a,7a-b).\qquad\text{(14)}
 ```
 
 The raw projection resultants are much larger than V. Formula (12)
@@ -218,7 +218,7 @@ identity. In the early direction substitute the rational conic
 parameterization
 
 ```math
-S=t^2-7t+16,\quad a=7-2t,\quad b=16-t^2.\tag{15}
+S=t^2-7t+16,\quad a=7-2t,\quad b=16-t^2.\qquad\text{(15)}
 ```
 
 Both sides have degree at most 28 in t. Equality at 29 distinct integers
@@ -242,7 +242,7 @@ each resultant in (12). Therefore C divides their greatest common
 divisor:
 
 ```math
-C\mid2^{112}3^2 5^5Q^3V_h\,g_h^2.\tag{16}
+C\mid2^{112}3^2 5^5Q^3V_h\,g_h^2.\qquad\text{(16)}
 ```
 
 No division by a possibly nonunit projection factor has occurred.
@@ -250,7 +250,7 @@ No division by a possibly nonunit projection factor has occurred.
 To control g_h, compute the three binary cubic resultants
 
 ```math
-L_j=\operatorname{Res}_t(J_0(1,t),J_j(1,t)),\quad j=1,+,-.
+L_j=\mathrm{Res}_t(J_0(1,t),J_j(1,t)),\quad j=1,+,-.
 ```
 
 Exact integer determinants give
@@ -259,7 +259,7 @@ Exact integer determinants give
 \begin{aligned}
 \gcd(L_1,L_+,L_-)&=2^{215}3^3 5^7&&\text{in the terminal direction},\\
 \gcd(L_1,L_+,L_-)&=2^{237}3^4 5^7&&\text{in the early direction}.
-\end{aligned}\tag{17}
+\end{aligned}\qquad\text{(17)}
 ```
 
 Their full integers are saved in the certificate; no factorization of
@@ -281,7 +281,7 @@ explicit cubic polynomials gives, in both directions,
 
 ```math
 \{t\bmod25:\ J_0(1,t)=J_1(1,t)=J_+(1,t)=J_-(1,t)=0\}
-=\{1,6,11,16,21\}.\tag{18}
+=\{1,6,11,16,21\}.\qquad\text{(18)}
 ```
 
 But these classes have t=1 modulo five, and
@@ -295,7 +295,7 @@ Combining this complete cycle with (18) proves
 
 ```math
 \text{the part of }g_h\text{ coprime to six}=5^{\varepsilon_h}.
-\tag{19}
+\qquad\text{(19)}
 ```
 
 Finally Q^3 is a power of two, so (16), the unit conditions, and (19)

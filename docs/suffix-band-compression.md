@@ -29,7 +29,7 @@ prove, before any basis evaluation, that the pulled-back offsets are
 
 ```math
 (d,e)=(d_0,e_0)+\sum_{i=1}^q\epsilon_i(u_i,v_i),
-\qquad \epsilon_i\in\{0,1\}. \tag{1}
+\qquad \epsilon_i\in\{0,1\}. \qquad\text{(1)}
 ```
 
 This works because the edge's variable matrix is fixed and every
@@ -42,7 +42,7 @@ The following stronger lattice statement also holds at every finite
 suffix length. For every genuine center suffix from `00001100`,
 
 ```math
-d+e=0\pmod {15}. \tag{2}
+d+e=0\pmod {15}. \qquad\text{(2)}
 ```
 
 The modulo-three part was proved by the carry potential in
@@ -57,7 +57,7 @@ R(s)=2c_l-2c_r+6d_l+4d_r+3e_l-3e_r-h_l-4h_r.
 The original carry columns give the exact identity
 
 ```math
-(1,1)(u+v)=R(s')-R(s). \tag{3}
+(1,1)(u+v)=R(s')-R(s). \qquad\text{(3)}
 ```
 
 Modulo five, `(1,1)A=-(1,1)` and 4=-1. At the formal specialization
@@ -97,7 +97,7 @@ L=\{(u,v):u=0\pmod4,\ u+v=0\pmod {15}\}.
 This subgroup has index 60, with integral coordinates
 
 ```math
-x=u/4,\qquad y=(u+v)/15,\qquad (u,v)=(4x,15y-4x). \tag{4}
+x=u/4,\qquad y=(u+v)/15,\qquad (u,v)=(4x,15y-4x). \qquad\text{(4)}
 ```
 
 The support is contained in the indicated lattice coset; no claim
@@ -118,7 +118,7 @@ With r=floor(sqrt(H)), their integer d band is
 
 ```math
 \left\lceil\frac{-r-s}{15}\right\rceil\le d\le
-\left\lfloor\frac{r-s}{15}\right\rfloor. \tag{5}
+\left\lfloor\frac{r-s}{15}\right\rfloor. \qquad\text{(5)}
 ```
 
 The producer derives both displayed bands from (5), then retains

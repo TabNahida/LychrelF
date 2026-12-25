@@ -105,7 +105,7 @@ d_{L-i}
 Comparing this with `d_i=s_i+c_i-bc_{i+1}` yields
 
 ```math
-s_i=bc_{i+1}+c_{L-i}. \tag{1}
+s_i=bc_{i+1}+c_{L-i}. \qquad\text{(1)}
 ```
 
 The carry at the reflected position satisfies

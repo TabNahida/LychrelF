@@ -132,13 +132,13 @@ length $L$, put $`a=|P|`$ and $Q=b^E$. The integer value of
 $P x^{L+E} S$ is
 
 ```math
-\left(\operatorname{val}(P)-\frac{x b^a}{b-1}\right)
+\left(\mathrm{val}(P)-\frac{x b^a}{b-1}\right)
  +Q\left(\frac{x b^{a+L}}{b-1}
-           +b^{a+L}\operatorname{val}(S)\right).\tag{1}
+           +b^{a+L}\mathrm{val}(S)\right).\qquad\text{(1)}
 ```
 
 Its fixed-width reversal has the same formula with $P,S$ replaced by
-$\operatorname{rev}(S),\operatorname{rev}(P)$. This remains true with
+$\mathrm{rev}(S),\mathrm{rev}(P)$. This remains true with
 unequal flank widths and with literal zeros at either endpoint.
 
 For each phase, the review computes the unexpanded first sum $H$

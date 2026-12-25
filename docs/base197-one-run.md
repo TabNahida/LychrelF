@@ -7,7 +7,7 @@ and every integer $k\ge0$, with
 ```math
 \begin{aligned}
 T^6(N(s,k)) &= N(s,k+3),\\
-\operatorname{length}(N(s,k)) &= 378+214\operatorname{count}_0(s)+256\operatorname{count}_1(s)+k.
+\mathrm{length}(N(s,k)) &= 378+214\mathrm{count}_0(s)+256\mathrm{count}_1(s)+k.
 \end{aligned}
 ```
 

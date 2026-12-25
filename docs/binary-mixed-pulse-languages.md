@@ -11,7 +11,7 @@ eventually have the pair sequence
 
 ```math
 D A^{k_0}D^2 A^{l_0}D A^{k_1}D^2 A^{l_1}\cdots,
-\qquad k_i,l_i\ge1.\tag{1}
+\qquad k_i,l_i\ge1.\qquad\text{(1)}
 ```
 
 All gaps may vary independently, be unbounded, and be nonperiodic.
@@ -28,7 +28,7 @@ outside this theorem.
 repeated word
 
 ```math
-D A^kD A^lD A^m\tag{2}
+D A^kD A^lD A^m\qquad\text{(2)}
 ```
 
 is impossible. If all gaps are positive, the earlier
@@ -56,7 +56,7 @@ U=X+R_w(Y),\quad V=Y+R_w(X)+h,
 ```
 ```math
 X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{3}
+Y'=\lfloor V/2^\delta\rfloor.\qquad\text{(3)}
 ```
 
 Every actual step with disjoint width-$`w`$ exterior blocks satisfies (3).
@@ -74,7 +74,7 @@ retain a separate phase $`p\in\{0,1\}`$:
 
 ```math
 p=0:\ DA^+\text{ to phase }1,\qquad
-p=1:\ D^2A^+\text{ to phase }0.\tag{4}
+p=1:\ D^2A^+\text{ to phase }0.\qquad\text{(4)}
 ```
 
 A macro edge represents the whole cluster and the positive ordinary gap
@@ -89,7 +89,7 @@ For a source state, first apply all allowed branches of $D$ or $D^2$.
 Let the resulting set be $F$. Compute $C_0=A(F)$ and repeatedly enlarge
 
 ```math
-C_{j+1}=C_j\cup A(C_j).\tag{5}
+C_{j+1}=C_j\cup A(C_j).\qquad\text{(5)}
 ```
 
 At fixed width there are only $B^2/4$ even-low states. The increasing
@@ -120,7 +120,7 @@ Every retained width-$`w`$ state has all four candidate extensions
 
 ```math
 \widetilde X=X+a2^w,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{6}
+\qquad a,z\in\{0,1\}.\qquad\text{(6)}
 ```
 
 For each candidate, the next layer computes the entire gap closure in

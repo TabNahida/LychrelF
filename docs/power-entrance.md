@@ -4,7 +4,7 @@
 
 Take $b=2^m$ with $m\ge1$. Reverse the canonical base-$`b`$ numeral
 of a positive integer, retaining zeros for digit comparisons. Write
-$T(n)=n+\operatorname{rev}_b(n)$ and $\ell(n)$ for the digit count.
+$T(n)=n+\mathrm{rev}_b(n)$ and $\ell(n)$ for the digit count.
 All digit lists below are most significant first. Put
 ```math
 s=b^4+b^3-2=[1,0,b-1,b-1,b-2]_b,\qquad

@@ -46,7 +46,7 @@ The characteristic identity `M^2+7M+16I=0` gives a two-coordinate
 algebra: the pair (a,b) represents `aM+bI`, and
 
 ```math
-(a,b)(c,d)=(-7ac+ad+bc,\ bd-16ac).\tag{1}
+(a,b)(c,d)=(-7ac+ad+bc,\ bd-16ac).\qquad\text{(1)}
 ```
 
 Its determinant is Q(a,b). For any odd prime p, write
@@ -60,7 +60,7 @@ Normalizing C and E=(D-4C)/5 by the unit `4^(n+m)` gives
 
 ```math
 c=x c_1(u,v)+y c_0(u,v),\qquad
-e=x e_1(u,v)+y e_0(u,v),\tag{2}
+e=x e_1(u,v)+y e_0(u,v),\qquad\text{(2)}
 ```
 
 where the frozen forms are
@@ -91,7 +91,7 @@ The last three entries are `2048*Q(u,v)`. Setting s=1 and Q=1
 reduces the determinant to the line
 
 ```math
-9169v-36167u-20224=0.\tag{3}
+9169v-36167u-20224=0.\qquad\text{(3)}
 ```
 
 This is exactly the normalized old invariant `w_n/5`; no new
@@ -107,13 +107,13 @@ into Q(u,v)=1. After multiplication by 9169^2, the resulting polynomial
 is exactly three times
 
 ```math
-P(u)=110624768u^2+54948608u+108313205.\tag{4}
+P(u)=110624768u^2+54948608u+108313205.\qquad\text{(4)}
 ```
 
 Its discriminant is
 
 ```math
-\operatorname{disc}(P)=-8151\,(2347264)^2.\tag{5}
+\mathrm{disc}(P)=-8151\,(2347264)^2.\qquad\text{(5)}
 ```
 
 Here 9169=53*173 and 110624768=2^19*211. In each of the twenty-five
@@ -123,7 +123,7 @@ n-coordinates consists of exactly two points:
 
 ```math
 u={-54948608\pm2347264\sqrt{-8151}\over221249536},\qquad
-v={20224+36167u\over9169}.\tag{6}
+v={20224+36167u\over9169}.\qquad\text{(6)}
 ```
 
 This is an algebraic completeness argument, not a scan over n. A
@@ -151,7 +151,7 @@ The condition Q(x,y)=1 is `t^2*A=1`. It has no solution if A is zero
 or a nonsquare. If A is a nonzero square, the only two solutions are
 
 ```math
-(x,y)=\pm(c_0,-c_1)/\sqrt A.\tag{7}
+(x,y)=\pm(c_0,-c_1)/\sqrt A.\qquad\text{(7)}
 ```
 
 The E equation follows from the determinant; both implementations also
@@ -227,7 +227,7 @@ matrix T, `trace(T^2)+2=trace(T)^2`, so a necessary condition on an
 n point is
 
 ```math
-2v-7u+2\text{ is a square or zero modulo }p.\tag{8}
+2v-7u+2\text{ is a square or zero modulo }p.\qquad\text{(8)}
 ```
 
 This first filter excludes five of the twenty-five primes. Combining

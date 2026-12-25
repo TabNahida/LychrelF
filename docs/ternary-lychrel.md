@@ -1,8 +1,10 @@
 # Infinitely many ordinary Lychrel numbers in base three
 
+**English** · [简体中文](ternary-lychrel.zh-CN.md)
+
 ## 1. A short proof from one ternary string
 
-Let $T(n)=n+\operatorname{rev}_3(n)$ on positive integers, using ordinary
+Let $T(n)=n+\mathrm{rev}_3(n)$ on positive integers, using ordinary
 base-three digits. A reversed string may start with zeros. We require
 nonpalindromicity at time zero too. All digit strings below are written
 most significant digit first.
@@ -44,7 +46,7 @@ All forward words start with a nonzero trit.
 
 The twenty equalities
 ```math
-P_i(k)+\operatorname{rev}_3(P_i(k))=P_{i+1}(k),\quad 0\le i<20
+P_i(k)+\mathrm{rev}_3(P_i(k))=P_{i+1}(k),\quad 0\le i<20
 ```
 hold at $k=0,1,2$ by integer addition. The following complete check
 also verifies the table and the last string. The concatenations are
@@ -168,7 +170,7 @@ U=(b-1)c_i u_i,\quad V=c_i,\quad F=1-c_i,\quad G=(b-1)F d_i.
 For the successive unpadded middle words $M,N$ check
 ```math
 b^{|M|}a=b^{|N|}t,\qquad
-S(M)+U b^{|M|}+V=t[N]+F b^{|M|}+G. \tag{1}
+S(M)+U b^{|M|}+V=t[N]+F b^{|M|}+G. \qquad\text{(1)}
 ```
 These are exact finite checks for each empty core. If a symbol
 has blocks $x,y$ at the current step and $X,Y$ at the next, write

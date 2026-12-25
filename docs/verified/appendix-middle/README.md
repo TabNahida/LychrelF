@@ -4,7 +4,7 @@
 
 Start with a positive integer `n`. Repeatedly add its decimal reversal
 without stopping at palindromes. For the positive-time column set
-$P=n+\operatorname{rev}_{10}(n)$. For the inclusive column set $P=n$.
+$P=n+\mathrm{rev}_{10}(n)$. For the inclusive column set $P=n$.
 In **every row** require $P$ to be a palindrome. Inspect its canonical
 decimal expansion, without padding. The table lists necessary and
 sufficient conditions for the indicated visit to occur at the earliest

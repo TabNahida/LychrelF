@@ -3,14 +3,14 @@
 The exact [outer arithmetic criterion](outer-base-arithmetic.md) requires
 
 ```math
-3\in\langle-2\rangle\pmod{2b+7}. \tag{1}
+3\in\langle-2\rangle\pmod{2b+7}. \qquad\text{(1)}
 ```
 
 Quadratic characters give a further universal obstruction without
 constructing an outer word or a core graph. In particular:
 
 ```math
-\boxed{\text{An outer shell requires }b\equiv0,2,8\pmod{12}.} \tag{2}
+\boxed{\text{An outer shell requires }b\equiv0,2,8\pmod{12}.} \qquad\text{(2)}
 ```
 
 The exact two-core-map return separately requires
@@ -18,7 +18,7 @@ $b\equiv2$ or $6\pmod{12}$. Combining the two theorems gives
 
 ```math
 \boxed{\text{The compatible four-step shell architecture requires }
-       b\equiv2\pmod{12}.} \tag{3}
+       b\equiv2\pmod{12}.} \qquad\text{(3)}
 ```
 
 These are necessary conditions only. Statement (3) concerns the complete
@@ -37,7 +37,7 @@ The standard supplementary laws for the Jacobi symbol give
 \left(\frac{-2}{M}\right)
 =\left(\frac{-1}{M}\right)\left(\frac2M\right)=1,
 \qquad
-\left(\frac3M\right)=-1. \tag{4}
+\left(\frac3M\right)=-1. \qquad\text{(4)}
 ```
 
 Indeed $M\equiv3\pmod8$ makes both factors in the first product equal
@@ -88,7 +88,7 @@ Each forbidden prime supplies an entire progression of excluded bases:
 
 ```math
 p\equiv17\text{ or }19\pmod{24},\qquad
-b\equiv\frac{p-7}{2}\pmod p. \tag{5}
+b\equiv\frac{p-7}{2}\pmod p. \qquad\text{(5)}
 ```
 
 For example, $p=17,19,41,43$ exclude respectively
@@ -107,7 +107,7 @@ theorem from analytic number theory: the sum of reciprocal primes in
 each reduced residue class diverges. In particular,
 
 ```math
-\sum_{p\equiv17\ (24)}\frac1p=\infty. \tag{6}
+\sum_{p\equiv17\ (24)}\frac1p=\infty. \qquad\text{(6)}
 ```
 
 This is the reciprocal-prime form of Dirichlet's theorem, not merely
@@ -130,7 +130,7 @@ The Chinese remainder theorem shows that the set avoiding these finitely
 many residues has natural density
 
 ```math
-\prod_{p\in S}\left(1-\frac1p\right). \tag{7}
+\prod_{p\in S}\left(1-\frac1p\right). \qquad\text{(7)}
 ```
 
 The upper density of all compatible outer bases is no greater than (7)

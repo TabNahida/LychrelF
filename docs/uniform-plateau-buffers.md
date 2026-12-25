@@ -55,7 +55,7 @@ c=\lfloor2x/b\rfloor,\qquad h=2x-(b-1)c,
 ```
 
 ```math
-d=\lfloor2h/b\rfloor,\qquad T_b(x)=2h-(b-1)d.\tag{1}
+d=\lfloor2h/b\rfloor,\qquad T_b(x)=2h-(b-1)d.\qquad\text{(1)}
 ```
 
 Every quantity in (1) is a legal digit or bit. Because b is even,
@@ -70,7 +70,7 @@ one column in either constant region resets its incoming carry:
 Consequently
 
 ```math
-T_b(x)\equiv4x\pmod{b-1}.\tag{2}
+T_b(x)\equiv4x\pmod{b-1}.\qquad\text{(2)}
 ```
 
 The endpoint digits zero and `b - 1` are fixed separately. If
@@ -85,7 +85,7 @@ width `p + 2` and independent of L, such that
 
 ```math
 \boxed{F_b([1]+A\,x^L\,B)
-=[1]+A'\,T_b(x)^{L-3}\,B'.}\tag{3}
+=[1]+A'\,T_b(x)^{L-3}\,B'.}\qquad\text{(3)}
 ```
 
 Here F is the raw core map, not canonical ordinary reverse-and-add.
@@ -125,7 +125,7 @@ Suppose a checked k-step chain starts with center length `L >= 3k+1`.
 At phase j, its protected center has
 
 ```math
-p_j=p+2j,\qquad L_j=L-3j,\qquad x_j=T_b^j(x).\tag{4}
+p_j=p+2j,\qquad L_j=L-3j,\qquad x_j=T_b^j(x).\qquad\text{(4)}
 ```
 
 Adding any fixed nonnegative E to the initial center length adds
@@ -193,7 +193,7 @@ The unexpanded final word has compressed digit-sum residue
 `n = 55`. The required `021` residue at raw width n is
 
 ```math
-q(n)=\frac{2(4^{n-2}-1)}3\pmod M.\tag{5}
+q(n)=\frac{2(4^{n-2}-1)}3\pmod M.\qquad\text{(5)}
 ```
 
 Division in (5) is exact before reduction. Here three is also a unit
@@ -222,7 +222,7 @@ For each s, the exact condition is the linear congruence
 ```math
 t\equiv
 \bigl(q(55+s)-550-390s\bigr)(385\cdot390)^{-1}
-\pmod{1633}.\tag{6}
+\pmod{1633}.\qquad\text{(6)}
 ```
 
 There is one solution class for each s. Evaluating these 385 finite
@@ -230,7 +230,7 @@ congruences gives the smallest nonnegative insertion **E = 1574**, with
 `s = 34` and `t = 4`. In particular,
 
 ```math
-550+390\cdot1574\equiv q(1629)\equiv402\pmod{1633}.\tag{7}
+550+390\cdot1574\equiv q(1629)\equiv402\pmod{1633}.\qquad\text{(7)}
 ```
 
 This is a finite arithmetic classification of insertion lengths, not a
@@ -247,7 +247,7 @@ Therefore every insertion `E_j = 1574 + 628705j`, `j >= 0`, gives an
 exact eleven-step chain ending at width
 
 ```math
-n_j=1629+628705j.\tag{8}
+n_j=1629+628705j.\qquad\text{(8)}
 ```
 
 Its final protected center is `390^(1578+628705j)`. All final flanks

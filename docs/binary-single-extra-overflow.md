@@ -37,7 +37,7 @@ U=X+R_m(Y),\quad V=Y+R_m(X)+h,
 ```
 ```math
 X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{1}
+Y'=\lfloor V/2^\delta\rfloor.\qquad\text{(1)}
 ```
 
 The free carry overapproximates any unspecified middle. Thus excluding
@@ -67,7 +67,7 @@ Multiplying the digit equation by $2^{m-1-j}$ and summing gives the exact
 identity
 
 ```math
-L=R_m(b)+3Q+2C,\tag{2}
+L=R_m(b)+3Q+2C,\qquad\text{(2)}
 ```
 
 where $`b=\sum_jb_j2^j`$. The terminal term $2C$ must be retained.
@@ -77,7 +77,7 @@ where $`b=\sum_jb_j2^j`$. The terminal term $2C$ must be retained.
 **Lemma 1.** For $m\ge2$, every step from odd $X$ satisfies
 
 ```math
-Y'+R_m(X')\ge 3B/4-1.\tag{3}
+Y'+R_m(X')\ge 3B/4-1.\qquad\text{(3)}
 ```
 
 **Proof.** Put $u=R_m(X)$ and $v=Y$. Both are at least $B/2$.
@@ -115,14 +115,14 @@ targets other than $T_{1,1}$ is
 
 ```math
 \{(X,Y): X=4v,\ 0\le v<B/8,\quad
-Y=3B/4-2-R_m(X)\}.\tag{4}
+Y=3B/4-2-R_m(X)\}.\qquad\text{(4)}
 ```
 
 For $T_{1,1}$ it is
 
 ```math
 \{(X,Y): X=4v,\ 0\le v<B/4,\quad
-Y=3B/4-1-R_m(X)\}.\tag{5}
+Y=3B/4-1-R_m(X)\}.\qquad\text{(5)}
 ```
 
 In particular, every bad-target predecessor has
@@ -136,7 +136,7 @@ $r,v\ge B/2$. For target low word $w=(1+a)B/2-6$ and high word
 $t=3B/4-2+z$, the ordinary sum $L=v+r$ obeys
 
 ```math
-3B/2-5\le L\le3B/2-1.\tag{6}
+3B/2-5\le L\le3B/2-1.\qquad\text{(6)}
 ```
 
 The low output bits, from outside inward, are
@@ -151,7 +151,7 @@ $R_m(w)=3B/8-2+a$. The first pair sum is two, so $c_1=1$.
 We now eliminate every carry pattern except
 
 ```math
-c_2=0,\qquad c_3=c_4=\cdots=c_{m-1}=1.\tag{7}
+c_2=0,\qquad c_3=c_4=\cdots=c_{m-1}=1.\qquad\text{(7)}
 ```
 
 * If $c_2=1$, the output bit $b_2=0$ forces $c_3=1$.
@@ -172,7 +172,7 @@ the same first $m-1$ digits. For bits $e,f$,
 
 ```math
 v=3B/4-2+e,\quad r=3B/4-2+f,\quad
-u=(1+f)B/2-3.\tag{8}
+u=(1+f)B/2-3.\qquad\text{(8)}
 ```
 
 Substitution in (1) gives the complete possibilities:
@@ -215,14 +215,14 @@ Compute the two exact relations $A$ and $D$ from (1), allowing both
 incoming carries at both steps. Boolean relation multiplication gives
 
 ```math
-A^4=A^3.\tag{9}
+A^4=A^3.\qquad\text{(9)}
 ```
 
 The relation $DA^2$ has 42 edges, $DA^3$ has 44, and each has exactly
 one vertex on any directed cycle:
 
 ```math
-S_3=(2,5).\tag{10}
+S_3=(2,5).\qquad\text{(10)}
 ```
 
 Since (9) implies $A^k=A^3$ for every $k\ge3$, this is a calculation
@@ -237,7 +237,7 @@ bit reversal and uses transitive closure to determine cyclic vertices.
 For every $m\ge3$ put
 
 ```math
-S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\tag{11}
+S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\qquad\text{(11)}
 ```
 
 Suppose the pulse prefix at width $m-1$ is eventually $S_{m-1}$.
@@ -260,7 +260,7 @@ its low and high words as 2-adic integers $(x,z)$. The coherent prefix
 limit of (11) is
 
 ```math
-x=-6,\qquad z=-3.\tag{12}
+x=-6,\qquad z=-3.\qquad\text{(12)}
 ```
 
 For the high word, $R_m(3\cdot2^{m-2}-1)=2^m-3$.
@@ -278,7 +278,7 @@ forced to one. Consequently the high output is uniquely determined,
 is again eventually one, and obeys
 
 ```math
-F(z')=\frac{F(x)+F(z)}{2^\delta}.\tag{13}
+F(z')=\frac{F(x)+F(z)}{2^\delta}.\qquad\text{(13)}
 ```
 
 There is no ambiguous critical carry tail. The eventually-one
@@ -289,7 +289,7 @@ The first two steps are exactly
 
 ```math
 (-6,-3)\xrightarrow{1}(-9,-15)
-\xrightarrow{1}(-24,-3).\tag{14}
+\xrightarrow{1}(-24,-3).\qquad\text{(14)}
 ```
 
 Indeed their low/high real values are initially $(3/8,3/4)$ and then
@@ -299,7 +299,7 @@ For every integer $s\ge3$, an ordinary pair is
 ```math
 (-3\cdot2^s,-3)\xrightarrow{0}
 (-3(2^s+1),-3(2^s-1))\xrightarrow{1}
-(-3\cdot2^{s+1},-3).\tag{15}
+(-3\cdot2^{s+1},-3).\qquad\text{(15)}
 ```
 
 The low/high real values before the pair are

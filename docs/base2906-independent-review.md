@@ -69,7 +69,7 @@ $`o\in\{0,-1\}`$, has scale and value
 
 ```math
 b^{k+o}=b^o q,\qquad
-\frac{d}{b-1}(b^o q-1).\tag{1}
+\frac{d}{b-1}(b^o q-1).\qquad\text{(1)}
 ```
 
 Appending a block changes a current polynomial $P$ to
@@ -161,7 +161,7 @@ Boolean carries and `ite(carry,base,0)`, so its arithmetic is piecewise
 linear; it does not multiply two unrestricted integer variables.
 
 For bit vectors, let $B_n$ be the strict base bound and let
-$s=\operatorname{bitlength}(B_n)+2$. Every valid base is below $B_n$,
+$s=\mathrm{bitlength}(B_n)+2$. Every valid base is below $B_n$,
 every digit is below the base, and each side of a column equation is
 at most $2b$. Therefore all sums are strictly below $2^s$. The sole
 subtraction `base-1` is nonnegative because $b\ge2$; unsigned domain

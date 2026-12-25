@@ -140,7 +140,7 @@ Let a good word contain $H$ and have a nonzero matrix. Its matrix
 is $`r_j l_i`$ for uniquely determined supports. For an interior
 block of length $n$ the number of good words of this kind satisfies
 ```math
-N_{ji}(n)=(1+o(1))\lambda^n b_j a_i. \tag{1}
+N_{ji}(n)=(1+o(1))\lambda^n b_j a_i. \qquad\text{(1)}
 ```
 The error tends to zero uniformly over the finite lists as the
 minimum length grows.

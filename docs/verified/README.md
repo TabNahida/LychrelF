@@ -1,5 +1,7 @@
 # Verified reverse-and-add results
 
+**English** · [简体中文](README.zh-CN.md)
+
 [LychrelF](../../README.md) · [Base index](../bases.md) · [Map of results](#map-of-results) · [Archive record](../submission-status.md)
 
 This edition joins the main proof suite, the concrete seed catalogue
@@ -43,12 +45,13 @@ bytes, the restorer fails closed. No downloads occur during restoration.
 
 The two nested archives preserve the earlier
 [research checkpoint](https://github.com/TabNahida/LychrelF/commit/da9da84de4bebf6241cdb3a88b85be5a00175b89).
-Their manifests, original Markdown files that differ from the GitHub
-edition and a Chinese offline review with its UI tests are in
+Their manifests, original versions of files changed or removed since
+that checkpoint and a Chinese offline review with its UI tests are in
 [support.zip](support.zip). Run `sha256sum` inside the restored directory.
 The hashes in `SHA256SUMS` describe the original package, including the
 original typesetting, while GitHub shows the edited reading copies.
-The other archived sources come from the checkout. [Verification data](verification.json)
+Unchanged sources come from the checkout. For current builds see the
+[xmake guide](../native-search.md). [Verification data](verification.json)
 give the exact file identities, completion logs, and test counts.
 The original archive logs describe the earlier checkout, including
 the archival status at the time. They do not certify this later revision.

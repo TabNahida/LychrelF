@@ -33,7 +33,7 @@ $\bar u,\bar v,\bar z$. Put
 Initially take integer offsets $r,s\ge0$ and $k\ge0$. For
 
 ```math
-N_k=\operatorname{value}(U\,a^{k+r}\,V\,c^{k+s}\,Z),
+N_k=\mathrm{value}(U\,a^{k+r}\,V\,c^{k+s}\,Z),
 ```
 
 the exact value is $Aq^2+Bq+C$, where
@@ -44,11 +44,11 @@ the exact value is $Aq^2+Bq+C$, where
 A&=b^{\mu+\nu+r+s}(u+\alpha),\\
 B&=b^{\nu+s}(v-b^\mu\alpha+\gamma),\\
 C&=z-b^\nu\gamma.
-\end{aligned}} \tag{1}
+\end{aligned}} \qquad\text{(1)}
 ```
 
 Reversal gives the full-width word
-$\operatorname{rev}(Z)c^{k+s}\operatorname{rev}(V)a^{k+r}\operatorname{rev}(U)$.
+$\mathrm{rev}(Z)c^{k+s}\mathrm{rev}(V)a^{k+r}\mathrm{rev}(U)$.
 Its leading zeros contribute zero numerically and must still retain their
 place widths during the calculation. Thus
 
@@ -58,12 +58,12 @@ place widths during the calculation. Thus
 A_R&=b^{\mu+\lambda+r+s}(\bar z+\gamma),\\
 B_R&=b^{\lambda+r}(\bar v-b^\mu\gamma+\alpha),\\
 C_R&=\bar u-b^\lambda\alpha.
-\end{aligned}} \tag{2}
+\end{aligned}} \qquad\text{(2)}
 ```
 
 Equations (1) and (2) follow by repeatedly applying
-$`\operatorname{value}(XY)=b^{|Y|}\operatorname{value}(X)+\operatorname{value}(Y)`$
-and $\operatorname{value}(a^j)=a(b^j-1)/(b-1)$. For example, after
+$`\mathrm{value}(XY)=b^{|Y|}\mathrm{value}(X)+\mathrm{value}(Y)`$
+and $\mathrm{value}(a^j)=a(b^j-1)/(b-1)$. For example, after
 appending the first run to U the value is
 $(u+\alpha)b^{k+r}-\alpha$. Appending V, the second run, and Z
 then produces exactly the three terms in (1).
@@ -149,7 +149,7 @@ and necessarily satisfies
 
 ```math
 d_j\equiv2^j d_0\pmod{b-1},\qquad
-(2^p-1)d_0\equiv0\pmod{b-1} \tag{3}
+(2^p-1)d_0\equiv0\pmod{b-1} \qquad\text{(3)}
 ```
 
 for a period p. If $b-1=2^h m$ with m odd, the latter congruence
@@ -173,25 +173,25 @@ Define two borrow bits and a normalized high block:
 
 ```math
 e=\mathbf 1_{C<0},\quad D=B-e,\quad
-f=\mathbf 1_{D<0},\quad H=A-f. \tag{4}
+f=\mathbf 1_{D<0},\quad H=A-f. \qquad\text{(4)}
 ```
 
 For this version of the map, require
 
 ```math
-H\ge1,\qquad q>\max\{|C|,|D|\}. \tag{5}
+H\ge1,\qquad q>\max\{|C|,|D|\}. \qquad\text{(5)}
 ```
 
 The bounds are sufficient and deliberately simple; they need not be the
 smallest possible bounds. They give the exact base-q block decomposition
 
 ```math
-N(q)=Hq^2+(D+fq)q+(C+eq), \tag{6}
+N(q)=Hq^2+(D+fq)q+(C+eq), \qquad\text{(6)}
 ```
 
 where both low blocks lie in $`\{0,\ldots,q-1\}`$. H supplies the
 nonzero leading block. The canonical base-b length is therefore
-$2k+\operatorname{len}_b(H)$.
+$2k+\mathrm{len}_b(H)$.
 
 For a nonnegative integer x, let $\ell_b(x)$ be its digit length,
 with $\ell_b(0)=0$, and put
@@ -207,7 +207,7 @@ Extend this finite reversal fraction to signed integers by
 \begin{cases}
 \rho_b(x),&x\ge0,\\
 1-\rho_b(-x-1),&x<0.
-\end{cases} \tag{7}
+\end{cases} \qquad\text{(7)}
 ```
 
 No reversal of a negative numeral is intended. The negative branch encodes
@@ -219,8 +219,8 @@ If $`q=b^k>|x|`$, reversing the k-digit block
 $`x+q\mathbf 1_{x<0}`$ gives
 
 ```math
-\operatorname{rev}_k(x+q\mathbf 1_{x<0})
-=q\sigma_b(x)-\mathbf 1_{x<0}. \tag{8}
+\mathrm{rev}_k(x+q\mathbf 1_{x<0})
+=q\sigma_b(x)-\mathbf 1_{x<0}. \qquad\text{(8)}
 ```
 
 For $x\ge0$, pad the digits of x with initial zeros; reversal
@@ -258,13 +258,13 @@ with
 A_R&=b^h\sigma_b(C),\\
 B_R&=b^h\bigl(\sigma_b(D)-e\bigr),\\
 C_R&=R_b(H)-b^h f.
-\end{aligned}} \tag{9}
+\end{aligned}} \qquad\text{(9)}
 ```
 
 Thus the direct successor map is
 
 ```math
-(A,B,C)\longmapsto(A+A_R,\ B+B_R,\ C+C_R). \tag{10}
+(A,B,C)\longmapsto(A+A_R,\ B+B_R,\ C+C_R). \qquad\text{(10)}
 ```
 
 Every step of the derivation is an identity on the entire domain (5).

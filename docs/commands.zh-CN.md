@@ -1,0 +1,222 @@
+# 复现实验的命令
+
+[English](commands.md) · **简体中文**
+
+[项目首页](../README.zh-CN.md) · [研究导航](README.zh-CN.md) · [验证指南](verified/README.zh-CN.md)
+
+在仓库根目录运行示例。构建依赖和扫描器选项见[原生搜索指南](native-search.zh-CN.md)。下列命令分属不同实验和历史记录，可以按需选用。部分命令会写入 `results/`，若要保留存档结果，请在副本中运行。
+
+## 从仓库根目录运行
+
+使用 Python 3.10 或更高版本，参考库只依赖标准库。主要搜索使用 [C++20、GMP 与 OpenMP](native-search.zh-CN.md)。以下命令默认按需编译原生程序。要复用 `xmake -j4` 的构建结果，可为相应的原生子命令加上 `--bin-dir build/native`。即使选择了其他进制，起点参数也始终按十进制输入。
+
+```bash
+# 追踪精确数位与进位链。
+python3 -m lychrelf trace 196 --base 10 --steps 10
+
+# 发现仿射重复段，并对全部参数验证。
+python3 -B scripts/native_scan.py patterns 318 --base 4 --steps 120
+
+# 搜索重复块，用精确根界排除回文。
+python3 -B scripts/native_scan.py block-patterns 22 --base 2 --steps 200 --max-block-width 4
+
+# 为指定的 2 的幂进制生成已有证明的构造。
+python3 -m lychrelf power-family --base 8
+
+# 恢复并核验 2、4、11、17、26 进制的已知实例。
+python3 -B scripts/native_scan.py examples --output build/known_examples.json
+
+# 重新核验保存的起点，按最终进入的仿射族分类。
+python3 -m lychrelf classify results/multibase_1_1024_steps300.json \
+  --output results/family_catalogue_1_1024.json
+
+# 并行搜索多个进制，区间不包含 --stop。
+python3 -B scripts/native_scan.py study --bases 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 \
+  --start 1 --stop 1025 --steps 300 --pattern-steps 300 --workers 2 \
+  --output build/multibase_1_1024_steps300.json
+
+# 对保存的未决起点再做重复块搜索。
+python3 -B scripts/native_scan.py followup --all-survivors \
+  --output build/block_followup_all.json
+
+# 有限复核已独立证明的进位判据。
+python3 scripts/check_carry_criteria.py
+
+# 比较同一结构模板在 2 到 36 以及 64、128、256 进制中的表现。
+python3 scripts/probe_template.py
+
+# 直接枚举增长外壳内的短核心，精确核对转移。
+python3 scripts/explore_shells.py
+
+# 检查二进制有限核心判据，验证每个被接受的构造。
+python3 scripts/check_binary_cores.py
+
+# 求解迁移已有构造时所需的列方程。
+python3 scripts/analyze_carry_skeletons.py
+
+# 将兼容的外壳与核心精确递推对照。
+python3 scripts/search_shell_core_map.py
+
+# 对 2 至 36 进制的任意长度分类外围方程。
+python3 scripts/outer_carry_automaton.py
+
+# 使用通用进制算术判据，检查一个无穷外壳族。
+python3 scripts/probe_outer_bases.py --max-base 20000 \
+  --output results/outer_base_arithmetic_bases2_20000.json
+
+# 判定指定的四步核心返回，不限制宽度。
+python3 scripts/core_return_automaton.py
+python3 scripts/base26_core_loops.py
+python3 scripts/base26_complete_core_language.py
+python3 scripts/probe_core_base_arithmetic.py
+python3 scripts/certify_extended_base_shells.py
+python3 scripts/parametric_core_bases.py --max-width 11
+python3 scripts/certify_base1286_shell.py
+python3 scripts/certify_universal_core_lifts.py
+python3 scripts/certify_run_core_lifts.py
+python3 scripts/validate_run_core_lifts.py
+python3 scripts/classify_shared_core_languages.py
+python3 scripts/validate_shared_core_languages.py
+python3 scripts/certify_shared_core_grammar.py
+python3 scripts/validate_shared_core_grammar.py
+python3 scripts/certify_universal_core_insertions.py
+python3 scripts/validate_universal_core_insertions.py
+python3 scripts/certify_core_wrappers.py
+python3 scripts/validate_core_wrappers.py
+python3 scripts/certify_shared_core_codec.py
+python3 scripts/validate_shared_core_codec.py
+python3 scripts/audit_unary_core_closure.py
+python3 scripts/certify_core_constructor_obstructions.py
+python3 scripts/validate_core_constructor_obstructions.py
+python3 scripts/certify_core_contexts.py
+python3 scripts/validate_core_contexts.py
+python3 scripts/certify_base146_context_shells.py
+python3 scripts/validate_base146_context_shells.py
+python3 scripts/certify_base146_core_codec.py
+python3 scripts/validate_base146_core_codec.py
+python3 scripts/certify_core_base_bounds.py
+python3 scripts/validate_core_base_bounds.py
+python3 scripts/certify_binary_single_extra_overflow.py
+python3 scripts/review_binary_single_extra_overflow.py
+python3 scripts/core_lift_normal_form.py
+python3 scripts/classify_palindromic_core_bases.py
+python3 scripts/validate_palindromic_core_bases.py
+python3 scripts/check_base1286_tail_separation.py
+python3 scripts/probe_core_carry_pumping.py
+python3 scripts/validate_core_carry_pumping.py
+python3 scripts/check_outer_quadratic_obstructions.py
+python3 scripts/search_core_return_bases.py --min-base 2 --max-base 2000 --state-cap 100000
+python3 scripts/validate_extended_core_search.py
+python3 scripts/certify_discovered_shell_families.py
+python3 scripts/scan_palindromic_core_bases.py
+python3 scripts/validate_palindromic_core_positive_search.py
+python3 scripts/probe_palindromic_forest_invariants.py
+python3 scripts/probe_modular_carry_centering.py
+python3 scripts/probe_short_absorption_cores.py
+python3 scripts/validate_short_absorption_cores.py
+python3 scripts/probe_one_digit_plateaus.py
+python3 scripts/validate_one_digit_plateaus.py
+python3 scripts/probe_reachable_plateau_carries.py
+python3 scripts/validate_reachable_plateau_carries.py
+python3 scripts/probe_raw_plateau_carry_depth.py
+python3 scripts/validate_raw_plateau_carry_depth.py
+python3 scripts/review_raw_plateau_images.py
+python3 scripts/probe_raw_plateau_acceptance.py
+python3 scripts/validate_raw_plateau_acceptance.py
+python3 scripts/validate_raw_plateau_completion.py
+python3 scripts/review_raw_plateau_completions.py
+python3 scripts/certify_periodic_local_obstructions.py
+python3 scripts/validate_periodic_local_obstructions.py
+python3 scripts/certify_binary_minimum_growth.py
+python3 scripts/validate_binary_minimum_growth.py
+python3 scripts/certify_binary_temporal_boundaries.py
+python3 scripts/validate_binary_temporal_boundaries.py
+python3 scripts/certify_binary_overflow_schedules.py
+python3 scripts/validate_binary_overflow_schedules.py
+python3 scripts/certify_binary_two_copy_boundaries.py
+python3 scripts/validate_binary_two_copy_boundaries.py
+
+# 穷举八步返回图并对比完整语言。
+python3 scripts/long_core_return_automaton.py --radius 2 --max-seconds 180 \
+  --max-states 200000 --output results/long_core_return_automata_radius2.json
+python3 scripts/validate_long_core_returns.py
+python3 scripts/probe_core_period_congruences.py
+python3 scripts/validate_core_endpoint_dynamics.py
+python3 scripts/search_normalized_core_termination.py
+python3 scripts/validate_normalized_core_termination.py
+python3 scripts/endpoint_pruned_core_returns.py --radius 3 \
+  --output results/endpoint_pruned_radius3_reduced_graphs.json.gz
+python3 scripts/validate_endpoint_pruned_graphs.py
+python3 scripts/image_filtered_core_returns.py --bases 14 20 24 36 \
+  --radius 4 --max-states 10000 --max-seconds 10 \
+  --output results/image_filtered_radius4_graphs.json.gz
+python3 scripts/validate_core_image_language.py
+python3 scripts/validate_core_exact_image.py
+python3 scripts/exact_image_filtered_core_returns.py --bases 14 20 24 36 \
+  --radius 5 --max-states 10000 --max-seconds 10 \
+  --max-short-candidates 1000000 --max-short-seconds 10 \
+  --output results/exact_image_filtered_radius5_graphs.json.gz
+python3 scripts/validate_exact_image_core_graphs.py
+
+# 推导单段增长边界与任意次数多项式的反转。
+python3 scripts/analyze_one_run_boundaries.py
+python3 scripts/probe_one_run_periods.py
+python3 scripts/validate_one_run_periods.py
+python3 scripts/close_one_run_period_twelve.py
+python3 scripts/validate_one_run_period_twelve.py
+python3 scripts/certify_exterior_growth_bounds.py
+python3 scripts/validate_exterior_growth_bounds.py
+python3 scripts/classify_exterior_equality.py
+python3 scripts/validate_exterior_equality.py
+python3 scripts/certify_exterior_block_twenty.py
+python3 scripts/validate_exterior_block_twenty.py
+python3 scripts/review_exterior_block_twenty.py
+python3 scripts/certify_exterior_block_twenty_four.py
+python3 scripts/validate_exterior_block_twenty_four.py
+python3 scripts/probe_multifront_polynomials.py
+python3 scripts/classify_polynomial_results.py
+python3 scripts/followup_multifront_polynomials.py
+python3 scripts/probe_periodic_polynomials.py
+python3 scripts/validate_periodic_polynomials.py
+python3 scripts/review_periodic_supported_denominators.py
+python3 scripts/analyze_periodic_bulk.py
+python3 scripts/probe_three_digit_interiors.py
+python3 scripts/validate_periodic_bulk.py
+python3 scripts/review_periodic_bulk.py
+
+# 固定 26 进制的阶段布局，改变所有内部进位。
+python3 scripts/search_layout_carries.py
+python3 scripts/classify_carry_results.py
+
+# 从起始二次多项式直接恢复已知循环。
+python3 scripts/recover_coefficient_controls.py
+
+python3 -m unittest discover -s tests -v
+```
+
+命令输出 JSON，用 `--output` 可以写入文件。精确算术模块内部按最低位在前的顺序存储数位，显示的数字、重复块和模板签名按最高位在前排列。
+
+仿射模式检测器默认用三个周期拟合，再用至少三个周期核验。默认搜索上限为周期 12、进入步数 64。这些上限约束发现候选的过程，成功的符号证书仍然覆盖其声明的全部参数。重复块检测器使用对齐的分块和固定边界，没有穷尽所有可能的分解。局限性见[实验记录](experiments.md)。
+
+## 如何理解结果状态
+
+| 状态 | 含义 |
+|---|---|
+| `palindrome_found` | 精确计算已到达回文。 |
+| `unresolved_within_limit` | 在给定的有限步数内未发现回文，结论仍未确定。 |
+| `empirical_pattern` / `empirical_block_pattern` | 有限样本符合一个候选族。 |
+| `verified_symbolic_family` / `verified_symbolic_block_family` | 已证明对每个非负参数都满足精确恒等式和非回文条件。还须证明具体起点能进入该族。 |
+| `verified_symbolic_orbit` | 通用转移恒等式和参数正向增长的递推证明了起始模板的所有成员，包含进入重复阶段前的符号路径。 |
+| `verified_binary_core` | 有限核心满足已列出的定理，其四阶段外壳族对所有 $k\ge2$ 成立。 |
+| `verified_coefficient_family` | 精确的二次多项式反转、正比例闭合和非回文界共同证明了一个明确的公共参数域上的构造。 |
+| `verified_polynomial_family` | 在支持的任意多项式次数下，所有系数及符号前缀均满足相同的证明要求。 |
+| `verified_one_run_boundary_family` | 已用标准数位的精确边界递推、正增长和非回文性证明了公共参数域上的单段增长族。 |
+| `verified_constant_drift_obstruction` | 一个符号不变区域排除了将来任何有限步的缩放多项式返回，起点的利克瑞尔性质仍待判断。 |
+| `finite_columns_feasible` | 已有进位分配能满足采样布局，仍须核验覆盖全部参数的证书。 |
+| `no_assignment_for_sampled_layout` | 完备的精确搜索排除了指定的有限列方程组，因此相应的全参数布局也不可行。 |
+| `node_limit_reached` | 在节点预算内无法确定进位分配是否可行。 |
+| `proved_by_symbolic_family` / `proved_by_symbolic_block_family` | 无穷族与指定起点进入该族的完整路径均已核验。 |
+| `finite_checks_passed` | 有限回归检查通过，单凭此状态不能得出关于无穷轨道的证明。 |
+| `not_verified` / `rejected_seed_prefix` | 某项证明条件未通过，不能据此推断将来一定出现回文。 |
+
+这些程序使用显式代数和精确的整数、有理数运算。程序本身未经形式化内核验证。已有公开构造的重新发现不计作新成果。

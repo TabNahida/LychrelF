@@ -35,7 +35,7 @@ z&=w+bR_\ell(w)+b-1-b^\ell,\\
 f&=z+1+R_{\ell+1}(z),\\
 y&=f+bR_{\ell+1}(f)+b-1-b^{\ell+1},\\
 y+1+R_{\ell+2}(y)&=(b-1)b^{\ell+1}+bw.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 Thus the core map takes $W$ to $F$ and then to $MW0$, with both width
@@ -54,7 +54,7 @@ For every integer $n\ge0$, set
 
 ```math
 (W_n,Z_n,F_n,Y_n)
-=(H_W^nW,\ H_Z^nZ,\ H_F^nF,\ H_Y^nY). \tag{2}
+=(H_W^nW,\ H_Z^nZ,\ H_F^nF,\ H_Y^nY). \qquad\text{(2)}
 ```
 
 **Theorem.** The words in (2) satisfy (1) with $\ell$ replaced by
@@ -81,14 +81,14 @@ $C$ of width $a$ and value $c$, then
 
 ```math
 \begin{aligned}
-\operatorname{val}(H^nC)&=c+h b^a S_n,\\
-R_{a+nL}(\operatorname{val}(H^nC))
+\mathrm{val}(H^nC)&=c+h b^a S_n,\\
+R_{a+nL}(\mathrm{val}(H^nC))
 &=R_a(c)+\bigl(R_a(c)(r-1)+R_L(h)\bigr)S_n.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 The second line follows by reversing the complete word to
-$C^{\rm rev}(H^{\rm rev})^n$. Also,
+$C^{\mathrm{rev}}(H^{\mathrm{rev}})^n$. Also,
 $b^{a+nL}=b^a+b^a(r-1)S_n$. Every equation in (1) therefore reduces
 to equality of its constant term and its coefficient of $S_n$.
 The constant terms are exactly the assumed equations (1).
@@ -97,12 +97,12 @@ Put $`w^*=R_\ell(w)`$, $`z^*=R_{\ell+1}(z)`$,
 $`f^*=R_{\ell+1}(f)`$, and $`y^*=R_{\ell+2}(y)`$. Define
 
 ```math
-g=y+y^*+1=(b-1)bB+bw. \tag{4}
+g=y+y^*+1=(b-1)bB+bw. \qquad\text{(4)}
 ```
 
 For a fixed-width word $X$ of width $a$ and value $x$,
-$\operatorname{val}(\overline X)=b^a-1-x$ and
-$`R_a(\operatorname{val}(\overline X))=b^a-1-R_a(x)`$.
+$\mathrm{val}(\overline X)=b^a-1-x$ and
+$`R_a(\mathrm{val}(\overline X))=b^a-1-R_a(x)`$.
 These two identities give all block values below.
 
 ## 3. Lift A: all intermediate block and coefficient formulas
@@ -204,7 +204,7 @@ S_e=\sum_{j:s_j=e} b^{\sum_{i>j}L_{s_i}},\qquad e\in\{A,B\}.
 Telescoping gives
 
 ```math
-b^N=1+(b^{L_A}-1)S_A+(b^{L_B}-1)S_B. \tag{7}
+b^N=1+(b^{L_A}-1)S_A+(b^{L_B}-1)S_B. \qquad\text{(7)}
 ```
 
 For a phase with original tail value $c$ and width $a$, and block
@@ -215,7 +215,7 @@ unchanged. Therefore its reversed value is
 
 ```math
 R_a(c)+\sum_{e\in\{A,B\}}
-\bigl(R_a(c)(b^{L_e}-1)+R_{L_e}(h_e)\bigr)S_e. \tag{8}
+\bigl(R_a(c)(b^{L_e}-1)+R_{L_e}(h_e)\bigr)S_e. \qquad\text{(8)}
 ```
 
 Each core equation now has a constant term and one coefficient for
@@ -280,13 +280,13 @@ as the base-1286 proof, and set
 
 ```math
 A_{k,n}=U\,1285^k\,W_n\,0^k\,V,
-\qquad n\ge0,\quad k\ge1. \tag{5}
+\qquad n\ge0,\quad k\ge1. \qquad\text{(5)}
 ```
 
 The outer-shell theorem and the two proved core identities give
 
 ```math
-T_{1286}^4(A_{k,n})=A_{k+1,n}. \tag{6}
+T_{1286}^4(A_{k,n})=A_{k+1,n}. \qquad\text{(6)}
 ```
 
 The intervening words use $`Z_n,F_n,Y_n`$ from (2). Even phases have
@@ -330,7 +330,7 @@ J(w_n,d)>963^2b^{d-2}>b^8.
 ```
 
 The odd phases have a negative constant polynomial coefficient, while
-the even phases have the positive constant $\operatorname{val}(V)$;
+the even phases have the positive constant $\mathrm{val}(V)$;
 positive parameter rescaling cannot change that sign. Thus no original
 phase matches the new even phase under such a rescaling. This comparison
 concerns exact polynomial tails, not disjointness of individual numerical

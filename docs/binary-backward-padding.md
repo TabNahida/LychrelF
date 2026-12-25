@@ -99,7 +99,7 @@ the inward high carry `d'` and impose ordinary binary column addition:
 a+z+c&=\ell+2c',\\
 a+z+d'&=h+2d,\qquad h\in\{0,1\}.
 \end{aligned}
-\tag{1}
+\qquad\text{(1)}
 ```
 
 For a nongrowing operation, the corresponding output symbol is
@@ -120,7 +120,7 @@ At an input terminal, the input center has width `r=0` or `1`, and value
 
 ```math
 T=2x+c,\qquad \lfloor T/2^r\rfloor=d.
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Reject if the carry equality fails. Keep the low `r` output digits and,
@@ -161,8 +161,8 @@ No conclusion is inferred from an infinite path without a terminal.
 For a partial map `F`, write
 
 ```math
-\operatorname{Pre}_F(A)=\{x:F(x)\text{ is defined and lies in }A\}.
-\tag{3}
+\mathrm{Pre}_F(A)=\{x:F(x)\text{ is defined and lies in }A\}.
+\qquad\text{(3)}
 ```
 
 Set `B0=Pre_S(U)` and `B_(j+1)=Pre_W(B_j)`. Because operations are
@@ -171,7 +171,7 @@ first `F0,Z0,R1,L0` for `S`, and then `P1,L0` for each wait. Consequently
 
 ```math
 B_j=\{x:W^jS(x)\text{ is defined and unsafe}\}.
-\tag{4}
+\qquad\text{(4)}
 ```
 
 The complete sizes are:

@@ -32,7 +32,7 @@ Recall the raw core map, for a width-$`n`$ word $W$:
 
 ```math
 Z=W+bR_n(W)+b-1-b^n,\qquad F(W)=Z+R_{n+1}(Z)+1.
-\tag{1}
+\qquad\text{(1)}
 ```
 
 Here $R_n$ reverses exactly $n$ digits, and the raw domain requires
@@ -44,7 +44,7 @@ leading zeros.
 and write $W=bV+1$ at width $n=m+1$. Define
 
 ```math
-H=V+R_m(V)+1.\tag{2}
+H=V+R_m(V)+1.\qquad\text{(2)}
 ```
 
 Both raw-domain conditions hold. There is no padding absorption. The
@@ -52,14 +52,14 @@ next word ends in one exactly when $`H<b^m`$. In that case
 
 ```math
 \boxed{V'=H+R_m(H),\qquad F(W)=bV'+1,\qquad |V'|=m+1.}
-\tag{3}
+\qquad\text{(3)}
 ```
 
 Even if $V'$ has a leading zero, its width is $m+1$. On the other hand,
 if $H=b^m+J$ with $`0\le J<b^m`$, then
 
 ```math
-F(W)=b^{m+1}+b\bigl(J+R_m(J)\bigr)+2.\tag{4}
+F(W)=b^{m+1}+b\bigl(J+R_m(J)\bigr)+2.\qquad\text{(4)}
 ```
 
 This case ends in two and exits the last-digit-one plateau. Exit is
@@ -88,8 +88,8 @@ The plateau test can be written without performing either full sum:
 ```math
 H<b^m
 \iff V+R_m(V)<b^m-1
-\iff V<\operatorname{comp}_m(R_m(V)).
-\tag{5}
+\iff V<\mathrm{comp}_m(R_m(V)).
+\qquad\text{(5)}
 ```
 
 Read opposite digit pairs of $V$ from its outside toward its center.
@@ -118,7 +118,7 @@ stored zero coefficient at $x^1$. Until any carry occurs in either
 compressed addition, the exact polynomial recurrence is
 
 ```math
-P_{t+1}(x)=2(1+x)P_t(x)+1+x^{t+1}.\tag{6}
+P_{t+1}(x)=2(1+x)P_t(x)+1+x^{t+1}.\qquad\text{(6)}
 ```
 
 The first terms are
@@ -133,7 +133,7 @@ polynomial. Its two nonzero edge coefficients are
 $3\cdot2^t-1$ (the two edges coincide at $t=0$), and
 
 ```math
-P_t(1)=\frac{8\cdot4^t-2}{3}.\tag{7}
+P_t(1)=\frac{8\cdot4^t-2}{3}.\qquad\text{(7)}
 ```
 
 Equation (7) follows from $`P_{t+1}(1)=4P_t(1)+2`$ and $P_0(1)=2$.
@@ -176,7 +176,7 @@ Reversing the displayed identity at width $m$ therefore gives
 
 ```math
 R_m(P)=xP+(1-bx)R_{m-1}(E)-x(x-b)E.
-\tag{8}
+\qquad\text{(8)}
 ```
 
 The initial pair $P=2,E=0,m=2$ also satisfies (8). In the next
@@ -195,7 +195,7 @@ Adding $H$ to its reversal and applying its second carries yields
 P'={}&2(1+x)P+1+x^{m-1}\\
  &+(1-bx)R_{m-1}(2E+C)\\
  &+(x-b)(C+D-2xE).
-\end{aligned}}\tag{9}
+\end{aligned}}\qquad\text{(9)}
 ```
 
 This is equality of integer coefficient arrays, including all
@@ -209,7 +209,7 @@ $m=t+2$, so (9) gives the exact scalar recurrence
 ```math
 V_{t+1}=2(b+1)V_t+1+b^{t+1}-(b^2-1)J_t,\qquad
 J_t=R_{t+1}(2E+C)(b).
-\tag{10}
+\qquad\text{(10)}
 ```
 
 For $b\ge4$, $J_t$ is a base-$`b`$ word over digits $0,1,2,3$.
@@ -236,7 +236,7 @@ Consequently, for $S=2A+1+c$,
 
 ```math
 a'=S\bmod b,\qquad e'=\left\lfloor\frac{S+d}{b}\right\rfloor.
-\tag{10a}
+\qquad\text{(10a)}
 ```
 
 Since $1\le S\le2b-2$, the next extreme sum satisfies
@@ -245,7 +245,7 @@ Since $1\le S\le2b-2$, the next extreme sum satisfies
 A'=\begin{cases}
 S-(b-1)\lfloor S/b\rfloor,&S\ne b-1,\\
 b-1+d,&S=b-1.
-\end{cases}\tag{10b}
+\end{cases}\qquad\text{(10b)}
 ```
 
 Away from the threshold, this is a doubling rule modulo $b-1$ with
@@ -268,7 +268,7 @@ $k\ge0$, there are two same-width words $`W_k^-,W_k^+\in L_2`$,
 both beginning and ending in one, that have the same first and last
 
 ```math
-r_k=b+3+2(b+1)k\tag{11}
+r_k=b+3+2(b+1)k\qquad\text{(11)}
 ```
 
 digits. Their raw and normalized maps are defined and absorb no
@@ -291,7 +291,7 @@ Complete the plus word by the pair $(b-1,0)$ and center digit $b-8$.
 Their common width is
 
 ```math
-|W_k^\pm|=2b+9+4(b+1)k=2r_k+3.\tag{12}
+|W_k^\pm|=2b+9+4(b+1)k=2r_k+3.\qquad\text{(12)}
 ```
 
 The core pairs in $UT^k$ make the first $r_k-1$ opposite sums of

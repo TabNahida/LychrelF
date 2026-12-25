@@ -31,7 +31,7 @@ c1,...,cn:
 x_0+b&=z_0+b c_1+1,\\
 x_i+x_{n-i}+c_i&=z_i+b c_{i+1},&&1\le i<n,\\
 x_0+c_n&=z_n+1.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 These are the columns of
@@ -42,7 +42,7 @@ An ordinary incremented half-step of width m is
 
 ```math
 z_i+z_{m-1-i}+d_i=f_i+b d_{i+1},\qquad
-d_0=1,\quad d_m=0. \tag{2}
+d_0=1,\quad d_m=0. \qquad\text{(2)}
 ```
 
 Every digit has the explicit domain [0,b-1]. Apply (1),(2),(1),(2)
@@ -122,7 +122,7 @@ complete classification at any of these widths.
 The outer arithmetic modulus is 5819. Direct modular enumeration gives
 
 ```math
-\operatorname{ord}_{5819}(-2)=2530,\quad
+\mathrm{ord}_{5819}(-2)=2530,\quad
 (-2)^{668}=3\pmod{5819},\quad -1\notin\langle-2\rangle.
 ```
 
@@ -145,7 +145,7 @@ and for j=0,...,1858 set
 Then, most significant first,
 
 ```math
-U=[1,d_{1859},d_{1858},\ldots,d_0,1452]. \tag{3}
+U=[1,d_{1859},d_{1858},\ldots,d_0,1452]. \qquad\text{(3)}
 ```
 
 The scalar encodings `2d_j+4e_j-c_j` are 1860 distinct valid states,
@@ -160,7 +160,7 @@ Define
 
 ```math
 p=D+C-1-u,\quad
-v=R_{a-1}((p-u-1)/b),\quad t=v+R_a(u). \tag{4}
+v=R_{a-1}((p-u-1)/b),\quad t=v+R_a(u). \qquad\text{(4)}
 ```
 
 The quotient is an integer in [0,C). Let V,P,Q be the fixed-width
@@ -168,7 +168,7 @@ words for v,p,t, of lengths a-1,a,a. All four outer identities hold:
 
 ```math
 p=u+1+bR_{a-1}(v),\quad t=v+R_a(u),\quad
-p+R_a(t)+1=b(u+1),\quad R_a(p)+R_a(u)=D. \tag{5}
+p+R_a(t)+1=b(u+1),\quad R_a(p)+R_a(u)=D. \qquad\text{(5)}
 ```
 
 The endpoint digits are `(U[0],V[-1])=(1,2903)` and
@@ -182,7 +182,7 @@ Put M=2905. For every integer k>=1 define
 \begin{aligned}
 A_k&=UM^kW0^kV, & H_k&=P0^{k-1}ZM^{k-1}Q,\\
 C_k&=UM^kF0^kV, & J_k&=P0^{k-1}YM^{k-1}Q.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 For completeness, the intermediate algebra uses q=`b^k`. For a core

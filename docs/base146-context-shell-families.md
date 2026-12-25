@@ -49,7 +49,7 @@ chain
 ```math
 M^rW0^r\ \longrightarrow\ 0^rZM^r\;
  \longrightarrow\ M^rF0^r\ \longrightarrow\ 0^rYM^r\;
- \longrightarrow\ M^{r+1}W0^{r+1}. \tag{1}
+ \longrightarrow\ M^{r+1}W0^{r+1}. \qquad\text{(1)}
 ```
 
 For example, the raw padding identity is
@@ -77,7 +77,7 @@ C_r&=L_0M^rW0^rR_0=LM^{r+1}W0^{r+1}R,\\
 Z_r&=L_1 0^r ZM^rR_1,\\
 F_r&=L_2M^rF0^rR_2,\\
 Y_r&=L_3 0^r YM^rR_3.
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 Their widths are $\ell,\ell+1,\ell+1,\ell+2$, where $\ell=19+2r$,
@@ -116,7 +116,7 @@ $`u=[U]_b`$, $D=b^{80}$, $H=b^{79}$, and define
 ```math
 p=D+H-1-u,\qquad
   v=R_{79}\left(\frac{p-u-1}{b}\right),\qquad
-  t=v+R_{80}(u). \tag{3}
+  t=v+R_{80}(u). \qquad\text{(3)}
 ```
 
 Represent $v,p,t$ at widths $79,80,80$ as $V,P,Q$. The quotient in
@@ -129,15 +129,15 @@ p&=u+1+bR_{79}(v),\\
 t&=v+R_{80}(u),\\
 p+R_{80}(t)+1&=b(u+1),\\
 R_{80}(p)+R_{80}(u)&=D.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 All four shell words have legal digits, and their fixed endpoint pairs
 are
 
 ```math
-\bigl(U_{\rm first},V_{\rm last}\bigr)=(1,143),\qquad
-  \bigl(P_{\rm first},Q_{\rm last}\bigr)=(145,144). \tag{5}
+\bigl(U_{\mathrm{first}},V_{\mathrm{last}}\bigr)=(1,143),\qquad
+  \bigl(P_{\mathrm{first}},Q_{\mathrm{last}}\bigr)=(145,144). \qquad\text{(5)}
 ```
 
 The new artifact copies all four complete arrays and exact integer
@@ -164,7 +164,7 @@ Let their values be $z,f$, and put $q=b^k$. Concatenation gives
 {}[\mathsf O_k(Z')]_b
  &=p b^nHq^2+(z+1)Hq+t-D.
 \end{aligned}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The reversals of these full words are
@@ -177,7 +177,7 @@ R(\mathsf O_k(Z'))
  &=(R_{80}(t)+1)b^nHq^2
    +(R_{n+1}(z)-b^{n+1})Hq+R_{80}(p).
 \end{aligned}
-\tag{7}
+\qquad\text{(7)}
 ```
 
 The outermost digits are nonzero, so these fixed-width reversals equal
@@ -188,7 +188,7 @@ $H(x+bR_n(x)+b-b^n)=H(z+1)$, and the constant becomes $t-D$.
 Thus
 
 ```math
-T_b(\mathsf E_k(X))=\mathsf O_k(\mathsf U_n(X)). \tag{8}
+T_b(\mathsf E_k(X))=\mathsf O_k(\mathsf U_n(X)). \qquad\text{(8)}
 ```
 
 Adding the second lines, the quadratic coefficient becomes
@@ -197,7 +197,7 @@ $H(z+R_{n+1}(z)+1-b^{n+1})=H(f-b^{n+1})$; and the constant
 is $t-D+R_{80}(p)=v$. Therefore
 
 ```math
-T_b(\mathsf O_k(Z'))=\mathsf E_k(\mathsf V_{n+1}(Z')). \tag{9}
+T_b(\mathsf O_k(Z'))=\mathsf E_k(\mathsf V_{n+1}(Z')). \qquad\text{(9)}
 ```
 
 These are exact identities for every $k\ge1$ and every width-valid
@@ -214,14 +214,14 @@ A_{r,k}&=UM^kC_r0^kV,\\
 H_{r,k}&=P0^{k-1}Z_rM^{k-1}Q,\\
 B_{r,k}&=UM^kF_r0^kV,\\
 J_{r,k}&=P0^{k-1}Y_rM^{k-1}Q.
-\end{aligned} \tag{10}
+\end{aligned} \qquad\text{(10)}
 ```
 
 Their exact ordinary reverse-and-add transitions are
 
 ```math
 A_{r,k}\longrightarrow H_{r,k}\longrightarrow B_{r,k}
- \longrightarrow J_{r,k}\longrightarrow A_{r,k+1}. \tag{11}
+ \longrightarrow J_{r,k}\longrightarrow A_{r,k+1}. \qquad\text{(11)}
 ```
 
 For the last equality, the core becomes $MC_r0$, and

@@ -51,7 +51,7 @@ is needed. In particular, the displayed longer words are not palindromes.
 Define the auxiliary literals
 
 ```math
-a=0\overline F,\qquad \beta=0\overline W. \tag{1}
+a=0\overline F,\qquad \beta=0\overline W. \qquad\text{(1)}
 ```
 
 Their widths are $\ell+2$ and $\ell+1$ respectively. These are word
@@ -131,7 +131,7 @@ $\mathcal R=K_R$. The exact language equations are
              \ \cup\ aM\mathcal T a
              \ \cup\ \beta M\mathcal Y\beta
              \ \cup\ \beta MM\mathcal T0\beta.
-\end{aligned}} \tag{2}
+\end{aligned}} \qquad\text{(2)}
 ```
 
 They are least fixed-point equations: start from literal productions
@@ -196,7 +196,7 @@ and put $L=2\ell+3$. From (2),
 Y&=x^{\ell+1}+x^L R,\\
 X&=x^\ell+x^{\ell+L}+x^{2L}T+x^L R,\\
 R&=x^{\ell+1}+x^{\ell+2}+x^2R+2x^{L+2}T+x^L Y.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 Let $D=1-x^2-x^{2L}$ and $A=x^\ell(1+x+x^L)$. Eliminate
@@ -217,13 +217,13 @@ formal power series. Therefore $R=xT$, and
 
 ```math
 T=\frac{x^\ell(1+x+x^L)}{1-x^2-2x^{L+1}-x^{2L}}
- =\frac{x^\ell}{1-x-x^L}. \tag{4}
+ =\frac{x^\ell}{1-x-x^L}. \qquad\text{(4)}
 ```
 
 The other three series are
 
 ```math
-R=xT,\qquad X=(1-x)T=x^\ell+x^LT,\qquad Y=xX. \tag{5}
+R=xT,\qquad X=(1-x)T=x^\ell+x^LT,\qquad Y=xX. \qquad\text{(5)}
 ```
 
 Thus the denominator is explained by the shared labeled graph and its
@@ -241,7 +241,7 @@ zero. These digits are distinct. Therefore every accepted core has the
 unique padding decomposition
 
 ```math
-M^jV0^j,\qquad j\ge0,\quad V\in\mathcal X\cup\mathcal Y. \tag{6}
+M^jV0^j,\qquad j\ge0,\quad V\in\mathcal X\cup\mathcal Y. \qquad\text{(6)}
 ```
 
 Removing padding changes the counting series to
@@ -276,7 +276,7 @@ $\Phi^2(\mathcal X)=M\mathcal X0$.
 Combining this with (6), every accepted core has a unique representation
 
 ```math
-\boxed{C=\Phi^j(V),\qquad j\ge0,\quad V\in\mathcal X.} \tag{7}
+\boxed{C=\Phi^j(V),\qquad j\ge0,\quad V\in\mathcal X.} \qquad\text{(7)}
 ```
 
 This is a normal form for the core-step and padding relation. It is
@@ -331,7 +331,7 @@ sublanguage has series
 
 ```math
 x^\ell P(x)
-=x^\ell\frac{(1+x)(1-x+x^L)}{1-x^2-x^{2L}}. \tag{8}
+=x^\ell\frac{(1+x)(1-x+x^L)}{1-x^2-x^{2L}}. \qquad\text{(8)}
 ```
 
 Compare it with $X=(1-x)x^\ell/(1-x-x^L)$. The coefficients agree
@@ -353,7 +353,7 @@ W0^{\ell+3}\overline F M^{\ell+3}W.
 The other two primitive words have uniform formulas:
 
 ```math
-\boxed{WaMF aMW,\qquad W0\beta MF\beta MMW.} \tag{9}
+\boxed{WaMF aMW,\qquad W0\beta MF\beta MMW.} \qquad\text{(9)}
 ```
 
 The first uses the $WaM\mathcal T aMW$ production with

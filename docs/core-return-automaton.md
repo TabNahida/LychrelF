@@ -4,7 +4,7 @@ The two-step core map in [the base-26 analysis](base26-core-analysis.md)
 admits an exact finite-state test for the return
 
 ```math
-F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw. \tag{1}
+F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw. \qquad\text{(1)}
 ```
 
 The test covers **every fixed core width $\ell\ge1$** for each chosen
@@ -39,13 +39,13 @@ f&=z+R_{\ell+1}(z)+1,\\
 y&=f+bR_{\ell+1}(f)+(b-1)-b^{\ell+1},\\
 g&=y+R_{\ell+2}(y)+1.
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Both core-map applications must be defined:
 
 ```math
-0\le z,f<b^{\ell+1},\qquad 0\le y,g<b^{\ell+2}. \tag{3}
+0\le z,f<b^{\ell+1},\qquad 0\le y,g<b^{\ell+2}. \qquad\text{(3)}
 ```
 
 The desired final width-$`(\ell+2)`$ word is $(b-1)W0$, where $W$
@@ -84,7 +84,7 @@ z_0&=w_0+b-1-bc_1,\\
 z_i&=w_i+w_{\ell-i}+c_i-bc_{i+1},\quad 1\le i\le\ell-1,\\
 z_\ell&=w_0+c_\ell-1.
 \end{aligned}
-\tag{4}
+\qquad\text{(4)}
 ```
 
 Here $`c_1,\ldots,c_\ell\in\{0,1\}`$. The last expression must be a
@@ -99,7 +99,7 @@ The extra one is an initial carry. With $d_0=1$ and
 $d_{\ell+1}=0$,
 
 ```math
-f_i=z_i+z_{\ell-i}+d_i-bd_{i+1},\qquad 0\le i\le\ell. \tag{5}
+f_i=z_i+z_{\ell-i}+d_i-bd_{i+1},\qquad 0\le i\le\ell. \qquad\text{(5)}
 ```
 
 The terminal zero carry is exactly the upper width constraint on $f$.
@@ -115,7 +115,7 @@ y_0&=f_0+b-1-be_1,\\
 y_i&=f_i+f_{\ell+1-i}+e_i-be_{i+1},\quad 1\le i\le\ell,\\
 y_{\ell+1}&=f_0+e_{\ell+1}-1.
 \end{aligned}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 Again $`e_1,\ldots,e_{\ell+1}`$ are binary, and both exceptional end
@@ -126,14 +126,14 @@ expressions must be legal digits.
 With $h_0=1$ and $h_{\ell+2}=0$,
 
 ```math
-g_i=y_i+y_{\ell+1-i}+h_i-bh_{i+1},\qquad0\le i\le\ell+1. \tag{7}
+g_i=y_i+y_{\ell+1-i}+h_i-bh_{i+1},\qquad0\le i\le\ell+1. \qquad\text{(7)}
 ```
 
 The target specifies
 
 ```math
 g_0=0,\qquad g_i=w_{i-1}\ (1\le i\le\ell),
-\qquad g_{\ell+1}=b-1. \tag{8}
+\qquad g_{\ell+1}=b-1. \qquad\text{(8)}
 ```
 
 Equations (4)--(8), with all their digit and carry ranges, are necessary
@@ -156,7 +156,7 @@ f_R&=z_L+z_R+d_R,\\
 f_L+b-1&=be_L+y_L,\quad 0\le y_L<b,\\
 y_R&=f_L+e_R-1.
 \end{aligned}
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Reject unless $`z_R,f_R,y_R`$ are also digits. These expressions are the
@@ -173,13 +173,13 @@ forces $h_1=1$ and $S=b-1$. The second then forces
 $h_{\ell+1}=0$. Thus initialization accepts exactly when
 
 ```math
-y_L+y_R=b-1. \tag{10}
+y_L+y_R=b-1. \qquad\text{(10)}
 ```
 
 The resulting initial state is
 
 ```math
-(x,f_R,c_L,c_R,d_L,d_R,e_L,e_R,1,0). \tag{11}
+(x,f_R,c_L,c_R,d_L,d_R,e_L,e_R,1,0). \qquad\text{(11)}
 ```
 
 Some independently chosen left and right carries will refer to the same
@@ -192,7 +192,7 @@ incorrectly eliminate longer cores.
 Before ordinary stage $i\ge1$, a state is
 
 ```math
-s=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R). \tag{12}
+s=(p,t,c_L,c_R,d_L,d_R,e_L,e_R,h_L,h_R). \qquad\text{(12)}
 ```
 
 Its indices are
@@ -223,13 +223,13 @@ y_R&=f_L+t+e'_R-be_R,\\
 p&=y_L+y_R+h_L-bh'_L,&
 \bar x&=y_L+y_R+h'_R-bh_R.
 \end{aligned}
-\tag{13}
+\qquad\text{(13)}
 ```
 
 All six new $z,f,y$ values must be digits. The new state is
 
 ```math
-s'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R), \tag{14}
+s'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h'_L,h'_R), \qquad\text{(14)}
 ```
 
 and the edge records $(x,\bar x)$. The $y$ pair uses $f_L+t$, rather
@@ -267,7 +267,7 @@ Eliminating $z,f,y$ from (13) gives
                     +d_L-bd'_L+t\bigr)\\
     &-e_L-e'_R+b(e'_L+e_R).
 \end{aligned}
-\tag{15}
+\qquad\text{(15)}
 ```
 
 An integer quotient in the digit range proposes a single $x$; the checker
@@ -287,7 +287,7 @@ For $\ell=2r+1$, initialization followed by $r$ ordinary transitions
 has processed all $w,z,f$ digits. Their carry fronts meet exactly when
 
 ```math
-c_L=c_R,\qquad d_L=d_R. \tag{16}
+c_L=c_R,\qquad d_L=d_R. \qquad\text{(16)}
 ```
 
 One central $y$ digit remains. The stored $t$ is the central input
@@ -302,7 +302,7 @@ odd-center acceptance test is
 
 ```math
 c_L=c_R,\quad d_L=d_R,\quad0\le Y<b,
-\quad2Y+h_L-bh_R=p. \tag{17}
+\quad2Y+h_L-bh_R=p. \qquad\text{(17)}
 ```
 
 This is a property of a state. It also tests $\ell=1$ directly on the
@@ -321,7 +321,7 @@ c'_L&=c_R,&c'_R&=c_L,\\
 d'_L&=d_R,&d'_R&=d_L,\\
 e'_L&=e'_R,&h'_L&=h'_R.
 \end{aligned}
-\tag{18}
+\qquad\text{(18)}
 ```
 
 The crossed $c,d$ identities identify the two copies of the carries

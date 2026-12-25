@@ -101,7 +101,7 @@ The first three added edges give the following states and exact domains:
 The fourth edge, back to `00001101`, requires the low digit
 
 ```math
-x=\frac{-119b+62922}{65536}. \tag{1}
+x=\frac{-119b+62922}{65536}. \qquad\text{(1)}
 ```
 
 Its integrality refines the base domain to
@@ -118,14 +118,14 @@ carry path `10001110 -> 00001100`. At its final state,
 
 ```math
 p_0=\frac{b-2}{16},\qquad t_0=\frac{5b-2}{8},\qquad
-b\equiv2\pmod{16},\quad b\ge2. \tag{2}
+b\equiv2\pmod{16},\quad b\ge2. \qquad\text{(2)}
 ```
 
 Repeat the carry self-loop `00001100`. Write $c=b-1$. Its exact
 digit-coordinate map is
 
 ```math
-p'=\frac{2c-3p-2t}{4},\qquad t'=c+\frac p2-t. \tag{3}
+p'=\frac{2c-3p-2t}{4},\qquad t'=c+\frac p2-t. \qquad\text{(3)}
 ```
 
 Its fixed point is $(2c/15,8c/15)$. With
@@ -141,7 +141,7 @@ The positive definite form $Q(u,v)=4u^2-2uv+4v^2$ is preserved.
 At the initial state (2), direct substitution gives
 
 ```math
-\boxed{Q(u,v)=\frac{8c^2+45c+75}{120}.} \tag{4}
+\boxed{Q(u,v)=\frac{8c^2+45c+75}{120}.} \qquad\text{(4)}
 ```
 
 Unlike a claim about the entire carry graph, this is a genuine invariant
@@ -197,7 +197,7 @@ Set $K=15p-2c$, an integer. Equation (4) then gives
 or, after completing a square,
 
 ```math
-\boxed{(32K)^2-(16c+45)^2=375.} \tag{5}
+\boxed{(32K)^2-(16c+45)^2=375.} \qquad\text{(5)}
 ```
 
 Put $`Y=16c+45=16b+29>0`$. The two positive integers
@@ -218,7 +218,7 @@ so Cauchy--Schwarz in this quadratic form gives
 Using (4) and dividing by 512 yields
 
 ```math
-119c^2-90c-150\le0. \tag{6}
+119c^2-90c-150\le0. \qquad\text{(6)}
 ```
 
 At $c=2$ the left side is positive and it is strictly increasing for
@@ -237,7 +237,7 @@ is 65536, so
 Substitution and division by 512 give
 
 ```math
-15311c^2-5760c-9600\le0. \tag{7}
+15311c^2-5760c-9600\le0. \qquad\text{(7)}
 ```
 
 Again the expression is positive at $c=2$ and increases thereafter.

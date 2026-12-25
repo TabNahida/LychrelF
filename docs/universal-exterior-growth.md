@@ -17,7 +17,7 @@ U_b=\begin{cases}
 1,&b=2,\\
 2/3,&b=3,4,\\
 1/2,&b\ge5.
-\end{cases}} \tag{1}
+\end{cases}} \qquad\text{(1)}
 ```
 
 Both endpoints of this interval are attained by walks in the necessary
@@ -37,7 +37,7 @@ any palindrome:
 
 ```math
 \frac1L\le\liminf_{t\to\infty}\frac{\ell(n_t)}t
-\le\limsup_{t\to\infty}\frac{\ell(n_t)}t\le U_b. \tag{2}
+\le\limsup_{t\to\infty}\frac{\ell(n_t)}t\le U_b. \qquad\text{(2)}
 ```
 
 This does not assert convergence, attainment by actual trajectories, or
@@ -62,7 +62,7 @@ s'=\begin{cases}
 2s+h,&\delta=0,\\
 s-b+1,&s\ge b,\\
 b,&s=b-1,\ h=1.
-\end{cases} \tag{3}
+\end{cases} \qquad\text{(3)}
 ```
 
 The last case is an exceptional overflow: the low addition has no carry,
@@ -73,7 +73,7 @@ both values of $h$ independently only enlarges the set of possibilities.
 For an edge cost $a\delta+c$ and potential $P$, the inequality
 
 ```math
-a\delta+c+P(s)-P(s')\ge0 \tag{4}
+a\delta+c+P(s)-P(s')\ge0 \qquad\text{(4)}
 ```
 
 telescopes on any closed walk to $ag+cp\ge0$.
@@ -93,7 +93,7 @@ Its reduced cost for $L\delta-1$ is exactly zero.
 For an ordinary overflow, $s'=s-b+1$. We need
 
 ```math
-\lfloor\log_2s\rfloor-\lfloor\log_2(s-b+1)\rfloor\le r. \tag{5}
+\lfloor\log_2s\rfloor-\lfloor\log_2(s-b+1)\rfloor\le r. \qquad\text{(5)}
 ```
 
 If $`s<2^{r+1}`$, the first term is at most $r$ and the second is
@@ -130,7 +130,7 @@ For $b\ge5$, define
 P_U(s)=\begin{cases}
 \lfloor\log_2 s\rfloor,&s<b,\\
 1+\lfloor\log_2(s-b+1)\rfloor,&s\ge b.
-\end{cases} \tag{6}
+\end{cases} \qquad\text{(6)}
 ```
 
 We prove $`1-2\delta+P_U(s)-P_U(s')\ge0`$.
@@ -184,13 +184,13 @@ $`P(s_0)-P(s_t)`$ instead of zero. If $K=\lfloor\log_2(2b-2)\rfloor$,
 the lower potential takes values in $`[-K,0]`$, so
 
 ```math
-G_t\ge\frac{t-K}{L}. \tag{7}
+G_t\ge\frac{t-K}{L}. \qquad\text{(7)}
 ```
 
 For $b\ge5$, the upper potential takes values in $`[0,K]`$, giving
 
 ```math
-G_t\le\frac{t+K}{2}. \tag{8}
+G_t\le\frac{t+K}{2}. \qquad\text{(8)}
 ```
 
 In bases three and four its range has length three, giving
@@ -208,14 +208,14 @@ In an even base, suppose the sole growing constant digit $d$ is coprime
 to $b-1$. Its return requires
 
 ```math
-\operatorname{ord}_{b-1}(2)\mid p,\qquad (b-1)\mid g.
+\mathrm{ord}_{b-1}(2)\mid p,\qquad (b-1)\mid g.
 ```
 
 For $b\ge6$, $g\le p/2$ therefore forces $p\ge2(b-1)$. More precisely,
-writing $o=\operatorname{ord}_{b-1}(2)$ gives
+writing $o=\mathrm{ord}_{b-1}(2)$ gives
 
 ```math
-p\ge o\left\lceil\frac{2(b-1)}o\right\rceil. \tag{9}
+p\ge o\left\lceil\frac{2(b-1)}o\right\rceil. \qquad\text{(9)}
 ```
 
 For example, this bound is 18 in base ten, 36 in base fourteen, 40 in

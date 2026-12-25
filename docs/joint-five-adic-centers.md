@@ -9,7 +9,7 @@ power of five. Here the common-zero classes of C,D are classified at
 every five-adic depth, and the necessary divisor bound improves to
 
 ```math
-\boxed{C_{n,m}\mid5V_h.}\tag{1}
+\boxed{C_{n,m}\mid5V_h.}\qquad\text{(1)}
 ```
 
 The two directions remain terminal `(n,m)=(k,k+h)` and early
@@ -23,14 +23,14 @@ nonnegative n,m,
 ```math
 \boxed{5^e\mid C_{n,m},D_{n,m}
 \iff n\equiv n_*\pmod{5^{e-1}},\quad
-n+m\equiv s_*\pmod{5^e}.}\tag{2}
+n+m\equiv s_*\pmod{5^e}.}\qquad\text{(2)}
 ```
 
 Equivalently, with `v5(0)=infinity`,
 
 ```math
 \boxed{v_5(\gcd(C_{n,m},D_{n,m}))
-=\min\{v_5(n-n_*)+1,\ v_5(n+m-s_*)\}.}\tag{3}
+=\min\{v_5(n-n_*)+1,\ v_5(n+m-s_*)\}.}\qquad\text{(3)}
 ```
 
 For each fixed nonnegative h the exact maximum of this common valuation
@@ -40,7 +40,7 @@ over all running indices k>=0 is
 \begin{aligned}
 \mathcal T_h:&\quad 1+v_5(h-\eta),\\
 \mathcal E_h:&\quad 1+v_5(h+\eta).
-\end{aligned}\tag{4}
+\end{aligned}\qquad\text{(4)}
 ```
 
 The maxima are finite and attained. They concern a common prime-power
@@ -56,7 +56,7 @@ using ordinary nonzero integers V_h:
 1+v_5(V_h),&\mathcal T_h:\ h\equiv3\pmod5,\\
 1+v_5(V_h),&\mathcal E_h:\ h\equiv2\pmod5,\\
 1,&\text{otherwise}.
-\end{cases}\tag{5}
+\end{cases}\qquad\text{(5)}
 ```
 
 An integer center has C dividing D, so its C has the same five-adic
@@ -138,7 +138,7 @@ divisible by25. Induction by taking fifth powers now gives, for every
 r>=1,
 
 ```math
-Z^{5^r}\equiv I+5^rK\pmod{5^{r+1}}.\tag{6}
+Z^{5^r}\equiv I+5^rK\pmod{5^{r+1}}.\qquad\text{(6)}
 ```
 
 All binomial terms of degree at least two acquire valuation at least
@@ -146,7 +146,7 @@ r+2 in the induction step. Thus for integers i,j,
 
 ```math
 A^{i5^r}\equiv I+i5^r(A-I),\qquad
-T^{j5^r}\equiv I+j5^r(T-I)\pmod{5^{r+1}}.\tag{7}
+T^{j5^r}\equiv I+j5^r(T-I)\pmod{5^{r+1}}.\qquad\text{(7)}
 ```
 
 The matrices are invertible over Z_5, so the congruence also holds for
@@ -161,7 +161,7 @@ Modulo five, `Z^x=I+xK` because `K^2=0`. Expanding the two transfer
 representations gives, exactly,
 
 ```math
-c(n,m)=4+2n+2m,\qquad e(n,m)=4+n+2m\pmod5.\tag{8}
+c(n,m)=4+2n+2m,\qquad e(n,m)=4+n+2m\pmod5.\qquad\text{(8)}
 ```
 
 Both mixed n*m coefficients vanish. The derivative matrix is constant:
@@ -177,7 +177,7 @@ translation formula
 ```math
 \mathcal F(n+i5^r,m+j5^r)
 \equiv\mathcal F(n,m)+5^rJ\binom ij\pmod{5^{r+1}}
-\qquad(r\ge1).\tag{9}
+\qquad(r\ge1).\qquad\text{(9)}
 ```
 
 Here the absence of a mixed term in (8) also makes the two derivative
@@ -197,7 +197,7 @@ Its 25 possible lifts are indexed by i,j modulo5. By (9), exactly one
 is zero: its correction solves `J(i,j)^T=-(f_r,g_r)^T`. Explicitly,
 
 ```math
-i=-f_r-4g_r,\qquad j=-2f_r-g_r\pmod5.\tag{10}
+i=-f_r-4g_r,\qquad j=-2f_r-g_r\pmod5.\qquad\text{(10)}
 ```
 
 Every zero at the higher level must reduce to the unique lower zero.
@@ -207,7 +207,7 @@ statement
 
 ```math
 c(n,m)=e(n,m)=0\pmod{5^r}
-\iff(n,m)=(n_*,m_*)\pmod{5^r}.\tag{11}
+\iff(n,m)=(n_*,m_*)\pmod{5^r}.\qquad\text{(11)}
 ```
 
 This inverse direction is essential for extracting valuations.
@@ -217,7 +217,7 @@ of D: since `D=4C+5E`,
 
 ```math
 C=D=0\pmod{5^e}
-\iff c=0\pmod{5^e},\quad e(n,m)=0\pmod{5^{e-1}}.\tag{12}
+\iff c=0\pmod{5^e},\quad e(n,m)=0\pmod{5^{e-1}}.\qquad\text{(12)}
 ```
 
 For e=1, (8) gives simply `n+m=3 modulo5`, agreeing with (2).
@@ -341,7 +341,7 @@ In the terminal direction put `x=k-n_*` and `delta=h-eta`.
 Equation (3) becomes
 
 ```math
-\min\{v_5(x)+1,\ v_5(2x+\delta)\}.\tag{13}
+\min\{v_5(x)+1,\ v_5(2x+\delta)\}.\qquad\text{(13)}
 ```
 
 For it to be at least e, x must be zero modulo `5^(e-1)` and

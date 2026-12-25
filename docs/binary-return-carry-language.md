@@ -13,7 +13,7 @@ Number prefix additions from zero through nineteen. The necessary
 prefix carry word is
 
 ```math
-0^7\,1^{10}\,h\,1\,0,\qquad h\in\{0,1\}. \tag{1}
+0^7\,1^{10}\,h\,1\,0,\qquad h\in\{0,1\}. \qquad\text{(1)}
 ```
 
 Each waiting pair has carries `(1,0)`. Reset and recovery together have
@@ -80,7 +80,7 @@ touch. In the upper retained block allow the incoming carry
 
 ```math
 u'=(u+R_3(v)+\alpha)\bmod8,\qquad
-s=v+R_3(u)+q,\qquad H=\lfloor s/8\rfloor. \tag{2}
+s=v+R_3(u)+q,\qquad H=\lfloor s/8\rfloor. \qquad\text{(2)}
 ```
 
 `H` is the high middle carry recorded in (1). The upper block update is
@@ -155,7 +155,7 @@ Fix `h`, let `E_h` be the boundary states reached from `C` by the prefix
 with carry 17 equal to `h`, and iterate the deterministic subset map
 
 ```math
-E_h(0)=E_h,\qquad E_h(k+1)=W(E_h(k)). \tag{3}
+E_h(0)=E_h,\qquad E_h(k+1)=W(E_h(k)). \qquad\text{(3)}
 ```
 
 Gap `k` is accepted exactly when `SUFFIX(E_h(k))` meets `C`. A repeated
@@ -246,7 +246,7 @@ Reversing at width `n` gives `R_n(r)=2^m-4`, hence
 
 ```math
 q=3\cdot2^{m-1}-6,\qquad R_n(q)=q/2,\qquad
-t=9(2^{m-2}-1)\quad\text{at width }m+2. \tag{4}
+t=9(2^{m-2}-1)\quad\text{at width }m+2. \qquad\text{(4)}
 ```
 
 The width-`m+1` word for `q` is `10 1^(m-4) 010`. Its reversal is

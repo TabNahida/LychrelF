@@ -5,7 +5,7 @@ For **every** integer base $b\ge2$, let
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
 E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.
 ```
-Here $`T_b(n)=n+\operatorname{rev}_b(n)`$ continues even through a
+Here $`T_b(n)=n+\mathrm{rev}_b(n)`$ continues even through a
 palindrome. This note uses the **strict** test from time zero.
 Under [VanLandingham's convention](positive-steps.md), which tests
 positive steps only, the universal criterion instead requires an
@@ -79,7 +79,7 @@ possible depth, so no other member can encounter it en route to
 $A_b$. Consequently for $n\in E_b$,
 ```math
 n\text{ is Lychrel}\quad\Longleftrightarrow\quad
-n\ne\operatorname{rev}_b(n)\ \text{ and }\ A_b\text{ is Lychrel}.
+n\ne\mathrm{rev}_b(n)\ \text{ and }\ A_b\text{ is Lychrel}.
 ```
 
 ### Decimal application

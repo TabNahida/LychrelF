@@ -43,7 +43,7 @@ defined and tests
 
 ```math
 F_{\ell+1}(F_\ell(W))=(b-1)b^{\ell+1}+bW,
-\qquad \ell\ge1. \tag{1}
+\qquad \ell\ge1. \qquad\text{(1)}
 ```
 
 The right side is the fixed-width word $(b-1)W0$. The full derivation of

@@ -59,7 +59,7 @@ $`H=a_d-e_d\ge1`$ without changing the sign conditions.
 
 ## 3. The reversed lower vector has a prescribed sign
 
-Write $h=\operatorname{len}_b(H)$ and use the exact reversal coefficients
+Write $h=\mathrm{len}_b(H)$ and use the exact reversal coefficients
 
 ```math
 r_{d-i}=b^h(\sigma_b(a_i-e_i)-e_i)\quad(1\le i<d),\qquad

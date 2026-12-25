@@ -36,7 +36,7 @@ $s$ copies on each side gives $g=6s$. The previously proved bounds are
 
 ```math
 2\left\lceil\frac{15s}{4}\right\rceil\le p\le12s-2,
-\qquad p\text{ even}. \tag{1}
+\qquad p\text{ even}. \qquad\text{(1)}
 ```
 
 For $s=2$, (1) leaves exactly the four periods in the table. Together with
@@ -60,7 +60,7 @@ The complete column equations are
 a_{t+1}(j)&=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1),\\
 h_t(j)&=a_t(j)+z_t(j)+d_t(j+1)-2d_t(j),\\
 z_{t+1}(j+\delta_t)&=h_t(j).
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 Every displayed digit and carry is a bit. An overflow inserts the new
@@ -70,7 +70,7 @@ prescribed next-phase high digit $z_{t+1}(j)$ when $\delta_t=1$; set it
 to zero otherwise. At the outside boundary,
 
 ```math
-(c,d,k)=(0,\delta,\delta),\qquad z_t(0)=1\text{ for all }t. \tag{3}
+(c,d,k)=(0,\delta,\delta),\qquad z_t(0)=1\text{ for all }t. \qquad\text{(3)}
 ```
 
 Applying (2) to one full temporal cycle produces a radial successor
@@ -111,8 +111,8 @@ the free overflowing positions in a mask $F$. Only after the temporal
 cycle closes does it enumerate every subset $U\subseteq F$ and produce
 
 ```math
-(c',\ d'_{\rm fixed}\mathbin{\mathrm{or}}U,
-       k'_{\rm fixed}\mathbin{\mathrm{or}}U). \tag{4}
+(c',\ d'_{\mathrm{fixed}}\mathbin{\mathrm{or}}U,
+       k'_{\mathrm{fixed}}\mathbin{\mathrm{or}}U). \qquad\text{(4)}
 ```
 
 This is an exact reordering of independent choices, not a restriction or
@@ -170,7 +170,7 @@ has depth one. Every subsequent radial edge contributes one more pair.
 For all 731,998 edges, the independent validator verifies
 
 ```math
-R(\text{target})>R(\text{source}). \tag{5}
+R(\text{target})>R(\text{source}). \qquad\text{(5)}
 ```
 
 It also recomputes the longest distance from the initial set using the
@@ -228,7 +228,7 @@ forces
 
 ```math
 z_t=a_t\mathbin{\mathrm{xor}}a_{t+1}
-        \mathbin{\mathrm{xor}}c_t. \tag{6}
+        \mathbin{\mathrm{xor}}c_t. \qquad\text{(6)}
 ```
 
 Choosing $a_{t+2}$ then fixes $z_{t+1}$. The validator substitutes these
@@ -322,7 +322,7 @@ Summing the first equation in (2) over the temporal cycle cancels the
 low digits and gives
 
 ```math
-2C_{j+1}=C_j+Z_j. \tag{7}
+2C_{j+1}=C_j+Z_j. \qquad\text{(7)}
 ```
 
 The high outputs sum to $`Z_j-K_j+K_{j+1}`$, because overflowing outputs
@@ -336,7 +336,7 @@ Thus, for $`E_j=D_j-K_j`$,
 
 ```math
 \boxed{E_{j+1}=2E_j+K_j-A_j,\qquad E_0=0,\qquad
-E_1=g-p/2.} \tag{8}
+E_1=g-p/2.} \qquad\text{(8)}
 ```
 
 The last equality uses canonical initialization and the alternating
@@ -360,7 +360,7 @@ period is fixed. Dividing (8) by $2^{j+1}$ and telescoping yields the exact
 necessary condition
 
 ```math
-\sum_{j\ge0}\frac{K_j-A_j}{2^{j+1}}=0. \tag{9}
+\sum_{j\ge0}\frac{K_j-A_j}{2^{j+1}}=0. \qquad\text{(9)}
 ```
 
 The series converges absolutely. Its first term is positive for excess

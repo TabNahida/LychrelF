@@ -3,14 +3,14 @@
 This note studies the exact two-core-map return
 
 ```math
-F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw, \tag{1}
+F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw, \qquad\text{(1)}
 ```
 
 with both core maps defined at their stated fixed widths. It proves the
 universal necessary base condition
 
 ```math
-\boxed{b\equiv2\ \text{or}\ 6\pmod{12}.} \tag{2}
+\boxed{b\equiv2\ \text{or}\ 6\pmod{12}.} \qquad\text{(2)}
 ```
 
 The proof gives the complete symbolic graph in every odd base and every
@@ -35,7 +35,7 @@ z&=w+bR_\ell(w)+(b-1)-b^\ell,\\
 f&=z+R_{\ell+1}(z)+1,\\
 y&=f+bR_{\ell+1}(f)+(b-1)-b^{\ell+1},\\
 g&=y+R_{\ell+2}(y)+1.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 Modulo $b-1$, every fixed-width reversal equals its input and every
@@ -49,7 +49,7 @@ y\equiv8w-3,\quad g\equiv16w-5\pmod{b-1}.
 The target in (1) is congruent to $w$, giving
 
 ```math
-\boxed{15w\equiv5\pmod{b-1}.} \tag{4}
+\boxed{15w\equiv5\pmod{b-1}.} \qquad\text{(4)}
 ```
 
 If $3\mid b-1$, this is impossible. Thus $b\not\equiv1\pmod3$.
@@ -63,7 +63,7 @@ If $\ell$ is odd, it gives $f\equiv1$ and $g\equiv-1$, while the
 target is $-2-w$. Consequently every core also obeys
 
 ```math
-\boxed{w\equiv(-1)^\ell\pmod{b+1}.} \tag{5}
+\boxed{w\equiv(-1)^\ell\pmod{b+1}.} \qquad\text{(5)}
 ```
 
 Leading zeros in the core do not invalidate either calculation: the
@@ -90,7 +90,7 @@ P={}&(\lfloor(b+1)/2\rfloor,b-1,1,1-(b\bmod2),1,0,0,1,1,0),\\
 Q_\delta={}&(\lfloor s/2\rfloor+1,s+\delta,
               1,s\bmod2,0,\delta,1,(b-1)\bmod2,1,0),
               \quad\delta\in\{0,1\}.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 To derive this list, let $x=w_0$, and let $`v=z_0+z_\ell`$.
@@ -123,7 +123,7 @@ For any of these states $`h_L=1,h_R=0`$ and $`1\le p<b`$, so a legal
 inward edge must have $h'_L=0$. Its required $y$-digit sum is
 
 ```math
-y_L+y_R=p-1. \tag{7}
+y_L+y_R=p-1. \qquad\text{(7)}
 ```
 
 ### 3.1. The quarter states are dead
@@ -183,7 +183,7 @@ Let $b=4m$ with $m\ge2$. The initial states are
 Z&=(0,4m-1,0,1,1,0,0,1,1,0),\\
 P&=(2m,4m-1,1,1,1,0,0,1,1,0),\\
 Q_\delta&=(m,2m-1+\delta,1,1,0,\delta,1,1,1,0).
-\end{aligned} \tag{8}
+\end{aligned} \qquad\text{(8)}
 ```
 
 Both $Q$ states are dead. The half state has exactly four successors
@@ -193,7 +193,7 @@ Both $Q$ states are dead. The half state has exactly four successors
 R_{\eta,\delta}={}&(\lfloor5m/2\rfloor-\eta,m-1+\delta,
                  1,m\bmod2,0,\delta,1,1,0,\eta),\\
 &\eta,\delta\in\{0,1\},
-\end{aligned} \tag{9}
+\end{aligned} \qquad\text{(9)}
 ```
 
 all of which are dead. This makes the graph independent of the size of
@@ -207,7 +207,7 @@ Because $`e_L=e_R=1`$, legality of $y_R$ forces $e'_L=1$. Writing
 $f=f_L$, the sum equation becomes
 
 ```math
-2f=5m-2\delta-e'_R. \tag{10}
+2f=5m-2\delta-e'_R. \qquad\text{(10)}
 ```
 
 Parity fixes $e'_R=m\bmod2$, and $1\le f\le b-2$.
@@ -324,7 +324,7 @@ S&=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R,\\
 4x={}&S-2\bigl(2\bar x+c_L+c'_R-b(c'_L+c_R)
                   +d_L-bd'_L+t\bigr)\\
      &-e_L-e'_R+b(e'_L+e_R).
-\end{aligned} \tag{11}
+\end{aligned} \qquad\text{(11)}
 ```
 
 Thus there are at most 256 carry assignments to check per state,

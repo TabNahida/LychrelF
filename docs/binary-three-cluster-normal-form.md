@@ -12,7 +12,7 @@ Consider an infinite trajectory whose tail has cluster order
 ```math
 D A^{a_0}D A^{b_0}D^2 A^{c_0}
   D A^{a_1}D A^{b_1}D^2 A^{c_1}\cdots,
-  \qquad a_i,b_i,c_i\ge1.\tag{1}
+  \qquad a_i,b_i,c_i\ge1.\qquad\text{(1)}
 ```
 
 The gaps can vary independently, be unbounded, and be nonperiodic.
@@ -21,7 +21,7 @@ The gaps can vary independently, be unbounded, and be nonperiodic.
 eventually
 
 ```math
-a_i=b_i=1,\qquad c_i\ge4.\tag{2}
+a_i=b_i=1,\qquad c_i\ge4.\qquad\text{(2)}
 ```
 
 Furthermore, its three cluster starts eventually have these exterior
@@ -44,7 +44,7 @@ One elementary consequence of (2) is
 
 ```math
 \frac12\le\liminf_{t\to\infty}\frac{\ell_t}{t}
-\le\limsup_{t\to\infty}\frac{\ell_t}{t}\le\frac7{10},\tag{3}
+\le\limsup_{t\to\infty}\frac{\ell_t}{t}\le\frac7{10},\qquad\text{(3)}
 ```
 
 where $\ell_t$ is the numeral length after $t$ additions. A complete
@@ -75,7 +75,7 @@ U=X+R_w(Y),\quad V=Y+R_w(X)+h,
 ```
 ```math
 X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{4}
+Y'=\lfloor V/2^\delta\rfloor.\qquad\text{(4)}
 ```
 
 Compose two steps and keep overflow words $01$ or $11$ to obtain the
@@ -97,7 +97,7 @@ Use three separate cluster phases $p=0,1,2$, with macro relations
 
 ```math
 p=0:\ DA^+\to1,\qquad p=1:\ DA^+\to2,\qquad
-p=2:\ D^2A^+\to0.\tag{5}
+p=2:\ D^2A^+\to0.\qquad\text{(5)}
 ```
 
 Here $A^+=\bigcup_{j\ge1}A^j$. For a source, apply its $D$ run to
@@ -114,7 +114,7 @@ extend every retained state by all four choices
 
 ```math
 \widetilde X=X+a2^w,\qquad\widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{6}
+\qquad a,z\in\{0,1\}.\qquad\text{(6)}
 ```
 
 All intermediate states used by closure remain unrestricted. Only

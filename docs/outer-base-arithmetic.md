@@ -20,7 +20,7 @@ Odd bases admit no such outer shell. For an even base $b\ge2$, put
 ```math
 M=2b+7,\qquad q=-2\pmod M,\qquad
 H=\langle q\rangle\subseteq(\mathbb Z/M\mathbb Z)^\times,
-\qquad L=\operatorname{ord}_M(q).
+\qquad L=\mathrm{ord}_M(q).
 ```
 
 The modulus need not be prime. The subgroup $H$ is cyclic by its
@@ -31,19 +31,19 @@ integer $`0\le k<L`$ satisfying $q^k\equiv3\pmod M$. Then
 
 ```math
 \boxed{\text{An outer shell exists}
-\iff -1\notin H\ \text{or}\ k>L/2.} \tag{1}
+\iff -1\notin H\ \text{or}\ k>L/2.} \qquad\text{(1)}
 ```
 
 When it exists, its minimum prefix width is
 
 ```math
-\boxed{a_{\min}=L-k,} \tag{2}
+\boxed{a_{\min}=L-k,} \qquad\text{(2)}
 ```
 
 and its complete prefix language is
 
 ```math
-\boxed{U=U_{\min}(b-1)^j,\qquad j\ge0.} \tag{3}
+\boxed{U=U_{\min}(b-1)^j,\qquad j\ge0.} \qquad\text{(3)}
 ```
 
 The words $V,P,Q$ are determined by $U$ and the original equations.
@@ -78,13 +78,13 @@ target as $(a,e,d,f)$. The two derived digits $B,Q$ obey
 B&=b-1+bE-2A-e,\\
 Q&=B+A+D-bd,\\
 a&=b-1+bF-A+Q-f.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 Write $b=2h$ and set $g=a+f+1$. Eliminating $B,Q$ gives
 
 ```math
-B=g+b(d-F-1)-D,\qquad Q=A+g-b(F+1). \tag{5}
+B=g+b(d-F-1)-D,\qquad Q=A+g-b(F+1). \qquad\text{(5)}
 ```
 
 Assume $`e\in\{0,1\}`$ and $1\le g\le b-1$. Since $B$ is a digit and
@@ -104,7 +104,7 @@ Because $b$ is even, parity fixes
 
 ```math
 D=1-((e+g)\bmod2),\qquad
-A=\left\lfloor\frac{b-e-g}{2}\right\rfloor+hE. \tag{6}
+A=\left\lfloor\frac{b-e-g}{2}\right\rfloor+hE. \qquad\text{(6)}
 ```
 
 The first summand in $A$ lies between zero and $h-1$, so the digit
@@ -121,7 +121,7 @@ predecessor
 ```math
 \boxed{\left(
 \left\lfloor\frac{b-e-g}{2}\right\rfloor+hd,
-d,\ 1-((e+g)\bmod2),\ d-1\right).} \tag{7}
+d,\ 1-((e+g)\bmod2),\ d-1\right).} \qquad\text{(7)}
 ```
 
 This is a complete predecessor calculation, not a choice of one
@@ -138,7 +138,7 @@ On this set, $g=a+e$, so (7) simplifies to
 \boxed{
 a'=h(1+d)-e-\lceil a/2\rceil,\qquad
 e'=d,\qquad d'=1-(a\bmod2).
-} \tag{8}
+} \qquad\text{(8)}
 ```
 
 ## 3. Accepting states and every boundary exception
@@ -152,7 +152,7 @@ S=(h-1,0,0,0),\qquad T=(b-1,1,0,0).
 The unique predecessor of $S$, obtained from (7) with $g=h$, is
 
 ```math
-s_0=(\lfloor h/2\rfloor,0,1-(h\bmod2),-1). \tag{9}
+s_0=(\lfloor h/2\rfloor,0,1-(h\bmod2),-1). \qquad\text{(9)}
 ```
 
 For states in $\mathcal M$, the only exceptions to the interior
@@ -190,7 +190,7 @@ Y=2a+4e-d,\qquad A_b=2b-2,\qquad M=2b+7.
 Substituting (8), using $d\equiv Y\pmod2$, gives
 
 ```math
-\boxed{Y'=G_b(Y)=\frac{A_b-Y+M(Y\bmod2)}2.} \tag{10}
+\boxed{Y'=G_b(Y)=\frac{A_b-Y+M(Y\bmod2)}2.} \qquad\text{(10)}
 ```
 
 The scalar need not encode a state injectively. This causes no
@@ -201,7 +201,7 @@ state (9) fixes the actual digit path.
 Equation (9) has scalar
 
 ```math
-Y_0=h-1. \tag{11}
+Y_0=h-1. \qquad\text{(11)}
 ```
 
 For $b\ge4$, the only special initial transitions lying in
@@ -228,7 +228,7 @@ From $Z_1$, ignoring any repetitions of its self-loop, the two-edge
 backward branch $Z_1\to W\to\mathcal M$ arrives at
 
 ```math
-Y=3h+2. \tag{12}
+Y=3h+2. \qquad\text{(12)}
 ```
 
 Thus a naive rejection at $Y=-1$ needs a proof; it cannot be justified
@@ -246,7 +246,7 @@ Its constant is odd, so the parities of $Y,J(Y)$ are opposite.
 Direct substitution into (10) proves the exact integer identity
 
 ```math
-\boxed{G_b(J(Y))=J(G_b(Y)).} \tag{13}
+\boxed{G_b(J(Y))=J(G_b(Y)).} \qquad\text{(13)}
 ```
 
 Also $J(Y_0)=3h+2$ and $J(-1)=2b+2$. Suppose the regular backward
@@ -332,7 +332,7 @@ $A_b$, the word contains the initial digit, $n+1$ backward-chain
 digits, and the final digit of $S$. Consequently
 
 ```math
-a_{\min}=n+3\qquad(b\ge4). \tag{14}
+a_{\min}=n+3\qquad(b\ge4). \qquad\text{(14)}
 ```
 
 ## 6. Conjugacy to powers of minus two
@@ -346,7 +346,7 @@ Z=3Y-A_b.
 Equation (10) gives
 
 ```math
-2Z'=-Z+3M(Y\bmod2),\qquad Z'\equiv-2^{-1}Z\pmod M. \tag{15}
+2Z'=-Z+3M(Y\bmod2),\qquad Z'\equiv-2^{-1}Z\pmod M. \qquad\text{(15)}
 ```
 
 At the start, $Z_0=-(h+1)\equiv3\cdot4^{-1}\pmod M$.
@@ -386,7 +386,7 @@ force $M$ to divide $2,7,11,25$. Therefore
 The first target time is consequently
 
 ```math
-n_* = L-k-3. \tag{16}
+n_* = L-k-3. \qquad\text{(16)}
 ```
 
 If $-1\notin H$, neither $8=-q^3$ nor $-12=-3q^2$ lies in $H$.
@@ -416,7 +416,7 @@ so (1) and (2) also give its known width-two word.
 For every integer $m\ge1$, let
 
 ```math
-\boxed{b_m=3\cdot2^{2m-1}-4.} \tag{17}
+\boxed{b_m=3\cdot2^{2m-1}-4.} \qquad\text{(17)}
 ```
 
 These bases all admit an outer shell, and its minimum width is exactly
@@ -452,7 +452,7 @@ A_0&=1,\\
 A_{2j+1}&=b-3\cdot4^j &&(0\le j\le m-2),\\
 A_{2j}&=3\cdot2^{2j-1}-1 &&(1\le j\le m-1),\\
 A_{2m-1}&=b/2-1.
-\end{aligned} \tag{18}
+\end{aligned} \qquad\text{(18)}
 ```
 
 For example, the shortest words in bases 20, 92, and 380 are the
@@ -501,7 +501,7 @@ the separate initial transition producing `10`.
 More generally, a shell of minimum width $a$ necessarily satisfies
 
 ```math
-2b+7\ \mid\ 3(-2)^a-1. \tag{19}
+2b+7\ \mid\ 3(-2)^a-1. \qquad\text{(19)}
 ```
 
 This suggests a second systematic search direction: enumerate suitable

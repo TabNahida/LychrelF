@@ -3,7 +3,7 @@
 This note leaves the base symbolic in the exact two-core-map equation
 
 ```math
-F_{b,\ell+1}(F_{b,\ell}(W))=(b-1)W0. \tag{1}
+F_{b,\ell+1}(F_{b,\ell}(W))=(b-1)W0. \qquad\text{(1)}
 ```
 
 Both intermediate core maps must be defined at their specified widths.
@@ -50,7 +50,7 @@ Q_0={}&((b+2)/4,(b-2)/2,1,0,0,0,1,1,1,0),\\
 Q_1={}&((b+2)/4,b/2,1,0,0,1,1,1,1,0).
 
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Thus both digit coordinates are rational affine functions of $b$. This
@@ -59,7 +59,7 @@ Write these bits with primes. The new high core digit and the required
 sum of the two $y$ digits are
 
 ```math
-S=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R. \tag{3}
+S=p-h_L+bh'_L,\qquad \bar x=S+h'_R-bh_R. \qquad\text{(3)}
 ```
 
 Eliminating the three pairs of intermediate digits forces the new low
@@ -68,7 +68,7 @@ core digit:
 ```math
 4x=S-2\bigl(2\bar x+c_L+c'_R-b(c'_L+c_R)
                    +d_L-bd'_L+t\bigr)
-      -e_L-e'_R+b(e'_L+e_R). \tag{4}
+      -e_L-e'_R+b(e'_L+e_R). \qquad\text{(4)}
 ```
 
 The intermediate digits are then recomputed from the original equations:
@@ -80,7 +80,7 @@ f_L&=z_L+z_R+d_L-bd'_L,&f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&y_R&=f_L+t+e'_R-be_R.
 
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 Every one of $`x,\bar x,z_L,z_R,f_L,f_R,y_L,y_R`$ must be an integer
@@ -93,7 +93,7 @@ is sampled to construct a transition.
 At each path, the legal bases have the form
 
 ```math
-b\equiv r\pmod M,\qquad L\le b\le U, \tag{6}
+b\equiv r\pmod M,\qquad L\le b\le U, \qquad\text{(6)}
 ```
 
 where $U$ may be infinite. Initially $r=2,M=4,L=2$.
@@ -106,7 +106,7 @@ For an affine expression $(ab+c)/D$, substitute $b=r+Mk$. Its integrality
 becomes
 
 ```math
-aMk\equiv-(ar+c)\pmod D. \tag{7}
+aMk\equiv-(ar+c)\pmod D. \qquad\text{(7)}
 ```
 
 With $g=\gcd(aM,D)$, this has no solution unless $g\mid ar+c$.
@@ -136,7 +136,7 @@ Expanding (3)--(5) gives
 4p'&=-3p-2t+bK+C,\\
 4t'&=2p-4t+2bJ+D,
 \end{aligned}
-\tag{8}
+\qquad\text{(8)}
 ```
 
 where $K,J,C,D$ are integers determined solely by the old and new carries.
@@ -150,7 +150,7 @@ C={}&3h_L-4h'_R-2c_L-2c'_R-2d_L-e_L-e'_R,\\
 D={}&-2h_L-4d_L+4d'_R-2e_L-2e'_R.
 
 \end{aligned}
-\tag{9}
+\qquad\text{(9)}
 ```
 
 The even factor multiplying $bJ$ matters in the argument below.
@@ -162,7 +162,7 @@ Suppose at some state
 
 ```math
 v_2(\alpha)=-s,\qquad v_2(\gamma)\ge-s+1,
-\qquad s\ge1. \tag{10}
+\qquad s\ge1. \qquad\text{(10)}
 ```
 
 For the base coefficients in the first equation of (8), $-3\alpha$
@@ -178,7 +178,7 @@ Consequently
 
 ```math
 \boxed{v_2(\alpha')=-s-2,\qquad
-       v_2(\gamma')=-s-1.} \tag{11}
+       v_2(\gamma')=-s-1.} \qquad\text{(11)}
 ```
 
 This proves (10) inductively down every fixed carry path that starts at
@@ -189,7 +189,7 @@ $P$ or $Q_\delta$, independently of the digit inequalities.
 At an odd center the last scalar equality is
 
 ```math
-4t-p+2e_L+h_L-b(2e_R+h_R)=0. \tag{12}
+4t-p+2e_L+h_L-b(2e_R+h_R)=0. \qquad\text{(12)}
 ```
 
 Its coefficient of $b$ is $`4\gamma-\alpha-2e_R-h_R`$.
@@ -316,14 +316,14 @@ The successive exact feasible domains before imposing a center are
 d=1:& b\equiv6\pmod{16},\quad b\ge6,\\
 d=2:& b\equiv6\pmod{64},\quad b\ge70,\\
 d=3:& b\equiv6\pmod{256},\quad b\ge262.
-\end{array} \tag{13}
+\end{array} \qquad\text{(13)}
 ```
 
 At the final state, the $c$ and $d$ pairs agree, and (12) reduces to
 
 ```math
 4\frac{109b+114}{128}-\frac{105b+138}{256}+2-3b
-   =\frac{1286-b}{256}=0. \tag{14}
+   =\frac{1286-b}{256}=0. \qquad\text{(14)}
 ```
 
 It forces $b=1286$, which lies in the domain (13). The central $y$ digit
@@ -334,7 +334,7 @@ W(b)=\left[
 \frac{b+2}{4},\frac{9b-22}{16},\frac{b-6}{64},
 \frac{105b+138}{256},\frac{b-6}{64},
 \frac{9b-22}{16},\frac{b+2}{4}
-\right]. \tag{15}
+\right]. \qquad\text{(15)}
 ```
 
 At the forced base this is the width-seven word in the table. Its value

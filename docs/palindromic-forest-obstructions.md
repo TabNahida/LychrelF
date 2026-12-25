@@ -38,7 +38,7 @@ with digit coordinates $p,t$, carry bits, and $`h_L\ne h_R`$. Let the
 base $b\ge2$ be even. Define the two-bit signature
 
 ```math
-\sigma(S)=(c_L,d_R). \tag{1}
+\sigma(S)=(c_L,d_R). \qquad\text{(1)}
 ```
 
 The [inverse recurrence](palindromic-core-positive-search.md#3-exact-inverse-equations)
@@ -62,7 +62,7 @@ d'_L,&0\le v\le b-2.
 Then $Z=v+bd_R$ is fixed, and evenness of the base gives
 
 ```math
-c_L=(Z-c'_R)\bmod2. \tag{2}
+c_L=(Z-c'_R)\bmod2. \qquad\text{(2)}
 ```
 
 Thus neither entry of (1) depends on which predecessor survives.
@@ -80,7 +80,7 @@ $\sigma(U)=\sigma(V)$. This contradiction proves
 
 ```math
 \boxed{\text{There are no two distinct length-two paths from the
-same state to the same state in any even base.}} \tag{3}
+same state to the same state in any even base.}} \qquad\text{(3)}
 ```
 
 The two occurrences of "same state" in (3) mean a common starting
@@ -121,7 +121,7 @@ proof must use more than digit admissibility and local degree bounds.
 A promising coordinate for the ordinary region is
 
 ```math
-r=t+d_L-d_R. \tag{4}
+r=t+d_L-d_R. \qquad\text{(4)}
 ```
 
 Here "ordinary" means $`d'_L=d_R`$ and $`c'_L=c_R`$. Set
@@ -140,21 +140,21 @@ r'&=f_R+d'_L-d'_R\\
   &=f_L-d_L+d_R\\
   &=K-r.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 Thus the d carries cancel from this coordinate's update. However,
 the first-addition sum still obeys
 
 ```math
-Z=f_L-d_L+bd_R=r'+(b-1)d_R, \tag{6}
+Z=f_L-d_L+bd_R=r'+(b-1)d_R, \qquad\text{(6)}
 ```
 
 and hence
 
 ```math
 c'_R=(Z-c_L)\bmod2,\qquad
-p'=\frac{Z-c_L-c'_R+2bc_R}{2}-p. \tag{7}
+p'=\frac{Z-c_L-c'_R+2bc_R}{2}-p. \qquad\text{(7)}
 ```
 
 The old right d carry still affects the next p digit and c carry.
@@ -196,7 +196,7 @@ Eliminating the local columns gives the affine digit recurrence
 ```math
 v'=Av+\delta_b(c,c'),\qquad
 v=\binom pt,\qquad
-A=\begin{pmatrix}-3/4&-1/2\\1/2&-1\end{pmatrix}, \tag{8}
+A=\begin{pmatrix}-3/4&-1/2\\1/2&-1\end{pmatrix}, \qquad\text{(8)}
 ```
 
 where $c,c'$ denote the eight carry bits. To make its dependence
@@ -208,7 +208,7 @@ explicit, the two translation coordinates are
  &+b(h_R+2e_R+2d'_L+2c'_L+2c_R),\\
 2\delta_t={}&-h_L-e_L-e'_R-2d_L+2d'_R\\
  &+b(h_R+2e_R+2d'_L-2d_R).
-\end{aligned} \tag{9}
+\end{aligned} \qquad\text{(9)}
 ```
 
 The homogeneous part preserves
@@ -222,7 +222,7 @@ translation $z=v+q(c)$ such that every boundary-reachable edge obeyed
 $z'=Az$. At a fixed base this requires
 
 ```math
-q(c')=Aq(c)-\delta_b(c,c'). \tag{10}
+q(c')=Aq(c)-\delta_b(c,c'). \qquad\text{(10)}
 ```
 
 The earlier all-admissible-state centering obstruction did not decide
@@ -261,13 +261,13 @@ Exact arithmetic gives
 ```math
 D_L=\binom{2183/64}{259/32},\qquad
 D_R=\binom{1007/64}{651/32},\qquad
-D_L-D_R=\binom{147/8}{-49/4}\ne0. \tag{11}
+D_L-D_R=\binom{147/8}{-49/4}\ne0. \qquad\text{(11)}
 ```
 
 But (10) on each length-three carry chain would require
 
 ```math
-q(c_{\rm end})=A^3q(c_{\rm start})-D.
+q(c_{\mathrm{end}})=A^3q(c_{\mathrm{start}})-D.
 ```
 
 The two chains have identical endpoints, so their $D$ vectors would

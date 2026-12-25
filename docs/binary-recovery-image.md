@@ -53,7 +53,7 @@ smaller than all finite words, and all domain tests are retained.
 Every output of S is divisible by three. Since `2 = -1 (mod 3)`,
 
 ```math
-R_n(x)\equiv(-1)^{n-1}x\pmod3. \tag{1}
+R_n(x)\equiv(-1)^{n-1}x\pmod3. \qquad\text{(1)}
 ```
 
 Write y for the output of L0, still at width n, and
@@ -70,7 +70,7 @@ the hypothetical residues for an even and an odd final width:
 
 ```math
 e=\sum_{i<r}(-1)^i(a_i-z_i),\qquad
-o=\sum_{i<r}(-1)^i(a_i+z_i)\pmod3. \tag{2}
+o=\sum_{i<r}(-1)^i(a_i+z_i)\pmod3. \qquad\text{(2)}
 ```
 
 An empty center accepts only when e is zero; an odd center bit c
@@ -99,13 +99,13 @@ and one high output digit k when the operation grows the width.
 For an input pair `(a,z)`, low arithmetic gives
 
 ```math
-\ell=(a+z+c)\bmod2,\qquad c'=\lfloor(a+z+c)/2\rfloor. \tag{3}
+\ell=(a+z+c)\bmod2,\qquad c'=\lfloor(a+z+c)/2\rfloor. \qquad\text{(3)}
 ```
 
 Choose the inward high carry `d'` in `{0,1}` and require
 
 ```math
-h=a+z+d'-2d\in\{0,1\}. \tag{4}
+h=a+z+d'-2d\in\{0,1\}. \qquad\text{(4)}
 ```
 
 For a fixed-width row the emitted pair is `(ell,h)`. For a growing
@@ -117,7 +117,7 @@ selected actual high carry for F.
 At a finite input center of width t in `{0,1}` and value x, require
 
 ```math
-\lfloor(2x+c)/2^t\rfloor=d. \tag{5}
+\lfloor(2x+c)/2^t\rfloor=d. \qquad\text{(5)}
 ```
 
 The low t bits of this sum, followed by memory k for a growing row,
@@ -151,7 +151,7 @@ are
 
 ```math
 \sigma_i=((u\mathbin{\mathrm{div}}2^i)\bmod2)
- +2((v\mathbin{\mathrm{div}}2^{r-1-i})\bmod2),\quad 0\le i<r. \tag{6}
+ +2((v\mathbin{\mathrm{div}}2^{r-1-i})\bmod2),\quad 0\le i<r. \qquad\text{(6)}
 ```
 
 Read (6) in J. If a transition rejects, no choice of the remaining
@@ -164,14 +164,14 @@ necessary implication is used.
 All boundaries after the first completed return lie in
 
 ```math
-K=J\cap\{000\,V\,000:V\text{ is a finite binary word}\}. \tag{7}
+K=J\cap\{000\,V\,000:V\text{ is a finite binary word}\}. \qquad\text{(7)}
 ```
 
 The first three inward layers therefore allow only `(0,0)`. Thereafter,
 each retained parent boundary lifts to
 
 ```math
-(u+a2^{r-1},2v+z),\qquad a,z\in\{0,1\}. \tag{8}
+(u+a2^{r-1},2v+z),\qquad a,z\in\{0,1\}. \qquad\text{(8)}
 ```
 
 Reject lifts that fail (6). Among the admitted vertices, retain exactly
@@ -192,7 +192,7 @@ the maximum child distance among D with that parent, or zero if none
 exist. Along the parent condensation DAG,
 
 ```math
-d(C)=c(C)+\max\bigl(\{0\}\cup\{d(P)+1:P\to C\}\bigr). \tag{9}
+d(C)=c(C)+\max\bigl(\{0\}\cup\{d(P)+1:P\to C\}\bigr). \qquad\text{(9)}
 ```
 
 At the last layer the recurrent core is empty, so internal costs are

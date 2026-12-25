@@ -82,7 +82,7 @@ phase. Write $`S(M)=[M]+[M^*]`$ with brackets for positional value
 and star for digit reversal. If $M,N$ are successive remaining
 words, the column invariant is
 ```math
-S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d. \tag{1}
+S(M)+\alpha b^{|M|}+\beta=b^d[N],\qquad |N|-|M|=u-d. \qquad\text{(1)}
 ```
 There are three modes. Here $n=b-1$.
 
@@ -97,7 +97,7 @@ ordinary steps and H for overflows. For input pair sum $q$ and
 next high and low digits $y,x$, the deeper entry $(A,B)$ must
 satisfy
 ```math
-A=q+b\alpha-b^u y,\qquad b B=q+\beta-b^d x. \tag{2}
+A=q+b\alpha-b^u y,\qquad b B=q+\beta-b^d x. \qquad\text{(2)}
 ```
 This follows by removing a pair from each word and using
 $`S(lMr)=q b^{|M|+1}+b S(M)+q`$. Require the indicated domains
@@ -128,7 +128,7 @@ vertex. This is checked by testing all possible starts of a closed
 walk, including walks that visit a vertex several times. Every
 one of the surviving loops has a carry vector $(c_i)$ with
 ```math
-\alpha_i=b^{\delta_i}c_i-1,\qquad \beta_i=c_i. \tag{3}
+\alpha_i=b^{\delta_i}c_i-1,\qquad \beta_i=c_i. \qquad\text{(3)}
 ```
 Here $\delta_i$ is the overflow bit. These entries admit the loop
 $`q=n,\ y=n c_i,\ x=n(1-c_i)`$ in (2). Uniqueness of the loop label
@@ -139,7 +139,7 @@ separated by a fixed but unbounded center.
 ## 3. Realigning at the center
 
 The parity $e_i$ of the total width at phase $i$ is fixed for all $k$.
-Try both initial parities and update $`e_{i+1}=e_i\mathbin{\rm xor}\delta_i`$.
+Try both initial parities and update $`e_{i+1}=e_i\mathbin{\mathrm{xor}}\delta_i`$.
 Choose one common exterior depth already in the stable strip. Choose
 a radius $R$ large enough to absorb all fixed deviations near the
 center at every phase. The remaining word there has width $2R+e_i$,
@@ -156,7 +156,7 @@ On removing the neutral pairs, equation (1) holds for these central
 words with the new initial entries
 ```math
 \alpha_i=b^{u_i}c_i-1,\qquad
-\beta_i=1-b^{d_i}(1-c_i). \tag{4}
+\beta_i=1-b^{d_i}(1-c_i). \qquad\text{(4)}
 ```
 To see this, write the current middle as $a^t M (n-a)^t$ with
 $a=0$ or $n$. Its reflected sum is

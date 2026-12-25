@@ -9,7 +9,7 @@ second square condition gives a fixed Galois extension of degree 256
 and a rejected prime set of exact natural density
 
 ```math
-\boxed{\frac{213}{256}=83.203125\%.}\tag{1}
+\boxed{\frac{213}{256}=83.203125\%.}\qquad\text{(1)}
 ```
 
 This improves the explicit filter of
@@ -62,7 +62,7 @@ Existence of a norm-one m coordinate requires beta to be a square.
 The two possible m coordinates are
 
 ```math
-Y_\pm=\pm\frac{c_0M-c_1I}{\eta},\qquad\eta^2=\beta.\tag{2}
+Y_\pm=\pm\frac{c_0M-c_1I}{\eta},\qquad\eta^2=\beta.\qquad\text{(2)}
 ```
 
 The earlier filter imposed only these two conditions on a matching
@@ -80,21 +80,21 @@ T=-7c_0-2c_1={24105600-221568\sqrt d\over211}.
 The two trace-plus-two values in (2) are
 
 ```math
-\mu_+=2+T/\eta,\qquad \mu_-=2-T/\eta.\tag{3}
+\mu_+=2+T/\eta,\qquad \mu_-=2-T/\eta.\qquad\text{(3)}
 ```
 
 An exact identity controls their interaction:
 
 ```math
 T^2-4\beta=-15c_0^2,\qquad
-\mu_+\mu_-={15c_0^2\over\beta}.\tag{4}
+\mu_+\mu_-={15c_0^2\over\beta}.\qquad\text{(4)}
 ```
 
 Thus, after beta is a nonzero square modulo p,
 
 ```math
 \left(\frac{\mu_+}{p}\right)
- \left(\frac{\mu_-}{p}\right)=\left(\frac{15}{p}\right).\tag{5}
+ \left(\frac{\mu_-}{p}\right)=\left(\frac{15}{p}\right).\qquad\text{(5)}
 ```
 
 This gives a useful immediate simplification:
@@ -111,7 +111,7 @@ The old exceptional set is enlarged only by the explicitly derived
 constant prime 8573:
 
 ```math
-\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211,8573\}.\tag{6}
+\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211,8573\}.\qquad\text{(6)}
 ```
 
 Indeed,
@@ -119,7 +119,7 @@ Indeed,
 ```math
 N_{K/\mathbf Q}(c_0)
  ={3374411808768\over211}
- ={2^{17}\cdot3\cdot7\cdot11\cdot13\cdot8573\over211}.\tag{7}
+ ={2^{17}\cdot3\cdot7\cdot11\cdot13\cdot8573\over211}.\qquad\text{(7)}
 ```
 
 Outside E, c0,alpha,beta and all quantities in (3) are nonzero local
@@ -132,7 +132,7 @@ sufficient for a norm-one matrix Y to have a norm-one square root.
 If z^2=trace(Y)+2 is nonzero, Cayley-Hamilton gives
 
 ```math
-Z=(Y+I)/z,\qquad Z^2=Y,\qquad\det Z=1.\tag{8}
+Z=(Y+I)/z,\qquad Z^2=Y,\qquad\det Z=1.\qquad\text{(8)}
 ```
 
 The matrix Z belongs to the same two-dimensional commutative algebra
@@ -164,7 +164,7 @@ e_2=136306=2\cdot17\cdot19\cdot211.
 The five classes
 
 ```math
-\alpha,\alpha',\beta,\beta',15\tag{9}
+\alpha,\alpha',\beta,\beta',15\qquad\text{(9)}
 ```
 
 are independent in `K^*/K^{*2}`. To prove this, take a putative square
@@ -187,7 +187,7 @@ The standard multiquadratic extension lemma now gives
 
 ```math
 F_0=K(\sqrt\alpha,\sqrt{\alpha'},\eta,\eta',j),
-\qquad [F_0:K]=32.\tag{10}
+\qquad [F_0:K]=32.\qquad\text{(10)}
 ```
 
 We will also use its square-kernel form: in a field obtained by
@@ -215,7 +215,7 @@ First work in K(eta). Its nontrivial conjugation sends eta to -eta,
 so
 
 ```math
-N_{K(\eta)/K}(\mu)=15c_0^2/\beta.\tag{11}
+N_{K(\eta)/K}(\mu)=15c_0^2/\beta.\qquad\text{(11)}
 ```
 
 If mu became a square in F0, the square-kernel lemma for F0/K(eta)
@@ -233,7 +233,7 @@ Take the norm F/K(eta), conjugating eta' alone. Modulo squares it is
 ```math
 N_{F/K(\eta)}(\mu\mu')
  =\mu^2\frac{15(c_0')^2}{\beta'}
- \quad\sim\quad15\beta'.\tag{12}
+ \quad\sim\quad15\beta'.\qquad\text{(12)}
 ```
 
 This is not a square in K(eta). The quadratic square-kernel lemma
@@ -247,7 +247,7 @@ This contradiction proves product independence. Hence
 
 ```math
 L=F_0(\sqrt\mu,\sqrt{\mu'}),\qquad
-[L:F_0]=4,\quad[L:K]=128,\quad[L:\mathbf Q]=256.\tag{13}
+[L:F_0]=4,\quad[L:K]=128,\quad[L:\mathbf Q]=256.\qquad\text{(13)}
 ```
 
 This is the essential new independence argument. It explicitly
@@ -281,8 +281,8 @@ exchanges the two branches, fixes j, and has order two. It exchanges
 a0,a1 and r0,r1, and commutes with s. Thus
 
 ```math
-\operatorname{Gal}(L/\mathbf Q)
-\cong\bigl(C_2^2\times C_4^2\bigr)\rtimes(C_2\times C_2),\tag{14}
+\mathrm{Gal}(L/\mathbf Q)
+\cong\bigl(C_2^2\times C_4^2\bigr)\rtimes(C_2\times C_2),\qquad\text{(14)}
 ```
 
 where s inverts the two C4 factors and tau exchanges the paired
@@ -326,7 +326,7 @@ of the four-cycle action. Consequently a branch passes exactly when
 
 ```math
 a_j=0,\qquad k_j\equiv0\pmod2,\qquad
-(s\_bit=1\ \text{or}\ k_j=0).\tag{15}
+(s\_bit=1\ \text{or}\ k_j=0).\qquad\text{(15)}
 ```
 
 A prime passes if either conjugate branch passes. The four group

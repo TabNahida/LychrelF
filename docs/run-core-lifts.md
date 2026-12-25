@@ -20,7 +20,7 @@ $B=b^\ell$. The assumptions are exactly
 \begin{aligned}
 z&=w+bw^*+b-1-B,& f&=z+z^*+1,\\
 y&=f+bf^*+b-1-bB,& g:=y+y^*+1&=(b-1)bB+bw.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 In particular the final word is $G=MW0$. All four given words must fit
@@ -38,7 +38,7 @@ Call the four blocks $`H_W,H_Z,H_F,H_Y`$ for either chosen row. For every
 $n\ge0$ the chain
 
 ```math
-(H_W^nW,\ H_Z^nZ,\ H_F^nF,\ H_Y^nY) \tag{2}
+(H_W^nW,\ H_Z^nZ,\ H_F^nF,\ H_Y^nY) \qquad\text{(2)}
 ```
 
 again satisfies (1), with core width $\ell+nL$. This is the first theorem.
@@ -53,7 +53,7 @@ the repetition count $n$ and the outer-shell growth parameter $k$.
 
 Put $q=b^r$. Let $V_i$ and $R_i$ be the value and fixed-width reversal
 of the four one-copy words $`H_WW,H_ZZ,H_FF,H_YY`$. Concatenation and
-$`\operatorname{val}(\overline X)=b^{|X|}-1-\operatorname{val}(X)`$ give
+$`\mathrm{val}(\overline X)=b^{|X|}-1-\mathrm{val}(X)`$ give
 
 | Phase | $V_i$ | $R_i$ |
 | ---: | --- | --- |
@@ -91,7 +91,7 @@ shifted identity in (1) and gives $V_3$. For the last operation,
 ```math
 V_3+R_3+1
 =bB^2gq^2+bB(bB-f)q+g-b^2B
-=(b-1)b^{N+1}+bV_0. \tag{3}
+=(b-1)b^{N+1}+bV_0. \qquad\text{(3)}
 ```
 
 Here $g=(b-1)bB+bw$ proves both the leading and constant coefficient
@@ -122,7 +122,7 @@ of $y$. Finally
 ```math
 V_3+R_3+1
 =B^2gq^2+B(b^2B-g)q+g-b^2B
-=(b-1)b^{N+1}+bV_0. \tag{4}
+=(b-1)b^{N+1}+bV_0. \qquad\text{(4)}
 ```
 
 A direct word description explains the parameter bound. Suppose a valid
@@ -138,7 +138,7 @@ and then $C=F,t=s-1$ ends at
 ```math
 G0^{s-2}\overline G M^{s-2}G
 =MW0^{s}\overline W M^{s}W0
-=M(H_WW)0. \tag{5}
+=M(H_WW)0. \qquad\text{(5)}
 ```
 
 All exponents are nonnegative precisely on the stated sufficient domain
@@ -154,11 +154,11 @@ tail of value $c$ and width $a$ gives
 
 ```math
 \begin{aligned}
-\operatorname{val}(H^nC)&=c+b^a hS_n,\\
-\operatorname{val}((H^nC)^{\rm rev})
+\mathrm{val}(H^nC)&=c+b^a hS_n,\\
+\mathrm{val}((H^nC)^{\mathrm{rev}})
  &=c^*+\{c^*(R-1)+h^*\}S_n,\\
 b^{a+nL}&=b^a+b^a(R-1)S_n.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 Every equation to be proved is affine in $S_n$. At $n=0$ its constant
@@ -195,7 +195,7 @@ is unchanged because the complete symbol sequence is a palindrome.
 Its fixed-width reversal therefore has value
 
 ```math
-c^*+\sum_e\{c^*(b^{L_e}-1)+h_e^*\}S_e. \tag{7}
+c^*+\sum_e\{c^*(b^{L_e}-1)+h_e^*\}S_e. \qquad\text{(7)}
 ```
 
 Every core-equation residual is a constant plus one coefficient per
@@ -216,7 +216,7 @@ UM^kW'0^kV&\longrightarrow P0^{k-1}Z'M^{k-1}Q\\
 &\longrightarrow UM^kF'0^kV\\
 &\longrightarrow P0^{k-1}Y'M^{k-1}Q\\
 &\longrightarrow UM^{k+1}W'0^{k+1}V.
-\end{aligned} \tag{8}
+\end{aligned} \qquad\text{(8)}
 ```
 
 The original outer equations and the newly proved core equations give
@@ -229,7 +229,7 @@ For the [six recently certified shell bases](discovered-shell-families.md),
 the seed width at shell parameter $k$ is
 
 ```math
-D_0+2(k-1)+nL_A(m)\quad\hbox{or}\quad D_0+2(k-1)+nL_B(m).
+D_0+2(k-1)+nL_A(m)\quad\text{or}\quad D_0+2(k-1)+nL_B(m).
 ```
 
 | Base | Original core width | $D_0$ at $k=1$ | $L_A(m)$ | $L_B(m)$ |

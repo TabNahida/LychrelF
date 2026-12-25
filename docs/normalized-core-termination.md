@@ -45,7 +45,7 @@ On a cycle of $m$ core steps with $g$ removed pairs in total, summing
 width changes gives
 
 ```math
-0=m-2g,\qquad m=2g>0. \tag{1}
+0=m-2g,\qquad m=2g>0. \qquad\text{(1)}
 ```
 
 Consequently every normalized cycle corresponds to an even number of
@@ -68,7 +68,7 @@ because $`d>0`$. A first digit of zero is allowed and must be retained.
 The [period-independent checksum](core-period-congruences.md) gives
 
 ```math
-w\equiv(-1)^\ell\pmod{b+1}. \tag{2}
+w\equiv(-1)^\ell\pmod{b+1}. \qquad\text{(2)}
 ```
 
 Width zero has only $w=0$, which cannot satisfy (2). At width one,
@@ -90,7 +90,7 @@ w\equiv-hs-u+d\pmod{b+1}.
 Hence (2) is exactly
 
 ```math
-\boxed{u\equiv d-(h+1)s\pmod{b+1}.} \tag{3}
+\boxed{u\equiv d-(h+1)s\pmod{b+1}.} \qquad\text{(3)}
 ```
 
 For each pair $(h,d)$ there is one finite arithmetic progression of

@@ -67,7 +67,7 @@ of $U$, $D=b^a$, and $C=b^{a-1}$. Define
 ```math
 p=D+C-1-u,\qquad
 v=R_{b,a-1}\!\left(\frac{p-u-1}{b}\right),\qquad
-t=v+R_{b,a}(u). \tag{1}
+t=v+R_{b,a}(u). \qquad\text{(1)}
 ```
 
 Use widths $a-1,a,a$ to represent $v,p,t$ as $V,P,Q$, respectively.
@@ -81,7 +81,7 @@ t&=v+R_{b,a}(u),\\
 p+R_{b,a}(t)+1&=b(u+1),\\
 R_{b,a}(p)+R_{b,a}(u)&=D.
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 The artifact retains the complete digit arrays of $U,V,P,Q$, their exact
@@ -99,7 +99,7 @@ f&=z+R_{b,\ell+1}(z)+1,\\
 y&=f+bR_{b,\ell+1}(f)+(b-1)-b^{\ell+1},\\
 g&=y+R_{b,\ell+2}(y)+1.
 \end{aligned}
-\tag{3}
+\qquad\text{(3)}
 ```
 
 The following arrays are the exact results. $Z$ and $F$ have width
@@ -130,7 +130,7 @@ integer arithmetic proves
 
 ```math
 0\le z,f<b^{\ell+1},\qquad0\le y,g<b^{\ell+2},\qquad
-g=(b-1)b^{\ell+1}+bw. \tag{4}
+g=(b-1)b^{\ell+1}+bw. \qquad\text{(4)}
 ```
 
 Thus the final width-$`(\ell+2)`$ core is exactly the digit $b-1$, then
@@ -149,7 +149,7 @@ H_k&=P\,0^{k-1}\,Z\,M^{k-1}\,Q,\\
 C_k&=U\,M^k\,F\,0^k\,V,\\
 J_k&=P\,0^{k-1}\,Y\,M^{k-1}\,Q.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 The powers in (5) denote repeated digit words. Empty repeats at $k=1$
@@ -158,7 +158,7 @@ central equations (3)--(4), give
 
 ```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow A_{k+1}. \tag{6}
+\longrightarrow A_{k+1}. \qquad\text{(6)}
 ```
 
 For clarity, write $q=b^k$ and retain $C=b^{a-1}$. The four word values
@@ -171,7 +171,7 @@ H_k&=p b^\ell Cq^2+(z+1)Cq+t-D,\\
 C_k&=(u+1)b^{\ell+1}Cq^2+(f-b^{\ell+1})Cq+v,\\
 J_k&=p b^{\ell+1}Cq^2+(y+1)Cq+t-D.
 \end{aligned}
-\tag{7}
+\qquad\text{(7)}
 ```
 
 Expanding concatenated words gives (7); reversing them and substituting

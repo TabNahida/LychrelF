@@ -17,7 +17,7 @@ Use this revision for the [209 explicit seeds](catalogue-lean.md) and the
 [first twelve decimal records](verified/appendix-middle/README.md).
 The archive identifies the source at the time of the visit. The
 [verification guide](verified/README.md) describes the mathematical checks.
-The GitHub reading edition has later edits to the documentation.
+The current GitHub checkout has bilingual guides and uses xmake for native builds.
 The restorer preserves the original text and checksums of the proof package.
 
 ## Historical packages
@@ -109,12 +109,11 @@ questions. There is no priority or human-review attestation.
 ### Local growth and source packages
 
 The local [packer](../scripts/package_local.py) also produces a compact
-growth supplement and a full checkpoint. The commands below stay on
+growth supplement and a snapshot of the current committed sources. The commands below stay on
 the local machine with the required tools already installed.
 
 ~~~sh
 python3 -B scripts/package_local.py growth --replay
-python3 -B scripts/check_one_run_checkpoint.py
 python3 -B scripts/package_local.py source --replay
 ~~~
 
@@ -127,10 +126,13 @@ with the earlier proof bundle. Adding the two declaration counts
 would overcount. The controls used a false proof term and a missing
 axiom permission. Both checks failed as required.
 
-The source ZIP has the first twelve hexadecimal digits of the SHA-256
-of `results/one_run_checkpoint_verification.json` in its name.
-That checkpoint is tied to the earlier research manifest.
-Each source file is checked against its digest before inclusion.
+Run source packaging from a clean checkout with xmake 3.0 or later
+for native replay. The new filename uses the first twelve hexadecimal
+digits of a hash of the sorted file checksums, including the replay guide.
+The packer reads the tracked project paths at HEAD, rejects changed
+sources and checks each digest again while writing. For the original
+`results/one_run_checkpoint_verification.json` and its test log,
+use the matching historical checkout described above.
 ZIP members have fixed ordering, permissions and timestamps. Each
 package has a separate SHA-256 file. Extracted files can be checked
 using SHA256SUMS from the top directory inside the ZIP. The source

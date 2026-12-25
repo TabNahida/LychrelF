@@ -48,7 +48,7 @@ Therefore put
 
 ```math
 a_j=8+12j,\quad M_j=\frac{3\cdot2^{a_j}-1}{13},\quad
-b_j=\frac{M_j-7}{2}=\frac{384\cdot4096^j-46}{13}. \tag{1}
+b_j=\frac{M_j-7}{2}=\frac{384\cdot4096^j-46}{13}. \qquad\text{(1)}
 ```
 
 These are integers, and (1) gives the displayed base recurrence. Its
@@ -67,7 +67,7 @@ progression addressed by the core theorem below.
 Let a=8+12j, M=(3*2^a-1)/13, and q=-2. Then M>=59 and
 
 ```math
-3q^a\equiv1\pmod M. \tag{2}
+3q^a\equiv1\pmod M. \qquad\text{(2)}
 ```
 
 We must check both minimality and the forbidden boundary in the

@@ -29,12 +29,12 @@ be the maximum, over its terms, of the sum of the binary logarithms
 of the index dimensions. Suppose
 ```math
 Y=Z+G+E,\quad Z\in 2^{-p}\mathbb Z,\quad G\in2^q\mathbb Z,\quad
-\frac{\|E\|_F}{\|Y\|_F}=o(1),\qquad p/q=o(1), \tag{1}
+\frac{\|E\|_F}{\|Y\|_F}=o(1),\qquad p/q=o(1), \qquad\text{(1)}
 ```
 where lattice membership is entrywise and $p\ge0,q\ge1$ are integers.
 Then
 ```math
-\boxed{w+\tfrac32\log_2 s\ \ge\ 3rH-o(r).} \tag{2}
+\boxed{w+\tfrac32\log_2 s\ \ge\ 3rH-o(r).} \qquad\text{(2)}
 ```
 Conversely a **single** product with $w\le3rH+o(r)$ suffices at
 vanishing relative error, even with $G=0$ and zero-one $Z$.

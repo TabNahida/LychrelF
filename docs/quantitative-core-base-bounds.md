@@ -11,7 +11,7 @@ width-valid half-step equations for $\Phi^2(W)=(b-1)W0$, then
 ```math
 \boxed{b<\begin{cases}(13n+3)2^n,&n\text{ odd},\\
                        13n2^n,&n\text{ even}.
-       \end{cases}} \tag{1}
+       \end{cases}} \qquad\text{(1)}
 ```
 
 The known congruence restriction also requires $b\equiv2\pmod4$.
@@ -39,7 +39,7 @@ For every choice of old and new carry bits, their update is
 ```math
 \binom{p'}{t'}=A\binom p t+
   \frac b4\binom K{2J}+\frac14\binom CD,
-\qquad A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}, \tag{2}
+\qquad A=\frac14\begin{pmatrix}-3&-2\\2&-4\end{pmatrix}, \qquad\text{(2)}
 ```
 
 where
@@ -50,7 +50,7 @@ K&=-3h'_L+4h_R+2c'_L+2c_R+2d'_L+e'_L+e_R,\\
 J&=h'_L+2d'_L-2d_R+e'_L+e_R,\\
 C&=3h_L-4h'_R-2c_L-2c'_R-2d_L-e_L-e'_R,\\
 D&=-2h_L-4d_L+4d'_R-2e_L-2e'_R.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 All coefficients are dyadic rationals. This is stronger than merely
@@ -85,7 +85,7 @@ gives $Q(Av)=Q(v)$. For the intercept vector
 $`v_d=(\beta_d,\delta_d)`$ after $d$ inward edges, (2) becomes
 
 ```math
-v_{d+1}=Av_d+(C_d,D_d)/4. \tag{4}
+v_{d+1}=Av_d+(C_d,D_d)/4. \qquad\text{(4)}
 ```
 
 This is an affine recurrence. Its full quadratic value is not claimed
@@ -96,7 +96,7 @@ Enumerating them using the explicit integer expressions (3) gives
 
 ```math
 \max Q(C/4,D/4)=40,\qquad
-\max|C/4+h_L-h'_R|=4. \tag{5}
+\max|C/4+h_L-h'_R|=4. \qquad\text{(5)}
 ```
 
 These maxima allow all bit assignments, including infeasible transitions,
@@ -125,7 +125,7 @@ norm is strictly below $5/2$. Equation (5) bounds each translation
 norm by $`\sqrt{40}<13/2`$. The triangle inequality and (4) give
 
 ```math
-\boxed{\|v_d\|_Q<\frac{5+13d}{2}.} \tag{6}
+\boxed{\|v_d\|_Q<\frac{5+13d}{2}.} \qquad\text{(6)}
 ```
 
 The strictness already holds at $d=0$ and is preserved under addition.
@@ -166,7 +166,7 @@ Write it as $ab+c=0$, where
 
 ```math
 a=4\gamma-\alpha-2e_R-h_R,\qquad
-c=4\delta-\beta+2e_L+h_L. \tag{7}
+c=4\delta-\beta+2e_L+h_L. \qquad\text{(7)}
 ```
 
 The term $-\alpha$ has uniquely least valuation in $a$, hence
@@ -186,7 +186,7 @@ $`0\le2e_L+h_L\le3`$, (6) gives
 At an accepting positive base, $`b=|c/a|`$. Since $s_0\le2$,
 
 ```math
-b<2^{2+2d}(13d+8)=(13n+3)2^n. \tag{8}
+b<2^{2+2d}(13d+8)=(13n+3)2^n. \qquad\text{(8)}
 ```
 
 ### Even width
@@ -198,7 +198,7 @@ $`\bar x=p-h_L+bh'_L+h'_R-bh_R`$. Thus
 
 ```math
 a=\alpha'-\alpha-h'_L+h_R,\qquad
-c=\beta'-\beta+h_L-h'_R. \tag{9}
+c=\beta'-\beta+h_L-h'_R. \qquad\text{(9)}
 ```
 
 The term $\alpha'$ has uniquely least valuation, so
@@ -224,7 +224,7 @@ Using (5)--(6),
 Therefore
 
 ```math
-b<2^{2+2m}\frac{13m}2=13n2^n. \tag{10}
+b<2^{2+2m}\frac{13m}2=13n2^n. \qquad\text{(10)}
 ```
 
 No center carry equality or digit inequality was dropped in a way that

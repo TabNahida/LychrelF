@@ -26,7 +26,7 @@ Modulo q=b-1, reversal preserves the value and every base power is one.
 Thus
 
 ```math
-z\equiv2w-1,\qquad F(w)\equiv4w-1\pmod q. \tag{1}
+z\equiv2w-1,\qquad F(w)\equiv4w-1\pmod q. \qquad\text{(1)}
 ```
 
 Adding or removing a valid E padding pair preserves w modulo q. Hence
@@ -46,7 +46,7 @@ A_r=\frac{16^r-1}{3}.
 Every return therefore satisfies the exact necessary checksum
 
 ```math
-\boxed{A_r(3w-1)\equiv0\pmod{b-1}.} \tag{2}
+\boxed{A_r(3w-1)\equiv0\pmod{b-1}.} \qquad\text{(2)}
 ```
 
 For r=1 this is 15w=5 modulo b-1, recovering the earlier four-step result.
@@ -65,14 +65,14 @@ D=\frac{b-1}{\gcd(b-1,3w-1)}.
 Condition (2) is equivalent to D dividing A_r, and therefore to
 
 ```math
-16^r\equiv1\pmod{3D}. \tag{3}
+16^r\equiv1\pmod{3D}. \qquad\text{(3)}
 ```
 
 If D is even, no positive r satisfies (3). If D is odd, the complete set
 of radii allowed by this checksum is
 
 ```math
-\boxed{\operatorname{ord}_{3D}(16)\mid r.} \tag{4}
+\boxed{\mathrm{ord}_{3D}(16)\mid r.} \qquad\text{(4)}
 ```
 
 All even bases have odd D. Odd bases can have either outcome; the
@@ -90,7 +90,7 @@ v_3(16^r-1)=v_3(16-1)+v_3(r)=1+v_3(r),
 so every possible return must obey
 
 ```math
-\boxed{3^{v_3(b-1)}\mid r.} \tag{5}
+\boxed{3^{v_3(b-1)}\mid r.} \qquad\text{(5)}
 ```
 
 For example, this core architecture would require radius divisible by 9
@@ -112,14 +112,14 @@ F_{\ell}(w)\equiv
 \begin{cases}
 4w-5,&\ell\text{ even},\\
 1,&\ell\text{ odd}
-\end{cases}\pmod{b+1}. \tag{6}
+\end{cases}\pmod{b+1}. \qquad\text{(6)}
 ```
 
 The next width is ell+1. Consequently, after any even positive number
 of valid maps,
 
 ```math
-F^{2r}(w)\equiv(-1)^\ell\pmod{b+1}. \tag{7}
+F^{2r}(w)\equiv(-1)^\ell\pmod{b+1}. \qquad\text{(7)}
 ```
 
 In fact any trajectory enters the width-dependent residue class after
@@ -133,7 +133,7 @@ and preserves width parity. Thus E^r(w) is w for even r and
 2(-1)^ell-w for odd r. Equating it with (7) yields, in both cases,
 
 ```math
-\boxed{w\equiv(-1)^\ell\pmod{b+1}.} \tag{8}
+\boxed{w\equiv(-1)^\ell\pmod{b+1}.} \qquad\text{(8)}
 ```
 
 Removing padding also preserves this residue condition. Empty cores
@@ -145,7 +145,7 @@ empty core cannot itself be a returning core at any positive radius.
 Let d=gcd(A_r,b-1) and h=(b-1)/d. Reducing (2) by d gives
 
 ```math
-3w\equiv1\pmod h. \tag{9}
+3w\equiv1\pmod h. \qquad\text{(9)}
 ```
 
 If 3 divides h, no core at any width can pass the checksum. Otherwise
@@ -155,7 +155,7 @@ two. When it is two, the residue in (9) and both residues in (8) are odd,
 so they agree modulo two. The result is exactly one class modulo
 
 ```math
-\boxed{\operatorname{lcm}(h,b+1).} \tag{10}
+\boxed{\mathrm{lcm}(h,b+1).} \qquad\text{(10)}
 ```
 
 For even bases the moduli are coprime and the modulus is h(b+1). Restrict

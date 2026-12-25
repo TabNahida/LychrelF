@@ -5,7 +5,7 @@
 In each of bases **14, 20, 24, and 36**, no fixed-width core satisfies
 
 ```math
-F^6(W)=E^3(W),\qquad E(W)=(b-1)W0, \tag{1}
+F^6(W)=E^3(W),\qquad E(W)=(b-1)W0, \qquad\text{(1)}
 ```
 
 with all six core maps defined. This excludes a twelve-step ordinary
@@ -54,7 +54,7 @@ before such an absorption. This changes neither the number of steps nor
 the total absorption count. Its new starting core V again obeys
 
 ```math
-F^{2r}(V)=E^r(V). \tag{2}
+F^{2r}(V)=E^r(V). \qquad\text{(2)}
 ```
 
 By the [endpoint theorem](core-endpoint-dynamics.md), its last digit is
@@ -68,13 +68,13 @@ This restriction gives one initial state of the original folded graph.
 For its first core-map layer, the four exterior carry bits are
 
 ```math
-(c_l,c_r,d_l,d_r)=(1,\mathbf1_{2\mid b},1,0). \tag{3}
+(c_l,c_r,d_l,d_r)=(1,\mathbf1_{2\mid b},1,0). \qquad\text{(3)}
 ```
 
 For every subsequent layer they are
 
 ```math
-(c_l,c_r,d_l,d_r)=(0,1,1,0). \tag{4}
+(c_l,c_r,d_l,d_r)=(0,1,1,0). \qquad\text{(4)}
 ```
 
 To check (3), the first central low digit is q-1 and the high digit is
@@ -99,7 +99,7 @@ normalization. Write
 
 ```math
 X^j=E^{s_j}(V_j),\qquad
-0=s_0\le s_1\le\cdots\le s_{2r}=r. \tag{5}
+0=s_0\le s_1\le\cdots\le s_{2r}=r. \qquad\text{(5)}
 ```
 
 Here s_j is the cumulative number of absorbed pairs in the normalized
@@ -173,11 +173,11 @@ low digit x, put P=x+H. Its exact local possibilities are
 
 ```math
 \begin{aligned}
-(c_l',z_l)&=\operatorname{divmod}(P+c_l,b),\\
+(c_l',z_l)&=\mathrm{divmod}(P+c_l,b),\\
 z_h&=P+c_r'-bc_r,\\
-(d_l',x')&=\operatorname{divmod}(z_l+z_h+d_l,b),\\
+(d_l',x')&=\mathrm{divmod}(z_l+z_h+d_l,b),\\
 H'&=z_l+z_h+d_r'-bd_r,
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 where c_r',d_r' independently range over zero and one, and both z_h
@@ -203,7 +203,7 @@ constraints without treating either as sufficient for a full return.
 There is also a useful immediate checksum on the last output pair L,H:
 
 ```math
-H-L+d_l+bd_r=d_r'+bd_l'\in\{0,1,b,b+1\}. \tag{7}
+H-L+d_l+bd_r=d_r'+bd_l'\in\{0,1,b,b+1\}. \qquad\text{(7)}
 ```
 
 It follows by subtracting the low equation from the high equation in

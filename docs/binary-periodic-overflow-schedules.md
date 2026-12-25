@@ -54,7 +54,7 @@ For either incoming high-block carry $`h\in\{0,1\}`$, compute
 U=X+R_m(Y),\qquad V=Y+R_m(X)+h,\qquad d=[V\ge2^m],
 ```
 ```math
-X'=U\bmod2^m,\qquad Y'=\lfloor V/2^d\rfloor.\tag{1}
+X'=U\bmod2^m,\qquad Y'=\lfloor V/2^d\rfloor.\qquad\text{(1)}
 ```
 
 Retain the edge
@@ -101,7 +101,7 @@ width $m+1$ has the form
 
 ```math
 \widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{2}
+\qquad a,z\in\{0,1\}.\qquad\text{(2)}
 ```
 
 All four extensions of every retained vertex are generated. A candidate
@@ -112,7 +112,7 @@ edge is evaluated directly by (1). Its projection to width $m$ is
 =(t,\widetilde X\bmod2^m,\lfloor\widetilde Y/2\rfloor),
 ```
 ```math
-\widehat h=\lfloor(a+z+h)/2\rfloor.\tag{3}
+\widehat h=\lfloor(a+z+h)/2\rfloor.\qquad\text{(3)}
 ```
 
 Require the entire projected edge, including $\widehat h$, to belong to
@@ -194,7 +194,7 @@ bits $`a_t(j),z_t(j)`$. Write $c_t(j)$ for the low carry entering column
 $j$, so $c_t(0)=0$. The low-column relation is
 
 ```math
-a_{t+1}(j)=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1).\tag{4}
+a_{t+1}(j)=a_t(j)+z_t(j)+c_t(j)-2c_t(j+1).\qquad\text{(4)}
 ```
 
 In the 2-adic integers define
@@ -204,7 +204,7 @@ telescoping the carries gives
 
 ```math
 x_{t+1}=x_t+v_t,\qquad \sum_{t=0}^{p-1}v_t=0
-\quad\text{in }\mathbb Z_2.\tag{5}
+\quad\text{in }\mathbb Z_2.\qquad\text{(5)}
 ```
 
 These are 2-adic values, not nonnegative ordinary real sums. Therefore
@@ -230,7 +230,7 @@ telescopes give
 
 ```math
 u_{t+1}=u_t+y_t-3C_t,\qquad
-2^{\delta_t}y_{t+1}=u_t+y_t.\tag{6}
+2^{\delta_t}y_{t+1}=u_t+y_t.\qquad\text{(6)}
 ```
 
 Here $1/2\le y_t\le1$, and the endpoint parity alternates between
@@ -241,7 +241,7 @@ multiplying (6) around the temporal cycle yields
 ```math
 \sum_tu_t=\sum_t\delta_ty_{t+1},\qquad
 \sum_ty_t=3\sum_tC_t,\qquad
-g=\sum_t\log_2(1+u_t/y_t).\tag{7}
+g=\sum_t\log_2(1+u_t/y_t).\qquad\text{(7)}
 ```
 
 The real aggregate conditions, even with the immediate endpoint carry
@@ -249,7 +249,7 @@ bounds, do **not** imply $g=p/2$. An explicit relaxed two-phase example is
 
 ```math
 \delta=(1,1),\quad (u_0,u_1)=(2/5,4/5),\quad
-(y_0,y_1)=(2/3,8/15),\quad (C_0,C_1)=(4/45,14/45).\tag{8}
+(y_0,y_1)=(2/3,8/15),\quad (C_0,C_1)=(4/45,14/45).\qquad\text{(8)}
 ```
 
 It satisfies (6), the alternating endpoint intervals, and

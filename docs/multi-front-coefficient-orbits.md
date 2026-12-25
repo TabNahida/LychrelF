@@ -42,7 +42,7 @@ H\ge1,\qquad q>\max_{0\le i<d}|D_i|,
 each block L_i=D_i+e_{i+1}q lies between zero and q-1, and
 
 ```math
-P(q)=Hq^d+\sum_{i=0}^{d-1}L_iq^i. \tag{1}
+P(q)=Hq^d+\sum_{i=0}^{d-1}L_iq^i. \qquad\text{(1)}
 ```
 
 To check (1), expand the blocks. At each internal power i, the positive
@@ -61,7 +61,7 @@ successful finite cycle uses their common maximum.
 Define
 
 ```math
-\rho_b(x)=\frac{R_b(x)}{b^{\operatorname{len}_b(x)}},\qquad
+\rho_b(x)=\frac{R_b(x)}{b^{\mathrm{len}_b(x)}},\qquad
 \rho_b(0)=0,
 ```
 
@@ -91,7 +91,7 @@ R_{b,k}(q+D)=q-1-R_{b,k}(-D-1)=q\sigma_b(D)-1.
 Combining the cases,
 
 ```math
-R_{b,k}(L_i)=q\sigma_b(D_i)-e_{i+1}. \tag{2}
+R_{b,k}(L_i)=q\sigma_b(D_i)-e_{i+1}. \qquad\text{(2)}
 ```
 
 This proof includes D=-1 and zero blocks; numerical reversal discarding
@@ -116,7 +116,7 @@ Collecting equal powers yields the explicit coefficient vector:
 r_d&=b^h\sigma_b(D_0),\\
 r_{d-i}&=b^h\bigl(\sigma_b(D_i)-e_i\bigr),&&1\le i<d,\\
 r_0&=R_b(H)-b^he_d.
-\end{aligned}} \tag{3}
+\end{aligned}} \qquad\text{(3)}
 ```
 
 The successor coefficients are a_i+r_i. Formula (3) specializes exactly
@@ -192,7 +192,7 @@ A return from a later phase to an earlier phase s is accepted only if
 some positive integer g satisfies, for **every** coefficient,
 
 ```math
-a_i^{\mathrm{return}}=b^{gi}a_i^{(s)},\qquad0\le i\le d. \tag{4}
+a_i^{\mathrm{return}}=b^{gi}a_i^{(s)},\qquad0\le i\le d. \qquad\text{(4)}
 ```
 
 The leading ratio determines a candidate g only when it is an exact

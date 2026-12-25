@@ -33,7 +33,7 @@ Let `R_m` reverse exactly `m` bits, with leading zeroes retained. Since
 `2 = -1 (mod 3)`, reversing the powers in the positional expansion gives
 
 ```math
-R_m(M)\equiv(-1)^{m-1}M\pmod3. \tag{1}
+R_m(M)\equiv(-1)^{m-1}M\pmod3. \qquad\text{(1)}
 ```
 
 Consequently `M+R_m(M)` is zero modulo three at even width, and is
@@ -69,7 +69,7 @@ where residues are reduced modulo three. These follow directly from
 output at `K=(0,95)` satisfies
 
 ```math
-\boxed{M\equiv2^m\pmod3.} \tag{2}
+\boxed{M\equiv2^m\pmod3.} \qquad\text{(2)}
 ```
 
 The invariant requires neither an earlier sixteen-step prefix nor
@@ -88,7 +88,7 @@ Under (2), `U=2 (mod 3)` for **both** width parities. For even `m`,
 which satisfies (2) again. A reset instead gives `r=V-C`, so
 
 ```math
-r\equiv0\pmod3. \tag{3}
+r\equiv0\pmod3. \qquad\text{(3)}
 ```
 
 Every actual reset middle is even by the earlier endpoint proof, so it
@@ -140,7 +140,7 @@ y_t&=a_t+z_t+q_t-2d_t\in\{0,1\},\\
 z_{t+1}&=\begin{cases}y_t,&\delta_t=0,\\k_t,&\delta_t=1,\end{cases}\\
 d'_t&=q_t,\qquad
 k'_t=\begin{cases}0,&\delta_t=0,\\y_t,&\delta_t=1.\end{cases}
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 The terminal bit pair `(a_20,z_20)` is free. There is **no temporal
@@ -163,20 +163,20 @@ permitted to choose unrelated central carries at successive times.
 For the current phase and current center `(x,ell)`, calculate
 
 ```math
-T=x+R_\ell(x)+c_t. \tag{5}
+T=x+R_\ell(x)+c_t. \qquad\text{(5)}
 ```
 
 The center joins the two known outer streams precisely when
 
 ```math
-\lfloor T/2^\ell\rfloor=d_t. \tag{6}
+\lfloor T/2^\ell\rfloor=d_t. \qquad\text{(6)}
 ```
 
 If (6) fails, reject this radial path. Otherwise update
 
 ```math
 x'=T\bmod2^\ell+\delta_t k_t2^\ell,\qquad
-\ell'=\ell+\delta_t. \tag{7}
+\ell'=\ell+\delta_t. \qquad\text{(7)}
 ```
 
 For an empty center, (6) reduces to `c_t=d_t`; (7) inserts the stored

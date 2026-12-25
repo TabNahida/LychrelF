@@ -21,7 +21,7 @@ z+1&=w+bw^*+b-B,\\
 f&=z+z^*+1,\\
 y+1&=f+bf^*+b-bB,\\
 g:=y+y^*+1&=(b-1)bB+bw.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 Set $M=b-1$ and let a bar mean digitwise complement with the full
@@ -41,7 +41,7 @@ W0^{m+2}\overline W M^{m+2},\quad
 ZM^{m+1}\overline Z0^{m+1},\quad
 F0^{m+1}\overline F M^{m+1},\quad
 YM^m\overline Y0^m.
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 The four widths are equal within either row: $2\ell+3+2m$ for
@@ -113,13 +113,13 @@ C_1&=Bh+b\{w^*(R-1)+h^*\}-B(R-1),\\
 C_2&=bBj+z^*(R-1)+j^*,\\
 C_3&=bBq+b\{f^*(R-1)+q^*\}-bB(R-1),\\
 C_4&=b^2Bs+y^*(R-1)+s^*.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 The required right-hand coefficients are, respectively,
 
 ```math
-bBj,\quad bBq,\quad b^2Bs,\quad (b-1)bB(R-1)+bBh. \tag{4}
+bBj,\quad bBq,\quad b^2Bs,\quad (b-1)bB(R-1)+bBh. \qquad\text{(4)}
 ```
 
 For $A_m$, substituting the first table into (3) and using (1) gives
@@ -130,7 +130,7 @@ C_1&=R(z+1)-bBu(y+1),\\
 C_2&=Rf+b^2Bu(B-w)-bB,\\
 C_3&=R(y+1)-b^2Bu(z+1),\\
 C_4&=Rg+b^2Bu(bB-f)-b^2B.
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 Each line is exactly the corresponding expression in (4). For
@@ -149,7 +149,7 @@ C_1&=T(z+1),\\
 C_2&=Tf+b^3B^2u-bB,\\
 C_3&=T(y+1),\\
 C_4&=Tg+b^4B^2u-b^2B.
-\end{aligned} \tag{6}
+\end{aligned} \qquad\text{(6)}
 ```
 
 These again equal (4). In the last line the correction is

@@ -56,7 +56,7 @@ fixed-width words for v,p,t, of widths a-1,a,a. The four identities are
 \begin{aligned}
 p&=u+1+bR_{a-1}(v), & t&=v+R_a(u),\\
 p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=D.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 All widths and digit ranges are checked. The
@@ -81,7 +81,7 @@ z&=w+bR_\ell(w)+b-1-b^\ell,\\
 f&=z+1+R_{\ell+1}(z),\\
 y&=f+bR_{\ell+1}(f)+b-1-b^{\ell+1},\\
 g&=y+1+R_{\ell+2}(y).
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 Every array below lists integer digits most significant first:
@@ -114,7 +114,7 @@ A_k&=U\,M^k\,W\,0^k\,V,\\
 H_k&=P\,0^{k-1}\,Z\,M^{k-1}\,Q,\\
 C_k&=U\,M^k\,F\,0^k\,V,\\
 J_k&=P\,0^{k-1}\,Y\,M^{k-1}\,Q.
-\end{aligned} \tag{3}
+\end{aligned} \qquad\text{(3)}
 ```
 
 Exponents on digits denote repetition, so k=1 allows empty repeats in
@@ -123,7 +123,7 @@ equations gives
 
 ```math
 A_k\longrightarrow H_k\longrightarrow C_k\longrightarrow J_k
-\longrightarrow A_{k+1}. \tag{4}
+\longrightarrow A_{k+1}. \qquad\text{(4)}
 ```
 
 The detailed expansion is the same all-base calculation in
@@ -136,7 +136,7 @@ A_k&=(u+1)b^\ell Cx^2+(w-b^\ell)Cx+v,\\
 H_k&=p b^\ell Cx^2+(z+1)Cx+t-D,\\
 C_k&=(u+1)b^{\ell+1}Cx^2+(f-b^{\ell+1})Cx+v,\\
 J_k&=p b^{\ell+1}Cx^2+(y+1)Cx+t-D.
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 The even phases have endpoints (1,1283); the odd phases have endpoints

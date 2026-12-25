@@ -56,7 +56,7 @@ $`(c_0,d_0)`$, and its overflow bit is $\delta$. Its successor words
 are
 
 ```math
-l'_i=u_i,\qquad h'_i=v_{i-\delta}. \tag{1}
+l'_i=u_i,\qquad h'_i=v_{i-\delta}. \qquad\text{(1)}
 ```
 
 Fix a common exterior width $m$. The low block has value
@@ -65,7 +65,7 @@ $`Y\in[b^{m-1},b^m)`$. For a carry $q$ entering the high block, put
 
 ```math
 B=X+R_m(Y),\qquad S=Y+R_m(X)+q,
-\qquad\delta=[S\ge b^m]. \tag{2}
+\qquad\delta=[S\ge b^m]. \qquad\text{(2)}
 ```
 
 The exact output blocks are
@@ -73,7 +73,7 @@ The exact output blocks are
 ```math
 X'=B\bmod b^m,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/b\rfloor,&\delta=1.
-\end{cases} \tag{3}
+\end{cases} \qquad\text{(3)}
 ```
 
 The interface agrees with the prescribed periodic words precisely when
@@ -82,7 +82,7 @@ The interface agrees with the prescribed periodic words precisely when
 \boxed{
 \lfloor B/b^m\rfloor=c_m,\qquad q=d_m,
 \qquad \delta=0\ \text{or}\ S\bmod b=h'_m.
-} \tag{4}
+} \qquad\text{(4)}
 ```
 
 The first equality supplies the correct carry to the first low bulk
@@ -128,7 +128,7 @@ Project source and target blocks back to width $m-1$. The projected
 high carry is
 
 ```math
-\widehat q=\lfloor(a+z+q)/b\rfloor. \tag{5}
+\widehat q=\lfloor(a+z+q)/b\rfloor. \qquad\text{(5)}
 ```
 
 The bulk state, its carry labels, and the overflow label are unchanged
@@ -174,14 +174,14 @@ D=C+R_n(C)+a.
 The central carry constraint is
 
 ```math
-\lfloor D/b^n\rfloor=d. \tag{6}
+\lfloor D/b^n\rfloor=d. \qquad\text{(6)}
 ```
 
 When (6) holds, the successor center is
 
 ```math
 \boxed{C'=D\bmod b^n+\delta h'_m b^n,
-\qquad n'=n+\delta.} \tag{7}
+\qquad n'=n+\delta.} \qquad\text{(7)}
 ```
 
 The outgoing central carry supplies the high periodic block. If the
@@ -204,7 +204,7 @@ t=\frac{2r}{\gcd(g,2r)},\qquad s=\frac{tg}{2r}.
 The exact center target is then
 
 ```math
-C_{\mathrm{final}}=H^s C L^s. \tag{8}
+C_{\mathrm{final}}=H^s C L^s. \qquad\text{(8)}
 ```
 
 Failure of one test of (8) does not exclude a return after a larger
@@ -214,8 +214,8 @@ because no compatible positive exterior cycle was found at any
 completed width.
 
 For a positive candidate, conversion to the polynomial verifier is
-direct. With $q=b^{rk}$, $\alpha=\operatorname{val}(H)/(b^r-1)$,
-and $\beta=\operatorname{val}(L)/(b^r-1)$, the full word
+direct. With $q=b^{rk}$, $\alpha=\mathrm{val}(H)/(b^r-1)$,
+and $\beta=\mathrm{val}(L)/(b^r-1)$, the full word
 $Y H^k C L^k X$ has coefficients
 
 ```math
@@ -223,7 +223,7 @@ $Y H^k C L^k X$ has coefficients
 (Y+\alpha)b^{n+m}q^2
 +(C-\alpha b^n+\beta)b^m q
 +X-\beta b^m.
-} \tag{9}
+} \qquad\text{(9)}
 ```
 
 The existing exact periodic-polynomial verifier then checks every

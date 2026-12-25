@@ -12,7 +12,7 @@ not a long finite computation.
 Let beta be the unique 2-adic integer root of
 
 ```math
-f(b)=8b^2+29b+38.\tag{1}
+f(b)=8b^2+29b+38.\qquad\text{(1)}
 ```
 
 Start at the symbolic state
@@ -28,7 +28,7 @@ lower bound L_n such that the **exact** legal base domain is
 
 ```math
 \boxed{\mathcal D_n=
-\{b\ge L_n:b\equiv\beta\pmod{2^{2n+4}}\}.}\tag{2}
+\{b\ge L_n:b\equiv\beta\pmod{2^{2n+4}}\}.}\qquad\text{(2)}
 ```
 
 Consequently every finite prefix has arbitrarily large legal integer
@@ -50,7 +50,7 @@ Put `c=b-1`. The self-loop maps
 
 ```math
 p'={-3p-2t+2c\over4},\qquad
-t'={p-2t+2c\over2}.\tag{3}
+t'={p-2t+2c\over2}.\qquad\text{(3)}
 ```
 
 Its eight digits reduce to
@@ -72,7 +72,7 @@ The exact integer recurrences are
 \begin{aligned}
 P'&=-3P-4R+2d,&Q'&=-3Q-4S-2d,\\
 R'&=P-4R+2d,&S'&=Q-4S-2d,&d'&=4d,
-\end{aligned}\tag{4}
+\end{aligned}\qquad\text{(4)}
 ```
 
 starting from `(P,Q,R,S,d)=(1,-2,5,-2,16)`. In particular every P_n
@@ -119,7 +119,7 @@ valuation by two at every step. At b=beta, z_n is integral for all n
 (the denominator 15 is odd), so
 
 ```math
-\ell z_0=0.\tag{5}
+\ell z_0=0.\qquad\text{(5)}
 ```
 
 Otherwise the valuation of `ell z_n` would eventually become negative,
@@ -135,7 +135,7 @@ z_0=\binom{(-17b+2)/240}{(11b+34)/120}.
 Thus (5) says
 
 ```math
-(11\lambda+16)\beta+34\lambda+104=0.\tag{6}
+(11\lambda+16)\beta+34\lambda+104=0.\qquad\text{(6)}
 ```
 
 Eliminate lambda using its quadratic equation. The exact polynomial
@@ -144,8 +144,8 @@ calculation is
 ```math
 \begin{aligned}
 &(16b+104)^2-7(16b+104)(11b+34)+16(11b+34)^2\\
-&\hspace{20mm}=120(8b^2+29b+38).
-\end{aligned}\tag{7}
+&\qquad\qquad=120(8b^2+29b+38).
+\end{aligned}\qquad\text{(7)}
 ```
 
 Equation (6) therefore gives f(beta)=0. Conversely, f has exactly one
@@ -178,7 +178,7 @@ functional gives
 ```math
 0\le a_n\le4/15,\qquad
 2/5\le d_n^*\le2/3,\qquad
-1/5\le a_n+a_{n+1}\le1/3.\tag{8}
+1/5\le a_n+a_{n+1}\le1/3.\qquad\text{(8)}
 ```
 
 The lower bound on a_n is actually strict. Its numerator P_n is odd
@@ -192,7 +192,7 @@ For an affine digit `a*b+k` with `0<a<1`, its exact lower threshold is
 
 ```math
 b\ge\max\left(\left\lceil{-k\over a}\right\rceil,
-                    \left\lceil{k+1\over1-a}\right\rceil\right).\tag{9}
+                    \left\lceil{k+1\over1-a}\right\rceil\right).\qquad\text{(9)}
 ```
 
 Taking the maximum of (9) over the finite prefix and b>=2, then
@@ -204,7 +204,7 @@ A useful additional identity explains the observed square numerators:
 
 ```math
 P_n=q_n^2,\qquad q_0=1,\quad q_1=-3,\quad
-q_{n+2}=q_{n+1}-4q_n.\tag{10}
+q_{n+2}=q_{n+1}-4q_n.\qquad\text{(10)}
 ```
 
 Both P_n and q_n^2 obey

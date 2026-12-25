@@ -50,7 +50,7 @@ Write a phase as $`X\,r^k\,Z\,s^k\,Y`$, where exponents here denote
 digit repetitions. The end words have the same positive width $w$.
 The fixed middle has width $l$ and can be empty. Allow leading zeros
 in the encoded middle and suffix. Keep all these widths in the
-certificate. A nonzero leading digit and $X\ne\operatorname{rev}_w(Y)$
+certificate. A nonzero leading digit and $X\ne\mathrm{rev}_w(Y)$
 guarantee canonicity and a mismatch at every parameter $k\ge0$.
 
 Put $u=b^k-1$, $B=b^w$, $C=b^l$, $v=(b-1)(XC+Z)$ and

@@ -53,7 +53,7 @@ b & \text{interval containing }
 2 &[1/2,\,4/5]\\
 3 &[5/9,\,5/8]\\
 4 &[1/3,\,3/5]
-\end{array} \tag{4}
+\end{array} \qquad\text{(4)}
 ```
 
 These are certified bounds, not claims of convergence or attainment by
@@ -81,7 +81,7 @@ B=X+R_m(Y),\quad S=Y+R_m(X)+q,\quad
 ```math
 X'=B\bmod b^m,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/b\rfloor,&\delta=1.
-\end{cases} \tag{1}
+\end{cases} \qquad\text{(1)}
 ```
 
 Allowing both $q=0$ and $q=1$ gives a complete necessary local graph.
@@ -129,7 +129,7 @@ X=x+ab^{m-1},\qquad Y=by+z.
 An incoming carry $q$ induces the outer projected carry
 
 ```math
-\widehat q=\left\lfloor\frac{a+z+q}{b}\right\rfloor. \tag{2}
+\widehat q=\left\lfloor\frac{a+z+q}{b}\right\rfloor. \qquad\text{(2)}
 ```
 
 Keep the exact edge (1) only when its complete labelled projection
@@ -142,7 +142,7 @@ For each excluded component the artifact stores a nonnegative integer
 rank $P$ on **every** product vertex, satisfying
 
 ```math
-P(v)>P(u)\qquad\hbox{on every product edge }u\longrightarrow v. \tag{3}
+P(v)>P(u)\qquad\text{on every product edge }u\longrightarrow v. \qquad\text{(3)}
 ```
 
 A purported closed walk would strictly increase its rank and return to
@@ -296,7 +296,7 @@ integer potentials satisfying
 
 ```math
 d\delta-a+P_L(u)-P_L(v)\ge0,\qquad
-A-D\delta+P_U(u)-P_U(v)\ge0. \tag{5}
+A-D\delta+P_U(u)-P_U(v)\ge0. \qquad\text{(5)}
 ```
 
 One construction initializes every potential to zero and relaxes
@@ -311,7 +311,7 @@ For an arbitrary $t$-edge path, let $G_t$ be the number of overflows and
 let $`K_L,K_U`$ be the spans of the two potentials. Telescoping (5) yields
 
 ```math
-\frac{at-K_L}{d}\le G_t\le\frac{At+K_U}{D}. \tag{6}
+\frac{at-K_L}{d}\le G_t\le\frac{At+K_U}{D}. \qquad\text{(6)}
 ```
 
 There is no initial recurrence assumption because the potential arrays
@@ -324,7 +324,7 @@ b & \text{required starting length} & \text{lower bound on }G_t
 2 &10 &(t-1)/2 &(4t+5)/5\\
 3 &8 &(5t-13)/9 &(5t+11)/8\\
 4 &4 &(t-2)/3 &(3t+7)/5
-\end{array} \tag{7}
+\end{array} \qquad\text{(7)}
 ```
 
 A positive integer strictly increases under reverse-and-add, so any

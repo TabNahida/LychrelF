@@ -24,7 +24,7 @@ A_t=1^t1010^t,\qquad B_t=1^{t+1}1010^t.
 **Actual infinite-loop theorem.** At `K_w`, these middles satisfy
 
 ```math
-A_t\longmapsto B_t\longmapsto A_{t+1} \tag{1}
+A_t\longmapsto B_t\longmapsto A_{t+1} \qquad\text{(1)}
 ```
 
 under successive waiting loops. Every loop has its prescribed
@@ -68,19 +68,19 @@ The first step follows the prescribed exterior transition
 put
 
 ```math
-U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \tag{2}
+U=M+R_m(M)-C,\qquad V=U+R_m(U)+1. \qquad\text{(2)}
 ```
 
 If `V<C`, the pair is a waiting loop with
 
 ```math
-G(M,m)=(C+V,m+1). \tag{3}
+G(M,m)=(C+V,m+1). \qquad\text{(3)}
 ```
 
 If `V>=C`, it is instead a reset to `J_w=(0,3B/4)` with
 
 ```math
-H(M,m)=(V-C,m+1). \tag{4}
+H(M,m)=(V-C,m+1). \qquad\text{(4)}
 ```
 
 The first failure means leaving the specified waiting path; it
@@ -95,7 +95,7 @@ At width `m+2`, the padded word has value
 
 ```math
 E(M)=2C+2M,
-\qquad R_{m+2}(E(M))=2R_m(M)+1. \tag{5}
+\qquad R_{m+2}(E(M))=2R_m(M)+1. \qquad\text{(5)}
 ```
 
 Consequently its first middle sum is
@@ -117,13 +117,13 @@ U_E=2U+1.
 At its required width `m+2`, this is the word `0 U 1`, so
 
 ```math
-R_{m+2}(U_E)=2C+2R_m(U),\qquad V_E=2C+2V. \tag{6}
+R_{m+2}(U_E)=2C+2R_m(U),\qquad V_E=2C+2V. \qquad\text{(6)}
 ```
 
 Thus `V_E<4C` exactly when `V<C`. On this identical loop domain,
 
 ```math
-\boxed{G(E(M))=E(G(M)).} \tag{7}
+\boxed{G(E(M))=E(G(M)).} \qquad\text{(7)}
 ```
 
 Indeed, both sides have value `6C+2V` and width `m+3`.
@@ -131,7 +131,7 @@ If the pair resets instead, (6) gives the output `2(V-C)` at
 width `m+3`, namely
 
 ```math
-\boxed{H(E(M))=0\,H(M)\,0.} \tag{8}
+\boxed{H(E(M))=0\,H(M)\,0.} \qquad\text{(8)}
 ```
 
 Induction extends these identities to every number `p >= 0` of
@@ -197,7 +197,7 @@ For phase A the complete numeral is
 
 ```math
 10\,1^{w+t-2}\,101\,0^{w+t}
-=101\,1^k\,101\,0^k\,000,\qquad k=w+t-3. \tag{9}
+=101\,1^k\,101\,0^k\,000,\qquad k=w+t-3. \qquad\text{(9)}
 ```
 
 The right side is the known four-addition binary shell. This
@@ -225,14 +225,14 @@ z=x+2R_\ell(x)+1-b.
 The raw binary core map already studied in the repository is
 
 ```math
-F_2(x)=z+R_{\ell+1}(z)+1, \tag{10}
+F_2(x)=z+R_{\ell+1}(z)+1, \qquad\text{(10)}
 ```
 
 defined precisely when `z>=0` and `F_2(x)<2b`; the upper bound
 `z<2b` is automatic. Equations (2)--(3) now give
 
 ```math
-\boxed{G(1W)=1F_2(W)} \tag{11}
+\boxed{G(1W)=1F_2(W)} \qquad\text{(11)}
 ```
 
 with exactly equivalent domains. A negative `z` is the first-carry
@@ -254,7 +254,7 @@ Suppose the pair resets and put `R=V-C`, at width `n=m+1`.
 Every such reset satisfies
 
 ```math
-m\ge2,\qquad R\equiv0\pmod2,\qquad R<2^{m-1}. \tag{12}
+m\ge2,\qquad R\equiv0\pmod2,\qquad R<2^{m-1}. \qquad\text{(12)}
 ```
 
 To prove this, let `a` be the sum of the two endpoint bits of
@@ -274,7 +274,7 @@ At width `n`, the reset middle `R` therefore begins `00` and ends
 `0`. With `D=2^n`, define
 
 ```math
-Q=R+R_n(R),\qquad T=Q+R_n(Q). \tag{13}
+Q=R+R_n(R),\qquad T=Q+R_n(Q). \qquad\text{(13)}
 ```
 
 Here `R<D/4` and `R_n(R)<D/2`, so `Q<3D/4<D`.
@@ -300,7 +300,7 @@ and its second is `2^p T`, at final width `n+2p+1`. Its last
 high carry is
 
 ```math
-\left\lfloor\frac{T}{2^{n+p}}\right\rfloor. \tag{14}
+\left\lfloor\frac{T}{2^{n+p}}\right\rfloor. \qquad\text{(14)}
 ```
 
 Since `T<2D`, (14) is zero whenever `p>=1`. One padding pair
@@ -321,7 +321,7 @@ intermediate state, the full integer is a palindrome precisely
 when
 
 ```math
-Q=R_n(Q). \tag{15}
+Q=R_n(Q). \qquad\text{(15)}
 ```
 
 Zero padding preserves (15), so it cannot remove or introduce

@@ -38,7 +38,8 @@ def commands(groups, bin_dir, workers=1):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--bin-dir", type=Path, help="CMake build directory, otherwise compile per run")
+    parser.add_argument("--bin-dir", type=Path,
+                        help="prebuilt xmake binaries (build/native), otherwise compile per run")
     parser.add_argument("--groups", choices=GROUPS.keys(), nargs="+",
                         default=[name for name in GROUPS if name not in EXTRA])
     parser.add_argument("--workers", type=int, default=1, help="concurrent catalogue proof batches")

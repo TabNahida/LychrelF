@@ -101,13 +101,13 @@ The outer theorem, independently checked here by base-b columns, gives
 p&=u+1+bR_{a-1}(v), & t&=v+R_a(u),\\
 p+R_a(t)+1&=b(u+1), & R_a(p)+R_a(u)&=b^a.
 \end{aligned}
-\tag{1}
+\qquad\text{(1)}
 ```
 
 All digits are legal, and the four relevant endpoints are
 
 ```math
-U_0=1,\quad V_{a-2}=b-3,\quad P_0=b-1,\quad Q_{a-1}=b-2. \tag{2}
+U_0=1,\quad V_{a-2}=b-3,\quad P_0=b-1,\quad Q_{a-1}=b-2. \qquad\text{(2)}
 ```
 
 For efficient construction, P is the digitwise `(b-1)` complement of U,
@@ -141,7 +141,7 @@ The exact integer computation gives
 
 ```math
 0\le z,f<b^{\ell+1},\quad 0\le y,g<b^{\ell+2},\qquad
-g=(b-1)b^{\ell+1}+bw. \tag{3}
+g=(b-1)b^{\ell+1}+bw. \qquad\text{(3)}
 ```
 
 Thus, with Z,F,Y denoting those fixed-width words, the last core word
@@ -159,7 +159,7 @@ A_0(k)&=U\,(b-1)^k\,W\,0^k\,V,\\
 A_1(k)&=P\,0^{k-1}\,Z\,(b-1)^{k-1}\,Q,\\
 A_2(k)&=U\,(b-1)^k\,F\,0^k\,V,\\
 A_3(k)&=P\,0^{k-1}\,Y\,(b-1)^{k-1}\,Q.
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 Zero-length runs at k=1 are empty. To check the identities for every k
@@ -194,7 +194,7 @@ reverse-and-add satisfies
 
 ```math
 A_0(k)\longrightarrow A_1(k)\longrightarrow A_2(k)
-\longrightarrow A_3(k)\longrightarrow A_0(k+1) \tag{5}
+\longrightarrow A_3(k)\longrightarrow A_0(k+1) \qquad\text{(5)}
 ```
 
 for every k>=1. These are ordinary numeral reversals: (2) makes the

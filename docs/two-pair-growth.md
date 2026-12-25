@@ -14,11 +14,11 @@ N=2^r,\qquad K=N^2,\qquad P=8N^3=2^{3r+3}.
 ```
 and for every $`n>0`$ with at least four digits, at every time $t\ge0$,
 ```math
-t\le (2r+3)\big(\ell_b(T_b^t n)-\ell_b(n)\big)+4r+3. \tag{1}
+t\le (2r+3)\big(\ell_b(T_b^t n)-\ell_b(n)\big)+4r+3. \qquad\text{(1)}
 ```
 For an arbitrary positive starting integer we also have
 ```math
-t\le (2r+3)\ell_b(T_b^t n)+4r+3+\max(0,b^3-n). \tag{2}
+t\le (2r+3)\ell_b(T_b^t n)+4r+3+\max(0,b^3-n). \qquad\text{(2)}
 ```
 Consequently
 ```math
@@ -57,15 +57,15 @@ by the second high column, and $h=\lfloor(q+H)/b\rfloor$.
 At an ordinary step, $`s+h<b`$, the outer low column has no carry.
 Thus
 ```math
-s'=2s+h,\qquad q'=(q\bmod b)+(q+H-bh). \tag{3}
+s'=2s+h,\qquad q'=(q\bmod b)+(q+H-bh). \qquad\text{(3)}
 ```
 At an overflow the successor first sum $a$ equals $s+1-b$ when
 $s\ge b$, or $b$ at the exceptional overflow $s=b-1,h=1$. The new
 second high digit is $s+h-b\le a$, so the new second sum is strictly
 less than $b+a$. Call this pair of sums a reset. We use only
 ```math
-1\le a\le b,\quad q_{\rm reset}<b+a,\quad
-s<2b,\quad (s+1=b+a\ \text{or}\ (s,a)=(b-1,b)). \tag{4}
+1\le a\le b,\quad q_{\mathrm{reset}}<b+a,\quad
+s<2b,\quad (s+1=b+a\ \text{or}\ (s,a)=(b-1,b)). \qquad\text{(4)}
 ```
 
 The following consequences of (3) explain the use of the second pair.
@@ -91,7 +91,7 @@ Let $m$ ordinary steps lead to first sum $S$, and let $c$ be the next
 reset value. We claim $c\ge K$. If instead $`c<K`$, the exceptional
 case of (4) is impossible, and $S=b+c-1$ satisfies
 ```math
-P-4K<S,\qquad S+1+2K<P. \tag{5}
+P-4K<S,\qquad S+1+2K<P. \qquad\text{(5)}
 ```
 As each ordinary step appends the bit $h$ in binary,
 ```math
@@ -131,7 +131,7 @@ For $`a<N`$ choose $k=0$ and use $F(c)\ge r+\mathbf1_{c\ge2K}$
 from Section 3. In the other three ranges $`[N,K),[K,2K),[2K,\infty)`$
 choose $k=r,2r,2r+1$, respectively. In each case
 ```math
-m+1+F(a)\le 2r+3+F(c). \tag{6}
+m+1+F(a)\le 2r+3+F(c). \qquad\text{(6)}
 ```
 This telescopes over all complete gaps.
 

@@ -45,7 +45,7 @@ For every even base, 2 and 4 are units modulo the odd number $m=b-1$.
 Since $b\equiv1\pmod m$, the desired substitution $z=v+q(c)$ requires
 
 ```math
-q(c')-Aq(c)=-\delta_1(c,c')\pmod m. \tag{1}
+q(c')-Aq(c)=-\delta_1(c,c')\pmod m. \qquad\text{(1)}
 ```
 
 There are two distinctions to retain. First, the set of reachable carry
@@ -77,7 +77,7 @@ Modulo 7,
 
 ```math
 A=\begin{pmatrix}1&3\\4&6\end{pmatrix},\qquad
-A^2=-I,\qquad A^4=I. \tag{2}
+A^2=-I,\qquad A^4=I. \qquad\text{(2)}
 ```
 
 If a carry-only centering existed, applying its homogeneous recurrence
@@ -85,7 +85,7 @@ along this path would give $`z_4=A^4z_0=z_0`$. Equal endpoint carries
 cancel their centers, forcing $`v_4=v_0\pmod7`$. Instead,
 
 ```math
-v_4-v_0=(0,13)\equiv(0,6)\ne(0,0)\pmod7. \tag{3}
+v_4-v_0=(0,13)\equiv(0,6)\ne(0,0)\pmod7. \qquad\text{(3)}
 ```
 
 This is the contradiction. Reduction modulo 7 is a well-defined ring

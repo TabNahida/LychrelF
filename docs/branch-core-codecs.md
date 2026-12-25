@@ -64,7 +64,7 @@ bases $t_\ell=1$. Suppose a bijection existed between all finite words
 over an alphabet $\Sigma$ and $\mathcal T_b$, with
 
 ```math
-|\operatorname{encode}(a_1\cdots a_k)|
+|\mathrm{encode}(a_1\cdots a_k)|
   =\ell+w(a_1)+\cdots+w(a_k),\qquad w(a)>0.
 ```
 

@@ -43,7 +43,7 @@ stronger than an exclusion for any particular repeated word.
 the overflow schedule
 
 ```math
-D A^kD A^l\quad\text{repeated forever}\tag{1}
+D A^kD A^l\quad\text{repeated forever}\qquad\text{(1)}
 ```
 
 is impossible. This includes all digit return periods sharing that
@@ -66,14 +66,14 @@ U=X+R_m(Y),\quad V=Y+R_m(X)+h,
 ```
 ```math
 X'=U\bmod B,\quad \delta=[V\ge B],\quad
-Y'=\lfloor V/2^\delta\rfloor.\tag{2}
+Y'=\lfloor V/2^\delta\rfloor.\qquad\text{(2)}
 ```
 
 The even-low states form a finite space of size $B^2/4$. Compose the
 exact steps (2) to obtain relations $A$ and $D$ on this space. Define
 
 ```math
-A^+=\bigcup_{k\ge1}A^k,\qquad L_r=D^rA^+.\tag{3}
+A^+=\bigcup_{k\ge1}A^k,\qquad L_r=D^rA^+.\qquad\text{(3)}
 ```
 
 A source-to-target edge of $L_r$ means that **some positive finite gap**
@@ -85,7 +85,7 @@ For a source $s$, first compute the complete set $F=D^r(s)$. Start with
 $C_0=A(F)$ and iterate
 
 ```math
-C_{j+1}=C_j\cup A(C_j).\tag{4}
+C_{j+1}=C_j\cup A(C_j).\qquad\text{(4)}
 ```
 
 Because the state space is finite, this increasing sequence stabilizes.
@@ -110,7 +110,7 @@ If the retained width-$`m`$ vertices are known, generate every extension
 
 ```math
 \widetilde X=X+a2^m,\qquad \widetilde Y=2Y+z,
-\qquad a,z\in\{0,1\}.\tag{5}
+\qquad a,z\in\{0,1\}.\qquad\text{(5)}
 ```
 
 Compute each candidate's full reachability closure (4) in the entire
@@ -149,7 +149,7 @@ The resulting exact counts are small:
 At width seven the unique $L_1$ cyclic vertex is
 
 ```math
-S_7=(122,95).\tag{6}
+S_7=(122,95).\qquad\text{(6)}
 ```
 
 The empty $L_2$ graph proves Theorem 2 immediately. Its last nonempty
@@ -173,7 +173,7 @@ The finite language calculation is only the starting point for Theorem 1.
 For all $m\ge3$, define
 
 ```math
-S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\tag{7}
+S_m=(2^m-6,\ 3\cdot2^{m-2}-1).\qquad\text{(7)}
 ```
 
 Two all-width carry facts were proved in Sections 3--4 of the
@@ -203,7 +203,7 @@ The coherent endpoint-inward words specified by (7), as 2-adic integers,
 are
 
 ```math
-x=-6,\qquad z=-3.\tag{8}
+x=-6,\qquad z=-3.\qquad\text{(8)}
 ```
 
 Both have eventually-one tails. For these tails, a deep high-column pair
@@ -219,7 +219,7 @@ single-extra proof, is
 ```
 ```math
 (-3\cdot2^s,-3)\xrightarrow{A}(-3\cdot2^{s+1},-3)
-\qquad(s\ge3).\tag{9}
+\qquad(s\ge3).\qquad\text{(9)}
 ```
 
 Consequently a segment $DA^k$ from (8) ends with low word
@@ -251,7 +251,7 @@ the same limit. Therefore, for numeral length $\ell_t$ after $t$
 additions,
 
 ```math
-\lim_{t\to\infty}\frac{\ell_t}{t}=\frac12.\tag{10}
+\lim_{t\to\infty}\frac{\ell_t}{t}=\frac12.\qquad\text{(10)}
 ```
 
 For a returning family, take the coherent limit along the family
@@ -289,7 +289,7 @@ cycle
 
 ```math
 (2,111)\xrightarrow{D^2A^4}(6,98)
-\xrightarrow{DA}(2,111).\tag{11}
+\xrightarrow{DA}(2,111).\qquad\text{(11)}
 ```
 
 One incoming-high-carry sequence along its sixteen individual steps is

@@ -54,13 +54,13 @@ f_R&=z_L+z_R+d'_R-bd_R,\\
 y_L&=f_L+t+e_L-be'_L,&
 y_R&=f_L+t+e'_R-be_R,\\
 y_L+y_R&=p-h_L+bh_R.
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 Every $`x,z_L,z_R,f_L,f_R,y_L,y_R`$ must be a digit. The successor is
 
 ```math
-S'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h_R,h_L). \tag{2}
+S'=(x,f_R,c'_L,c'_R,d'_L,d'_R,e'_L,e'_R,h_R,h_L). \qquad\text{(2)}
 ```
 
 The unequal $h$ pair persists. Even-center acceptance requires equality
@@ -86,7 +86,7 @@ For example, when $(r,s)=(1,0)$, the right side is at most $1-b=-M$;
 equality is the only legal value. Consequently
 
 ```math
-r\ne s\quad\Longrightarrow\quad a+a'=M. \tag{3}
+r\ne s\quad\Longrightarrow\quad a+a'=M. \qquad\text{(3)}
 ```
 
 This simple boundary fact will eliminate almost all carry choices.
@@ -104,7 +104,7 @@ $p=0$ has no successor. For $`(h_L,h_R)=(0,1)`$, the legal range is
 $b\le Y\le2b-2$; $p=M$ has no successor. In particular,
 
 ```math
-Y\ne M. \tag{4}
+Y\ne M. \qquad\text{(4)}
 ```
 
 Subtract the two $y$ equations in (1):
@@ -120,7 +120,7 @@ By (3) and (4), $`e'_L\ne e_R`$ is impossible. Hence
 e'_L=e_R,\qquad
 e'_R=(Y-e_L)\bmod2,\qquad
 f_L=\frac{Y-e_L-e'_R}{2}+be_R-t.
-} \tag{5}
+} \qquad\text{(5)}
 ```
 
 The residue in (5) is the representative in $`\{0,1\}`$. Thus both
@@ -147,7 +147,7 @@ d'_L=
 0,&u=M,\\
 d_R,&0\le u\le b-2.
 \end{cases}
-} \tag{6}
+} \qquad\text{(6)}
 ```
 
 For $u=-1$, choosing zero would make $Z$ negative. For $u=M$,
@@ -159,7 +159,7 @@ Thus $Z$ is fixed. If $Z=M$, the right $f$ digit is
 $`M+d'_R-bd_R`$, and its digit bound forces
 
 ```math
-\boxed{d'_R=d_R\quad\text{when }Z=M.} \tag{7}
+\boxed{d'_R=d_R\quad\text{when }Z=M.} \qquad\text{(7)}
 ```
 
 If $Z\ne M$, test the two possibilities $`d'_R\in\{0,1\}`$;
@@ -178,7 +178,7 @@ Z=2(x+p)+c_L+c'_R-b(c'_L+c_R).
 Because $b$ is even, parity forces
 
 ```math
-\boxed{c'_R=(Z-c_L)\bmod2.} \tag{8}
+\boxed{c'_R=(Z-c_L)\bmod2.} \qquad\text{(8)}
 ```
 
 Subtracting them gives
@@ -202,7 +202,7 @@ $`c'_R=1-c_L`$ because $M$ is odd, and (3) fixes the remaining bits.
 For each candidate $c'_L$, recover
 
 ```math
-\boxed{x=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-p.} \tag{9}
+\boxed{x=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-p.} \qquad\text{(9)}
 ```
 
 The numerator is even by (8). Retain the candidate exactly when

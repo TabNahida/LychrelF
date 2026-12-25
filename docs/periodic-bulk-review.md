@@ -33,7 +33,7 @@ are already constant, including the independently selected zero and
 maximum-digit outputs.
 
 An overflow changes the high radial index by one. Therefore the two
-successor words are $(u,\operatorname{swap}(u))$, unless they are already
+successor words are $(u,\mathrm{swap}(u))$, unless they are already
 constant. Their next raw sums are constant, and a cyclic carry pattern
 for constant raw sums yields constant outputs in every case. This covers
 the identity carry map at sum $b-1$, as well as the two unique-carry
@@ -91,11 +91,11 @@ $x=d(b+1)$, with $1\le d\le b-2$. Since
 
 the periodic-residue condition reduces to
 $2^{\nu_2(b-1)}\mid d$. There are exactly
-$\operatorname{oddpart}(b-1)-1$ such digits. Subtracting them from
+$\mathrm{oddpart}(b-1)-1$ such digits. Subtracting them from
 the $m-1$ nonzero diagonal states gives
 
 ```math
-\operatorname{oddpart}(b^2-1)-\operatorname{oddpart}(b-1).
+\mathrm{oddpart}(b^2-1)-\mathrm{oddpart}(b-1).
 ```
 
 This verifies the counting formula also in odd bases, where the

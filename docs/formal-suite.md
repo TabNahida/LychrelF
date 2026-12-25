@@ -10,12 +10,12 @@ zero, starting at $n$ and $r=0$.
 ```
 The final $r$ is `Ordinary.rev b n`. The number of divisions is
 `Ordinary.width b n`. The orbit starts at $x_0=n$ and satisfies
-$`x_{t+1}=x_t+\operatorname{rev}_b(x_t)`$.
+$`x_{t+1}=x_t+\mathrm{rev}_b(x_t)`$.
 
 The original [word proof](../formal/CodedLychrel.lean) instead
 computes a list of digits, least significant first. A lemma carries
 an arbitrary initial accumulator through the remaining divisions.
-The two reversals agree. The arithmetic test $n=\operatorname{rev}_b(n)$
+The two reversals agree. The arithmetic test $n=\mathrm{rev}_b(n)$
 is equivalent to equality of the list with its reversal, even when
 $n$ ends in zeros. In this last step both lists have the same width,
 so leading zeros cause no ambiguity. The strict predicate includes

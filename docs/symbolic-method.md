@@ -43,8 +43,8 @@ It is a polynomial in `q` with exact rational coefficients. Its values at `q=b^m
 Suppose a prefix has value polynomial `P(q)`. Appending the run `d^(u+vm)` gives
 
 ```math
-P_{\rm new}(q)
-=P(q)b^u q^v+d\frac{b^u q^v-1}{b-1}. \tag{1}
+P_{\mathrm{new}}(q)
+=P(q)b^u q^v+d\frac{b^u q^v-1}{b-1}. \qquad\text{(1)}
 ```
 
 Starting from the zero polynomial and applying (1) for each run constructs the phase polynomial exactly.
@@ -52,7 +52,7 @@ Starting from the zero polynomial and applying (1) for each run constructs the p
 One can instead use integer coefficients throughout by storing `Q=(b-1)P`:
 
 ```math
-Q_{\rm new}(q)
+Q_{\mathrm{new}}(q)
 =Q(q)b^u q^v+d(b^u q^v-1).
 ```
 
@@ -63,7 +63,7 @@ To construct the reversal polynomial `R(q)`, reverse the run order, keeping each
 For every integer `m >= 0`, the polynomials therefore satisfy
 
 ```math
-P(b^m)=\operatorname{value}_b(F(m)),\qquad
+P(b^m)=\mathrm{value}_b(F(m)),\qquad
 R(b^m)=R_b(P(b^m)).
 ```
 
@@ -73,11 +73,11 @@ Let `F_0(m),...,F_{p-1}(m)` be a nonempty ordered list of phases, with correspon
 
 ```math
 P_j(q)+R_j(q)=P_{j+1}(q)
-\qquad (0\le j<p-1), \tag{2}
+\qquad (0\le j<p-1), \qquad\text{(2)}
 ```
 
 ```math
-P_{p-1}(q)+R_{p-1}(q)=P_0(bq). \tag{3}
+P_{p-1}(q)+R_{p-1}(q)=P_0(bq). \qquad\text{(3)}
 ```
 
 These must be polynomial identities: after collecting equal powers, every coefficient of the difference must be exactly zero.
@@ -108,7 +108,7 @@ Canonical run-length encodings are unique. Therefore a phase is a palindrome exa
 If the run-digit sequence is asymmetric, the phase is non-palindromic for every parameter. Otherwise each mirrored pair produces the equation
 
 ```math
-(u_i-u_{r+1-i})+(v_i-v_{r+1-i})m=0. \tag{4}
+(u_i-u_{r+1-i})+(v_i-v_{r+1-i})m=0. \qquad\text{(4)}
 ```
 
 All these equations must hold at the same nonnegative integer `m` for a palindrome to occur. The central run, when present, adds no constraint. Solve the equations exactly:
@@ -160,12 +160,12 @@ Let `U` be a fixed base-`b` word of width `ell >= 1`, including any zeros within
 
 ```math
 \begin{aligned}
-\operatorname{value}_b(U^{u+vm})
+\mathrm{value}_b(U^{u+vm})
 &=K\sum_{h=0}^{u+vm-1}b^{\ell h}\\
 &=K\frac{b^{\ell(u+vm)}-1}{b^\ell-1}\\
 &=K\frac{b^{\ell u}q^{\ell v}-1}{b^\ell-1}.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 For a phase assembled from such segments, append a segment by multiplying the existing prefix polynomial by its length factor `b^(ell*u) q^(ell*v)` and adding (5). Denominators depend only on fixed word widths and the fixed base, so all coefficients remain exact rationals.
@@ -175,7 +175,7 @@ Each constituent word and repetition count must remain fixed in form as `m` vari
 To reverse a phase, reverse the segment order and replace each fixed word `U` with its digit reversal, retaining the same width and repetition count:
 
 ```math
-\operatorname{reverse}(U^k)=\operatorname{reverse}(U)^k.
+\mathrm{reverse}(U^k)=\mathrm{reverse}(U)^k.
 ```
 
 For example, reversing the width-two word `10` gives the width-two word `01`, whose numerical value is one but whose width is still two. Dropping that width before repeating or concatenating would produce an incorrect reversal polynomial.
@@ -207,7 +207,7 @@ Let
 S=\sum_{i=0}^{d-1}|a_i|,
 \qquad
 B=2+\left\lceil\frac{S}{|a_d|}\right\rceil.
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The coefficients, the sum, and the ceiling must all be calculated exactly. This is a conservative dominant-term root bound. For any real `q >= B`, we have `q >= 1` and `q > S/|a_d|`, so

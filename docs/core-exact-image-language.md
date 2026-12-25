@@ -13,9 +13,9 @@ There is also a finite padding theorem. For every word $W$, including
 leading zeros, the following statements are equivalent in an even base:
 
 ```math
-\exists s\ge0,\ E^s(W)\in\operatorname{im}F
+\exists s\ge0,\ E^s(W)\in\mathrm{im}\,F
 \quad\Longleftrightarrow\quad
-E^3(W)\in\operatorname{im}F. \tag{1}
+E^3(W)\in\mathrm{im}\,F. \qquad\text{(1)}
 ```
 
 For odd bases, replace $E^3$ by $E$. Here
@@ -34,7 +34,7 @@ Using the stronger necessary language, the explicitly capped
 radius-five experiment completed in bases 14, 20, 24, and 36:
 
 ```math
-\boxed{F^{10}(W)\ne E^5(W)\quad\text{at every core width}.} \tag{2}
+\boxed{F^{10}(W)\ne E^5(W)\quad\text{at every core width}.} \qquad\text{(2)}
 ```
 
 This excludes twenty-step ordinary reverse-add returns inside the
@@ -54,7 +54,7 @@ zero. The exact complement calculation gives
 ```math
 t=c+R_n(c)+1,
 \qquad z=B-1-t,
-\qquad F(w)=z+R_n(z)+1. \tag{3}
+\qquad F(w)=z+R_n(z)+1. \qquad\text{(3)}
 ```
 
 Indeed $`R_n(c)=bR_\ell(c)`$, and substituting the digitwise complement
@@ -80,7 +80,7 @@ be $(\alpha,\beta)$ outside and $(\alpha',\beta')$ inside, and let
 the output digits be $l,h$. The intermediate pair sum is
 
 ```math
-S=z_l+z_h=l-\alpha+b\alpha'. \tag{4}
+S=z_l+z_h=l-\alpha+b\alpha'. \qquad\text{(4)}
 ```
 
 Now retain a possible first-addition carry pair $(a,c)$, and try an
@@ -94,7 +94,7 @@ t_l=T+a-ba',\qquad t_h=T+c'-bc.
 Subtracting gives
 
 ```math
-\Delta=z_l-z_h=c'+ba'-a-bc. \tag{5}
+\Delta=z_l-z_h=c'+ba'-a-bc. \qquad\text{(5)}
 ```
 
 Consequently every possible local transition is determined exactly by
@@ -102,7 +102,7 @@ Consequently every possible local transition is determined exactly by
 ```math
 z_l=\frac{S+\Delta}{2},\qquad
 z_h=\frac{S-\Delta}{2},\qquad
-T=b-1-z_l-a+ba'. \tag{6}
+T=b-1-z_l-a+ba'. \qquad\text{(6)}
 ```
 
 Accept this local choice precisely when the halves are integers,
@@ -130,7 +130,7 @@ give the transition multiplicity one. At every subsequent pair, the
 number of original digit choices is
 
 ```math
-C_b(T)=\min(T,b-1)-\max(0,T-b+1)+1. \tag{7}
+C_b(T)=\min(T,b-1)-\max(0,T-b+1)+1. \qquad\text{(7)}
 ```
 
 Propagate counts over the four first-layer carry states, multiplying
@@ -144,14 +144,14 @@ first-layer state must also be diagonal: $(0,0)$ or $(1,1)$.
 At an odd output center digit $d$, first require
 
 ```math
-z_{\rm mid}=\frac{d-\alpha+b\beta}{2}\in\{0,\ldots,b-1\}.
+z_{\mathrm{mid}}=\frac{d-\alpha+b\beta}{2}\in\{0,\ldots,b-1\}.
 ```
 
-Put $`t_{\rm mid}=b-1-z_{\rm mid}`$. For a first-layer state $(a,c)$,
+Put $`t_{\mathrm{mid}}=b-1-z_{\mathrm{mid}}`$. For a first-layer state $(a,c)$,
 the original center exists precisely when
 
 ```math
-\frac{t_{\rm mid}-a+bc}{2}\in\{0,\ldots,b-1\}. \tag{8}
+\frac{t_{\mathrm{mid}}-a+bc}{2}\in\{0,\ldots,b-1\}. \qquad\text{(8)}
 ```
 
 It is then unique. In the raw width-one case, this original center
@@ -196,7 +196,7 @@ For even bases the successive subsets are therefore
 
 ```math
 \{00,10\}\ \longrightarrow\ \{00,01,10\}
-\ \longrightarrow\ \{00,01,10,11\}, \tag{9}
+\ \longrightarrow\ \{00,01,10,11\}, \qquad\text{(9)}
 ```
 
 and the last subset is fixed by the table. In odd bases, $`\{01,10\}`$
@@ -245,7 +245,7 @@ $`C_b(0)C_b(0)C_b(1)=2`$. In every even base the first-layer subsets are
 \{00,01,10,11\}
 \xrightarrow{S=0}\{00,01,11\}
 \xrightarrow{S=0}\{00,11\}
-\xrightarrow{S=1}\{01,10\}. \tag{10}
+\xrightarrow{S=1}\{01,10\}. \qquad\text{(10)}
 ```
 
 There is no diagonal state at the even center, so the exact image

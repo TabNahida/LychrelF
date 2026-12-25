@@ -32,7 +32,7 @@ $(n,n+1,n+1,n+2)$, where $n\ge1$, and satisfies
 
 ```math
 C_1=U_n(C_0),\quad C_2=V_{n+1}(C_1),\quad
-C_3=U_{n+1}(C_2),\quad V_{n+2}(C_3)=MC_0 0. \tag{1}
+C_3=U_{n+1}(C_2),\quad V_{n+2}(C_3)=MC_0 0. \qquad\text{(1)}
 ```
 
 An equality here includes the domain check that the integer fits the
@@ -47,7 +47,7 @@ $q=b^n$, and let an arbitrary inner $n$-digit word $X$ have
 value $x$ and reversal $`x^*`$. Then
 
 ```math
-N=AXB=aqp+px+c,\qquad R_{n+2k}(N)=c^*qp+px^*+a^*. \tag{2}
+N=AXB=aqp+px+c,\qquad R_{n+2k}(N)=c^*qp+px^*+a^*. \qquad\text{(2)}
 ```
 
 For the raw step, suppose its inner image is
@@ -55,19 +55,19 @@ $`z=x+bx^*+M-q`$, of width $n+1$. A proposed outer image
 $A'ZB'$ has value $a'bqp+pz+c'$. Expanding (2), the defect is
 
 ```math
-\begin{split}
+\begin{aligned}
 U_{n+2k}(N)-(A'ZB')={}&
 (a+bc^*+1-p-ba')pq\\
 &+c+ba^*+M-Mp-c'.
-\end{split}
-\tag{3}
+\end{aligned}
+\qquad\text{(3)}
 ```
 
 Consequently the following finite update suffices:
 
 ```math
 \boxed{a'=(a+bc^*+1-p)/b,\qquad
-       c'=c+ba^*+M-Mp.} \tag{4}
+       c'=c+ba^*+M-Mp.} \qquad\text{(4)}
 ```
 
 The quotient must be integral and both results must lie in $`[0,p)`$.
@@ -81,13 +81,13 @@ $`f=x+x^*+1`$ at the same width $n$. The corresponding expansion is
 
 ```math
 V_{n+2k}(N)-(A'FB')=
-(a+c^*-a')pq+c+a^*+1-p-c'. \tag{5}
+(a+c^*-a')pq+c+a^*+1-p-c'. \qquad\text{(5)}
 ```
 
 Thus the other update is
 
 ```math
-\boxed{a'=a+c^*,\qquad c'=c+a^*+1-p,} \tag{6}
+\boxed{a'=a+c^*,\qquad c'=c+a^*+1-p,} \qquad\text{(6)}
 ```
 
 again requiring both outputs in $`[0,p)`$. Equations (3) and (5)
@@ -109,7 +109,7 @@ Require all integrality and range checks, and require the final pair
 to be
 
 ```math
-(A_4,B_4)=(ML,R0). \tag{7}
+(A_4,B_4)=(ML,R0). \qquad\text{(7)}
 ```
 
 **Theorem.** If these finite checks succeed, then for every valid
@@ -143,7 +143,7 @@ same base. Their nesting is again a context:
 
 ```math
 K_{L,R}(K_{L',R'}(X))
-=(LML')\,MX0\,(R'0R). \tag{8}
+=(LML')\,MX0\,(R'0R). \qquad\text{(8)}
 ```
 
 Its half-width is $k+k'$. More strongly, its five certified pairs are
@@ -156,8 +156,8 @@ To check this directly, write $p=b^k,p'=b^{k'}$. If the first pair
 has values $a,c$ and the second pair has values $u,v$, the composed values are
 $ap'+u$ and $vp+c$, with reversals $`u^*p+a^*`$ and
 $`c^*p'+v^*`$. Substitution into (4) gives the next left value
-$`a_{\rm next}p'+u_{\rm next}`$ and next right value
-$`v_{\rm next}p+c_{\rm next}`$; (6) gives the same relations.
+$`a_{\mathrm{next}}p'+u_{\mathrm{next}}`$ and next right value
+$`v_{\mathrm{next}}p+c_{\mathrm{next}}`$; (6) gives the same relations.
 Thus each intermediate word is the stated concatenation. At the final
 pair it equals $M(LML')$ and $(R'0R)0$, proving closure.
 
@@ -200,7 +200,7 @@ Applying this context after $r$ paddings gives the all-width family
 
 ```math
 U_r=L\,145^{r+1}W0^{r+1}R,\qquad |U_r|=19+2r,
-\quad r\ge0. \tag{9}
+\quad r\ge0. \qquad\text{(9)}
 ```
 
 The [complete base-146 language and constructor obstruction](core-constructor-obstructions.md)
@@ -215,7 +215,7 @@ at extension $r\ge0$ has
 
 ```math
 L=W0^{r+1}\overline F,\qquad R=\overline F M^{r+1}W,
-\quad k=2\ell+r+3. \tag{10}
+\quad k=2\ell+r+3. \qquad\text{(10)}
 ```
 
 Reading the four phase words in the

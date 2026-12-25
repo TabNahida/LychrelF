@@ -70,7 +70,7 @@ At that phase let $c$ be the carry bit and set
 ```
 The core satisfies
 ```math
-[C_i]+[C_i^*]+\alpha b^{|C_i|}+\beta=b^d[C_{i+1}]. \tag{1}
+[C_i]+[C_i^*]+\alpha b^{|C_i|}+\beta=b^d[C_{i+1}]. \qquad\text{(1)}
 ```
 This follows by [removing neutral padding](paired-periods.md#3-realigning-at-the-center).
 The ordinary baseline identities hold with any initial padding
@@ -90,7 +90,7 @@ and low digits of the inserted pair at phase $i$ and $`q_i=y_i+x_i`$.
 Require, cyclically modulo $L$,
 ```math
 A_i=q_i+b a_i-b^{u_i}y_{i+1},\qquad
-b B_i=q_i+d_i'-b^{d_i}x_{i+1}. \tag{2}
+b B_i=q_i+d_i'-b^{d_i}x_{i+1}. \qquad\text{(2)}
 ```
 These are precisely the [radial equations](paired-periods.md#2-why-a-finite-graph-suffices-at-the-outside).
 A path $w$ from root to root inserts its high digits in path order
@@ -129,7 +129,7 @@ the entry at $i+P$ as the new entry at $i$. It preserves the root
 and all arcs, as explicitly checked. Under $T_b^P$, the phase-zero
 word for $w$ therefore becomes that for
 ```math
-z^h\,\sigma(w). \tag{3}
+z^h\,\sigma(w). \qquad\text{(3)}
 ```
 This operation is injective. Its image consists of all walks
 beginning with $h$ padding loops. Repeatedly delete such a prefix

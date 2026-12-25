@@ -46,7 +46,7 @@ x_i+x_{L-1-i}+c_i=y_i+\beta c_{i+1}.
 Equivalently, its residual is
 
 ```math
-E_i=x_i+x_{L-1-i}-y_i-c_{i+1}\beta+c_i=0. \tag{1}
+E_i=x_i+x_{L-1-i}-y_i-c_{i+1}\beta+c_i=0. \qquad\text{(1)}
 ```
 
 If the reference step overflows, the new leading successor digit satisfies
@@ -59,14 +59,14 @@ The coefficients of these equations are small integers. Exact Gaussian
 elimination over the rationals can leave a row
 
 ```math
-\beta-b_0=0. \tag{2}
+\beta-b_0=0. \qquad\text{(2)}
 ```
 
 To make the conclusion inspectable independently of the elimination code,
 the tool retains rational weights `lambda_i` satisfying
 
 ```math
-\sum_i\lambda_i E_i=\beta-b_0. \tag{3}
+\sum_i\lambda_i E_i=\beta-b_0. \qquad\text{(3)}
 ```
 
 Replaying this combination cancels **all** unknown digits. Any assignment

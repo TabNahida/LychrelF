@@ -51,7 +51,7 @@ from the [symbolic base classifier](parametric-core-base-classification.md).
 The next high core digit is
 
 ```math
-\overline x=p-h_L+bh'_L+h'_R-bh_R. \tag{1}
+\overline x=p-h_L+bh'_L+h'_R-bh_R. \qquad\text{(1)}
 ```
 
 In a palindromic word it must equal the preceding low digit $p$.
@@ -64,7 +64,7 @@ b(h'_L-h_R)+(h'_R-h_L)=0.
 The second parenthesis lies in $`\{-1,0,1\}`$, and $b\ge2$. Therefore
 
 ```math
-\boxed{h'_L=h_R,\qquad h'_R=h_L.} \tag{2}
+\boxed{h'_L=h_R,\qquad h'_R=h_L.} \qquad\text{(2)}
 ```
 
 Conversely, (2) makes (1) exactly $p$. Applying it at every folded

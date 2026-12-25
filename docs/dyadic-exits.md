@@ -21,7 +21,7 @@ Each of the sixteen choices has an explicitly computable, unbounded
 legal tail in the residue class
 
 ```math
-\boxed{b\equiv r_{n+1}+d_n(e-1+2g)\pmod{4d_n}.}\tag{1}
+\boxed{b\equiv r_{n+1}+d_n(e-1+2g)\pmod{4d_n}.}\qquad\text{(1)}
 ```
 
 The choices of f and h affect the finite lower threshold but not this
@@ -51,7 +51,7 @@ Next, if `e'_l=0`, the two y digits would be
 The exact sum `y_l+y_r=p` now gives
 
 ```math
-F=f_l=b-t+{p-1-e\over2}.\tag{2}
+F=f_l=b-t+{p-1-e\over2}.\qquad\text{(2)}
 ```
 
 The high f digit is `f_r=F+b*d'_l+d'_r`. Since F is itself a
@@ -75,8 +75,8 @@ H&=p+h,& L&={F-g\over2}-p-h,\\
 z_l&={F-g\over2},&z_r&={F+g\over2},\\
 f_l&=F,&f_r&=F+f,\\
 y_l&={p+1-e\over2},&y_r&={p-1+e\over2},\\
-(p_{\rm out},t_{\rm out})&=(L,F+f).
-\end{aligned}\tag{3}
+(p_{\mathrm{out}},t_{\mathrm{out}})&=(L,F+f).
+\end{aligned}\qquad\text{(3)}
 ```
 
 Substitution satisfies all eight original column equations. Therefore
@@ -86,7 +86,7 @@ sufficient: no additional carry constraint is missing.
 At a fixed integral p,t,b, integrality first forces
 
 ```math
-e=1-(p\bmod2),\qquad g=F\bmod2.\tag{4}
+e=1-(p\bmod2),\qquad g=F\bmod2.\qquad\text{(4)}
 ```
 
 Conversely those choices make every expression in (3) integral.
@@ -106,7 +106,7 @@ Then (3) also reads
 
 ```math
 L=p^*+{1-e-2g\over4}-h,\qquad
-F=t^*+{1-e\over2}.\tag{5}
+F=t^*+{1-e\over2}.\qquad\text{(5)}
 ```
 
 All sixteen outgoing maps consequently share the same two slopes in b;
@@ -147,7 +147,7 @@ every digit has slope strictly between zero and one. For a digit
 
 ```math
 b\ge\max\left(\left\lceil{-c\over a}\right\rceil,
-\left\lceil{c+1\over1-a}\right\rceil\right).\tag{6}
+\left\lceil{c+1\over1-a}\right\rceil\right).\qquad\text{(6)}
 ```
 
 Take the maximum of these eight bounds and the parent minimum, and
@@ -161,7 +161,7 @@ Section 1 rather than extrapolating them from sampled layers.
 An odd center at the hierarchy state itself requires
 
 ```math
-p=4t-2(b-1),\qquad 0\le2t+1-b<b.\tag{7}
+p=4t-2(b-1),\qquad 0\le2t+1-b<b.\qquad\text{(7)}
 ```
 
 The only outgoing edge whose carries can form an even center is
@@ -169,7 +169,7 @@ The only outgoing edge whose carries can form an even center is
 condition `L=H` becomes
 
 ```math
-7p+2t=2(b-1).\tag{8}
+7p+2t=2(b-1).\qquad\text{(8)}
 ```
 
 These are exact all-n reductions, not a claimed all-n solution of their

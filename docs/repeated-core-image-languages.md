@@ -14,7 +14,7 @@ $b\ge4$, five raw padding states suffice, and
 
 ```math
 W\in L_2\quad\Longleftrightarrow\quad E^3(W)\in F(L_1).
-\tag{1}
+\qquad\text{(1)}
 ```
 
 For width two this yields a uniform strict obstruction:
@@ -22,7 +22,7 @@ For width two this yields a uniform strict obstruction:
 ```math
 \boxed{\quad(d-1,d)\in L_2\quad\Longleftrightarrow\quad
 4\nmid d,\qquad 1\le d<b,\ b\text{ even}.\quad}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Here digits are written most significant first. All these words belong
@@ -48,17 +48,17 @@ $m$, the raw map is
 ```math
 Z=V+bR_m(V)+b-1-b^m,\qquad
 F(V)=Z+R_{m+1}(Z)+1.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 Both inequalities $`0\le Z<b^{m+1}`$ and $`F(V)<b^{m+1}`$ are required.
 Thus $F$ is a partial map from width $m$ to width $m+1$.
 Normalization removes every possible exterior $(b-1),0$ pair. Put
-$N(V)=\operatorname{normalize}(F(V))$ on normalized inputs in its domain.
+$N(V)=\mathrm{normalize}(F(V))$ on normalized inputs in its domain.
 The earlier domain-preserving identity
 
 ```math
-F(E(V))=E(F(V))\tag{4}
+F(E(V))=E(F(V))\qquad\text{(4)}
 ```
 
 means that either both sides are defined or neither is defined.
@@ -67,7 +67,7 @@ Let $I_0$ be all normalized words, $`I_{k+1}=N(I_k)`$, and define the
 padding-closed language
 
 ```math
-L_k=\{W:\operatorname{normalize}(W)\in I_k\}.
+L_k=\{W:\mathrm{normalize}(W)\in I_k\}.
 ```
 
 Then $`I_{k+1}\subseteq I_k`$. Every member of a normalized cycle lies
@@ -80,7 +80,7 @@ The exact raw characterization used by the program is
 ```math
 L_{k+1}=\{W:\exists s\ge0,\ \exists V\in L_k,
 \ F(V)=E^s(W)\}.
-\tag{5}
+\qquad\text{(5)}
 ```
 
 For necessity, a normalized predecessor produces a padded version of
@@ -103,14 +103,14 @@ existing H-image recognizer. If the output pair is $(l,h)$ and the
 next carries are $(\alpha',\beta')$, then the intermediate digit sum is
 
 ```math
-S=Z_l+Z_h=l-\alpha+b\alpha'.\tag{6}
+S=Z_l+Z_h=l-\alpha+b\alpha'.\qquad\text{(6)}
 ```
 
 These second-addition carries are common to all possible predecessors.
 The raw nondeterministic state is either a start sentinel, or
 
 ```math
-\rho=(d,c_l,c_r,q),\tag{7}
+\rho=(d,c_l,c_r,q),\qquad\text{(7)}
 ```
 
 where $d$ is the delayed input low digit, $`c_l,c_r`$ are first-addition
@@ -127,7 +127,7 @@ The first and last columns of the first addition give
 c_l=\left\lfloor\frac{d+b-1}{b}\right\rfloor,
 \quad Z_l=(d+b-1)\bmod b,
 \quad Z_h=d+c_r-1.
-\tag{8}
+\qquad\text{(8)}
 ```
 
 Require both intermediate digits to be legal and $`Z_l+Z_h=S`$.
@@ -144,13 +144,13 @@ new first carries $`c_l',c_r'`$, the forward equations are
 
 ```math
 Z_l=P+c_l-bc_l',\qquad Z_h=P+c_r'-bc_r.
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Adding and solving gives
 
 ```math
-2P=S-c_l-c_r'+b(c_l'+c_r).\tag{10}
+2P=S-c_l-c_r'+b(c_l'+c_r).\qquad\text{(10)}
 ```
 
 Require integer $P$, legal digits in (9), and $`x=P-y\in\{0,\ldots,b-1\}`$.
@@ -180,7 +180,7 @@ Z_{\mathrm{mid}}=2y+c_l-bc_r,
 which must be a base digit, and the output must satisfy
 
 ```math
-e=2Z_{\mathrm{mid}}+\alpha-b\beta.\tag{11}
+e=2Z_{\mathrm{mid}}+\alpha-b\beta.\qquad\text{(11)}
 ```
 
 For output width one, a sentinel path comes from empty input. Directly
@@ -201,7 +201,7 @@ states reached from the sentinel by zero or more transitions with that
 sum. If the predecessor recognizer has $`|Q|`$ states, at most
 
 ```math
-1+4b|Q|\tag{12}
+1+4b|Q|\qquad\text{(12)}
 ```
 
 raw states are possible. Hence this graph is finite. Let $K$ be its
@@ -225,7 +225,7 @@ If $L$ is E-invariant, this also gives an exact sufficient-padding test:
 ```math
 \exists s\ge0:\ E^s(W)\in F(L)
 \quad\Longleftrightarrow\quad E^K(W)\in F(L).
-\tag{13}
+\qquad\text{(13)}
 ```
 
 Indeed a successful path can start at the same raw state after some
@@ -291,7 +291,7 @@ for normalized $W$ of width $n$,
 ```math
 W\in L_2\quad\Longrightarrow\quad
 F^2(V)=E^6(W)\quad\text{for some }|V|=n+10.
-\tag{14}
+\qquad\text{(14)}
 ```
 
 First choose $U\in L_1$ with $F(U)=E^3(W)$, so $`|U|=n+5`$.
@@ -363,7 +363,7 @@ The last two exploratory values are the same digit word `1321`. In
 fact, for every even $b=2q\ge4$,
 
 ```math
-\boxed{1321_b\in L_1\setminus L_2.}\tag{15}
+\boxed{1321_b\in L_1\setminus L_2.}\qquad\text{(15)}
 ```
 
 Its first-image recognizer goes through states $(0,1,11)$ and
@@ -383,7 +383,7 @@ leaves exactly
 ```math
 \{(1,1,0,(1,0,15)),\ (q,1,1,(0,0,15)),\;
   (q-1,1,1,(0,1,15))\}.
-\tag{16}
+\qquad\text{(16)}
 ```
 
 The sentinel gives the first state. A gives that same state: its
@@ -404,7 +404,7 @@ digit at least $b$, so has no successors. The exact final subset is
 ```math
 \{(q,0,1,(0,0,11)),\ (q-1,0,1,(0,1,11)),\;
   (b-1,1,1,(0,1,15))\}.
-\tag{17}
+\qquad\text{(17)}
 ```
 
 The first two states fail the even-center first-carry equality.

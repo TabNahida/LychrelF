@@ -1,5 +1,7 @@
 # LychrelF — Find Lychrel Number
 
+**English** · [简体中文](README.zh-CN.md)
+
 **Tab Ye · Preliminary research results**
 
 In which bases can an integer avoid palindromes forever under repeated
@@ -18,8 +20,9 @@ Its value $s$ in decimal is **381698223879930462812214215217**.
 100000010001120000000000100002202221112100220121122200120120100
 ```
 
-Write $T_b(n)=n+\operatorname{rev}_b(n)$, reversing the digits of $n$ in
-base $b$ without padding. Start with the [86-digit word](docs/ternary-lychrel.md#1-a-short-proof-from-one-ternary-string)
+Let $R_b(n)$ be the integer obtained by reversing the digits of $n$ in
+base $b$ without padding.
+One addition gives $T_b(n)=n+R_b(n)$. Start with the [86-digit word](docs/ternary-lychrel.md#1-a-short-proof-from-one-ternary-string)
 $W(0)$. To form $W(k)$, insert $k$ zeros after the first seven digits and
 $k$ twos before the last seven. The seed reaches $W(5)$ after 55 additions.
 Every further 20 additions insert six more zeros and six more twos.
@@ -100,9 +103,17 @@ python3 -B scripts/ordinary_catalog.py --base 3
 python3 -B scripts/ordinary_catalog.py
 ```
 
-[C++20 engines](docs/native-search.md) run the main searches. Python
-schedules experiments and checks the arithmetic independently. The
-[verification guide](docs/verified/README.md) covers **562 named results**
+Build the [C++20 search programs](docs/native-search.md) with
+[xmake](xmake.lua), GCC, OpenMP and GMP. Python schedules the experiments
+and checks the arithmetic independently. To reproduce the scanner tests, run
+
+~~~sh
+xmake -j4
+xmake test
+python3 -B scripts/replay_ordinary.py --bin-dir build/native --groups scan
+~~~
+
+The [verification guide](docs/verified/README.md) covers **562 named results**
 checked by Lean and Nanoda, the 209 separate seed statements and the
 computations outside those proofs.
 

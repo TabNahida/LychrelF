@@ -70,7 +70,7 @@ The parent projection is
 
 ```math
 \pi_r(u,v)=(u\bmod2^{r-1},\lfloor v/2\rfloor).
-\tag{1}
+\qquad\text{(1)}
 ```
 
 Start at width zero with the zero vertex and its self-loop. At widths
@@ -79,7 +79,7 @@ At each later width, lift every retained parent vertex in all four ways:
 
 ```math
 (u+a2^{r-1},2v+z),\qquad a,z\in\{0,1\}.
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Retain an edge between candidate vertices exactly when it is an edge of
@@ -124,7 +124,7 @@ c_r(C)=
    &C\text{ is cyclic},\\
 0,&C\text{ is an acyclic singleton}.
 \end{cases}
-\tag{3}
+\qquad\text{(3)}
 ```
 
 Then process the condensation DAG in topological order:
@@ -132,7 +132,7 @@ Then process the condensation DAG in topological order:
 ```math
 d_r(C)=c_r(C)+
 \max\bigl(\{0\}\cup\{d_r(P)+1:P\longrightarrow C\}\bigr).
-\tag{4}
+\qquad\text{(4)}
 ```
 
 At the final layer, all components are acyclic, so their costs are zero;
@@ -227,7 +227,7 @@ There are at most eight subsequent returns, giving
 
 ```math
 \boxed{1+8=9.}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 For gaps zero and one, suppose two returns complete. If the starting
@@ -239,7 +239,7 @@ The remaining sequence contains at most 55 returns, giving
 
 ```math
 \boxed{2+55=57.}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 Sequences ending before these initial allowances already satisfy the

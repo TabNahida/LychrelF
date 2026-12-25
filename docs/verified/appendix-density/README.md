@@ -52,7 +52,7 @@ price in `[0,C]`. On a prefix too short to select a leaf use the
 maximum in its subtree. For **both** choices of `e` the local test is
 
 ```math
-bM+\operatorname{price}(z)\le a+\operatorname{price}(q).
+bM+\mathrm{price}(z)\le a+\mathrm{price}(q).
 ```
 
 Sum over steps. Intermediate prices cancel, the last is nonnegative

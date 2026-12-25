@@ -46,7 +46,7 @@ radial state. Its exact equations are
 
 ```math
 x_{i+1}=x_i+y_i+c_i-bc'_i,\qquad
-O_i=x_i+y_i+h'_i-bh_i. \tag{1}
+O_i=x_i+y_i+h'_i-bh_i. \qquad\text{(1)}
 ```
 
 If overflow bit $\delta_i=0$, then $`O_i=y_{i+1}`$ at the same radial
@@ -64,7 +64,7 @@ set
 
 ```math
 s_i=O_i-h'_i+bh_i,\qquad
-c_i=x_{i+1}-s_i+bc'_i. \tag{2}
+c_i=x_{i+1}-s_i+bc'_i. \qquad\text{(2)}
 ```
 
 Retain only $`c_i\in\{0,1\}`$. Choose a digit $x_i$ and set
@@ -126,7 +126,7 @@ For the reverse-and-add map $`T_b(N)=N+R_b(N)`$,
 
 ```math
 R_b(N)\equiv N\pmod n,\qquad
-T_b^p(N)\equiv2^pN\pmod n. \tag{3}
+T_b^p(N)\equiv2^pN\pmod n. \qquad\text{(3)}
 ```
 
 This holds for every finite positive integer, with arbitrary carries
@@ -145,20 +145,20 @@ a fixed integer, and $k$ is large enough that the run is nonempty.
 Suppose
 
 ```math
-T_b^p(N(k))=N(k+g),\qquad g\ge1. \tag{4}
+T_b^p(N(k))=N(k+g),\qquad g\ge1. \qquad\text{(4)}
 ```
 
 Adding $g$ repeated copies of $d$ increases the digit sum by $gd$,
 while leaving the finite boundary words unchanged. Hence
 
 ```math
-N(k+g)-N(k)\equiv gd\pmod n. \tag{5}
+N(k+g)-N(k)\equiv gd\pmod n. \qquad\text{(5)}
 ```
 
 Combining (3)--(5) gives
 
 ```math
-\boxed{(2^p-1)N(k)\equiv gd\pmod{b-1}.} \tag{6}
+\boxed{(2^p-1)N(k)\equiv gd\pmod{b-1}.} \qquad\text{(6)}
 ```
 
 For an integer congruence $aX\equiv q\pmod n$ to have any solution,
@@ -166,13 +166,13 @@ $\gcd(a,n)$ must divide $q$. The unknown finite boundary values may
 change $N(k)$, but cannot evade this divisibility condition. Therefore
 
 ```math
-\boxed{D\mid gd,\qquad D=\gcd(2^p-1,b-1).} \tag{7}
+\boxed{D\mid gd,\qquad D=\gcd(2^p-1,b-1).} \qquad\text{(7)}
 ```
 
 Equivalently,
 
 ```math
-\boxed{\frac{D}{\gcd(D,d)}\mid g.} \tag{8}
+\boxed{\frac{D}{\gcd(D,d)}\mid g.} \qquad\text{(8)}
 ```
 
 This condition is necessary, not sufficient. It applies uniformly to
@@ -190,7 +190,7 @@ Thus $D\mid gd$ holds at one phase exactly when it holds at every phase.
 The familiar bulk-return condition is
 
 ```math
-(2^p-1)d\equiv0\pmod{b-1}. \tag{9}
+(2^p-1)d\equiv0\pmod{b-1}. \qquad\text{(9)}
 ```
 
 It follows either from the bulk doubling law or by subtracting (6)
@@ -201,7 +201,7 @@ If (7) holds, divide (6) by $D$. With $a=2^p-1$, its permitted residue
 class is
 
 ```math
-N(k)\equiv (gd/D)(a/D)^{-1}\pmod{n/D}. \tag{10}
+N(k)\equiv (gd/D)(a/D)^{-1}\pmod{n/D}. \qquad\text{(10)}
 ```
 
 The inverse exists because $\gcd(a/D,n/D)=1$. For $n/D=1$ this is the
@@ -243,7 +243,7 @@ period, $2^p\equiv1\pmod5$, so $D=5$. Since $`d\in\{1,2,3,4\}`$ is a
 unit modulo five, (7) reduces to
 
 ```math
-\boxed{5\mid g.} \tag{11}
+\boxed{5\mid g.} \qquad\text{(11)}
 ```
 
 At period twelve, the two unresolved alternating patterns have

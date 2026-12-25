@@ -9,7 +9,7 @@ a four-digit phase that absorbs padding must contain a three-digit word
 ```math
 Q_b(d)=\left(d-1+\left\lfloor\frac{2d}{b}\right\rfloor,
                  2d\bmod b,\ d\right),
-\tag{1}
+\qquad\text{(1)}
 ```
 
 where $d$ is odd and belongs to the already proved endpoint ladder
@@ -22,7 +22,7 @@ There is also an exact all-parameter reset:
 
 ```math
 \boxed{N_b^2(Q_b(d))=Q_b(7),\qquad b=4d-2,\ d\ge3.}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Both maps are defined; the first absorbs no padding and the second
@@ -50,7 +50,7 @@ For a width-$`n`$ core $W$, let
 ```math
 Z=W+bR_n(W)+b-1-b^n,\qquad
 F(W)=Z+R_{n+1}(Z)+1.
-\tag{3}
+\qquad\text{(3)}
 ```
 
 The required domain is $`0\le Z<b^{n+1}`$ and $`F(W)<b^{n+1}`$.
@@ -66,7 +66,7 @@ width changes $1-2a$ over a cycle of $m$ maps gives $`m=2\sum a>0`$.
 Every cycle member also satisfies the previously proved checksum
 
 ```math
-W\equiv(-1)^n\pmod{b+1}.\tag{4}
+W\equiv(-1)^n\pmod{b+1}.\qquad\text{(4)}
 ```
 
 These are necessary conditions only. They are enough to obtain the
@@ -110,7 +110,7 @@ $a=c+1$. Thus the entire candidate list is exactly
 A_t=(q-1,t,t,q),\quad 0\le t<b,
 \qquad
 B_t=(q,t+1,t,q),\quad0\le t<b-1.
-\tag{5}
+\qquad\text{(5)}
 ```
 
 The following computation includes the valid-domain carries; it is
@@ -131,7 +131,7 @@ For $t\ge q$, both interior carries are one. The exact intermediate
 word is
 
 ```math
-Z=(q,\ t-q,\ 2t+1-b,\ t-q,\ q-1).\tag{6}
+Z=(q,\ t-q,\ 2t+1-b,\ t-q,\ q-1).\qquad\text{(6)}
 ```
 
 Put $d=2t-b+1$, an odd digit with $`1\le d<b`$. The second addition
@@ -155,7 +155,7 @@ $t\ge q-1$. Below this threshold the same last-digit-$`b-1`$ failure
 occurs. At or above it,
 
 ```math
-Z=(q,\ t-q+1,\ 2t+3-b,\ t-q+1,\ q-1).\tag{7}
+Z=(q,\ t-q+1,\ 2t+3-b,\ t-q+1,\ q-1).\qquad\text{(7)}
 ```
 
 The identical second-addition calculation gives
@@ -195,7 +195,7 @@ and $6d$, each giving carry one. Its high digit is $2d-1$. Thus
 
 ```math
 N_b(Q_b(d))=(2d-1,\ 2d+2,\ 2d+1,\ 2d-1)=B_{2d+1}.
-\tag{8}
+\qquad\text{(8)}
 ```
 
 The last digit is positive, so there is no normalization in this

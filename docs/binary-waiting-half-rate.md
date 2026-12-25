@@ -9,7 +9,7 @@ are defined, then
 
 ```math
 \boxed{p(W^g(M))\ \ge\ p(M)+\left\lfloor\frac{g-1}{2}\right\rfloor.}
-\tag{1}
+\qquad\text{(1)}
 ```
 
 This proves the previously observed half-rate pattern for every finite
@@ -45,7 +45,7 @@ A waiting loop is defined exactly when `u>=0` and `v<C`, and then
 
 ```math
 W(E(M))=E(W(M))
-\tag{2}
+\qquad\text{(2)}
 ```
 
 with equivalent domains. Padding depth therefore never decreases during
@@ -67,7 +67,7 @@ the initial middle may start with zero or have width zero.
 Let `U` be all finite fixed-width binary words and define
 
 ```math
-J=W^2(U),\qquad K=N\setminus J. \tag{3}
+J=W^2(U),\qquad K=N\setminus J. \qquad\text{(3)}
 ```
 
 Here `J` is a **raw** image: its words have not been normalized and
@@ -77,14 +77,14 @@ the defined preimage under one actual wait. Define
 
 ```math
 A=N\cap W^{-1}(N),\qquad
-Q(L)=N\cap W^{-1}\bigl(E(W^{-1}(L))\bigr). \tag{4}
+Q(L)=N\cap W^{-1}\bigl(E(W^{-1}(L))\bigr). \qquad\text{(4)}
 ```
 
 The two all-width language facts proved by the certificate are
 
 ```math
 \boxed{A\cap J=\varnothing,\qquad Q(K)\cap J=\varnothing.}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 Since `Q(K)` is a subset of `N`, the second identity is equivalent to
@@ -97,7 +97,7 @@ state `X` first absorbs one pair and then zero pairs, reaching normalized
 state `Y`. If the intermediate normalized state is `Z`, then
 
 ```math
-W(X)=E(Z),\qquad W(Z)=Y. \tag{6}
+W(X)=E(Z),\qquad W(Z)=Y. \qquad\text{(6)}
 ```
 
 If `Y` is in `K`, equation (6) puts `X` in `Q(K)`, hence in `K`.
@@ -109,7 +109,7 @@ Induction now gives
 It follows that no actual normalized absorption sequence can contain
 
 ```math
-0,0,\underbrace{1,0,\ldots,1,0}_{r\text{ pairs}},0. \tag{7}
+0,0,\underbrace{1,0,\ldots,1,0}_{r\text{ pairs}},0. \qquad\text{(7)}
 ```
 
 Indeed, strip the initial source padding using (2). After the first two
@@ -163,7 +163,7 @@ transducers. For opposite input bits `a,z`, low incoming carry `c`, high
 outgoing carry `d`, and inward high carry `d'`, they impose
 
 ```math
-2c'+l=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \tag{8}
+2c'+l=a+z+c,\qquad h=a+z+d'-2d\in\{0,1\}. \qquad\text{(8)}
 ```
 
 An L operation requires outgoing high carry one and discards that
@@ -208,18 +208,18 @@ Every g-step unnormalized output has width `width(M)+g`. Subtracting
 twice (1) gives
 
 ```math
-\operatorname{width}(N(W^g(M)))\le
+\mathrm{width}(N(W^g(M)))\le
 \begin{cases}
 m_0+1,&g\text{ odd},\\
 m_0+2,&g\text{ even and positive}.
-\end{cases} \tag{9}
+\end{cases} \qquad\text{(9)}
 ```
 
 At time zero its normalized width is `m_0`. All normalized images have
 both endpoints one. At widths at most `H=m_0+2`, there are exactly
 
 ```math
-1+\sum_{n=2}^{H}2^{n-2}=2^{H-1}=2^{m_0+1}=:B \tag{10}
+1+\sum_{n=2}^{H}2^{n-2}=2^{H-1}=2^{m_0+1}=:B \qquad\text{(10)}
 ```
 
 such words. This is an upper bound on the visited set; many words need

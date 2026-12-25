@@ -37,7 +37,7 @@ $m\ge0$. Put $B=2^w$, $C=2^m$. Write the actual integer as
 
 ```math
 n=YBC+MB+X,\quad
-0\le X<B,\quad B/2\le Y<B,\quad0\le M<C.\tag{1}
+0\le X<B,\quad B/2\le Y<B,\quad0\le M<C.\qquad\text{(1)}
 ```
 
 The total numeral length is $2w+m$. The middle may have leading zeroes;
@@ -47,28 +47,28 @@ $R_0(0)=0$.
 The low-block addition and its outgoing carry are
 
 ```math
-X+R_w(Y)=X'+\alpha B,\qquad\alpha\in\{0,1\}.\tag{2}
+X+R_w(Y)=X'+\alpha B,\qquad\alpha\in\{0,1\}.\qquad\text{(2)}
 ```
 
 The actual middle then determines the high incoming carry:
 
 ```math
 T=M+R_m(M)+\alpha,
-\qquad h=\lfloor T/C\rfloor,\qquad U=T-hC.\tag{3}
+\qquad h=\lfloor T/C\rfloor,\qquad U=T-hC.\qquad\text{(3)}
 ```
 
 Since $T\le2C-1$, $h$ is zero or one. The high sum and overflow are
 
 ```math
 H=Y+R_w(X)+h,\qquad\delta=[H\ge B],\qquad
-Y'=\lfloor H/2^\delta\rfloor.\tag{4}
+Y'=\lfloor H/2^\delta\rfloor.\qquad\text{(4)}
 ```
 
 Define $e=0$ when $\delta=0$, and $e=H\bmod2$ when $\delta=1$.
 The exact new middle is
 
 ```math
-\boxed{m'=m+\delta,\qquad M'=eC+U.}\tag{5}
+\boxed{m'=m+\delta,\qquad M'=eC+U.}\qquad\text{(5)}
 ```
 
 The bit $e$ must not be lost: on an overflow, the high sum has $w+1$
@@ -121,7 +121,7 @@ For disjoint endpoint blocks in (1), the integer is a palindrome
 precisely when
 
 ```math
-X=R_w(Y)\quad\text{and}\quad M=R_m(M).\tag{6}
+X=R_w(Y)\quad\text{and}\quad M=R_m(M).\qquad\text{(6)}
 ```
 
 This allows exact palindrome checks alongside the middle recurrence.
@@ -170,7 +170,7 @@ n_w=(3B/4-1)B\,16+15B
 and end at
 
 ```math
-n'_w=(3B/4)B\,64+27B+6.\tag{7}
+n'_w=(3B/4)B\,64+27B+6.\qquad\text{(7)}
 ```
 
 At the start and after steps 1, 2, and 4, the two endpoint words already
@@ -244,7 +244,7 @@ For an actual integer $n$ of length $L$ with the required endpoint
 prefixes, define its disjoint zero-buffer depth as
 
 ```math
-d(n)=\min\bigl(v_2(n-6),\,h(n),\,\lfloor L/2\rfloor\bigr),\tag{8}
+d(n)=\min\bigl(v_2(n-6),\,h(n),\,\lfloor L/2\rfloor\bigr),\qquad\text{(8)}
 ```
 
 where $h(n)$ is the first differing high radial bit from the word

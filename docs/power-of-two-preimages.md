@@ -93,7 +93,7 @@ the binary word $c$ of the low carries. These data recover $h$.
 Write $`P_t=\{0,\ldots,t-1\}`$. The edge rule is exactly
 ```math
 E\subseteq P_t,\qquad E'=P_t\setminus E,\qquad
-c'=c\mathbin{\rm xor}E'. \tag{1}
+c'=c\mathbin{\mathrm{xor}}E'. \qquad\text{(1)}
 ```
 Here xor flips the bits on the specified subset. Indeed at active
 times the next low bit $`C_i=h_i`$, so the new equality with
@@ -102,7 +102,7 @@ were unequal and remain so. Conversely (1) realizes these choices
 and the signs of the preceding sum give the unique input label
 ```math
 q_0=n+b\sum_{i<t}(2c'_i-1)2^{-1-i},\qquad
-w=b-|q_0-n|. \tag{2}
+w=b-|q_0-n|. \qquad\text{(2)}
 ```
 The edge weight $w$ counts ordered digit splits. The root is
 $(\varnothing,0)$. By uniqueness of the ordinary steps, closed

@@ -1,5 +1,7 @@
 # C++ searches and independent replay
 
+**English** · [简体中文](native-search.zh-CN.md)
+
 ## Build once
 
 The new ordinary searches use C++20 for batched trajectories, pattern
@@ -10,18 +12,22 @@ the earlier checkpoints. The older exploratory scripts in this archive
 include Python searches outside the current pipeline.
 
 Use Python 3.10 or later, GCC with OpenMP, the GMP C++ development
-headers and libraries, and CMake 3.18 or later. On the reference
+headers and libraries, and [xmake](https://xmake.io/) 3.0 or later.
+The [build file](../xmake.lua) uses system libraries directly. On the reference
 64-bit Linux build each scanner digit fits in an unsigned long. Python uses
 the standard library. Run from the repository root.
 
 ~~~sh
-cmake -S . -B build/native -DCMAKE_BUILD_TYPE=Release
-cmake --build build/native --parallel 4
-ctest --test-dir build/native --output-on-failure
+xmake f -m release
+xmake -j4
+xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native
 ~~~
 
-CMake builds 38 engines and two C++ tests. When Clang is present the
+The default release build puts 38 engines and two C++ tests in
+`build/native`. For one engine use `xmake build native_scan`. To use
+a different output root, run `xmake f -o build/other`, rebuild and
+pass `--bin-dir build/other/native` to Python. With Clang installed the
 separate `wide_cuts` target builds the two extra-width variants needed
 for the largest single-run frontiers. They use Clang's unsigned
 `_BitInt` extension and run without OpenMP. They are optional for the
@@ -156,7 +162,7 @@ and independent reports. Use a separate working copy to preserve
 an existing checkpoint.
 
 ~~~sh
-cmake --build build/native --target wide_cuts --parallel 2
+xmake build -j2 wide_cuts
 python3 -B scripts/certify_one_run_frontiers.py --threads 3 --bin-dir build/native
 python3 -B scripts/verify_one_run_frontiers.py --threads 3 --bin-dir build/native
 ~~~
@@ -172,7 +178,8 @@ in [verify_paired_python.py](../scripts/verify_paired_python.py).
 For focused regression tests use
 `python3 -B scripts/check_one_run_checkpoint.py --run-tests`. It writes
 a new test record with timings, so use a scratch copy if preserving
-the archived hashes. In the original Git working tree running that
-script with no options verifies the saved checkpoint, including
-previously bound files, the focused test log and source hashes.
+the archived hashes. Checking the historical manifest with no options
+requires the [original checkout](submission-status.md#historical-packages).
+For a read-only subset in the current tree, run
+`python3 -B -m unittest tests.test_native_scan tests.test_local_replay`.
 For a ZIP extraction use its own `SHA256SUMS` and `LOCAL-REPLAY.md`.

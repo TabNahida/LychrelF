@@ -35,7 +35,7 @@ The nonzero multipliers do not change the center equation. In each
 group the normalized sequences satisfy
 
 ```math
-X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n, \tag{1}
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n, \qquad\text{(1)}
 ```
 
 with these initial coefficient pairs:
@@ -81,7 +81,7 @@ All three initial $C$ coefficients in both groups are congruent to
 one modulo eight. Equation (1) preserves that residue, so
 
 ```math
-C_n\equiv1\pmod8\quad\text{for all }n\ge0. \tag{2}
+C_n\equiv1\pmod8\quad\text{for all }n\ge0. \qquad\text{(2)}
 ```
 
 Thus $C_n$ is always odd and nonzero. An integer center base requires
@@ -110,7 +110,7 @@ r=sE\,LA^n=(U,V)T^{-1}.
 Since $LQ^{-1}L^T=1$ in both groups,
 
 ```math
-rQ^{-1}r^T=s^2E^2. \tag{3}
+rQ^{-1}r^T=s^2E^2. \qquad\text{(3)}
 ```
 
 The representative forms and all intermediate data are:
@@ -142,14 +142,14 @@ respectively,
 
 ```math
 \boxed{278C_n^2+91C_nD_n+68D_n^2+228864C_nE
- +645120D_nE+630194176E^2=0,} \tag{4}
+ +645120D_nE+630194176E^2=0,} \qquad\text{(4)}
 ```
 
 and
 
 ```math
 \boxed{38C_n^2-29C_nD_n+8D_n^2+1046400C_nE
- -537600D_nE+8303411200E^2=0.} \tag{5}
+ -537600D_nE+8303411200E^2=0.} \qquad\text{(5)}
 ```
 
 The independent validator checks the matrix inverses, both dual
@@ -170,7 +170,7 @@ C_n\mid630194176=2^{20}\cdot601
 The signed divisors of the prime 601 consistent with (2) are
 
 ```math
-\boxed{C_n\in\{1,601\}.} \tag{6}
+\boxed{C_n\in\{1,601\}.} \qquad\text{(6)}
 ```
 
 For base two, the same reduction of (5) first gives
@@ -188,7 +188,7 @@ modulo 125 is a contradiction. Thus $C_n\mid5\cdot7\cdot181=6335$.
 Its signed divisors consistent with (2) give
 
 ```math
-\boxed{C_n\in\{-6335,-7,1,905\}.} \tag{7}
+\boxed{C_n\in\{-6335,-7,1,905\}.} \qquad\text{(7)}
 ```
 
 These are necessary target sets, not yet accepted centers. The next

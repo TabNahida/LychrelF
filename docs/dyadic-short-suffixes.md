@@ -66,7 +66,7 @@ Four times the affine loop matrix on `(p,t,b,1)` satisfies
 `H^3+3H^2-12H-64I=0`. Consequently both numerator sequences satisfy
 
 ```math
-X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n. \tag{1}
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n. \qquad\text{(1)}
 ```
 
 This identity, together with three exact initial pairs, determines each
@@ -83,7 +83,7 @@ Let `J=15d+2a+8c`, `K=15e-2a-8c`, and
 &+240(-76J+29K)CE+240(29J-16K)DE\\
 &+\{256(38J^2-29JK+8K^2)-3000H_0\}E^2.
 \end{aligned}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 To derive this, center the loop at
@@ -150,7 +150,7 @@ inequality
 
 ```math
 (\ell f_A+db+e)^2-\|\ell\|_{Q^{-1}}^2\,
-\frac{8b^2+29b+38}{120}\le0. \tag{3}
+\frac{8b^2+29b+38}{120}\le0. \qquad\text{(3)}
 ```
 
 All coefficients are exact rationals. In 448 groups its b-squared
@@ -192,7 +192,7 @@ negative-length carry chains. A complete modulo-three orbit forces
 For every k>0, the binomial expansion yields
 
 ```math
-v_3\left(\ell((I+3B)^k-I)v\right)=1+v_3(k). \tag{4}
+v_3\left(\ell((I+3B)^k-I)v\right)=1+v_3(k). \qquad\text{(4)}
 ```
 
 The first term has that valuation. A term with j>=2 has valuation at

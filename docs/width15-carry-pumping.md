@@ -153,7 +153,7 @@ gives the necessary inequality
 
 ```math
 \ell(b)^2\le
-\frac{4\alpha^2+2\alpha\beta+4\beta^2}{15}\,Q_0(b). \tag{1}
+\frac{4\alpha^2+2\alpha\beta+4\beta^2}{15}\,Q_0(b). \qquad\text{(1)}
 ```
 
 This drops all other digit and carry restrictions, so it can safely
@@ -203,7 +203,7 @@ Set respectively $K=15p-2c$ or $K=15t-2c$, both integers. Then
 
 ```math
 32K^2=8c^2+45c+75,
-\qquad (32K)^2-(16c+45)^2=375. \tag{2}
+\qquad (32K)^2-(16c+45)^2=375. \qquad\text{(2)}
 ```
 
 The two positive factors $`|32K|-(16c+45)`$ and
@@ -226,7 +226,7 @@ Repeating that self-loop gives
 
 ```math
 p'=\frac{-3p-2t+7b-7}{4},\qquad
-t'=\frac{p-2t+b-1}{2}, \tag{3}
+t'=\frac{p-2t+b-1}{2}, \qquad\text{(3)}
 ```
 
 and the retained odd center requires $4t-p-b+1=0$. Its fixed point
@@ -243,7 +243,7 @@ The numerator sequences satisfy, for every $n\ge0$,
 ```math
 X_{n+2}=-7X_{n+1}-16X_n,\qquad
 (C_0,D_0)=(-1,51326),\quad
-(C_1,D_1)=(56727,849838). \tag{4}
+(C_1,D_1)=(56727,849838). \qquad\text{(4)}
 ```
 
 This follows from the characteristic polynomial of $4A$; the
@@ -260,7 +260,7 @@ every repetition count.
    Therefore any integer-base center must have $C_n\mid5555$.
 3. The recurrence also preserves the scaled norm
 
-   $$C_{n+1}^2+7C_nC_{n+1}+16C_n^2 =16^n\cdot 2^{19}\cdot6137. \tag{5}$$
+   $$C_{n+1}^2+7C_nC_{n+1}+16C_n^2 =16^n\cdot 2^{19}\cdot6137. \qquad\text{(5)}$$
 
    Modulo 101, the initial norm is 72 and $72^{50}\equiv-1$.
    If $101\mid C_n$, the left side would be a square, while the
@@ -272,7 +272,7 @@ every repetition count.
 Hence the all-index necessary condition is
 
 ```math
-\boxed{C_n=-1\quad\text{or}\quad C_n=55.} \tag{6}
+\boxed{C_n=-1\quad\text{or}\quad C_n=55.} \qquad\text{(6)}
 ```
 
 Equation (6) is a reduction, not a solution of the two recurrence
@@ -294,20 +294,20 @@ Its self-loop is
 
 ```math
 p'=\frac{-3p-2t+2b-2}{4},\qquad
-t'=\frac{p-2t+2b-2}{2}, \tag{7}
+t'=\frac{p-2t+2b-2}{2}, \qquad\text{(7)}
 ```
 
 and the retained five-edge suffix requires
 
 ```math
-\frac{1451p+3346t-2182b+2707}{1024}=0. \tag{8}
+\frac{1451p+3346t-2182b+2707}{1024}=0. \qquad\text{(8)}
 ```
 
 Writing the residual after $n$ insertions as
 $`(C_n b+D_n)/(16384\,4^n)`$ gives
 
 ```math
-X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n, \tag{9}
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n, \qquad\text{(9)}
 ```
 
 with initial pairs
@@ -357,7 +357,7 @@ Substitution and expansion give the exact identity
 ```math
 \boxed{
 38C_n^2-29C_nD_n+8D_n^2+586320C_nE-281280D_nE
- +1758438400E^2=0.} \tag{10}
+ +1758438400E^2=0.} \qquad\text{(10)}
 ```
 
 The validator reconstructs $T^{-1}$, checks the dual norm identity,
@@ -399,7 +399,7 @@ Among its signed divisors, the only ones congruent to seven modulo
 eight are $-1$ and $-2305$. Thus
 
 ```math
-\boxed{C_n=-1\quad\text{or}\quad C_n=-2305.} \tag{11}
+\boxed{C_n=-1\quad\text{or}\quad C_n=-2305.} \qquad\text{(11)}
 ```
 
 As with (6), these target equations remain unresolved in general.

@@ -36,7 +36,7 @@ depth. Its output and outgoing carry satisfy
 
 ```math
 u_i=s_i+c_i-bc_{i+1},\qquad
-c_{i+1}=\lfloor(s_i+c_i)/b\rfloor. \tag{1}
+c_{i+1}=\lfloor(s_i+c_i)/b\rfloor. \qquad\text{(1)}
 ```
 
 On the high side, carries run in the opposite radial direction. Write
@@ -44,7 +44,7 @@ d_i for the carry leaving column i toward the outer end. Then
 
 ```math
 v_i=s_i+d_{i+1}-bd_i,\qquad
-d_i=\lfloor(s_i+d_{i+1})/b\rfloor. \tag{2}
+d_i=\lfloor(s_i+d_{i+1})/b\rfloor. \qquad\text{(2)}
 ```
 
 All carries are bits. In the deep periodic interior their indices are
@@ -52,7 +52,7 @@ taken modulo r. The successor low word is u_i. If the complete numeral
 has length increase delta in {0,1}, its high word is
 
 ```math
-h'_i=v_{i-\delta}. \tag{3}
+h'_i=v_{i-\delta}. \qquad\text{(3)}
 ```
 
 An overflow inserts a new outer digit, so every old high-side output
@@ -92,13 +92,13 @@ periodic carry solution in each direction. Given the low-side solution,
 define d_i=c_{i+1}, with indices modulo two. This satisfies (2), because
 
 ```math
-d_i=c_{i+1}=f_{s_i}(c_i)=f_{s_i}(d_{i+1}). \tag{4}
+d_i=c_{i+1}=f_{s_i}(c_i)=f_{s_i}(d_{i+1}). \qquad\text{(4)}
 ```
 
 Uniqueness makes it the high-side solution. Substitution gives
 
 ```math
-v_i=s_i+c_i-bc_{i+1}=u_i. \tag{5}
+v_i=s_i+c_i-bc_{i+1}=u_i. \qquad\text{(5)}
 ```
 
 Every successor therefore has either constant interiors or words
@@ -137,7 +137,7 @@ x=u_0+bu_1,\qquad M=b^2-1.
 Summing the two columns of (1) gives
 
 ```math
-x'=2x-Mc_0,\qquad x'\equiv2x\pmod M. \tag{6}
+x'=2x-Mc_0,\qquad x'\equiv2x\pmod M. \qquad\text{(6)}
 ```
 
 For nonextreme recurring values, use 0<x<M. The critical value M/2,
@@ -159,13 +159,13 @@ If oddpart(n) denotes the largest odd divisor, the total recurrent-state
 count is
 
 ```math
-\boxed{\operatorname{oddpart}(b^2-1)+3.} \tag{7}
+\boxed{\mathrm{oddpart}(b^2-1)+3.} \qquad\text{(7)}
 ```
 
 The nonconstant states number
 
 ```math
-\operatorname{oddpart}(b^2-1)-\operatorname{oddpart}(b-1), \tag{8}
+\mathrm{oddpart}(b^2-1)-\mathrm{oddpart}(b-1), \qquad\text{(8)}
 ```
 
 because the constant nonextreme digit cycles are precisely the nonzero
@@ -230,7 +230,7 @@ nonconstant recurring joint endpoint/bulk states are selected. With
 one fixed digit at each end, radial words (l,h) determine
 
 ```math
-U=(h_1,h_2,h_0),\qquad V=(l_0,l_2,l_1). \tag{9}
+U=(h_1,h_2,h_0),\qquad V=(l_0,l_2,l_1). \qquad\text{(9)}
 ```
 
 This alignment is checked against literal concatenation. The

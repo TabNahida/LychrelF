@@ -126,7 +126,7 @@ the necessary center inequality
 Multiplying by 1800 leaves the integer quadratic
 
 ```math
-N(b)=(8J^2-8H)b^2+(16JK-29H)b+(8K^2-38H)\le0.\tag{1}
+N(b)=(8J^2-8H)b^2+(16JK-29H)b+(8K^2-38H)\le0.\qquad\text{(1)}
 ```
 
 For every form with positive leading coefficient, the certificate saves
@@ -156,7 +156,7 @@ canonical center numerator pairs C_n,D_n from the short-suffix proof.
 Their recurrence is
 
 ```math
-X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n.\tag{2}
+X_{n+3}=-3X_{n+2}+12X_{n+1}+64X_n.\qquad\text{(2)}
 ```
 
 Every canonical C_n is odd. The
@@ -198,7 +198,7 @@ The modulo-three sequence restricts a target to the anchor's residue
 class. The binomial lifting lemma gives
 
 ```math
-v_3(c_{r+3t}-c_r)=1+v_3(t)\qquad(t>0).\tag{3}
+v_3(c_{r+3t}-c_r)=1+v_3(t)\qquad(t>0).\qquad\text{(3)}
 ```
 
 Thus a negative anchor excludes every nonnegative index in that class;

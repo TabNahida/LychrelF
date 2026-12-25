@@ -1,6 +1,6 @@
 # Three- and four-digit ancestors characterize Mersenne bases
 
-For ordinary reverse-and-add $`T_b(n)=n+\operatorname{rev}_b(n)`$, fix
+For ordinary reverse-and-add $`T_b(n)=n+\mathrm{rev}_b(n)`$, fix
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad
 E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.

@@ -50,21 +50,21 @@ intersection is the pair of conjugates of
 
 ```math
 u={-214643+9169\sqrt d\over864256},\qquad
-v={1059627+36167\sqrt d\over864256}.\tag{1}
+v={1059627+36167\sqrt d\over864256}.\qquad\text{(1)}
 ```
 
 Here 864256=2^12*211. Substitution into the frozen C forms gives
 
 ```math
 c_0={-54912-295552\sqrt d\over211},\qquad
-c_1={-11860608+1145216\sqrt d\over211}.\tag{2}
+c_1={-11860608+1145216\sqrt d\over211}.\qquad\text{(2)}
 ```
 
 The second index must have norm-one coordinates
 
 ```math
 (x,y)=t(c_0,-c_1),\qquad
-t^2(16c_0^2+7c_0c_1+c_1^2)=1.\tag{3}
+t^2(16c_0^2+7c_0c_1+c_1^2)=1.\qquad\text{(3)}
 ```
 
 Define the two elements
@@ -75,13 +75,13 @@ Define the two elements
        ={5350267+8151\sqrt d\over864256},\\
 \beta&=16c_0^2+7c_0c_1+c_1^2
        ={-12439567466496-12079595520\sqrt d\over211}.
-\end{aligned}\tag{4}
+\end{aligned}\qquad\text{(4)}
 ```
 
 Primes in
 
 ```math
-\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211\}\tag{5}
+\mathcal E=\{2,3,5,7,11,13,17,19,53,173,211\}\qquad\text{(5)}
 ```
 
 are left unclassified here. This convenient set is not asserted to be
@@ -103,7 +103,7 @@ the other root. A necessary condition for a common zero is
 ```math
 \boxed{\text{at least one of }(\alpha,\beta),
                (\alpha',\beta')\text{ consists of two squares in F}_p.}
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The beta condition is exactly existence of a norm-one m coordinate in
@@ -116,8 +116,8 @@ S=(M+4I)/2,\qquad \det S=1,\qquad S^2=R.
 Every actual n point is `(S^n)^2`, so
 
 ```math
-\alpha=\operatorname{tr}(R^n)+2
-        =\operatorname{tr}(S^n)^2.
+\alpha=\mathrm{tr}(R^n)+2
+        =\mathrm{tr}(S^n)^2.
 ```
 
 Thus it must be a square. Outside E it is nonzero, so zero-character
@@ -134,7 +134,7 @@ For comparison, the alpha-only test can be expressed as failure of a
 quartic to have an F_p root:
 
 ```math
-110624768z^4-1369668352z^2+4319742245=0.\tag{7}
+110624768z^4-1369668352z^2+4319742245=0.\qquad\text{(7)}
 ```
 
 This is the primitive integer multiple of
@@ -154,7 +154,7 @@ N_{K/\mathbf Q}(\alpha)
 N_{K/\mathbf Q}(\beta)
  &=\frac{739015190463208967110656}{211}
  =136306\left(\frac{2^{29}\cdot63}{211}\right)^2.
-\end{aligned}\tag{8}
+\end{aligned}\qquad\text{(8)}
 ```
 
 Let e1=2110=2*5*211 and e2=136306=2*17*19*211. Their product has
@@ -206,8 +206,8 @@ Choose the lift tau that exchanges the two square roots in each pair.
 It has order two. Hence
 
 ```math
-\operatorname{Gal}(L/\mathbf Q)
-\cong(C_2)^4\rtimes C_2,\tag{9}
+\mathrm{Gal}(L/\mathbf Q)
+\cong(C_2)^4\rtimes C_2,\qquad\text{(9)}
 ```
 
 where the final C2 exchanges the first two and last two coordinates.
@@ -245,7 +245,7 @@ b=(\beta/p),\quad b'=(\beta'/p).
 Norms give the two rational character identities
 
 ```math
-aa'=(2110/p)=A,\qquad bb'=(136306/p)=B.\tag{10}
+aa'=(2110/p)=A,\qquad bb'=(136306/p)=B.\qquad\text{(10)}
 ```
 
 For a split-K prime, (6) is therefore equivalent to this table:
@@ -272,8 +272,8 @@ classes, the unramified primes whose Frobenius class lies in T have
 natural density `|T|/|G|` among all primes. Applying it here gives
 
 ```math
-\boxed{\operatorname{density}(\text{quadratic test rejects})
- =\frac{16+9}{32}=\frac{25}{32}.}\tag{11}
+\boxed{\mathrm{density}(\text{quadratic test rejects})
+ =\frac{16+9}{32}=\frac{25}{32}.}\qquad\text{(11)}
 ```
 
 For the alpha-only obstruction the corresponding count is

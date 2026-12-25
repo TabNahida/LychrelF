@@ -13,7 +13,7 @@ literal grammar: eight junctions and eighteen paths cover all 48 useful
 carry states and all 58 useful edges. Its exact counting series is
 
 ```math
-\boxed{T_{146}(x)=\frac{x^5}{1-x-x^{13}-x^{14}}.} \tag{1}
+\boxed{T_{146}(x)=\frac{x^5}{1-x-x^{13}-x^{14}}.} \qquad\text{(1)}
 ```
 
 This is certified at every width by 48 exact polynomial identities, not
@@ -66,14 +66,14 @@ digits. For a width-$`n`$ word $C$, the raw core map is
 
 ```math
 Z=C+bR_n(C)+b-1-b^n,\qquad
-\Phi(C)=Z+R_{n+1}(Z)+1. \tag{2}
+\Phi(C)=Z+R_{n+1}(Z)+1. \qquad\text{(2)}
 ```
 
 Both stages must fit width $n+1$. Let $\mathcal T$ be the complete
 language with all required stages valid and
 
 ```math
-\Phi^2(C)=MC0. \tag{3}
+\Phi^2(C)=MC0. \qquad\text{(3)}
 ```
 
 For the remainder of the proof, $b=146$ and $M=145$. The shortest core,
@@ -142,7 +142,7 @@ then a terminal. The full returning-core language is exactly
 
 ```math
 \boxed{\mathcal T=K_P0\ \sqcup\ K_X37\ \sqcup\ K_Q37
-                                 \ \sqcup\ K_Y73.} \tag{4}
+                                 \ \sqcup\ K_Y73.} \qquad\text{(4)}
 ```
 
 All 48 useful vertices are either the eight junctions or interiors of
@@ -166,21 +166,21 @@ Let $o_s$ be its odd-center indicator and $e_s$ the number of even-center
 accepting edges from it. The complete graph gives
 
 ```math
-G_s=o_s+e_sx+x^2\sum_{s\to t\text{ useful}}G_t. \tag{5}
+G_s=o_s+e_sx+x^2\sum_{s\to t\text{ useful}}G_t. \qquad\text{(5)}
 ```
 
 The solution is unique as a vector of formal power series, since every
 recursive term raises degree by two. Set
 
 ```math
-D(x)=1-x-x^{13}-x^{14}. \tag{6}
+D(x)=1-x-x^{13}-x^{14}. \qquad\text{(6)}
 ```
 
 The certificate stores an integer polynomial $N_s$ for each of the 48
 useful states, and independently verifies all exact identities
 
 ```math
-N_s=D(o_s+e_sx)+x^2\sum_{s\to t\text{ useful}}N_t. \tag{7}
+N_s=D(o_s+e_sx)+x^2\sum_{s\to t\text{ useful}}N_t. \qquad\text{(7)}
 ```
 
 Every polynomial coefficient is checked, including any beyond the
@@ -204,7 +204,7 @@ multiplies by $x$, proving (1). Consequently
 
 ```math
 t_n=\mathbf1_{n=5}+t_{n-1}+t_{n-13}+t_{n-14},
-\qquad t_n=0\ (n<0). \tag{8}
+\qquad t_n=0\ (n<0). \qquad\text{(8)}
 ```
 
 The first counts from widths 18 through 24 are $2,4,6,8,10,12,14$.
@@ -219,19 +219,19 @@ The four outgoing paths at $P$ and equation (4) give the exact word
 identity
 
 ```math
-K_P=M\mathcal T. \tag{9}
+K_P=M\mathcal T. \qquad\text{(9)}
 ```
 
 Restoring the final digit 37 on the $Q\to P$ path gives
 
 ```math
-K_Q37=A K_P0B=AM\mathcal T0B. \tag{10}
+K_Q37=A K_P0B=AM\mathcal T0B. \qquad\text{(10)}
 ```
 
 Thus the operation
 
 ```math
-\boxed{\mathcal K(C)=AM C0B} \tag{11}
+\boxed{\mathcal K(C)=AM C0B} \qquad\text{(11)}
 ```
 
 sends every returning core $C\in\mathcal T$ to a returning core in
@@ -245,7 +245,7 @@ by the exact core-map padding identity. Therefore, for every $r\ge0$,
 
 ```math
 \boxed{U_r=A M^{r+1}W0^{r+1}B\in\mathcal T,
-\qquad |U_r|=19+2r.} \tag{12}
+\qquad |U_r|=19+2r.} \qquad\text{(12)}
 ```
 
 A nonempty proper **border** of a word is a nonempty word that is both
@@ -280,7 +280,7 @@ Put $`\mathcal X=(K_X\cup K_Q)37`$ and $\mathcal Y=K_Y73$.
 The graph gives the disjoint decomposition
 
 ```math
-\mathcal T=\mathcal X\sqcup\mathcal Y\sqcup P(\mathcal T), \tag{13}
+\mathcal T=\mathcal X\sqcup\mathcal Y\sqcup P(\mathcal T), \qquad\text{(13)}
 ```
 
 distinguished by last digits 37, 73, and zero. Words in $\mathcal X$
@@ -302,7 +302,7 @@ ends in $(2d-1+c)\bmod146$. For $d=37$, this is 73 or 74, and only
 digit zero. Therefore
 
 ```math
-37\longmapsto73\longmapsto0,\qquad0\longmapsto0. \tag{14}
+37\longmapsto73\longmapsto0,\qquad0\longmapsto0. \qquad\text{(14)}
 ```
 
 Every $Y\in\mathcal Y$ has $\Phi(Y)=P(V)$ for some $V\in\mathcal T$.
@@ -311,7 +311,7 @@ $P(\Phi(V))=P(Y)$, so $\Phi(V)=Y$. By (14), $V\in\mathcal X$.
 Thus $\Phi:\mathcal X\to\mathcal Y$ is a bijection, and
 
 ```math
-\boxed{C=\Phi^j(V),\quad j\ge0,\quad V\in\mathcal X,} \tag{15}
+\boxed{C=\Phi^j(V),\quad j\ge0,\quad V\in\mathcal X,} \qquad\text{(15)}
 ```
 
 is a unique normal form for every accepted core. One strips all outer
@@ -348,7 +348,7 @@ precisely, its border is the primitive normal form of its outer source.
 The explicit phase words of all these constructors have the form
 
 ```math
-O_0=C\,H\,C,\qquad O_2=\Phi(C)\,H'\,\Phi(C), \tag{16}
+O_0=C\,H\,C,\qquad O_2=\Phi(C)\,H'\,\Phi(C), \qquad\text{(16)}
 ```
 
 where $`O_2=\Phi(O_0)`$. The inner words $H,H'$ need not be the same.
@@ -360,7 +360,7 @@ If $j=2q$, then $C=M^qV0^q$. Removing $q$ outer padding pairs from
 $O_0$ gives
 
 ```math
-V0^qH M^qV. \tag{17}
+V0^qH M^qV. \qquad\text{(17)}
 ```
 
 It ends in 37, so by Section 6 it is already primitive. It has border
@@ -371,7 +371,7 @@ $\Phi(C)=M^{q+1}V0^{q+1}$, commutation of $\Phi$ with padding and
 the second expression in (16) give
 
 ```math
-V0^{q+1}H'M^{q+1}V. \tag{18}
+V0^{q+1}H'M^{q+1}V. \qquad\text{(18)}
 ```
 
 Again it ends in 37 and has border $V$. In both cases the final word

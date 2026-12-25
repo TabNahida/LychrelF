@@ -75,7 +75,7 @@ Writing $`s_t(j)=a_t(j)+z_t(j)`$ gives
 \begin{aligned}
 a_{t+1}(j)&=s_t(j)+c_t(j)-2c_t(j+1),\\
 h_t(j)&=s_t(j)+d_t(j+1)-2d_t(j),
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 where $h_t(j)$ is the high output digit before inserting a possible
@@ -83,7 +83,7 @@ new leading digit. Every digit and carry in (1) is a bit. The high-side
 position shifts exactly when the numeral overflows:
 
 ```math
-z_{t+1}(j+\delta_t)=h_t(j). \tag{2}
+z_{t+1}(j+\delta_t)=h_t(j). \qquad\text{(2)}
 ```
 
 When $\delta_t=1$, the new leading digit is $z_{t+1}(0)=1$.
@@ -101,7 +101,7 @@ At a nonoverflowing phase set $k_t=0$ and do not use it.
 For $j\ge1$ and $\delta_t=1$, the meaning of that memory is
 
 ```math
-k_t=s_t(j-1)+d_t(j)-2d_t(j-1). \tag{3}
+k_t=s_t(j-1)+d_t(j)-2d_t(j-1). \qquad\text{(3)}
 ```
 
 All masks in the artifact use bit $t$ for phase $t$; displayed overflow
@@ -116,7 +116,7 @@ h_t&=a_t+z_t+q_t-2d_t\in\{0,1\},\\
 z_{t+1}&=\begin{cases}h_t,&\delta_t=0,\\k_t,&\delta_t=1,\end{cases}\\
 d'_t&=q_t,\qquad
 k'_t=\begin{cases}0,&\delta_t=0,\\h_t,&\delta_t=1.\end{cases}
-\end{aligned} \tag{4}
+\end{aligned} \qquad\text{(4)}
 ```
 
 The digit pair $`(a_t,z_t)`$ has only four possible values. Starting from
@@ -136,7 +136,7 @@ the low and high carry streams. Necessity alone proves the exclusions.
 Before the first layer,
 
 ```math
-c_t(0)=0,\qquad d_t(0)=\delta_t,\qquad k_t(0)=\delta_t. \tag{5}
+c_t(0)=0,\qquad d_t(0)=\delta_t,\qquad k_t(0)=\delta_t. \qquad\text{(5)}
 ```
 
 The low end has no incoming carry. The high outgoing carry is precisely
@@ -203,7 +203,7 @@ each initial target depth one, and define the depth of every subsequent
 target as the maximum predecessor depth plus one. The saved ranks satisfy
 
 ```math
-R(v)>R(u)\quad\text{for every radial edge }u\to v. \tag{6}
+R(v)>R(u)\quad\text{for every radial edge }u\to v. \qquad\text{(6)}
 ```
 
 The validator independently checks every inequality. It also recomputes
@@ -236,7 +236,7 @@ S_t&=Y_t+R_m(X_t)+q_t,\\
 \lfloor S_t/2^m\rfloor&=\delta_t,\\
 X_{t+1}&=B_t\bmod2^m,\\
 Y_{t+1}&=\lfloor S_t/2^{\delta_t}\rfloor.
-\end{aligned} \tag{7}
+\end{aligned} \qquad\text{(7)}
 ```
 
 These 26 literal block steps confirm the radial indexing against the
@@ -262,7 +262,7 @@ conditions would fail this control.
 The independently certified ordinary family
 
 ```math
-N_k=\operatorname{val}_2(101\,1^k\,101\,0^k\,000)
+N_k=\mathrm{val}_2(101\,1^k\,101\,0^k\,000)
 ```
 
 satisfies four reverse-and-add steps $`N_k\mapsto N_{k+1}`$ with overflow
@@ -277,7 +277,7 @@ imports no package code and instead chooses the entire low digit mask
 $A$ first. Let $`T(A)_t=A_{t+1}`$. The low parity equation forces
 
 ```math
-Z=T(A)\mathbin{\mathrm{xor}}A\mathbin{\mathrm{xor}}C. \tag{8}
+Z=T(A)\mathbin{\mathrm{xor}}A\mathbin{\mathrm{xor}}C. \qquad\text{(8)}
 ```
 
 The validator then checks all high equations and independently enumerates

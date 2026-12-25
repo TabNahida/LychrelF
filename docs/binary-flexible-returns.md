@@ -81,7 +81,7 @@ operations, in order:
 A full visible return is exactly
 
 ```math
-\mathrm{PREF}\;(L_0P_1)^k\;L_0R_1Z_0F_0. \tag{1}
+\mathrm{PREF}\;(L_0P_1)^k\;L_0R_1Z_0F_0. \qquad\text{(1)}
 ```
 
 The `L_0P_1` pair is an actual wait. The suffix `L_0R_1` resets,
@@ -102,13 +102,13 @@ central digits are left completely arbitrary.
 Every raw operation has the low boundary successor
 
 ```math
-u'=(u+R_r(v)+\alpha)\bmod B. \tag{2}
+u'=(u+R_r(v)+\alpha)\bmod B. \qquad\text{(2)}
 ```
 
 Write its high boundary sum as
 
 ```math
-s=v+R_r(u)+q,\qquad q\in\{0,1\}. \tag{3}
+s=v+R_r(u)+q,\qquad q\in\{0,1\}. \qquad\text{(3)}
 ```
 
 The unknown central part supplies `q`. Both possible values are
@@ -141,7 +141,7 @@ Compose all raw relations in (1) to obtain `T_(r,k)`. For an allowed
 gap set `G`, use the **union**
 
 ```math
-T_{r,G}=\bigcup_{k\in G}T_{r,k}. \tag{4}
+T_{r,G}=\bigcup_{k\in G}T_{r,k}. \qquad\text{(4)}
 ```
 
 Each edge represents one whole return, regardless of its length.
@@ -155,7 +155,7 @@ The width-zero graph is a single vertex with its self-loop. Given
 retained vertices `(u,v)` at width `r-1`, enumerate all four lifts
 
 ```math
-(u+a2^{r-1},\;2v+z),\qquad a,z\in\{0,1\}. \tag{5}
+(u+a2^{r-1},\;2v+z),\qquad a,z\in\{0,1\}. \qquad\text{(5)}
 ```
 
 For every candidate source, compose every relation in (4), including
@@ -164,7 +164,7 @@ and the projected endpoint pair is a retained edge at the previous
 width. The projection is
 
 ```math
-\pi_r(u,v)=(u\bmod2^{r-1},\;\lfloor v/2\rfloor). \tag{6}
+\pi_r(u,v)=(u\bmod2^{r-1},\;\lfloor v/2\rfloor). \qquad\text{(6)}
 ```
 
 Projection of an actual return is a lower-width return with an allowed
@@ -243,7 +243,7 @@ a component. Consequently the exact safe recurrence is
 ```math
 d(C)=c(C)+\max\left(\{0\}\cup
 \{d(P)+1:P\longrightarrow C\}\right),\qquad
-B_r=\max_C d(C). \tag{7}
+B_r=\max_C d(C). \qquad\text{(7)}
 ```
 
 At the final layer there are no cyclic components. Formula (7) is
@@ -259,7 +259,7 @@ ensure width at least 42, even from an empty middle. Discarding those
 initial returns gives
 
 ```math
-2+29=31,\qquad3+469=472. \tag{8}
+2+29=31,\qquad3+469=472. \qquad\text{(8)}
 ```
 
 The growth also ensures that any hypothetical infinite return tail
@@ -297,7 +297,7 @@ therefore at least 20. The remaining trajectory permits at most 29
 returns by the complete graph proof. Thus its total is at most
 
 ```math
-1+29=30. \tag{9}
+1+29=30. \qquad\text{(9)}
 ```
 
 For gaps zero and one, suppose at least two returns complete. If the
@@ -309,7 +309,7 @@ case the width threshold of the second graph is reached after two
 returns. The total is consequently at most
 
 ```math
-2+469=471. \tag{10}
+2+469=471. \qquad\text{(10)}
 ```
 
 A trajectory completing fewer than the specified initial returns

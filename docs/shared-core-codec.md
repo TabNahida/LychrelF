@@ -52,7 +52,7 @@ In particular,
 
 ```math
 \Phi(\mathcal T)=\mathcal Y\sqcup M\mathcal T0
-                  =\mathcal T\setminus\mathcal X. \tag{1}
+                  =\mathcal T\setminus\mathcal X. \qquad\text{(1)}
 ```
 
 These statements already include exact digit words and unique arithmetic
@@ -71,7 +71,7 @@ has the two equations relevant here:
        \ \sqcup\ aM\mathcal T a
        \ \sqcup\ \beta M\mathcal Y\beta
        \ \sqcup\ \beta MM\mathcal T0\beta.
-\end{aligned} \tag{2}
+\end{aligned} \qquad\text{(2)}
 ```
 
 Use (1) to combine the last two productions for $\mathcal R$, then
@@ -81,7 +81,7 @@ only a finite number $q$ of self-loop traversals is permitted:
 ```math
 \mathcal R=\bigsqcup_{q\ge0}0^q
   \left(a\ \sqcup\ \beta\ \sqcup\ aM\mathcal T a
-       \ \sqcup\ \beta M\Phi(\mathcal T)\beta\right)M^q. \tag{3}
+       \ \sqcup\ \beta M\Phi(\mathcal T)\beta\right)M^q. \qquad\text{(3)}
 ```
 
 Define the single-block leaves
@@ -90,7 +90,7 @@ Define the single-block leaves
 \begin{aligned}
 A_r(W)&=W0^{r+1}\overline F M^{r+1}W,\\
 B_r(W)&=W0^{r+2}\overline W M^{r+2}W,
-\end{aligned}\qquad r\ge0, \tag{4}
+\end{aligned}\qquad r\ge0, \qquad\text{(4)}
 ```
 
 and the two-source wrappers, with the shortest outer core fixed but an
@@ -100,7 +100,7 @@ arbitrary inner core $V\in\mathcal T$:
 \begin{aligned}
 I_r(W,V)&=W0^{r+1}\overline F M V0\overline F M^{r+1}W,\\
 II_r(W,V)&=W0^{r+2}\overline W M\Phi(V)0\overline W M^{r+2}W.
-\end{aligned} \tag{5}
+\end{aligned} \qquad\text{(5)}
 ```
 
 Substitution of (3) into (2) yields the exact primitive decomposition
@@ -108,7 +108,7 @@ Substitution of (3) into (2) yields the exact primitive decomposition
 ```math
 \boxed{\mathcal X=\{W\}\ \sqcup\;
  \bigsqcup_{r\ge0}\{A_r(W),B_r(W)\}\ \sqcup\;
- \bigsqcup_{r\ge0}\{I_r(W,V),II_r(W,V):V\in\mathcal T\}.} \tag{6}
+ \bigsqcup_{r\ge0}\{I_r(W,V),II_r(W,V):V\in\mathcal T\}.} \qquad\text{(6)}
 ```
 
 Every old production is accounted for explicitly:
@@ -138,7 +138,7 @@ A_r(W)&\ell+L+2r\\
 B_r(W)&\ell+L+1+2r\\
 I_r(W,V)&|V|+2L+2r\\
 II_r(W,V)&|V|+2L+1+2r.
-\end{array} \tag{7}
+\end{array} \qquad\text{(7)}
 ```
 
 In particular, decoding a wrapper strictly decreases the inner width.
@@ -160,7 +160,7 @@ core and the exponent is $2q+1$. This is the unique normal form from
 Section 1. The inverse of $\Phi$ on its image is consequently
 
 ```math
-\Phi^{-1}(E)=\operatorname{strip}_{M,0}(\Phi(E)), \tag{8}
+\Phi^{-1}(E)=\mathrm{strip}_{M,0}(\Phi(E)), \qquad\text{(8)}
 ```
 
 where exactly one outer pair is stripped. Equation (8) applies even
@@ -201,7 +201,7 @@ Every such string has exactly one of these decompositions, where the
 displayed `L` symbols are its first and second occurrences:
 
 ```math
-1^j,\qquad 1^jL1^t,\qquad 1^jL1^tL\gamma. \tag{9}
+1^j,\qquad 1^jL1^t,\qquad 1^jL1^tL\gamma. \qquad\text{(9)}
 ```
 
 Define an encoder $E$ as follows:
@@ -213,7 +213,7 @@ E(1^jL1^{2r})&=\Phi^j(A_r(W)),\\
 E(1^jL1^{2r+1})&=\Phi^j(B_r(W)),\\
 E(1^jL1^{2r}L\gamma)&=\Phi^j(I_r(W,E(\gamma))),\\
 E(1^jL1^{2r+1}L\gamma)&=\Phi^j(II_r(W,E(\gamma))).
-\end{aligned} \tag{10}
+\end{aligned} \qquad\text{(10)}
 ```
 
 Every code yields a valid core because its subcodes are shorter and
@@ -226,13 +226,13 @@ codes and the complete language $\mathcal T$.
 By (7) and the unit width increase under $\Phi$,
 
 ```math
-\boxed{|E(\gamma)|=\ell+\#_1(\gamma)+L\#_L(\gamma).} \tag{11}
+\boxed{|E(\gamma)|=\ell+\#_1(\gamma)+L\#_L(\gamma).} \qquad\text{(11)}
 ```
 
 This is a constructive explanation of the old generating function
 
 ```math
-T(x)=\frac{x^\ell}{1-x-x^L}. \tag{12}
+T(x)=\frac{x^\ell}{1-x-x^L}. \qquad\text{(12)}
 ```
 
 For comparison, (6) alone gives
@@ -297,13 +297,13 @@ A nonempty run lift has at least one block of width $2(n+j)+3$.
 Its normalized output therefore has width at least
 
 ```math
-3n+2j+3. \tag{13}
+3n+2j+3. \qquad\text{(13)}
 ```
 
 The earlier unary insertions have normalized width
 
 ```math
-5n+4j+7. \tag{14}
+5n+4j+7. \qquad\text{(14)}
 ```
 
 Both strictly exceed $n$. For a bound $N$, only
@@ -320,8 +320,8 @@ If $\gamma+1$ increments every extension in the run-symbol sequence,
 then
 
 ```math
-\operatorname{Lift}_{\gamma}(\Phi(C))
-  =\Phi\bigl(\operatorname{Lift}_{\gamma+1}(C)\bigr). \tag{15}
+\mathrm{Lift}_{\gamma}(\Phi(C))
+  =\Phi\bigl(\mathrm{Lift}_{\gamma+1}(C)\bigr). \qquad\text{(15)}
 ```
 
 Indeed $\overline{MC0}=0\overline C M$. The phase-0 block of

@@ -77,7 +77,7 @@ The stationary next low first carry is $d$, and
 
 ```math
 S_k=b(1+d)-p-1-D_*.
-\tag{1}
+\qquad\text{(1)}
 ```
 
 The root never visits $C(0)$ or $B(b-1)$: their modular coordinates
@@ -106,7 +106,7 @@ Consequently the stationary pair and second sum $`U_*`$ obey
 d=0 & m\leq S_k\leq b-2 & b-1\leq U_*\leq2b-3\\
 d=1 & b\leq S_k\leq3m & 1\leq U_*\leq b-1.
 \end{array}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 Here $`U_*=2S_k+a+D_*-2bd`$. The only excluded extreme values in
@@ -122,7 +122,7 @@ high second carry by $h$. The actual raw state is
 
 ```math
 (a,d,e,h,p+h-f),
-\tag{3}
+\qquad\text{(3)}
 ```
 
 not necessarily the stationary raw state. To see (3), the first
@@ -157,7 +157,7 @@ Subtracting the stationary relation gives the exact equation
 ```math
 Y-S_k=2(x-S_k)+(D-D_*)+(h-f)
       -b(\gamma+E-1).
-\tag{4}
+\qquad\text{(4)}
 ```
 
 These equations use the summary of $I$ after the defect. Substituting
@@ -177,7 +177,7 @@ then $h=E$. Setting $Y=S_k$ in (4) yields
 
 ```math
 2(x-S_k)+(D-D_*)=(b-1)(E-f).
-\tag{5}
+\qquad\text{(5)}
 ```
 
 The right side is even, so $`D=D_*`$. Since $x\ne S_k$, equation
@@ -195,7 +195,7 @@ also gives the useful driven-doubling congruence
 
 ```math
 Y-S_k\equiv2(x-S_k)+(D-D_*)\pmod{b-1}.
-\tag{6}
+\qquad\text{(6)}
 ```
 
 The $Y$ here is the output at the **same column**, not the new first
@@ -236,7 +236,7 @@ equation forces $`F=1-D_*`$, after which
 
 ```math
 x=m+bd-a,\qquad x-S_k=m(d-a)-a+D_*.
-\tag{7}
+\qquad\text{(7)}
 ```
 
 All eight possibilities are as follows:

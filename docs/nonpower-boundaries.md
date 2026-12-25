@@ -50,7 +50,7 @@ Define the canonical word
 ```math
 \widehat P_{k,t}=[t,t]0^{k-1}
 [b-t-e,\ b-1-2t+be,\ b-1-t]
-(b-1)^{k-1}[t-1,t]. \tag{1}
+(b-1)^{k-1}[t-1,t]. \qquad\text{(1)}
 ```
 
 All digits in (1) belong to $`\{0,\ldots,b-1\}`$. For $e=0$
@@ -70,7 +70,7 @@ Consequently
 
 ```math
 \widehat P_{k,t}=tX+E,\qquad
-R_b(\widehat P_{k,t})=tX+eJ. \tag{2}
+R_b(\widehat P_{k,t})=tX+eJ. \qquad\text{(2)}
 ```
 
 This includes $`H_k=\widehat P_{k,b/2}`$ when $b$ is even.
@@ -81,7 +81,7 @@ T_b(\widehat P_{k,t})=
 \begin{cases}
 \widehat P_{k,2t},&2t<b,\\
 D_k+(2t-b)X,&2t\ge b.
-\end{cases} \tag{3}
+\end{cases} \qquad\text{(3)}
 ```
 
 Every word (1) is nonpalindromic: its second digit is $t$, whereas
@@ -103,7 +103,7 @@ Then
 \boxed{
 W_{k,u}=[1,u+1,u-1](b-1)^{k-1}
 [b-1-u-f,\ b-2-2u+bf,\ b-1-u]
-0^{k-1}[u,u].} \tag{4}
+0^{k-1}[u,u].} \qquad\text{(4)}
 ```
 
 The case $u=0$ is $D_k$ and must be kept separate: substituting
@@ -114,7 +114,7 @@ zero into (4) would create a negative digit in the initial triple.
 Expanding the polynomial gives
 
 ```math
-W_{k,u}=Cb^3(b+u)q^2-Cb(1+uC)q+uC. \tag{5}
+W_{k,u}=Cb^3(b+u)q^2-Cb(1+uC)q+uC. \qquad\text{(5)}
 ```
 
 The initial triple $`[1,u+1,u-1]`$ has value $C(b+u)-1$.
@@ -129,7 +129,7 @@ Comparison with (5) requires
 
 ```math
 M=b^3-C-uC^2
-  =b^3-ub^2-(2u+1)b-(u+1). \tag{6}
+  =b^3-ub^2-(2u+1)b-(u+1). \qquad\text{(6)}
 ```
 
 Borrowing once to normalize the last digit gives $b-1-u$ and leaves
@@ -145,7 +145,7 @@ The first and last digits of the central triple differ by $-f$.
 Its reversed value is therefore
 
 ```math
-M^{\mathrm{rev}}=M+f(b^2-1). \tag{7}
+M^{\mathrm{rev}}=M+f(b^2-1). \qquad\text{(7)}
 ```
 
 The reversed full word starts with $`[u,u]`$, then the zero run, the
@@ -161,7 +161,7 @@ R_b(W_{k,u})
  \bigl((b+f)(b^2-1)-uC^2\bigr)b^2q
  +C\bigl(ub-(b^2-1)\bigr).
 \end{aligned}
-\tag{8}
+\qquad\text{(8)}
 ```
 
 Adding (5) and (8) gives an exact continuation after the overshoot:
@@ -172,7 +172,7 @@ Adding (5) and (8) gives an exact continuation after the overshoot:
 T_b(W_{k,u})={}&Cb^3(b+uC)q^2\\
 &+\bigl[-Cb-uC^3b+b^2(b+f)(b^2-1)\bigr]q\\
 &+C^2\bigl(u-(b-1)\bigr).
-\end{aligned}} \tag{9}
+\end{aligned}} \qquad\text{(9)}
 ```
 
 There is no assumption that the three coefficients in (9) are themselves
@@ -201,7 +201,7 @@ T_b(Q_{k,t})=
 \begin{cases}
 Q_{k,2t},&2t<b,\\
 A_{k+1}+(2t-b)Y,&2t\ge b.
-\end{cases} \tag{10}
+\end{cases} \qquad\text{(10)}
 ```
 
 For $1\le u\le b-2$, let $`Z_{k,u}=A_{k+1}+uY`$. Its canonical
@@ -211,7 +211,7 @@ word is
 \boxed{
 Z_{k,u}=[1,u+1,u-1](b-1)^{k-1}
 [b-u-1,\ b-u-2,\ b-u-2,\ b-u]
-0^{k-1}[u,u].} \tag{11}
+0^{k-1}[u,u].} \qquad\text{(11)}
 ```
 
 The central block has value
@@ -231,7 +231,7 @@ The same concatenation calculation as in (8) gives
 ```math
 R_b(Z_{k,u})=uCb^5q^2+
  Cb^2\bigl(b^3-b-u(b^2+1)\bigr)q
- +C\bigl(ub-(b^2-1)\bigr), \tag{12}
+ +C\bigl(ub-(b^2-1)\bigr), \qquad\text{(12)}
 ```
 
 ```math
@@ -240,7 +240,7 @@ T_b(Z_{k,u})={}&Cb^4(b+uC)q^2\\
 &+C\bigl(b^5-b^3-b^2-ubC(b^2+1)\bigr)q\\
 &+C^2\bigl(u-(b-1)\bigr).
 \end{aligned}
-\tag{13}
+\qquad\text{(13)}
 ```
 
 These formulas describe what happens if a nonpower base reaches a D phase;
@@ -256,7 +256,7 @@ T_b^{m+1}(A_k)=
 \begin{cases}
 D_k,&b=2^m,\\
 W_{k,\,2^m-b},&b<2^m.
-\end{cases} \tag{14}
+\end{cases} \qquad\text{(14)}
 ```
 
 Thus the original doubling-and-reset mechanism closes exactly when the base
@@ -295,8 +295,8 @@ block of value $M$ and width four, and a suffix of value $V$ and width
 three satisfy
 
 ```math
-\operatorname{value}\bigl(L\,0^{k-2}\,M\,(b-1)^{k-2}\,V\bigr)
-=Lb^3q^2+(M+1)bq+V-b^3. \tag{15}
+\mathrm{value}\bigl(L\,0^{k-2}\,M\,(b-1)^{k-2}\,V\bigr)
+=Lb^3q^2+(M+1)bq+V-b^3. \qquad\text{(15)}
 ```
 
 Their values in the three rows are, respectively,
@@ -522,7 +522,7 @@ c=w-B+b(r+1).
 The elementary digit bounds give
 
 ```math
-(b-2)B+2b-1\le c\le bB-1. \tag{16}
+(b-2)B+2b-1\le c\le bB-1. \qquad\text{(16)}
 ```
 
 For the lower bound, use $w\ge b-1$ and
@@ -534,7 +534,7 @@ Appending the core to the prefix, then appending the zeros, gives
 
 ```math
 \mathcal A_{k,W}=((Cq-1)B+w)bq
-                =bBCq^2+b(w-B)q. \tag{17}
+                =bBCq^2+b(w-B)q. \qquad\text{(17)}
 ```
 
 In reverse order, the final zeros disappear numerically. The remaining word
@@ -548,14 +548,14 @@ R_b(\mathcal A_{k,W})=(rq+q-1)b^2+1
 Adding these equations proves
 
 ```math
-\boxed{T_b(\mathcal A_{k,W})=bBCq^2+bcq-(b^2-1).} \tag{18}
+\boxed{T_b(\mathcal A_{k,W})=bBCq^2+bcq-(b^2-1).} \qquad\text{(18)}
 ```
 
 Let V be the fixed-width word of length $\ell+2$ whose value is
 $bc-1$. The canonical full word in (18) is
 
 ```math
-\mathcal H_{k,W}=11\,0^{k-1}\,V\,(b-1)^{k-2}\,01. \tag{19}
+\mathcal H_{k,W}=11\,0^{k-1}\,V\,(b-1)^{k-2}\,01. \qquad\text{(19)}
 ```
 
 Indeed, concatenating the blocks gives
@@ -578,14 +578,14 @@ digit is one and its penultimate digit is zero.
 Let
 
 ```math
-v=\operatorname{rev}_{\ell+2}(bc-1),
+v=\mathrm{rev}_{\ell+2}(bc-1),
 ```
 
 where the subscript requires reversal of **all** $\ell+2$ digits,
 including leading zeros. Reversing (19) gives the word
 
 ```math
-10\,(b-1)^{k-2}\,\operatorname{rev}(V)\,0^{k-1}\,11.
+10\,(b-1)^{k-2}\,\mathrm{rev}(V)\,0^{k-1}\,11.
 ```
 
 The initial `10` followed by the maximum-digit run has value
@@ -597,7 +597,7 @@ R_b(\mathcal H_{k,W})
 &=\left[\left(C\frac q{b^2}-1\right)b^2B+v\right]
    \frac qb\,b^2+C\\
 &=bBCq^2+b(v-b^2B)q+C.
-\end{aligned} \tag{20}
+\end{aligned} \qquad\text{(20)}
 ```
 
 Combining (18) and (20) proves the arbitrary-core identity
@@ -606,7 +606,7 @@ Combining (18) and (20) proves the arbitrary-core identity
 \boxed{
 T_b^2(\mathcal A_{k,W})
 =2bBCq^2+b(c+v-b^2B)q-(b-2)(b+1).
-} \tag{21}
+} \qquad\text{(21)}
 ```
 
 No assumption about later steps or closure is used in this calculation.
@@ -616,7 +616,7 @@ No assumption about later steps or closure is used in this calculation.
 For $b\ge3$, the last digit in (21) is
 
 ```math
-T_b^2(\mathcal A_{k,W})\equiv2\pmod b. \tag{22}
+T_b^2(\mathcal A_{k,W})\equiv2\pmod b. \qquad\text{(22)}
 ```
 
 The number therefore cannot be any word of the form
@@ -630,7 +630,7 @@ necessary condition. Equation (17) applied to the new core has leading
 coefficient $b^{\ell'+1}C$, so (21) would require
 
 ```math
-b^{\ell'}=2B=2b^\ell. \tag{23}
+b^{\ell'}=2B=2b^\ell. \qquad\text{(23)}
 ```
 
 An integral power of the integer base equals two only for $b=2$, in

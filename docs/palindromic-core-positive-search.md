@@ -46,7 +46,7 @@ initial states have the closed forms
 C&=(q,b-1,1,1,1,0,0,1,1,0),\\
 A&=((q+1)/2,q-1,1,0,0,0,1,1,1,0),\\
 B&=((q+1)/2,q,1,0,0,1,1,1,1,0).
-\end{aligned} \tag{1}
+\end{aligned} \qquad\text{(1)}
 ```
 
 These are the previously derived symbolic boundary states evaluated
@@ -120,7 +120,7 @@ The final carry pair must swap, and the forward digit-difference lemma
 forces $`e'_L=e_R`$. Thus
 
 ```math
-h_L=h'_R,\qquad h_R=h'_L,\qquad e_R=e'_L. \tag{2}
+h_L=h'_R,\qquad h_R=h'_L,\qquad e_R=e'_L. \qquad\text{(2)}
 ```
 
 Write $M=b-1$ and set
@@ -139,7 +139,7 @@ d_R=\begin{cases}
 0,&v=M,\\
 d'_L,&0\le v\le b-2.
 \end{cases}}
- \tag{3}
+ \qquad\text{(3)}
 ```
 
 This is the reversed version of the forward forced $d'_L$ rule. At
@@ -149,7 +149,7 @@ moves $f_L$ outside the digit range for either bit $d_L$.
 Consequently $Z$ is unique. If $Z=M$, digit bounds further force
 
 ```math
-d_L=d'_L. \tag{4}
+d_L=d'_L. \qquad\text{(4)}
 ```
 
 Otherwise $d_L$ has at most the two candidate values zero and one.
@@ -166,7 +166,7 @@ z_L-z_R&=c_L-c'_R-b(c'_L-c_R).
 For each proposed $c_R$, parity fixes
 
 ```math
-c_L=(Z-c'_R+b(c'_L+c_R))\bmod2. \tag{5}
+c_L=(Z-c'_R+b(c'_L+c_R))\bmod2. \qquad\text{(5)}
 ```
 
 The base term can be omitted when $b$ is even. It must be retained
@@ -177,13 +177,13 @@ The digit-difference lemma fixes $`c_R=c'_L`$ unless $Z=M$.
 At $Z=M$, the only additional candidate is
 
 ```math
-c_R=1-c'_L,\quad\text{possible only if }c'_L\ne c'_R. \tag{6}
+c_R=1-c'_L,\quad\text{possible only if }c'_L\ne c'_R. \qquad\text{(6)}
 ```
 
 For each candidate $c_R$, recover
 
 ```math
-p=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-x. \tag{7}
+p=\frac{Z-c_L-c'_R+b(c'_L+c_R)}2-x. \qquad\text{(7)}
 ```
 
 Require $`p,z_L,z_R`$ to be digits. Then set
@@ -200,7 +200,7 @@ are forced:
 \boxed{
 e_L=(Y-e'_R)\bmod2,\qquad
 t=\frac{Y-e_L-e'_R}{2}+be_R-f_L.
-} \tag{8}
+} \qquad\text{(8)}
 ```
 
 Reconstruct $`f_L,y_L,y_R`$ from the column equations and retain the
@@ -262,7 +262,7 @@ They have no incoming edges by the source theorem. Every other vertex
 is reachable from them and must have at least one incoming edge, so
 
 ```math
-E_b\ge V_b-3. \tag{9}
+E_b\ge V_b-3. \qquad\text{(9)}
 ```
 
 The recorded aggregate counts satisfy exactly

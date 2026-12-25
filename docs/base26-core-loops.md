@@ -12,7 +12,7 @@ H_B = 6E700JBIPP      (width 10)
 For every integer $n\ge0$, both
 
 ```math
-W^{(A)}_n=H_A^n\,6E7,\qquad W^{(B)}_n=H_B^n\,6E7 \tag{1}
+W^{(A)}_n=H_A^n\,6E7,\qquad W^{(B)}_n=H_B^n\,6E7 \qquad\text{(1)}
 ```
 
 satisfy the exact two-core-map return $F(F(W))=PW0$, where the single
@@ -105,11 +105,11 @@ The high-label word is its corresponding $H$:
 | A | `E6PCA9C07` | `6E70C9ACP` |
 | B | `E6PPIBJ007` | `6E700JBIPP` |
 
-Writing $\operatorname{rev}(L)$ for reversal of these digit strings,
+Writing $\mathrm{rev}(L)$ for reversal of these digit strings,
 both satisfy the exact concatenation identity
 
 ```math
-6E\,\operatorname{rev}(L)=H\,6E. \tag{2}
+6E\,\mathrm{rev}(L)=H\,6E. \qquad\text{(2)}
 ```
 
 Now traverse any sequence of full loops $`i_1,\ldots,i_r`$, where each
@@ -119,7 +119,7 @@ traversal order. Applying (2) repeatedly gives
 
 ```math
 W=H_{i_1}\cdots H_{i_r}\,H_c\,
-       H_{i_r}\cdots H_{i_1}\,6E7, \tag{3}
+       H_{i_r}\cdots H_{i_1}\,6E7, \qquad\text{(3)}
 ```
 
 where $H_c$ is empty, $H_A$, or $H_B$ according to the chosen center.
@@ -150,7 +150,7 @@ F(W_n)&=(DGFD0JBIP)^nDGFD,\\
 Y_n&=(D373CJ54J)^nD373C,\\
 F(F(W_n))&=P\,W_n\,0.
 \end{aligned}
-\tag{4}
+\qquad\text{(4)}
 ```
 
 For the family with block $H_B$, they are
@@ -163,7 +163,7 @@ F(W_n)&=(DGFD0C9ACP)^nDGFD,\\
 Y_n&=(D373CCMIMD)^nD373C,\\
 F(F(W_n))&=P\,W_n\,0.
 \end{aligned}
-\tag{5}
+\qquad\text{(5)}
 ```
 
 Here $Z_n$ is the first central value $z$ and $Y_n$ is the second
@@ -185,14 +185,14 @@ If block $H$ has value $h$ and fixed tail $C$ has value $c$ and width
 $a$, then
 
 ```math
-\operatorname{val}(H^nC)=c+h26^aS_n. \tag{6}
+\mathrm{val}(H^nC)=c+h26^aS_n. \qquad\text{(6)}
 ```
 
 Its fixed-width reversal has value
 
 ```math
 R_a(c)t^n+R_L(h)S_n
-=R_a(c)+\bigl(R_a(c)(t-1)+R_L(h)\bigr)S_n. \tag{7}
+=R_a(c)+\bigl(R_a(c)(t-1)+R_L(h)\bigr)S_n. \qquad\text{(7)}
 ```
 
 Every term in a core-map equation is consequently affine in $S_n$;
@@ -204,8 +204,8 @@ two-coefficient identities and saves their exact values. For the final
 target, the coefficient pair is
 
 ```math
-\bigl(25\cdot26^4+26\operatorname{val}(6E7),\;
-       25\cdot26^4(t-1)+26^4\operatorname{val}(H)\bigr).
+\bigl(25\cdot26^4+26\mathrm{val}(6E7),\;
+       25\cdot26^4(t-1)+26^4\mathrm{val}(H)\bigr).
 ```
 
 This supplies a second all-$`n`$ arithmetic verification of (4)--(5).
@@ -224,7 +224,7 @@ maximum **digit** is also written `P` in the base-26 alphabet. For any
 returning core $W$ in (3), define
 
 ```math
-A_k(W)=U\,25^k\,W\,0^k\,V,\qquad k\ge1, \tag{8}
+A_k(W)=U\,25^k\,W\,0^k\,V,\qquad k\ge1, \qquad\text{(8)}
 ```
 
 where $25^k$ in this word notation means $k$ copies of digit 25.
@@ -237,7 +237,7 @@ A_k(W)&\longrightarrow P\,0^{k-1}\,Z\,25^{k-1}\,Q\\
 &\longrightarrow P\,0^{k-1}\,Y\,25^{k-1}\,Q\\
 &\longrightarrow A_{k+1}(W).
 \end{aligned}
-\tag{9}
+\qquad\text{(9)}
 ```
 
 Each arrow is one ordinary base-26 reverse-and-add operation. All even
@@ -265,7 +265,7 @@ For a width-$`\ell`$ core of value $w$, the even-phase polynomial is
 \qquad
 \mathcal A=(u+1)26^\ell c,\quad
 \mathcal B=(w-26^\ell)c,\quad
-\mathcal C=v>0. \tag{10}
+\mathcal C=v>0. \qquad\text{(10)}
 ```
 
 The two quantities $\mathcal C$ and $\mathcal B^2/\mathcal A$ are
@@ -274,13 +274,13 @@ Both families have degree two, so a polynomial parameter composition
 $q\mapsto26^tq^s$ could match them only with $s=1$.
 
 The reference odd phases have negative constant
-$\operatorname{val}(Q)-26^8=-106383366468$, and cannot match (10).
+$\mathrm{val}(Q)-26^8=-106383366468$, and cannot match (10).
 Its two even phases have cores `6E7` and `DGFD`, of widths 3 and 4.
 After cancelling the common positive factor $c/(u+1)$ from
 $\mathcal B^2/\mathcal A$, their invariants are
 
 ```math
-J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}<26^\ell\le26^4. \tag{11}
+J(w,\ell)=\frac{(26^\ell-w)^2}{26^\ell}<26^\ell\le26^4. \qquad\text{(11)}
 ```
 
 Every nonempty block sequence in (3) gives $\ell\ge12$ and a core
@@ -288,7 +288,7 @@ starting with digit 6. Hence
 
 ```math
 w<7\cdot26^{\ell-1},\qquad
-J(w,\ell)>19^2\cdot26^{\ell-2}>26^4. \tag{12}
+J(w,\ell)>19^2\cdot26^{\ell-2}>26^4. \qquad\text{(12)}
 ```
 
 Equations (11)--(12) exclude matching either reference even phase. Thus

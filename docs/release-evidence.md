@@ -8,7 +8,7 @@ Evidence reviewed on 19 December 2026 against revision
 `45c0a7e1795537237495476398fbc65dc23498c8`. This is an AI-assisted research
 note for human review. It makes no claim of priority or peer review.
 
-Let $`T_b(n)=n+\operatorname{rev}_b(n)`$ on positive integers. Reverse
+Let $`T_b(n)=n+\mathrm{rev}_b(n)`$ on positive integers. Reverse
 the canonical base-$`b`$ digits, allowing leading zeros in the reversal.
 The results below use the strict test from time zero. They also
 imply avoidance at positive times under [VanLandingham's

@@ -28,13 +28,13 @@ No full interior carry graph is expanded in this work.
 The upper potential $P_U$ gives, on every endpoint transition $u\to v$,
 
 ```math
-\rho(u,v)=1-2\delta+P_U(u)-P_U(v)\ge0. \tag{1}
+\rho(u,v)=1-2\delta+P_U(u)-P_U(v)\ge0. \qquad\text{(1)}
 ```
 
 For a closed walk of period $p$ and growth $g$,
 
 ```math
-\sum\rho=p-2g. \tag{2}
+\sum\rho=p-2g. \qquad\text{(2)}
 ```
 
 When $g=p/2$, the right side is zero. Every summand is nonnegative, so
@@ -117,7 +117,7 @@ Their concatenation is therefore
 
 ```math
 \boxed{W(a,t)=0(01)^a\,0(01)^t\,11,
-       \quad a\in\{0,1\},\ t\ge0.} \tag{3}
+       \quad a\in\{0,1\},\ t\ge0.} \qquad\text{(3)}
 ```
 
 Every permitted pair $(a,t)$ has a path in the displayed transition
@@ -147,21 +147,21 @@ An atom contributes half-length $2+a+t$. For a list of $m$ atoms, the
 period-twenty constraint is
 
 ```math
-\sum_{i=1}^m(2+a_i+t_i)=10,\qquad1\le m\le5. \tag{4}
+\sum_{i=1}^m(2+a_i+t_i)=10,\qquad1\le m\le5. \qquad\text{(4)}
 ```
 
 For one atom, the generating function in half-length is
 
 ```math
 A(z)=\sum_{a=0}^1\sum_{t\ge0}z^{2+a+t}
-    =\frac{z^2(1+z)}{1-z}. \tag{5}
+    =\frac{z^2(1+z)}{1-z}. \qquad\text{(5)}
 ```
 
 Nonempty ordered lists have generating function
 
 ```math
 \frac{A(z)}{1-A(z)}
- =\frac{z^2+z^3}{1-z-z^2-z^3}. \tag{6}
+ =\frac{z^2+z^3}{1-z-z^2-z^3}. \qquad\text{(6)}
 ```
 
 For a fixed number $m$ of atoms, choose the $r$ positions with $a_i=1$
@@ -170,7 +170,7 @@ $t_i$. This gives
 
 ```math
 \#_m=\sum_{r=0}^{\min(m,10-2m)}
- \binom mr\binom{9-m-r}{m-1}. \tag{7}
+ \binom mr\binom{9-m-r}{m-1}. \qquad\text{(7)}
 ```
 
 The exact counts are:
@@ -223,7 +223,7 @@ walk $`(x_i,y_i)`$ with high-carry labels $h_i'$, define
 
 ```math
 c_i'=\left\lfloor\frac{x_i+y_i}{6}\right\rfloor,
-\qquad O_i=x_i+y_i+h_i'-6\delta_i. \tag{8}
+\qquad O_i=x_i+y_i+h_i'-6\delta_i. \qquad\text{(8)}
 ```
 
 The initial exterior state of the radial automaton has incoming low

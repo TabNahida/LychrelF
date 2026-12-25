@@ -39,11 +39,11 @@ Choose a minimum-width phase `X_0` of a cycle and put `m=width(X_0)`.
 The half-rate theorem applied from that phase gives
 
 ```math
-\operatorname{width}(X_j)\le
+\mathrm{width}(X_j)\le
 \begin{cases}
 m+1,&j\text{ odd},\\
 m+2,&j>0\text{ even}.
-\end{cases} \tag{1}
+\end{cases} \qquad\text{(1)}
 ```
 
 All cycle widths are at least m. If step j absorbs `a_j` pairs, its
@@ -55,7 +55,7 @@ moving up for zero absorption and down for one absorption.
 Every first-return excursion from level zero has absorption word
 
 ```math
-01\quad\text{or}\quad 00(10)^r11,\qquad r\ge0. \tag{2}
+01\quad\text{or}\quad 00(10)^r11,\qquad r\ge0. \qquad\text{(2)}
 ```
 
 Indeed, after the first upward step a return can happen immediately.
@@ -73,7 +73,7 @@ removing the leading one has width `n-1`. The frozen arbitrary-period
 cycle middle of width n has
 
 ```math
-M\equiv2^n\pmod3. \tag{3}
+M\equiv2^n\pmod3. \qquad\text{(3)}
 ```
 
 For completeness, the core residue is `(-1)^(n-1)`. Adding its leading
@@ -92,7 +92,7 @@ Equation (3) becomes `u=(-1)^n+1 (mod 3)`: residue two for even n,
 residue zero for odd n. Counting this progression exactly gives
 
 ```math
-C_n=\frac{2^{n-2}-(-1)^n}{3}. \tag{4}
+C_n=\frac{2^{n-2}-(-1)^n}{3}. \qquad\text{(4)}
 ```
 
 In a cycle based at minimum width m, every odd-time phase has width
@@ -101,7 +101,7 @@ cycle are distinct words. Exactly half the P phases therefore occupy
 distinct members of this `C_(m+1)`-element candidate set, proving
 
 ```math
-\boxed{P\le2C_{m+1}=\frac{2(2^{m-1}+(-1)^m)}3.} \tag{5}
+\boxed{P\le2C_{m+1}=\frac{2(2^{m-1}+(-1)^m)}3.} \qquad\text{(5)}
 ```
 
 This is a necessary upper bound, not a claim that every checksum candidate
@@ -115,7 +115,7 @@ There is a useful reduction that avoids width changes when studying a
 cycle. Define the partial map
 
 ```math
-T_q(X)=E^{-1}(W^2(X)),\qquad |X|=q, \tag{6}
+T_q(X)=E^{-1}(W^2(X)),\qquad |X|=q, \qquad\text{(6)}
 ```
 
 requiring both waits and one removable E pair. Its output has width q.
@@ -153,7 +153,7 @@ For a core x of fixed width ell, let
 
 ```math
 z=x+2R_\ell(x)+1-2^\ell,\qquad
-F(x)=z+R_{\ell+1}(z)+1, \tag{7}
+F(x)=z+R_{\ell+1}(z)+1, \qquad\text{(7)}
 ```
 
 with both z and F fitting width `ell+1`. The established conjugacy is
@@ -161,7 +161,7 @@ with both z and F fitting width `ell+1`. The established conjugacy is
 Every normalized six-wait return is therefore represented by
 
 ```math
-F^6(X)=E^3(X). \tag{8}
+F^6(X)=E^3(X). \qquad\text{(8)}
 ```
 
 The existing [long-core transducer](long-core-returns.md) recognizes (8)
@@ -195,7 +195,7 @@ z_l=a_j+h_j+c_l-2c'_l,\quad z_h=a_j+h_j+c'_h-2c_h,
 ```
 ```math
 a_{j+1}=z_l+z_h+d_l-2d'_l,\quad
-H'_{j+1}=z_l+z_h+d'_h-2d_h. \tag{9}
+H'_{j+1}=z_l+z_h+d'_h-2d_h. \qquad\text{(9)}
 ```
 
 Every displayed digit must be binary. The high carries are independently
@@ -229,7 +229,7 @@ algebraically by iterating `F^2(X)=E(X)` three times and commuting padding.
 Therefore
 
 ```math
-\boxed{\{X:F^6(X)=E^3(X)\}=\{X:F^2(X)=E(X)\}}. \tag{10}
+\boxed{\{X:F^6(X)=E^3(X)\}=\{X:F^2(X)=E(X)\}}. \qquad\text{(10)}
 ```
 
 Equation (10) excludes primitive normalized waiting period six. The

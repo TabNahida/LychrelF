@@ -102,8 +102,8 @@ For every successful report, the audit checks all three exact equations
 for the returned phase:
 
 ```math
-A_{\rm return}=b^{2g}A_s,\qquad
-B_{\rm return}=b^gB_s,\qquad C_{\rm return}=C_s,
+A_{\mathrm{return}}=b^{2g}A_s,\qquad
+B_{\mathrm{return}}=b^gB_s,\qquad C_{\mathrm{return}}=C_s,
 ```
 
 with $`g>0`$. It follows the actual integers through every prefix and cycle

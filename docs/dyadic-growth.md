@@ -89,7 +89,7 @@ overflow, whose reset has first sum $c$.
 $`c<2^m`$. The exceptional overflow giving $c=b$ is impossible.
 Since $S=b+c-1$, the interval hypotheses give
 ```math
-P-2^{j+1}<S,\qquad S+1+2^j<P. \tag{1}
+P-2^{j+1}<S,\qquad S+1+2^j<P. \qquad\text{(1)}
 ```
 Each ordinary step appends a bit in binary, hence
 $`a2^t\le S<(a+1)2^t`$. If $t\le j+1$ this would give
@@ -122,7 +122,7 @@ F(a)=m\,\mathbf1_{a\ge2^m}+2\,\mathbf1_{a\ge2^{m+1}}.
 ```
 We claim
 ```math
-2(t+1)+F(a)\le2D-m+F(c). \tag{2}
+2(t+1)+F(a)\le2D-m+F(c). \qquad\text{(2)}
 ```
 
 For $a\ge2^{m+1}$ take $k=m+1$. For $`2^m\le a<2^{m+1}`$

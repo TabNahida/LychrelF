@@ -23,7 +23,7 @@ $(0,0,1,0,0)$ or $(0,0,1,1,1)$, with unrestricted terminal
 carry state. Define
 
 ```math
-A_0=\{T\},\qquad A_{d+1}=\operatorname{Pre}(A_d)\setminus\{T\}.
+A_0=\{T\},\qquad A_{d+1}=\mathrm{Pre}(A_d)\setminus\{T\}.
 ```
 
 Membership in $A_d$ means that a length-$`d`$ path reaches the
@@ -128,14 +128,14 @@ The following table records complete layers, not sampled words.
 For each base, the entire fixed-prefix language at this length contains
 exactly two words: $T$, and $R$ obtained by replacing its last
 pair by $b-1$. The word $R$ is absent from all twelve avoiding
-layers. The target belongs to $\operatorname{Pre}(A_0)$, but not
-to $\operatorname{Pre}(A_d)$ for $1\le d\le11$. The latter
+layers. The target belongs to $\mathrm{Pre}(A_0)$, but not
+to $\mathrm{Pre}(A_d)$ for $1\le d\le11$. The latter
 is only a bounded absence of leave-and-return paths in bases 51, 147,
 and 515; the complete base-five graph proves it at every depth there.
 
 For bases 147 and 515, let $`U=A_1\cup\cdots\cup A_{12}`$.
 Starting with $C_0=U$, repeatedly compute
-$`C_{j+1}=C_j\cap\operatorname{Pre}(C_j)`$. These languages become
+$`C_{j+1}=C_j\cap\mathrm{Pre}(C_j)`$. These languages become
 empty after exactly twelve passes. Consequently the induced graph on
 $U$ has no cycle. The union sizes are 69,918,335 and 469,089,279,
 respectively. Both sets of twelve avoiding layers are pairwise

@@ -48,7 +48,7 @@ overflow $\delta$ has nonnegative integer reduced cost
 On a closed walk of length twenty-four and growth ten,
 
 ```math
-\sum\rho=24-2\cdot10=4. \tag{1}
+\sum\rho=24-2\cdot10=4. \qquad\text{(1)}
 ```
 
 Thus at most four edges can have positive cost. Retaining only zero-cost
@@ -70,13 +70,13 @@ and use the recurrence
 ```math
 R_{\ell+1,c}(u,v)=
 \bigvee_{u\xrightarrow{\rho}w,\ \rho\le c}
-R_{\ell,c-\rho}(w,v). \tag{2}
+R_{\ell,c-\rho}(w,v). \qquad\text{(2)}
 ```
 
 An edge $e:u\to v$ belongs to a required closed walk if and only if
 
 ```math
-R_{23,4-\rho(e)}(v,u)=1. \tag{3}
+R_{23,4-\rho(e)}(v,u)=1. \qquad\text{(3)}
 ```
 
 The algorithm stores the destination sets as integer bitsets and tracks
@@ -134,7 +134,7 @@ The exact block transition is
 ```math
 X'=B\bmod M,\qquad
 Y'=\begin{cases}S,&\delta=0,\\\lfloor S/6\rfloor,&\delta=1.\end{cases}
- \tag{4}
+ \qquad\text{(4)}
 ```
 
 The carry remains a label even when both carry choices produce the same
@@ -155,7 +155,7 @@ To lift a width-$`m-1`$ state $(x,y)$, enumerate all thirty-six pairs
 If the new high carry is $h$, the projected high carry is
 
 ```math
-\widehat h=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \tag{5}
+\widehat h=\left\lfloor\frac{u+v+h}{6}\right\rfloor. \qquad\text{(5)}
 ```
 
 It is not generally equal to $h$. Retain a lifted edge only if its
@@ -189,14 +189,14 @@ width $m$, and $k$ sufficiently large. An edge (4) gives the exact
 uniform-bulk transition
 
 ```math
-Y\,d^k\,X\longmapsto Y'\,(d')^{k+\delta}\,X' \tag{6}
+Y\,d^k\,X\longmapsto Y'\,(d')^{k+\delta}\,X' \qquad\text{(6)}
 ```
 
 if and only if
 
 ```math
 \boxed{\left\lfloor B/M\right\rfloor=h=c,
-\qquad \delta=0\ \text{or}\ S\bmod6=d'.} \tag{7}
+\qquad \delta=0\ \text{or}\ S\bmod6=d'.} \qquad\text{(7)}
 ```
 
 To prove necessity, the carry from the low block into the first bulk

@@ -4,7 +4,7 @@
 
 This supplement extends the local proof and source archives. All times
 refer to ordinary integer reverse-and-add in the indicated base. Put
-$`T_b(n)=n+\operatorname{rev}_b(n)`$ and
+$`T_b(n)=n+\mathrm{rev}_b(n)`$ and
 $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$. The input $A_b$ is never palindromic.
 Let $a$ denote the number of additions needed to reach $A_b$ from a
 positive ancestor. In defining ancestry, continue after any palindrome.

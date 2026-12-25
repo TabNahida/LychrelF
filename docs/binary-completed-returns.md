@@ -49,7 +49,7 @@ inserted leading middle bit is `(H_0+h) mod 2`.
 inserted middle bit equals `h`, so the new middle is exactly
 
 ```math
-U+hC=T,\qquad m'=m+1. \tag{1}
+U+hC=T,\qquad m'=m+1. \qquad\text{(1)}
 ```
 
 Thus a free visible carry must be absorbed into the full middle sum;
@@ -122,14 +122,14 @@ At `K`, write its leading-one middle as `M=1W`. If `W` has value
 `x`, width `ell`, and `b=2^ell`, then `M=b+x`, `m=ell+1`. Set
 
 ```math
-z=x+2R_\ell(x)+1-b. \tag{2}
+z=x+2R_\ell(x)+1-b. \qquad\text{(2)}
 ```
 
 If `z<0`, the first prescribed high carry fails and the trajectory
 leaves the waiting/reset interface. Otherwise `0<=z<2b`, and put
 
 ```math
-f=z+R_{\ell+1}(z)+1. \tag{3}
+f=z+R_{\ell+1}(z)+1. \qquad\text{(3)}
 ```
 
 If `f<2b`, the actual pair is a waiting loop. Its next middle is
@@ -138,14 +138,14 @@ This is the existing exact raw-core conjugacy. If `f>=2b`, the pair
 instead resets to `J=(0,96)` with
 
 ```math
-r=f-2b,\qquad n=\ell+2. \tag{4}
+r=f-2b,\qquad n=\ell+2. \qquad\text{(4)}
 ```
 
 For every such actual reset, the frozen endpoint argument gives
 `r` even and `r<2^(n-2)`. Define
 
 ```math
-q=r+R_n(r),\qquad t=q+R_n(q). \tag{5}
+q=r+R_n(r),\qquad t=q+R_n(q). \qquad\text{(5)}
 ```
 
 The recovery first reaches `(3,96)` with middle `q` of width `n`,

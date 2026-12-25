@@ -42,7 +42,7 @@ For `n=0`, its only input and output are zero. Set
 ```math
 C_n(x)=2^n-1-x,\qquad
 A(x,n)=(x+R_n(x),n+1).
-\tag{1}
+\qquad\text{(1)}
 ```
 
 The natural sum `A` always increases the recorded width, even when its
@@ -57,7 +57,7 @@ Z0&x+R_n(x)&n&x+R_n(x)<2^n\\
 L1&x+R_n(x)+1-2^n&n&x+R_n(x)+1\ge2^n\\
 P1&2^n+x+R_n(x)+1&n+1&x+R_n(x)+1<2^n.
 \end{array}
-\tag{2}
+\qquad\text{(2)}
 ```
 
 The high carry of a phase with low incoming carry `alpha` is
@@ -69,7 +69,7 @@ Two reversal identities used below follow directly from digit positions:
 ```math
 R_{n+2r}(2^r x)=2^r R_n(x),\qquad
 R_{n+r+s}(2^r x)=2^s R_n(x).
-\tag{3}
+\qquad\text{(3)}
 ```
 
 The second formula views the word as `s` leading zeroes, an `n`-bit
@@ -90,7 +90,7 @@ F&=E+R_{w+5}(E) &&\text{at width }w+6,\\
 G&=F+R_{w+6}(F) &&\text{at width }w+7,\\
 H&=G+R_{w+7}(G) &&\text{at width }w+8.
 \end{aligned}
-\tag{4}
+\qquad\text{(4)}
 ```
 
 The first two `F0` operations commute with the three symmetric zero
@@ -100,7 +100,7 @@ zeroes when `D` uses its full stated width. Thus
 
 ```math
 R_{w+8}(8D)=4R_{w+3}(D).
-\tag{5}
+\qquad\text{(5)}
 ```
 
 Phase 3 gives `4E` at width `w+9`, where
@@ -110,7 +110,7 @@ gives `4G+1` at width `w+11`. Finally,
 
 ```math
 R_{w+11}(4G+1)=2^{w+10}+4R_{w+7}(G),
-\tag{6}
+\qquad\text{(6)}
 ```
 
 so phase 6 gives
@@ -118,7 +118,7 @@ so phase 6 gives
 ```math
 M_7=2^{w+10}+4H+1
 \quad\text{at width }m=w+11.
-\tag{7}
+\qquad\text{(7)}
 ```
 
 The word in (7) is exactly **`1 H 01`**. Each of the first six raw
@@ -133,14 +133,14 @@ For any `n`-bit word `D`, reversal commutes with complement. Therefore
 
 ```math
 C_{n+1}\bigl(F1(C_n(D))\bigr)=D+R_n(D).
-\tag{8}
+\qquad\text{(8)}
 ```
 
 Thus complement conjugates `F1` to `F0`. Similarly,
 
 ```math
 C_n\bigl(L1(C_n(D))\bigr)=D+R_n(D),
-\tag{9}
+\qquad\text{(9)}
 ```
 
 and the domain of the left side is exactly `D+R_n(D)<2^n`, the domain
@@ -150,9 +150,9 @@ their domains.
 The complement of (7) is `0 complement(H) 10`. Put
 
 ```math
-X=\operatorname{complement}(H)\,1,
+X=\mathrm{complement}(H)\,1,
 \qquad \ell=m-2=w+9.
-\tag{10}
+\qquad\text{(10)}
 ```
 
 Here concatenation with the final `1` is a word operation: `X` has
@@ -168,8 +168,8 @@ It therefore succeeds automatically. Its output width remains
 
 ```math
 D_{13}=2X_6
-\quad\text{at width }\operatorname{width}(X_6)+1.
-\tag{11}
+\quad\text{at width }\mathrm{width}(X_6)+1.
+\qquad\text{(11)}
 ```
 
 Unlike the preceding symmetric padding, (11) is simply `X_6`
@@ -188,7 +188,7 @@ Since `X` is odd, the word
 
 ```math
 Z=X_4
-\tag{12}
+\qquad\text{(12)}
 ```
 
 has positive width and endpoints not both zero. Equation (11) can be
@@ -205,7 +205,7 @@ On the complement side, the original phases 13 through 16 become
 
 ```math
 2^{n+1}-2-S.
-\tag{13}
+\qquad\text{(13)}
 ```
 
 It has high carry zero precisely when
@@ -214,7 +214,7 @@ It has high carry zero precisely when
 2^{n+1}-2-S<2^n
 \iff S\ge2^n-1
 \iff S+1\ge2^n.
-\tag{14}
+\qquad\text{(14)}
 ```
 
 The final inequality is exactly the domain of `L1` on the complement
@@ -259,7 +259,7 @@ There are sixteen initial states:
 c=128,\quad d=128+\sum_{t\in G}h_t2^t,\quad
 k=\sum_{t\in G}h_t2^t,\quad l=0,
 \qquad h_t\in\{0,1\}.
-\tag{15}
+\qquad\text{(15)}
 ```
 
 At each radial row choose its input low/high digits `(a_0,z_0)`.
@@ -275,7 +275,7 @@ d'_t&=q_t,\\
 z_{t+1}&=\begin{cases}k_t,&t\in G,\\y_t,&t\notin G,\end{cases}\\
 k'_t&=\begin{cases}y_t,&t\in G,\\0,&t\notin G.\end{cases}
 \end{aligned}
-\tag{16}
+\qquad\text{(16)}
 ```
 
 At phase 2, appending a zero shifts low digits by one place while
@@ -283,7 +283,7 @@ preserving the high digits' distances from the high end. Its rule is
 
 ```math
 a_3=l,\qquad z_3=z_2,\qquad l'=a_2.
-\tag{17}
+\qquad\text{(17)}
 ```
 
 The last output pair is free: there is no temporal cycle condition.
@@ -300,7 +300,7 @@ T=x+R_r(x)+c_t,
 \quad \lfloor T/2^r\rfloor=d_t,
 \quad x'=(T\bmod2^r)+\boldsymbol{1}_{t\in G}k_t2^r,
 \quad r'=r+\boldsymbol{1}_{t\in G}.
-\tag{18}
+\qquad\text{(18)}
 ```
 
 Failure of the carry equality rejects the center. At the append phase,
@@ -308,7 +308,7 @@ the center instead updates as
 
 ```math
 x'=2x+l,\qquad r'=r+1.
-\tag{19}
+\qquad\text{(19)}
 ```
 
 The digit `l` is the next appended low digit already supplied by the

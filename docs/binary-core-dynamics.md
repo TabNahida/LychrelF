@@ -16,9 +16,9 @@ Lychrel number.
 
 Words are written most significant digit first. Word exponents denote
 repetition, including an empty word when the exponent is zero. Let
-$\operatorname{rev}_{\ell}(w)$ reverse exactly $\ell$ bits, retaining
+$\mathrm{rev}_{\ell}(w)$ reverse exactly $\ell$ bits, retaining
 leading zeros when defining the reversed word. For example,
-$\operatorname{rev}_4(1)=8$ and $\operatorname{rev}_5(1)=16$.
+$\mathrm{rev}_4(1)=8$ and $\mathrm{rev}_5(1)=16$.
 
 For a word $W$ of length $\ell$, with value $w$, define
 
@@ -28,7 +28,7 @@ A_k(W)=10\,1^k\,W\,0^{k+1},\qquad k\ge2.
 
 The core may begin with zero or one; its stated width is part of its
 identity. Initially we require that its final bit is one, so $w$ is odd.
-Write $B=2^\ell$, $q=2^k$, and $r=\operatorname{rev}_{\ell}(w)$.
+Write $B=2^\ell$, $q=2^k$, and $r=\mathrm{rev}_{\ell}(w)$.
 Concatenating the blocks gives
 
 ```math
@@ -66,7 +66,7 @@ T_2(A_k(W))=6Bq^2+2cq-3.
 Let $V$ be the width-$`(\ell+2)`$ word representing $2c-1$, and put
 
 ```math
-v=\operatorname{rev}_{\ell+2}(2c-1).
+v=\mathrm{rev}_{\ell+2}(2c-1).
 ```
 
 There is a concrete valid binary expansion of the first successor:
@@ -81,7 +81,7 @@ $6Bq^2+2cq-3$. No carry assertion is being inferred from a sample.
 Reversing this word gives
 
 ```math
-R_2(H_k(W))=10\,1^{k-2}\,V^{\rm rev}\,0^{k-1}\,11.
+R_2(H_k(W))=10\,1^{k-2}\,V^{\mathrm{rev}}\,0^{k-1}\,11.
 ```
 
 The leading block `10` followed by $k-2$ ones has value $3q/4-1$.
@@ -101,8 +101,8 @@ T_2^2(A_k(W))
 Define the finite core map
 
 ```math
-\boxed{\ F_\ell(w)=c+\operatorname{rev}_{\ell+2}(2c-1)-2B,\quad
-c=w-B+2\operatorname{rev}_{\ell}(w)+2.\ }
+\boxed{\ F_\ell(w)=c+\mathrm{rev}_{\ell+2}(2c-1)-2B,\quad
+c=w-B+2\mathrm{rev}_{\ell}(w)+2.\ }
 ```
 
 If $`0\le F_\ell(w)<2B`$, let $W'$ be its width-$`(\ell+1)`$ word.
@@ -191,7 +191,7 @@ The first central word and its reversal are
 \begin{aligned}
 V&=000(110)^m101,& |V|&=3m+6,\\
 2c-1&=(48p-13)/7,\\
-V^{\rm rev}&=101(011)^m000,\\
+V^{\mathrm{rev}}&=101(011)^m000,\\
 v&=(304p-24)/7.
 \end{aligned}
 ```
@@ -216,7 +216,7 @@ The second central word and its reversal are
 \begin{aligned}
 V'&=1000(100)^m001,& |V'|&=3m+7,\\
 2c'-1&=(480p-25)/7,\\
-(V')^{\rm rev}&=100(001)^m0001,\\
+(V')^{\mathrm{rev}}&=100(001)^m0001,\\
 v'&=(464p-9)/7.
 \end{aligned}
 ```
@@ -284,11 +284,11 @@ Put $p=2^s$. The needed quantities are
 | $w$ | $16p^2+12p-3$ |
 | $r$ | $48p^2-12p+2$ |
 | $c$ | $48p^2-12p+3$ |
-| $v=\operatorname{rev}_{\ell+2}(2c-1)$ | $160p^2+24p-6$ |
+| $v=\mathrm{rev}_{\ell+2}(2c-1)$ | $160p^2+24p-6$ |
 | $f=c+v-2B$ | $80p^2+12p-3=B+w$ |
-| $r'=\operatorname{rev}_{\ell+1}(f)$ | $96p^2-24p+5$ |
+| $r'=\mathrm{rev}_{\ell+1}(f)$ | $96p^2-24p+5$ |
 | $c'=f-2B+2r'+2$ | $144p^2-36p+9$ |
-| $v'=\operatorname{rev}_{\ell+3}(2c'-1)$ | $272p^2+60p-15$ |
+| $v'=\mathrm{rev}_{\ell+3}(2c'-1)$ | $272p^2+60p-15$ |
 | $c'+v'-4B$ | $160p^2+24p-6=2B+2w$ |
 
 To verify the two nontrivial reversals without an unstated carry argument,
@@ -318,11 +318,11 @@ Again put $p=2^s$. Now
 | $w$ | $8p^2+6p-3$ |
 | $r$ | $24p^2-12p+2$ |
 | $c$ | $24p^2-18p+3$ |
-| $v=\operatorname{rev}_{\ell+2}(2c-1)$ | $80p^2+30p-6$ |
+| $v=\mathrm{rev}_{\ell+2}(2c-1)$ | $80p^2+30p-6$ |
 | $f=c+v-2B$ | $40p^2+12p-3$ |
-| $r'=\operatorname{rev}_{\ell+1}(f)$ | $48p^2-12p+5$ |
+| $r'=\mathrm{rev}_{\ell+1}(f)$ | $48p^2-12p+5$ |
 | $c'=f-2B+2r'+2$ | $72p^2-12p+9$ |
-| $v'=\operatorname{rev}_{\ell+3}(2c'-1)$ | $136p^2+24p-15$ |
+| $v'=\mathrm{rev}_{\ell+3}(2c'-1)$ | $136p^2+24p-15$ |
 | $c'+v'-4B$ | $80p^2+12p-6=2B+2w$ |
 
 The corresponding valid central words are

@@ -56,14 +56,14 @@ with
 
 ```math
 C_0=-1,\quad C_1=56727,\qquad
-D_0=51326,\quad D_1=849838. \tag{1}
+D_0=51326,\quad D_1=849838. \qquad\text{(1)}
 ```
 
 The frozen proof establishes the all-index necessary condition
 
 ```math
 b\in\mathbb Z\text{ and }C_nb+D_n=0
-\quad\Longrightarrow\quad C_n\in\{-1,55\}. \tag{2}
+\quad\Longrightarrow\quad C_n\in\{-1,55\}. \qquad\text{(2)}
 ```
 
 For context, $C_n\equiv7\pmod8$ makes it odd and nonzero, so an
@@ -96,7 +96,7 @@ makes the first-coordinate residues repeat as $18,12,8$ for every
 nonnegative index. Since $55\equiv17\pmod{19}$,
 
 ```math
-\boxed{C_n\ne55\quad\text{for every }n\ge0.} \tag{3}
+\boxed{C_n\ne55\quad\text{for every }n\ge0.} \qquad\text{(3)}
 ```
 
 This uses the actual initial-state orbit. It does not require or claim
@@ -116,7 +116,7 @@ entry is $-1\equiv16\pmod{17}$. Thus
 
 ```math
 C_n=-1\quad\Longrightarrow\quad n=8k\text{ for some }k\ge0.
- \tag{4}
+ \qquad\text{(4)}
 ```
 
 This modulus also has a stronger matrix identity, obtained by exact
@@ -129,7 +129,7 @@ T^8=
 ```
 
 ```math
-B=\begin{pmatrix}3071&1561\\-24976&-7856\end{pmatrix}. \tag{5}
+B=\begin{pmatrix}3071&1561\\-24976&-7856\end{pmatrix}. \qquad\text{(5)}
 ```
 
 Let $\ell=(1,0)$ and $v_0=(-1,56727)^T$. The required first-order
@@ -137,7 +137,7 @@ coefficient is
 
 ```math
 \ell Bv_0=-3071+1561\cdot56727
-=88547776\equiv12\pmod{17}. \tag{6}
+=88547776\equiv12\pmod{17}. \qquad\text{(6)}
 ```
 
 Its nonzero residue supplies the all-index step that a finite
@@ -151,7 +151,7 @@ vector with $\ell Bv\not\equiv0\pmod p$. For every positive integer
 $k$,
 
 ```math
-v_p\!\left(\ell(S^k-I)v\right)=1+v_p(k). \tag{7}
+v_p\!\left(\ell(S^k-I)v\right)=1+v_p(k). \qquad\text{(7)}
 ```
 
 Here $v_p(a)$ for a nonzero integer $a$ is the exponent of $p$ in
@@ -161,7 +161,7 @@ in (7) is nonzero, so no valuation of zero is taken.
 **Proof.** First prove by induction on $r\ge0$ that
 
 ```math
-S^{p^r}=I+p^{r+1}B_r,\qquad B_r\equiv B\pmod p. \tag{8}
+S^{p^r}=I+p^{r+1}B_r,\qquad B_r\equiv B\pmod p. \qquad\text{(8)}
 ```
 
 For $r=0$, take $B_0=B$. If (8) holds, the binomial theorem applies
@@ -210,7 +210,7 @@ Equations (6)--(7) therefore prove the exact formula
 
 ```math
 \boxed{v_{17}(C_{8k}+1)=1+v_{17}(k)
-\quad\text{for every }k>0.} \tag{9}
+\quad\text{for every }k>0.} \qquad\text{(9)}
 ```
 
 In particular $C_{8k}+1\ne0$ for every positive $k$. Combined with
@@ -218,7 +218,7 @@ In particular $C_{8k}+1\ne0$ for every positive $k$. Combined with
 
 ```math
 \boxed{C_n=-1\quad\Longleftrightarrow\quad n=0
-\quad(n\ge0).} \tag{10}
+\quad(n\ge0).} \qquad\text{(10)}
 ```
 
 Equations (2), (3), and (10) settle the complete integer-center

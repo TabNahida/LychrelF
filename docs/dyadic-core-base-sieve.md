@@ -36,7 +36,7 @@ where every intermediate quantity has the required digit width and
 `R_j` reverses exactly j digits, including zero padding. We study
 
 ```math
-F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw.\tag{1}
+F_{b,\ell+1}(F_{b,\ell}(w))=(b-1)b^{\ell+1}+bw.\qquad\text{(1)}
 ```
 
 The [universal base argument](core-base-arithmetic.md) proves that (1)
@@ -69,7 +69,7 @@ different states can obscure a finite numeric cycle.
 On a singleton domain only, replace
 
 ```math
-p(b),t(b)\quad\text{by}\quad p(\beta),t(\beta).\tag{2}
+p(b),t(b)\quad\text{by}\quad p(\beta),t(\beta).\qquad\text{(2)}
 ```
 
 These are stored as constant affine functions with the same domain
@@ -118,7 +118,7 @@ For an odd center the necessary carry equalities are `c_L=c_R` and
 equation is
 
 ```math
-4t-p+2e_L+h_L-b(2e_R+h_R)=0.\tag{3}
+4t-p+2e_L+h_L-b(2e_R+h_R)=0.\qquad\text{(3)}
 ```
 
 Even centers require the incoming/outgoing carry swaps, equal e and h
@@ -146,7 +146,7 @@ exactly two permitted lifts modulo 768, by coprimality of 3 and 256.
 Thus, if C(X) counts bases at most X admitting (1),
 
 ```math
-C(X)\le\frac{68}{768}X+O(1)=\frac{17}{192}X+O(1).\tag{4}
+C(X)\le\frac{68}{768}X+O(1)=\frac{17}{192}X+O(1).\qquad\text{(4)}
 ```
 
 In particular the upper asymptotic density is at most 17/192. No

@@ -1,5 +1,7 @@
 # Results and proof guide
 
+**English** · [简体中文](results.zh-CN.md)
+
 [Project](../README.md) · [Documentation](README.md) · [Verification](verified/README.md)
 
 Start with the [index by base](bases.md) for the examples found by
