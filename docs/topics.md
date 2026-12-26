@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 562 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 563 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -13,7 +13,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
-4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (32)
+4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (33)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (13)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (32)
@@ -89,6 +89,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A Lychrel number in base five](quinary.md) | [一个五进制利克瑞尔数](quinary.zh-CN.md) |
 | [Counting base-five trajectories that never meet](quinary-orbits.md) | [五进制中永不相遇的轨道有多少条](quinary-orbits.zh-CN.md) |
 | [How many base-five starts merge in one addition?](quinary-fibers.md) | [五进制中有多少个起点会在第一步汇合？](quinary-fibers.zh-CN.md) |
+| [The full ancestry of a 1,598-digit quinary target](quinary-basin.md) | [一个 1,598 位五进制目标的全部祖先](quinary-basin.zh-CN.md) |
 | [Palindromic Lychrel numbers in base five](quinary-palindromes.md) | [五进制利克瑞尔数的起点可以是回文](quinary-palindromes.zh-CN.md) |
 | [Counting disjoint Lychrel trajectories in base nine](nine-word.md) | [九进制下互不相交的利克瑞尔轨道计数](nine-word.zh-CN.md) |
 | [From one paired return to exponentially many disjoint trajectories](switch-codes.md) | [从一次成对返回构造指数多条互不相交的轨道](switch-codes.zh-CN.md) |

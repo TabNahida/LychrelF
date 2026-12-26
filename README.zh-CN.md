@@ -10,23 +10,24 @@
 
 ## 一个五进制利克瑞尔数
 
-**★ Tab Ye · LychrelF。** **从 1,595 位起，每种长度**都有五进制利克瑞尔数。
-取[这个 1,595 位的数](results/quinary_short.txt)，记为 $u$。
+**★ Tab Ye · LychrelF。** **从 1,590 位起，每种长度**都有五进制利克瑞尔数。
+取[这个 1,590 位的数](results/quinary_span.txt)，记为 $u$。
 把[第一行的 1,622 个数码](results/quinary_digits.txt)切成长度为 623、376、623 的三段 $X,M,Y$。
 在两个切口分别插入 $k$ 个四和 $k$ 个零，所得数记为 $W_5(k)$。记进制 $b$ 下的一次反转相加为 $T_b$。
 
 ```math
 W_5(k)=X\,4^k M\,0^k Y,\qquad
-T_5^{58}(u)=W_5(0),\qquad T_5^{22}(W_5(k))=W_5(k+5).
+T_5^{69}(u)=W_5(0),\qquad T_5^{22}(W_5(k))=W_5(k+5).
 ```
 
-前 58 次相加都避开了回文。此后无论 $k$ 多大，每个相位在最外六对数码中总有一对不同。
-可用[一段 Python 短程序复核证明](docs/quinary.zh-CN.md)，也可直接看 [Lean 定理](formal/QuinaryShort.lean#L15)。
+前 69 次相加都避开了回文。此后无论 $k$ 多大，每个相位在最外六对数码中总有一对不同。
+可用[一段 Python 短程序复核证明](docs/quinary.zh-CN.md)，也可直接看 [Lean 定理](formal/QuinarySpan.lean#L15)。
 这条轨道[首次达到各个位数的步数](docs/quinary.zh-CN.md#2-位数步数和结论范围)已经精确确定。五进制的全局最小值仍然未知。
 
 | 五进制中统计什么？ | 结果 |
 |---|---|
-| 不限位数和步数，能在正步到达 $T_5(u)$ 的[起点](docs/quinary-fibers.zh-CN.md)有多少个？ | 恰有 $2^{525}3^{205}5^{153}$ 个，超过 $6.2\times10^{362}$。它们都是没有前驱的 1,595 位严格利克瑞尔数，且只需一步就到达。 |
+| [另一个 1,592 位的数](results/quinary_earlier.txt)在第 14 步到达的[目标的全部祖先](docs/quinary-basin.zh-CN.md) | 仅 1,592 位就超过 $5.74\times10^{569}$ 个。全部正步祖先都在 1,592 至 1,597 位之间，至多 14 步到达。 |
+| [此前的 1,595 位实例](results/quinary_short.txt)对应的[一步汇合](docs/quinary-fibers.zh-CN.md) | 它的第一步结果恰有 $2^{525}3^{205}5^{153}$ 个正步祖先，都是自身没有前驱的严格利克瑞尔数。 |
 | 不超过 $X$ 的[起点数](docs/paired-preimages.zh-CN.md) | 对充分大的 $X$，即使只数[没有前驱的起点](docs/root-images.zh-CN.md)，也至少有某个正常数乘以 $X^{0.8039}$ 个。它们第一次相加的不同结果至少有某个正常数乘以 $X^{0.4827}$ 个。 |
 | [永不相交的轨道数](docs/quinary-orbits.zh-CN.md) | 3,000 位起点至少给出 **100,017,707,001,094** 条，已有 Lean 证明。合并十二条路径的独立有限证书把下界提高到 **100,017,707,237,414** 条。 |
 | 以后再也不会产生回文的[回文起点](docs/quinary-palindromes.zh-CN.md) | 有 1,619、1,706、2,542 位的实例，还覆盖从 1,729 位起的每种长度。 |
@@ -142,6 +143,9 @@ python3 -B -I scripts/single_census.py
 python3 -B -I scripts/return_nine.py
 python3 -B -I scripts/quinary.py
 python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_earlier.py
+python3 -B -I scripts/quinary_span.py
+python3 -B -I scripts/quinary_basin.py --small --audit
 python3 -B -I scripts/quinary_fibers.py
 python3 -B -I scripts/quinary_entrance.py
 python3 -B -I scripts/quinary_palindromes.py

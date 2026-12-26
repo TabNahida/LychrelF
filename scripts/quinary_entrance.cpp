@@ -59,6 +59,9 @@ struct Nodes {
 };
 struct Profiles {
     int budget;
+    // Centers allow padding on both sides. The separate complete-numeral
+    // mode requires canonical input and output at the outermost cut.
+    bool full = false;
     vector<int> sizes;
     int width;
     Id root = 0;
@@ -108,7 +111,7 @@ struct Profiles {
     void initial(const string &u, int growth, int a, int c) {
         int h = growth ? u[0] - '0' - a : -a;
         vector<int> sums;
-        if (h < 0 || h > 1)
+        if (h < 0 || h > 1 || (full && h != growth))
             return;
         for (int j = 0; j < width / 2; ++j) {
             int x = u[u.size() - 1 - j] - '0', y = u[growth + j] - '0';
@@ -117,7 +120,7 @@ struct Profiles {
                 z += b;
             h = y + b * h - z;
             c = (z + c) / b;
-            if (h < 0 || h > 1 || z < 0 || z > 2 * b - 2)
+            if (h < 0 || h > 1 || z < 0 || z > 2 * b - 2 || (full && !j && !z))
                 return;
             sums.push_back(z);
         }
@@ -127,6 +130,8 @@ struct Profiles {
             if (z < 0 || z > 2 * b - 2 || z % 2)
                 return;
             z /= 2;
+            if (full && width == 1 && !z)
+                return;
         } else if (c != h)
             return;
         root = save({1u << z});
@@ -151,7 +156,8 @@ struct Profiles {
         } else if (n == 1) {
             for (int d = 0; d < b; ++d) {
                 int t = 2 * d + a * b + c;
-                if (t < 0 || t >= b * scale)
+                if (t < 0 || t >= b * scale ||
+                    (full && width == 1 && (!d || (scale == b && t < b))))
                     continue;
                 if (scale == 1) {
                     if ((row[0] >> t) & 1)
@@ -169,6 +175,10 @@ struct Profiles {
                 const auto &z = moves[scale][a + 1][c][sum];
                 for (int j = 0; j < z.count; j++) {
                     auto [aa, cc, q] = z.edges[j];
+                    // A leading overflow is exactly one. Here a=c=0
+                    // at the root, so the leading output is (q-aa)/scale.
+                    if (full && n == width && (!q || (scale == b && q - aa != b)))
+                        continue;
                     Id child = extend(later, row[i] >> 4, aa, cc, scale, n - 2);
                     if (child)
                         result.push_back((child << 4) | q);
@@ -192,7 +202,7 @@ struct Profiles {
         Id v = root;
         while (nodes[v].size() > 1) {
             Id edge = nodes[v][1];
-            int sum = edge & 15, d = std::max(0, sum - b + 1);
+            int sum = edge & 15, d = std::max(int(full && high.empty()), sum - b + 1);
             high += char('0' + d);
             low += char('0' + sum - d);
             v = edge >> 4;
@@ -268,6 +278,70 @@ void expand() {
     if (std::cin >> word)
         throw std::invalid_argument("extra expansion data");
 }
+
+// Stream two branches in order (same width, then one digit shorter).
+// A zero width means that branch is empty. Nonempty branches export the
+// lossless postorder DAG for arbitrary-precision counting, then their
+// children. A limit raises an error and never closes the stream normally.
+void emit(const Id *data, size_t n) {
+    std::cout.write(reinterpret_cast<const char *>(data), n * sizeof(Id));
+    if (!std::cout)
+        throw std::runtime_error("DAG output failed");
+}
+void basin(const string &target, int depth = 0, const Profiles *later = nullptr) {
+    if (depth > 2048)
+        throw std::runtime_error("depth limit, no decision");
+    int w = later ? later->width : int(target.size());
+    for (int g : {0, 1}) {
+        Profiles p(w - g);
+        p.full = true;
+        if (p.width > 0) {
+            if (later)
+                p.prepend(*later, g ? b : 1, 0, 0);
+            else
+                p.initial(target, g, 0, 0);
+        }
+        if (!p.root) {
+            const Id end = 0;
+            emit(&end, 1);
+            continue;
+        }
+        const Id header[] = {Id(p.width), p.root, Id(p.nodes.size()), Id(p.nodes.raw.size())};
+        emit(header, 4);
+        emit(p.nodes.off.data(), p.nodes.off.size());
+        emit(p.nodes.raw.data(), p.nodes.raw.size());
+        basin(target, depth + 1, &p);
+    }
+}
+
+// Follow a specified history with unrestricted ends. As in --expand, a
+// positive per-width budget discards continuations. Recheck every witness.
+void history() {
+    string word, bits;
+    int budget;
+    if (!(std::cin >> word >> bits >> budget) || word.size() > 4096 || word[0] == '0' ||
+        word.find_first_not_of("01234") != string::npos || bits.size() > 4096 ||
+        bits.find_first_not_of("01") != string::npos || budget <= 0)
+        throw std::invalid_argument("invalid history");
+    int w = word.size();
+    Profiles r(0);
+    for (size_t i = 0; i < bits.size(); ++i) {
+        int g = bits[i] - '0';
+        w -= g;
+        if (w <= 0)
+            throw std::invalid_argument("nonpositive input width");
+        Profiles p(w, budget);
+        p.full = true;
+        if (i)
+            p.prepend(r, g ? b : 1, 0, 0);
+        else
+            p.initial(word, g, 0, 0);
+        if (!p.root)
+            throw std::runtime_error("lost history at depth " + std::to_string(i + 1));
+        r = std::move(p);
+    }
+    std::cout << r.example() << '\n';
+}
 } // namespace
 
 int main(int argc, char **argv) try {
@@ -276,8 +350,24 @@ int main(int argc, char **argv) try {
         expand();
         return 0;
     }
+    if (argc == 2 && string(argv[1]) == "--history") {
+        history();
+        return 0;
+    }
+    if (argc == 2 && string(argv[1]) == "--basin") {
+        string target;
+        while (std::cin >> target) {
+            if (target.size() > 4096 || target[0] == '0' ||
+                target.find_first_not_of("01234") != string::npos)
+                throw std::invalid_argument("positive quinary target required");
+            basin(target);
+        }
+        if (!std::cin.eof())
+            throw std::invalid_argument("invalid target stream");
+        return 0;
+    }
     if (argc != 1)
-        throw std::invalid_argument("usage: quinary_entrance [--expand]");
+        throw std::invalid_argument("usage: quinary_entrance [--expand|--history|--basin]");
     string bits, carries, word;
     int phase, depth;
     while (std::cin >> bits) {

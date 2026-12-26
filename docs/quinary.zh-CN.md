@@ -2,9 +2,9 @@
 
 [English](quinary.md) · **简体中文** · [专题索引](topics.zh-CN.md)
 
-**★ Tab Ye · LychrelF。** 从 **1,595 位起，每一种长度**都有五进制利克瑞尔数。
-这些数从初值开始就永不出现回文。[这个 1,595 位实例](../results/quinary_short.txt)
-经过 58 次反转相加就进入一个形式简单的无穷族。五进制利克瑞尔数最少需要多少位，仍是开放问题。
+**★ Tab Ye · LychrelF。** 从 **1,590 位起，每一种长度**都有五进制利克瑞尔数。
+这些数从初值开始就永不出现回文。[这个 1,590 位实例](../results/quinary_span.txt)
+经过 69 次反转相加就进入一个形式简单的无穷族。五进制利克瑞尔数最少需要多少位，仍是开放问题。
 
 ## 1. 用两行数字核对证明
 
@@ -34,7 +34,7 @@ $a_i(z-1)/4$ 和 $(4-a_i)(z-1)/4$。拼接下一段时，前面的数值乘上�
 
 **每一相**最外面的六对对称位中至少有一对不同。它们都在插入区之外，首位也始终非零。
 由归纳可知，每一步都是无前导零的正规表示，并且不会成为回文。
-对[更短的起点](../results/quinary_short.txt)直接做 58 次加法，检查沿途无回文且到达 $W(0)$，证明就完成了。
+对[更短的起点](../results/quinary_span.txt)直接做 69 次加法，检查沿途无回文且到达 $W(0)$，证明就完成了。
 
 在仓库根目录用 Python 3 运行下面这段代码即可核对。它不依赖搜索程序、证明助手或第三方包。
 
@@ -54,10 +54,10 @@ def digits(name):
     assert s and s[0] != "0" and set(s) <= set("01234")
     return s
 
-u = digits("short")
+u = digits("span")
 v = [digits("digits")]
-assert (len(u), len(v[0])) == (1595, 1622)
-for _ in range(58):
+assert (len(u), len(v[0])) == (1590, 1622)
+for _ in range(69):
     assert u != u[::-1]
     u = step(u)
 assert u == v[0]
@@ -79,17 +79,19 @@ print("OK")
 
 ## 2. 位数、步数和结论范围
 
-这条轨道从 1,595 位起覆盖每一种长度。令 $D=1595+10q+r$，其中 $q\ge0$ 且 $0\le r<10$。
-它**首次**达到 $D$ 位的时刻恰为第 $22q+t_r$ 步。
+首次达到 1,590 至 1,593 位分别在第 0、3、5、7 步。
+令 $D=1594+10q+r$，其中 $q\ge0$ 且 $0\le r<10$。
+首次达到 $D$ 位的步数是 $22q+t_r$。
 
 | $r$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| $t_r$ | 0 | 2 | 3 | 6 | 10 | 12 | 13 | 14 | 17 | 20 |
+| $t_r$ | 9 | 11 | 13 | 14 | 17 | 21 | 23 | 24 | 25 | 28 |
 
-例如，第 12 步首次达到 1,600 位，第 58 步首次达到 1,622 位。记第 $t$ 步的位数为 $d(t)$。
-从第 58 步起，返回恒等式给出 $d(t+22)=d(t)+10$。更早的步数需要另外核对。
-[Lean 证明](../formal/QuinaryTimes.lean)检查了第 0 至 79 步的位数，逐一比较前 58 对，再用归纳法证明首次到达公式。
-这里从第零步起就有规律的是位数。数码本身只需在第 58 步进入给定的返回族。
+例如，这条轨道第 23 步首次达到 1,600 位，第 69 步首次达到 1,622 位。
+它的位数 $d(t)$ 对所有 $t\ge7$ 满足 $d(t+22)=d(t)+10$。
+这个起始步数不能提前，在 $t=6$ 时增长了 11 位。
+[Lean](../formal/QuinarySpanTimes.lean)检查前 91 个位数，用返回公式处理此后的无限部分，再用归纳法证明首次到达时间。
+[1,592 位的另一条轨道](quinary-basin.zh-CN.md)有不同的时间表。
 
 **为什么更大的位数都会出现？** 对任意进制 $b$，取 $b\le 2^k$。
 只要一次加法没有增位，首尾数码之和就小于 $b$。它是新数的个位数码，新首位数码至少与它一样大。
@@ -106,10 +108,12 @@ print("OK")
 [前驱计数](paired-preimages.zh-CN.md)则允许汇合，给出不超过 $X$ 的不同利克瑞尔数的下界，
 其增长快于 $X^{4/5}$。
 
-在正步到达[第一次相加所得的数](quinary-fibers.zh-CN.md)的正整数恰有 $2^{525}3^{205}5^{153}$ 个。
+在正步到达[此前 1,595 位起点第一次相加所得的数](quinary-fibers.zh-CN.md)的正整数恰有 $2^{525}3^{205}5^{153}$ 个。
 它们都是 1,595 位的严格利克瑞尔数，只需一步就到达，并且自身没有前驱。
 
 ## 3. 复现结果
+
+新起点已有 [69 步证明](../formal/QuinarySpan.lean)和[双内核报告](../results/quinary_span_lean.json)。[逆向构造](quinary-basin.zh-CN.md)给出了几条轨道汇合的位置。
 
 [1,595 位起点](../results/quinary_short.txt)附有 [58 步证明](../formal/QuinaryShort.lean)、[整数复算结果](../results/quinary_short.json)和[双内核报告](../results/quinary_short_lean.json)。
 [第一份 Lean 证明](../formal/Quinary.lean)覆盖全部八族。
@@ -122,9 +126,11 @@ python3 -B -I scripts/quinary.py
 python3 -B -I scripts/quinary_loop.py
 python3 -B -I scripts/quinary_entrance.py
 python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_span.py
 xmake quinary_entrance
 python3 -B -I scripts/quinary_entrance.py --search
 python3 -B -I scripts/quinary_short.py --search
+python3 -B -I scripts/quinary_span.py --search
 ```
 
 给任一 Python 命令加 `--lean` 可重新编译并复验对应证明。

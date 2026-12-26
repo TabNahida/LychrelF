@@ -3,9 +3,9 @@
 **English** · [简体中文](quinary.zh-CN.md) · [Topic index](topics.md)
 
 **★ Tab Ye · LychrelF.** There is a base-five Lychrel number of
-**every length from 1,595 digits on**. Each avoids palindromes even
+**every length from 1,590 digits on**. Each avoids palindromes even
 when the starting number is tested. The
-[1,595-digit example](../results/quinary_short.txt) takes 58
+[1,590-digit example](../results/quinary_span.txt) takes 69
 additions to reach a particularly simple infinite family. The
 minimum possible length of a base-five Lychrel number is open.
 
@@ -45,8 +45,8 @@ Equality at $k=0,1,2$ proves all 22 equations identically.
 In **every phase** one of the first six opposite pairs disagrees.
 All six are outside the insertions. The leading digit also stays
 nonzero. Induction gives canonical, nonpalindromic words forever.
-The [shorter seed](../results/quinary_short.txt) supplies the
-last piece. Direct addition verifies its first 58 steps and the
+The [shorter seed](../results/quinary_span.txt) supplies the
+last piece. Direct addition verifies its first 69 steps and the
 arrival at $W(0)$.
 
 The following check runs from the repository root with Python 3.
@@ -68,10 +68,10 @@ def digits(name):
     assert s and s[0] != "0" and set(s) <= set("01234")
     return s
 
-u = digits("short")
+u = digits("span")
 v = [digits("digits")]
-assert (len(u), len(v[0])) == (1595, 1622)
-for _ in range(58):
+assert (len(u), len(v[0])) == (1590, 1622)
+for _ in range(69):
     assert u != u[::-1]
     u = step(u)
 assert u == v[0]
@@ -93,22 +93,20 @@ print("OK")
 
 ## 2. Lengths, step counts and the scope of the result
 
-The 1,595-digit seed gives every length from there on. Write
-$D=1595+10q+r$ with $q\ge0$ and $0\le r<10$. Its **first**
+The first visits to lengths 1,590 through 1,593 occur at steps 0, 3, 5 and 7.
+For $D=1594+10q+r$ with $q\ge0$ and $0\le r<10$, the first
 visit to length $D$ occurs at step $22q+t_r$.
 
 | $r$ | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| $t_r$ | 0 | 2 | 3 | 6 | 10 | 12 | 13 | 14 | 17 | 20 |
+| $t_r$ | 9 | 11 | 13 | 14 | 17 | 21 | 23 | 24 | 25 | 28 |
 
-For example the first 1,600-digit value occurs at step 12, and the
-first 1,622-digit value at step 58. Write $d(t)$ for the length at time $t$.
-From step 58 onward the return formula implies $d(t+22)=d(t)+10$.
-For the earlier times one must actually check that the same equality
-holds. [Lean](../formal/QuinaryTimes.lean) checks widths at steps 0 through
-79, compares all 58 early pairs, then proves the formula for the first
-time by induction. This periodicity concerns lengths. The digits only
-have to enter the specified family at step 58.
+For instance the seed first has 1,600 digits after 23 steps and 1,622 digits
+after 69 steps. Its length $d(t)$ satisfies $d(t+22)=d(t)+10$ for every
+$t\ge7$. This threshold is sharp. At $t=6$ the gain is 11.
+[Lean](../formal/QuinarySpanTimes.lean) checks the first 91 widths,
+uses the return for the infinite tail, then proves the first times by induction.
+The [1,592-digit orbit](quinary-basin.md) has a different schedule.
 
 **Why larger lengths always occur.** In any base $b$, suppose $b\le 2^k$.
 As long as an addition does not increase the length, the sum of the first
@@ -134,11 +132,14 @@ never meet, even with different iteration counts. The
 [preimage counts](paired-preimages.md) allow merging. They give
 more than order $X^{4/5}$ distinct Lychrel numbers up to $X$.
 
-Exactly $2^{525}3^{205}5^{153}$ positive integers reach [the first output](quinary-fibers.md)
+Exactly $2^{525}3^{205}5^{153}$ positive integers reach [the first output of the earlier 1,595-digit seed](quinary-fibers.md)
 in a positive number of steps. All of them are 1,595-digit strict Lychrel numbers.
 They reach the target in one step and have no predecessors themselves.
 
 ## 3. Reproduce the results
+
+The [69-step proof](../formal/QuinarySpan.lean) and [dual-kernel report](../results/quinary_span_lean.json) cover the new start.
+The [inverse construction](quinary-basin.md) explains where it joins the other orbits.
 
 The [1,595-digit seed](../results/quinary_short.txt) has a
 [58-step proof](../formal/QuinaryShort.lean), an [integer replay](../results/quinary_short.json)
@@ -156,9 +157,11 @@ python3 -B -I scripts/quinary.py
 python3 -B -I scripts/quinary_loop.py
 python3 -B -I scripts/quinary_entrance.py
 python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_span.py
 xmake quinary_entrance
 python3 -B -I scripts/quinary_entrance.py --search
 python3 -B -I scripts/quinary_short.py --search
+python3 -B -I scripts/quinary_span.py --search
 ```
 
 Add `--lean` to any Python command to rebuild and replay the
