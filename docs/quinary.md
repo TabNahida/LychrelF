@@ -134,9 +134,9 @@ never meet, even with different iteration counts. The
 [preimage counts](paired-preimages.md) allow merging. They give
 more than order $X^{4/5}$ distinct Lychrel numbers up to $X$.
 
-At 1,595 digits alone, [the first addition](quinary-fibers.md)
-has exactly $2^{525}3^{205}5^{153}$ preimages of this length.
-All of them are strict Lychrel numbers.
+Exactly $2^{525}3^{205}5^{153}$ positive integers reach [the first output](quinary-fibers.md)
+in a positive number of steps. All of them are 1,595-digit strict Lychrel numbers.
+They reach the target in one step and have no predecessors themselves.
 
 ## 3. Reproduce the results
 

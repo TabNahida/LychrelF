@@ -1,4 +1,4 @@
-"""Count and index one-step preimages of 80 consecutive base-five targets."""
+"""Classify all ancestors of the first target and count 80 one-step fibers."""
 from __future__ import annotations
 
 import argparse
@@ -17,8 +17,10 @@ REPORT = ROOT/"results/quinary_fibers.json"
 SOURCE = ROOT/"formal/QuinaryFibers.lean"
 LEAN = ROOT/"results/quinary_fibers_lean.json"
 COUNT = 2**525 * 3**205 * 5**153
-KEYS = ["ImagePairs.unique", "ImagePairs.enumerate", "ImagePairs.fiber",
-        "QuinaryFibers.exact", "QuinaryFibers.lower"]
+KEYS = ["QuinaryRoots.roots", "OrbitResidue.residue", "OrbitResidue.limit",
+        "ImagePairs.unique", "ImagePairs.enumerate", "ImagePairs.fiber",
+        "QuinaryFibers.exact", "QuinaryFibers.lower", "QuinaryRoots.bounds",
+        "QuinaryRoots.sourceWidth", "QuinaryRoots.depth", "QuinaryRoots.odd"]
 
 
 def inverse(y, width):
@@ -85,9 +87,16 @@ def record():
     check(rows[0]["count"] == COUNT and COUNT > 62*10**361, "first count")
     check(list(counts) == list(range(short.WIDTH, entry["target_length"]+10)), "gap")
     check(all(w >= COUNT * 5**max(0, (d-1621)//2) for d, w in counts.items()), "uniform bound")
-    sums, center = inverse(step(5, first), len(first))
+    output = step(5, first)
+    sums, center = inverse(output, len(first))
     check(len(center) == 1 and center[0] == 3 and sums[0] == 2, "boundary values")
+    target = int(short.text(output), 5)
+    check(2*5**1594 <= target < 5**1595 and target % 4 == 2, "ancestry conditions")
+    check((sum(sums)+center[0]) % 2 == 1, "odd preimages")
     return dict(base=5, first_count=COUNT, total_by_width={str(d): w for d, w in counts.items()},
+                first_target=dict(width=1595, leading_digit=output[0], mod4=target % 4,
+                                  proper_ancestor_widths=[1595], positive_times=[1],
+                                  proper_ancestors=COUNT, including_target=COUNT+1),
                 repeat_from=1622, shift=10, factor=3125, rows=rows), sums
 
 
@@ -159,7 +168,7 @@ def main():
         modules = (*short.q.paired.replay.MODULES, "RunInvariant", "RunMarker", "Quinary",
                    "PowerBases", "PowerAncestors", "PowerCount", "EvenEntrance",
                    "PositiveSteps", "PalEntrance", "MiddleDigits", "WidthRay",
-                   "QuinaryShort", "ImagePairs", "QuinaryFibers")
+                   "QuinaryShort", "ImagePairs", "QuinaryFibers", "OrbitResidue", "QuinaryRoots")
         with TemporaryDirectory() as folder:
             report = proof_replay.verify(args.keep or Path(folder), modules, KEYS)
         store(LEAN, report, args.write)

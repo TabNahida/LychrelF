@@ -32,7 +32,7 @@ is known exactly for this orbit. The global minimum is open.
 
 | What is counted in base 5? | Result |
 |---|---|
-| [1,595-digit inputs](docs/quinary-fibers.md) that reach $T_5(u)$ in one addition | Exactly $2^{525}3^{205}5^{153}$, more than $6.2\times10^{362}$. All are strict Lychrel numbers. |
+| [All positive integers](docs/quinary-fibers.md) that ever reach $T_5(u)$ in a positive number of steps | Exactly $2^{525}3^{205}5^{153}$, more than $6.2\times10^{362}$. All are 1,595-digit strict Lychrel numbers with no predecessor. They arrive in one step. |
 | [Starting integers](docs/paired-preimages.md) up to $X$ | At least a constant times $X^{0.8039}$ for sufficiently large $X$. Different starts may merge. |
 | [Trajectories that never meet](docs/quinary-orbits.md) | At 3,000 digits, **100,017,707,001,094** by a Lean proof. Twelve paths and a separate finite certificate raise the bound to **100,017,707,237,414**. |
 | [Starting palindromes](docs/quinary-palindromes.md) that never produce another palindrome | Examples of 1,619, 1,706 and 2,542 digits, and every length from 1,729 on. |

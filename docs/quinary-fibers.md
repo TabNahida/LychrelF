@@ -3,18 +3,33 @@
 **English** · [简体中文](quinary-fibers.zh-CN.md) · [Topic index](topics.md)
 
 **★ Tab Ye · LychrelF.** Let $u$ be the [1,595-digit seed](../results/quinary_short.txt)
-and let $T$ be base-five reverse-and-add. The number of 1,595-digit
-positive integers $x$ satisfying $T(x)=T(u)$ is exactly
+and let $T$ be base-five reverse-and-add. How many positive integers can reach
+$y=T(u)$ after **any positive number of additions**? With no restriction on
+time or input width, the exact answer is
 
 ```math
 N=2^{525}\,3^{205}\,5^{153}>6.2\times10^{362}.
 ```
 
-Every one of them avoids palindromes from time zero.
-[Lean checks the exact count](../formal/QuinaryFibers.lean), including
-the converse that there are no further inputs of that width for this target.
-This is one set of starts with a shared future. For the different question of how
-many paths can stay separate forever, see [disjoint trajectories](quinary-orbits.md).
+All of these starts have 1,595 digits. Each is odd, has no predecessor and
+avoids palindromes from time zero. Every one reaches $y$ in **one step**.
+Including $y$ itself brings the count to $N+1$. These paths share their future.
+For paths that never meet, see [disjoint trajectories](quinary-orbits.md).
+
+**Why can we rule out every other time and width?** The leading digit of
+$y$ is 2. Both a shorter input and its reversal would be less than $5^{1594}$.
+An input with more than 1,595 digits would already exceed $y$.
+Moreover, reversing digits preserves the residue modulo $b-1$. In any base,
+
+```math
+T_b^t(x)\equiv 2^t x \pmod{b-1}.
+```
+
+In base five, $y$ leaves remainder 2 modulo 4. Every first-step input
+must therefore be odd. Every second or later output is divisible by 4,
+so no earlier generation is possible. The [general congruence](../formal/OrbitResidue.lean)
+and [complete ancestor theorem](../formal/QuinaryRoots.lean) combine with
+the [fixed-width enumeration](../formal/QuinaryFibers.lean) below.
 
 ## 1. Why the output fixes every opposite sum
 

@@ -53,6 +53,21 @@ class QuinaryTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 fibers.unrank(sums, (3,), invalid)
 
+    def test_all_proper_ancestors_are_odd_and_one_step_away(self):
+        first = short.DIGITS.read_text().strip()
+        target = int(first, 5) + int(first[::-1], 5)
+        self.assertTrue(2*5**1594 <= target < 5**1595)
+        self.assertEqual(target % 4, 2)
+        report, sums = fibers.record()
+        ancestor = report["first_target"]
+        self.assertEqual(ancestor["proper_ancestor_widths"], [1595])
+        self.assertEqual(ancestor["positive_times"], [1])
+        self.assertEqual(ancestor["including_target"], fibers.COUNT+1)
+        for i in (0, 1, 10**125, fibers.COUNT-1):
+            x = fibers.unrank(sums, (3,), i)
+            self.assertEqual(total(x) % 2, 1)
+            self.assertEqual(total(x)+total(x[::-1]), target)
+
     def test_short_start_and_first_times(self):
         seed = short.DIGITS.read_text().strip()
         report = short.verify(seed)
