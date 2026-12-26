@@ -66,6 +66,7 @@ class PublicDocsTests(unittest.TestCase):
     def test_translated_examples(self):
         for stem in ("README", "docs/README", "docs/results", "docs/bases", "docs/commands",
                      "docs/positive-steps", "docs/ternary-lychrel", "docs/native-search",
+                     "docs/related-research",
                      "docs/verified/README"):
             with self.subTest(page=stem):
                 en, zh = (ROOT / (stem + ext) for ext in (".md", ".zh-CN.md"))
@@ -81,9 +82,25 @@ class PublicDocsTests(unittest.TestCase):
         self.assertEqual(len(en), 222)
         self.assertEqual(en, zh)
 
+    def test_research_overviews(self):
+        # The two editions use different heading slugs but cite the same evidence.
+        def references(text):
+            links = re.findall(r"\]\(([^)#]+)(?:#[^)]*)?\)", text)
+            return Counter(url.replace(".zh-CN.md", ".md") for url in links)
+
+        for stem in ("README", "docs/related-research"):
+            with self.subTest(page=stem):
+                en, zh = ((ROOT / (stem + ext)).read_text(encoding="utf-8")
+                          for ext in (".md", ".zh-CN.md"))
+                self.assertEqual(references(en), references(zh))
+                self.assertEqual(research_content(en), research_content(zh))
+                # GitHub leaves plain inline math in link labels or after a hyphen unrendered.
+                for page in (en, zh):
+                    self.assertNotRegex(page, r"[A-Za-z]-\$(?!`)|\[[^\[\]\n]*\$[^$\n]+\$[^\[\]\n]*\]\(")
+
     def test_bilingual_topics(self):
         docs = ROOT / "docs"
-        guides = {"README", "bases", "commands", "native-search", "positive-steps",
+        guides = {"README", "bases", "commands", "native-search", "positive-steps", "related-research",
                   "results", "ternary-lychrel", "verified/README", "topics"}
         records = {"experiments", "submission-status"}
         topics = {p.relative_to(docs).as_posix()[:-3] for p in docs.rglob("*.md")

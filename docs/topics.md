@@ -4,7 +4,7 @@
 
 Browse 520 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
-For a short account of the methods and their limits, start with the [selected notes](research-notes.md). The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
+Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
 Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translations. We checked the formulas, code and links against the originals. Consult the English texts and the corresponding proof files for precise hypotheses and scope. Some originals must retain their archived checksums. Their Chinese editions are linked here.
 

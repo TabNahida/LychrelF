@@ -11,6 +11,10 @@ to a family that grows every twenty additions. The proof fits in ordinary
 integer arithmetic. Its [Lean counterpart](../formal/CodedLychrel.lean)
 also treats which trajectories can meet.
 
+The [related research guide](related-research.md) follows seven questions
+that grew out of the search, from counting disjoint trajectories to
+explaining why digit order changes the rank of a palindrome test.
+
 ## Find a result
 
 | Question | Start here | Further evidence |

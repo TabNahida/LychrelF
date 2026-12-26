@@ -1,0 +1,164 @@
+# Beyond individual Lychrel numbers
+
+**English** · [简体中文](related-research.zh-CN.md) · [LychrelF](../README.md) · [Proof guide](results.md) · [Topic index](topics.md)
+
+Two starts can merge after one addition. Two other starts can agree on
+every palindrome test for 53 steps while their values stay far apart.
+What can we infer from each kind of agreement?
+
+We use $T_b(n)=n+R_b(n)$, where $R_b$ reverses the digits in base $b$
+without padding. We keep adding after a palindrome. Step 0 is the input, and step 1
+is the first sum. The [verification guide](verified/README.md) distinguishes
+Lean proofs, mathematical arguments and independently checked computations.
+
+## 1. How many paths stay separate forever?
+
+In decimal, `56` and `65` both lead to `121`. In general two paths meet
+if they reach the same integer, even at **different** steps. Counting
+starts can therefore overstate the number of separate trajectories.
+
+The [base-six construction](base6-orbits.md) encodes a word in pairs
+of digit blocks. Its three letters contribute 1, 3 or 4 pairs. To count
+words occupying $k$ pairs, group them by the last letter. This gives
+
+```math
+V_0=1,\qquad V_k=V_{k-1}+V_{k-3}+V_{k-4}\quad(k>0),
+```
+
+with negative indices set to zero. The crucial step is a proof of when
+two codes can merge. After choosing representatives, the construction
+gives $V_{n+1}+V_n$ pairwise disjoint Lychrel trajectories with starts
+of exactly $112+2n$ digits. For $n=44$, the two counts are 1,328,767,776
+and 821,223,649. Thus **at least 2,149,991,425 trajectories** have a
+200-digit representative in base six.
+
+[Lean counting proof](../formal/OrbitCounts.lean) · [Counts in bases three and six](formal-suite.md#certified-counts-at-the-same-length) · [More families from closed walks](paired-orbits.md)
+
+## 2. Which starts merge into a given target?
+
+Take the seven-digit target $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$ and count
+every positive integer that reaches it, including the target itself.
+The [complete inverse classification](results.md#the-full-inverse-orbit-of-a-seven-digit-target)
+detects two different arithmetic properties of the base.
+
+- Three- or four-digit predecessors exist exactly for [Mersenne bases](mersenne-ancestors.md) $b=2^k-1$, $k\ge2$.
+- Every member avoids palindromes forever **including step 0** exactly when $b$ is a power of two. [Starting at step 1](entrance-times.md#universal-criteria) changes the criterion. The base must be even and the target must itself avoid palindromes forever. These two conditions together suffice.
+
+In decimal there are exactly **921** starts. Each first produces a
+palindrome ten steps after reaching 1,098,900.
+
+| First positive step with a palindrome | 10 | 11 | 12 | 13 |
+|---|---:|---:|---:|---:|
+| Number of starts | 1 | 810 | 90 | 20 |
+
+Only `27972` moves to step 0 under the strict convention. It reaches the
+target in three additions and next becomes palindromic at `4964444694`.
+The [counting formula across bases](verified/appendix-conventions/README.md)
+measures how often the two tests differ on the way **to** the target.
+
+## 3. Can a five-digit start reproduce a record at every large width?
+
+Starting with `10000`, the first 53 decimal additions give palindromes at
+steps **1, 2, 3, 4, 6, 9, 10, 11, 12, 16, 18, 53**. This attains the
+[twelfth record](verified/appendix-exact/README.md) even though another
+start reaches the sixth palindrome at step 8.
+
+The [finite replication theorem](verified/appendix-lift/README.md)
+works in every base. If $n$ has $w$ digits and grows to at most $k$
+digits by a chosen step $T$, use
+
+```math
+y=(1+b^{W-w})n,\qquad W\ge w+k.
+```
+
+Through step $T$ the copies remain far enough apart to add independently.
+At every step, including step 0, the new value is palindromic exactly
+when the old one is. For `10000` the value at step 53 has 26 digits.
+Hence **every width from 31 onward** reproduces the pattern. The
+[construction with more copies](verified/appendix-lift/TileExamples.lean)
+gives at least $2^m$ distinct starts
+at every width $W\ge54m+31$ for each integer $m\ge0$. The required
+spacing depends on the chosen horizon, so this argument alone cannot
+certify infinite avoidance.
+
+## 4. What is known for all future steps of 196?
+
+Write $H(n,t)$ for the number of palindromes among the first $t$ decimal
+outputs and $g$ for the increase in digit count over the same steps.
+
+| Scope | Bound | What it tells us |
+|---|---|---|
+| Every positive decimal input | $7H(n,t)\le t+59$ | The long-run upper density is at most $1/7$. At $n=10000$ and $t=18$ there are 11 hits, so 59 cannot be lowered. |
+| The orbit of 196, $t\ge100$ | $7H(196,t)+82\le t$ | A stronger restriction holds throughout the future of this particular orbit. |
+| The orbit of 196, $t\ge0$ | $2g>t$ exactly at $t=9$ | A future palindrome requires $2g<t$ at that step. This is a necessary condition. |
+
+The [frequency proof](verified/appendix-seventh/README.md) and
+[growth proof](verified/appendix-orbit/README.md#the-196-orbit) extend
+finite initial calculations by induction. Whether 196 ever reaches a
+palindrome and whether any orbit attains limiting density $1/7$ remain open.
+
+## 5. Why does reading the digits from both ends help?
+
+The [one-step palindrome test](verified/appendix-hit/README.md) uses
+sums of opposite digits. The project formalizes Ando's criterion for
+$b\ge3$ and gives a separate test for binary. The same pairing also
+matters for arithmetic tensor geometry (ATG).
+
+Record a yes or no for each possible digit string. Split its digits
+into row indices and column indices and compute the rank of the resulting
+zero-one matrix. The entries encode the same test in both orders.
+
+| Test | Usual order, middle cut | Grouping opposite digits |
+|---|---:|---:|
+| [Five-digit predecessors](entrance-tensor.md) of $A_b$ in base 32, with the middle digit fixed | 992 | 5 |
+| [Six-digit predecessors](six-cuts.md) of $A_b$ in base 32 | 30,752 | 31 at the best balanced cut |
+| [Twelfth decimal record](verified/appendix-paired/README.md), 256 digits, counting from step 1 | 120,828 | At most 28 at **every** cut |
+
+The last bound holds at every input width, while the usual middle rank
+grows exponentially with width. Even approximation preserves a separation
+for five-digit predecessors. At relative Frobenius error at most $1/2$,
+the natural order in base 32 needs real rank at least 512 and the paired
+order needs just 1. These are ranks of specified matrices. They do not
+give a general running-time bound for Lychrel searches.
+
+## 6. Which growth patterns can be ruled out?
+
+**Ordinary orbits.** In bases 25 and 26 the [lower limit of the average
+digit gain per step](dyadic-growth.md) is at least $2/9$ for every
+positive start. In binary, write a 1 when a step adds a digit and a 0
+otherwise. If that sequence eventually repeats with least period at most
+18, [it must alternate](binary-periodic-overflow-schedules.md). The digits
+themselves need not be periodic.
+
+**One growing run.** Suppose a pattern of finite ends repeats after $p$
+steps, with a run of identical digits between them growing by $g$ places.
+The digit may change between phases. In decimal, the [strict growth theorem](verified/appendix-strict/README.md)
+and the [orbit bound](verified/appendix-orbit/README.md), both proved in Lean, give $2g\le p<4g$.
+[Computer-assisted exclusions](verified/appendix-frontier/README.md)
+further require $p\ge52$ in decimal and $p\ge56$ in base six. Whether
+those endpoints can be attained is a separate question.
+
+The same model with $g=1$ and period three occurs in [148 bases up to
+one billion](lifted-one-overflow.md). For **each fixed period**, the
+[proportion of bases](one-overflow-density.md) admitting a return with
+$g=1$ tends to zero. This leaves open whether there are infinitely many
+such bases and how often other constructions work.
+
+## 7. What did the carry calculations settle?
+
+**Repeating one cycle.** In the [15-digit catalogue](complete-carry-pumping-catalogue.md),
+each template fixes a path, an insertion point, one carry cycle and the
+suffix. All **245,322** templates are classified for arbitrarily many
+repetitions. In 369, the original base works at every count. In the other
+244,953, only zero insertions work. None produces a different base.
+Mixing cycles or changing the path falls outside this classification.
+
+**An auxiliary system.** Keeping leading zeros changes reversal. For the
+[retained-width map](odd-pulse-completion-research-continuation.md),
+consider odd $b\ge51$ with $b+5$ divisible by 4 but not 8, admitting
+a stationary pattern of opposite-digit sums. If that block ever appears
+at the outer edge, it first appears within three applications of the
+map, possibly at step 0. The [proof and independent checks](odd-pulse-completion-integration-audit.md)
+also rule out compatible cycles that keep adding stationary blocks. This
+restricts one mechanism in the auxiliary system. The ordinary integer
+problem still requires a separate proof of palindrome avoidance.

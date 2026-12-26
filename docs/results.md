@@ -7,6 +7,8 @@
 Start with the [index by base](bases.md) for the examples found by
 Tab Ye in LychrelF and their relationship to earlier work. This guide
 connects the main statements to proofs, certificates and replay commands.
+For worked examples of the counting, growth and matrix rank results,
+see [Beyond individual Lychrel numbers](related-research.md).
 
 ## Verified research supplement
 

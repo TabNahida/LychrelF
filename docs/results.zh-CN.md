@@ -4,7 +4,7 @@
 
 [项目首页](../README.zh-CN.md) · [研究导航](README.zh-CN.md) · [验证指南](verified/README.zh-CN.md)
 
-[进制表](bases.zh-CN.md)标出了 Tab Ye 在 LychrelF 中找到的实例和已有工作的关系。这里按数学问题整理命题、适用条件、证明和复现方法。
+[进制表](bases.zh-CN.md)标出了 Tab Ye 在 LychrelF 中找到的实例和已有工作的关系。这里按数学问题整理命题、适用条件、证明和复现方法。轨道计数、位数增长与矩阵秩的具体例子见[衍生研究导读](related-research.zh-CN.md)。
 
 ## 形式化证明与计算证书
 
