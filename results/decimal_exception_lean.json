@@ -1,0 +1,25 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndAgreement.lean": "d49d338b6d13887b5277190f2d398213be9b3936cc05c0c49283e53cb1ed23c7",
+    "formal/DecimalException.lean": "e5adc0f858676dc78bb4c236c5d1390dd2844b59bf419d866824dbfc0e5a35cd",
+    "results/decimal_palindrome.json": "795af9ad3a93756fb0133a4f016a31a820c50f38f1aa8b4b6ef54e174679ed95"
+  },
+  "export_sha256": "59652151c18fc760d602b6402f88cb3a85878c0d4074c1384d4ecb84fd03fc47",
+  "declarations_checked": 2913,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "DecimalException.join",
+    "DecimalException.reaches",
+    "DecimalException.returns",
+    "DecimalException.sharp"
+  ]
+}

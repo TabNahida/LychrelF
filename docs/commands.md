@@ -112,6 +112,8 @@ python3 -B -I scripts/seven_exterior.py
 python3 -B -I scripts/seven_gaps.py
 ```
 
+The [28-pair test](decimal-palindrome.md) gives the marked search and center enumeration. The [width classification](decimal-spacing.md) gives the 67 fills, infinite family, counts and Lean replay.
+
 See the [21,145-pair threshold](decimal-depth.md) for the full decimal search through step 47 and the independent replay of the 34-step witness.
 
 For [end matches](decimal-ends.md), [all nines](maximal-repdigits.md)

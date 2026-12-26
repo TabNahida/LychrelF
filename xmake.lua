@@ -32,6 +32,8 @@ engine("audit_decimal_window", {openmp = true})
 engine("decimal_window")
 engine("decimal_ends", {openmp = true})
 engine("decimal_layers")
+engine("decimal_middle")
+engine("decimal_fill")
 engine("decimal_ring", {openmp = true})
 engine("audit_decimal_ring", {openmp = true})
 engine("audit_decimal_ends", {openmp = true})
@@ -105,6 +107,21 @@ for _, name in ipairs({
         set_warnings("all", "extra")
         add_defines("WIDE_CUT")
         add_files("scripts/" .. name .. ".cpp")
+    target_end()
+end
+
+for _, name in ipairs({"decimal_palindrome", "audit_decimal_palindrome"}) do
+    target(name)
+        set_default(false)
+        set_kind("binary")
+        set_toolchains("clang")
+        set_warnings("all", "extra")
+        add_defines("WIDE_CUT")
+        if name:find("^audit_") then
+            add_defines("REVERSE_SEGMENTS")
+        end
+        local source = name:gsub("^audit_", "")
+        add_files("scripts/" .. source .. ".cpp")
     target_end()
 end
 

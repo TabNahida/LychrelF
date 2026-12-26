@@ -100,6 +100,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 - **回文频率**满足 $11H(n,t)\le t+103$，其中 $H(n,t)$ 统计前 $t$ 次相加的结果中有多少个回文。若计入起点，常数改为 104。[这两项新界的计算证书](docs/decimal-window.zh-CN.md)由独立的 C++ 程序核对。两个加法常数都无法再降低。更早的 [七分之一上界](docs/verified/appendix-seventh/README.zh-CN.md)另有形式化证明。
 - **196 的轨道**有一条对所有步数都成立的限制。设相加 $t$ 次后比起点多了 $g$ 位，则 $2g>t$ [仅在第 9 步成立](docs/verified/appendix-orbit/README.zh-CN.md#196-轨道)。如果将来出现回文，那一步必须满足 $2g<t$。当 $t\ge10000$ 时，另有 $11H(196,t)+9975\le t$。这仍未判定回文是否会出现。
 - **首尾重现。** 当 $1\le p\le47$ 时，首尾各 21145 位同时重现的充要条件是 $p$ 为 8、11 或 12 的倍数。[门槛不可降低](docs/decimal-depth.zh-CN.md)。一个 [42340 位起点](results/decimal_21144.txt)在第 34 步重现首尾各 21144 位。若只考察[前 33 步](docs/decimal-ends.zh-CN.md)，435 位就够了。
+- **重合期间的回文。** 在前 47 步中，若[最外 28 对数位和重合](docs/decimal-palindrome.zh-CN.md)，区间内就没有回文。减至 27 对时，[63 位及所有至少 65 位的长度](docs/decimal-spacing.zh-CN.md)都有反例，且一律在第 27 步经过回文、第 40 步重现。
 - **全九数。** 从 $D\ge4$ 个九组成的数出发，[再次出现回文](docs/maximal-repdigits.zh-CN.md)至少需要 $2D+10000$ 步。999 则恰好等待 16 步。
 
 ## 衍生研究
