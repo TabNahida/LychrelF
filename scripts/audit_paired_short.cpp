@@ -2,9 +2,7 @@
 // for 0101, common-bit packing for odd periods, and independent
 // center solvers. No grouped center or product of inverse cuts.
 #include "return_cuts.hpp"
-#define main individual_four_main
-#include "audit_period_four_pairs.cpp"
-#undef main
+#include "four_inverse.hpp"
 #include <map>
 #include <set>
 namespace {
@@ -15,14 +13,17 @@ using Id = uint32_t;
 struct Four {
     struct Row {
         int a, d, i, f, u, v, j, z;
+        // Signed low offset and deferred high digit, up to base 1,000,001.
+        static constexpr int width = 21, bias = (1 << 20) - 1;
+        static constexpr U mask = (U(1) << width) - 1;
         U key() const {
-            return U(d + 131071) | (U(u + 1) << 18) |
-                   (U(-a - 2 * i + 4 * f + 8 * v - 16 * j + 32 * z) << 36);
+            return U(d + bias) | (U(u + 1) << width) |
+                   (U(-a - 2 * i + 4 * f + 8 * v - 16 * j + 32 * z) << (2 * width));
         }
         explicit Row(U k) {
-            d = int(k & 262143) - 131071;
-            u = int((k >> 18) & 262143) - 1;
-            k >>= 36;
+            d = int(k & mask) - bias;
+            u = int((k >> width) & mask) - 1;
+            k >>= 2 * width;
             a = -int(k & 1);
             i = -int(k >> 1 & 1);
             f = k >> 2 & 1;
@@ -109,31 +110,18 @@ struct Four {
 // Reverse from all actual exterior orientations of this center class.
 // Bits in an ordinary slot are c and 1-c. The overflow cut stores
 // C and Z separately, with Z=b*C-1 here.
-int distance(Engine &s, int base, string c, size_t limit) {
+int distance(FourInverse &s, int base, string c, size_t limit) {
     s.b = base;
-    s.seen.clear();
-    s.level.clear();
+    vector<Key> targets;
     for (int r : {0, 2})
         for (int f : {0, 1}) {
             auto t = [&](int i) { return (c[(i + r) % 4] - '0') ^ f; };
             auto turn = [&](int i) {
                 return s.pack(t(i), 1 - t(i), t(i + 1), base * t(i + 1) - 1);
             };
-            Key key = turn(0) | (turn(2) << 24);
-            if (s.seen.take(key))
-                s.level.push_back(key);
+            targets.push_back(turn(0) | (turn(2) << 24));
         }
-    for (int w = 1; !s.level.empty(); w++) {
-        s.next.clear();
-        for (auto k : s.level) {
-            if (s.expand(k))
-                return w;
-            if (s.seen.count > limit)
-                return -2;
-        }
-        s.next.swap(s.level);
-    }
-    return -1;
+    return s.solve(base, targets, limit);
 }
 
 struct Totals {
@@ -146,7 +134,7 @@ struct Totals {
 
 void four(int lo, int hi) {
     Four s;
-    Engine ex;
+    FourInverse ex;
     Totals t;
     for (int b = lo; b <= hi; b++)
         for (int a = 0; a < 8; a++) {
@@ -160,7 +148,7 @@ void four(int lo, int hi) {
                 continue;
             t.active++;
             int w = distance(ex, b, c, 1000000);
-            t.outer += ex.seen.count;
+            t.outer += ex.work;
             if (w == -1)
                 continue;
             if (r == -2) {
@@ -170,8 +158,8 @@ void four(int lo, int hi) {
                     continue;
             }
             if (w == -2) {
-                w = distance(ex, b, c, 90000000);
-                t.outer += ex.seen.count;
+                w = distance(ex, b, c, 140000000);
+                t.outer += ex.work;
             }
             if (w == -1)
                 continue;
@@ -460,8 +448,10 @@ int main() try {
     char mode;
     while (cin >> mode) {
         int p, lo, hi;
-        if (mode != 'S' || !(cin >> p >> lo >> hi) || lo < 5 || hi > (p == 5 ? 2000000 : 100001) ||
-            hi < lo)
+        if (mode != 'S' || !(cin >> p >> lo >> hi) || lo < 5 || hi < lo ||
+            hi > (p == 5   ? 2000000
+                  : p == 4 ? 1000001
+                           : 100001))
             throw invalid_argument("survey bounds");
         if (p == 4 && lo >= 17)
             four(lo, hi);

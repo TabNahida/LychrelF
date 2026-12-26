@@ -75,6 +75,14 @@ python3 -B -I scripts/triple197.py --lean
 python3 -B -I scripts/triple_paths.py
 ```
 
+The [four-step survey](four-survey.md) gives the native build commands.
+Check the digits first, then optionally replay all [127 packed proofs](packed-digits.md).
+
+```sh
+python3 -B -I scripts/four_survey.py
+python3 -B -I scripts/four_survey.py --lean
+```
+
 For the [eight six- and eight-step seeds](short-cycles.md), first check
 the digit lines. The last command reconstructs their search paths and
 checks their proofs.

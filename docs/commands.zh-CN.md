@@ -65,6 +65,13 @@ python3 -B -I scripts/triple197.py --lean
 python3 -B -I scripts/triple_paths.py
 ```
 
+[四步普查](four-survey.zh-CN.md)列出了编译命令。先核验数位，再按需复验全部 [127 个数位打包证明](packed-digits.zh-CN.md)。
+
+```sh
+python3 -B -I scripts/four_survey.py
+python3 -B -I scripts/four_survey.py --lean
+```
+
 复核[六步或八步的八个起点](short-cycles.zh-CN.md)时，先检查数位文件。
 最后一条命令重建搜索路径并检查证明。
 

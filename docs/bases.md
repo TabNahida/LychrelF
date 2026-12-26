@@ -4,9 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **418 distinct bases**, including **123 odd bases**.
+The tables cover **539 distinct bases**, including **130 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
-The [eight six- and eight-step bases](#six-and-eight-steps),
+The [121 new four-step bases](#four-step-survey),
+[eight six- and eight-step bases](#six-and-eight-steps),
 [126 other paired bases](#base-five-and-other-paired-returns),
 [62 other bases](#additional-kernel-checked-seeds),
 [209 archived entries](#kernel-checked-seeds) and
@@ -37,6 +38,140 @@ no decimal example here.
   [base 146](base146-context-shell-families.md) an asymmetric construction
   gives a family with two parameters. These extensions have their own proofs.
   The table gives one representative per base.
+
+## Four-step survey
+
+The [survey](four-survey.md) covers 124 positive cases between 100,002 and
+250,001 and three examples beyond the interval. Six bases already have
+entries below (106642, 135826, 149383, 216676, 217423, 219826). The other
+121 appear here. The line numbers refer to the decompressed [residuals](../results/four_residues.txt.xz).
+Use `python3 -B -I scripts/four_survey.py --base 100082` with the desired base
+to recover the original digits. The [packed proofs](packed-digits.md)
+check the explicit integer for each base.
+
+| Base | Credit | Digits | Steps / growth | Line | Lean |
+|---:|---|---:|---:|---:|---|
+| [100082](../results/four_survey.json#L10) | ★ | 149,106 | 4 / 2 | 1 | [Four001](../results/four_survey_lean.json#L15) |
+| [101326](../results/four_survey.json#L29) | ★ | 8,222 | 4 / 2 | 2 | [Four001](../results/four_survey_lean.json#L15) |
+| [101906](../results/four_survey.json#L48) | ★ | 11,566 | 4 / 2 | 3 | [Four001](../results/four_survey_lean.json#L15) |
+| [102206](../results/four_survey.json#L67) | ★ | 177,748 | 4 / 2 | 4 | [Four001](../results/four_survey_lean.json#L15) |
+| [103650](../results/four_survey.json#L86) | ★ | 106,070 | 4 / 2 | 5 | [Four002](../results/four_survey_lean.json#L44) |
+| [103682](../results/four_survey.json#L105) | ★ | 156,708 | 4 / 2 | 6 | [Four002](../results/four_survey_lean.json#L44) |
+| [104076](../results/four_survey.json#L124) | ★ | 53,324 | 4 / 2 | 7 | [Four002](../results/four_survey_lean.json#L44) |
+| [104450](../results/four_survey.json#L143) | ★ | 126,990 | 4 / 2 | 8 | [Four003](../results/four_survey_lean.json#L71) |
+| [104826](../results/four_survey.json#L162) | ★ | 2,768 | 4 / 2 | 9 | [Four003](../results/four_survey_lean.json#L71) |
+| [105906](../results/four_survey.json#L181) | ★ | 189,566 | 4 / 2 | 10 | [Four003](../results/four_survey_lean.json#L71) |
+| [106076](../results/four_survey.json#L200) | ★ | 5,934 | 4 / 2 | 11 | [Four003](../results/four_survey_lean.json#L71) |
+| [106826](../results/four_survey.json#L238) | ★ | 147,258 | 4 / 2 | 13 | [Four004](../results/four_survey_lean.json#L100) |
+| [107958](../results/four_survey.json#L257) | ★ | 191,338 | 4 / 2 | 14 | [Four004](../results/four_survey_lean.json#L100) |
+| [108510](../results/four_survey.json#L276) | ★ | 210,794 | 4 / 2 | 15 | [Four005](../results/four_survey_lean.json#L126) |
+| [109803](../results/four_survey.json#L295) | ★ | 67,556 | 4 / 2 | 16 | [Four005](../results/four_survey_lean.json#L126) |
+| [110210](../results/four_survey.json#L314) | ★ | 155,532 | 4 / 2 | 17 | [Four006](../results/four_survey_lean.json#L152) |
+| [110326](../results/four_survey.json#L333) | ★ | 1,742 | 4 / 2 | 18 | [Four006](../results/four_survey_lean.json#L152) |
+| [111618](../results/four_survey.json#L352) | ★ | 215,880 | 4 / 2 | 19 | [Four007](../results/four_survey_lean.json#L178) |
+| [114746](../results/four_survey.json#L371) | ★ | 207,464 | 4 / 2 | 20 | [Four008](../results/four_survey_lean.json#L203) |
+| [115586](../results/four_survey.json#L390) | ★ | 183,908 | 4 / 2 | 21 | [Four009](../results/four_survey_lean.json#L228) |
+| [117854](../results/four_survey.json#L409) | ★ | 133,572 | 4 / 2 | 22 | [Four009](../results/four_survey_lean.json#L228) |
+| [117986](../results/four_survey.json#L428) | ★ | 16,148 | 4 / 2 | 23 | [Four009](../results/four_survey_lean.json#L228) |
+| [123746](../results/four_survey.json#L447) | ★ | 139,724 | 4 / 2 | 24 | [Four010](../results/four_survey_lean.json#L255) |
+| [124338](../results/four_survey.json#L466) | ★ | 54,694 | 4 / 2 | 25 | [Four010](../results/four_survey_lean.json#L255) |
+| [124406](../results/four_survey.json#L485) | ★ | 7,928 | 4 / 2 | 26 | [Four010](../results/four_survey_lean.json#L255) |
+| [124674](../results/four_survey.json#L504) | ★ | 199,030 | 4 / 2 | 27 | [Four011](../results/four_survey_lean.json#L282) |
+| [126078](../results/four_survey.json#L523) | ★ | 126,586 | 4 / 2 | 28 | [Four011](../results/four_survey_lean.json#L282) |
+| [129506](../results/four_survey.json#L542) | ★ | 169,118 | 4 / 2 | 29 | [Four012](../results/four_survey_lean.json#L308) |
+| [130434](../results/four_survey.json#L561) | ★ | 138,880 | 4 / 2 | 30 | [Four012](../results/four_survey_lean.json#L308) |
+| [130826](../results/four_survey.json#L580) | ★ | 65,368 | 4 / 2 | 31 | [Four013](../results/four_survey_lean.json#L334) |
+| [131326](../results/four_survey.json#L599) | ★ | 1,990 | 4 / 2 | 32 | [Four013](../results/four_survey_lean.json#L334) |
+| [133346](../results/four_survey.json#L618) | ★ | 48,388 | 4 / 2 | 33 | [Four013](../results/four_survey_lean.json#L334) |
+| [133466](../results/four_survey.json#L637) | ★ | 256,456 | 4 / 2 | 34 | [Four014](../results/four_survey_lean.json#L361) |
+| [133950](../results/four_survey.json#L656) | ★ | 224,814 | 4 / 2 | 35 | [Four015](../results/four_survey_lean.json#L386) |
+| [134642](../results/four_survey.json#L675) | ★ | 11,204 | 4 / 2 | 36 | [Four015](../results/four_survey_lean.json#L386) |
+| [134802](../results/four_survey.json#L694) | ★ | 232,938 | 4 / 2 | 37 | [Four016](../results/four_survey_lean.json#L412) |
+| [135326](../results/four_survey.json#L713) | ★ | 70,398 | 4 / 2 | 38 | [Four016](../results/four_survey_lean.json#L412) |
+| [135570](../results/four_survey.json#L732) | ★ | 241,538 | 4 / 2 | 39 | [Four017](../results/four_survey_lean.json#L438) |
+| [136076](../results/four_survey.json#L770) | ★ | 64,830 | 4 / 2 | 41 | [Four017](../results/four_survey_lean.json#L438) |
+| [138870](../results/four_survey.json#L789) | ★ | 20,452 | 4 / 2 | 42 | [Four017](../results/four_survey_lean.json#L438) |
+| [140882](../results/four_survey.json#L808) | ★ | 23,550 | 4 / 2 | 43 | [Four018](../results/four_survey_lean.json#L466) |
+| [144001](../results/four_survey.json#L827) | ★ | 8,234 | 4 / 2 | 44 | [Four018](../results/four_survey_lean.json#L466) |
+| [144076](../results/four_survey.json#L846) | ★ | 19,748 | 4 / 2 | 45 | [Four018](../results/four_survey_lean.json#L466) |
+| [144242](../results/four_survey.json#L865) | ★ | 239,024 | 4 / 2 | 46 | [Four018](../results/four_survey_lean.json#L466) |
+| [144770](../results/four_survey.json#L884) | ★ | 50,624 | 4 / 2 | 47 | [Four018](../results/four_survey_lean.json#L466) |
+| [145076](../results/four_survey.json#L903) | ★ | 229,510 | 4 / 2 | 48 | [Four019](../results/four_survey_lean.json#L495) |
+| [145506](../results/four_survey.json#L922) | ★ | 201,996 | 4 / 2 | 49 | [Four020](../results/four_survey_lean.json#L520) |
+| [145586](../results/four_survey.json#L941) | ★ | 20,066 | 4 / 2 | 50 | [Four020](../results/four_survey_lean.json#L520) |
+| [145842](../results/four_survey.json#L960) | ★ | 142,164 | 4 / 2 | 51 | [Four021](../results/four_survey_lean.json#L546) |
+| [146234](../results/four_survey.json#L979) | ★ | 38,502 | 4 / 2 | 52 | [Four021](../results/four_survey_lean.json#L546) |
+| [146490](../results/four_survey.json#L998) | ★ | 1,560 | 4 / 2 | 53 | [Four021](../results/four_survey_lean.json#L546) |
+| [148406](../results/four_survey.json#L1017) | ★ | 126,100 | 4 / 2 | 54 | [Four021](../results/four_survey_lean.json#L546) |
+| [148826](../results/four_survey.json#L1036) | ★ | 26,722 | 4 / 2 | 55 | [Four021](../results/four_survey_lean.json#L546) |
+| [149346](../results/four_survey.json#L1055) | ★ | 2,350 | 4 / 2 | 56 | [Four021](../results/four_survey_lean.json#L546) |
+| [150330](../results/four_survey.json#L1093) | ★ | 296,936 | 4 / 2 | 58 | [Four022](../results/four_survey_lean.json#L577) |
+| [151358](../results/four_survey.json#L1112) | ★ | 22,310 | 4 / 2 | 59 | [Four022](../results/four_survey_lean.json#L577) |
+| [153206](../results/four_survey.json#L1131) | ★ | 79,818 | 4 / 2 | 60 | [Four023](../results/four_survey_lean.json#L603) |
+| [153826](../results/four_survey.json#L1150) | ★ | 11,076 | 4 / 2 | 61 | [Four023](../results/four_survey_lean.json#L603) |
+| [157326](../results/four_survey.json#L1169) | ★ | 5,208 | 4 / 2 | 62 | [Four023](../results/four_survey_lean.json#L603) |
+| [157406](../results/four_survey.json#L1188) | ★ | 52,180 | 4 / 2 | 63 | [Four023](../results/four_survey_lean.json#L603) |
+| [157650](../results/four_survey.json#L1207) | ★ | 132,560 | 4 / 2 | 64 | [Four023](../results/four_survey_lean.json#L603) |
+| [159026](../results/four_survey.json#L1226) | ★ | 200,858 | 4 / 2 | 65 | [Four024](../results/four_survey_lean.json#L632) |
+| [160076](../results/four_survey.json#L1245) | ★ | 29,694 | 4 / 2 | 66 | [Four024](../results/four_survey_lean.json#L632) |
+| [164076](../results/four_survey.json#L1264) | ★ | 10,850 | 4 / 2 | 67 | [Four024](../results/four_survey_lean.json#L632) |
+| [167390](../results/four_survey.json#L1283) | ★ | 153,366 | 4 / 2 | 68 | [Four025](../results/four_survey_lean.json#L659) |
+| [167426](../results/four_survey.json#L1302) | ★ | 236,398 | 4 / 2 | 69 | [Four026](../results/four_survey_lean.json#L684) |
+| [169010](../results/four_survey.json#L1321) | ★ | 252,462 | 4 / 2 | 70 | [Four027](../results/four_survey_lean.json#L709) |
+| [171446](../results/four_survey.json#L1340) | ★ | 146,932 | 4 / 2 | 71 | [Four028](../results/four_survey_lean.json#L734) |
+| [172826](../results/four_survey.json#L1359) | ★ | 96,506 | 4 / 2 | 72 | [Four028](../results/four_survey_lean.json#L734) |
+| [172898](../results/four_survey.json#L1378) | ★ | 212,900 | 4 / 2 | 73 | [Four029](../results/four_survey_lean.json#L760) |
+| [173534](../results/four_survey.json#L1397) | ★ | 147,124 | 4 / 2 | 74 | [Four030](../results/four_survey_lean.json#L785) |
+| [173826](../results/four_survey.json#L1416) | ★ | 1,616 | 4 / 2 | 75 | [Four030](../results/four_survey_lean.json#L785) |
+| [177662](../results/four_survey.json#L1435) | ★ | 71,368 | 4 / 2 | 76 | [Four030](../results/four_survey_lean.json#L785) |
+| [178610](../results/four_survey.json#L1454) | ★ | 225,254 | 4 / 2 | 77 | [Four031](../results/four_survey_lean.json#L812) |
+| [181110](../results/four_survey.json#L1473) | ★ | 329,724 | 4 / 2 | 78 | [Four032](../results/four_survey_lean.json#L837) |
+| [182251](../results/four_survey.json#L1492) | ★ | 1,856 | 4 / 2 | 79 | [Four032](../results/four_survey_lean.json#L837) |
+| [184034](../results/four_survey.json#L1511) | ★ | 45,908 | 4 / 2 | 80 | [Four033](../results/four_survey_lean.json#L863) |
+| [184050](../results/four_survey.json#L1530) | ★ | 369,012 | 4 / 2 | 81 | [Four034](../results/four_survey_lean.json#L888) |
+| [184178](../results/four_survey.json#L1549) | ★ | 96,056 | 4 / 2 | 82 | [Four035](../results/four_survey_lean.json#L913) |
+| [184826](../results/four_survey.json#L1568) | ★ | 93,468 | 4 / 2 | 83 | [Four035](../results/four_survey_lean.json#L913) |
+| [185326](../results/four_survey.json#L1587) | ★ | 4,792 | 4 / 2 | 84 | [Four035](../results/four_survey_lean.json#L913) |
+| [185690](../results/four_survey.json#L1606) | ★ | 298,574 | 4 / 2 | 85 | [Four036](../results/four_survey_lean.json#L940) |
+| [186038](../results/four_survey.json#L1625) | ★ | 227,716 | 4 / 2 | 86 | [Four037](../results/four_survey_lean.json#L965) |
+| [190076](../results/four_survey.json#L1644) | ★ | 305,686 | 4 / 2 | 87 | [Four038](../results/four_survey_lean.json#L990) |
+| [190326](../results/four_survey.json#L1663) | ★ | 25,516 | 4 / 2 | 88 | [Four038](../results/four_survey_lean.json#L990) |
+| [190706](../results/four_survey.json#L1682) | ★ | 34,032 | 4 / 2 | 89 | [Four039](../results/four_survey_lean.json#L1016) |
+| [191326](../results/four_survey.json#L1701) | ★ | 5,350 | 4 / 2 | 90 | [Four039](../results/four_survey_lean.json#L1016) |
+| [191666](../results/four_survey.json#L1720) | ★ | 24,332 | 4 / 2 | 91 | [Four039](../results/four_survey_lean.json#L1016) |
+| [192076](../results/four_survey.json#L1739) | ★ | 5,454 | 4 / 2 | 92 | [Four039](../results/four_survey_lean.json#L1016) |
+| [194076](../results/four_survey.json#L1758) | ★ | 60,872 | 4 / 2 | 93 | [Four039](../results/four_survey_lean.json#L1016) |
+| [194326](../results/four_survey.json#L1777) | ★ | 32,222 | 4 / 2 | 94 | [Four039](../results/four_survey_lean.json#L1016) |
+| [201278](../results/four_survey.json#L1796) | ★ | 32,394 | 4 / 2 | 95 | [Four039](../results/four_survey_lean.json#L1016) |
+| [202826](../results/four_survey.json#L1815) | ★ | 11,402 | 4 / 2 | 96 | [Four039](../results/four_survey_lean.json#L1016) |
+| [204826](../results/four_survey.json#L1834) | ★ | 11,940 | 4 / 2 | 97 | [Four039](../results/four_survey_lean.json#L1016) |
+| [205362](../results/four_survey.json#L1853) | ★ | 48,300 | 4 / 2 | 98 | [Four039](../results/four_survey_lean.json#L1016) |
+| [209330](../results/four_survey.json#L1872) | ★ | 378,268 | 4 / 2 | 99 | [Four040](../results/four_survey_lean.json#L1050) |
+| [213714](../results/four_survey.json#L1891) | ★ | 139,806 | 4 / 2 | 100 | [Four041](../results/four_survey_lean.json#L1075) |
+| [214274](../results/four_survey.json#L1910) | ★ | 234,326 | 4 / 2 | 101 | [Four042](../results/four_survey_lean.json#L1100) |
+| [220506](../results/four_survey.json#L1986) | ★ | 228,460 | 4 / 2 | 105 | [Four043](../results/four_survey_lean.json#L1128) |
+| [221018](../results/four_survey.json#L2005) | ★ | 173,452 | 4 / 2 | 106 | [Four044](../results/four_survey_lean.json#L1153) |
+| [222398](../results/four_survey.json#L2024) | ★ | 171,690 | 4 / 2 | 107 | [Four044](../results/four_survey_lean.json#L1153) |
+| [223326](../results/four_survey.json#L2043) | ★ | 16,094 | 4 / 2 | 108 | [Four045](../results/four_survey_lean.json#L1179) |
+| [225003](../results/four_survey.json#L2062) | ★ | 55,536 | 4 / 2 | 109 | [Four045](../results/four_survey_lean.json#L1179) |
+| [227326](../results/four_survey.json#L2081) | ★ | 9,366 | 4 / 2 | 110 | [Four045](../results/four_survey_lean.json#L1179) |
+| [228410](../results/four_survey.json#L2100) | ★ | 265,508 | 4 / 2 | 111 | [Four045](../results/four_survey_lean.json#L1179) |
+| [228530](../results/four_survey.json#L2119) | ★ | 198,218 | 4 / 2 | 112 | [Four046](../results/four_survey_lean.json#L1207) |
+| [229501](../results/four_survey.json#L2138) | ★ | 2,690 | 4 / 2 | 113 | [Four046](../results/four_survey_lean.json#L1207) |
+| [229554](../results/four_survey.json#L2157) | ★ | 223,576 | 4 / 2 | 114 | [Four047](../results/four_survey_lean.json#L1233) |
+| [232427](../results/four_survey.json#L2176) | ★ | 9,752 | 4 / 2 | 115 | [Four047](../results/four_survey_lean.json#L1233) |
+| [233282](../results/four_survey.json#L2195) | ★ | 370,646 | 4 / 2 | 116 | [Four048](../results/four_survey_lean.json#L1259) |
+| [234326](../results/four_survey.json#L2214) | ★ | 37,058 | 4 / 2 | 117 | [Four049](../results/four_survey_lean.json#L1284) |
+| [235190](../results/four_survey.json#L2233) | ★ | 105,598 | 4 / 2 | 118 | [Four049](../results/four_survey_lean.json#L1284) |
+| [236826](../results/four_survey.json#L2252) | ★ | 8,180 | 4 / 2 | 119 | [Four049](../results/four_survey_lean.json#L1284) |
+| [241586](../results/four_survey.json#L2271) | ★ | 349,182 | 4 / 2 | 120 | [Four050](../results/four_survey_lean.json#L1311) |
+| [243201](../results/four_survey.json#L2290) | ★ | 26,000 | 4 / 2 | 121 | [Four051](../results/four_survey_lean.json#L1336) |
+| [245306](../results/four_survey.json#L2309) | ★ | 93,660 | 4 / 2 | 122 | [Four051](../results/four_survey_lean.json#L1336) |
+| [245426](../results/four_survey.json#L2328) | ★ | 473,056 | 4 / 2 | 123 | [Four052](../results/four_survey_lean.json#L1362) |
+| [248958](../results/four_survey.json#L2347) | ★ | 56,874 | 4 / 2 | 124 | [Four053](../results/four_survey_lean.json#L1387) |
+| [406898](../results/four_survey.json#L2366) | ★ | 448,404 | 4 / 2 | 125 | [Four054](../results/four_survey_lean.json#L1412) |
+| [732086](../results/four_survey.json#L2385) | ★ | 213,626 | 4 / 2 | 126 | [Four055](../results/four_survey_lean.json#L1437) |
+| [1828994](../results/four_survey.json#L2404) | ★ | 60,534 | 4 / 2 | 127 | [Four055](../results/four_survey_lean.json#L1437) |
 
 ## Six and eight steps
 
