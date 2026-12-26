@@ -4,9 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **542 distinct bases**, including **130 odd bases**.
+The tables cover **544 distinct bases**, including **132 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
-The [three bases with repeated exterior schedules](#repeated-exterior-schedules),
+The [two odd bases with disjoint pairs](#disjoint-eight-step-pairs),
+[three bases with repeated exterior schedules](#repeated-exterior-schedules),
 [121 new four-step bases](#four-step-survey),
 [eight six- and eight-step bases](#six-and-eight-steps),
 [126 other paired bases](#base-five-and-other-paired-returns),
@@ -39,6 +40,15 @@ no decimal example here.
   [base 146](base146-context-shell-families.md) an asymmetric construction
   gives a family with two parameters. These extensions have their own proofs.
   The table gives one representative per base.
+
+## Disjoint eight-step pairs
+
+In each of these [two odd bases](eight-examples.md), two equal-length starts give trajectories that never meet. The table lists the first of each pair. [Both kernels](../results/eight_examples_lean.json) checked all four starts.
+
+| Base | Credit | Digits | Steps / growth | Line | Lean |
+|---:|---|---:|---:|---:|---|
+| [1045](../results/eight_examples.json#L9) | ★ | 2,646 | 8 / 2 | [1](../results/eight_examples.txt#L1) | `base1045` |
+| [2889](../results/eight_examples.json#L55) | ★ | 859 | 8 / 2 | [3](../results/eight_examples.txt#L3) | `base2889` |
 
 ## Repeated exterior schedules
 

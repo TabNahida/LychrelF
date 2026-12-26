@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EightExamples.lean": "f179169e73fb00cbabca7e6c676151f82fa5bae168406c4441bc7686e19869bc"
+  },
+  "digit_index_sha256": "1021d81751629c92353dbaa2be879de3748da42000e72b841ef01cc014ef8fcf",
+  "theorems": [
+    "Catalogue.base1045",
+    "Catalogue.baseTwin1045",
+    "Catalogue.base2889",
+    "Catalogue.baseTwin2889"
+  ],
+  "proof": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "declarations_checked": 2991,
+    "kernel_replay": [
+      "leanchecker",
+      "nanoda_bin"
+    ],
+    "export_sha256": "cf7cb4ae383b50eadc7a6bc2f3c794c5b0f1daf6ca88675d1e40cf3bdaa44189",
+    "wrong_proof_rejected_by_both": "Catalogue.base1045"
+  }
+}

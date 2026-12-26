@@ -29,7 +29,7 @@ def proof_target(url):
 def base_rows(text):
     for line in text.splitlines():
         if line.startswith("| [") and re.search(
-                r"(?:ordinary_catalog|return_seeds|single_seeds|nine_seeds|paired_seeds|short_cycles|center_powers|four_survey|quinary)\.json#L",
+                r"(?:ordinary_catalog|return_seeds|single_seeds|nine_seeds|paired_seeds|short_cycles|center_powers|eight_examples|four_survey|quinary)\.json#L",
                 line):
             fields = line.split("|")
             yield fields[1], "★" in fields[2], fields[3], fields[4], fields[6]
@@ -81,10 +81,10 @@ class PublicDocsTests(unittest.TestCase):
     def test_base_index(self):
         en, zh = (list(base_rows((ROOT / "docs" / name).read_text(encoding="utf-8")))
                   for name in ("bases.md", "bases.zh-CN.md"))
-        self.assertEqual(len(en), 542)
+        self.assertEqual(len(en), 544)
         bases = {int(re.search(r"\d+", row[0])[0]) for row in en}
         self.assertEqual(len(bases), len(en))
-        self.assertEqual(sum(b % 2 for b in bases), 130)
+        self.assertEqual(sum(b % 2 for b in bases), 132)
         self.assertNotIn(10, bases)
         self.assertEqual(en, zh)
 

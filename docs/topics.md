@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 560 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 561 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -13,7 +13,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
-4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (31)
+4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (32)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (13)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (32)
@@ -102,6 +102,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A nonconstant three-digit return in base 197](triple-197.md) | [197 进制中真正的三位块回归](triple-197.zh-CN.md) |
 | [Eight bases with six- or eight-step returns](short-cycles.md) | [八个进制的六步或八步回归](short-cycles.zh-CN.md) |
 | [Shortest returns in bases 1446, 1794 and 3702](center-powers.md) | [1446、1794 和 3702 进制的最短回归](center-powers.zh-CN.md) |
+| [Disjoint eight-step pairs in bases 1045 and 2889](eight-examples.md) | [1045 与 2889 进制中互不相交的八步轨道对](eight-examples.zh-CN.md) |
 | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) |
 | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) |
 | [Repeatable base-26 core loops with an independent core parameter](base26-core-loops.md) | [26 进制中带独立核心参数的可重复核心环](base26-core-loops.zh-CN.md) |
