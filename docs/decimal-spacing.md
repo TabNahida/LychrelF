@@ -23,7 +23,7 @@ Write $x_i=T^i(x)$ for the shortest digit example, $0\le i\le40$. Choose a finit
 **Why the spacing can be as short as 69.** At time $i$ write $x_i=A_i C_i$ with $|A_i|=\lfloor |x_i|/2\rfloor$. For a single spacing $m$, let the two-copy result at this time be $A_i B_i(m) C_i$. The following facts hold.
 
 1. $B_i(m)$ has exactly $m$ digits. At time 27 it is a palindrome.
-2. For $m\ge78$ the copies fit without overlap up to time 40, since every $x_i$ has at most 78 digits. In particular $B_i(m)=C_i\,0^{m-|x_i|}A_i$. Reversal of the padded copies and addition give the next two-copy number directly, even when the original number ends in zero.
+2. For $m\ge78$ the copies fit without overlap up to time 40, since every $x_i$ has at most 78 digits. In particular $B_i(m)=C_i 0^{m-|x_i|}A_i$. Reversal of the padded copies and addition give the next two-copy number directly, even when the original number ends in zero.
 3. For $69\le m\le77$, [check the nine cases](../scripts/decimal_spacing.py) by ordinary addition. Overlap can change the middle, so asserting a product by $10^m+1$ throughout would be unjustified.
 
 **Why every symmetric list works.** Claim that the actual numeral at time $i$ is
