@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/BlockCertificate.lean": "2533e2bfefe18fa62b7fa51533b111c02be595fbe5afbd8660494f2d66b36c68",
+    "formal/RunInvariant.lean": "e015e54a258ea32e3f6cf5f82bd1902cc2a4a68a6dbb4aae881b6aaf4d3b0a8a",
+    "formal/SixReturn.lean": "493dee7097b8039d5d9bd91c88bd6237f3da8984af845aa6ebeff474ad6ab180",
+    "formal/PairedExamples.lean": "0e678763a0a33e8553db1ce5b79acded40722278ca7c6d12bc535f6a17ea9823",
+    "formal/ShortCycles.lean": "8d8dc7a1349328fa20739e840694d0b9e821d821b13ca2296d3ae02839bf6d69",
+    "formal/SixExamples.lean": "96e4f2a8555a835335e00fb4f2bed84d6a4fad84f140dd36a201b7fd97a2f07a",
+    "results/six_examples.txt": "af0c0f24caaea93bb5764fb925605abf54c1c7d8382cbb906fbb0110cf576651"
+  },
+  "export_sha256": "b89ba0c986dd6fcd4f37c80eb5c5a94fe630b24d8ae07835396db8acb43e8a44",
+  "declarations_checked": 3119,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "SixReturn.paired",
+    "SixReturn.single",
+    "SixExamples.b4g2",
+    "SixExamples.b4g3",
+    "SixExamples.b11g2",
+    "SixExamples.b17g2",
+    "SixExamples.b77g2",
+    "SixExamples.b197g3",
+    "SixExamples.b668g2",
+    "SixExamples.b1172g2",
+    "SixExamples.b3921g2",
+    "SixExamples.b6022g1",
+    "SixExamples.b9213g2",
+    "SixExamples.b10113g2",
+    "SixExamples.b11908g1",
+    "SixExamples.b20189g2",
+    "SixExamples.b26083g1",
+    "SixExamples.b33473g2",
+    "SixExamples.b34742g2"
+  ]
+}

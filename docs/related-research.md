@@ -52,6 +52,14 @@ lower bounds, on different sets. The [switch construction](switch-codes.md)
 also works in every power-of-two base. A [different construction in
 base nine](nine-word.md) counts paths by a rational generating function.
 
+**What changes if the middle repeats a word?** In [base 197](triple-197.md)
+a repeating triple gives 416,021 disjoint trajectories at 3,000 digits.
+These also stay separate from all 3,016,407 paths counted by the
+[constant-run language](base197-one-run.md). For a single nonconstant
+growing word the [shortest return](six-returns.md) takes six additions.
+The [interior carry calculation](triple-spectrum.md) allows exactly
+$6/49$ of bases in the alternating six-step case.
+
 ## 2. Which starts merge into a given target?
 
 In base four, the 23-digit number `11321111123121220023201` has exactly 48 positive-time ancestors. Every one reaches it in one step, has no predecessor and never encounters a palindrome. The [formula for powers of two](power-roots.md) covers all lengths from 23 for bases at least four. In [nine specific bases](root-images.md) the number of such targets and the number of ancestors both grow at least exponentially in the input length. Different first images may still merge later.

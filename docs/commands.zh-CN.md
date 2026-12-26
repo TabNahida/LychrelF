@@ -56,6 +56,15 @@ python3 -B -I scripts/quinary_palindromes.py --lean
 python3 -B -I scripts/quinary_sets.py --lean
 ```
 
+下列命令复核[六步分类](six-returns.zh-CN.md)的覆盖范围、正例以及 [197 进制三位块](triple-197.zh-CN.md)。完整原生搜索的命令与内存需求见分类页。
+
+```sh
+python3 -B -I scripts/six_returns.py
+python3 -B -I scripts/six_examples.py --lean
+python3 -B -I scripts/triple197.py --lean
+python3 -B -I scripts/triple_paths.py
+```
+
 复核[六步或八步的八个起点](short-cycles.zh-CN.md)时，先检查数位文件。
 最后一条命令重建搜索路径并检查证明。
 

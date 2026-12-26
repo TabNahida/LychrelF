@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 545 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 548 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -13,10 +13,10 @@
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
-4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (29)
+4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (30)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (13)
 6. [张量秩与熵](#专题-6--张量秩与熵) (9)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (19)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (21)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -99,6 +99,7 @@
 | [对 146 进制三符号编解码方法的独立复核](base146-core-codec-review.zh-CN.md) | [Independent conceptual review of the base-146 three-symbol codec](base146-core-codec-review.md) |
 | [146 进制完整的三符号数位串编解码方法](base146-core-codec.zh-CN.md) | [A complete three-symbol literal codec in base 146](base146-core-codec.md) |
 | [197 进制利克瑞尔数的二元编码语言](base197-one-run.zh-CN.md) | [A binary language of ordinary Lychrel numbers in base 197](base197-one-run.md) |
+| [197 进制中真正的三位块回归](triple-197.zh-CN.md) | [A nonconstant three-digit return in base 197](triple-197.md) |
 | [八个进制的六步或八步回归](short-cycles.zh-CN.md) | [Eight bases with six- or eight-step returns](short-cycles.md) |
 | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) |
 | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) |
@@ -159,6 +160,8 @@
 | 简体中文 | English |
 |---|---|
 | [任意多个数块同时增长时，返回所需的最小进制](word-returns.zh-CN.md) | [Least bases for a return with any number of growing blocks](word-returns.md) |
+| [到 100001 进制为止，恰好 16 个进制有六步回归](six-returns.zh-CN.md) | [Six-step returns in exactly 16 bases through 100,001](six-returns.md) |
+| [哪些进制允许六步回归的三位块内部结构？](triple-spectrum.zh-CN.md) | [Which bases allow a three-digit interior in six steps?](triple-spectrum.md) |
 | [小进制下的最短返回步数](word-exterior.zh-CN.md) | [Minimum return lengths in small bases](word-exterior.md) |
 | [两段等长增长时的短周期回归](paired-short.zh-CN.md) | [Short returns with two growing blocks](paired-short.md) |
 | [四步回归能出现在多大比例的进制中](neutral-sieve.zh-CN.md) | [How common can a four-step return be?](neutral-sieve.md) |

@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 545 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 548 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -13,10 +13,10 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
-4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (29)
+4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (30)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (13)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (19)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (21)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -99,6 +99,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Independent conceptual review of the base-146 three-symbol codec](base146-core-codec-review.md) | [对 146 进制三符号编解码方法的独立复核](base146-core-codec-review.zh-CN.md) |
 | [A complete three-symbol literal codec in base 146](base146-core-codec.md) | [146 进制完整的三符号数位串编解码方法](base146-core-codec.zh-CN.md) |
 | [A binary language of ordinary Lychrel numbers in base 197](base197-one-run.md) | [197 进制利克瑞尔数的二元编码语言](base197-one-run.zh-CN.md) |
+| [A nonconstant three-digit return in base 197](triple-197.md) | [197 进制中真正的三位块回归](triple-197.zh-CN.md) |
 | [Eight bases with six- or eight-step returns](short-cycles.md) | [八个进制的六步或八步回归](short-cycles.zh-CN.md) |
 | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) |
 | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) |
@@ -159,6 +160,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | English | 简体中文 |
 |---|---|
 | [Least bases for a return with any number of growing blocks](word-returns.md) | [任意多个数块同时增长时，返回所需的最小进制](word-returns.zh-CN.md) |
+| [Six-step returns in exactly 16 bases through 100,001](six-returns.md) | [到 100001 进制为止，恰好 16 个进制有六步回归](six-returns.zh-CN.md) |
+| [Which bases allow a three-digit interior in six steps?](triple-spectrum.md) | [哪些进制允许六步回归的三位块内部结构？](triple-spectrum.zh-CN.md) |
 | [Minimum return lengths in small bases](word-exterior.md) | [小进制下的最短返回步数](word-exterior.zh-CN.md) |
 | [Short returns with two growing blocks](paired-short.md) | [两段等长增长时的短周期回归](paired-short.zh-CN.md) |
 | [How common can a four-step return be?](neutral-sieve.md) | [四步回归能出现在多大比例的进制中](neutral-sieve.zh-CN.md) |

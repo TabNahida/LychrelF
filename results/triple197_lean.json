@@ -1,0 +1,33 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/BlockCertificate.lean": "2533e2bfefe18fa62b7fa51533b111c02be595fbe5afbd8660494f2d66b36c68",
+    "formal/Triple197.lean": "f5b6c3b2a2e1fa550d348a1b04412c0473b56337b419593d63846fea7d61733f",
+    "results/triple197.txt": "c8d00816e64927cf8965442556621c02c274ae19e2d8cd6180fc8c6421db9e62"
+  },
+  "export_sha256": "8b221a1ac45ea294b23662ad6531591284e2d635e305076cc1507cd8a6226d34",
+  "declarations_checked": 2975,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "BlockCertificate.meaning",
+    "BlockCertificate.follows",
+    "BlockCertificate.traverse",
+    "BlockCertificate.checked",
+    "Triple197.seedA",
+    "Triple197.allA",
+    "Triple197.sixA",
+    "Triple197.sizeA",
+    "Triple197.seedB",
+    "Triple197.allB",
+    "Triple197.sixB",
+    "Triple197.sizeB"
+  ]
+}

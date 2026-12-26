@@ -64,6 +64,17 @@ python3 -B -I scripts/quinary_palindromes.py --lean
 python3 -B -I scripts/quinary_sets.py --lean
 ```
 
+These checks cover the [six-step classification](six-returns.md) and
+[base-197 triples](triple-197.md). The classification page gives the full
+native commands and memory use.
+
+```sh
+python3 -B -I scripts/six_returns.py
+python3 -B -I scripts/six_examples.py --lean
+python3 -B -I scripts/triple197.py --lean
+python3 -B -I scripts/triple_paths.py
+```
+
 For the [eight six- and eight-step seeds](short-cycles.md), first check
 the digit lines. The last command reconstructs their search paths and
 checks their proofs.

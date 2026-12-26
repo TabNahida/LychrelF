@@ -20,6 +20,7 @@ explaining why digit order changes the rank of a palindrome test.
 | Question | Start here | Further evidence |
 |---|---|---|
 | Which bases have examples? | [418 bases, including 123 odd bases](bases.md) | [209 archived proofs](catalogue-lean.md), [62 one-run additions](return-minima.md), [13 four-step constructions](bases.md#four-step-constructions), [126 more bases](bases.md#base-five-and-other-paired-returns) and [eight six- or eight-step constructions](short-cycles.md) |
+| How short can a return with one nonconstant block be? | [Six steps, first in base 197](six-returns.md) | [An explicit triple](triple-197.md) and the [all-base interior test](triple-spectrum.md) |
 | How was the base-five example proved? | [A short proof from the digits](quinary.md) | [Disjoint trajectories](quinary-orbits.md) and [palindromic starts](quinary-palindromes.md) |
 | What is the shortest possible return? | [Many growing words](word-returns.md) and [minimum periods](word-exterior.md) | [Two growing words](paired-short.md), [four-step density](neutral-sieve.md) and [the base-seven obstruction](seven-window.md) |
 | How much can we infer from the ends alone? | [A sharp 435-pair threshold in decimal](decimal-ends.md) | [All nines](maximal-repdigits.md), [the middle carry](centre-split.md) and [typical waiting times](typical-delay.md) |
