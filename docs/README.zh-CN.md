@@ -12,7 +12,7 @@
 
 | 想了解的问题 | 从这里开始 | 进一步核验 |
 |---|---|---|
-| 哪些进制已有实例？ | [539 个进制，其中 130 个为奇数进制](bases.zh-CN.md) | [原目录 209 个](catalogue-lean.zh-CN.md)、[单段增长新增 62 个](return-minima.zh-CN.md)、[四步返回 13 个](bases.zh-CN.md#四步返回构造)、[成对增长新增 126 个](bases.zh-CN.md#五进制与其他成对增长构造)、[六步或八步新增的 8 个](short-cycles.zh-CN.md)和[四步普查新增的 121 个](four-survey.zh-CN.md) |
+| 哪些进制已有实例？ | [542 个进制，其中 130 个为奇数进制](bases.zh-CN.md) | [原目录 209 个](catalogue-lean.zh-CN.md)、[单段增长新增 62 个](return-minima.zh-CN.md)、[四步返回 13 个](bases.zh-CN.md#四步返回构造)、[成对增长新增 126 个](bases.zh-CN.md#五进制与其他成对增长构造)、[六步或八步新增的 8 个](short-cycles.zh-CN.md)、[四步普查新增的 121 个](four-survey.zh-CN.md)和[外段周期重复的 3 个](center-powers.zh-CN.md) |
 | 单个非常数块增长时，最短几步回归？ | [六步，最小为 197 进制](six-returns.zh-CN.md) | [具体三位块](triple-197.zh-CN.md)与[适用于所有进制的内部检验](triple-spectrum.zh-CN.md) |
 | 首尾能反复同时重现吗？ | [适用于所有进制的判据](end-recurrence.zh-CN.md) | [七进制 3,161 位阈值](seven-matches.zh-CN.md)及 [42 步内的排除](seven-returns.zh-CN.md) |
 | 如何证明五进制实例永不回文？ | [从具体数码出发的短证明](quinary.zh-CN.md) | [不相交轨道](quinary-orbits.zh-CN.md)与[回文起点](quinary-palindromes.zh-CN.md) |

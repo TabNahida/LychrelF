@@ -19,7 +19,7 @@ explaining why digit order changes the rank of a palindrome test.
 
 | Question | Start here | Further evidence |
 |---|---|---|
-| Which bases have examples? | [539 bases, including 130 odd bases](bases.md) | [209 archived proofs](catalogue-lean.md), [62 one-run additions](return-minima.md), [13 four-step constructions](bases.md#four-step-constructions), [126 more bases](bases.md#base-five-and-other-paired-returns), [eight six- or eight-step constructions](short-cycles.md) and [121 from the four-step survey](four-survey.md) |
+| Which bases have examples? | [542 bases, including 130 odd bases](bases.md) | [209 archived proofs](catalogue-lean.md), [62 one-run additions](return-minima.md), [13 four-step constructions](bases.md#four-step-constructions), [126 more bases](bases.md#base-five-and-other-paired-returns), [eight six- or eight-step constructions](short-cycles.md), [121 from the four-step survey](four-survey.md) and [three from repeated exterior schedules](center-powers.md) |
 | How short can a return with one nonconstant block be? | [Six steps, first in base 197](six-returns.md) | [An explicit triple](triple-197.md) and the [all-base interior test](triple-spectrum.md) |
 | Can the same two ends keep coming back? | [A criterion in every base](end-recurrence.md) | [3,161 digits in base seven](seven-matches.md) and [the 42-step obstruction](seven-returns.md) |
 | How was the base-five example proved? | [A short proof from the digits](quinary.md) | [Disjoint trajectories](quinary-orbits.md) and [palindromic starts](quinary-palindromes.md) |

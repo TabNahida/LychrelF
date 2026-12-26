@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 559 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 560 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -13,7 +13,7 @@
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
-4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (30)
+4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (31)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (13)
 6. [张量秩与熵](#专题-6--张量秩与熵) (9)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (32)
@@ -101,6 +101,7 @@
 | [197 进制利克瑞尔数的二元编码语言](base197-one-run.zh-CN.md) | [A binary language of ordinary Lychrel numbers in base 197](base197-one-run.md) |
 | [197 进制中真正的三位块回归](triple-197.zh-CN.md) | [A nonconstant three-digit return in base 197](triple-197.md) |
 | [八个进制的六步或八步回归](short-cycles.zh-CN.md) | [Eight bases with six- or eight-step returns](short-cycles.md) |
+| [1446、1794 和 3702 进制的最短回归](center-powers.zh-CN.md) | [Shortest returns in bases 1446, 1794 and 3702](center-powers.md) |
 | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) |
 | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) |
 | [26 进制中带独立核心参数的可重复核心环](base26-core-loops.zh-CN.md) | [Repeatable base-26 core loops with an independent core parameter](base26-core-loops.md) |

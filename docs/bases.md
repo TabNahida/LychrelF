@@ -4,9 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **539 distinct bases**, including **130 odd bases**.
+The tables cover **542 distinct bases**, including **130 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
-The [121 new four-step bases](#four-step-survey),
+The [three bases with repeated exterior schedules](#repeated-exterior-schedules),
+[121 new four-step bases](#four-step-survey),
 [eight six- and eight-step bases](#six-and-eight-steps),
 [126 other paired bases](#base-five-and-other-paired-returns),
 [62 other bases](#additional-kernel-checked-seeds),
@@ -38,6 +39,16 @@ no decimal example here.
   [base 146](base146-context-shell-families.md) an asymmetric construction
   gives a family with two parameters. These extensions have their own proofs.
   The table gives one representative per base.
+
+## Repeated exterior schedules
+
+These [three examples](center-powers.md) also give the shortest returns in their bases. The [two-kernel report](../results/center_powers_lean.json) checks the explicit integers. The last column gives the Lean theorem name.
+
+| Base | Credit | Digits | Steps / growth | Line | Lean |
+|---:|---|---:|---:|---:|---|
+| [1446](../results/center_powers.json#L9) | ★ | 464 | 10 / 2 | [1](../results/center_powers.txt#L1) | `base1446` |
+| [1794](../results/center_powers.json#L34) | ★ | 4,012 | 8 / 4 | [2](../results/center_powers.txt#L2) | `base1794` |
+| [3702](../results/center_powers.json#L57) | ★ | 5,552 | 8 / 4 | [3](../results/center_powers.txt#L3) | `base3702` |
 
 ## Four-step survey
 
