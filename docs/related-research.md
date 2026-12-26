@@ -212,6 +212,8 @@ steps with $g=1$. Allowing all growth rates drops the least base for a
 nine-step return to 3921 by repeating a three-step return three times.
 This distinction matters when counting primitive periods.
 
+**Unequal lengths.** With two growing words, a longer nonconstant word needs a least period sharing a factor greater than one with the length of the shorter word. The [overlap proof](coprime-overlap.md) applies in every base. In particular it excludes a single digit facing a nonconstant triple even when the fixed pieces and the number of steps are unbounded.
+
 **Allowing several growing words.** The [minimum return periods](word-exterior.md)
 in bases three, five, six and nine are 20, 22, 12 and 10 respectively.
 In [decimal](decimal-ends.md), two ends of 435 digits can agree again

@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 561 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 562 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -20,7 +20,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
-11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (29)
+11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (30)
 12. [Base 122](#topic-12--base-122) (18)
 13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (38)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (21)
@@ -319,6 +319,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Local separation and failed invariants for palindromic forests](palindromic-forest-obstructions.md) | [回文森林的局部分离与失效的不变量](palindromic-forest-obstructions.zh-CN.md) |
 | [Exact boundary synthesis for paired periodic interiors](periodic-boundary-synthesis.md) | [成对周期内部段的精确边界构造](periodic-boundary-synthesis.zh-CN.md) |
 | [Periodic interior carries and the two-digit collapse theorem](periodic-bulk-dynamics.md) | [周期内部进位与两位坍缩定理](periodic-bulk-dynamics.zh-CN.md) |
+| [A coprimality obstruction for unequal growing words](coprime-overlap.md) | [不等长增长字的互素障碍](coprime-overlap.zh-CN.md) |
 | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) |
 | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) |
 | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) |

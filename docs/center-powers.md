@@ -57,7 +57,7 @@ A constant sum gives a constant output deep in a single repeated word. For a non
 
 In a long strip near the outside the two repeating words have combined width at most four. Periods dividing two [collapse](periodic-bulk-dynamics.md). Indeed with alternating sums the two carry directions see the same neighbors. On an overflow the two outputs are shifted by one relative to each other, giving constant sums. A constant sum of $n$ can let the two directions choose different carries, still giving constant streams.
 
-The remaining possibility is one constant digit $d$ opposite a nonconstant triple. Look at the last addition producing the constant side. Number the columns cyclically in the direction of its carry. With input sums $q_i$ and incoming bits $e_i$,
+The remaining possibility is one constant digit $d$ opposite a nonconstant triple. The [coprimality obstruction](coprime-overlap.md) now excludes this in all bases. Here is also a direct argument for base 1446. Look at the last addition producing the constant side. Number the columns cyclically in the direction of its carry. With input sums $q_i$ and incoming bits $e_i$,
 
 ```math
 q_i=d+b e_{i+1}-e_i .
