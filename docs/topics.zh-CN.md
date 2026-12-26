@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 558 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 559 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (30)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (13)
 6. [张量秩与熵](#专题-6--张量秩与熵) (9)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (31)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (32)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -177,6 +177,7 @@
 | [十进制 27 对反例的全部位数](decimal-spacing.zh-CN.md) | [All widths of the 27-pair decimal exception](decimal-spacing.md) |
 | [十进制八步回归与 560 种中央插入串](decimal-insertions.zh-CN.md) | [Eight-step decimal returns and the 560 possible insertions](decimal-insertions.md) |
 | [十进制中有多少种两端能每八步重现？](decimal-streams.zh-CN.md) | [How many decimal ends can repeat every eight steps?](decimal-streams.md) |
+| [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) | [When both original halves reappear within twelve steps](decimal-halves.md) |
 | [七进制在 42 步内没有增长串返回](seven-returns.zh-CN.md) | [No growing-word return through 42 steps in base seven](seven-returns.md) |
 | [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) | [How long can a constant middle persist in base seven?](seven-window.md) |
 | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) | [A necessary base congruence for alternating neutral returns](alternating-groups.md) |

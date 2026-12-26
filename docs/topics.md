@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 558 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 559 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (30)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (13)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (31)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (32)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -177,6 +177,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [All widths of the 27-pair decimal exception](decimal-spacing.md) | [十进制 27 对反例的全部位数](decimal-spacing.zh-CN.md) |
 | [Eight-step decimal returns and the 560 possible insertions](decimal-insertions.md) | [十进制八步回归与 560 种中央插入串](decimal-insertions.zh-CN.md) |
 | [How many decimal ends can repeat every eight steps?](decimal-streams.md) | [十进制中有多少种两端能每八步重现？](decimal-streams.zh-CN.md) |
+| [When both original halves reappear within twelve steps](decimal-halves.md) | [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) |
 | [No growing-word return through 42 steps in base seven](seven-returns.md) | [七进制在 42 步内没有增长串返回](seven-returns.zh-CN.md) |
 | [How long can a constant middle persist in base seven?](seven-window.md) | [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) |
 | [A necessary base congruence for alternating neutral returns](alternating-groups.md) | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) |

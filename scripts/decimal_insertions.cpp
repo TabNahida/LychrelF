@@ -1,5 +1,5 @@
-// Exact exterior insertions and runs of complete half matches after multiples of eight.
-// Enumerate all 256 time strings directly, with no symmetry or lookahead.
+// Exact exterior insertions and runs of complete half matches through twelve steps.
+// Enumerate all bit strings directly, with no symmetry or lookahead.
 // Python uses endpoint necklaces and the general paired-column implementation.
 #include <algorithm>
 #include <array>
@@ -15,7 +15,6 @@
 using namespace std;
 
 namespace {
-constexpr int period = 8;
 using Cut = pair<int, string>;      // little-endian schedule, letter encoding (a,d)
 using Row = vector<pair<int, int>>; // label, destination
 
@@ -30,7 +29,7 @@ int offset(int g, int c) {
 
 // Fixed-width arithmetic, including empty input. A failed step is terminal.
 bool advance_middle(const Cut &cut, string &x) {
-    for (int i = 0; i < period; ++i) {
+    for (int i = 0; i < int(cut.second.size()); ++i) {
         int g = (cut.first >> i) & 1, c = cut.second[i] - 'a';
         int d = c & 1;
         string y(x.size() + g, '0');
@@ -75,7 +74,7 @@ struct Exterior {
             if (A < -1 || A >= (g ? 10 : 1))
                 continue;
             inner[i] = 'a' + 2 * (g ? A + 1 : -A) + D;
-            if (i + 1 < period) {
+            if (i + 1 < int(inner.size())) {
                 walk(src, cut, first_sum, h + lo, i + 1, inner);
             } else if (h + lo == first_sum) {
                 int v = number({cut.first, inner});
@@ -84,7 +83,7 @@ struct Exterior {
         }
     }
 
-    Exterior() {
+    explicit Exterior(int period) {
         number({-1, {}});
         string inner(period, 'a');
         for (size_t u = 0; u < nodes.size(); ++u) {
@@ -151,9 +150,47 @@ void census(const Exterior &graph) {
     }
 }
 
+// At all spacings except eight the whole vector of path counts repeats.
+// Output the number of label strings and middle digits surviving k rounds.
+void profile(const vector<Row> &edges, const vector<array<int, 11>> &life) {
+    using Level = map<int, mpz_class>;
+    Level level{{0, 1}};
+    vector<Level> history{level};
+    for (int d = 1; d <= 150; ++d) {
+        Level next;
+        for (const auto &[u, n] : level)
+            for (auto [_, v] : edges[u])
+                next[v] += n;
+        auto it = find(history.begin(), history.end(), next);
+        if (it != history.end()) {
+            cout << "R " << d << " " << it - history.begin() << "\n";
+            return;
+        }
+        cout << "L " << d << " " << next.size();
+        for (int m = 0; m < 2; ++m) {
+            vector<mpz_class> totals;
+            for (const auto &[v, n] : next)
+                for (int c = m; c < (m ? 11 : 1); ++c) {
+                    int end = life[v][c];
+                    if (int(totals.size()) < end)
+                        totals.resize(end);
+                    for (int k = 0; k < end; ++k)
+                        totals[k] += n;
+                }
+            cout << " " << totals.size();
+            for (const auto &n : totals)
+                cout << " " << n;
+        }
+        cout << "\n";
+        history.push_back(next);
+        level = move(next);
+    }
+    throw runtime_error("no repeating count vector");
+}
+
 // Subset construction allows a different schedule and a different cut each round.
 // The label is a sum, or the actual pair if both ends are required verbatim.
-void repeats(const Exterior &graph, bool sums) {
+void repeats(const Exterior &graph, bool sums, bool more = false) {
     map<vector<int>, int> ids;
     vector<vector<int>> sets;
     vector<Row> edges;
@@ -177,6 +214,7 @@ void repeats(const Exterior &graph, bool sums) {
     }
     cout << "D " << sums << " " << sets.size() << " " << arcs << "\n";
     vector<array<int, 2>> height(sets.size());
+    vector<array<int, 11>> life(sets.size());
     for (int m = 0; m <= 1; ++m) {
         vector<int> survivor;
         for (size_t i = 1; i < sets.size(); ++i) {
@@ -203,12 +241,17 @@ void repeats(const Exterior &graph, bool sums) {
                     ++survivor[length - 1];
                 }
                 height[i][m] = max(height[i][m], length);
+                life[i][m + c] = length;
             }
         }
         cout << "P " << sums << " " << m;
         for (int n : survivor)
             cout << " " << n;
         cout << "\n";
+    }
+    if (more) {
+        profile(edges, life);
+        return;
     }
     set<int> layer{0};
     for (int d = 1; d <= 500; ++d) {
@@ -230,9 +273,22 @@ void repeats(const Exterior &graph, bool sums) {
 }
 } // namespace
 
-int main() {
+int main(int argc, char **argv) {
     try {
-        Exterior graph;
+        if (argc == 2 && string(argv[1]) == "--other") {
+            for (int p = 1; p <= 12; ++p) {
+                if (p == 8)
+                    continue;
+                Exterior g(p);
+                cout << "T " << p << "\n";
+                repeats(g, false, true);
+                repeats(g, true, true);
+            }
+            return 0;
+        }
+        if (argc != 1)
+            throw invalid_argument("use --other for the smaller tables");
+        Exterior graph(8);
         census(graph);
         repeats(graph, false);
         repeats(graph, true);

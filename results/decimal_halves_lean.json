@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndFrames.lean": "ca259f67ceb8079e1395cac6f1c7161da283deee7dea9832bee8a9ddcd27257c",
+    "formal/EndStep.lean": "7e106fee006b55ec3c594572f31e2eeb51731d2be35400f524098790b6b569ca",
+    "formal/EndReturns.lean": "3caa492cb19ba0a91954af244cd9b2a6f3db5b0ef9b065586d7d1fd7a4681b3c",
+    "formal/FullHalves.lean": "5e2d885b931829a4df38bc0e7d27d6900f3bc99b5b744a931a74c2b59f48c9e4",
+    "formal/DecimalHalves.lean": "03c014529adc2b7fa05cdfedb40442e86b679bad1abe4c2c40c0120434c370a4",
+    "results/decimal_halves.json": "2a95a7527afc1043c01d6fcd958f790c344a95f74b603e94a4a1db4ff13a640e"
+  },
+  "export_sha256": "18125c561cc06c4e3b83668c1c6d636c446da96d3e354d5905b30f385e321b4f",
+  "declarations_checked": 3396,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "DecimalHalves.even",
+    "DecimalHalves.double",
+    "DecimalHalves.many"
+  ]
+}

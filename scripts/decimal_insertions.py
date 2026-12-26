@@ -177,9 +177,11 @@ def census(audit):
     return report, "\n".join(lines)+"\n"
 
 
-def automaton(sums):
+def automaton(sums, steps=8):
     """State = all (necklace, phase, cut) reached by this word of labels."""
-    roots = [(s,i,()) for g in range(2,5) for s in paired.schedules(10,8,g)
+    check(1 <= steps <= 12, "short period")
+    roots = [(s,i,()) for g in range((steps+3)//4,steps//2+1)
+             for s in paired.schedules(10,steps,g)
              for i in range(period(s))]
     sets = [frozenset(roots)]
     ids = {sets[0]: 0}
@@ -201,7 +203,7 @@ def automaton(sums):
     return sets, graph
 
 
-def lifetimes(sets, m):
+def lifetimes(sets, m, record=None):
     live = [(i, w, w) for i in range(1,len(sets))
             for w in ([""] if not m else "0123456789")]
     best = [0]*len(sets)
@@ -214,6 +216,8 @@ def lifetimes(sets, m):
             check(len(choices) <= 1, "ambiguous return")
             if choices:
                 after.append((i,w,choices[0]))
+                if record is not None:
+                    record[i,w] = k
                 best[i] = k
         if not after:
             return best, live, profile
@@ -226,7 +230,7 @@ def pair_sums(x,d):
     return tuple(int(a)+int(b) for a,b in zip(x[:d],x[::-1]))
 
 
-def least(graph, sums, m, winners, d, peak):
+def least(graph, sums, m, winners, d, peak, steps=8):
     """For equal-length partial words compare the high part first, then the low."""
     level = {0: ("", "")}
     for _ in range(d):
@@ -246,14 +250,14 @@ def least(graph, sums, m, winners, d, peak):
     check(len(start) == 2*d+m and start[0] != "0", "minimal example")
     x = start
     pals = []
-    for t in range(8*(peak+1)+1):
+    for t in range(steps*(peak+1)+1):
         if x == x[::-1]:
             pals.append(t)
-        if t%8 == 0:
+        if t%steps == 0:
             ok = (pair_sums(x,d) == pair_sums(start,d) if sums else
                   (x[:d],x[-d:]) == (start[:d],start[-d:]))
-            check(ok == (t <= 8*peak), "lifespan replay")
-        if t == 8*peak:
+            check(ok == (t <= steps*peak), "lifespan replay")
+        if t == steps*peak:
             last = x
         x = add(x)
     return dict(seed=start, last=last, palindromes=pals)
