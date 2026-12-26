@@ -30,7 +30,7 @@ length when that proves a minimum.
 | 4 | 5 | None. [6 works](short-period-minima.md). |
 | 5 | 21 | None. [22 works](quinary.md). |
 | 6 | 11 | None. [12 works](base6-orbits.md). |
-| 7 | 21 | None |
+| 7 | 42 | [None, by a separate computation](seven-returns.md) |
 | 8 | 7 | None. [8 works](paired-periods.md). |
 | 9 | 11 | [10 with two runs](paired-periods.md) or [one four-digit word](nine-word.md) |
 | 10 | 33 | [None, by a separate computation](decimal-ends.md) |

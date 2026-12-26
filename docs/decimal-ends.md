@@ -35,6 +35,8 @@ at most **33**. The words can be nonconstant and the finite pieces between
 them have no length bound. All eight possible end matches fail the extra
 conditions for a growing return. The fate of 196 remains open.
 
+At each of the eight periods above, [the same ends can return repeatedly](end-recurrence.md). One can prescribe both the depth and the finite number of rounds. The 11-step formula uses a shrinking central string of nines.
+
 ## 2. How the positive examples work
 
 A row gives an outside pair $Y,X$ and two blocks $U,V$ of equal length.

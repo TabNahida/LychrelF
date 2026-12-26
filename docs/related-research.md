@@ -219,6 +219,13 @@ after 8, 11, 12, 16, 22, 24, 32 or 33 steps among the first 33.
 None of those eight cases closes into a growing return. This distinguishes
 a long match from an identity that holds for all sufficiently large widths.
 
+**Repeated end matches.** In [base seven](seven-matches.md), 41 steps can
+preserve 3,160 digits on each side. At 3,161 digits, only multiples of 2
+or 3 work through step 42. For those multiples one can even prescribe
+the number of [successive matches](end-recurrence.md) and fill the middle
+arbitrarily behind fixed ends. Still [none of these periods](seven-returns.md)
+allows every variable word to grow.
+
 ## 7. What did the carry calculations settle?
 
 **Repeating one cycle.** In the [15-digit catalogue](complete-carry-pumping-catalogue.md),

@@ -95,6 +95,15 @@ python3 -B -I scripts/paired_seeds.py --lean --keep build/paired-lean
 python3 -B -I scripts/block_seed.py --keep build/block-lean
 ```
 
+For the [repeated ends](end-recurrence.md) and the [base-seven threshold](seven-matches.md), use the following checks. The [42-step exclusion](seven-returns.md) gives the native build and full search commands.
+
+```sh
+python3 -B -I scripts/return_frames.py --lean
+python3 -B -I scripts/seven_record.py --lean
+python3 -B -I scripts/seven_exterior.py
+python3 -B -I scripts/seven_gaps.py
+```
+
 For [end matches](decimal-ends.md), [all nines](maximal-repdigits.md)
 and [the 176-step comparison](guarded-comparison.md) use the commands in
 the individual proofs. The first two require large finite calculations.

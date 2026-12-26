@@ -24,7 +24,7 @@ W(k)=X_0 U_1^k X_1\cdots U_m^k X_m,\qquad T_b^p W(k)=W(k+h).
 | 4 | 5 | 无。[6 步可行](short-period-minima.zh-CN.md)。 |
 | 5 | 21 | 无。[22 步可行](quinary.zh-CN.md)。 |
 | 6 | 11 | 无。[12 步可行](base6-orbits.zh-CN.md)。 |
-| 7 | 21 | 无 |
+| 7 | 42 | [无，另行计算](seven-returns.zh-CN.md) |
 | 8 | 7 | 无。[8 步可行](paired-periods.zh-CN.md)。 |
 | 9 | 11 | [10 步，两段常数](paired-periods.zh-CN.md)或[一段四位词](nine-word.zh-CN.md) |
 | 10 | 33 | [无，另行计算](decimal-ends.zh-CN.md) |

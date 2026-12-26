@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndAgreement.lean": "d49d338b6d13887b5277190f2d398213be9b3936cc05c0c49283e53cb1ed23c7",
+    "formal/SevenRecord.lean": "102cf5ec98db7f17985cb01cafa855e97717970be1ab70fa6a225c954ba2c260",
+    "results/seven_3160.txt": "a4c92a234578b84fdbf6085d879e3c4bf3446490ad27c035477c360a9768c8ab"
+  },
+  "export_sha256": "b7f0e47cce7f98698c8eeb5c1d3ddad07954a1eb537861fb67a02db5e6c2a9d2",
+  "declarations_checked": 2911,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "SevenRecord.fortyOne",
+    "SevenRecord.witness"
+  ]
+}

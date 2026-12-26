@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 548 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 551 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (30)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (13)
 6. [张量秩与熵](#专题-6--张量秩与熵) (9)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (21)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (24)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -168,6 +168,9 @@
 | [五进制与七进制的交替溢出](alternating-strips.zh-CN.md) | [Alternating overflows in bases five and seven](alternating-strips.md) |
 | [五种联合模式在任意正整数倍周期下的障碍](neutral-windows.zh-CN.md) | [Five obstructions at every multiple of a joint pattern](neutral-windows.md) |
 | [十进制数的首尾何时能同时重现？](decimal-ends.zh-CN.md) | [When can both ends of a decimal number return?](decimal-ends.md) |
+| [很长的首尾重合何时能反复出现？](end-recurrence.zh-CN.md) | [When do long end matches repeat?](end-recurrence.md) |
+| [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) | [A sharp end-match threshold in base seven](seven-matches.md) |
+| [七进制在 42 步内没有增长串返回](seven-returns.zh-CN.md) | [No growing-word return through 42 steps in base seven](seven-returns.md) |
 | [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) | [How long can a constant middle persist in base seven?](seven-window.md) |
 | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) | [A necessary base congruence for alternating neutral returns](alternating-groups.md) |
 | [正比例的进制中存在数位增长](dyadic-growth.zh-CN.md) | [Digit growth in a positive proportion of bases](dyadic-growth.md) |

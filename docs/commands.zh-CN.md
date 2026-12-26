@@ -82,6 +82,15 @@ python3 -B -I scripts/paired_seeds.py --lean --keep build/paired-lean
 python3 -B -I scripts/block_seed.py --keep build/block-lean
 ```
 
+用下列命令核查[首尾反复重现](end-recurrence.zh-CN.md)与[七进制阈值](seven-matches.zh-CN.md)。原生程序构建与完整搜索命令见 [42 步内的排除](seven-returns.zh-CN.md)。
+
+```sh
+python3 -B -I scripts/return_frames.py --lean
+python3 -B -I scripts/seven_record.py --lean
+python3 -B -I scripts/seven_exterior.py
+python3 -B -I scripts/seven_gaps.py
+```
+
 [十进制两端吻合](decimal-ends.zh-CN.md)、[全九数](maximal-repdigits.zh-CN.md)及 [176 步比较](guarded-comparison.zh-CN.md)的复现命令各见相应证明。前两项需要较大规模的有限计算。
 
 [九个进制的增长界](root-images.zh-CN.md)需要分别核对起点数和第一次输出数的整数证书。对[二次幂进制中的单个目标](power-roots.zh-CN.md)，最后一条命令按从零开始的编号选择前驱。

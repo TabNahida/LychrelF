@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 548 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 551 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (30)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (13)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (21)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (24)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -168,6 +168,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Alternating overflows in bases five and seven](alternating-strips.md) | [五进制与七进制的交替溢出](alternating-strips.zh-CN.md) |
 | [Five obstructions at every multiple of a joint pattern](neutral-windows.md) | [五种联合模式在任意正整数倍周期下的障碍](neutral-windows.zh-CN.md) |
 | [When can both ends of a decimal number return?](decimal-ends.md) | [十进制数的首尾何时能同时重现？](decimal-ends.zh-CN.md) |
+| [When do long end matches repeat?](end-recurrence.md) | [很长的首尾重合何时能反复出现？](end-recurrence.zh-CN.md) |
+| [A sharp end-match threshold in base seven](seven-matches.md) | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) |
+| [No growing-word return through 42 steps in base seven](seven-returns.md) | [七进制在 42 步内没有增长串返回](seven-returns.zh-CN.md) |
 | [How long can a constant middle persist in base seven?](seven-window.md) | [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) |
 | [A necessary base congruence for alternating neutral returns](alternating-groups.md) | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) |
 | [Digit growth in a positive proportion of bases](dyadic-growth.md) | [正比例的进制中存在数位增长](dyadic-growth.zh-CN.md) |

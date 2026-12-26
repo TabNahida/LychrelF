@@ -14,6 +14,7 @@
 | 哪些进制有新起点？ | [单段增长搜索](return-minima.zh-CN.md)新增 62 个进制，其中 33 个为奇数进制。[完整目录](bases.zh-CN.md)现有 418 个进制，其中 123 个为奇数进制。 | 三个批次的复验分别覆盖 [7 个进制](../results/return_lean.json)、[54 个进制](../results/single_lean.json)和 [146866329 进制](../results/nine_lean.json)。 |
 | 418 个进制如何组成？ | 原目录 209 个、单段新增 62 个、四步构造 13 个，另有 [126 个进制](bases.zh-CN.md#五进制与其他成对增长构造)和[六步或八步新增的 8 个](short-cycles.zh-CN.md)。 | [138 个进制的成对增长证明](../results/paired_lean.json)与前三组重合 13 个，再加[五进制](quinary.zh-CN.md)。[1,583,958 位的证明](#4073906-进制的长证明)补全了四步构造组。 |
 | 哪些进制能在六步后回归？ | 允许任意多个数块增长时，[到 100001 进制为止恰有 16 个进制](six-returns.zh-CN.md)可行。在这个范围内，只有 197 进制能让单个非常数增长块六步回归。 | [17 条 Lean 见证](../formal/SixExamples.lean)、[有限分类](../results/six_returns.json)、[所有进制的内部检验](triple-spectrum.zh-CN.md)与[非常数实例](triple-197.zh-CN.md)。 |
+| 七进制有哪些进展？ | 前 42 步里，[首尾各 3,161 位](seven-matches.zh-CN.md)能同时重现的步数恰为 2 或 3 的倍数。每种都能[重复任意指定的有限轮](end-recurrence.zh-CN.md)。 | [42 步内无增长串返回](seven-returns.zh-CN.md) · [Lean 正例](../formal/ReturnFrames.lean) · [41 步实例](../formal/SevenRecord.lean) |
 | 可以直接数互不相交的轨道吗？ | 五进制 3,000 位至少 100,017,707,001,094 条，九进制 1,000 位至少 394,408,042,824 条。 | [五进制](quinary-orbits.zh-CN.md)分别列出形式化下界与更强的图计数。[九进制](nine-word.zh-CN.md)给出生成函数。 |
 | 回文起点能永远不再出现回文吗？ | [五进制](quinary-palindromes.zh-CN.md)从 1,729 位起的每一种长度都可以。 | [四个 Lean 实例](../formal/QuinaryPalindromes.lean)与[计数增长不等式的核验](../results/quinary_palindrome_graph.json)。 |
 | 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |

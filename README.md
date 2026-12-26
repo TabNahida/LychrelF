@@ -100,6 +100,20 @@ seed passes both. In base four, $255=3333_4$ is the least positive-time
 example. The strict minimum is **290 or 318**. The [4,194,304-step check](docs/verified/appendix-290/README.md)
 of 290 leaves that question open.
 
+## How often can both ends of a number return?
+
+**★ Tab Ye · LychrelF.** In base seven, among the first 42 additions, both
+ends can agree again to 3,161 digits each exactly at multiples of **2 or 3**.
+[One fewer digit](docs/seven-matches.md) lets 41 steps work too. Yet no
+[return in which every repeated word grows](docs/seven-returns.md) works
+in those 42 steps. The existence of a base-seven Lychrel number remains open.
+
+The [general criterion](docs/end-recurrence.md) turns arbitrarily long
+end matches into as many successive matches as we prescribe. In decimal a
+6,116-digit number keeps the same first and last 1,029 digits every
+11 steps through step 11,000 without hitting a palindrome. The formula
+uses up part of the middle each round.
+
 ## What can be proved in decimal?
 
 Keep adding after each palindrome. Each column gives the earliest possible

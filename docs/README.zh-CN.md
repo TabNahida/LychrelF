@@ -14,6 +14,7 @@
 |---|---|---|
 | 哪些进制已有实例？ | [418 个进制，其中 123 个为奇数进制](bases.zh-CN.md) | [原目录 209 个](catalogue-lean.zh-CN.md)、[单段增长新增 62 个](return-minima.zh-CN.md)、[四步返回 13 个](bases.zh-CN.md#四步返回构造)、[成对增长新增 126 个](bases.zh-CN.md#五进制与其他成对增长构造)和[六步或八步新增的 8 个](short-cycles.zh-CN.md) |
 | 单个非常数块增长时，最短几步回归？ | [六步，最小为 197 进制](six-returns.zh-CN.md) | [具体三位块](triple-197.zh-CN.md)与[适用于所有进制的内部检验](triple-spectrum.zh-CN.md) |
+| 首尾能反复同时重现吗？ | [适用于所有进制的判据](end-recurrence.zh-CN.md) | [七进制 3,161 位阈值](seven-matches.zh-CN.md)及 [42 步内的排除](seven-returns.zh-CN.md) |
 | 如何证明五进制实例永不回文？ | [从具体数码出发的短证明](quinary.zh-CN.md) | [不相交轨道](quinary-orbits.zh-CN.md)与[回文起点](quinary-palindromes.zh-CN.md) |
 | 最短多少步可以返回？ | [多段增长](word-returns.zh-CN.md)与[最短周期](word-exterior.zh-CN.md) | [双段增长](paired-short.zh-CN.md)、[四步返回密度](neutral-sieve.zh-CN.md)与[七进制障碍](seven-window.zh-CN.md) |
 | 只看两端能推断什么？ | [十进制 435 对数位的精确阈值](decimal-ends.zh-CN.md) | [全九数](maximal-repdigits.zh-CN.md)、[中央进位](centre-split.zh-CN.md)与[典型等待时间](typical-delay.zh-CN.md) |
