@@ -1,5 +1,7 @@
 # Growth and visits on every decimal orbit
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Here the initial integer is any `n>0`. Iterate the ordinary decimal

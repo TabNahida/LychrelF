@@ -1,5 +1,7 @@
 # Exact repair of the first stationary-prefix defect
 
+**English** · [简体中文](stationary-defect-repair-gate.zh-CN.md) · [Topic index](topics.md)
+
 This continuation proves an exact local repair criterion for every
 stationary-positive odd base. It explains the previously frozen five-pair
 transients and gives a phase-sensitive obstruction to prefix growth. It

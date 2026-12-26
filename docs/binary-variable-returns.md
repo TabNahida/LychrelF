@@ -1,5 +1,7 @@
 # Variable binary return gaps: exact closure and a projection barrier
 
+**English** · [简体中文](binary-variable-returns.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Conclusions and scope
 
 The [fixed-return obstruction](binary-middle-recurrence.md) excludes

@@ -1,5 +1,7 @@
 # A spatial proof of the 10001 pattern
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 The [time certificate](../appendix-exact/README.md) reduces equality at

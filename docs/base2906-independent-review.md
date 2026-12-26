@@ -1,5 +1,7 @@
 # Independent review of the base-2906 family and bounded SMT encoding
 
+**English** · [简体中文](base2906-independent-review.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Verdict and review boundary
 
 The ordinary base-2906 family is valid for **every integer $k\ge1$**.

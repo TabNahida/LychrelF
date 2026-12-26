@@ -1,5 +1,7 @@
 # Searching every internal carry of a fixed phase layout
 
+**English** · [简体中文](variable-carry-search.zh-CN.md) · [Topic index](topics.md)
+
 The [fixed-carry obstruction](carry-skeleton-rigidity.md) does not forbid a
 transfer that changes the carries. This experiment removes that restriction:
 every internal carry is an independent Boolean unknown. The phase lengths,

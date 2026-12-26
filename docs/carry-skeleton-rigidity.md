@@ -1,5 +1,7 @@
 # Necessary equations for transferring a fixed carry layout
 
+**English** · [简体中文](carry-skeleton-rigidity.zh-CN.md) · [Topic index](topics.md)
+
 Can a known family in base 11, 17, or 26 be transferred to another base
 simply by changing its digits? The answer depends on which parts of its
 structure are kept. This note gives an exact obstruction when the phase

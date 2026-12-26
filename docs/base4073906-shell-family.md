@@ -1,5 +1,7 @@
 # An ordinary Lychrel family in base 4073906
 
+**English** · [简体中文](base4073906-shell-family.zh-CN.md) · [Topic index](topics.md)
+
 Let `b = 4073906`. This note specifies an infinite family of ordinary
 reverse-and-add Lychrel numbers in this base, using a width-17 returning
 core and a finite recursive outer word. The first displayed family member

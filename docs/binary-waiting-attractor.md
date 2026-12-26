@@ -1,5 +1,7 @@
 # A complete two-cycle waiting language and exponentially many cycles
 
+**English** · [简体中文](binary-waiting-attractor.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and relationship to earlier work
 
 Let `G` be the actual binary waiting map and `E(M)=1 M 0`, with literal

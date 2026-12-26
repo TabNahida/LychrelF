@@ -1,5 +1,7 @@
 # Core-return checks at three additional outer-shell bases
 
+**English** · [简体中文](selected-outer-family-core-returns.zh-CN.md) · [Topic index](topics.md)
+
 The [outer-shell arithmetic derivation](outer-base-arithmetic.md) proves
 that every base
 

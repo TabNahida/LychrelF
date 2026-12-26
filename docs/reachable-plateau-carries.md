@@ -1,5 +1,7 @@
 # Reachable plateau carries: a radial quotient and long false stability
 
+**English** · [简体中文](reachable-plateau-carries.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What is proved and what remains open
 
 The last-digit-one plateau map has an exact quotient by opposite

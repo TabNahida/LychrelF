@@ -1,5 +1,7 @@
 # Endpoint potentials and the base-six period-sixteen exclusion
 
+**English** · [简体中文](exterior-growth-bounds.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result
 
 Every base-six one-constant-run boundary cycle satisfies

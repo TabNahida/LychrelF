@@ -1,5 +1,7 @@
 # Machine-checked examples in 209 bases
 
+**English** · [简体中文](catalogue-lean.zh-CN.md) · [Topic index](topics.md)
+
 [Browse by base](bases.md#kernel-checked-seeds) · [Other constructions](bases.md#four-step-constructions) · [Verification guide](verified/README.md)
 
 The [index](../results/ordinary_catalog.json) selects one ordinary

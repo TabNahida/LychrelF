@@ -1,5 +1,7 @@
 # Ordinary base-146 Lychrel numbers from the asymmetric core context
 
+**English** · [简体中文](base146-context-shell-families.zh-CN.md) · [Topic index](topics.md)
+
 The asymmetric core family gives explicit **ordinary Lychrel numbers in
 base 146** after insertion into the existing compatible outer shell.
 For every pair of independent integers $r\ge0$ and $k\ge1$, the full word

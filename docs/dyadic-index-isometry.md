@@ -1,5 +1,7 @@
 # A universal exact index sieve for fixed carry suffixes
 
+**English** · [简体中文](dyadic-index-isometry.zh-CN.md) · [Topic index](topics.md)
+
 Every genuine fixed suffix beginning at `00001100` has a canonical
 center numerator C_n. For any two distinct integer hierarchy indices,
 

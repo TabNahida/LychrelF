@@ -1,5 +1,7 @@
 # A finite obstruction for visible binary returns with flexible carries
 
+**English** · [简体中文](binary-flexible-returns.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result
 
 The [completed-return interface](binary-completed-returns.md) showed why

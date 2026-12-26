@@ -1,5 +1,7 @@
 # Independent conceptual review of the symbolic layers and base-27026 family
 
+**English** · [简体中文](parametric-core-layers-review.zh-CN.md) · [Topic index](topics.md)
+
 ## Finding
 
 No conceptual defect was found in the reviewed symbolic elimination,

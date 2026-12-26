@@ -1,5 +1,7 @@
 # A two-successor recurrence for palindromic exact-return cores
 
+**English** · [简体中文](palindromic-core-recurrence.zh-CN.md) · [Topic index](topics.md)
+
 Every admissible palindromic folded state has at most two inward
 successors in every even base. This is an all-width local theorem,
 with explicit formulas and exact digit bounds; it is not an all-width

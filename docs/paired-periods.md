@@ -1,5 +1,7 @@
 # Two equally growing periodic words at unrestricted finite widths
 
+**English** · [简体中文](paired-periods.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What is classified
 
 Fix ordinary reverse-and-add $T_b$. Consider a canonical word

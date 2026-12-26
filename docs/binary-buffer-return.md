@@ -1,5 +1,7 @@
 # All-width finite exterior returns and the limit of graph emptiness
 
+**English** · [简体中文](binary-buffer-return.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Main result
 
 The binary normalized overflow language remaining after the

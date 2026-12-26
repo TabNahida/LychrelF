@@ -1,5 +1,7 @@
 # Independent review of the quotient outer family and core obstruction
 
+**English** · [简体中文](quotient-outer-family-review.zh-CN.md) · [Topic index](topics.md)
+
 No conceptual defect was found in the
 [outer-family and all-width core proof](quotient-outer-family.md).
 The review preserves every author file and predecessor artifact.

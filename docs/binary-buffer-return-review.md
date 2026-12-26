@@ -1,5 +1,7 @@
 # Independent review of all-width binary exterior returns
 
+**English** · [简体中文](binary-buffer-return-review.zh-CN.md) · [Topic index](topics.md)
+
 ## Verdict and precise consequence
 
 No defect was found in the theorem or scope statements in

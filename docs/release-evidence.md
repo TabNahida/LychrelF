@@ -1,5 +1,7 @@
 # Ordinary Lychrel numbers in bases three and six
 
+**English** · [简体中文](release-evidence.zh-CN.md) · [Topic index](topics.md)
+
 For the full preliminary release see the [base index](bases.md),
 [extended verification](verified/README.md) and [archive record](submission-status.md).
 This note records the earlier comparison for bases three and six.

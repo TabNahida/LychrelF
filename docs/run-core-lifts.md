@@ -1,5 +1,7 @@
 # Universal core lifts with arbitrary internal run lengths
 
+**English** · [简体中文](run-core-lifts.zh-CN.md) · [Topic index](topics.md)
+
 The [two universal core lifts](universal-core-lifts.md) extend to arbitrary
 internal runs of zeros and maximum digits. This supplies a further
 independently selectable parameter in every accepting core base, and a

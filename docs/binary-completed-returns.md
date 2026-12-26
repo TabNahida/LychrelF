@@ -1,5 +1,7 @@
 # Actual completed binary returns and a core reinjection interface
 
+**English** · [简体中文](binary-completed-returns.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and limits
 
 This note studies **completed** actual returns at exterior width seven.

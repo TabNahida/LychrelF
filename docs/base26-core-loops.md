@@ -1,5 +1,7 @@
 # Repeatable base-26 core loops with an independent core parameter
 
+**English** · [简体中文](base26-core-loops.zh-CN.md) · [Topic index](topics.md)
+
 The [exact folded core automaton](core-return-automaton.md) contains two
 repeatable loops that give explicit infinite sets of returning cores.
 Define the base-26 digit blocks

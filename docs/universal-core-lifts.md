@@ -1,5 +1,7 @@
 # Two universal block lifts of every returning core
 
+**English** · [简体中文](universal-core-lifts.zh-CN.md) · [Topic index](topics.md)
+
 Every core satisfying the exact two-map return can be enlarged by either
 of two explicit block constructions. The result holds uniformly in the
 base, the original core width, and the number of inserted blocks. It

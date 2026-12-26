@@ -1,5 +1,7 @@
 # Carry excursions on the new width-seventeen backbones
 
+**English** · [简体中文](new_core_excursions.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. An all-index result and a two-parameter reduction
 
 The three saved positive paths in the newly classified bases 52866 and

@@ -1,5 +1,7 @@
 # Half-rate padding and finite normalized binary waiting dynamics
 
+**English** · [简体中文](binary-waiting-half-rate.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The all-time theorem
 
 Let `W=L0 P1` be the actual partial binary waiting map, `E(M)=1 M 0`,

@@ -1,5 +1,7 @@
 # Strict digit growth in the single-run model
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 For every decimal [fixed-ends return](../appendix-decimal/README.md) of period $p$ and total digit growth $g$,

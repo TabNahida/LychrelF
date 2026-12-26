@@ -1,5 +1,7 @@
 # A joint quadratic-character obstruction of prime density 25/32
 
+**English** · [简体中文](joint-galois-characters.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The structural result
 
 For the joint insertion equation `C[n,m]*B+D[n,m]=0`, this note gives

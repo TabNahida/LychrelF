@@ -1,5 +1,7 @@
 # Modular carry centering: a four-step obstruction and finite positive cases
 
+**English** · [简体中文](modular-carry-centering.zh-CN.md) · [Topic index](topics.md)
+
 The earlier [forest investigation](palindromic-forest-obstructions.md)
 excluded a carry-only translation to a fixed rotation over the rationals
 at base 50. Its displayed conflicting translation difference was

@@ -1,5 +1,7 @@
 # A binomial tree for inverse steps in power-of-two bases
 
+**English** · [简体中文](power-of-two-preimages.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. An asymptotic counting theorem
 
 Fix $b=2^m$ with $m\ge1$. There is a constructive set of ordinary

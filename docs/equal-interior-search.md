@@ -1,5 +1,7 @@
 # Equal nonextreme growing digits: exact periods and a bounded search
 
+**English** · [简体中文](equal-interior-search.zh-CN.md) · [Topic index](topics.md)
+
 The two-front argument in [two-front dynamics](two-front-dynamics.md)
 leaves a separate possibility: both growing interiors can have the same
 digit, strictly between zero and the maximum digit. This note derives an

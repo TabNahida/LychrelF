@@ -1,5 +1,7 @@
 # A conditional zero-buffer barrier for the binary normal form
 
+**English** · [简体中文](binary-zero-buffer-barrier.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The [three-cluster normal-form theorem](binary-three-cluster-normal-form.md)

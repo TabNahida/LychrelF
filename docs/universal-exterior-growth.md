@@ -1,5 +1,7 @@
 # Sharp endpoint growth bounds in every base
 
+**English** · [简体中文](universal-exterior-growth.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 Let $b\ge2$, and let a closed reverse-and-add endpoint walk have $p$

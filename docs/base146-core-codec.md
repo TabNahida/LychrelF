@@ -1,5 +1,7 @@
 # A complete three-symbol literal codec in base 146
 
+**English** · [简体中文](base146-core-codec.zh-CN.md) · [Topic index](topics.md)
+
 Every exact returning core in base 146 has one and only one finite code
 over the symbols **1, L, K**, with respective width increments **1, 13,
 14**. The empty code represents the shortest core of width 5. The

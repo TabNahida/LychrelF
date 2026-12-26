@@ -1,5 +1,7 @@
 # A lift-irreducible core search over all bases through width 21
 
+**English** · [简体中文](irreducible-palindromic-core-bases.zh-CN.md) · [Topic index](topics.md)
+
 Among palindromic cores of widths at most 21, the exact two-core-map
 return occurs in precisely these bases:
 

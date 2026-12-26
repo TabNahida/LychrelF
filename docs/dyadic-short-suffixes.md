@@ -1,5 +1,7 @@
 # All-index classification of two-edge dyadic suffixes
 
+**English** · [简体中文](dyadic-short-suffixes.zh-CN.md) · [Topic index](topics.md)
+
 For every legal hierarchy index n and every integer base, a suffix of
 zero, one, or two carry edges accepts only in the following two cases:
 

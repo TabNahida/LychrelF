@@ -1,5 +1,7 @@
 # Root windows, signed carry memory, and uniform extinction in an infinite odd-base family
 
+**English** · [简体中文](odd-pulse-root-window-research-continuation.zh-CN.md) · [Topic index](topics.md)
+
 ## Abstract
 
 We continue the analysis of an isolated carry pulse in retained-width

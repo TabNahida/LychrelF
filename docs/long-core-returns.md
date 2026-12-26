@@ -1,5 +1,7 @@
 # Longer core returns as finite folded carry graphs
 
+**English** · [简体中文](long-core-returns.zh-CN.md) · [Topic index](topics.md)
+
 This note extends the [two-map core automaton](core-return-automaton.md)
 to any fixed even number of core maps. A core map represents two ordinary
 reverse-and-add operations. The target equation is

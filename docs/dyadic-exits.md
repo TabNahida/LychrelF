@@ -1,5 +1,7 @@
 # All carry exits from the 2-adic prefix hierarchy
 
+**English** · [简体中文](dyadic-exits.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and quantifiers
 
 The [hierarchy theorem](dyadic-hierarchy.md) describes one repeated

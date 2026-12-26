@@ -1,5 +1,7 @@
 # The base-26 core map and its outer carry constraints
 
+**English** · [简体中文](base26-core-analysis.zh-CN.md) · [Topic index](topics.md)
+
 This note derives a fixed-width core map from David Seal's published
 base-26 reverse-and-add family, as transcribed in
 [`results/known_examples.json`](../results/known_examples.json). The outer

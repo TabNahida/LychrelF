@@ -1,5 +1,7 @@
 # The complete base-26 language of exact returning cores
 
+**English** · [简体中文](base26-complete-core-language.zh-CN.md) · [Topic index](topics.md)
+
 The [all-width core automaton](core-return-automaton.md) has 80 reachable
 states in base 26, of which exactly 18 can reach acceptance. This note
 classifies every core satisfying its exact two-core-map return, including

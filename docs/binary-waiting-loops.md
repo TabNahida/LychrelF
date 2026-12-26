@@ -1,5 +1,7 @@
 # Actual binary waiting loops: infinite families and reset compatibility
 
+**English** · [简体中文](binary-waiting-loops.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Actual waiting need not end
 
 The previous [variable-return investigation](binary-variable-returns.md)

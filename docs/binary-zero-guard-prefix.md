@@ -1,5 +1,7 @@
 # Three zero guards force the binary prefix carry
 
+**English** · [简体中文](binary-zero-guard-prefix.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The all-width result
 
 Consider the exact width-seven visible binary prefix defined in

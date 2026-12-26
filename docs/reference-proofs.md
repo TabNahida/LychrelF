@@ -1,5 +1,7 @@
 # Reference proofs and reproduced constructions
 
+**English** · [简体中文](reference-proofs.zh-CN.md) · [Topic index](topics.md)
+
 This note preserves the explicit derivations used while developing the
 research tools. All numerals inside word formulas are written most
 significant digit first. The core implementation stores digit tuples in

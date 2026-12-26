@@ -1,5 +1,7 @@
 # Decimal visit bounds by adaptive prefixes
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Write `H(n,t)` for the number of palindromes at times 1 through `t`

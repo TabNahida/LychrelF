@@ -1,5 +1,7 @@
 # Why finitely many source cores do not suffice in base 146
 
+**English** · [简体中文](core-constructor-obstructions.zh-CN.md) · [Topic index](topics.md)
+
 The universal run lifts and two-source wrappers do not form a complete
 construction system in every accepting base, even when arbitrary finitely
 many source cores, source phases, and padding normalization are allowed.

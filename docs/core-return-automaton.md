@@ -1,5 +1,7 @@
 # A folded finite-state decision procedure for exact core returns
 
+**English** · [简体中文](core-return-automaton.zh-CN.md) · [Topic index](topics.md)
+
 The two-step core map in [the base-26 analysis](base26-core-analysis.md)
 admits an exact finite-state test for the return
 

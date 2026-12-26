@@ -1,5 +1,7 @@
 # A growth bound for every trajectory in infinitely many bases
 
+**English** · [简体中文](two-pair-growth.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. A finite-time inequality
 
 Let $\ell_b(n)$ denote the length of the usual base-$`b`$ numeral.

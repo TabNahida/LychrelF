@@ -1,6 +1,6 @@
 # LychrelF research guide
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [Topic index](topics.md)
 
 [Find Lychrel Number](../README.md) · **Tab Ye** · Preliminary results
 
@@ -38,6 +38,8 @@ also treats which trajectories can meet.
    to published families in base six.
 
 ## Research record
+
+Use the [English and Chinese topic index](topics.md) to find a derivation, an independent review or a proof appendix by subject. Each row links to both editions.
 
 [Selected notes](research-notes.md) group derivations and independent checks.
 The [longer research history](research-history.md) and [experiment log](experiments.md)

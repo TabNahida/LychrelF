@@ -1,5 +1,7 @@
 # All-index exclusion for the unresolved base-27026 self-loop
 
+**English** · [简体中文](base27026-self-loop.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The remaining `00001100` self-loop on the shortest base-27026 carry

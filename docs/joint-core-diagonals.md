@@ -1,5 +1,7 @@
 # Every positive joint diagonal is excluded
 
+**English** · [简体中文](joint-core-diagonals.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Statement and scope
 
 Keep the two-anchor insertion family of

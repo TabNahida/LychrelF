@@ -1,5 +1,7 @@
 # Three- and four-digit ancestors characterize Mersenne bases
 
+**English** · [简体中文](mersenne-ancestors.zh-CN.md) · [Topic index](topics.md)
+
 For ordinary reverse-and-add $`T_b(n)=n+\mathrm{rev}_b(n)`$, fix
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad

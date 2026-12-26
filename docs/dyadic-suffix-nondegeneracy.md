@@ -1,5 +1,7 @@
 # Every genuine fixed-suffix conic is nondegenerate
 
+**English** · [简体中文](dyadic-suffix-nondegeneracy.zh-CN.md) · [Topic index](topics.md)
+
 For every finite carry suffix beginning at `00001100` and ending at a
 genuine odd or even center, the raw conic constant has exactly two
 factors of three. In particular it cannot vanish. The corresponding

@@ -1,5 +1,7 @@
 # Independent review of the fourth-entry center filter
 
+**English** · [简体中文](odd-valuation-three-fourth-entry-center-filter-review.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result, assumptions, and independent checks
 
 The [center-filter package](odd-valuation-three-fourth-entry-center-filter.md)

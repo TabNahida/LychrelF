@@ -1,5 +1,7 @@
 # Independent review of the quantitative accepting-base bound
 
+**English** · [简体中文](core-base-bound-review.zh-CN.md) · [Topic index](topics.md)
+
 The review found **no correctness defect** in the stated necessary bound
 
 ```math

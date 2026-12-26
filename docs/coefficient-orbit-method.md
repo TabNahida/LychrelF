@@ -1,5 +1,7 @@
 # Exact coefficient-orbit exploration and certificates
 
+**English** · [简体中文](coefficient-orbit-method.zh-CN.md) · [Topic index](topics.md)
+
 [`lychrelf/coefficient_orbits.py`](../lychrelf/coefficient_orbits.py) explores
 reverse-and-add directly on a quadratic family
 

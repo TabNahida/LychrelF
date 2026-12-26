@@ -1,5 +1,7 @@
 # Endpoint restrictions for arbitrary normalized core periods
 
+**English** · [简体中文](core-endpoint-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 This note gives structural restrictions on every normalized core return,
 without fixing its period or width. It does **not** exclude every primitive
 longer period. The restrictions also apply to every normalized core-map

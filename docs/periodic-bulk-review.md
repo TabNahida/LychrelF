@@ -1,5 +1,7 @@
 # Independent review of the periodic bulk obstruction
 
+**English** · [简体中文](periodic-bulk-review.zh-CN.md) · [Topic index](topics.md)
+
 ## Conclusion and scope clarification
 
 The algebraic absorption theorem, the all-base recurrent classification,

@@ -1,5 +1,7 @@
 # Exact endpoint language at the maximal base-six growth rate
 
+**English** · [简体中文](exterior-equality-language.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The endpoint bound $g\le p/2$ has a useful equality case. Every closed

@@ -1,5 +1,7 @@
 # Linking the critical pulse cocycle to its compulsory root visit
 
+**English** · [简体中文](odd-pulse-critical-root-cocycle.zh-CN.md) · [Topic index](topics.md)
+
 ## Scope and result
 
 Assume the stationary-positive, two-critical, valuation-two setting of

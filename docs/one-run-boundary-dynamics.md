@@ -1,5 +1,7 @@
 # Exact boundary dynamics for one growing constant-digit run
 
+**English** · [简体中文](one-run-boundary-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 This note replaces sampled run fitting for the one-run class by a direct
 map on two rational coefficients. It derives canonical finite boundaries,
 reversal, an autonomous boundary transition, and a sufficient recurrence

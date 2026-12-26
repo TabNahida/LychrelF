@@ -1,5 +1,7 @@
 # Complete two-critical pulse extinction and all-width stationary growth
 
+**English** · [简体中文](odd-pulse-completion-research-continuation.zh-CN.md) · [Topic index](topics.md)
+
 ## Abstract
 
 Every stationary-positive odd base b>=51 whose stationary auxiliary

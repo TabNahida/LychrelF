@@ -1,5 +1,7 @@
 # Quadratic characters restrict the compatible shell bases
 
+**English** · [简体中文](outer-quadratic-obstructions.zh-CN.md) · [Topic index](topics.md)
+
 The exact [outer arithmetic criterion](outer-base-arithmetic.md) requires
 
 ```math

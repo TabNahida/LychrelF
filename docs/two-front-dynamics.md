@@ -1,5 +1,7 @@
 # Exact dynamics for two growing digit runs
 
+**English** · [简体中文](two-front-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 This note develops a direct state description for words of the form
 
 ```math

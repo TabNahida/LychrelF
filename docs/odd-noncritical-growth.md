@@ -1,5 +1,7 @@
 # An all-base growth obstruction for noncritical odd Q rays
 
+**English** · [简体中文](odd-noncritical-growth.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The theorem and the retained-width setting
 
 Let b=2m+1 be an odd base. Suppose five is absent from the signed

@@ -1,5 +1,7 @@
 # Alternating singleton and double binary pulse clusters
 
+**English** · [简体中文](binary-mixed-pulse-languages.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. A mixed-language theorem with arbitrary gaps
 
 Group binary reverse-and-add steps into pairs whose first low digit is

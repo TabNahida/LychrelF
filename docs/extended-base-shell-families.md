@@ -1,5 +1,7 @@
 # Complete four-phase shell families in bases 50, 98, and 146
 
+**English** · [简体中文](extended-base-shell-families.zh-CN.md) · [Topic index](topics.md)
+
 The outer-shell arithmetic criterion and the exact core-return automaton
 can be combined in bases **50, 98, and 146**. For each base, the explicit
 words below and in the saved artifact prove a four-step nonpalindromic

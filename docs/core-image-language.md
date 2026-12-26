@@ -1,5 +1,7 @@
 # A four-state preimage language and the radius-four core exclusions
 
+**English** · [简体中文](core-image-language.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 There is an exact deterministic four-state recognizer for fixed-width

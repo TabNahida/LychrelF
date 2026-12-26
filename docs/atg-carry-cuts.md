@@ -1,5 +1,7 @@
 # Arithmetic tensor geometry of a family of ordinary Lychrel seeds
 
+**English** · [简体中文](atg-carry-cuts.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What the tensor tests
 
 Let $b=2^m$, $m\ge1$, and $N=b^2=4^m$. Keep the fixed ends and

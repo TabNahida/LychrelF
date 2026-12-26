@@ -1,5 +1,7 @@
 # A block-lift induction excluding the base-six period-twenty one-run cycle
 
+**English** · [简体中文](exterior-block-period-twenty.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and precise scope
 
 There is no base-six one-constant-run boundary cycle of period twenty,

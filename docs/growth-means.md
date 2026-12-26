@@ -1,5 +1,7 @@
 # Certified local growth bounds for unrestricted trajectories
 
+**English** · [简体中文](growth-means.zh-CN.md) · [Topic index](topics.md)
+
 For every positive initial integer, continue ordinary reverse-and-add
 after any palindrome. If $\ell_t$ is the length of the numeral after
 $t$ additions, the limits inferior and superior of $\ell_t/t$ lie

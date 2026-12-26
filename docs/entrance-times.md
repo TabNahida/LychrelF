@@ -1,5 +1,7 @@
 # First palindromes on the way to the seven-digit target
 
+**English** · [简体中文](entrance-times.zh-CN.md) · [Topic index](topics.md)
+
 Fix $b\ge2$ and $`T_b(n)=n+\mathrm{rev}_b(n)`$. Write
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad

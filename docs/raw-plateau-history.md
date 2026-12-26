@@ -1,5 +1,7 @@
 # Exact seed selection, a twelve-predecessor counterexample, and the deepest carry frontier
 
+**English** · [简体中文](raw-plateau-history.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and limits
 
 Three conclusions refine the preceding

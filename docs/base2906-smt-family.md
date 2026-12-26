@@ -1,5 +1,7 @@
 # A certified base-2906 family from variable-base digit constraints
 
+**English** · [简体中文](base2906-smt-family.zh-CN.md) · [Topic index](topics.md)
+
 The bounded variable-base search found a returning core in **base 2906**,
 which had not previously been recorded in this repository. A compatible
 outer shell now gives explicit ordinary Lychrel numbers in that base:

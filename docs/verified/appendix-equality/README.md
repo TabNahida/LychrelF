@@ -1,5 +1,7 @@
 # All the decimal records with twelve visits in the first 53 steps
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Use canonical decimal expansions and positive inputs. Write `T(n)=n+reverse(n)`.

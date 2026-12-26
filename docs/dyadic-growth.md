@@ -1,5 +1,7 @@
 # Digit growth in a positive proportion of bases
 
+**English** · [简体中文](dyadic-growth.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. A parameter choice from the base
 
 Use ordinary reverse-and-add $T_b$ and write $\ell_b(n)$ for digit

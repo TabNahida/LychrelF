@@ -1,5 +1,7 @@
 # Pairwise separation and counting of the base-1286 mixed core families
 
+**English** · [简体中文](base1286-mixed-tail-separation.zh-CN.md) · [Topic index](topics.md)
+
 The [universal mixed-block construction](universal-core-lifts.md) gives
 one returning core for every palindrome in the symbols A and B. In base
 1286, all these families have pairwise different exact polynomial tails,

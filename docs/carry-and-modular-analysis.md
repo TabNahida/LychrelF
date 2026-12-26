@@ -1,5 +1,7 @@
 # Carry structure and modular constraints
 
+**English** · [简体中文](carry-and-modular-analysis.zh-CN.md) · [Topic index](topics.md)
+
 This note records independently derived facts about reverse-and-add. The one-step criteria below are proved equivalences. They do not, by themselves, establish a forward-invariant set that avoids palindromes forever. Finding and proving such a set remains a separate task.
 
 These derivations are not presented as novel discoveries. A related public project is [196-carry-asymmetry](https://github.com/nkc-daiki/196-carry-asymmetry). That repository is a non-authoritative comparison source; the arguments here do not rely on its claims, correctness, completeness, or priority.

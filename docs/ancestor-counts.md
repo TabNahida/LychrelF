@@ -1,5 +1,7 @@
 # Counts of ancestors and of clear incoming paths
 
+**English** · [简体中文](ancestor-counts.zh-CN.md) · [Topic index](topics.md)
+
 For the ordinary reverse-and-add map $T_b$, let $M_b$ count the
 positive integers that ever reach $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$,
 including $A_b$ itself. Write $C_b$ for the number with no palindrome

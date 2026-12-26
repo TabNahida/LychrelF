@@ -1,5 +1,7 @@
 # Actual binary reinjection: a modular invariant and an exact center test
 
+**English** · [简体中文](binary-reinjection-structure.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and unresolved strengthening
 
 This package continues the [arbitrary-gap carry language](binary-return-carry-language.md).

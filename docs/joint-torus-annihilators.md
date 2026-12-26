@@ -1,5 +1,7 @@
 # Uniform joint-prime obstructions from a norm-one torus
 
+**English** · [简体中文](joint-torus-annihilators.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result, provenance, and scope
 
 This package continues the joint core insertion equation

@@ -1,5 +1,7 @@
 # Local overflow obstructions with arbitrary exterior boundaries
 
+**English** · [简体中文](periodic-local-obstructions.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 Sixteen of the 42 positive-growth nonconstant width-three bulk strongly

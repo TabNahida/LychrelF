@@ -1,5 +1,7 @@
 # Two hundred bases with ordinary Lychrel families
 
+**English** · [简体中文](ordinary-one-run-families.zh-CN.md) · [Topic index](topics.md)
+
 [All bases and credits](bases.md) · [Proof methods](catalogue-lean.md) · [Period bounds](verified/appendix-frontier/README.md)
 
 This collection supplies a reproducible family in **200 distinct

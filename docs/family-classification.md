@@ -1,5 +1,7 @@
 # Exact classification of affine run-length families
 
+**English** · [简体中文](family-classification.zh-CN.md) · [Topic index](topics.md)
+
 Seed counts can greatly exceed the number of structures represented by
 their eventual trajectories. `lychrelf.families.classify_scan` groups
 certified templates only when it proves exact equality under phase rotation

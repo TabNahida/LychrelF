@@ -1,5 +1,7 @@
 # Exact arithmetic tensor geometry for the literal orbit codes
 
+**English** · [简体中文](orbit-tensor.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The predicate and its dimensions
 
 Use any one graph from [closed-walk orbits](paired-orbits.md).

@@ -1,5 +1,7 @@
 # Exact resolution of the remaining base-two and base-1106 carry loops
 
+**English** · [简体中文](carry-pumping-remainder.zh-CN.md) · [Topic index](topics.md)
+
 All twelve base-two/base-1106 templates left unresolved by the frozen
 [width-fifteen pumping report](width15-carry-pumping.md) have an integer
 center base only at **zero inserted loops**. This note derives the

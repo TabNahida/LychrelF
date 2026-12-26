@@ -1,5 +1,7 @@
 # Repeated normalized core images
 
+**English** · [简体中文](repeated-core-image-languages.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and exact scope
 
 The [one-image language](core-exact-image-language.md) can be composed

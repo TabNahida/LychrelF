@@ -1,5 +1,7 @@
 # Arbitrary coded orbits in base six
 
+**English** · [简体中文](base6-orbits.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Statement
 
 Let $T$ be ordinary reverse-and-add in base six. Write all strings most

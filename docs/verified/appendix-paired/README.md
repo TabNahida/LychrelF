@@ -1,5 +1,7 @@
 # Digit order and the tensor of record inputs
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Fix a width `N`. The entries of the two order-`N` tensors are zeros

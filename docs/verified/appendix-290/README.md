@@ -1,5 +1,7 @@
 # Base four, seed 290, through 4,194,304 additions
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 **Finite audit.** None of the 4,194,305 states from step zero through

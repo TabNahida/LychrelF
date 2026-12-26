@@ -1,5 +1,7 @@
 # Universal wrappers with two independent returning cores
 
+**English** · [简体中文](universal-core-wrappers.zh-CN.md) · [Topic index](topics.md)
+
 The two previous insertion constructions are special cases of a more
 general closure theorem. Two valid core chains in the same base may be
 chosen independently, with unrelated widths, and the wrapping runs may

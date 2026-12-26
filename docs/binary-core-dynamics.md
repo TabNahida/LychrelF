@@ -1,5 +1,7 @@
 # Binary cores with two independent parameters
 
+**English** · [简体中文](binary-core-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 This note derives a finite core map for binary reverse-and-add. The map
 proves entire infinite trajectories from two fixed-width bit reversals.
 Three explicit core constructions recover the five binary representative

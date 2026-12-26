@@ -1,5 +1,7 @@
 # Exact eleven-predecessor completions beyond decision depth two
 
+**English** · [简体中文](raw-plateau-completion.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 Membership in the exact raw image language $\mathcal P_{11}$, even with

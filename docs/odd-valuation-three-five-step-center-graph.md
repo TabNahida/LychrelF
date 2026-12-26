@@ -1,5 +1,7 @@
 # Fifth-entry residuals and a mixed-width stationary return graph
 
+**English** · [简体中文](odd-valuation-three-five-step-center-graph.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and exact hypotheses
 
 The D4 return graph has an extension that uses the weaker D5 prefix

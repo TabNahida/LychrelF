@@ -1,5 +1,7 @@
 # A certified infinite shell family in base 1286
 
+**English** · [简体中文](base1286-shell-family.zh-CN.md) · [Topic index](topics.md)
+
 The seven-digit core
 
 ```text

@@ -1,5 +1,7 @@
 # Exact finite-middle compatibility for binary exterior returns
 
+**English** · [简体中文](binary-return-compatibility.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What changes after enforcing an actual middle
 
 The [all-width return construction](binary-buffer-return.md) shows that

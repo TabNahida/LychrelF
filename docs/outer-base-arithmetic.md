@@ -1,5 +1,7 @@
 # An arithmetic classification of the outer-shell bases
 
+**English** · [简体中文](outer-base-arithmetic.zh-CN.md) · [Topic index](topics.md)
+
 The outer equations in [the base-26 analysis](base26-core-analysis.md)
 have an exact characterization by powers of $-2$ modulo $2b+7$.
 This replaces a separate carry-graph search for each base with a small

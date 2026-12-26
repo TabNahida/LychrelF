@@ -1,5 +1,7 @@
 # An explicit all-width upper bound on the accepting base
 
+**English** · [简体中文](quantitative-core-base-bounds.zh-CN.md) · [Topic index](topics.md)
+
 The earlier symbolic argument proved that only finitely many bases can
 admit an exact returning core of a fixed bounded width. Combining its
 dyadic noncancellation with a quantitative estimate on the intercepts

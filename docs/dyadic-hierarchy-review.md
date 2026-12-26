@@ -1,5 +1,7 @@
 # Independent review of the dyadic carry-prefix hierarchy
 
+**English** · [简体中文](dyadic-hierarchy-review.zh-CN.md) · [Topic index](topics.md)
+
 ## Verdict and scope
 
 No conceptual defect was found in the

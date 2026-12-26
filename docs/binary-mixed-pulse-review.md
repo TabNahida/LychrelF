@@ -1,5 +1,7 @@
 # Independent conceptual review of alternating binary pulse clusters
 
+**English** · [简体中文](binary-mixed-pulse-review.zh-CN.md) · [Topic index](topics.md)
+
 No conceptual defect was found in the mixed-language theorem, its
 arbitrary positive gaps, the phase-preserving recurrent lift, or the
 periodic three-optional-overflow corollary. This review preserves every

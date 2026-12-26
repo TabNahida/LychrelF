@@ -1,5 +1,7 @@
 # Earliest possible times of the first twelve decimal visits
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 For each positive input apply decimal reverse and add without stopping.

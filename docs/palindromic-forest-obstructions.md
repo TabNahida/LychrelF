@@ -1,5 +1,7 @@
 # Local separation and failed invariants for palindromic forests
 
+**English** · [简体中文](palindromic-forest-obstructions.zh-CN.md) · [Topic index](topics.md)
+
 The universal boundary-reachable forest property remains open. The
 [complete finite-base search](palindromic-core-positive-search.md)
 observed three disjoint rooted trees in every tested compatible base,

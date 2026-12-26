@@ -1,5 +1,7 @@
 # A dyadic sieve for four-half-step returning-core bases
 
+**English** · [简体中文](dyadic-core-base-sieve.zh-CN.md) · [Topic index](topics.md)
+
 The [previous arithmetic progression proof](quotient-outer-family.md)
 classifies `b=26 mod128`. This note extends the same exact method to
 nine disjoint arithmetic progressions, with no core-width bound.

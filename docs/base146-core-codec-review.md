@@ -1,5 +1,7 @@
 # Independent conceptual review of the base-146 three-symbol codec
 
+**English** · [简体中文](base146-core-codec-review.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Conclusion and scope
 
 No mathematical defect was found in the grammar elimination, unique

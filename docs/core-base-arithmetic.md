@@ -1,5 +1,7 @@
 # Arithmetic obstructions and stable graph regimes for exact core returns
 
+**English** · [简体中文](core-base-arithmetic.zh-CN.md) · [Topic index](topics.md)
+
 This note studies the exact two-core-map return
 
 ```math

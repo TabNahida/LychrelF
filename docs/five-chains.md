@@ -1,5 +1,7 @@
 # A doubling coordinate for five-digit ancestors
 
+**English** · [简体中文](five-chains.zh-CN.md) · [Topic index](topics.md)
+
 For $b\ge2$, put $`T_b(n)=n+\mathrm{rev}_b(n)`$ and
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad E_b=\{n>0:\exists t\ge0,\ T_b^t(n)=A_b\}.

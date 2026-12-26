@@ -1,5 +1,7 @@
 # Exact recovery images and tighter consecutive-return bounds
 
+**English** · [简体中文](binary-recovery-image.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 Every completed visible binary return ends with the same four partial

@@ -1,5 +1,7 @@
 # Independent audit of the coefficient-orbit method
 
+**English** · [简体中文](coefficient-orbit-audit.zh-CN.md) · [Topic index](topics.md)
+
 This audit reviews [`lychrelf/coefficient_orbits.py`](../lychrelf/coefficient_orbits.py)
 and [its mathematical derivation](coefficient-orbit-method.md), with special
 attention to changes of parameter origin, finite symbolic prefixes, translated
@@ -147,4 +149,3 @@ identically palindromic-phase outcomes, and 29 searches with no return
 within their chosen limit. These categories are implementation controls and
 bounded research outcomes; they do not classify the random inputs outside
 their reported scope or establish absence of an eventual return.
-

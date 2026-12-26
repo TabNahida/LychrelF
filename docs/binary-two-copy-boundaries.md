@@ -1,5 +1,7 @@
 # Binary growth-twelve returns: complete temporal exclusions
 
+**English** · [简体中文](binary-two-copy-boundaries.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Theorem and consequence
 
 **No binary family with stabilized exterior digits has a return with

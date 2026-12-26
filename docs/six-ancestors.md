@@ -1,5 +1,7 @@
 # Six-digit ancestors in every base
 
+**English** · [简体中文](six-ancestors.zh-CN.md) · [Topic index](topics.md)
+
 Let $b\ge2$ be an integer. The target and its incoming set are
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad

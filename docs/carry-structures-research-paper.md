@@ -1,5 +1,7 @@
 # Carry Structures in Retained-Width Reverse-and-Add Systems
 
+**English** · [简体中文](carry-structures-research-paper.zh-CN.md) · [Topic index](topics.md)
+
 ## Abstract
 
 This paper assembles two complementary investigations of auxiliary

@@ -1,5 +1,7 @@
 # A shared exact counting law for three complete core languages
 
+**English** · [简体中文](shared-core-language.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 Let $c_{b,n}$ count the accepted fixed-width base-$`b`$ cores of width $n$

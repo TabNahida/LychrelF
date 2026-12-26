@@ -1,5 +1,7 @@
 # Center obstructions at every multiple of a schedule
 
+**English** · [简体中文](temporal-center.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results
 
 Use the [paired-word model](paired-periods.md) for ordinary reverse-and-add

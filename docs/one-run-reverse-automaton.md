@@ -1,5 +1,7 @@
 # Reverse carry exploration and a digit-sum growth obstruction
 
+**English** · [简体中文](one-run-reverse-automaton.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 Every one-constant-run return of period twelve in base six is excluded,

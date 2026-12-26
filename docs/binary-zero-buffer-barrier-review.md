@@ -1,5 +1,7 @@
 # Independent review of the binary zero-buffer barrier
 
+**English** · [简体中文](binary-zero-buffer-barrier-review.zh-CN.md) · [Topic index](topics.md)
+
 ## Verdict and reviewed scope
 
 No defect was found in the conditional theorem stated in

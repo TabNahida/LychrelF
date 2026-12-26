@@ -1,5 +1,7 @@
 # Periodic interior carries and the two-digit collapse theorem
 
+**English** · [简体中文](periodic-bulk-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 **In every integer base, a reverse-and-add return with positive length

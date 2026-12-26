@@ -1,5 +1,7 @@
 # Two universal insertions suggested by the complete core grammar
 
+**English** · [简体中文](universal-core-insertions.zh-CN.md) · [Topic index](topics.md)
+
 The two words first obtained as missing members of a fixed-source
 run-lift family are valid for **every** returning core chain, in every
 integer base $b\ge2$. Their validity does not depend on the complete

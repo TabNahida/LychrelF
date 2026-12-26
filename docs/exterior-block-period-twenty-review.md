@@ -1,5 +1,7 @@
 # Independent mathematical review of the period-twenty block induction
 
+**English** · [简体中文](exterior-block-period-twenty-review.zh-CN.md) · [Topic index](topics.md)
+
 This review checks the proof in
 [the period-twenty block note](exterior-block-period-twenty.md), its
 implementation, and its independent validator. No mathematical gap was

@@ -1,5 +1,7 @@
 # Replicating a finite trace at a prescribed width
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Work in any integer base `b≥2`. For `n>0` and a finite horizon `T` let

@@ -1,5 +1,7 @@
 # Memory through endpoints and the arithmetic of pulse extinction
 
+**English** · [简体中文](odd-pulse-memory-research-continuation.zh-CN.md) · [Topic index](topics.md)
+
 ## Abstract
 
 This continuation extends the odd-base pulse analysis beyond its first

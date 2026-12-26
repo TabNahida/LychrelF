@@ -1,5 +1,7 @@
 # Exact exclusion of positive repetitions of the base-51326 terminal self-loop
 
+**English** · [简体中文](base51326-self-loop.zh-CN.md) · [Topic index](topics.md)
+
 The previously unresolved `11110011` self-loop on the shortest saved
 base-51326 core admits **no positive number of inserted repetitions in
 any integer base**. Its retained odd-center equation has an integer

@@ -1,5 +1,7 @@
 # Deciding a fixed one-run period at every boundary width
 
+**English** · [简体中文](one-run-period-automaton.zh-CN.md) · [Topic index](topics.md)
+
 The one-run coefficient map permits arbitrary finite boundaries. A fixed
 boundary-width search therefore cannot decide whether a given period is
 possible. This note instead constructs a finite carry graph for each

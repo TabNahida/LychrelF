@@ -1,5 +1,7 @@
 # A character bound for formal pulse memory
 
+**English** · [简体中文](odd-pulse-character-bound.zh-CN.md) · [Topic index](topics.md)
+
 ## Result and scope
 
 Assume the stationary-positive, two-critical, valuation-two pulse setting:

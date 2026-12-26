@@ -1,5 +1,7 @@
 # Finite certificates for fixed contexts around returning cores
 
+**English** · [简体中文](fixed-core-contexts.zh-CN.md) · [Topic index](topics.md)
+
 A fixed pair of exterior words can preserve every exact returning core
 in its base. The certificate consists of four transitions between five
 pairs of fixed-width words. Its checks do not involve the inner width

@@ -1,5 +1,7 @@
 # Exclusions for a single growing constant run
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Consider a return with two finite ends, periodic in phase, around a

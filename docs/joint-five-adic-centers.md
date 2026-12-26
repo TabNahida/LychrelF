@@ -1,5 +1,7 @@
 # All-depth five-adic classification of joint centers
 
+**English** · [简体中文](joint-five-adic-centers.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 This note continues [joint-offset-arithmetic.md](joint-offset-arithmetic.md)

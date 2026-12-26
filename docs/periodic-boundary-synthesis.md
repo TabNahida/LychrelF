@@ -1,5 +1,7 @@
 # Exact boundary synthesis for paired periodic interiors
 
+**English** · [简体中文](periodic-boundary-synthesis.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The preceding [bulk graph](periodic-bulk-dynamics.md) has nonconstant

@@ -1,5 +1,7 @@
 # Searching normalized cores with fixed outer words
 
+**English** · [简体中文](normalized-shell-search.zh-CN.md) · [Topic index](topics.md)
+
 The [base-26 core analysis](base26-core-analysis.md) derives a two-step map
 for `A_k(W) = U (b-1)^k W 0^k V`, conditional on explicit outer identities.
 This note records searches using that map, including unsuccessful results

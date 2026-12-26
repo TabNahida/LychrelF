@@ -1,5 +1,7 @@
 # Repeating carry cycles in the width-fifteen catalogue
 
+**English** · [简体中文](width15-carry-pumping.zh-CN.md) · [Topic index](topics.md)
+
 This investigation extends the controlled insertion experiment to the
 180 retained accepting paths in the frozen width-fifteen classification.
 The graph obtained by forgetting digit coordinates has 73 vertices,

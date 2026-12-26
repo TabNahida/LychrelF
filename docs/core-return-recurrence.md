@@ -1,5 +1,7 @@
 # A sharp four-successor recurrence for unrestricted returning cores
 
+**English** · [简体中文](core-return-recurrence.zh-CN.md) · [Topic index](topics.md)
+
 In every integer base $b\ge2$, **every admissible folded digit/carry state has at
 most four successors** in the exact two-core-map return automaton. This
 holds without a palindrome restriction and without requiring reachability

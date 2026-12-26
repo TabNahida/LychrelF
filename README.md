@@ -9,7 +9,7 @@ reverse-and-add? LychrelF finds such integers, proves why they work, and
 studies what still prevents a proof in decimal. **The case of 196 in
 base 10 remains open.**
 
-[**Browse all 222 indexed bases**](docs/bases.md) · [Results and proofs](docs/results.md) · [Reproduce the checks](docs/verified/README.md) · [Research notes](docs/README.md)
+[**Browse all 222 indexed bases**](docs/bases.md) · [Results and proofs](docs/results.md) · [Reproduce the checks](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
 
 ## A Lychrel number in base 3
 

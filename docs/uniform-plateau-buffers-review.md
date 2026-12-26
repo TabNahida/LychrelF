@@ -1,5 +1,7 @@
 # Independent review of uniform plateau buffers
 
+**English** · [简体中文](uniform-plateau-buffers-review.zh-CN.md) · [Topic index](topics.md)
+
 The review found **no conceptual defect** in the exact insertion lemma,
 its iteration for arbitrary insertion parity, or the residue-matched
 infinite family. The claim is a counterexample to a fixed-history-plus-

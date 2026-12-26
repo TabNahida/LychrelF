@@ -1,5 +1,7 @@
 # One extra binary overflow: a parameterized exclusion
 
+**English** · [简体中文](binary-single-extra-overflow.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The result and its scope
 
 **Theorem.** For every integer $k\ge0$, an infinite positive binary

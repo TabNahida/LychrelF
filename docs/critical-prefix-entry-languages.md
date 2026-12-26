@@ -1,5 +1,7 @@
 # Critical-prefix entry languages and lost temporal information
 
+**English** · [简体中文](critical-prefix-entry-languages.zh-CN.md) · [Topic index](topics.md)
+
 The prefix ending one pair after the first critical column does not, in
 every positive odd base, have a finite entry rank in the unrestricted
 prefix relation. Base 5 already has a five-cycle with an exit to the

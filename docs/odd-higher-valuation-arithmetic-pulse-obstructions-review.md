@@ -1,5 +1,7 @@
 # Independent review of the higher-valuation arithmetic family and pulse obstruction
 
+**English** · [简体中文](odd-higher-valuation-arithmetic-pulse-obstructions-review.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Verdict and exact scope
 
 The [arithmetic and local pulse package](odd-higher-valuation-arithmetic-pulse-obstructions.md)

@@ -4,7 +4,7 @@
 
 [项目首页](../README.zh-CN.md) · [成果与证明](results.zh-CN.md) · [复现验证](verified/README.zh-CN.md)
 
-下面两张表共列出 **222 个不同的进制**。[209 个经内核核验的起点](#经内核核验的起点)中有 72 个奇数进制，[另外 13 项构造](#四步返回构造)均为偶数进制。另有一个无穷系列的结论，对**每个** $b=2^m$ 且 $m\ge1$，整数 $b^4+b^3-2$ [都满足要求](power-entrance.md)。表中只列出了该系列中的 2、4、8、16。
+下面两张表共列出 **222 个不同的进制**。[209 个经内核核验的起点](#经内核核验的起点)中有 72 个奇数进制，[另外 13 项构造](#四步返回构造)均为偶数进制。另有一个无穷系列的结论，对**每个** $b=2^m$ 且 $m\ge1$，整数 $b^4+b^3-2$ [都满足要求](power-entrance.zh-CN.md)。表中只列出了该系列中的 2、4、8、16。
 
 所有列出的起点从第 0 步起都避开回文，因而也满足[从第 1 步开始检查的定义](positive-steps.zh-CN.md)。未列入表中的进制仍可能存在利克瑞尔数。目前这里没有十进制实例。
 
@@ -12,11 +12,11 @@
 
 - **★** 表示 **Tab Ye 在 LychrelF 中找到的构造**。此标记说明构造来源，尚未确立文献首创性。
 - **已有** 表示[前人工作](#前人工作)已描述该进制中利克瑞尔数的存在性。这里选取的具体起点可能不同。
-- **已有 + ★** 表示该进制已有实例，项目又取得了进一步结果。[六进制](base6-orbits.md#4-relation-to-the-known-families)的新编码能给出与先前六条轨道分离的轨道。[十三进制](base13-one-run.md)的四个分支给出单段增长最短返回的分类。[146 进制](base146-context-shell-families.md)的非对称构造给出一个双参数族。这些扩展有各自的证明。每个进制在表中只列一个代表。
+- **已有 + ★** 表示该进制已有实例，项目又取得了进一步结果。[六进制](base6-orbits.zh-CN.md#4-与已知族系的关系)的新编码能给出与先前六条轨道分离的轨道。[十三进制](base13-one-run.zh-CN.md)的四个分支给出单段增长最短返回的分类。[146 进制](base146-context-shell-families.zh-CN.md)的非对称构造给出一个双参数族。这些扩展有各自的证明。每个进制在表中只列一个代表。
 
 ## 经内核核验的起点
 
-[形式化目录](catalogue-lean.md)从 231 个已经核验的见证中为每个进制选出一个起点。证明方法分为 200 个[单段增长](ordinary-one-run-families.md)、六个[成对增长](paired-periods.md)和三个[已有实例的复核](reference-proofs.md)。贡献列另行说明来源。
+[形式化目录](catalogue-lean.zh-CN.md)从 231 个已经核验的见证中为每个进制选出一个起点。证明方法分为 200 个[单段增长](ordinary-one-run-families.zh-CN.md)、六个[成对增长](paired-periods.zh-CN.md)和三个[已有实例的复核](reference-proofs.zh-CN.md)。贡献列另行说明来源。
 
 点击进制可查看 [JSON 索引](../results/ordinary_catalog.json)中的周期、进入固定模式的步数和数位校验值。**位数**按该进制计算。**返回**表示重复一次模式所需的加法次数与增加的位数。整数本身在增长。周期和起点长度只描述列出的构造，不主张一般意义下的最小性。末列直达相应的 Lean 定理。
 
@@ -245,29 +245,29 @@ python3 -B scripts/catalogue_digits.py docs/verified/catalogue/starts.tsv --base
 
 | 进制 | 贡献 | $A_1$ 位数 | 推导 | 数据 |
 |---:|---|---:|---|---|
-| 50 | 已有 | 80 | [证明](extended-base-shell-families.md) | [证书](../results/extended_base_shell_families.json) |
-| 98 | 已有 | 89 | [证明](extended-base-shell-families.md) | [证书](../results/extended_base_shell_families.json) |
-| 146 | 已有 + ★ | 166 | [证明](extended-base-shell-families.md) | [证书](../results/extended_base_shell_families.json) |
-| 950 | ★ | 1,265 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 1010 | ★ | 1,478 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 1106 | ★ | 1,095 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 1286 | ★ | 2,416 | [证明](base1286-shell-family.md) | [证书](../results/base1286_shell_family.json) |
-| 1502 | ★ | 1,852 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 1538 | ★ | 2,039 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 1634 | ★ | 433 | [证明](discovered-shell-families.md) | [证书](../results/discovered_shell_families.json) |
-| 2906 | ★ | 3,740 | [证明](base2906-smt-family.md) | [证书](../results/base2906_shell_family.json) |
-| 27026 | ★ | 9,008 | [证明](parametric-core-layers.md#5-exact-outer-arithmetic-and-the-ordinary-base-27026-family) | [证书](../results/parametric_discovered_shell_family.json) |
-| 4073906 | ★ | 1,583,958 | [证明](base4073906-shell-family.md) | [证书](../results/base4073906_shell_family.json) |
+| 50 | 已有 | 80 | [证明](extended-base-shell-families.zh-CN.md) | [证书](../results/extended_base_shell_families.json) |
+| 98 | 已有 | 89 | [证明](extended-base-shell-families.zh-CN.md) | [证书](../results/extended_base_shell_families.json) |
+| 146 | 已有 + ★ | 166 | [证明](extended-base-shell-families.zh-CN.md) | [证书](../results/extended_base_shell_families.json) |
+| 950 | ★ | 1,265 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 1010 | ★ | 1,478 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 1106 | ★ | 1,095 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 1286 | ★ | 2,416 | [证明](base1286-shell-family.zh-CN.md) | [证书](../results/base1286_shell_family.json) |
+| 1502 | ★ | 1,852 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 1538 | ★ | 2,039 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 1634 | ★ | 433 | [证明](discovered-shell-families.zh-CN.md) | [证书](../results/discovered_shell_families.json) |
+| 2906 | ★ | 3,740 | [证明](base2906-smt-family.zh-CN.md) | [证书](../results/base2906_shell_family.json) |
+| 27026 | ★ | 9,008 | [证明](parametric-core-layers.zh-CN.md#5-精确外算术与普通-27026-进制-族) | [证书](../results/parametric_discovered_shell_family.json) |
+| 4073906 | ★ | 1,583,958 | [证明](base4073906-shell-family.zh-CN.md) | [证书](../results/base4073906_shell_family.json) |
 
-[4073906 进制的完整起点](../results/base4073906_seed_digits.txt.gz)每行存放一个数位。[独立复核说明](base4073906-shell-review.md)介绍了如何复现证书。其余各行可在相应 JSON 文件中查找 `seed_k_1`。单凭中间数位串能返回，还不足以证明完整构造存在。例如 [52866 进制](terminal-core-centers.md#6-from-a-returning-core-to-an-ordinary-lychrel-family)就不满足必要的外围方程。
+[4073906 进制的完整起点](../results/base4073906_seed_digits.txt.gz)每行存放一个数位。[独立复核说明](base4073906-shell-review.zh-CN.md)介绍了如何复现证书。其余各行可在相应 JSON 文件中查找 `seed_k_1`。单凭中间数位串能返回，还不足以证明完整构造存在。例如 [52866 进制](terminal-core-centers.zh-CN.md#6-从一个返回的核心到一个普通的利克瑞尔家族)就不满足必要的外围方程。
 
 ## 前人工作
 
 | 进制 | 来源及与本表的关系 |
 |---|---|
 | 2 的幂 | [p196.org 收录的早期材料](https://p196.org/html/papers3.html)和 [22 的二进制证明](https://oeis.org/A058042/a058042.txt)。四进制参见[是否检查起点的区别](positive-steps.zh-CN.md)。 |
-| 4、11、17、26 | [David Seal 在 1996 年的例子](https://www.mathpages.com/home/dseal.htm)。[复核程序](reference-proofs.md)重现这四例。17 和 26 进制直接采用原例。 |
-| 6 | [Tyler B. Hughes 的六条轨道](https://mathdiscoveries.org/results/lychrel-base-6-families)和[其他周期 12 的构造](https://github.com/dew-web/lychrel-self-similar/blob/main/docs/PRIORITY.md)。[逐项对比](base6-orbits.md#4-relation-to-the-known-families)说明了哪些编码会与这六条轨道相遇。 |
+| 4、11、17、26 | [David Seal 在 1996 年的例子](https://www.mathpages.com/home/dseal.htm)。[复核程序](reference-proofs.zh-CN.md)重现这四例。17 和 26 进制直接采用原例。 |
+| 6 | [Tyler B. Hughes 的六条轨道](https://mathdiscoveries.org/results/lychrel-base-6-families)和[其他周期 12 的构造](https://github.com/dew-web/lychrel-self-similar/blob/main/docs/PRIORITY.md)。[逐项对比](base6-orbits.zh-CN.md#4-与已知族系的关系)说明了哪些编码会与这六条轨道相遇。 |
 | 9、13 | [九进制构造](https://github.com/dew-web/lychrel-self-similar/blob/main/base9/RESULT.md)与[十三进制的中心重复段](https://doi.org/10.5281/zenodo.25183741)。 |
 | 50、98、146 | [mizopl 的早期构造](https://doi.org/10.5281/zenodo.23468033)及[相关实例](https://github.com/dew-web/lychrel-self-similar/blob/main/docs/PRIORITY.md)。 |
 

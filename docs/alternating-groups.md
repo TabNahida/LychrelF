@@ -1,5 +1,7 @@
 # A necessary base congruence for alternating neutral returns
 
+**English** · [简体中文](alternating-groups.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Statement
 
 Consider ordinary reverse-and-add in base $b\ge3$ and a

@@ -1,5 +1,7 @@
 # One literal-word grammar behind three complete core languages
 
+**English** · [简体中文](shared-core-grammar.zh-CN.md) · [Topic index](topics.md)
+
 The complete exact returning-core languages in bases 26, 1010, and 1106
 share more than their previously proved counting formula. After
 compressing deterministic paths, their useful carry graphs are the same

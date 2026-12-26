@@ -1,5 +1,7 @@
 # Complete constructive core codes in three bases
 
+**English** · [简体中文](shared-core-codec.zh-CN.md) · [Topic index](topics.md)
+
 The exact returning-core languages in bases 26, 1010, and 1106 admit a
 canonical code over two symbols of weights 1 and $L=2\ell+3$. Every code
 constructs an actual digit word; every accepted core has exactly one

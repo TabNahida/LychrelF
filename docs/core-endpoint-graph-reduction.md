@@ -1,5 +1,7 @@
 # All-width radius-three exclusions from endpoint and carry reductions
 
+**English** · [简体中文](core-endpoint-graph-reduction.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result
 
 In each of bases **14, 20, 24, and 36**, no fixed-width core satisfies

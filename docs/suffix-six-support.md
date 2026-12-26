@@ -1,5 +1,7 @@
 # Exact column extrema and compact support for six suffix edges
 
+**English** · [简体中文](suffix-six-support.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 The fixed six-edge architecture has 4,672,924,418,048 independent

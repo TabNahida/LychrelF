@@ -1,5 +1,7 @@
 # Independent algebra review of run-extended core lifts
 
+**English** · [简体中文](run-core-lifts-review.zh-CN.md) · [Topic index](topics.md)
+
 This note independently expands the
 [run-extended word constructions](run-core-lifts.md) implemented in
 `lychrelf/run_core_lifts.py`. It checks the unrestricted algebra,

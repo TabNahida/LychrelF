@@ -1,5 +1,7 @@
 # Six additional certified shell families
 
+**English** · [简体中文](discovered-shell-families.zh-CN.md) · [Topic index](topics.md)
+
 There are explicit infinite nonpalindromic reverse-and-add families in
 bases **950, 1010, 1106, 1502, 1538, and 1634** under the existing
 four-phase shell construction. These six constructions are new to this

@@ -1,5 +1,7 @@
 # Independent review of polynomial reversal and constant drift
 
+**English** · [简体中文](polynomial-drift-review.zh-CN.md) · [Topic index](topics.md)
+
 This review concerns `lychrelf/polynomial_orbits.py` and
 [the arbitrary-degree derivation](multi-front-coefficient-orbits.md).
 The block-reversal formula, normalization, fixed common domain, and scaled

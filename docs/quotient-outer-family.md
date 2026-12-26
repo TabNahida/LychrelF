@@ -1,5 +1,7 @@
 # An infinite quotient shell family and an all-width core obstruction
 
+**English** · [简体中文](quotient-outer-family.zh-CN.md) · [Topic index](topics.md)
+
 The earlier explicit outer-shell base family is divisible by four after
 its first member, so the universal core obstruction rules out the exact
 four-step construction there. This investigation constructs an infinite

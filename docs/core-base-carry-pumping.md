@@ -1,5 +1,7 @@
 # What repeated carry paths can and cannot do across bases
 
+**English** · [简体中文](core-base-carry-pumping.zh-CN.md) · [Topic index](topics.md)
+
 The [symbolic base classification](parametric-core-base-classification.md)
 proved that a fixed accepting carry path determines at most one base.
 This note uses that rigidity to examine width growth by repeating a

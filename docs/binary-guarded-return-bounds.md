@@ -1,5 +1,7 @@
 # Guarded returns and component-specific finite path bounds
 
+**English** · [简体中文](binary-guarded-return-bounds.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results
 
 Every actual finite binary integer can execute at most **nine consecutive

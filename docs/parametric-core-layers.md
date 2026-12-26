@@ -1,5 +1,7 @@
 # Symbolic carry elimination, complete width-15 classification, and base 27026
 
+**English** · [简体中文](parametric-core-layers.zh-CN.md) · [Topic index](topics.md)
+
 The exact four-half-step returning-core equation is now classified for
 **every integer base and every core width at most 15**. Its complete base
 list, with the minimum core width in parentheses, is

@@ -1,5 +1,7 @@
 # Exact core-base classification with a bounded width and no base cutoff
 
+**English** · [简体中文](parametric-core-base-classification.zh-CN.md) · [Topic index](topics.md)
+
 This note leaves the base symbolic in the exact two-core-map equation
 
 ```math

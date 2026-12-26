@@ -1,5 +1,7 @@
 # The cost of approximating the full carry table
 
+**English** · [简体中文](atg-entropy.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Asymptotically sharp cost
 
 Fix $b=2^m$, $m\ge1$. Use the zero-one membership predicate of the

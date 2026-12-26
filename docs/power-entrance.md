@@ -1,5 +1,7 @@
 # An exact entrance and its full inverse orbit in every power-of-two base
 
+**English** · [简体中文](power-entrance.zh-CN.md) · [Topic index](topics.md)
+
 ## Statement
 
 Take $b=2^m$ with $m\ge1$. Reverse the canonical base-$`b`$ numeral

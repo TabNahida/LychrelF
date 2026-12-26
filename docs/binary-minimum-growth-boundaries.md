@@ -1,5 +1,7 @@
 # Binary minimum-growth returns force constant outer interiors
 
+**English** · [简体中文](binary-minimum-growth-boundaries.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Theorem and exact scope
 
 Consider a binary fixed-boundary returning family whose outer digit

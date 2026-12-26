@@ -1,5 +1,7 @@
 # Residue obstructions and long return periods for uniform plateau buffers
 
+**English** · [简体中文](uniform-buffer-arithmetic.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What this adds
 
 The previous [uniform-buffer construction](uniform-plateau-buffers.md)

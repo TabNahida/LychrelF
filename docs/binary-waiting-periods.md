@@ -1,5 +1,7 @@
 # Three-width cycle bands and exclusion of primitive period six
 
+**English** · [简体中文](binary-waiting-periods.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Current result and remaining classification problem
 
 Every normalized infinite binary waiting orbit is eventually periodic by

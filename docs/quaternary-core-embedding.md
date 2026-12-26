@@ -1,5 +1,7 @@
 # An exact quaternary core embedding and stationary-wrapper exits
 
+**English** · [简体中文](quaternary-core-embedding.zh-CN.md) · [Topic index](topics.md)
+
 The five-digit wrapper `Q0(X)=113 X 01` embeds the complete raw base-four
 core map into the compressed plateau map: `P(Q0(X))=Q0(F(X))` whenever
 F is defined. If F succeeds exactly T times before failure, the wrapped
@@ -666,4 +668,3 @@ is ignored only for the purpose of constructing these ranks.
 | 28 | 18 | 1 |
 | 28 | 34 | 1 |
 | 28 | 50 | 1 |
-

@@ -1,5 +1,7 @@
 # Fixed temporal carry constraints exclude the first binary periodic targets
 
+**English** · [简体中文](binary-fixed-temporal-boundaries.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result
 
 **There is no binary fixed-boundary returning family with temporal period

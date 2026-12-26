@@ -1,5 +1,7 @@
 # Mutations of the published base-11 and base-17 families
 
+**English** · [简体中文](known-family-mutations.zh-CN.md) · [Topic index](topics.md)
+
 This investigation begins with David Seal's reference families, transcribed
 in [the reference proofs](reference-proofs.md). It searches for shorter fixed
 cores, different variable-run lengths, and a different recurrent mechanism.

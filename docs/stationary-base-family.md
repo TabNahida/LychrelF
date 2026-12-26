@@ -1,5 +1,7 @@
 # A stationary buffer in every base congruent to four modulo six
 
+**English** · [简体中文](stationary-base-family.zh-CN.md) · [Topic index](topics.md)
+
 The result concerns the compressed plateau P_b, with retained
 width and leading zeros, as defined in [stationary plateau buffers](stationary-plateau-buffers.md).
 It does not construct one finite seed with infinite survival or an ordinary

@@ -1,5 +1,7 @@
 # A finite automaton for outer-shell words at every width
 
+**English** · [简体中文](outer-carry-language.zh-CN.md) · [Topic index](topics.md)
+
 The outer equations of [the base-26 core analysis](base26-core-analysis.md)
 can be recognized by a finite automaton with at most $18b$ states for a fixed
 base $b$. The bound does not depend on the number of digits. Consequently

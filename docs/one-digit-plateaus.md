@@ -1,5 +1,7 @@
 # Last-digit-one plateaus: exact compression and an unbounded carry obstruction
 
+**English** · [简体中文](one-digit-plateaus.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and limits
 
 This investigation gives an exact recurrence for every fixed-width core

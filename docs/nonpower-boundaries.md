@@ -1,5 +1,7 @@
 # Exact continuation beyond the power-of-two boundary
 
+**English** · [简体中文](nonpower-boundaries.zh-CN.md) · [Topic index](topics.md)
+
 This note extends the algebra in [the power-of-two construction](power-of-two-family.md)
 to arbitrary bases. It determines exactly what happens when repeated doubling
 overshoots the required carry boundary. The overshoot has an explicit canonical

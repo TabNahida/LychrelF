@@ -1,5 +1,7 @@
 # An all-length obstruction to repeating one binary return
 
+**English** · [简体中文](binary-middle-recurrence.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and exact scope
 
 The [finite-middle compatibility result](binary-return-compatibility.md)

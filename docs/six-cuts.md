@@ -1,5 +1,7 @@
 # All ten balanced cuts of the six-digit ancestor tensor
 
+**English** · [简体中文](six-cuts.zh-CN.md) · [Topic index](topics.md)
+
 Use the [six-digit table](six-ancestors.md) to define the
 zero-one tensor of membership in $E_b$ on words
 $`[u,v,w,p,q,r]_b`$ with $`1\le u<b`$. The other five digits range

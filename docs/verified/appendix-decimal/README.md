@@ -1,5 +1,7 @@
 # Decimal returns with fixed ends
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 A period of 48 ordinary additions cannot give a decimal return with exactly 12 new digits. This obstruction holds for all finite end lengths. The proof also gives an intermediate necessary condition for any return with one new digit per four additions. The [next appendix](../appendix-strict/README.md) eliminates equality altogether.

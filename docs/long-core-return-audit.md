@@ -1,5 +1,7 @@
 # Independent review of padding and the longer-return center conditions
 
+**English** · [简体中文](long-core-return-audit.zh-CN.md) · [Topic index](topics.md)
+
 This review checks [the longer-core proof](long-core-returns.md) and
 [`scripts/long_core_return_automaton.py`](../scripts/long_core_return_automaton.py).
 No mathematical defect was found in the padding equivalence, normalized

@@ -1,5 +1,7 @@
 # When does the entire inverse orbit avoid palindromes?
 
+**English** · [简体中文](even-entrance.zh-CN.md) · [Topic index](topics.md)
+
 For **every** integer base $b\ge2$, let
 ```math
 A_b=[1,0,b-1,b-2,b-1,0,0]_b,\qquad

@@ -1,158 +1,14 @@
 # Selected research notes
 
+**English** · [简体中文](research-notes.zh-CN.md) · [Topic index](topics.md)
+
 [Project](../README.md) · [Documentation](README.md) · [Verification](verified/README.md)
 
 This annotated list covers the structural searches and their limits.
 For ordinary Lychrel numbers start with the [base index](bases.md).
 
-- [Exact backward padding for arbitrary finite waits](binary-backward-padding.md):
-  a universal three-wait recovery theorem, exact preimage automata, sharpness,
-  and all-gap guards after the original prefix image.
-- [Universal waiting absorption](binary-waiting-absorption.md):
-  a sixteen-state proof, padding growth under arbitrary waits, quantitative
-  reset guards, and an exact counterexample to a stronger image invariant.
-- [Complete binary two-cycle waiting language](binary-waiting-attractor.md):
-  a minimal 48-state partial DFA and an exponentially branching family.
-- [Shifted Lucas scalar-factor obstruction](suffix-shifted-factor-obstruction.md):
-  every covered root field retains the nonsplit quadratic field, forcing
-  even-degree irreducible factors at all lengths, multipliers, and shifts.
-- [Exact binary output languages](binary-output-language.md):
-  a complete 429-state image automaton, finite-center preimage decisions,
-  and a counterexample to the proposed four-phase closure.
-- [Guarded binary return bounds](binary-guarded-return-bounds.md):
-  bounds nine and 57, complete restricted graphs, and parent-specific
-  component budgets including transients and short initial middles.
-- [Both torus square conditions](joint-torus-square-lifts.md):
-  a degree-256 extension, coupled dihedral actions, and exact necessary-filter
-  rejection density 213/256 without extending any offset search.
-- [Unshifted odd-multiplier obstruction](suffix-odd-multiplier-obstruction.md):
-  a proof that the rational-root route adds no new exclusions at lengths
-  two through eight, and precisely scoped length-nine algebraic leads.
-- [All-length split-column index bounds](suffix-split-index-bounds.md):
-  Lucas factorizations, positive norm growth, and complete exclusion of
-  1,400,796 seven-edge forms without an assumed index cutoff.
-- [Joint Galois character obstruction](joint-galois-characters.md):
-  exact prime density 25/32 for a uniform sufficient filter, its degree-32
-  field, and the impossibility of a fixed-modulus classification of this test.
-- [All-width binary zero guards](binary-zero-guard-prefix.md):
-  complement reduction, an endpoint invariant, and a complete finite-center
-  obstruction forcing carry 17 one after a guarded prefix.
-- [All-width short-wait padding](binary-short-wait-padding.md):
-  complete proofs for waiting counts zero through three, sound leaf pruning,
-  and the original four-phase closure proposal, now disproved by the exact
-  output-language result. The backward theorem now settles arbitrary finite gaps.
-- [Seven-edge positive branch and first-edge lattice](dyadic-seven-numeric.md):
-  all-length primitive reduction, exact column extrema, complete bounded
-  reconstruction, and terminal-merge coverage.
-- [Seven-edge nonpositive support](suffix-seven-support.md):
-  prefix-lattice compression, eight exhaustive assignment classes, and
-  independent comparison of all 205459104 supported forms.
-- [Uniform joint prime obstructions](joint-torus-annihilators.md):
-  complete algebraic candidates, generator annihilators, and all-index
-  exclusions for both directions of offsets thirteen through sixteen.
-- [Actual binary reinjection structure](binary-reinjection-structure.md):
-  a residue invariant, an exact finite-center criterion, bounded padding
-  observations, and a documented incomplete temporal graph.
-- [Arbitrary-gap binary carry language](binary-return-carry-language.md):
-  complete finite-star closure, a seven-state boundary intersection,
-  two necessary prefix templates, and an explicitly incomplete gap-two frontier.
-- [Six-edge streamed conic reduction](suffix-six-conics.md):
-  signed targets, exact anchors, closed orbits, independent quadratic-root
-  factor sieving, and exhaustive candidate reconstruction inputs.
-- [Six-edge suffix classification](dyadic-six-suffixes.md):
-  complete all-base and all-index closure, twelve distinct binary cores,
-  and the known cores in bases 27026 and 52866.
-- [Positive-norm six-edge closure](dyadic-six-numeric.md):
-  every legal parameter pair in the proved bounded branch and complete
-  original-column digit checks.
-- [All-depth joint five-adic centers](joint-five-adic-centers.md):
-  a unique normalized root, exact common valuations and offset maxima,
-  and the uniform necessary divisor bound C divides 5V_h.
-- [Universal primitive suffix conics](suffix-primitive-conics.md):
-  all-length coprimality, exact content, and a quadratic normal form for
-  the nonzero arithmetic target constant.
-- [Six-edge exact support and extrema](suffix-six-support.md):
-  compact complete Boolean bands, exact scalar counts and attainable
-  extrema and stronger norm bounds, used by the six-edge classification.
-- [Joint offset arithmetic](joint-offset-arithmetic.md):
-  splitting restrictions, conditional coefficient valuations, two
-  all-level five-adic branches, and eight further infinite-line exclusions.
-- [Flexible binary returns](binary-flexible-returns.md):
-  all compatible carries and arbitrary zero/one waiting choices,
-  complete recurrent graphs, and transient-aware finite bounds.
-- [Five-edge suffix classification](dyadic-five-suffixes.md):
-  complete all-base and all-index decisions using convex envelopes,
-  exact band support, closed recurrence orbits, and full digit checks.
-- [Packed suffix bands](suffix-band-compression.md): exact
-  multiplicities in integral lattice coordinates and an all-length
-  modulo-fifteen carry-potential theorem.
-- [Joint projection factors](joint-offset-resultants.md): a smaller
-  all-offset divisor bound and twelve further entire-line exclusions.
-- [Actual completed binary returns](binary-completed-returns.md):
-  necessary-and-sufficient core reinjection arithmetic, free visible
-  carries, and counterexamples to transferring fixed-carry or padding
-  arguments to the broader return map.
-- [Four-edge suffix classification](dyadic-four-suffixes.md): an
-  all-base, all-index classification and a sharp five-edge minimum for
-  nonbinary acceptance in the specified branch.
-- [Universal index isometry](dyadic-index-isometry.md): exact
-  3-adic distances, uniqueness across signed indices, and modular
-  target-index lifting with explicit limitations.
-- [All fixed joint offsets](joint-core-offsets.md): nondegenerate
-  elimination for every offset, and complete exclusions at distances
-  one and two from the diagonal.
-- [Actual infinite binary waits](binary-waiting-loops.md): exact
-  families, padding conjugacy, reset/recovery compatibility, and a
-  complete classification of initial middles through width twelve.
-- [Fixed-suffix nondegeneracy](dyadic-suffix-nondegeneracy.md): an
-  all-length carry-potential proof that every genuine suffix has a
-  nonzero conic constant and a finite signed odd-divisor target list.
-- [Joint diagonal exclusion](joint-core-diagonals.md): a uniform
-  polynomial divisor bound and exact lifting exclude all n=m>0.
-- [Variable binary returns](binary-variable-returns.md): complete
-  bounded-width gap languages and an all-width projection barrier to
-  excluding arbitrary gaps using the current inward approximation.
-- [All-index short suffixes](dyadic-short-suffixes.md): complete
-  two-edge classification, a universal odd numerator and conic reduction,
-  and negative-index anchors for all-index lifting exclusions.
-- [Joint core insertions](joint-core-insertions.md): all repetitions
-  excluded on the slices m=1, m=2, and n=2, with a nondegenerate evolving
-  determinant and norm for every early insertion count.
-- [Binary middle recurrence](binary-middle-recurrence.md): a bound
-  of 29 consecutive copies of one prescribed return, uniformly over all
-  finite middle lengths; longer variable-control paths remain open.
-- [Dyadic chain acceleration](dyadic-chain-acceleration.md): a full
-  quadratic invariant, exact stopping times and jumps, all first exits,
-  and an all-index classification of centers on the repeated branch.
-- [All dyadic exits](dyadic-exits.md): sixteen exact symbolic edge
-  families at every hierarchy level and complete bounded suffix controls.
-- [New-core excursions](new_core_excursions.md): all positive
-  single-loop insertions on the new-base induced backbones reject;
-  a two-anchor recurrence excludes the entire `n=1 mod3` strip.
-- [Binary middle compatibility](binary-return-compatibility.md):
-  exact finite realization, a uniform nonpalindromic four-step reset,
-  and actual unchanged/decreasing buffer-depth returns;
-  [independent review](binary-return-compatibility-review.md).
-- [Terminal core centers](terminal-core-centers.md): the exact
-  streaming reduction, complete width-17 base/minimum-width table,
-  unsuccessful mod-3 partition, new witnesses, and
-  [independent review](terminal-core-centers-review.md).
-- [Base-4073906 shell family](base4073906-shell-family.md): an
-  explicit 1,583,958-digit seed and an all-parameter ordinary Lychrel proof;
-  [independent review](base4073906-shell-review.md).
-- [Mixed carry words](mixed-carry-words.md): all mixtures of two
-  through seven rooted simple cycles reject at the 1,116 frozen
-  prefix/suffix/parity anchors, over every integer base. Longer words
-  and changed backbones remain open.
-- [2-adic carry hierarchy](dyadic-hierarchy.md): exact loop domains
-  converge to the unique 2-adic root of `8b^2+29b+38`. Each finite
-  prefix has arbitrarily large legal bases, but no fixed positive base
-  supports the entire chain; [independent review](dyadic-hierarchy-review.md).
-- [Binary buffer returns](binary-buffer-return.md): explicit local
-  returns at every exterior width show that the current arbitrary-gap,
-  independent-carry graph cannot become empty. They do not construct
-  an actual recurrent trajectory;
-  [independent review](binary-buffer-return-review.md).
+## Reference examples and proof methods
+
 - [Reference proofs](reference-proofs.md): all phases, reversals,
   polynomial expansions, entry paths, and non-palindrome arguments for
   binary 22 and base-four 318; sources for the other reference constructions.
@@ -179,6 +35,154 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
   digits and an exact reversal rule for quadratic coefficient triples.
 - [Coefficient-orbit certificates](coefficient-orbit-method.md): exact
   reversals without fitting, common parameter bounds, and scaled closure.
+- [Known-family mutations](known-family-mutations.md): a simultaneous
+  17-choice theorem and shorter certified predecessors in base 17.
+
+## Binary waiting and return paths
+
+- [Exact backward padding for arbitrary finite waits](binary-backward-padding.md):
+  a universal three-wait recovery theorem, exact preimage automata, sharpness,
+  and all-gap guards after the original prefix image.
+- [Universal waiting absorption](binary-waiting-absorption.md):
+  a sixteen-state proof, padding growth under arbitrary waits, quantitative
+  reset guards, and an exact counterexample to a stronger image invariant.
+- [Complete binary two-cycle waiting language](binary-waiting-attractor.md):
+  a minimal 48-state partial DFA and an exponentially branching family.
+- [Exact binary output languages](binary-output-language.md):
+  a complete 429-state image automaton, finite-center preimage decisions,
+  and a counterexample to the proposed four-phase closure.
+- [Guarded binary return bounds](binary-guarded-return-bounds.md):
+  bounds nine and 57, complete restricted graphs, and parent-specific
+  component budgets including transients and short initial middles.
+- [All-width binary zero guards](binary-zero-guard-prefix.md):
+  complement reduction, an endpoint invariant, and a complete finite-center
+  obstruction forcing carry 17 one after a guarded prefix.
+- [All-width short-wait padding](binary-short-wait-padding.md):
+  complete proofs for waiting counts zero through three, sound leaf pruning,
+  and the original four-phase closure proposal, now disproved by the exact
+  output-language result. The backward theorem now settles arbitrary finite gaps.
+- [Actual binary reinjection structure](binary-reinjection-structure.md):
+  a residue invariant, an exact finite-center criterion, bounded padding
+  observations, and a documented incomplete temporal graph.
+- [Arbitrary-gap binary carry language](binary-return-carry-language.md):
+  complete finite-star closure, a seven-state boundary intersection,
+  two necessary prefix templates, and an explicitly incomplete gap-two frontier.
+- [Flexible binary returns](binary-flexible-returns.md):
+  all compatible carries and arbitrary zero/one waiting choices,
+  complete recurrent graphs, and transient-aware finite bounds.
+- [Actual completed binary returns](binary-completed-returns.md):
+  necessary-and-sufficient core reinjection arithmetic, free visible
+  carries, and counterexamples to transferring fixed-carry or padding
+  arguments to the broader return map.
+- [Actual infinite binary waits](binary-waiting-loops.md): exact
+  families, padding conjugacy, reset/recovery compatibility, and a
+  complete classification of initial middles through width twelve.
+- [Variable binary returns](binary-variable-returns.md): complete
+  bounded-width gap languages and an all-width projection barrier to
+  excluding arbitrary gaps using the current inward approximation.
+- [Binary middle recurrence](binary-middle-recurrence.md): a bound
+  of 29 consecutive copies of one prescribed return, uniformly over all
+  finite middle lengths; longer variable-control paths remain open.
+- [Binary middle compatibility](binary-return-compatibility.md):
+  exact finite realization, a uniform nonpalindromic four-step reset,
+  and actual unchanged/decreasing buffer-depth returns;
+  [independent review](binary-return-compatibility-review.md).
+- [Binary buffer returns](binary-buffer-return.md): explicit local
+  returns at every exterior width show that the current arbitrary-gap,
+  independent-carry graph cannot become empty. They do not construct
+  an actual recurrent trajectory;
+  [independent review](binary-buffer-return-review.md).
+
+## Carry hierarchies and suffixes
+
+- [2-adic carry hierarchy](dyadic-hierarchy.md): exact loop domains
+  converge to the unique 2-adic root of `8b^2+29b+38`. Each finite
+  prefix has arbitrarily large legal bases, but no fixed positive base
+  supports the entire chain; [independent review](dyadic-hierarchy-review.md).
+- [Dyadic chain acceleration](dyadic-chain-acceleration.md): a full
+  quadratic invariant, exact stopping times and jumps, all first exits,
+  and an all-index classification of centers on the repeated branch.
+- [All dyadic exits](dyadic-exits.md): sixteen exact symbolic edge
+  families at every hierarchy level and complete bounded suffix controls.
+- [All-index short suffixes](dyadic-short-suffixes.md): complete
+  two-edge classification, a universal odd numerator and conic reduction,
+  and negative-index anchors for all-index lifting exclusions.
+- [Four-edge suffix classification](dyadic-four-suffixes.md): an
+  all-base, all-index classification and a sharp five-edge minimum for
+  nonbinary acceptance in the specified branch.
+- [Five-edge suffix classification](dyadic-five-suffixes.md):
+  complete all-base and all-index decisions using convex envelopes,
+  exact band support, closed recurrence orbits, and full digit checks.
+- [Six-edge suffix classification](dyadic-six-suffixes.md):
+  complete all-base and all-index closure, twelve distinct binary cores,
+  and the known cores in bases 27026 and 52866.
+- [Positive-norm six-edge closure](dyadic-six-numeric.md):
+  every legal parameter pair in the proved bounded branch and complete
+  original-column digit checks.
+- [Six-edge streamed conic reduction](suffix-six-conics.md):
+  signed targets, exact anchors, closed orbits, independent quadratic-root
+  factor sieving, and exhaustive candidate reconstruction inputs.
+- [Six-edge exact support and extrema](suffix-six-support.md):
+  compact complete Boolean bands, exact scalar counts and attainable
+  extrema and stronger norm bounds, used by the six-edge classification.
+- [Seven-edge nonpositive support](suffix-seven-support.md):
+  prefix-lattice compression, eight exhaustive assignment classes, and
+  independent comparison of all 205459104 supported forms.
+- [Seven-edge positive branch and first-edge lattice](dyadic-seven-numeric.md):
+  all-length primitive reduction, exact column extrema, complete bounded
+  reconstruction, and terminal-merge coverage.
+- [Packed suffix bands](suffix-band-compression.md): exact
+  multiplicities in integral lattice coordinates and an all-length
+  modulo-fifteen carry-potential theorem.
+- [Fixed-suffix nondegeneracy](dyadic-suffix-nondegeneracy.md): an
+  all-length carry-potential proof that every genuine suffix has a
+  nonzero conic constant and a finite signed odd-divisor target list.
+- [Universal primitive suffix conics](suffix-primitive-conics.md):
+  all-length coprimality, exact content, and a quadratic normal form for
+  the nonzero arithmetic target constant.
+- [Universal index isometry](dyadic-index-isometry.md): exact
+  3-adic distances, uniqueness across signed indices, and modular
+  target-index lifting with explicit limitations.
+- [Shifted Lucas scalar-factor obstruction](suffix-shifted-factor-obstruction.md):
+  every covered root field retains the nonsplit quadratic field, forcing
+  even-degree irreducible factors at all lengths, multipliers, and shifts.
+- [Unshifted odd-multiplier obstruction](suffix-odd-multiplier-obstruction.md):
+  a proof that the rational-root route adds no new exclusions at lengths
+  two through eight, and precisely scoped length-nine algebraic leads.
+- [All-length split-column index bounds](suffix-split-index-bounds.md):
+  Lucas factorizations, positive norm growth, and complete exclusion of
+  1,400,796 seven-edge forms without an assumed index cutoff.
+
+## Joint insertions and offsets
+
+- [Joint core insertions](joint-core-insertions.md): all repetitions
+  excluded on the slices m=1, m=2, and n=2, with a nondegenerate evolving
+  determinant and norm for every early insertion count.
+- [Joint diagonal exclusion](joint-core-diagonals.md): a uniform
+  polynomial divisor bound and exact lifting exclude all n=m>0.
+- [All fixed joint offsets](joint-core-offsets.md): nondegenerate
+  elimination for every offset, and complete exclusions at distances
+  one and two from the diagonal.
+- [Joint projection factors](joint-offset-resultants.md): a smaller
+  all-offset divisor bound and twelve further entire-line exclusions.
+- [Joint offset arithmetic](joint-offset-arithmetic.md):
+  splitting restrictions, conditional coefficient valuations, two
+  all-level five-adic branches, and eight further infinite-line exclusions.
+- [All-depth joint five-adic centers](joint-five-adic-centers.md):
+  a unique normalized root, exact common valuations and offset maxima,
+  and the uniform necessary divisor bound C divides 5V_h.
+- [Uniform joint prime obstructions](joint-torus-annihilators.md):
+  complete algebraic candidates, generator annihilators, and all-index
+  exclusions for both directions of offsets thirteen through sixteen.
+- [Joint Galois character obstruction](joint-galois-characters.md):
+  exact prime density 25/32 for a uniform sufficient filter, its degree-32
+  field, and the impossibility of a fixed-modulus classification of this test.
+- [Both torus square conditions](joint-torus-square-lifts.md):
+  a degree-256 extension, coupled dihedral actions, and exact necessary-filter
+  rejection density 213/256 without extending any offset search.
+
+## Which bases admit a core or shell?
+
 - [Equal nonextreme interiors](equal-interior-search.md): exact bulk
   periods and a bounded search of 159,792 one-run and two-run templates.
 - [Base-26 core and outer equations](base26-core-analysis.md): a
@@ -227,6 +231,12 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
   an explicit necessary bound of order `n*2^n` on the accepting base
   at core width n, derived from dyadic center coefficients and a norm bound,
   with an [independent proof review](core-base-bound-review.md).
+- [Quadratic-character obstructions](outer-quadratic-obstructions.md):
+  universal shell-base restrictions, prime-factor certificates, and a
+  density-zero consequence for this shell architecture.
+
+## Repeating carry paths
+
 - [Repeated carry paths](core-base-carry-pumping.md): actual-state
   loop rigidity and a quadratic invariant resolve 129 controlled attempts
   to generate infinitely many different bases.
@@ -246,9 +256,23 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
 - [Complete controlled catalogue](complete-carry-pumping-catalogue.md):
   all 245,322 templates are classified at every repetition count.
   No fixed single-cycle insertion generates a different accepting base.
-- [Quadratic-character obstructions](outer-quadratic-obstructions.md):
-  universal shell-base restrictions, prime-factor certificates, and a
-  density-zero consequence for this shell architecture.
+- [New-core excursions](new_core_excursions.md): all positive
+  single-loop insertions on the new-base induced backbones reject;
+  a two-anchor recurrence excludes the entire `n=1 mod3` strip.
+- [Mixed carry words](mixed-carry-words.md): all mixtures of two
+  through seven rooted simple cycles reject at the 1,116 frozen
+  prefix/suffix/parity anchors, over every integer base. Longer words
+  and changed backbones remain open.
+- [Terminal core centers](terminal-core-centers.md): the exact
+  streaming reduction, complete width-17 base/minimum-width table,
+  unsuccessful mod-3 partition, new witnesses, and
+  [independent review](terminal-core-centers-review.md).
+
+## Explicit families and core languages
+
+- [Base-4073906 shell family](base4073906-shell-family.md): an
+  explicit 1,583,958-digit seed and an all-parameter ordinary Lychrel proof;
+  [independent review](base4073906-shell-review.md).
 - [Families in bases 50, 98, and 146](extended-base-shell-families.md):
   explicit outer words, cores, four-phase identities, and proved seeds.
 - [A family in base 1286](base1286-shell-family.md): a seven-digit
@@ -309,6 +333,12 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
 - [Base-1286 tail separation](base1286-mixed-tail-separation.md):
   all mixed-block palindrome families have pairwise inequivalent exact
   polynomial tails, with an explicit width generating function.
+- [Six additional shell families](discovered-shell-families.md):
+  full reversal expansions and proved seeds in bases 950, 1010, 1106,
+  1502, 1538, and 1634; the base-1634 seed has 433 digits.
+
+## Core graphs and inverse images
+
 - [Irreducible palindromic cores](irreducible-palindromic-core-bases.md):
   forced carry swapping classifies this subclass through width 21 over
   every integer base, finding exactly bases 2, 50, and 1286.
@@ -327,9 +357,6 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
 - [Four-successor unrestricted recurrence](core-return-recurrence.md):
   a sharp local bound in every integer base and a complete classification
   of compatible four-step shells through base 2000, without a core-width cap.
-- [Six additional shell families](discovered-shell-families.md):
-  full reversal expansions and proved seeds in bases 950, 1010, 1106,
-  1502, 1538, and 1634; the base-1634 seed has 433 digits.
 - [Longer core returns](long-core-returns.md): a finite graph for any
   fixed return length, complete eight-step decisions, and a bounded
   twelve-step follow-up, with an [independent audit](long-core-return-audit.md).
@@ -345,6 +372,16 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
 - [Repeated core images](repeated-core-image-languages.md): an exact
   finite recognizer at every fixed predecessor depth, a uniform five-state
   second-image padding graph, and strict second/third-image obstructions.
+- [Core-period congruences](core-period-congruences.md): necessary
+  conditions for every return radius and exact candidate progressions.
+- [Core endpoint dynamics](core-endpoint-dynamics.md): a finite set
+  of permitted last digits for every indefinitely surviving normalized core.
+- [Period-independent core termination](normalized-core-termination.md):
+  complete exclusions through initial width seven in base 14 and width six
+  in bases 20, 24, and 36, allowing arbitrary periods and later widths.
+
+## Plateau dynamics and memory
+
 - [Short absorption phases](short-absorption-core-dynamics.md):
   logarithmically many seeds cover all cycles meeting a width-four
   absorption phase; a universal reset explains the base-26 cycle.
@@ -376,13 +413,9 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
   insertion congruences, nonunit-center character obstructions, and
   necessary return-period divisors, including 628705 for unit centers
   in base 1634; a separate 128-map finite nonseed control is retained.
-- [Core-period congruences](core-period-congruences.md): necessary
-  conditions for every return radius and exact candidate progressions.
-- [Core endpoint dynamics](core-endpoint-dynamics.md): a finite set
-  of permitted last digits for every indefinitely surviving normalized core.
-- [Period-independent core termination](normalized-core-termination.md):
-  complete exclusions through initial width seven in base 14 and width six
-  in bases 20, 24, and 36, allowing arbitrary periods and later widths.
+
+## Growth and period bounds
+
 - [One-run boundary dynamics](one-run-boundary-dynamics.md): exact
   canonical boundaries, a base-four control, and monotonicity obstructions,
   with an [independent audit](one-run-boundary-audit.md).
@@ -423,6 +456,12 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
 - [Local periodic obstructions](periodic-local-obstructions.md):
   sixteen nonconstant width-three components are excluded at arbitrary
   boundary width; strict overflow alternation has finite duration in bases 3 and 4.
+- [Periodic boundary synthesis](periodic-boundary-synthesis.md): exact
+  exterior and center interfaces; bounded exterior widths exclude every
+  temporal period of nonconstant three-digit bulk returns in bases 2--7.
+
+## Binary overflow schedules
+
 - [Binary minimum-growth boundaries](binary-minimum-growth-boundaries.md):
   an all-width six-state induction forces constant outer interiors at
   return growth rate one half, for every proposed interior word period.
@@ -449,10 +488,8 @@ For ordinary Lychrel numbers start with the [base index](bases.md).
   arbitrary positive gaps; remaining nonalternating periodic schedules
   need at least four optional overflows in a repeating pair word;
   [independent review](binary-mixed-pulse-review.md).
-- [Periodic boundary synthesis](periodic-boundary-synthesis.md): exact
-  exterior and center interfaces; bounded exterior widths exclude every
-  temporal period of nonconstant three-digit bulk returns in bases 2--7.
-- [Known-family mutations](known-family-mutations.md): a simultaneous
-  17-choice theorem and shorter certified predecessors in base 17.
+
+## Experimental record
+
 - [Experiment log](experiments.md): commands, bounded search results,
   negative results, and the next research questions.

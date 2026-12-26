@@ -1,5 +1,7 @@
 # Exact symbolic certificates for growing digit families
 
+**English** · [简体中文](symbolic-method.zh-CN.md) · [Topic index](topics.md)
+
 This note describes the proof behind affine run-length certificates and a mathematically justified extension to repeated words. Its purpose is to preserve the derivation and the assumptions required for soundness. A finite pattern fit proposes a family; it does not certify that family. The certification step must establish exact identities and exclude palindromes for every allowed parameter.
 
 The method is a proof by explicit algebra and induction. An implementation using exact arithmetic is still software that can contain bugs; it is not automatically a formally verified theorem-prover kernel. The arguments and examples are not claims of novel discovery.

@@ -1,5 +1,7 @@
 # A uniform upper bound of one seventh on decimal visit density
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Use the [counting convention and prefix model](../appendix-density/README.md).

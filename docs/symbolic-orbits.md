@@ -1,5 +1,7 @@
 # Direct exploration of symbolic orbits
 
+**English** · [简体中文](symbolic-orbits.zh-CN.md) · [Topic index](topics.md)
+
 The earlier detector first generates a long trajectory of a single integer,
 then fits an affine cycle. `lychrelf.symbolic_orbits.explore_affine_orbit`
 instead starts with a whole affine run-length family and constructs its

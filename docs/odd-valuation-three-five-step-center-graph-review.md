@@ -1,5 +1,7 @@
 # Independent review of the D5 center family and mixed-width graph
 
+**English** · [简体中文](odd-valuation-three-five-step-center-graph-review.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Review result and scope
 
 The [D5 center and graph package](odd-valuation-three-five-step-center-graph.md)

@@ -1,5 +1,7 @@
 # Exact polynomial orbits with any number of growing blocks
 
+**English** · [简体中文](multi-front-coefficient-orbits.zh-CN.md) · [Topic index](topics.md)
+
 The [quadratic coefficient method](coefficient-orbit-method.md) extends to
 every positive degree. This removes the two-growing-front restriction for
 polynomials with supported coefficients. Every reversal is derived exactly;

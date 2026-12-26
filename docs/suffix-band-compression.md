@@ -1,5 +1,7 @@
 # Exact affine suffix support with packed multiplicities
 
+**English** · [简体中文](suffix-band-compression.zh-CN.md) · [Topic index](topics.md)
+
 The five-edge forms with nonpositive leading norm coefficient can be
 enumerated exactly without a Python dictionary entry for every form.
 The resulting two complete tables are:

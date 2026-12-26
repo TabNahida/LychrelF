@@ -1,5 +1,7 @@
 # Exact backward languages prove padding after every finite wait
 
+**English** · [简体中文](binary-backward-padding.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The all-gap theorem
 
 Let `I` be the exact image of `L1 F0 L1 P1` on all finite binary middles,

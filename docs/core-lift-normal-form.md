@@ -1,5 +1,7 @@
 # An inverse theorem and unique normal form for universal lift B
 
+**English** · [简体中文](core-lift-normal-form.zh-CN.md) · [Topic index](topics.md)
+
 The [universal block lifts](universal-core-lifts.md) preserve an exact
 two-core-map return. For lift B, the converse also holds: a failed core
 cannot become successful through the lift. Moreover, every digit word

@@ -1,5 +1,7 @@
 # Fixed-offset joint insertions: a uniform reduction and four exclusions
 
+**English** · [简体中文](joint-core-offsets.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and exact scope
 
 Use the two-anchor carry-core family in
@@ -510,4 +512,3 @@ B = (
 K = 640076642038542221188451032694517493875211652525
   = 5^2 * 7 * 227 * 1949 * 2909 * 11317^2 * 840841^2 * 177158119^2
 ```
-

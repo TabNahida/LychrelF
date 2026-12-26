@@ -1,5 +1,7 @@
 # Exact stopping times and acceleration of the dyadic carry chain
 
+**English** · [简体中文](dyadic-chain-acceleration.zh-CN.md) · [Topic index](topics.md)
+
 The [2-adic hierarchy](dyadic-hierarchy.md) describes the boundary prefix
 `10001110 -> 00001100`, followed by n repetitions of `00001100`.
 Its previous exact domain included both a congruence and an explicitly

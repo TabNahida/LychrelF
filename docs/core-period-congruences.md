@@ -1,5 +1,7 @@
 # Modular restrictions on every normalized core return period
 
+**English** · [简体中文](core-period-congruences.zh-CN.md) · [Topic index](topics.md)
+
 The [longer-return construction](long-core-returns.md) reduces a normalized
 core cycle to the width-valid equation
 

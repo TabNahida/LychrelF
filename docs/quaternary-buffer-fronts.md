@@ -1,5 +1,7 @@
 # Finite defects terminate the explicit quaternary buffer family
 
+**English** · [简体中文](quaternary-buffer-fronts.zh-CN.md) · [Topic index](topics.md)
+
 ## Result and scope
 
 Every finite compressed plateau seed

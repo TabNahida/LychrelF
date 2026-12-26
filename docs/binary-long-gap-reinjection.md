@@ -1,5 +1,7 @@
 # Long waiting gaps force successful binary reinjection
 
+**English** · [简体中文](binary-long-gap-reinjection.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and exact scope
 
 Let `PREFIX` be the twenty-operation visible binary prefix, `W=L0 P1`

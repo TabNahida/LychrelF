@@ -1,5 +1,7 @@
 # Positive search and the inverse palindromic recurrence
 
+**English** · [简体中文](palindromic-core-positive-search.zh-CN.md) · [Topic index](topics.md)
+
 The complete palindromic core graphs have been searched in all 833,334
 bases $b\equiv2\pmod{12}$ with $2\le b\le10^7$. There is no core-width
 cutoff and no incomplete graph in this run. The only accepting bases are

@@ -1,5 +1,7 @@
 # Exact normalized core images and a finite padding bound
 
+**English** · [简体中文](core-exact-image-language.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results and scope
 
 The earlier [four-state language](core-image-language.md) recognizes

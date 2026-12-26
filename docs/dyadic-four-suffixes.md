@@ -1,5 +1,7 @@
 # Four-edge suffix classification and a sharp nonbinary lower bound
 
+**English** · [简体中文](dyadic-four-suffixes.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Statement
 
 Begin at the carry state `00001100` following the boundary

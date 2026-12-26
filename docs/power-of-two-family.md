@@ -1,5 +1,7 @@
 # An explicit infinite family in every power-of-two base
 
+**English** · [简体中文](power-of-two-family.zh-CN.md) · [Topic index](topics.md)
+
 For every base $b=2^r$, where $r\ge1$, the construction below gives
 infinitely many integers whose reverse-and-add trajectories never reach a
 palindrome. It proves the statement uniformly in the base; checking a finite

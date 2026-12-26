@@ -1,5 +1,7 @@
 # Three infinite exclusions for joint core-loop insertions
 
+**English** · [简体中文](joint-core-insertions.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and remaining parameter region
 
 Use the two-anchor construction in

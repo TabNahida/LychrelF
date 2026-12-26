@@ -1,5 +1,7 @@
 # Independent review of the binary multiple-overflow argument
 
+**English** · [简体中文](binary-multiple-overflow-review.zh-CN.md) · [Topic index](topics.md)
+
 The review found **no conceptual defect** in the two stated theorem
 languages, the two-pulse corollary, or the restriction on remaining
 periodic schedules. The distinction between necessary conditions and

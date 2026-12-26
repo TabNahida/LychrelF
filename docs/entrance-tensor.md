@@ -1,5 +1,7 @@
 # An exact and approximate rank separation for five-digit ancestors
 
+**English** · [简体中文](entrance-tensor.zh-CN.md) · [Topic index](topics.md)
+
 ## The same set under two digit orders
 
 Fix an even base $b=q2^m$ with $q$ odd and $m\ge1$. Take the

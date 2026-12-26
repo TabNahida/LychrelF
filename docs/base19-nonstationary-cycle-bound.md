@@ -1,5 +1,7 @@
 # Exactly three full traversals of the base-19 four-cycle are possible
 
+**English** · [简体中文](base19-nonstationary-cycle-bound.zh-CN.md) · [Topic index](topics.md)
+
 Use the retained-width auxiliary map $Q$ in base 19. Suppose the
 first genuine radial pair remains 16, and the second pair follows
 

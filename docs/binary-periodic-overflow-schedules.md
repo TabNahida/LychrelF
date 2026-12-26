@@ -1,5 +1,7 @@
 # Binary periodic overflow: a restriction independent of digit return period
 
+**English** · [简体中文](binary-periodic-overflow-schedules.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. A new restricted all-period theorem
 
 **Theorem.** If an infinite positive binary reverse-and-add trajectory

@@ -1,5 +1,7 @@
 # A second congruence for one digit of growth
 
+**English** · [简体中文](one-overflow-congruence.zh-CN.md) · [Topic index](topics.md)
+
 Consider any period p>=3 with exactly one overflow. Use phase zero
 just after it and put
 

@@ -1,4 +1,5 @@
 """Check the published Markdown, including restrictions applied after GFM parsing."""
+from collections import Counter
 from pathlib import Path
 import re
 import unittest
@@ -19,6 +20,12 @@ def commands(text):
         yield [line for line in body.splitlines() if not line.startswith("#")]
 
 
+def proof_target(url):
+    # Numbered sections keep their number but have translated heading slugs.
+    url = url.replace(".zh-CN.md", ".md")
+    return re.sub(r"(\.md#\d+)-.*$", r"\1", url)
+
+
 def base_rows(text):
     for line in text.splitlines():
         if line.startswith("| [") and "ordinary_catalog.json#L" in line:
@@ -26,7 +33,17 @@ def base_rows(text):
             yield fields[1], "★" in fields[2], fields[3], fields[4], fields[6]
         elif re.match(r"^\| \d+ \|", line) and "../results/" in line:
             fields = line.split("|")
-            yield fields[1], "★" in fields[2], fields[3], re.findall(r"\]\(([^)]+)\)", line)
+            links = re.findall(r"\]\(([^)]+)\)", line)
+            yield fields[1], "★" in fields[2], fields[3], [proof_target(url) for url in links]
+
+
+def research_content(text):
+    """Allow different word order, but keep repeated formulas and all fenced blocks."""
+    fences = re.compile(r"^ *(`{3,}|~{3,})(.*?)^ *\1 *$", re.M | re.S)
+    blocks = [body for _, body in fences.findall(text)]
+    prose = fences.sub("", text)
+    formulas = re.findall(r"\$\$[^$]+\$\$|\$[^$\n]+\$", prose)
+    return blocks, Counter(formulas)
 
 
 class PublicDocsTests(unittest.TestCase):
@@ -63,3 +80,29 @@ class PublicDocsTests(unittest.TestCase):
                   for name in ("bases.md", "bases.zh-CN.md"))
         self.assertEqual(len(en), 222)
         self.assertEqual(en, zh)
+
+    def test_bilingual_topics(self):
+        docs = ROOT / "docs"
+        guides = {"README", "bases", "commands", "native-search", "positive-steps",
+                  "results", "ternary-lychrel", "verified/README", "topics"}
+        records = {"experiments", "submission-status"}
+        topics = {p.relative_to(docs).as_posix()[:-3] for p in docs.rglob("*.md")
+                  if not p.name.endswith(".zh-CN.md")} - guides - records
+        for suffix in (".md", ".zh-CN.md"):
+            text = (docs / ("topics" + suffix)).read_text(encoding="utf-8")
+            rows = [re.findall(r"\]\(([^)]+\.md)\)", line)
+                    for line in text.splitlines() if line.startswith("| [")]
+            expected = Counter((stem + ".md", stem + ".zh-CN.md") for stem in topics)
+            self.assertEqual(Counter(tuple(sorted(row)) for row in rows), expected)
+
+        for stem in sorted(topics):
+            with self.subTest(article=stem):
+                en = docs / (stem + ".md")
+                zh = docs / (stem + ".zh-CN.md")
+                original = en.read_text(encoding="utf-8")
+                translation = zh.read_text(encoding="utf-8")
+                # Some originals are checksum-bound inputs to archived proof packages.
+                self.assertIn(f"[English]({en.name})", translation)
+                self.assertIn("topics.zh-CN.md)", translation)
+                self.assertNotRegex(translation, r"ZX[0-9]+")
+                self.assertEqual(research_content(original), research_content(translation))

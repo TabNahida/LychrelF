@@ -1,5 +1,7 @@
 # A bounded carry window from six consecutive raw plateau predecessors
 
+**English** · [简体中文](raw-plateau-carry-depth.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The result and its scope
 
 In base 1634, a last-digit-one word with compressed endpoint pair

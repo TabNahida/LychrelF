@@ -1,5 +1,7 @@
 # Constant-center inflation defeats fixed history plus the seed residue
 
+**English** · [简体中文](uniform-plateau-buffers.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 There are infinitely many base-1634 raw plateau words with all of the

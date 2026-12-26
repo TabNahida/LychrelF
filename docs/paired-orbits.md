@@ -1,5 +1,7 @@
 # More disjoint forward orbits by inserting closed walks
 
+**English** · [简体中文](paired-orbits.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. The result
 
 Let $T_b$ be ordinary reverse-and-add. Two seeds represent the same

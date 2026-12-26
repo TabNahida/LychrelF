@@ -1,5 +1,7 @@
 # Formal checks for ordinary reverse-and-add
 
+**English** · [简体中文](formal-suite.zh-CN.md) · [Topic index](topics.md)
+
 ## Arithmetic interface
 
 The [arithmetic module](../formal/Ordinary.lean) starts with division

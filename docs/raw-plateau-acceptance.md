@@ -1,5 +1,7 @@
 # Acceptance-aware pruning of raw plateau image prefixes
 
+**English** · [简体中文](raw-plateau-acceptance.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What changes
 
 The previous base-1634 theorem bounded the first noncritical inner carry

@@ -1,5 +1,7 @@
 # Four two-parameter Lychrel families in base thirteen
 
+**English** · [简体中文](base13-one-run.zh-CN.md) · [Topic index](topics.md)
+
 Write $T$ for ordinary base-13 reverse-and-add, with A, B, C standing
 for 10, 11, 12. Reversal drops leading zeros numerically. A word
 already palindromic at step zero is excluded.

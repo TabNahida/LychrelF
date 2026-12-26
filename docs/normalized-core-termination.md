@@ -1,5 +1,7 @@
 # Period-independent termination from bounded initial core widths
 
+**English** · [简体中文](normalized-core-termination.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The normalized core map has no cycle containing a core of width at most

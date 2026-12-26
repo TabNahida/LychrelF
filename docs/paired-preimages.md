@@ -1,5 +1,7 @@
 # Counting ordinary Lychrel integers by several inverse steps
 
+**English** · [简体中文](paired-preimages.zh-CN.md) · [Topic index](topics.md)
+
 Let $L_b(D)$ count the canonical **exactly** $D$-digit positive
 integers in base $b$ that avoid palindromes under reverse-and-add,
 including time zero. Write $T_b$ for that map.

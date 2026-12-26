@@ -1,5 +1,7 @@
 # Research history
 
+**English** · [简体中文](research-history.zh-CN.md) · [Topic index](topics.md)
+
 [Project](../README.md) · [Documentation](README.md) · [Verification](verified/README.md)
 
 This is the detailed research log from the [archived README](https://github.com/TabNahida/LychrelF/blob/acf96f3d8bf769a4419f8a003f1cb968daa6aa1d/README.md).

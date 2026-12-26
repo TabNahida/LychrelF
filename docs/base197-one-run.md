@@ -1,5 +1,7 @@
 # A binary language of ordinary Lychrel numbers in base 197
 
+**English** · [简体中文](base197-one-run.zh-CN.md) · [Topic index](topics.md)
+
 Let $T$ add a positive integer to its ordinary base-197 reversal.
 There is a family $N(s,k)$ indexed by **every finite binary word** $s$
 and every integer $k\ge0$, with

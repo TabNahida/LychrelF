@@ -1,5 +1,7 @@
 # Exact polynomial reversal for periodic digit blocks
 
+**English** · [简体中文](periodic-polynomial-orbits.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Extension and scope
 
 The earlier [polynomial engine](multi-front-coefficient-orbits.md) handles

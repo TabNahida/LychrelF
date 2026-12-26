@@ -1,5 +1,7 @@
 # Arithmetic restrictions on every joint offset
 
+**English** · [简体中文](joint-offset-arithmetic.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Scope and results
 
 This note continues [joint-offset-resultants.md](joint-offset-resultants.md).

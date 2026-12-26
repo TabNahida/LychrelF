@@ -1,5 +1,7 @@
 # A necessary normal form for the binary cluster order (1,1,2)
 
+**English** · [简体中文](binary-three-cluster-normal-form.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What is proved
 
 Group binary reverse-and-add steps into pairs beginning with an even

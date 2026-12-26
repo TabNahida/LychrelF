@@ -1,5 +1,7 @@
 # Independent review of the one-run boundary argument
 
+**English** · [简体中文](one-run-boundary-audit.zh-CN.md) · [Topic index](topics.md)
+
 This review checks [the one-run derivation](one-run-boundary-dynamics.md)
 and [`lychrelf/one_run_boundaries.py`](../lychrelf/one_run_boundaries.py),
 with particular attention to canonical normalization, the two extreme

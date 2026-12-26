@@ -1,5 +1,7 @@
 # Forced schedules at the early decimal records
 
+**English** · [简体中文](README.zh-CN.md) · [Topic index](../../topics.md)
+
 [Research guide](../../README.md) · [All appendices](../README.md#map-of-results) · [Restore before replay](../README.md#restore-a-runnable-copy)
 
 Let `P` be the first output of a positive input, or the input itself

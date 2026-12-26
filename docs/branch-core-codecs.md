@@ -1,5 +1,7 @@
 # Complete finite-state core codecs in bases 50, 98, and 1286
 
+**English** · [简体中文](branch-core-codecs.zh-CN.md) · [Topic index](topics.md)
+
 The complete returning-core languages in bases 50, 98, and 1286 admit
 finite-state literal codecs with respectively **24, 60, and 18 recursive
 states**. Every valid code constructs a returning core; every returning

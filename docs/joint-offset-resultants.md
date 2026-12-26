@@ -1,5 +1,7 @@
 # Removing projection factors from every joint-offset resultant
 
+**English** · [简体中文](joint-offset-resultants.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results
 
 Keep the two-anchor family of [joint-core-insertions.md](joint-core-insertions.md),
@@ -523,4 +525,3 @@ early h=7:
 early h=8:
  (13, 21, 42), (17, 8, 19), (19, 9, 7), (23, 11, 4), (47, 23, 1), (53, 13, 0)
 ```
-

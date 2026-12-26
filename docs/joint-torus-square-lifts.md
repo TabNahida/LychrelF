@@ -1,5 +1,7 @@
 # Both torus square conditions: an exact prime obstruction of density 213/256
 
+**English** · [简体中文](joint-torus-square-lifts.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and scope
 
 The joint insertion equation `C[n,m]*B+D[n,m]=0` admits a stronger

@@ -60,9 +60,9 @@ printf '10 0\n7 1\n10 2 27972\n' | build/native/five_chains
 printf '31\n' | build/native/six_cuts
 ~~~
 
-[反向搜索](six-ancestors.md#inverse-search)接受闭区间，上限为 $2^{60}$，有四种模式。0 输出短表与合计，1 输出全部行，2 在全部行中加入[正步数时间](entrance-times.md)，3 输出时间纪录和直方图。[GMP 程序](five-chains.md)用整数坐标处理任意精度的进制。其模式 2 返回到达目标的准确步数，不属于该集合则返回 $-1$。负结果不能判断利克瑞尔性质。[秩计算程序](six-cuts.md)按包含下标 0 的三个行下标的字典序枚举十种均衡切分。它接受 2 至 80 进制，显式构造非零项，内存开销会迅速增长。
+[反向搜索](six-ancestors.zh-CN.md#逆向搜索)接受闭区间，上限为 $2^{60}$，有四种模式。0 输出短表与合计，1 输出全部行，2 在全部行中加入[正步数时间](entrance-times.zh-CN.md)，3 输出时间纪录和直方图。[GMP 程序](five-chains.zh-CN.md)用整数坐标处理任意精度的进制。其模式 2 返回到达目标的准确步数，不属于该集合则返回 $-1$。负结果不能判断利克瑞尔性质。[秩计算程序](six-cuts.zh-CN.md)按包含下标 0 的三个行下标的字典序枚举十种均衡切分。它接受 2 至 80 进制，显式构造非零项，内存开销会迅速增长。
 
-运行 `python3 -B scripts/verify_inverse_interval.py --bin-dir build/native --workers 4` 可进行[全区间对比](ancestor-counts.md#aggregating-the-convention-change)。C++ 程序按每批 2,048 个进制产生结果。Python 逐行比较，按数位拆分数加权，并为每个进制检查独立公式。下表中的 `power` 默认用两个工作进程执行这项对比。
+运行 `python3 -B scripts/verify_inverse_interval.py --bin-dir build/native --workers 4` 可进行[全区间对比](ancestor-counts.zh-CN.md#聚合惯例变更)。C++ 程序按每批 2,048 个进制产生结果。Python 逐行比较，按数位拆分数加权，并为每个进制检查独立公式。下表中的 `power` 默认用两个工作进程执行这项对比。
 
 ## 分组复算
 
@@ -72,15 +72,15 @@ printf '31\n' | build/native/six_cuts
 |---|---|
 | `catalog` | [209 个进制的目录](../results/ordinary_catalog.json)、插值、精确多项式恒等式和起点进入路径 |
 | `scan` | 起点与模式对照、[两种时间约定与最大数字重复串](positive-steps.zh-CN.md) |
-| `coded` | [三进制](ternary-lychrel.zh-CN.md)和[六进制](base6-orbits.md)的算术，包括直接插入数位块 |
-| `pairs` | [外围图与中心图](paired-periods.md)、独立的未取商图枚举及[原像计数](paired-preimages.md) |
-| `temporal` | 根据图和数位规则核验[全部绕行次数的排除](temporal-center.md)及[无界进制数列](alternating-groups.md) |
-| `growth` | 用分块加法、整数势函数和紧循环验证[循环均值](growth-means.md) |
-| `ancestry` | 两套原生求解器、穷举对照及正向复算验证[反向树](ordinary-ancestry.md) |
-| `walks` | [不相交轨道编码](paired-orbits.md)、[切分秩](orbit-tensor.md)与[熵](orbit-entropy.md) |
-| `power` | [中性原像](power-of-two-preimages.md)、[秩公式](atg-carry-cuts.md)、[加权熵](atg-entropy.md)、[偶数进制](even-entrance.md)、[五位秩](entrance-tensor.md)、[反向搜索](six-ancestors.md)、[到达与回文时间](entrance-times.md)、[GMP 查询](five-chains.md)和[六位秩](six-cuts.md) |
-| `lean` | 较早的导出文件、[179 项联合证明](formal-suite.md)、重放和反例对照 |
-| `catalogue_lean` | 分 12 批重新生成并核验 [209 个定理](catalogue-lean.md) |
+| `coded` | [三进制](ternary-lychrel.zh-CN.md)和[六进制](base6-orbits.zh-CN.md)的算术，包括直接插入数位块 |
+| `pairs` | [外围图与中心图](paired-periods.zh-CN.md)、独立的未取商图枚举及[原像计数](paired-preimages.zh-CN.md) |
+| `temporal` | 根据图和数位规则核验[全部绕行次数的排除](temporal-center.zh-CN.md)及[无界进制数列](alternating-groups.zh-CN.md) |
+| `growth` | 用分块加法、整数势函数和紧循环验证[循环均值](growth-means.zh-CN.md) |
+| `ancestry` | 两套原生求解器、穷举对照及正向复算验证[反向树](ordinary-ancestry.zh-CN.md) |
+| `walks` | [不相交轨道编码](paired-orbits.zh-CN.md)、[切分秩](orbit-tensor.zh-CN.md)与[熵](orbit-entropy.zh-CN.md) |
+| `power` | [中性原像](power-of-two-preimages.zh-CN.md)、[秩公式](atg-carry-cuts.zh-CN.md)、[加权熵](atg-entropy.zh-CN.md)、[偶数进制](even-entrance.zh-CN.md)、[五位秩](entrance-tensor.zh-CN.md)、[反向搜索](six-ancestors.zh-CN.md)、[到达与回文时间](entrance-times.zh-CN.md)、[GMP 查询](five-chains.zh-CN.md)和[六位秩](six-cuts.zh-CN.md) |
+| `lean` | 较早的导出文件、[179 项联合证明](formal-suite.zh-CN.md)、重放和反例对照 |
+| `catalogue_lean` | 分 12 批重新生成并核验 [209 个定理](catalogue-lean.zh-CN.md) |
 
 ~~~sh
 python3 -B scripts/replay_ordinary.py --groups lean
@@ -91,7 +91,7 @@ python3 -B scripts/replay_ordinary.py --groups catalogue_lean
 
 ## 默认复算之外的大型计算
 
-重算[单段增长边界](one-run-frontiers.md)还需编译可选的宽位版本。下面两条 Python 命令分别写入主报告与独立报告。为了保留已有记录，可在单独的工作副本中运行。
+重算[单段增长边界](one-run-frontiers.zh-CN.md)还需编译可选的宽位版本。下面两条 Python 命令分别写入主报告与独立报告。为了保留已有记录，可在单独的工作副本中运行。
 
 ~~~sh
 xmake build -j2 wide_cuts
@@ -99,6 +99,6 @@ python3 -B scripts/certify_one_run_frontiers.py --threads 3 --bin-dir build/nati
 python3 -B scripts/verify_one_run_frontiers.py --threads 3 --bin-dir build/native
 ~~~
 
-完整的 131 个案例覆盖 64,830,438 种循环安排和数十亿个展开项。请预留数 GiB 内存和充足的 CPU 时间。[十亿进制普查](lifted-one-overflow.md)和[周期七的最小值](period-seven.md)各有复现说明。耗尽资源不能作出结论。成对增长周期计算的完整 Python 参考实现见 [verify_paired_python.py](../scripts/verify_paired_python.py)。
+完整的 131 个案例覆盖 64,830,438 种循环安排和数十亿个展开项。请预留数 GiB 内存和充足的 CPU 时间。[十亿进制普查](lifted-one-overflow.zh-CN.md)和[周期七的最小值](period-seven.zh-CN.md)各有复现说明。耗尽资源不能作出结论。成对增长周期计算的完整 Python 参考实现见 [verify_paired_python.py](../scripts/verify_paired_python.py)。
 
 `python3 -B scripts/check_one_run_checkpoint.py --run-tests` 会写入带计时的测试记录，保留原哈希时可在副本中执行。不带选项核验历史清单需要[对应的原始版本](submission-status.md#historical-packages)。在当前目录只读运行一部分测试可用 `python3 -B -m unittest tests.test_native_scan tests.test_local_replay`。解压后的源码包请使用包内的 `SHA256SUMS` 和 `LOCAL-REPLAY.md`。

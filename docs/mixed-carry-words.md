@@ -1,5 +1,7 @@
 # Mixed simple-cycle words in the frozen carry catalogue
 
+**English** · [简体中文](mixed-carry-words.zh-CN.md) · [Topic index](topics.md)
+
 ## Result and limits
 
 Fix one insertion position on one of the 180 accepted paths in the frozen

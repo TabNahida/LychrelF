@@ -42,18 +42,18 @@ python3 -I -B appendix-exact/verify_exact.py --saved
 
 | 主题 | 证据与范围 |
 |---|---|
-| 定义 | [两种起始时间](../positive-steps.zh-CN.md)、[前驱](../five-chains.md)和[计数差异](appendix-conventions/README.md) |
-| 任意进制 | [一步回文判据](appendix-hit/README.md)、[更长位数的有限轨迹](appendix-lift/README.md)、[七位目标的时间范围](appendix-window/README.md) |
-| 明确起点 | [主证明指南](../formal-suite.md)、[分进制的 209 项证明](../bases.zh-CN.md#经内核核验的起点)、[目录](../catalogue-lean.md)、[具体数位](catalogue/starts.tsv) |
-| 四进制 | [290 的 4,194,304 步检查](appendix-290/README.md)。从第 1 步检查时最小值为 255，严格定义下为 290 或 318 |
-| 十进制回文 | [增长与 196](appendix-orbit/README.md)、[前缀界](appendix-density/README.md)、[权重为七时的最优截距](appendix-seventh/README.md) |
-| 前十二项纪录 | [最早步数](appendix-peaks/README.md)、[早期出现时序](appendix-early/README.md)、[分类表](appendix-middle/README.md) |
-| 第十二项纪录 | [空间证书](appendix-strip/README.md)、[无条件 Lean 定理](appendix-exact/ExactRecords.lean)、[时间证书](appendix-exact/README.md)、[独立计数](appendix-equality/README.md) |
-| 固定两端、单段增长 | [十进制障碍](appendix-decimal/README.md)、[严格增长](appendix-strict/README.md)、[周期排除计算](appendix-frontier/README.md) |
-| 矩阵秩 | [带标记的游走](appendix-atg/README.md)、[纪录输入的数位顺序](appendix-paired/README.md)、[早期前驱张量](../entrance-tensor.md) |
+| 定义 | [两种起始时间](../positive-steps.zh-CN.md)、[前驱](../five-chains.zh-CN.md)和[计数差异](appendix-conventions/README.zh-CN.md) |
+| 任意进制 | [一步回文判据](appendix-hit/README.zh-CN.md)、[更长位数的有限轨迹](appendix-lift/README.zh-CN.md)、[七位目标的时间范围](appendix-window/README.zh-CN.md) |
+| 明确起点 | [主证明指南](../formal-suite.zh-CN.md)、[分进制的 209 项证明](../bases.zh-CN.md#经内核核验的起点)、[目录](../catalogue-lean.zh-CN.md)、[具体数位](catalogue/starts.tsv) |
+| 四进制 | [290 的 4,194,304 步检查](appendix-290/README.zh-CN.md)。从第 1 步检查时最小值为 255，严格定义下为 290 或 318 |
+| 十进制回文 | [增长与 196](appendix-orbit/README.zh-CN.md)、[前缀界](appendix-density/README.zh-CN.md)、[权重为七时的最优截距](appendix-seventh/README.zh-CN.md) |
+| 前十二项纪录 | [最早步数](appendix-peaks/README.zh-CN.md)、[早期出现时序](appendix-early/README.zh-CN.md)、[分类表](appendix-middle/README.zh-CN.md) |
+| 第十二项纪录 | [空间证书](appendix-strip/README.zh-CN.md)、[无条件 Lean 定理](appendix-exact/ExactRecords.lean)、[时间证书](appendix-exact/README.zh-CN.md)、[独立计数](appendix-equality/README.zh-CN.md) |
+| 固定两端、单段增长 | [十进制障碍](appendix-decimal/README.zh-CN.md)、[严格增长](appendix-strict/README.zh-CN.md)、[周期排除计算](appendix-frontier/README.zh-CN.md) |
+| 矩阵秩 | [带标记的游走](appendix-atg/README.zh-CN.md)、[纪录输入的数位顺序](appendix-paired/README.zh-CN.md)、[早期前驱张量](../entrance-tensor.zh-CN.md) |
 
 频率界限制未来出现回文的次数，仍然允许 196 首次到达回文。六进制 56 和十进制 52 的周期下界只适用于固定两端、单段增长模型。秩结论针对指定的矩阵展开方式。
 
 ## 版本与来源
 
-[证明版本](https://archive.softwareheritage.org/swh:1:rev:acf96f3d8bf769a4419f8a003f1cb968daa6aa1d/)于 2026 年 12 月 20 日存档。[早期证据梳理](../release-evidence.md)区分前人工作、已证明的结论和实验观察。引用 [LychrelF](https://github.com/TabNahida/LychrelF) 中的具体结果时，请指明准确版本。项目附有[许可证](../../LICENSE)。OpenAI Codex 协助了研究、编程、形式化、验证与写作。这些检查只支持相应的数学与计算结论，不代表首创性认定、作者本人审查或同行评审。
+[证明版本](https://archive.softwareheritage.org/swh:1:rev:acf96f3d8bf769a4419f8a003f1cb968daa6aa1d/)于 2026 年 12 月 20 日存档。[早期证据梳理](../release-evidence.zh-CN.md)区分前人工作、已证明的结论和实验观察。引用 [LychrelF](https://github.com/TabNahida/LychrelF) 中的具体结果时，请指明准确版本。项目附有[许可证](../../LICENSE)。OpenAI Codex 协助了研究、编程、形式化、验证与写作。这些检查只支持相应的数学与计算结论，不代表首创性认定、作者本人审查或同行评审。

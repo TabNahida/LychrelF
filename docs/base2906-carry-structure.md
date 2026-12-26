@@ -1,5 +1,7 @@
 # Carry structure of the base-2906 core
 
+**English** · [简体中文](base2906-carry-structure.zh-CN.md) · [Topic index](topics.md)
+
 The base-2906 minimum core is not obtained by directly splicing the
 minimum base-1010 path, although both cores have width fifteen. Their
 only common eight-carry state supports two possible cross-splices, and

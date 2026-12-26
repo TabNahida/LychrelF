@@ -1,5 +1,7 @@
 # Arbitrary-width exclusions in base six and base ten
 
+**English** · [简体中文](one-run-frontiers.zh-CN.md) · [Topic index](topics.md)
+
 **Update.** The [extended search](verified/appendix-frontier/README.md)
 raises the necessary period to **56 in base six** and **52 in decimal**.
 This note proves the earlier bound and documents its finite checks.

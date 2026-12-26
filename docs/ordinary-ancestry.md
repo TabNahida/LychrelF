@@ -1,5 +1,7 @@
 # Complete finite reverse trees for particular ordinary targets
 
+**English** · [简体中文](ordinary-ancestry.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results
 
 For a nonpalindromic word $v$ call $x$ an ancestor if

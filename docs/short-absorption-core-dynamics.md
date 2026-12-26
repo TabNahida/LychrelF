@@ -1,5 +1,7 @@
 # Short absorption phases and a universal reset identity
 
+**English** · [简体中文](short-absorption-core-dynamics.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. What this investigation establishes
 
 A new search for primitive normalized core cycles need not enumerate

@@ -1,5 +1,7 @@
 # Approximation of literal orbit membership
 
+**English** · [简体中文](orbit-entropy.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Results
 
 Use any of the ten [orbit graphs](paired-orbits.md) with the actual

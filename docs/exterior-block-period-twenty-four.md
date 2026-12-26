@@ -1,5 +1,7 @@
 # A growth-exact period-twenty-four frontier in base six
 
+**English** · [简体中文](exterior-block-period-twenty-four.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Result and its scope
 
 For base-six one-constant-run returns, earlier work excludes every period

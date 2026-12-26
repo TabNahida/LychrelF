@@ -1,5 +1,7 @@
 # Entropy of a typical carry cut in the digit-pair alphabet
 
+**English** · [简体中文](atg-digit-entropy.zh-CN.md) · [Topic index](topics.md)
+
 ## 1. Statement
 
 In the [full-table approximation theorem](atg-entropy.md) the
