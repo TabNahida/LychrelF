@@ -4,9 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **410 distinct bases**, including **121 odd bases**.
+The tables cover **418 distinct bases**, including **123 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
-The [126 additions below](#base-five-and-other-paired-returns),
+The [eight six- and eight-step bases](#six-and-eight-steps),
+[126 other paired bases](#base-five-and-other-paired-returns),
 [62 other bases](#additional-kernel-checked-seeds),
 [209 archived entries](#kernel-checked-seeds) and
 [13 four-step constructions](#four-step-constructions) are disjoint.
@@ -36,6 +37,23 @@ no decimal example here.
   [base 146](base146-context-shell-families.md) an asymmetric construction
   gives a family with two parameters. These extensions have their own proofs.
   The table gives one representative per base.
+
+## Six and eight steps
+
+These [eight constructions](short-cycles.md) all grow by inserting two
+constant runs. Click the line number to read the decimal digit list.
+The [kernel report](../results/short_cycles_lean.json) checks each starting integer.
+
+| Base | Credit | Digits | Steps / growth | Line | Lean |
+|---:|---|---:|---:|---:|---|
+| [114](../results/short_cycles.json#L9) | ★ | 272 | 8 / 4 | [1](../results/short_cycles.txt#L1) | [base114](../formal/ShortCycles.lean#L20) |
+| [126](../results/short_cycles.json#L32) | ★ | 182 | 8 / 4 | [2](../results/short_cycles.txt#L2) | [base126](../formal/ShortCycles.lean#L36) |
+| [242](../results/short_cycles.json#L55) | ★ | 694 | 8 / 4 | [3](../results/short_cycles.txt#L3) | [base242](../formal/ShortCycles.lean#L52) |
+| [668](../results/short_cycles.json#L78) | ★ | 644 | 6 / 2 | [4](../results/short_cycles.txt#L4) | [base668](../formal/ShortCycles.lean#L66) |
+| [834](../results/short_cycles.json#L99) | ★ | 826 | 8 / 4 | [5](../results/short_cycles.txt#L5) | [base834](../formal/ShortCycles.lean#L82) |
+| [1172](../results/short_cycles.json#L122) | ★ | 478 | 6 / 2 | [6](../results/short_cycles.txt#L6) | [base1172](../formal/ShortCycles.lean#L96) |
+| [10113](../results/short_cycles.json#L143) | ★ | 190 | 6 / 2 | [7](../results/short_cycles.txt#L7) | [base10113](../formal/ShortCycles.lean#L110) |
+| [33473](../results/short_cycles.json#L164) | ★ | 702 | 6 / 2 | [8](../results/short_cycles.txt#L8) | [base33473](../formal/ShortCycles.lean#L124) |
 
 ## Base five and other paired returns
 

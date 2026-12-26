@@ -56,6 +56,15 @@ python3 -B -I scripts/quinary_palindromes.py --lean
 python3 -B -I scripts/quinary_sets.py --lean
 ```
 
+复核[六步或八步的八个起点](short-cycles.zh-CN.md)时，先检查数位文件。
+最后一条命令重建搜索路径并检查证明。
+
+```sh
+python3 -B -I scripts/short_cycles.py
+xmake build paired_short
+python3 -B -I scripts/short_cycles.py --search --lean
+```
+
 [其他成对增长进制](paired-short.zh-CN.md)可用 `python3 -B -I scripts/paired_seeds.py` 复核已保存的数码。
 下面的完整证明可能需要数小时，分别保存在不同目录中。最大的例子见[分块证明](results.zh-CN.md#4073906-进制的长证明)。
 

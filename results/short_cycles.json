@@ -1,0 +1,210 @@
+{
+  "digit_lines_sha256": "1e8a86d65282dc0f0648b1782510fb0a2d335e924a891a0b0fb821af705df38e",
+  "bases": 8,
+  "odd_bases": 2,
+  "digits": 3988,
+  "entries": [
+    {
+      "line": 1,
+      "base": 114,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "10101010",
+      "parity": 0,
+      "width": 73,
+      "radius": 63,
+      "length": 272,
+      "seed_sha256": "9c9d950381320d725e2666510564cc8936d678b526bd911bbad8aa9cf8067814",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 2,
+      "base": 126,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "10101010",
+      "parity": 0,
+      "width": 28,
+      "radius": 63,
+      "length": 182,
+      "seed_sha256": "7cb5b9e31200e557057b519e2e2670b49fb98fe2600cc53cac5cdbca1824e6e6",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 3,
+      "base": 242,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 170,
+      "radius": 177,
+      "length": 694,
+      "seed_sha256": "de8608a1ecd148e19d457750db17a7f31e7d12ae2a92121261183df3040e8784",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 4,
+      "base": 668,
+      "period": 6,
+      "growth": 2,
+      "schedule": "001001",
+      "carries": "011011",
+      "parity": 0,
+      "width": 10,
+      "radius": 312,
+      "length": 644,
+      "seed_sha256": "71de3f875c358784c1c4cb4f951e3cbfacf9e30555e89ea27e51938884c08af4",
+      "mismatch": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "line": 5,
+      "base": 834,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "10101010",
+      "parity": 0,
+      "width": 93,
+      "radius": 320,
+      "length": 826,
+      "seed_sha256": "0a490dc83702b2e10404951254af55e088af24d2602c8f78f0a8e92fa6155e8a",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 6,
+      "base": 1172,
+      "period": 6,
+      "growth": 2,
+      "schedule": "001001",
+      "carries": "001001",
+      "parity": 0,
+      "width": 47,
+      "radius": 192,
+      "length": 478,
+      "seed_sha256": "41aac444d525774cb097acef136bede08b33cbdfd48987341318d6c796ef4ce0",
+      "mismatch": [
+        0,
+        7,
+        0,
+        0,
+        7,
+        0
+      ]
+    },
+    {
+      "line": 7,
+      "base": 10113,
+      "period": 6,
+      "growth": 2,
+      "schedule": "001001",
+      "carries": "001001",
+      "parity": 0,
+      "width": 18,
+      "radius": 77,
+      "length": 190,
+      "seed_sha256": "d7906f75c6d3aaca25e97741e57106d8ed87cd6a9c6095fd833fab9c7ee1f49e",
+      "mismatch": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "line": 8,
+      "base": 33473,
+      "period": 6,
+      "growth": 2,
+      "schedule": "001001",
+      "carries": "001001",
+      "parity": 0,
+      "width": 44,
+      "radius": 307,
+      "length": 702,
+      "seed_sha256": "81d3ac42f1a832ee5f947780fde85595345284de0e14b52d686864e9a443ab1e",
+      "mismatch": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0
+      ]
+    }
+  ],
+  "disjoint_orbits": [
+    {
+      "base": 114,
+      "offset": 4,
+      "phase_four": 41,
+      "next_seed": 97
+    },
+    {
+      "base": 126,
+      "offset": 14,
+      "phase_four": 25,
+      "next_seed": 24
+    },
+    {
+      "base": 242,
+      "offset": 18,
+      "phase_four": 78,
+      "next_seed": 199
+    },
+    {
+      "base": 834,
+      "offset": 2,
+      "phase_four": 624,
+      "next_seed": 417
+    }
+  ]
+}

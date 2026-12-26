@@ -9,7 +9,7 @@ reverse-and-add? LychrelF finds such integers, proves why they work, and
 studies what still prevents a proof in decimal. **The case of 196 in
 base 10 remains open.**
 
-[**410 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
+[**418 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
 
 ## A Lychrel number in base 5
 
@@ -79,6 +79,7 @@ The project makes no claim of worldwide priority.
 | **6** | ★ [Two families indexed by finite words](docs/base6-orbits.md). Codes with a nonzero symbol give infinitely many disjoint trajectories beyond the six previously described. |
 | **9** | ★ [At least 394,408,042,824 disjoint trajectories](docs/nine-word.md) from 1,000-digit inputs. Existence in base 9 was known. |
 | **13** | ★ [Four two-parameter families](docs/base13-one-run.md) and a classification at the shortest period, 10, for one growing run of a repeated digit. Existence in this base was known. |
+| **114, 126, 242, 834** and **668, 1172, 10113, 33473** | ★ [Eight further bases](docs/short-cycles.md). The first four gain four digits in eight steps and each gives two disjoint trajectories. The last four gain two digits in six steps. |
 | **295, 619, 2603, 2993** and others | ★ [125 more bases](docs/bases.md#base-five-and-other-paired-returns) from paired growth, including six with prior examples. Base 295 is the [least base for a seven-step return](docs/word-returns.md). Its two families never meet. |
 | **197** | ★ [Binary codes](docs/base197-one-run.md) give $2^m$ disjoint trajectories starting at length $378+470m$ for every $m\ge0$. Six additions grow the middle by three digits. |
 | **426, 802, 2313, 21387, 95660** and others | ★ [62 additional bases](docs/bases.md#additional-kernel-checked-seeds), including 33 odd bases. With one growing run, the [least bases for returns in eight, nine and ten steps](docs/return-minima.md) are **426, 3921 and 13** respectively. |
@@ -89,7 +90,7 @@ The project makes no claim of worldwide priority.
 | **2, 4, 8, 9, 11, 16, 17, 26, 50, 98, 146** | [Reference examples](docs/reference-proofs.md), [paired returns](docs/paired-periods.md) and [four-step families](docs/extended-base-shell-families.md) in bases with earlier constructions. ★ In base 146, an [asymmetric construction](docs/base146-context-shell-families.md) gives a further two-parameter family. |
 
 The [index](docs/bases.md) counts each base once. Lean and Nanoda checked an
-explicit seed in **410 bases, including 121 odd bases**. The
+explicit seed in **418 bases, including 123 odd bases**. The
 power-of-two theorem covers infinitely many more. The [credits](docs/bases.md#earlier-work)
 include earlier examples in **20, 77, 235, 306, 390 and 467**.
 

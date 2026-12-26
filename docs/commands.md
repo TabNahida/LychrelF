@@ -64,6 +64,16 @@ python3 -B -I scripts/quinary_palindromes.py --lean
 python3 -B -I scripts/quinary_sets.py --lean
 ```
 
+For the [eight six- and eight-step seeds](short-cycles.md), first check
+the digit lines. The last command reconstructs their search paths and
+checks their proofs.
+
+```sh
+python3 -B -I scripts/short_cycles.py
+xmake build paired_short
+python3 -B -I scripts/short_cycles.py --search --lean
+```
+
 For the [other paired bases](paired-short.md), replay the saved digits with
 `python3 -B -I scripts/paired_seeds.py`. The full proof jobs below can
 take hours. Use a separate folder for each job. See the [block proof](results.md#a-long-proof-in-base-4073906)

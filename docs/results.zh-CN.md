@@ -11,8 +11,8 @@
 | 问题 | 结论 | 证据 |
 |---|---|---|
 | 一个目标的全部前驱能否都没有前驱？ | 可以。当 $b=2^m$ 且 $m\ge2$ 时，**从 23 位起每个位数**都有这种目标。目标及全部祖先都是严格版利克瑞尔数。 | [精确计数](power-roots.zh-CN.md) · [Lean](../formal/RootCount.lean) · [九个进制的增长界](root-images.zh-CN.md) |
-| 哪些进制有新起点？ | [单段增长搜索](return-minima.zh-CN.md)新增 62 个进制，其中 33 个为奇数进制。[完整目录](bases.zh-CN.md)现有 410 个进制，其中 121 个为奇数进制。 | 三个批次的复验分别覆盖 [7 个进制](../results/return_lean.json)、[54 个进制](../results/single_lean.json)和 [146866329 进制](../results/nine_lean.json)。 |
-| 410 个进制如何组成？ | 原目录 209 个、单段新增 62 个、四步构造 13 个，另有 [126 个进制](bases.zh-CN.md#五进制与其他成对增长构造)。 | [138 个进制的成对增长证明](../results/paired_lean.json)与前三组重合 13 个，再加[五进制](quinary.zh-CN.md)。[1,583,958 位的证明](#4073906-进制的长证明)补全了四步构造组。 |
+| 哪些进制有新起点？ | [单段增长搜索](return-minima.zh-CN.md)新增 62 个进制，其中 33 个为奇数进制。[完整目录](bases.zh-CN.md)现有 418 个进制，其中 123 个为奇数进制。 | 三个批次的复验分别覆盖 [7 个进制](../results/return_lean.json)、[54 个进制](../results/single_lean.json)和 [146866329 进制](../results/nine_lean.json)。 |
+| 418 个进制如何组成？ | 原目录 209 个、单段新增 62 个、四步构造 13 个，另有 [126 个进制](bases.zh-CN.md#五进制与其他成对增长构造)和[六步或八步新增的 8 个](short-cycles.zh-CN.md)。 | [138 个进制的成对增长证明](../results/paired_lean.json)与前三组重合 13 个，再加[五进制](quinary.zh-CN.md)。[1,583,958 位的证明](#4073906-进制的长证明)补全了四步构造组。 |
 | 可以直接数互不相交的轨道吗？ | 五进制 3,000 位至少 100,017,707,001,094 条，九进制 1,000 位至少 394,408,042,824 条。 | [五进制](quinary-orbits.zh-CN.md)分别列出形式化下界与更强的图计数。[九进制](nine-word.zh-CN.md)给出生成函数。 |
 | 回文起点能永远不再出现回文吗？ | [五进制](quinary-palindromes.zh-CN.md)从 1,729 位起的每一种长度都可以。 | [四个 Lean 实例](../formal/QuinaryPalindromes.lean)与[计数增长不等式的核验](../results/quinary_palindrome_graph.json)。 |
 | 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |

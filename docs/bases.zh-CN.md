@@ -4,8 +4,8 @@
 
 [项目首页](../README.zh-CN.md) · [成果与证明](results.zh-CN.md) · [复现验证](verified/README.zh-CN.md)
 
-这里列出 **410 个不同进制**，其中 **121 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
-[新列出的 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
+这里列出 **418 个不同进制**，其中 **123 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
+[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
 [原目录的 209 个进制](#经内核核验的起点)和[四步返回的 13 个进制](#四步返回构造)互不重复。
 
 另有一个无穷系列的结论，对**每个** $b=2^m$ 且 $m\ge1$，整数 $b^4+b^3-2$ [都满足要求](power-entrance.zh-CN.md)。表中只列出了该系列中的 2、4、8、16。
@@ -17,6 +17,22 @@
 - **★** 表示 **Tab Ye 在 LychrelF 中找到的构造**。此标记说明构造来源，尚未确立文献首创性。
 - **已有** 表示[前人工作](#前人工作)已描述该进制中利克瑞尔数的存在性。这里选取的具体起点可能不同。
 - **已有 + ★** 表示该进制已有实例，项目又取得了进一步结果。[六进制](base6-orbits.zh-CN.md#4-与已知族系的关系)的新编码能给出与先前六条轨道分离的轨道。[九进制](nine-word.zh-CN.md)在每个充分大的位数上都有指数多条互不相交的轨道。[十三进制](base13-one-run.zh-CN.md)的四个分支给出单段增长最短返回的分类。[146 进制](base146-context-shell-families.zh-CN.md)的非对称构造给出一个双参数族。这些扩展有各自的证明。每个进制在表中只列一个代表。
+
+## 六步和八步
+
+这[八个构造](short-cycles.zh-CN.md)都以两段相同数位的重复实现增长。点击行号可查看用十进制标出的数位。
+[内核复核记录](../results/short_cycles_lean.json)逐一核验了起始整数。
+
+| 进制 | 来源 | 位数 | 步数 / 增长 | 行 | Lean |
+|---:|---|---:|---:|---:|---|
+| [114](../results/short_cycles.json#L9) | ★ | 272 | 8 / 4 | [1](../results/short_cycles.txt#L1) | [base114](../formal/ShortCycles.lean#L20) |
+| [126](../results/short_cycles.json#L32) | ★ | 182 | 8 / 4 | [2](../results/short_cycles.txt#L2) | [base126](../formal/ShortCycles.lean#L36) |
+| [242](../results/short_cycles.json#L55) | ★ | 694 | 8 / 4 | [3](../results/short_cycles.txt#L3) | [base242](../formal/ShortCycles.lean#L52) |
+| [668](../results/short_cycles.json#L78) | ★ | 644 | 6 / 2 | [4](../results/short_cycles.txt#L4) | [base668](../formal/ShortCycles.lean#L66) |
+| [834](../results/short_cycles.json#L99) | ★ | 826 | 8 / 4 | [5](../results/short_cycles.txt#L5) | [base834](../formal/ShortCycles.lean#L82) |
+| [1172](../results/short_cycles.json#L122) | ★ | 478 | 6 / 2 | [6](../results/short_cycles.txt#L6) | [base1172](../formal/ShortCycles.lean#L96) |
+| [10113](../results/short_cycles.json#L143) | ★ | 190 | 6 / 2 | [7](../results/short_cycles.txt#L7) | [base10113](../formal/ShortCycles.lean#L110) |
+| [33473](../results/short_cycles.json#L164) | ★ | 702 | 6 / 2 | [8](../results/short_cycles.txt#L8) | [base33473](../formal/ShortCycles.lean#L124) |
 
 ## 五进制与其他成对增长构造
 
