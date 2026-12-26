@@ -105,7 +105,7 @@ For an arbitrary interior word $Y$, start with $Z=M^t Y M^t$. The deficit $E$ ha
 
 ## 4. Scope and verification
 
-In [base seven](seven-matches.md) the permissible periods through 42 are exactly the multiples of 2 or 3. In [decimal through 33](decimal-ends.md) they are exactly the multiples of 8, 11 or 12. The five basic constructions work at all their multiples. They do not by themselves give a classification beyond the searched ranges.
+In [base seven](seven-matches.md) the permissible periods through 42 are exactly the multiples of 2 or 3. In [decimal through 47](decimal-depth.md) they are exactly the multiples of 8, 11 or 12. The five basic constructions work at all their multiples. They do not by themselves give a classification beyond the searched ranges.
 
 The [fixed outer words](../results/return_frames.json) disagree at a reflected digit in every phase. Thus these particular constructions avoid palindromes throughout the protected interval for **every** filling. In the 2-, 8- and 12-step cases one full guard block at either end per step suffices. In the 3- and 11-step cases the complement calculation above provides the guard.
 

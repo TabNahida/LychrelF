@@ -98,6 +98,8 @@ python3 -B -I scripts/seven_exterior.py
 python3 -B -I scripts/seven_gaps.py
 ```
 
+十进制前 47 步的完整搜索及 34 步实例的独立复验，见 [21145 对的精确阈值](decimal-depth.zh-CN.md)。
+
 [十进制两端吻合](decimal-ends.zh-CN.md)、[全九数](maximal-repdigits.zh-CN.md)及 [176 步比较](guarded-comparison.zh-CN.md)的复现命令各见相应证明。前两项需要较大规模的有限计算。
 
 [九个进制的增长界](root-images.zh-CN.md)需要分别核对起点数和第一次输出数的整数证书。对[二次幂进制中的单个目标](power-roots.zh-CN.md)，最后一条命令按从零开始的编号选择前驱。

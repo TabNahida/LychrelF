@@ -17,7 +17,7 @@
 | 首尾能反复同时重现吗？ | [适用于所有进制的判据](end-recurrence.zh-CN.md) | [七进制 3,161 位阈值](seven-matches.zh-CN.md)及 [42 步内的排除](seven-returns.zh-CN.md) |
 | 如何证明五进制实例永不回文？ | [从具体数码出发的短证明](quinary.zh-CN.md) | [不相交轨道](quinary-orbits.zh-CN.md)与[回文起点](quinary-palindromes.zh-CN.md) |
 | 最短多少步可以返回？ | [多段增长](word-returns.zh-CN.md)与[最短周期](word-exterior.zh-CN.md) | [双段增长](paired-short.zh-CN.md)、[四步返回密度](neutral-sieve.zh-CN.md)与[七进制障碍](seven-window.zh-CN.md) |
-| 只看两端能推断什么？ | [十进制 435 对数位的精确阈值](decimal-ends.zh-CN.md) | [全九数](maximal-repdigits.zh-CN.md)、[中央进位](centre-split.zh-CN.md)与[典型等待时间](typical-delay.zh-CN.md) |
+| 只看两端能推断什么？ | [前 47 步的阈值为 21145 对](decimal-depth.zh-CN.md)，[前 33 步为 435 对](decimal-ends.zh-CN.md) | [全九数](maximal-repdigits.zh-CN.md)、[中央进位](centre-split.zh-CN.md)与[典型等待时间](typical-delay.zh-CN.md) |
 | 只读一遍需要多少内存？ | [有限步判定的内存下界](guarded-comparison.zh-CN.md) | [无限步判定的集合相交编码](lychrel-intersection.zh-CN.md) |
 | 起点本身是回文时怎么算？ | [两种定义与四进制的 255](positive-steps.zh-CN.md) | [Lean 等价关系](../formal/PositiveSteps.lean)与 [290 的未决问题](verified/appendix-290/README.zh-CN.md) |
 | 怎样从一个例子得到无穷族？ | [4501 进制的 16 位实例](one-overflow-census.zh-CN.md#1-一个独立的-16-位数字示例) | [9213 进制的 18 位实例](one-run-period-three.zh-CN.md#1-一个-18-位数字的例子及一个初等证明)和 [200 个单段增长进制](ordinary-one-run-families.zh-CN.md) |

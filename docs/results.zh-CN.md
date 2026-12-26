@@ -20,6 +20,7 @@
 | 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |
 | 有限状态机能否识别利克瑞尔数？ | 3、5、6、9、11、13 及所有 2 的正整数次幂进制都不行。两种定义及其差集均[不是正则语言](lychrel-intersection.zh-CN.md)。 | [原证明](../results/intersection_lean.json)与[五进制证明](../results/quinary_sets_lean.json)核验了任意长度的编码，证明中用集合相交控制是否出现回文。 |
 | 十进制的界能再收紧吗？ | 从第 1 步开始检查，第十三次回文至少要等到第 97 步。长期频率上极限至多为 $1/11$。 | [有限区间与势函数证书](decimal-window.zh-CN.md)由独立 C++ 程序核查，尚未作 Lean 形式化。 |
+| 十进制哪些步数能实现任意深的重合？ | 前 47 步的精确阈值是 [21145 对](decimal-depth.zh-CN.md)，仅有 8、11 或 12 的倍数能达到。 | [34 步重合 21144 对的 Lean 证明](../formal/DecimalRecord.lean)与[有限搜索](../results/decimal_depth.json)。 |
 | 若允许多段增长呢？ | 五进制最短返回周期为 22。十进制可排除不超过 33 的全部周期。 | [增长串返回](word-exterior.zh-CN.md)与 [435 对数位的阈值](decimal-ends.zh-CN.md)用到有限图计算。 |
 | 十进制全九数呢？ | 从至少四位的全九数出发，若再出现回文，步数至少为初始位数的两倍加 10,000。 | [证明](maximal-repdigits.zh-CN.md)结合形式化下界与[两种有限复算](../results/nines.json)。 |
 

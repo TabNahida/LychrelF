@@ -130,7 +130,7 @@ different [record holders](docs/verified/appendix-middle/README.md).
 - **Thirteenth visit.** At least **97** additions are needed. Every 96 consecutive terms contain at most 12 palindromes. Whether step 97 is attainable remains open.
 - **Frequency.** If $H(n,t)$ counts palindromes in the first $t$ outputs, then $11H(n,t)\le t+103$. Including the initial value changes the constant to 104. A separate C++ verifier checks [the new certificates](docs/decimal-window.md). Both additive constants are sharp. The earlier [one-seventh bound](docs/verified/appendix-seventh/README.md) also has a formal proof.
 - **The orbit of 196.** If the number has gained $g$ digits after $t$ additions, then $2g>t$ holds [only at step 9](docs/verified/appendix-orbit/README.md#the-196-orbit). Any future palindrome would require $2g<t$. For $t\ge10000$ we also have $11H(196,t)+9975\le t$. Whether one ever appears remains open.
-- **Repeating ends.** For $1\le p\le33$, a match at both ends at least 435 digits deep is possible exactly at 8, 11, 12, 16, 22, 24, 32 and 33 additions. [The threshold is sharp](docs/decimal-ends.md). None of these matches gives a return with growing blocks.
+- **Repeating ends.** For $1\le p\le47$, simultaneous matches of 21,145 digits at either end occur exactly when $p$ is divisible by 8, 11 or 12. [The threshold is sharp](docs/decimal-depth.md). A [42,340-digit input](results/decimal_21144.txt) repeats 21,144 digits at each end after 34 steps. For [the first 33 steps](docs/decimal-ends.md), 435 suffice.
 - **Strings of nines.** From $D\ge4$ nines, [any later palindrome](docs/maximal-repdigits.md) requires at least $2D+10000$ additions. For 999 the exact wait is 16.
 
 ## Related research

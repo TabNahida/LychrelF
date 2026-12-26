@@ -218,6 +218,7 @@ In [decimal](decimal-ends.md), two ends of 435 digits can agree again
 after 8, 11, 12, 16, 22, 24, 32 or 33 steps among the first 33.
 None of those eight cases closes into a growing return. This distinguishes
 a long match from an identity that holds for all sufficiently large widths.
+At step 34 a [42,340-digit input](../results/decimal_21144.txt) repeats 21,144 digits on each side. For [the first 47 steps](decimal-depth.md), only multiples of 8, 11 or 12 allow deeper matches.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can
 preserve 3,160 digits on each side. At 3,161 digits, only multiples of 2

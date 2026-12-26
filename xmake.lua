@@ -94,7 +94,9 @@ target("return_search_wide")
     add_files("scripts/return_search.cpp")
 target_end()
 
-for _, name in ipairs({"one_run_frontiers", "audit_one_run_frontiers"}) do
+for _, name in ipairs({
+    "one_run_frontiers", "audit_one_run_frontiers", "decimal_depth", "audit_decimal_depth"
+}) do
     engine(name, {openmp = true})
     target(name .. "_wide")
         set_default(false)

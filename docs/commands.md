@@ -112,6 +112,8 @@ python3 -B -I scripts/seven_exterior.py
 python3 -B -I scripts/seven_gaps.py
 ```
 
+See the [21,145-pair threshold](decimal-depth.md) for the full decimal search through step 47 and the independent replay of the 34-step witness.
+
 For [end matches](decimal-ends.md), [all nines](maximal-repdigits.md)
 and [the 176-step comparison](guarded-comparison.md) use the commands in
 the individual proofs. The first two require large finite calculations.
