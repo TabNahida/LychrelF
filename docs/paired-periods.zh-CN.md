@@ -2,7 +2,9 @@
 
 [English](paired-periods.md) · **简体中文** · [专题索引](topics.zh-CN.md)
 
-## 1. 什么被分类
+**后续成果。** [短周期普查](paired-short.zh-CN.md)把周期 4、5、7 的范围扩展到了更多进制。五进制的 [22 步构造](quinary.zh-CN.md)使用两段增长串，[最短周期证明](word-exterior.zh-CN.md)允许任意有限段。下表保留初次普查的范围。
+
+## 1. 分类的对象
 
 固定普通反转相加 $T_b$。考虑一个标准数位串
 ```math

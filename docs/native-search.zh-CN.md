@@ -8,7 +8,7 @@
 
 批量轨道计算、模式搜索、图遍历、大整数计数和数值线性代数由 C++20 完成。Python 负责调度任务并核验结果。原有 Python 模块可用于对照和复现早期实验。历史探索脚本中还保留了一些独立的 Python 搜索。
 
-准备 Python 3.10 或更高版本、支持 OpenMP 的 GCC、GMP 的 C++ 开发头文件与库，以及 [xmake](https://xmake.io/) 3.0 或更高版本。[构建配置](../xmake.lua)直接使用系统库。参考环境是 64 位 Linux，单个数位可存入 `unsigned long`。Python 只需标准库。在仓库根目录执行下列命令。
+准备 Python 3.11 或更高版本、支持 OpenMP 的 GCC、GMP 的 C++ 开发头文件与库，以及 [xmake](https://xmake.io/) 3.0 或更高版本。[构建配置](../xmake.lua)直接使用系统库。参考环境是 64 位 Linux，单个数位可存入 `unsigned long`。Python 只需标准库。在仓库根目录执行下列命令。
 
 ~~~sh
 xmake f -m release
@@ -17,13 +17,44 @@ xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native
 ~~~
 
-默认的 release 构建将 38 个搜索程序和两个 C++ 测试放到 `build/native`。只需扫描器时，可运行 `xmake build native_scan`。想用其他输出目录时，可执行 `xmake f -o build/other` 后重新构建，给 Python 传入 `--bin-dir build/other/native`。
+默认的 release 构建将 63 个程序和三个 C++ 测试放到 `build/native`。只需扫描器时，可运行 `xmake build native_scan`。想用其他输出目录时，可执行 `xmake f -o build/other` 后重新构建，给 Python 传入 `--bin-dir build/other/native`。
 
 另有可选的 `wide_cuts` 目标，需要支持无符号 `_BitInt` 扩展的 Clang。它为最大的单段增长搜索编译两个额外位宽的版本，运行时不用 OpenMP。默认复算不需要这两个程序。
 
-省略 `--bin-dir` 时，Python 按需调用 g++，在临时目录单独编译相应程序。显式指定目录时，所需的可执行文件应已位于该目录。修改 C++ 源文件或头文件后，请再运行一次 `xmake`。
+在原有 `replay_ordinary.py` 对应的命令中，省略 `--bin-dir` 时，Python 按需调用 g++，在临时目录单独编译相应程序。显式指定目录时，所需的可执行文件应已位于该目录。修改 C++ 源文件或头文件后，请再运行一次 `xmake`。
 
 如果把源码包解压到另一个 xmake 项目内部，请在解压目录运行 `xmake f -P . -m release`、`xmake -P . -j4` 和 `xmake test -P .`，以确保构建的是刚解压的代码。打包脚本在复算时会自动指定当前目录。
+
+## 新增搜索与验证
+
+下列程序使用 xmake 构建的可执行文件，默认位于 `build/native`。在[命令参考](commands.zh-CN.md)中可以先试不重新搜索的检查。
+完整复算时单独运行各行，尤其是内存占用较大的图搜索和十进制证书重建。
+
+| 主题 | C++ 程序 | 核验内容 |
+|---|---|---|
+| [最小进制与普查](return-minima.zh-CN.md) | `return_search`，`return_orbits` | 两套进位方程求解法，所有延期个例均须补算。Python 重算进制和中央数码覆盖量，逐步核查整数等式。 |
+| [返回编码](return-codes.zh-CN.md) | `return_codes` | 重建全部有效状态并提取回路。Python 另用逐列进位检查相遇条件。 |
+| [十进制界](decimal-window.zh-CN.md) | `decimal_window`，`decimal_density`，`reduce_decimal_density`，`audit_decimal_window` | 最后一个程序对前缀直接做整数运算，独立复查全部局部不等式。 |
+| [五进制](quinary.zh-CN.md) | `quinary_search`、`quinary_entrance`、`quinary_palindromes` | 枚举外围路径，逆推更早的中心，寻找回文前驱。Python 向前相加并核验回文计数所用的每条边。 |
+| [成对增长](paired-short.zh-CN.md) | `paired_short`、`audit_paired_short`、`neutral_sieve`、`audit_neutral_sieve` | 比对两套枚举，核查完整数码，再[估计密度](neutral-sieve.zh-CN.md)。 |
+| [多段增长](word-returns.zh-CN.md) | `word_returns`、`word_exterior`、`alternating_strips`、`temporal_center` | 核验[最短周期](word-exterior.zh-CN.md)、[交替增长](alternating-strips.zh-CN.md)及[溢出与进位组合](neutral-windows.zh-CN.md)。 |
+| [十进制两端吻合](decimal-ends.zh-CN.md) | `decimal_ends`、`audit_decimal_ends`、`decimal_ring`、`audit_decimal_ring`、`decimal_layers` | 检查 435 对的精确阈值，包括单独检查的周期 32 交替情形和 434 对反例。 |
+| [十进制全九数](maximal-repdigits.zh-CN.md) | `nines` | 在每个需要有限检查的位宽，逐字节对照 C++ 输出和 Python 的压缩十进制计算结果。 |
+| [七进制常数中段](seven-window.zh-CN.md) | `seven_layers` | 核查位数界所用的进位转移。 |
+
+```sh
+python3 -B -I scripts/return_seeds.py --search
+python3 -B -I scripts/return_minima.py --scan
+python3 -B -I scripts/return_ranges.py --scan
+python3 -B -I scripts/single_census.py --scan
+python3 -B -I scripts/return_nine.py --scan
+python3 -B -I scripts/return_codes.py --scan --jobs 1
+python3 -B -I scripts/decimal_bounds.py --density
+```
+
+加 `--lean` 可对三个起点批次及[集合相交构造](lychrel-intersection.zh-CN.md)重建 Lean 证明并交给两个内核复验。
+返回编码使用单独的 `return_proofs.py`。`decimal_bounds.py --density` 复查保存的证书，更大的 `--rebuild` 和 `--window` 分别重建频率与区间下界的证书。
+这些都不属于原有的默认复算组。
 
 ## 运行搜索
 

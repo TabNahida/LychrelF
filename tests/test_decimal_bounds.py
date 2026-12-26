@@ -1,0 +1,62 @@
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+import unittest
+
+from scripts import decimal_bounds as db
+
+
+class DecimalBoundsTests(unittest.TestCase):
+    def test_end_blocks_including_short_inputs(self):
+        for n in (*range(1, 360), 999, 10000, 10001, 900901, 19999999999):
+            word = str(n)
+            total = str(n+int(word[::-1]))
+            for k in range(1, len(word)+4):
+                def sums(x):
+                    return tuple(int(x[i])+int(x[-i-1]) if i < len(x) else 0 for i in range(k))
+                choices = [db.image(sums(word), e) for e in (0, 1)]
+                self.assertIn((sums(total), total[:k] == total[::-1][:k]), choices)
+
+    def test_demo_and_counterexamples(self):
+        self.assertEqual(db.examples(), json.loads((db.RESULT/"demo.json").read_text())["examples"])
+        self.assertEqual(db.small_forest(b"\xff"+bytes([1])*18, 1), (1,))
+        for damaged in (b"", b"\xff"+bytes(17), b"\xff"+bytes([2])*18, b"\xff"+bytes(19),
+                        b"\xff"+bytes([224])*18, b"\x01"):
+            with self.assertRaises(ValueError):
+                db.small_forest(damaged, 1)
+
+    def test_preorder_queries(self):
+        tree = b"\xff\xff"+bytes(range(19))+bytes(range(30, 47))
+        self.assertEqual(db.read_price(tree, (1, 0, 0)), 0)
+        self.assertEqual(db.read_price(tree, (1, 8, 0)), 16)
+        self.assertEqual(db.read_price(tree, (1,)), 30)
+        self.assertEqual(db.read_price(tree, (9,)), 46)
+        for data in [b"", b"\xff", b"\xff\xff", b"\xff"*40]:
+            with self.assertRaises(ValueError):
+                db.read_price(data, (9,))
+
+    def test_proof_metadata(self):
+        report = json.loads((db.RESULT/"density.json").read_text())
+        self.assertEqual(report["archive"], db.digest(db.XZ))
+        self.assertEqual(report["weight"], db.WEIGHT)
+        self.assertEqual(11*db.WEIGHT-18, report["intercept"])
+        row, = report["levels"]
+        self.assertEqual(2*row["leaves"], row["edge_checks"])
+        self.assertEqual(18*row["branches"], row["leaves"])
+        self.assertEqual(report["196"]["steps"]-report["196"]["price"], report["196"]["offset"])
+        forest = json.loads((db.RESULT/"window.json").read_text())
+        self.assertEqual([r["bound"] for r in forest["levels"]], [*db.EARLY[:-1], 53, db.WINDOW])
+        self.assertEqual(forest["bytes"], sum(r["branches"]*19 for r in forest["levels"]))
+
+    @unittest.skipUnless(all((db.ENGINE / name).is_file() for name in
+                            ("decimal_window", "audit_decimal_window")), "build with xmake")
+    def test_native_demo(self):
+        with TemporaryDirectory() as work:
+            env = dict(os.environ, OMP_NUM_THREADS="2")
+            subprocess.run([sys.executable, "-I", "-B", str(db.ROOT/"scripts/decimal_bounds.py"),
+                            "--keep", work], env=env, check=True, capture_output=True)
+            with self.assertRaises(ValueError):
+                db.small_forest((Path(work)/"demo.bin").read_bytes()[:-1], 12)

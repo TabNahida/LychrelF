@@ -6,6 +6,22 @@
 
 [进制表](bases.zh-CN.md)标出了 Tab Ye 在 LychrelF 中找到的实例和已有工作的关系。这里按数学问题整理命题、适用条件、证明和复现方法。轨道计数、位数增长与矩阵秩的具体例子见[衍生研究导读](related-research.zh-CN.md)。
 
+## 新增研究
+
+| 问题 | 结论 | 证据 |
+|---|---|---|
+| 哪些进制有新起点？ | [单段增长搜索](return-minima.zh-CN.md)新增 62 个进制，其中 33 个为奇数进制。[完整目录](bases.zh-CN.md)现有 410 个进制，其中 121 个为奇数进制。 | 三个批次的复验分别覆盖 [7 个进制](../results/return_lean.json)、[54 个进制](../results/single_lean.json)和 [146866329 进制](../results/nine_lean.json)。 |
+| 410 个进制如何组成？ | 原目录 209 个、单段新增 62 个、四步构造 13 个，另有 [126 个进制](bases.zh-CN.md#五进制与其他成对增长构造)。 | [138 个进制的成对增长证明](../results/paired_lean.json)与前三组重合 13 个，再加[五进制](quinary.zh-CN.md)。[1,583,958 位的证明](#4073906-进制的长证明)补全了四步构造组。 |
+| 可以直接数互不相交的轨道吗？ | 五进制 3,000 位至少 100,017,707,001,094 条，九进制 1,000 位至少 394,408,042,824 条。 | [五进制](quinary-orbits.zh-CN.md)分别列出形式化下界与更强的图计数。[九进制](nine-word.zh-CN.md)给出生成函数。 |
+| 回文起点能永远不再出现回文吗？ | [五进制](quinary-palindromes.zh-CN.md)从 1,729 位起的每一种长度都可以。 | [四个 Lean 实例](../formal/QuinaryPalindromes.lean)与[计数增长不等式的核验](../results/quinary_palindrome_graph.json)。 |
+| 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |
+| 有限状态机能否识别利克瑞尔数？ | 3、5、6、9、11、13 及所有 2 的正整数次幂进制都不行。两种定义及其差集均[不是正则语言](lychrel-intersection.zh-CN.md)。 | [原证明](../results/intersection_lean.json)与[五进制证明](../results/quinary_sets_lean.json)核验了任意长度的编码，证明中用集合相交控制是否出现回文。 |
+| 十进制的界能再收紧吗？ | 从第 1 步开始检查，第十三次回文至少要等到第 97 步。长期频率上极限至多为 $1/11$。 | [有限区间与势函数证书](decimal-window.zh-CN.md)由独立 C++ 程序核查，尚未作 Lean 形式化。 |
+| 若允许多段增长呢？ | 五进制最短返回周期为 22。十进制可排除不超过 33 的全部周期。 | [增长串返回](word-exterior.zh-CN.md)与 [435 对数位的阈值](decimal-ends.zh-CN.md)用到有限图计算。 |
+| 十进制全九数呢？ | 从至少四位的全九数出发，若再出现回文，步数至少为初始位数的两倍加 10,000。 | [证明](maximal-repdigits.zh-CN.md)结合形式化下界与[两种有限复算](../results/nines.json)。 |
+
+[复现命令](commands.zh-CN.md)区分了检查已保存结果、重新搜索和重新构建证明。下文的原始研究包保留其发布时的统计与证明。
+
 ## 形式化证明与计算证书
 
 [验证指南](verified/README.zh-CN.md)汇集 Lean 源码、C++20 搜索、独立 Python 核查、证明导出文件及日志。基础研究版本为 [da9da84](https://github.com/TabNahida/LychrelF/commit/da9da84de4bebf6241cdb3a88b85be5a00175b89)，附录还收录了后续结果。
@@ -26,6 +42,12 @@
 - **所有 2 的幂进制**。当 $b=2^m$ 且 $m\ge1$ 时，[五位起点](power-entrance.zh-CN.md) $s=b^4+b^3-2$ 永远避开回文。第 $2+t$ 步的位数恰为 $7+\lfloor t/(m+1)\rfloor$。能够到达其第二次迭代值的正整数共有 $(3b^3-2b^2-3b+5)/3$ 个，含目标自身，最小者为 $s$。[Lean 计数证明](../formal/PowerCount.lean)给出了无重复枚举和成员判据。当且仅当进制是 2 的幂时，[七位目标没有回文前驱](even-entrance.zh-CN.md)。在十进制中，目标 1,098,900 连同自身共有 921 个正整数前驱，均在 13 步内出现回文。
 - **有限目录**。[目录数据](../results/ordinary_catalog.json)核验了 231 个见证，在 **209 个进制中各选择一个，其中 72 个是奇数进制**。200 个来自单段增长，另有六个来自成对增长（3、6、8、9、11、16），三个采用已有实例（2、17、26）。还复核了 4 和 11 进制的已有实例。[形式化目录](catalogue-lean.zh-CN.md)中每个选定起点的证明均经过 Lean 和 Nanoda 复查。
 - **四步返回**。[另外 13 个进制](bases.zh-CN.md#四步返回构造)各有明确的 $A_k$，对每个 $k\ge1$ 都满足 $T_b^4(A_k)=A_{k+1}$。证明逐一核对四个阶段的外围数位。其中[最长的起点](base4073906-shell-family.zh-CN.md)在 4073906 进制下有 1,583,958 位。
+
+### 4073906 进制的长证明
+
+[数码文件](../results/base4073906_seed_digits.txt.gz)的两端各有 791,970 位，中央还有 18 位。若在一次归约中逐位反转，计算成本很高。[BlockReverse](../formal/BlockReverse.lean)先核验各小块的正序值和逆序值。把两块拼起来时，按相反顺序拼接它们的逆序值，并按各自位宽保留零。四个相位只用到两套不同的端点，可以复用证明。
+
+[复验报告](../results/block_seed.json)记录了生成模块的校验值和两个内核对 5,146 条声明的核验结果。运行 `python3 -B -I scripts/block_seed.py` 可[重建证明](../scripts/block_seed.py)，计算量较大。最终定理 `BlockSeed.avoid` 允许任意非负数量的额外数位对，包括未插入时的给定实例。
 
 ## 七位目标的全部前驱
 
@@ -52,9 +74,9 @@ python3 -B scripts/ordinary_catalog.py
 
 [构建与核验指南](native-search.zh-CN.md)说明如何复现计算。[归档记录](submission-status.md)列出两个公开快照。
 
-## 200 个进制中的单段增长
+## 单段增长构造
 
-[单段增长目录](ordinary-one-run-families.zh-CN.md)在 **200 个不同进制**中给出利克瑞尔数的无穷族，其中 **68 个为奇数进制**。以 **4501 进制**为例，在下列两行之间插入 $k$ 个数位 1500。
+原[单段增长目录](ordinary-one-run-families.zh-CN.md)在 **200 个不同进制**中给出利克瑞尔数的无穷族，其中 **68 个为奇数进制**。以 **4501 进制**为例，在下列两行之间插入 $k$ 个数位 1500。
 
     35 3934 1457 3456 2966 1476 2942 1535
     1535 2942 1475 2965 3457 1457 3933 35
@@ -67,7 +89,7 @@ python3 -B scripts/one_run_catalog.py 4501 --short
 python3 -B scripts/lifted_orbit.py 608818487 0101
 ```
 
-这种构造在中间保留一段相同的数字，每个阶段都带有固定的有限两端。周期按单次相加计。最早五个可实现周期的最小进制如下。
+这种构造在中间保留一段相同的数字，每个阶段都带有固定的有限两端。周期按单次相加计。下表给出最早八个可实现返回步数的最小进制。这里允许最短周期的倍数。
 
 | 周期 | 最小进制 | 证明 |
 |---:|---:|---|
@@ -76,6 +98,9 @@ python3 -B scripts/lifted_orbit.py 608818487 0101
 | 5 | 1,634,662 | [短周期的最小进制](short-period-minima.zh-CN.md) |
 | 6 | 4 | [不超过 200 进制的全部返回](short-period-minima.zh-CN.md) |
 | 7 | 5,348,360,272 | [所有增长量与任意有限宽度](period-seven.zh-CN.md) |
+| 8 | 426 | [最小奇数进制为 2313](return-minima.zh-CN.md) |
+| 9 | 3,921 | [增长一位时最小进制为 15718074](return-minima.zh-CN.md) |
+| 10 | 13 | [增长三位的构造](base13-one-run.zh-CN.md) |
 
 [十三进制](base13-one-run.zh-CN.md)有四个达到最短周期 10 的双参数族。[197 进制](base197-one-run.zh-CN.md)中，选取 $m$ 个 `01` 或 `10` 组成的 $2^m$ 个编码，在每个固定的 $m$ 下给出两两不相交的轨道。上述两个进制中经核验的较短起点分别有 101 和 369 位。[重数定理](one-run-multiplicity.zh-CN.md)和[两个更强的界](odd-one-run-counts.zh-CN.md)则允许轨道合并，统计不同的利克瑞尔数。
 

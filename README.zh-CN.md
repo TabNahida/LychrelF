@@ -6,7 +6,31 @@
 
 把一个正整数的数位反转，再加上原数。不断重复，结果会不会始终避开回文数？LychrelF 在不同进制中寻找这样的整数，证明它们为何永远不会成为回文数，并研究十进制下能证明到哪一步。**十进制的 196 问题仍未解决。**
 
-[**全部 222 个进制**](docs/bases.zh-CN.md) · [十进制纪录](#十进制已经证明了什么) · [衍生研究](#衍生研究) · [成果与证明](docs/results.zh-CN.md) · [复现验证](docs/verified/README.zh-CN.md) · [研究导航](docs/README.zh-CN.md) · [专题索引](docs/topics.zh-CN.md)
+[**全部 410 个进制**](docs/bases.zh-CN.md) · [十进制纪录](#十进制已经证明了什么) · [衍生研究](#衍生研究) · [成果与证明](docs/results.zh-CN.md) · [复现验证](docs/verified/README.zh-CN.md) · [研究导航](docs/README.zh-CN.md) · [专题索引](docs/topics.zh-CN.md)
+
+## 一个五进制利克瑞尔数
+
+**★ Tab Ye · LychrelF。** **从 1,595 位起，每种长度**都有五进制利克瑞尔数。
+取[这个 1,595 位的数](results/quinary_short.txt)，记为 $u$。
+把[第一行的 1,622 个数码](results/quinary_digits.txt)切成长度为 623、376、623 的三段 $X,M,Y$。
+在两个切口分别插入 $k$ 个四和 $k$ 个零，所得数记为 $W_5(k)$。记进制 $b$ 下的一次反转相加为 $T_b$。
+
+```math
+W_5(k)=X\,4^k M\,0^k Y,\qquad
+T_5^{58}(u)=W_5(0),\qquad T_5^{22}(W_5(k))=W_5(k+5).
+```
+
+前 58 次相加都避开了回文。此后无论 $k$ 多大，每个相位在最外六对数码中总有一对不同。
+可用[一段 Python 短程序复核证明](docs/quinary.zh-CN.md)，也可直接看 [Lean 定理](formal/QuinaryShort.lean#L15)。
+这条轨道[首次达到各个位数的步数](docs/quinary.zh-CN.md#2-位数步数和结论范围)已经精确确定。五进制的全局最小值仍然未知。
+
+| 五进制中统计什么？ | 结果 |
+|---|---|
+| [1,595 位起点](docs/quinary-fibers.zh-CN.md)中一步达到 $T_5(u)$ 的有多少个？ | 恰有 $2^{525}3^{205}5^{153}$ 个，超过 $6.2\times10^{362}$，全部是严格版利克瑞尔数。 |
+| 不超过 $X$ 的[起点数](docs/paired-preimages.zh-CN.md) | 当 $X$ 充分大时，至少为某个正常数乘以 $X^{0.8039}$。不同起点可以汇合。 |
+| [永不相交的轨道数](docs/quinary-orbits.zh-CN.md) | 3,000 位起点至少给出 **100,017,707,001,094** 条，已有 Lean 证明。合并十二条路径的独立有限证书把下界提高到 **100,017,707,237,414** 条。 |
+| 以后再也不会产生回文的[回文起点](docs/quinary-palindromes.zh-CN.md) | 有 1,619、1,706、2,542 位的实例，还覆盖从 1,729 位起的每种长度。 |
+| [判定需要多少内存](docs/lychrel-intersection.zh-CN.md) | 对 $D\ge1745$ 位的输入，从左向右读数的确定性自动机至少需要 $2^{\lfloor(D-1745)/12\rfloor}$ 个状态。 |
 
 ## 一个三进制利克瑞尔数
 
@@ -35,15 +59,20 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 进制 | 已取得的结果 |
 |---|---|
 | **3** | ★ 上面的 63 位起点，以及[无穷多条两两不相交的轨道](docs/ternary-lychrel.zh-CN.md#3-任意编码与不同的正向轨道)。 |
+| **5** | ★ [八个返回族](docs/quinary.zh-CN.md)。允许任意多个数码块增长时，[最短返回](docs/word-exterior.zh-CN.md)需要 22 步。三进制则需要 20 步。 |
 | **6** | ★ [两族用有限词编码的构造](docs/base6-orbits.zh-CN.md)。含非零符号的编码给出无穷多条两两不相交的轨道，且都与已有的六条轨道分离。 |
+| **9** | ★ 1,000 位的起点至少给出 [394,408,042,824 条互不相交的轨道](docs/nine-word.zh-CN.md)。九进制的存在性此前已知。 |
 | **13** | ★ [四个双参数族](docs/base13-one-run.zh-CN.md)，并在单段相同数字增长的模型中，分类了最短周期 10 的情形。此前已知该进制存在利克瑞尔数。 |
+| **295、619、2603、2993** 等 | ★ 成对增长构造为索引[另增 125 个进制](docs/bases.zh-CN.md#五进制与其他成对增长构造)，其中六个已有公开实例。295 是[七步返回的最小进制](docs/word-returns.zh-CN.md)，且有两族永不汇合。 |
 | **197** | ★ 对每个 $m\ge0$，[二元编码](docs/base197-one-run.zh-CN.md)给出 $2^m$ 条两两不相交的轨道，起始位数均为 $378+470m$。每六步中间增加三位。 |
-| **2076、3921、4501、9213** 等 | ★ [单段增长构造](docs/ordinary-one-run-families.zh-CN.md)覆盖 **200 个进制**，包括 4、13 和 197。在不超过十亿的进制中，[恰有 148 个](docs/lifted-one-overflow.zh-CN.md)允许这类三步返回，最小的是 3921。 |
+| **426、802、2313、21387、95660** 等 | ★ [新增 62 个进制](docs/bases.zh-CN.md#新增的内核核验起点)，其中 33 个为奇数进制。中央一段相同数码增长时，[八步、九步和十步返回的最小进制](docs/return-minima.zh-CN.md)分别为 **426、3921 和 13**。 |
+| **15718074、134216195、146866329** | ★ 在十亿以内的进制中，[九步只增长一位的单段返回](results/nine_census.json)恰好出现在这三个进制，起点分别有 24,030、238 和 22,362 位。 |
+| **2076、3921、4501、9213** 等 | ★ [原目录中的单段增长构造](docs/ordinary-one-run-families.zh-CN.md)覆盖 **200 个进制**，包括 4、13 和 197。在不超过十亿的进制中，[恰有 148 个](docs/lifted-one-overflow.zh-CN.md)允许这类三步返回，最小的是 3921。 |
 | **950、1010、1106、1286、1502、1538、1634、2906、27026、4073906** | ★ [四步返回构造](docs/bases.zh-CN.md#四步返回构造)给出明确起点。其中 [4073906 进制的起点](docs/base4073906-shell-family.zh-CN.md)有 **1,583,958 位**。 |
 | **所有 2 的正整数次幂** | 当 $b=2^m$ 且 $m\ge1$ 时，[五位起点](docs/power-entrance.zh-CN.md) $b^4+b^3-2$ 满足要求。项目证明了位数增长公式，并数出了能到达其第二次迭代值的所有正整数。 |
 | **2、4、8、9、11、16、17、26、50、98、146** | 这些进制已有相关构造。项目给出了[已有实例的复核](docs/reference-proofs.zh-CN.md)、[成对增长构造](docs/paired-periods.zh-CN.md)和[四步返回族](docs/extended-base-shell-families.zh-CN.md)。★ 在 146 进制中还用[非对称构造](docs/base146-context-shell-families.zh-CN.md)得到了一个双参数族。 |
 
-[进制表](docs/bases.zh-CN.md)按进制去重。**209 个进制**各有一个起点通过 Lean 与 Nanoda 核验，其中 **72 个是奇数进制**。另有 **13 个进制**由数位串恒等式和计算证书支持。关于 2 的幂的定理还覆盖表外无穷多个进制。[其他研究](docs/bases.zh-CN.md#前人工作)还报告了 **20、77、235、306、390、467** 进制的例子，未计入本表。
+[进制表](docs/bases.zh-CN.md)按进制去重。**410 个进制**各有一个具体起点通过 Lean 与 Nanoda 核验，其中 **121 个是奇数进制**。关于 2 的幂的定理还覆盖表外无穷多个进制。[前人工作](docs/bases.zh-CN.md#前人工作)包括 **20、77、235、306、390、467** 进制已有的实例。
 
 [VanLandingham 的定义](docs/positive-steps.zh-CN.md)从第一次相加后开始检查。严格定义也检查起点。表中所有起点同时满足两种定义。在四进制中，按前一种定义，最小值为 $255=3333_4$。严格定义下最小值是 **290 或 318**。对 290 的 [4,194,304 步检查](docs/verified/appendix-290/README.zh-CN.md)尚不足以确定答案。
 
@@ -57,8 +86,11 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 包含第 0 步 | 0 | 1 | 2 | 3 | 5 | 7 | 9 | 10 | 11 | 15 | 17 | **52** |
 
 - **第十二次回文**的[等号条件](docs/verified/appendix-exact/README.zh-CN.md)取决于第一个被检查的数。它必须整体为回文，由一个或多个 `10001` 组成，相邻两块之间恰好有 19 个零，或至少有 21 个零。间隔 20 个零不行。单独一块也可以，例如 `10000 → 10001`。
-- **回文频率**满足 $7H(n,t)\le t+59$，其中 $H(n,t)$ 统计前 $t$ 次相加的结果中有多少个回文。若计入起点，常数改为 60。[两个加法常数都无法再降低](docs/verified/appendix-seventh/README.zh-CN.md)。
-- **196 的轨道**有一条对所有步数都成立的限制。设相加 $t$ 次后比起点多了 $g$ 位，则 $2g>t$ [仅在第 9 步成立](docs/verified/appendix-orbit/README.zh-CN.md#196-轨道)。如果将来出现回文，那一步必须满足 $2g<t$。这仍未判定回文是否会出现。
+- **第十三次回文**至少要等到第 **97** 步。任意连续 96 项至多有 12 个回文。第 97 步能否达到仍未确定。
+- **回文频率**满足 $11H(n,t)\le t+103$，其中 $H(n,t)$ 统计前 $t$ 次相加的结果中有多少个回文。若计入起点，常数改为 104。[这两项新界的计算证书](docs/decimal-window.zh-CN.md)由独立的 C++ 程序核对。两个加法常数都无法再降低。更早的 [七分之一上界](docs/verified/appendix-seventh/README.zh-CN.md)另有形式化证明。
+- **196 的轨道**有一条对所有步数都成立的限制。设相加 $t$ 次后比起点多了 $g$ 位，则 $2g>t$ [仅在第 9 步成立](docs/verified/appendix-orbit/README.zh-CN.md#196-轨道)。如果将来出现回文，那一步必须满足 $2g<t$。当 $t\ge10000$ 时，另有 $11H(196,t)+9975\le t$。这仍未判定回文是否会出现。
+- **首尾重现。** 在 $1\le p\le33$ 的范围内，相加后首尾各至少 435 位同时重现，恰好只可能发生在 8、11、12、16、22、24、32、33 步。[门槛不可降低](docs/decimal-ends.zh-CN.md)。这些重现都无法构成周期串增长的返回。
+- **全九数。** 从 $D\ge4$ 个九组成的数出发，[再次出现回文](docs/maximal-repdigits.zh-CN.md)至少需要 $2D+10000$ 步。999 则恰好等待 16 步。
 
 ## 衍生研究
 
@@ -66,6 +98,11 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 
 | 研究问题 | 主要结论 |
 |---|---|
+| 一种构造能否产生很多互不相交的轨道？ | [两种延长方式](docs/switch-codes.zh-CN.md)已经在 148 个进制的 178 个返回上核验。对每个 2 的幂进制，200 位起点至少给出 **267,347,509,271** 条轨道。 |
+| 只问前 176 步是否出现回文呢？ | 输入 1,000 位十进制数，从左到右[只读一遍](docs/guarded-comparison.zh-CN.md)的确定性精确算法在中点至少需要 **1,326 比特**。 |
+| 典型输入要等多久？ | 对均匀选取的 $D$ 位十进制数，固定 $0<\varepsilon<4/3$，在 $(4/3-\varepsilon)\log_{10} D$ 步内遇到回文的概率[趋于零](docs/typical-delay.zh-CN.md)。 |
+| 能用有限状态机识别利克瑞尔数吗？ | **不行**。在所有 2 的正整数次幂进制和 3、5、6、9、11、13 进制，两种定义下的完整语言都[不是正则语言](docs/lychrel-intersection.zh-CN.md)。把两个集合分别写入数的两端，就能让它是否永远避开回文恰好取决于两集合有无交集。 |
+| 同样长的起点能给出多少条不同轨道？ | 在 802 进制中，从 1,000 位数出发至少能得到 **137,438,953,470** 条不相交的轨道。[返回编码](docs/return-codes.zh-CN.md)给出四个进制中判定轨道是否相遇的充要条件和相应计数。 |
 | 哪些起点会汇入同一个数？ | 对一类[七位目标](docs/entrance-times.zh-CN.md)，项目在任意进制中都给出了完整的前驱分类。十进制中，能到达 **1,098,900** 的起点连同目标本身共 **921** 个。从第 1 步开始检查，它们都在第 10 至 13 步之间首次出现回文。 |
 | 能把回文出现的时刻原样搬到更长的数上吗？ | 在任意进制中，[用两份起点构造新数](docs/verified/appendix-lift/README.zh-CN.md)，就能在每个充分大的位数上重现指定有限步内的回文与非回文时刻。十进制 `10000` 的前 53 步，从 **31 位**起每个位数都能重现。 |
 | 数位的读取顺序有多重要？ | 从第 1 步计数，判定能否达到[第十二次回文纪录](docs/verified/appendix-paired/README.zh-CN.md)时，256 位输入按自然顺序从中间切分，矩阵秩为 **120,828**。由外向内成对读取镜像数位，任意位数、任意切分位置的秩都**不超过 28**。这是算术张量几何（ATG）的一项应用。 |
@@ -77,12 +114,23 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 
 ## 如何复现？
 
-在仓库根目录使用 Python 3.11 或更高版本，依次验证三进制构造、输出选定的三进制起点、检查目录中的全部 231 个见证。
+在仓库根目录使用 Python 3.11 或更高版本，依次验证三进制构造、输出选定的三进制起点、检查原目录中的全部 231 个见证和新增批次。
 
 ```sh
 python3 -B scripts/verify_ternary.py
 python3 -B scripts/ordinary_catalog.py --base 3
 python3 -B scripts/ordinary_catalog.py
+python3 -B -I scripts/return_seeds.py
+python3 -B -I scripts/single_census.py
+python3 -B -I scripts/return_nine.py
+python3 -B -I scripts/quinary.py
+python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/quinary_entrance.py
+python3 -B -I scripts/quinary_palindromes.py
+python3 -B -I scripts/quinary_codes.py --count 3000
+python3 -B -I scripts/quinary_sets.py
+python3 -B -I scripts/paired_seeds.py
 ```
 
 用 [xmake](xmake.lua)、GCC、OpenMP 和 GMP 构建 [C++20 搜索程序](docs/native-search.zh-CN.md)。Python 负责调度实验和独立核验算术。以下命令复现扫描器测试。
@@ -93,7 +141,7 @@ xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native --groups scan
 ~~~
 
-[验证指南](docs/verified/README.zh-CN.md)列出了经 Lean 和 Nanoda 核验的 **562 项具名结果**、另外 209 个具体起点的定理，以及形式化证明之外的计算。
+[验证指南](docs/verified/README.zh-CN.md)列出了经 Lean 和 Nanoda 核验的 **562 项具名结果**、原目录中 209 个具体起点的定理，以及形式化证明之外的计算。新增证明和复现命令见[成果与证明](docs/results.zh-CN.md)。
 
 ## 引用与研究范围
 

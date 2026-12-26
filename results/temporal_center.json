@@ -362,6 +362,119 @@
       "vertices": 1720
     },
     {
+      "base": 5,
+      "cyclic_edges": 314,
+      "cyclic_vertices": 108,
+      "discovery_depth": 5,
+      "edges": 268,
+      "expanded_edges": 1152,
+      "expanded_vertices": 356,
+      "exterior_cycle": [
+        [
+          -1,
+          0,
+          2,
+          1
+        ],
+        [
+          -1,
+          1,
+          3,
+          0
+        ],
+        [
+          -1,
+          1,
+          2,
+          0
+        ],
+        [
+          -1,
+          1,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "graph_sha256": "59da0a836eda2a801cd2dbffb0977bf6d45fe4ec53c37f390b0fefe93177e82b",
+      "output_digits": [
+        [
+          2,
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          4
+        ],
+        [
+          0,
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          2
+        ],
+        [
+          2,
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          3,
+          0,
+          3
+        ]
+      ],
+      "overflow": "01",
+      "terminal_edges": 12,
+      "vertices": 92
+    },
+    {
       "base": 7,
       "cyclic_edges": 6,
       "cyclic_vertices": 6,
@@ -532,6 +645,6 @@
   "sources": {
     "paired_graph.hpp": "8385b90dbcb4d90889e309ff1c945fa4c034e18012cddeeb84976c338e1400b4",
     "temporal_center.cpp": "176e655d03c77eb1286ed98fabfe808346a30fbf8af88c8757e17c3bd6d8ee24",
-    "verify_temporal_center.py": "72215066b4f4ad3650bc80fc83110d8cbb0f6ca83d99db868dd93258ba1df9dd"
+    "verify_temporal_center.py": "140d7d030fcff8cfde77b47c9122a28ee9429fd2bd917f5f407be54d54c91731"
   }
 }

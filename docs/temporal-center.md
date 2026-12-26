@@ -2,6 +2,11 @@
 
 **English** · [简体中文](temporal-center.zh-CN.md) · [Topic index](topics.md)
 
+The [alternating case](alternating-strips.md) in bases five and seven
+and [five joint overflow and carry patterns](neutral-windows.md) in
+bases seven, ten and fourteen now have proofs for any number of
+growing words. The argument below treats two words.
+
 ## 1. Results
 
 Use the [paired-word model](paired-periods.md) for ordinary reverse-and-add
@@ -13,6 +18,11 @@ T_b^p W(k)=W(k+h),\quad h>0
 for all sufficiently large $k$. There is no upper bound on $p,r,h$ or
 the finite words $X,C,Y$ in the following exclusions.
 
+* **Base five also excludes alternating overflows.** The [six-layer
+  exterior check](alternating-strips.md) forces an eight-layer radial
+  cycle. Its center invariant has 92 vertices and 268 edges. The same
+  article extends both alternating exclusions to any number of growing
+  blocks.
 * **In base seven no such return has strictly alternating overflows.**
   This includes nonconstant blocks. The exterior is forced onto a cycle
   of six radial layers. A six-vertex graph prevents that cycle from

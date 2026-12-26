@@ -1,0 +1,131 @@
+{
+  "bytes": 2983,
+  "sha256": "41f1cbd55a5be19e4e29c4882c0e5f8312fe3801fadab07f9a9bbdeac517d47a",
+  "levels": [
+    {
+      "index": 1,
+      "bound": 1,
+      "branches": 13,
+      "leaves": 234,
+      "depth": 2,
+      "edge_checks": 84
+    },
+    {
+      "index": 2,
+      "bound": 2,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 3,
+      "bound": 3,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 4,
+      "bound": 4,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 5,
+      "bound": 6,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 6,
+      "bound": 8,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 7,
+      "bound": 10,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 8,
+      "bound": 11,
+      "branches": 14,
+      "leaves": 252,
+      "depth": 2,
+      "edge_checks": 504
+    },
+    {
+      "index": 9,
+      "bound": 12,
+      "branches": 15,
+      "leaves": 270,
+      "depth": 2,
+      "edge_checks": 540
+    },
+    {
+      "index": 10,
+      "bound": 16,
+      "branches": 13,
+      "leaves": 234,
+      "depth": 2,
+      "edge_checks": 468
+    },
+    {
+      "index": 11,
+      "bound": 18,
+      "branches": 11,
+      "leaves": 198,
+      "depth": 2,
+      "edge_checks": 396
+    },
+    {
+      "index": 12,
+      "bound": 19,
+      "branches": 7,
+      "leaves": 126,
+      "depth": 2,
+      "edge_checks": 252
+    }
+  ],
+  "examples": {
+    "10000": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      9,
+      10,
+      11,
+      12,
+      16,
+      18
+    ],
+    "10001": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11,
+      15,
+      17
+    ]
+  },
+  "negative_controls": 5
+}

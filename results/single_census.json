@@ -1,0 +1,7794 @@
+{
+  "through": 10000001,
+  "table": [
+    {
+      "period": 4,
+      "eligible_bases": 1466667,
+      "fractions": 4177774,
+      "hits": 48,
+      "odd": 26,
+      "bases": [
+        11176,
+        41576,
+        49201,
+        73999,
+        94951,
+        106642,
+        135826,
+        149383,
+        216676,
+        217423,
+        219826,
+        255651,
+        266689,
+        385201,
+        406201,
+        421951,
+        475576,
+        478826,
+        671311,
+        673264,
+        893071,
+        1721431,
+        2027440,
+        2160426,
+        2539441,
+        2850409,
+        2940801,
+        3941926,
+        4157576,
+        4538551,
+        4572451,
+        4598176,
+        5175026,
+        5191951,
+        5430826,
+        5527651,
+        6171426,
+        6291576,
+        6921451,
+        7146451,
+        7203367,
+        7209401,
+        8452657,
+        8799976,
+        8896576,
+        9062826,
+        9064297,
+        9715402
+      ]
+    },
+    {
+      "period": 6,
+      "eligible_bases": 566893,
+      "fractions": 2887342,
+      "hits": 11,
+      "odd": 5,
+      "bases": [
+        6022,
+        11908,
+        26083,
+        228826,
+        292006,
+        393121,
+        523909,
+        567811,
+        999703,
+        6632956,
+        7269886
+      ]
+    },
+    {
+      "period": 8,
+      "eligible_bases": 1496194,
+      "fractions": 4962574,
+      "hits": 6,
+      "odd": 3,
+      "bases": [
+        4501,
+        53876,
+        2337826,
+        6674167,
+        8908426,
+        9016801
+      ]
+    },
+    {
+      "period": 10,
+      "eligible_bases": 1193746,
+      "fractions": 3644712,
+      "hits": 0,
+      "odd": 0,
+      "bases": []
+    },
+    {
+      "period": 11,
+      "eligible_bases": 20163,
+      "fractions": 530794,
+      "hits": 0,
+      "odd": 0,
+      "bases": []
+    },
+    {
+      "period": 12,
+      "eligible_bases": 997803,
+      "fractions": 6008330,
+      "hits": 0,
+      "odd": 0,
+      "bases": []
+    },
+    {
+      "period": 13,
+      "eligible_bases": 0,
+      "fractions": 0,
+      "hits": 0,
+      "odd": 0,
+      "bases": []
+    }
+  ],
+  "methods": {
+    "interval": {
+      "ranges": [
+        {
+          "range": [
+            "0001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1466667,
+          "targets": 4177774,
+          "inward": 17422673,
+          "outward": 29153797,
+          "closed_in": 1003761,
+          "closed_out": 462851,
+          "hits": [
+            {
+              "base": 11176,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2235,
+              "length": 38,
+              "seed_sha256": "527f1e6b70a1b30b1f99961cea619f6b611d141324f69df5799fcc7c25f966be",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 41576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 33260,
+              "length": 40,
+              "seed_sha256": "3091642b3b8c47ed879ecc24959fa760a1d3ecd30ea6bb53a7b6e1542aeeecf3",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 49201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 19680,
+              "length": 112,
+              "seed_sha256": "b2dafa50f0a911f3e162c679720b0d3458831c3f346ca9ef75546806c818a691",
+              "mismatch": [
+                0,
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "base": 73999,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 49332,
+              "length": 234,
+              "seed_sha256": "8f4ec75ebd282d21bde6a5fc9b65903dee022dab91b94ddd5bc2795b05e52fbf",
+              "mismatch": [
+                0,
+                1,
+                5,
+                0
+              ]
+            },
+            {
+              "base": 94951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 50640,
+              "length": 68,
+              "seed_sha256": "aaeab61e62fdc26e2bbfefe0e5fdb6d1feef12f9e8da375fc16892a095121387",
+              "mismatch": [
+                0,
+                3,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 106642,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 71094,
+              "length": 260,
+              "seed_sha256": "0f6ccb2eabd54778f2a13ddf8f949afe15d0a310ebcbae0382f6cd241fd0e7c7",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 135826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 108660,
+              "length": 112,
+              "seed_sha256": "51073c9eaae4fef7d4dc3130fdd8379261ff8b265acb82c5ab1d13b2808082f5",
+              "mismatch": [
+                0,
+                0,
+                1,
+                4
+              ]
+            },
+            {
+              "base": 149383,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 99588,
+              "length": 474,
+              "seed_sha256": "6bbb41acd5ce11112670c79c4c73758829e57c01c2d0ba3a5ae31dac81c72574",
+              "mismatch": [
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 216676,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 187785,
+              "length": 134,
+              "seed_sha256": "cf15f38e57662a02a09b40f9577e265841d997f618db5f1ef7304dc3a9a4afb8",
+              "mismatch": [
+                0,
+                0,
+                1,
+                5
+              ]
+            },
+            {
+              "base": 217423,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 144948,
+              "length": 64,
+              "seed_sha256": "b3a097b5dfec665d4c4b5bbf7b000fa9212fa4162d1300c878e251ae2fe190bb",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 219826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 117240,
+              "length": 36,
+              "seed_sha256": "d87a27f25803b165237a47cef5b40fec2166ddaac81c0b992e8fdd187524cd7f",
+              "mismatch": [
+                0,
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "base": 255651,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 153390,
+              "length": 36,
+              "seed_sha256": "393afbf60bba1c1cc8170dfee9038b158048730e1776d8cc1f1a64b41beb88a2",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 266689,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 88896,
+              "length": 150,
+              "seed_sha256": "072c6b42a9c3879dcc0393e6ee078b48db52fa06d8782ac4f33b53a3742ad2c0",
+              "mismatch": [
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 385201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 154080,
+              "length": 152,
+              "seed_sha256": "81dae55ce9d3cb905e529754842ba6c6e5076063e43674d69a7dbe0421b32329",
+              "mismatch": [
+                0,
+                0,
+                2,
+                2
+              ]
+            },
+            {
+              "base": 406201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 162480,
+              "length": 390,
+              "seed_sha256": "3f512bd275321cbcdd32774e08e0464334cf1b987b2dc91e5c10fd1f147889b6",
+              "mismatch": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "base": 421951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 337560,
+              "length": 60,
+              "seed_sha256": "8d2f11427fc2a3fddd79347e10e30cede4b7b02022fdedfd336e6d49eb224688",
+              "mismatch": [
+                0,
+                0,
+                3,
+                2
+              ]
+            },
+            {
+              "base": 475576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 190230,
+              "length": 184,
+              "seed_sha256": "881798972996745a7b09ca3922127f31c37f4d67430350bb21c9accb9d627947",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 478826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 191530,
+              "length": 110,
+              "seed_sha256": "fd3544c13d0c3ea3b55a865db268ff5a4b22b2bd15ef51aa79545cd48542c49d",
+              "mismatch": [
+                0,
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "base": 671311,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 223770,
+              "length": 86,
+              "seed_sha256": "cf77523d2e1a5aca8d01ad8548487cdc7c6ce9072970ced20f2668ac3eed40d4",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 673264,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 448842,
+              "length": 288,
+              "seed_sha256": "c48fb0d936a16c44b0ecbfdee49bef42fbc47af1e11b5cd0d40a8c0545d74b9b",
+              "mismatch": [
+                0,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 893071,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 595380,
+              "length": 42,
+              "seed_sha256": "2c7d08c63b9a9a1355d99e9f4aa2da732fcf43d6dec4903f5ddb3f1c01c2028d",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 1721431,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1147620,
+              "length": 384,
+              "seed_sha256": "6c42cd30cef26dbab18ac6c1f30668781c1a1378b46163401ee02ef647384b8b",
+              "mismatch": [
+                0,
+                0,
+                3,
+                2
+              ]
+            },
+            {
+              "base": 2027440,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 675813,
+              "length": 204,
+              "seed_sha256": "bd77acf03cf65dfdaa1e78bf8f3efc89a858bd2587e63b21b3646f9e75c59ce0",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2160426,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 432085,
+              "length": 252,
+              "seed_sha256": "45477c67bb5519522acbed86310486212391a4760fb0993f71933523529b45b0",
+              "mismatch": [
+                0,
+                5,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2539441,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 846480,
+              "length": 36,
+              "seed_sha256": "fd628a47618c5b6861a33e807fb44abf7fd2bba1f8fd0f8ddd9e9bfbf7a33077",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2850409,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1900272,
+              "length": 694,
+              "seed_sha256": "9da08dbad16c7ade5e0b74bc8bc841e9c80adb5bbb8e59a369114bb2c947c72f",
+              "mismatch": [
+                0,
+                2,
+                8,
+                0
+              ]
+            },
+            {
+              "base": 2940801,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 588160,
+              "length": 260,
+              "seed_sha256": "a4c584554ceae04e5fc192b2cc93aa6dd00038f15f1fff7114e9e87ff70e03ea",
+              "mismatch": [
+                0,
+                5,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 3941926,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 788385,
+              "length": 260,
+              "seed_sha256": "dad686a59b109f1ad25b09ffd86ffa0c1684c673634cf0f1ff262692684616dd",
+              "mismatch": [
+                0,
+                2,
+                4,
+                0
+              ]
+            },
+            {
+              "base": 4157576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1663030,
+              "length": 284,
+              "seed_sha256": "cb1368d56675d0202eb4cf53c4ccc658d86709310b08a8dc5305e948a7be5cb7",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 4538551,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 907710,
+              "length": 594,
+              "seed_sha256": "88314e26ca8fe467d41bb209e8e3e9263d816ab9545f9a8aef8e5d1312c45ab5",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 4572451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1828980,
+              "length": 114,
+              "seed_sha256": "4fc7e8a7d0984920b3efdc71b7d803b5a913ae50c61eca25872b01a2da0fdfb0",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 4598176,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 919635,
+              "length": 122,
+              "seed_sha256": "2918cfbf981acf1439cf5a548168edeec8a9af00144f7d077c42bf234e4f4c86",
+              "mismatch": [
+                0,
+                3,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5175026,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3105015,
+              "length": 198,
+              "seed_sha256": "812405756e06fec23da8cc07e6301165bd0c999ae7adf9b04f9bc0400bcee2fd",
+              "mismatch": [
+                0,
+                6,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 5191951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4153560,
+              "length": 404,
+              "seed_sha256": "64b8e8e364282da1b3bcf26945e2802d8f738bd5ef9625701aa26ea36586f5ef",
+              "mismatch": [
+                0,
+                11,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5430826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2172330,
+              "length": 34,
+              "seed_sha256": "ee1e6cbc104724dce4af28c3d6858a5d7585c4a5e4915666c75147eadcc0105b",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5527651,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3316590,
+              "length": 156,
+              "seed_sha256": "61f7e67a40ce2be3192e96071e475bcaa1f1fa206348cbda9db7ba5f017d35ff",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 6171426,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1234285,
+              "length": 120,
+              "seed_sha256": "c2de0795a2559b785b1cb8483e97f323be96ee4a5e9e0769e29b718b1f8e8294",
+              "mismatch": [
+                0,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "base": 6291576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 5033260,
+              "length": 140,
+              "seed_sha256": "db4a389d8352cc1b645da384638058994f0c23d7383e4e733be87c6bdfb0d482",
+              "mismatch": [
+                0,
+                6,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 6921451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2768580,
+              "length": 810,
+              "seed_sha256": "a5a80223a8a5f36cb5aa5f24c5d958bc73b96eeedf4f82511fecf4db4f2e3bc0",
+              "mismatch": [
+                0,
+                0,
+                4,
+                1
+              ]
+            },
+            {
+              "base": 7146451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2858580,
+              "length": 332,
+              "seed_sha256": "59c7495d97dbad005b44f7490661d90e6dae671694e15ae4cca34411c056e624",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 7203367,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2401122,
+              "length": 244,
+              "seed_sha256": "6276c0d981fca679b8cf273d75f32509fc2cc81062be75812b178ab7a3318fcf",
+              "mismatch": [
+                0,
+                1,
+                0,
+                5
+              ]
+            },
+            {
+              "base": 7209401,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4325640,
+              "length": 312,
+              "seed_sha256": "ece772892a4dd6826b18684cd6ecdceb747c982c57dc673e6662f557d4dfad45",
+              "mismatch": [
+                0,
+                6,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8452657,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2817552,
+              "length": 468,
+              "seed_sha256": "24c203aea49df5b714aeefb7d692c2e19be0f2d4f06d40814b1da511cc4edb43",
+              "mismatch": [
+                0,
+                1,
+                0,
+                6
+              ]
+            },
+            {
+              "base": 8799976,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4106655,
+              "length": 94,
+              "seed_sha256": "a6aa124c8bc04b119cd9dcde6f7d7998a889fc3d887b44a27831163843513a6e",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8896576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3558630,
+              "length": 614,
+              "seed_sha256": "d327b90e7fde599571d89e2ad3c616a22bb3904b1b0b986169d885e1be21fdf7",
+              "mismatch": [
+                0,
+                5,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 9062826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3625130,
+              "length": 50,
+              "seed_sha256": "c55ba4bb34e5fed604a207df308c922cb5679bd9273e8d018957f5f0b59d73e3",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 9064297,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 6042864,
+              "length": 460,
+              "seed_sha256": "c51a4c866171e851297ee9ecd2b5993408215c3182b830df6ff17435f13e85a5",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 9715402,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 6476934,
+              "length": 304,
+              "seed_sha256": "01b857b86f89639bc647aaf06c137e8bcfce5796ab05a19554715de43164e661",
+              "mismatch": [
+                0,
+                5,
+                0,
+                0
+              ]
+            }
+          ],
+          "deferred": [
+            1621567,
+            3373192,
+            5349726,
+            5944384,
+            7549183,
+            8327665,
+            9183367
+          ]
+        },
+        {
+          "range": [
+            "000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 566893,
+          "targets": 2887342,
+          "inward": 9905837,
+          "outward": 18027549,
+          "closed_in": 431732,
+          "closed_out": 135145,
+          "hits": [
+            {
+              "base": 6022,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 2007,
+              "length": 278,
+              "seed_sha256": "9eacbaef5d5acb36aabbe490df0bc3d055405b8229eff71566ca578e98a99cd4",
+              "mismatch": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 11908,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 11529,
+              "length": 24,
+              "seed_sha256": "9649ea80f5fc6e16a8d240123c8c5bc6603e0a8d0d25672fba0f8f8e3dbf4f74",
+              "mismatch": [
+                0,
+                2,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 26083,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 14490,
+              "length": 134,
+              "seed_sha256": "b174cf79bbf2d594371ec52a9688a339bb040270c922a4335b64cc663813e202",
+              "mismatch": [
+                0,
+                6,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 228826,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 101700,
+              "length": 756,
+              "seed_sha256": "3a4fb57e7c04442ae236b6f3c3f9c4f9ed2333c8562544ed752bf7cfc9e5336c",
+              "mismatch": [
+                0,
+                3,
+                0,
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "base": 292006,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 194670,
+              "length": 484,
+              "seed_sha256": "5ea1b35cd616e6ee82367ea8cf512639343fc6912e1b7cf4e919aa8e913c1b5e",
+              "mismatch": [
+                0,
+                0,
+                2,
+                1,
+                1,
+                3
+              ]
+            },
+            {
+              "base": 393121,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 131040,
+              "length": 80,
+              "seed_sha256": "eae5fd508bde031e4a8c101487b2b9ebf2daf5ce08b342b709905af85f731986",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 523909,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 257796,
+              "length": 36,
+              "seed_sha256": "9b9ce307077cb22240ec6441f053369fed23125dd844ce365d7a328445448747",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "base": 567811,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 252360,
+              "length": 1214,
+              "seed_sha256": "dff946996bc4b0f202a3fb3e9254d3bd33b948fd2a6a2c0ffa4fb102270761e1",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 999703,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 111078,
+              "length": 872,
+              "seed_sha256": "04d80cae6afb244acbe811400ae62b8b8789cecb572c5092dc401f43a72a22a3",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 6632956,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 2210985,
+              "length": 60,
+              "seed_sha256": "b2110f6b155e0eccafe9e4b4845bcdcbd232b81cbb5d070bb822a7aa3a707890",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1,
+                2,
+                0
+              ]
+            },
+            {
+              "base": 7269886,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 1730925,
+              "length": 412,
+              "seed_sha256": "c3c87710a2a0bd6cdfbaaba586cafca946f1b138492156a784157548769f61d0",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "deferred": [
+            1256165,
+            2631448,
+            6906007,
+            7979095,
+            9230376
+          ]
+        },
+        {
+          "range": [
+            "00000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1496194,
+          "targets": 4962574,
+          "inward": 17896172,
+          "outward": 30797492,
+          "closed_in": 1075599,
+          "closed_out": 420562,
+          "hits": [
+            {
+              "base": 4501,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 3000,
+              "length": 18,
+              "seed_sha256": "92ea240ab318b31d0eafb40a982439291794e5600c2a8aab10025f5e9be28f8c",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 53876,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 10775,
+              "length": 248,
+              "seed_sha256": "b67e1ee9fa185ed9104a8c97b8cbdf9a003bf61bd65535238b32c6db2596c0dd",
+              "mismatch": [
+                0,
+                1,
+                7,
+                0,
+                0,
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 2337826,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 1402695,
+              "length": 162,
+              "seed_sha256": "5f8e88145a2a97f0b149d5b80891cb4010c6695e001f26776b61afb7fff5958d",
+              "mismatch": [
+                0,
+                4,
+                1,
+                1,
+                0,
+                1,
+                3,
+                0
+              ]
+            },
+            {
+              "base": 6674167,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 3140784,
+              "length": 122,
+              "seed_sha256": "b17ba7935fcbad01b46786c24ed3c31951f0ad4c1087e11314c995b7058e4c7a",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8908426,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 2375580,
+              "length": 36,
+              "seed_sha256": "71f201205ab2afe76ce8dde5a927020f0915957aea3027ac933f636f74d9011b",
+              "mismatch": [
+                0,
+                2,
+                1,
+                1,
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 9016801,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 7213440,
+              "length": 298,
+              "seed_sha256": "7a2ee1007b3f20c7075355116bd7fe2b2bf2bd199879983f0a881e839f61bc29",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "deferred": [
+            233209,
+            367851,
+            1036751,
+            1549180,
+            1875322,
+            1892323,
+            2313325,
+            2527723,
+            3240325,
+            3469576,
+            3975751,
+            4105576,
+            5016691,
+            5278807,
+            5620195,
+            5672204,
+            6185576,
+            6264946,
+            6642919,
+            7252219,
+            7631191,
+            8072776,
+            8453251,
+            8609761,
+            8634251,
+            8644447,
+            9846751
+          ]
+        },
+        {
+          "range": [
+            "0000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1193746,
+          "targets": 3644712,
+          "inward": 12925083,
+          "outward": 21733500,
+          "closed_in": 842770,
+          "closed_out": 350958,
+          "hits": [],
+          "deferred": [
+            453509,
+            1961290,
+            1988515,
+            2460646,
+            2544526,
+            2730003,
+            3318175,
+            3454067,
+            3514798,
+            3997099,
+            4426300,
+            4914541,
+            4990162,
+            6364704,
+            6636385,
+            6655364,
+            8517433,
+            9909054
+          ]
+        },
+        {
+          "range": [
+            "00000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 20163,
+          "targets": 530794,
+          "inward": 1293284,
+          "outward": 2657828,
+          "closed_in": 18440,
+          "closed_out": 1718,
+          "hits": [],
+          "deferred": [
+            1346306,
+            3586092,
+            4188623,
+            6146697,
+            8596780
+          ]
+        },
+        {
+          "range": [
+            "000000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 997803,
+          "targets": 6008330,
+          "inward": 19716741,
+          "outward": 36809316,
+          "closed_in": 778185,
+          "closed_out": 219581,
+          "hits": [],
+          "deferred": [
+            244176,
+            774604,
+            1002002,
+            1099267,
+            1451969,
+            1478413,
+            1869901,
+            2264781,
+            2338201,
+            2359126,
+            2459289,
+            2997784,
+            3770951,
+            4213171,
+            4606148,
+            5159064,
+            5367853,
+            5834501,
+            5849260,
+            6700851,
+            7175757,
+            7488951,
+            7511428,
+            7638251,
+            8043220,
+            8528304,
+            8649383,
+            8710768,
+            8761806,
+            8771751,
+            8771842,
+            8774326,
+            9118227,
+            9668161,
+            9877546,
+            9885408,
+            9900276
+          ]
+        },
+        {
+          "range": [
+            "0000000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 0,
+          "targets": 0,
+          "inward": 0,
+          "outward": 0,
+          "closed_in": 0,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        }
+      ],
+      "reruns": [
+        {
+          "range": [
+            "0001",
+            1621567,
+            1621567,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 55191,
+          "outward": 110480,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            3373192,
+            3373192,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 104733,
+          "outward": 209608,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            5349726,
+            5349726,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 91779,
+          "outward": 183386,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            5944384,
+            5944384,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 71114,
+          "outward": 142348,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            7549183,
+            7549183,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 52472,
+          "outward": 104830,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            8327665,
+            8327665,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 88100,
+          "outward": 175666,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            9183367,
+            9183367,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 52556,
+          "outward": 104998,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            1256165,
+            1256165,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 68827,
+          "outward": 137908,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            2631448,
+            2631448,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 62,
+          "inward": 81129,
+          "outward": 163202,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            6906007,
+            6906007,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 233912,
+          "outward": 470142,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            7979095,
+            7979095,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 225560,
+          "outward": 450328,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            9230376,
+            9230376,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 77448,
+          "outward": 154894,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            233209,
+            233209,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 80044,
+          "outward": 159820,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            367851,
+            367851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 185512,
+          "outward": 371738,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1036751,
+            1036751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 145936,
+          "outward": 292196,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1549180,
+            1549180,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 116145,
+          "outward": 232180,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1875322,
+            1875322,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 50,
+          "inward": 87868,
+          "outward": 175510,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1892323,
+            1892323,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 77920,
+          "outward": 155904,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2313325,
+            2313325,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 142149,
+          "outward": 284942,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2527723,
+            2527723,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 63575,
+          "outward": 126798,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            3240325,
+            3240325,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 62441,
+          "outward": 125866,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            3469576,
+            3469576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 50124,
+          "outward": 100190,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            3975751,
+            3975751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 69559,
+          "outward": 139162,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4105576,
+            4105576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 343334,
+          "outward": 686182,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5016691,
+            5016691,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 72546,
+          "outward": 144910,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5278807,
+            5278807,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 89417,
+          "outward": 178694,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5620195,
+            5620195,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 62543,
+          "outward": 125206,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5672204,
+            5672204,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 16,
+          "inward": 131871,
+          "outward": 265304,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6185576,
+            6185576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 85428,
+          "outward": 170746,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6264946,
+            6264946,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 123989,
+          "outward": 247690,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6642919,
+            6642919,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 81419,
+          "outward": 162998,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7252219,
+            7252219,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 78694,
+          "outward": 156846,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7631191,
+            7631191,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 571422,
+          "outward": 1139980,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8072776,
+            8072776,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 57798,
+          "outward": 115732,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8453251,
+            8453251,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 254,
+          "inward": 71304,
+          "outward": 142606,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8609761,
+            8609761,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 50912,
+          "outward": 101712,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8634251,
+            8634251,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 1025304,
+          "outward": 2051740,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8644447,
+            8644447,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 493161,
+          "outward": 986322,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            9846751,
+            9846751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 67394,
+          "outward": 134410,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            453509,
+            453509,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 437144,
+          "outward": 874206,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            1961290,
+            1961290,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 32,
+          "inward": 50600,
+          "outward": 101248,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            1988515,
+            1988515,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 32,
+          "inward": 51780,
+          "outward": 103462,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2460646,
+            2460646,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 162102,
+          "outward": 324186,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2544526,
+            2544526,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 136289,
+          "outward": 272556,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2730003,
+            2730003,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 50941,
+          "outward": 102318,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3318175,
+            3318175,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 86546,
+          "outward": 173132,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3454067,
+            3454067,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 128601,
+          "outward": 257342,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3514798,
+            3514798,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 70305,
+          "outward": 141306,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3997099,
+            3997099,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 219182,
+          "outward": 438186,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4426300,
+            4426300,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 226113,
+          "outward": 449276,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4914541,
+            4914541,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 279165,
+          "outward": 558172,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4990162,
+            4990162,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 51665,
+          "outward": 103326,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6364704,
+            6364704,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 30,
+          "inward": 86409,
+          "outward": 172502,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6636385,
+            6636385,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 72624,
+          "outward": 145138,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6655364,
+            6655364,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 125928,
+          "outward": 252716,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            8517433,
+            8517433,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 140147,
+          "outward": 280734,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9909054,
+            9909054,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 89363,
+          "outward": 178912,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            1346306,
+            1346306,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 712503,
+          "outward": 1425644,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            3586092,
+            3586092,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 535443,
+          "outward": 1071746,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            4188623,
+            4188623,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 51851,
+          "outward": 103664,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            6146697,
+            6146697,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 88,
+          "inward": 63051,
+          "outward": 126096,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            8596780,
+            8596780,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 50426,
+          "outward": 100822,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            244176,
+            244176,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 89486,
+          "outward": 178112,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            774604,
+            774604,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 51252,
+          "outward": 102498,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1002002,
+            1002002,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 90,
+          "inward": 50132,
+          "outward": 100636,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1099267,
+            1099267,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 533322,
+          "outward": 1072960,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1451969,
+            1451969,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 121327,
+          "outward": 242408,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1478413,
+            1478413,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 116,
+          "inward": 81121,
+          "outward": 161814,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1869901,
+            1869901,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 231516,
+          "outward": 462956,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2264781,
+            2264781,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 189968,
+          "outward": 379438,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2338201,
+            2338201,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 60942,
+          "outward": 121674,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2359126,
+            2359126,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 44,
+          "inward": 79186,
+          "outward": 159734,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2459289,
+            2459289,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 56347,
+          "outward": 115712,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2997784,
+            2997784,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 160415,
+          "outward": 321256,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3770951,
+            3770951,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 208565,
+          "outward": 417232,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4213171,
+            4213171,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 1216659,
+          "outward": 2434746,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4606148,
+            4606148,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 169191,
+          "outward": 338748,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5159064,
+            5159064,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 90,
+          "inward": 135019,
+          "outward": 270472,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5367853,
+            5367853,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 68710,
+          "outward": 137726,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5834501,
+            5834501,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 55659,
+          "outward": 111298,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5849260,
+            5849260,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 69465,
+          "outward": 138806,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6700851,
+            6700851,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 64,
+          "inward": 295936,
+          "outward": 592186,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7175757,
+            7175757,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 104342,
+          "outward": 208610,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7488951,
+            7488951,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 631587,
+          "outward": 1263170,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7511428,
+            7511428,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 63133,
+          "outward": 126276,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7638251,
+            7638251,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 116374,
+          "outward": 232858,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8043220,
+            8043220,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 164282,
+          "outward": 328986,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8528304,
+            8528304,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 91226,
+          "outward": 183146,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8649383,
+            8649383,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 72134,
+          "outward": 144080,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8710768,
+            8710768,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 38,
+          "inward": 1029313,
+          "outward": 2060016,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8761806,
+            8761806,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 170941,
+          "outward": 345526,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8771751,
+            8771751,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 74756,
+          "outward": 149022,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8771842,
+            8771842,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 79976,
+          "outward": 159482,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8774326,
+            8774326,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 44,
+          "inward": 50883,
+          "outward": 101816,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9118227,
+            9118227,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 79377,
+          "outward": 158830,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9668161,
+            9668161,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 76122,
+          "outward": 152742,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9877546,
+            9877546,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 60066,
+          "outward": 124404,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9885408,
+            9885408,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 89702,
+          "outward": 179604,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9900276,
+            9900276,
+            1,
+            0,
+            5000000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 160027,
+          "outward": 320034,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        }
+      ]
+    },
+    "packed": {
+      "ranges": [
+        {
+          "range": [
+            "0001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1466667,
+          "targets": 4177774,
+          "inward": 37908733,
+          "outward": 11098077,
+          "closed_in": 1113495,
+          "closed_out": 353121,
+          "hits": [
+            {
+              "base": 11176,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2235,
+              "length": 38,
+              "seed_sha256": "527f1e6b70a1b30b1f99961cea619f6b611d141324f69df5799fcc7c25f966be",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 41576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 33260,
+              "length": 40,
+              "seed_sha256": "3091642b3b8c47ed879ecc24959fa760a1d3ecd30ea6bb53a7b6e1542aeeecf3",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 49201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 19680,
+              "length": 112,
+              "seed_sha256": "b2dafa50f0a911f3e162c679720b0d3458831c3f346ca9ef75546806c818a691",
+              "mismatch": [
+                0,
+                0,
+                2,
+                1
+              ]
+            },
+            {
+              "base": 73999,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 49332,
+              "length": 234,
+              "seed_sha256": "8f4ec75ebd282d21bde6a5fc9b65903dee022dab91b94ddd5bc2795b05e52fbf",
+              "mismatch": [
+                0,
+                1,
+                5,
+                0
+              ]
+            },
+            {
+              "base": 94951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 50640,
+              "length": 68,
+              "seed_sha256": "aaeab61e62fdc26e2bbfefe0e5fdb6d1feef12f9e8da375fc16892a095121387",
+              "mismatch": [
+                0,
+                3,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 106642,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 71094,
+              "length": 260,
+              "seed_sha256": "0f6ccb2eabd54778f2a13ddf8f949afe15d0a310ebcbae0382f6cd241fd0e7c7",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 135826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 108660,
+              "length": 112,
+              "seed_sha256": "51073c9eaae4fef7d4dc3130fdd8379261ff8b265acb82c5ab1d13b2808082f5",
+              "mismatch": [
+                0,
+                0,
+                1,
+                4
+              ]
+            },
+            {
+              "base": 149383,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 99588,
+              "length": 474,
+              "seed_sha256": "6bbb41acd5ce11112670c79c4c73758829e57c01c2d0ba3a5ae31dac81c72574",
+              "mismatch": [
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 216676,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 187785,
+              "length": 134,
+              "seed_sha256": "cf15f38e57662a02a09b40f9577e265841d997f618db5f1ef7304dc3a9a4afb8",
+              "mismatch": [
+                0,
+                0,
+                1,
+                5
+              ]
+            },
+            {
+              "base": 217423,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 144948,
+              "length": 64,
+              "seed_sha256": "b3a097b5dfec665d4c4b5bbf7b000fa9212fa4162d1300c878e251ae2fe190bb",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 219826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 117240,
+              "length": 36,
+              "seed_sha256": "d87a27f25803b165237a47cef5b40fec2166ddaac81c0b992e8fdd187524cd7f",
+              "mismatch": [
+                0,
+                0,
+                2,
+                5
+              ]
+            },
+            {
+              "base": 255651,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 153390,
+              "length": 36,
+              "seed_sha256": "393afbf60bba1c1cc8170dfee9038b158048730e1776d8cc1f1a64b41beb88a2",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 266689,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 88896,
+              "length": 150,
+              "seed_sha256": "072c6b42a9c3879dcc0393e6ee078b48db52fa06d8782ac4f33b53a3742ad2c0",
+              "mismatch": [
+                0,
+                2,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 385201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 154080,
+              "length": 152,
+              "seed_sha256": "81dae55ce9d3cb905e529754842ba6c6e5076063e43674d69a7dbe0421b32329",
+              "mismatch": [
+                0,
+                0,
+                2,
+                2
+              ]
+            },
+            {
+              "base": 406201,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 162480,
+              "length": 390,
+              "seed_sha256": "3f512bd275321cbcdd32774e08e0464334cf1b987b2dc91e5c10fd1f147889b6",
+              "mismatch": [
+                0,
+                0,
+                1,
+                1
+              ]
+            },
+            {
+              "base": 421951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 337560,
+              "length": 60,
+              "seed_sha256": "8d2f11427fc2a3fddd79347e10e30cede4b7b02022fdedfd336e6d49eb224688",
+              "mismatch": [
+                0,
+                0,
+                3,
+                2
+              ]
+            },
+            {
+              "base": 475576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 190230,
+              "length": 184,
+              "seed_sha256": "881798972996745a7b09ca3922127f31c37f4d67430350bb21c9accb9d627947",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 478826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 191530,
+              "length": 110,
+              "seed_sha256": "fd3544c13d0c3ea3b55a865db268ff5a4b22b2bd15ef51aa79545cd48542c49d",
+              "mismatch": [
+                0,
+                0,
+                1,
+                3
+              ]
+            },
+            {
+              "base": 671311,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 223770,
+              "length": 86,
+              "seed_sha256": "cf77523d2e1a5aca8d01ad8548487cdc7c6ce9072970ced20f2668ac3eed40d4",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 673264,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 448842,
+              "length": 288,
+              "seed_sha256": "c48fb0d936a16c44b0ecbfdee49bef42fbc47af1e11b5cd0d40a8c0545d74b9b",
+              "mismatch": [
+                0,
+                3,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 893071,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 595380,
+              "length": 42,
+              "seed_sha256": "2c7d08c63b9a9a1355d99e9f4aa2da732fcf43d6dec4903f5ddb3f1c01c2028d",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 1721431,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1147620,
+              "length": 384,
+              "seed_sha256": "6c42cd30cef26dbab18ac6c1f30668781c1a1378b46163401ee02ef647384b8b",
+              "mismatch": [
+                0,
+                0,
+                3,
+                2
+              ]
+            },
+            {
+              "base": 2027440,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 675813,
+              "length": 204,
+              "seed_sha256": "bd77acf03cf65dfdaa1e78bf8f3efc89a858bd2587e63b21b3646f9e75c59ce0",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2160426,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 432085,
+              "length": 252,
+              "seed_sha256": "45477c67bb5519522acbed86310486212391a4760fb0993f71933523529b45b0",
+              "mismatch": [
+                0,
+                5,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2539441,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 846480,
+              "length": 36,
+              "seed_sha256": "fd628a47618c5b6861a33e807fb44abf7fd2bba1f8fd0f8ddd9e9bfbf7a33077",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 2850409,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1900272,
+              "length": 694,
+              "seed_sha256": "9da08dbad16c7ade5e0b74bc8bc841e9c80adb5bbb8e59a369114bb2c947c72f",
+              "mismatch": [
+                0,
+                2,
+                8,
+                0
+              ]
+            },
+            {
+              "base": 2940801,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 588160,
+              "length": 260,
+              "seed_sha256": "a4c584554ceae04e5fc192b2cc93aa6dd00038f15f1fff7114e9e87ff70e03ea",
+              "mismatch": [
+                0,
+                5,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 3941926,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 788385,
+              "length": 260,
+              "seed_sha256": "dad686a59b109f1ad25b09ffd86ffa0c1684c673634cf0f1ff262692684616dd",
+              "mismatch": [
+                0,
+                2,
+                4,
+                0
+              ]
+            },
+            {
+              "base": 4157576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1663030,
+              "length": 284,
+              "seed_sha256": "cb1368d56675d0202eb4cf53c4ccc658d86709310b08a8dc5305e948a7be5cb7",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 4538551,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 907710,
+              "length": 594,
+              "seed_sha256": "88314e26ca8fe467d41bb209e8e3e9263d816ab9545f9a8aef8e5d1312c45ab5",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 4572451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1828980,
+              "length": 114,
+              "seed_sha256": "4fc7e8a7d0984920b3efdc71b7d803b5a913ae50c61eca25872b01a2da0fdfb0",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 4598176,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 919635,
+              "length": 122,
+              "seed_sha256": "2918cfbf981acf1439cf5a548168edeec8a9af00144f7d077c42bf234e4f4c86",
+              "mismatch": [
+                0,
+                3,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5175026,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3105015,
+              "length": 198,
+              "seed_sha256": "812405756e06fec23da8cc07e6301165bd0c999ae7adf9b04f9bc0400bcee2fd",
+              "mismatch": [
+                0,
+                6,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 5191951,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4153560,
+              "length": 404,
+              "seed_sha256": "64b8e8e364282da1b3bcf26945e2802d8f738bd5ef9625701aa26ea36586f5ef",
+              "mismatch": [
+                0,
+                11,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5430826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2172330,
+              "length": 34,
+              "seed_sha256": "ee1e6cbc104724dce4af28c3d6858a5d7585c4a5e4915666c75147eadcc0105b",
+              "mismatch": [
+                0,
+                2,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 5527651,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3316590,
+              "length": 156,
+              "seed_sha256": "61f7e67a40ce2be3192e96071e475bcaa1f1fa206348cbda9db7ba5f017d35ff",
+              "mismatch": [
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 6171426,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 1234285,
+              "length": 120,
+              "seed_sha256": "c2de0795a2559b785b1cb8483e97f323be96ee4a5e9e0769e29b718b1f8e8294",
+              "mismatch": [
+                0,
+                3,
+                2,
+                0
+              ]
+            },
+            {
+              "base": 6291576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 5033260,
+              "length": 140,
+              "seed_sha256": "db4a389d8352cc1b645da384638058994f0c23d7383e4e733be87c6bdfb0d482",
+              "mismatch": [
+                0,
+                6,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 6921451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2768580,
+              "length": 810,
+              "seed_sha256": "a5a80223a8a5f36cb5aa5f24c5d958bc73b96eeedf4f82511fecf4db4f2e3bc0",
+              "mismatch": [
+                0,
+                0,
+                4,
+                1
+              ]
+            },
+            {
+              "base": 7146451,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2858580,
+              "length": 332,
+              "seed_sha256": "59c7495d97dbad005b44f7490661d90e6dae671694e15ae4cca34411c056e624",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 7203367,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2401122,
+              "length": 244,
+              "seed_sha256": "6276c0d981fca679b8cf273d75f32509fc2cc81062be75812b178ab7a3318fcf",
+              "mismatch": [
+                0,
+                1,
+                0,
+                5
+              ]
+            },
+            {
+              "base": 7209401,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4325640,
+              "length": 312,
+              "seed_sha256": "ece772892a4dd6826b18684cd6ecdceb747c982c57dc673e6662f557d4dfad45",
+              "mismatch": [
+                0,
+                6,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8452657,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 2817552,
+              "length": 468,
+              "seed_sha256": "24c203aea49df5b714aeefb7d692c2e19be0f2d4f06d40814b1da511cc4edb43",
+              "mismatch": [
+                0,
+                1,
+                0,
+                6
+              ]
+            },
+            {
+              "base": 8799976,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 4106655,
+              "length": 94,
+              "seed_sha256": "a6aa124c8bc04b119cd9dcde6f7d7998a889fc3d887b44a27831163843513a6e",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8896576,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3558630,
+              "length": 614,
+              "seed_sha256": "d327b90e7fde599571d89e2ad3c616a22bb3904b1b0b986169d885e1be21fdf7",
+              "mismatch": [
+                0,
+                5,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 9062826,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 3625130,
+              "length": 50,
+              "seed_sha256": "c55ba4bb34e5fed604a207df308c922cb5679bd9273e8d018957f5f0b59d73e3",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 9064297,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 6042864,
+              "length": 460,
+              "seed_sha256": "c51a4c866171e851297ee9ecd2b5993408215c3182b830df6ff17435f13e85a5",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 9715402,
+              "period": 4,
+              "growth": 1,
+              "schedule": "0001",
+              "inserted_digit": 6476934,
+              "length": 304,
+              "seed_sha256": "01b857b86f89639bc647aaf06c137e8bcfce5796ab05a19554715de43164e661",
+              "mismatch": [
+                0,
+                5,
+                0,
+                0
+              ]
+            }
+          ],
+          "deferred": [
+            5349726,
+            7549183,
+            8327665
+          ]
+        },
+        {
+          "range": [
+            "000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 566893,
+          "targets": 2887342,
+          "inward": 31423255,
+          "outward": 5017109,
+          "closed_in": 488334,
+          "closed_out": 78542,
+          "hits": [
+            {
+              "base": 6022,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 2007,
+              "length": 278,
+              "seed_sha256": "9eacbaef5d5acb36aabbe490df0bc3d055405b8229eff71566ca578e98a99cd4",
+              "mismatch": [
+                0,
+                1,
+                2,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 11908,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 11529,
+              "length": 24,
+              "seed_sha256": "9649ea80f5fc6e16a8d240123c8c5bc6603e0a8d0d25672fba0f8f8e3dbf4f74",
+              "mismatch": [
+                0,
+                2,
+                1,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 26083,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 14490,
+              "length": 134,
+              "seed_sha256": "b174cf79bbf2d594371ec52a9688a339bb040270c922a4335b64cc663813e202",
+              "mismatch": [
+                0,
+                6,
+                0,
+                1,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 228826,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 101700,
+              "length": 756,
+              "seed_sha256": "3a4fb57e7c04442ae236b6f3c3f9c4f9ed2333c8562544ed752bf7cfc9e5336c",
+              "mismatch": [
+                0,
+                3,
+                0,
+                0,
+                0,
+                3
+              ]
+            },
+            {
+              "base": 292006,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 194670,
+              "length": 484,
+              "seed_sha256": "5ea1b35cd616e6ee82367ea8cf512639343fc6912e1b7cf4e919aa8e913c1b5e",
+              "mismatch": [
+                0,
+                0,
+                2,
+                1,
+                1,
+                3
+              ]
+            },
+            {
+              "base": 393121,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 131040,
+              "length": 80,
+              "seed_sha256": "eae5fd508bde031e4a8c101487b2b9ebf2daf5ce08b342b709905af85f731986",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1,
+                1,
+                0
+              ]
+            },
+            {
+              "base": 523909,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 257796,
+              "length": 36,
+              "seed_sha256": "9b9ce307077cb22240ec6441f053369fed23125dd844ce365d7a328445448747",
+              "mismatch": [
+                0,
+                3,
+                0,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "base": 567811,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 252360,
+              "length": 1214,
+              "seed_sha256": "dff946996bc4b0f202a3fb3e9254d3bd33b948fd2a6a2c0ffa4fb102270761e1",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 999703,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 111078,
+              "length": 872,
+              "seed_sha256": "04d80cae6afb244acbe811400ae62b8b8789cecb572c5092dc401f43a72a22a3",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 6632956,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 2210985,
+              "length": 60,
+              "seed_sha256": "b2110f6b155e0eccafe9e4b4845bcdcbd232b81cbb5d070bb822a7aa3a707890",
+              "mismatch": [
+                0,
+                1,
+                0,
+                1,
+                2,
+                0
+              ]
+            },
+            {
+              "base": 7269886,
+              "period": 6,
+              "growth": 1,
+              "schedule": "000001",
+              "inserted_digit": 1730925,
+              "length": 412,
+              "seed_sha256": "c3c87710a2a0bd6cdfbaaba586cafca946f1b138492156a784157548769f61d0",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0
+              ]
+            }
+          ],
+          "deferred": [
+            2744065,
+            5765831,
+            6906007,
+            7979095,
+            8065738,
+            9230376
+          ]
+        },
+        {
+          "range": [
+            "00000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1496194,
+          "targets": 4962574,
+          "inward": 65706602,
+          "outward": 9337180,
+          "closed_in": 1247327,
+          "closed_out": 248805,
+          "hits": [
+            {
+              "base": 4501,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 3000,
+              "length": 18,
+              "seed_sha256": "92ea240ab318b31d0eafb40a982439291794e5600c2a8aab10025f5e9be28f8c",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                3,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 53876,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 10775,
+              "length": 248,
+              "seed_sha256": "b67e1ee9fa185ed9104a8c97b8cbdf9a003bf61bd65535238b32c6db2596c0dd",
+              "mismatch": [
+                0,
+                1,
+                7,
+                0,
+                0,
+                5,
+                0,
+                0
+              ]
+            },
+            {
+              "base": 2337826,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 1402695,
+              "length": 162,
+              "seed_sha256": "5f8e88145a2a97f0b149d5b80891cb4010c6695e001f26776b61afb7fff5958d",
+              "mismatch": [
+                0,
+                4,
+                1,
+                1,
+                0,
+                1,
+                3,
+                0
+              ]
+            },
+            {
+              "base": 6674167,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 3140784,
+              "length": 122,
+              "seed_sha256": "b17ba7935fcbad01b46786c24ed3c31951f0ad4c1087e11314c995b7058e4c7a",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            },
+            {
+              "base": 8908426,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 2375580,
+              "length": 36,
+              "seed_sha256": "71f201205ab2afe76ce8dde5a927020f0915957aea3027ac933f636f74d9011b",
+              "mismatch": [
+                0,
+                2,
+                1,
+                1,
+                0,
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "base": 9016801,
+              "period": 8,
+              "growth": 1,
+              "schedule": "00000001",
+              "inserted_digit": 7213440,
+              "length": 298,
+              "seed_sha256": "7a2ee1007b3f20c7075355116bd7fe2b2bf2bd199879983f0a881e839f61bc29",
+              "mismatch": [
+                0,
+                1,
+                0,
+                0,
+                1,
+                0,
+                0,
+                1
+              ]
+            }
+          ],
+          "deferred": [
+            314001,
+            367851,
+            1015678,
+            1036751,
+            1096957,
+            1344862,
+            1875322,
+            2226322,
+            2313325,
+            2527723,
+            2900872,
+            3374576,
+            3975751,
+            4009326,
+            4040951,
+            4105576,
+            4371151,
+            4515418,
+            4613086,
+            4838257,
+            4983926,
+            5016691,
+            5048569,
+            5177601,
+            5278807,
+            5557776,
+            6185576,
+            6190426,
+            6220651,
+            6264946,
+            6483034,
+            6967666,
+            6997384,
+            7046151,
+            7191694,
+            7193726,
+            7252219,
+            7262301,
+            7631191,
+            7783768,
+            7846251,
+            8072776,
+            8199307,
+            8238301,
+            8412926,
+            8609761,
+            8634251,
+            8644447,
+            8675560,
+            8801038,
+            8886001,
+            8903395,
+            8934769,
+            9128566,
+            9846751,
+            9908601
+          ]
+        },
+        {
+          "range": [
+            "0000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 1193746,
+          "targets": 3644712,
+          "inward": 49187955,
+          "outward": 6368273,
+          "closed_in": 989753,
+          "closed_out": 203956,
+          "hits": [],
+          "deferred": [
+            453509,
+            1140184,
+            1234315,
+            1674762,
+            2460646,
+            2464714,
+            2544526,
+            2711620,
+            2769328,
+            2773909,
+            2841928,
+            2894923,
+            2932750,
+            3076966,
+            3997099,
+            4018564,
+            4140379,
+            4387703,
+            4426300,
+            4901257,
+            4914541,
+            5109742,
+            5390250,
+            6364704,
+            6636385,
+            6700978,
+            7046436,
+            7276897,
+            7483851,
+            7703578,
+            8221735,
+            8517433,
+            9054154,
+            9301474,
+            9366868,
+            9835966,
+            9866134
+          ]
+        },
+        {
+          "range": [
+            "00000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 20163,
+          "targets": 530794,
+          "inward": 4470191,
+          "outward": 461796,
+          "closed_in": 19722,
+          "closed_out": 434,
+          "hits": [],
+          "deferred": [
+            618402,
+            881315,
+            1346306,
+            3586092,
+            6146697,
+            7142030,
+            8318526
+          ]
+        },
+        {
+          "range": [
+            "000000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 997803,
+          "targets": 6008330,
+          "inward": 75189094,
+          "outward": 9090925,
+          "closed_in": 895071,
+          "closed_out": 102659,
+          "hits": [],
+          "deferred": [
+            244176,
+            1099267,
+            1169680,
+            1478413,
+            1550576,
+            1810351,
+            1869901,
+            2021302,
+            2174851,
+            2201326,
+            2209705,
+            2264781,
+            2295701,
+            2398061,
+            2404176,
+            2441044,
+            2531116,
+            2592526,
+            2596618,
+            2733643,
+            2762425,
+            2874901,
+            2997784,
+            3040480,
+            3089935,
+            3315115,
+            3466585,
+            3555726,
+            3720412,
+            3770951,
+            3783879,
+            4213171,
+            4225096,
+            4606148,
+            4811458,
+            5048926,
+            5136426,
+            5159064,
+            5250694,
+            5370251,
+            5568851,
+            5849260,
+            5928526,
+            5953663,
+            6064228,
+            6236182,
+            6309876,
+            6541158,
+            6700851,
+            6772501,
+            6864612,
+            6926026,
+            6975154,
+            7030423,
+            7175757,
+            7454126,
+            7488951,
+            7693651,
+            8043220,
+            8178787,
+            8211542,
+            8234059,
+            8256576,
+            8444226,
+            8554501,
+            8649383,
+            8710768,
+            8761806,
+            8771751,
+            8771842,
+            9676851,
+            9705826,
+            9900276
+          ]
+        },
+        {
+          "range": [
+            "0000000000001",
+            4,
+            10000001,
+            1,
+            0,
+            150000
+          ],
+          "cases": 0,
+          "targets": 0,
+          "inward": 0,
+          "outward": 0,
+          "closed_in": 0,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        }
+      ],
+      "reruns": [
+        {
+          "range": [
+            "0001",
+            5349726,
+            5349726,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 119092,
+          "outward": 87624,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            7549183,
+            7549183,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 142227,
+          "outward": 12934,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0001",
+            8327665,
+            8327665,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 250559,
+          "outward": 33812,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            2744065,
+            2744065,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 199157,
+          "outward": 12506,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            5765831,
+            5765831,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 147369,
+          "outward": 3304,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            6906007,
+            6906007,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 233912,
+          "outward": 18636,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            7979095,
+            7979095,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 91767,
+          "outward": 450328,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            8065738,
+            8065738,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 122048,
+          "outward": 76702,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000001",
+            9230376,
+            9230376,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 281582,
+          "outward": 154894,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            314001,
+            314001,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 189398,
+          "outward": 11700,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            367851,
+            367851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 185512,
+          "outward": 5616,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1015678,
+            1015678,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 165388,
+          "outward": 24894,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1036751,
+            1036751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 145936,
+          "outward": 44756,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1096957,
+            1096957,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 489194,
+          "outward": 3700,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1344862,
+            1344862,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 285646,
+          "outward": 11478,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            1875322,
+            1875322,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 50,
+          "inward": 55889,
+          "outward": 175510,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2226322,
+            2226322,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 97273,
+          "outward": 65210,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2313325,
+            2313325,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 142149,
+          "outward": 9424,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2527723,
+            2527723,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 123872,
+          "outward": 43144,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            2900872,
+            2900872,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 215996,
+          "outward": 78,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            3374576,
+            3374576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 151893,
+          "outward": 4722,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            3975751,
+            3975751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 19116,
+          "outward": 189600,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4009326,
+            4009326,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 254532,
+          "outward": 4470,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4040951,
+            4040951,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 159761,
+          "outward": 2466,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4105576,
+            4105576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 409152,
+          "outward": 12600,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4371151,
+            4371151,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 243985,
+          "outward": 80,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4515418,
+            4515418,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 375603,
+          "outward": 14676,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4613086,
+            4613086,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 199625,
+          "outward": 150,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4838257,
+            4838257,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 291715,
+          "outward": 74,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            4983926,
+            4983926,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 150057,
+          "outward": 20,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5016691,
+            5016691,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 148058,
+          "outward": 2002,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5048569,
+            5048569,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 182378,
+          "outward": 10,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5177601,
+            5177601,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 634989,
+          "outward": 20,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5278807,
+            5278807,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 351333,
+          "outward": 95650,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            5557776,
+            5557776,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 287832,
+          "outward": 6998,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6185576,
+            6185576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 147289,
+          "outward": 170746,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6190426,
+            6190426,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 224794,
+          "outward": 1120,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6220651,
+            6220651,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 154469,
+          "outward": 146,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6264946,
+            6264946,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 160794,
+          "outward": 11080,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6483034,
+            6483034,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 171705,
+          "outward": 98,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6967666,
+            6967666,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 265988,
+          "outward": 122,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            6997384,
+            6997384,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 208477,
+          "outward": 78,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7046151,
+            7046151,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 149958,
+          "outward": 2658,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7191694,
+            7191694,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 284669,
+          "outward": 642,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7193726,
+            7193726,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 242525,
+          "outward": 12,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7252219,
+            7252219,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 399706,
+          "outward": 156846,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7262301,
+            7262301,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 174134,
+          "outward": 8498,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7631191,
+            7631191,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 1969187,
+          "outward": 1139980,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7783768,
+            7783768,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 248214,
+          "outward": 706,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            7846251,
+            7846251,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 189458,
+          "outward": 1482,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8072776,
+            8072776,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 57798,
+          "outward": 137202,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8199307,
+            8199307,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 253899,
+          "outward": 20322,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8238301,
+            8238301,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 179750,
+          "outward": 1074,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8412926,
+            8412926,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 436828,
+          "outward": 2812,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8609761,
+            8609761,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 447252,
+          "outward": 18858,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8634251,
+            8634251,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 1025304,
+          "outward": 345546,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8644447,
+            8644447,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 808163,
+          "outward": 254,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8675560,
+            8675560,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 343719,
+          "outward": 27252,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8801038,
+            8801038,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 162175,
+          "outward": 122,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8886001,
+            8886001,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 255283,
+          "outward": 290,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8903395,
+            8903395,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 837594,
+          "outward": 22234,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            8934769,
+            8934769,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 280044,
+          "outward": 214,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            9128566,
+            9128566,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 406366,
+          "outward": 848,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            9846751,
+            9846751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 533258,
+          "outward": 18194,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000001",
+            9908601,
+            9908601,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 154417,
+          "outward": 15316,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            453509,
+            453509,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 929338,
+          "outward": 6242,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            1140184,
+            1140184,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 32,
+          "inward": 315153,
+          "outward": 3588,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            1234315,
+            1234315,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 178705,
+          "outward": 6722,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            1674762,
+            1674762,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 195840,
+          "outward": 75586,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2460646,
+            2460646,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 561693,
+          "outward": 324186,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2464714,
+            2464714,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 156575,
+          "outward": 5814,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2544526,
+            2544526,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 838465,
+          "outward": 1194,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2711620,
+            2711620,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 391845,
+          "outward": 3678,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2769328,
+            2769328,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 32,
+          "inward": 185010,
+          "outward": 2086,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2773909,
+            2773909,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 145397,
+          "outward": 62132,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2841928,
+            2841928,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 549291,
+          "outward": 126,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2894923,
+            2894923,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 75925,
+          "outward": 99370,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            2932750,
+            2932750,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 161222,
+          "outward": 4966,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3076966,
+            3076966,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 147552,
+          "outward": 20858,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            3997099,
+            3997099,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 1557564,
+          "outward": 108594,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4018564,
+            4018564,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 131486,
+          "outward": 22008,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4140379,
+            4140379,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 32,
+          "inward": 196572,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4387703,
+            4387703,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 309976,
+          "outward": 298,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4426300,
+            4426300,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 125007,
+          "outward": 449276,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4901257,
+            4901257,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 279912,
+          "outward": 5144,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            4914541,
+            4914541,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 829700,
+          "outward": 11364,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            5109742,
+            5109742,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 758658,
+          "outward": 2856,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            5390250,
+            5390250,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 30,
+          "inward": 181606,
+          "outward": 3138,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6364704,
+            6364704,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 30,
+          "inward": 226169,
+          "outward": 846,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6636385,
+            6636385,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 3197362,
+          "outward": 36398,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            6700978,
+            6700978,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 323043,
+          "outward": 14656,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            7046436,
+            7046436,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 187015,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            7276897,
+            7276897,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 640073,
+          "outward": 342,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            7483851,
+            7483851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 2597095,
+          "outward": 3948,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            7703578,
+            7703578,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 477994,
+          "outward": 1638,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            8221735,
+            8221735,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 185486,
+          "outward": 318,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            8517433,
+            8517433,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 10,
+          "inward": 140147,
+          "outward": 92914,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9054154,
+            9054154,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 386002,
+          "outward": 226,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9301474,
+            9301474,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 167293,
+          "outward": 410,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9366868,
+            9366868,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 92,
+          "inward": 291795,
+          "outward": 1148,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9835966,
+            9835966,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 162058,
+          "outward": 1958,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "0000000001",
+            9866134,
+            9866134,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 1378379,
+          "outward": 134,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            618402,
+            618402,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 177663,
+          "outward": 294,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            881315,
+            881315,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 190114,
+          "outward": 382,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            1346306,
+            1346306,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 712503,
+          "outward": 28204,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            3586092,
+            3586092,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 535443,
+          "outward": 2810,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            6146697,
+            6146697,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 88,
+          "inward": 197804,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            7142030,
+            7142030,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 193060,
+          "outward": 11364,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "00000000001",
+            8318526,
+            8318526,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 22,
+          "inward": 925771,
+          "outward": 430,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            244176,
+            244176,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 205916,
+          "outward": 133054,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1099267,
+            1099267,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 533322,
+          "outward": 14762,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1169680,
+            1169680,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 177753,
+          "outward": 4694,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1478413,
+            1478413,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 116,
+          "inward": 77788,
+          "outward": 161814,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1550576,
+            1550576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 64,
+          "inward": 332412,
+          "outward": 914,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1810351,
+            1810351,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 44,
+          "inward": 176559,
+          "outward": 1060,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            1869901,
+            1869901,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 581788,
+          "outward": 380,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2021302,
+            2021302,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 163632,
+          "outward": 1202,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2174851,
+            2174851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 44,
+          "inward": 403349,
+          "outward": 652,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2201326,
+            2201326,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 34,
+          "inward": 229408,
+          "outward": 43216,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2209705,
+            2209705,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 292940,
+          "outward": 442,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2264781,
+            2264781,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 1147433,
+          "outward": 379438,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2295701,
+            2295701,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 342134,
+          "outward": 1548,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2398061,
+            2398061,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 317877,
+          "outward": 50,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2404176,
+            2404176,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 184861,
+          "outward": 3660,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2441044,
+            2441044,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 224638,
+          "outward": 586,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2531116,
+            2531116,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 1438576,
+          "outward": 510,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2592526,
+            2592526,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 174364,
+          "outward": 60,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2596618,
+            2596618,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 3800310,
+          "outward": 1704,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2733643,
+            2733643,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 419250,
+          "outward": 16648,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2762425,
+            2762425,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 62,
+          "inward": 244718,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2874901,
+            2874901,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 260186,
+          "outward": 62034,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            2997784,
+            2997784,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 160415,
+          "outward": 5442,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3040480,
+            3040480,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 133122,
+          "outward": 19292,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3089935,
+            3089935,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 300564,
+          "outward": 1794,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3315115,
+            3315115,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 193477,
+          "outward": 534,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3466585,
+            3466585,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 221332,
+          "outward": 6162,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3555726,
+            3555726,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 152481,
+          "outward": 35132,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3720412,
+            3720412,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 582925,
+          "outward": 4402,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3770951,
+            3770951,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 208565,
+          "outward": 17020,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            3783879,
+            3783879,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 279816,
+          "outward": 478,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4213171,
+            4213171,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 1216659,
+          "outward": 298740,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4225096,
+            4225096,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 192717,
+          "outward": 434,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4606148,
+            4606148,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 169191,
+          "outward": 72706,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            4811458,
+            4811458,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 232339,
+          "outward": 2906,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5048926,
+            5048926,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 1272646,
+          "outward": 104,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5136426,
+            5136426,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 34,
+          "inward": 201200,
+          "outward": 31292,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5159064,
+            5159064,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 90,
+          "inward": 135019,
+          "outward": 30272,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5250694,
+            5250694,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 186747,
+          "outward": 46976,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5370251,
+            5370251,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 549407,
+          "outward": 1016,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5568851,
+            5568851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 34,
+          "inward": 186920,
+          "outward": 226,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5849260,
+            5849260,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 149870,
+          "outward": 876,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5928526,
+            5928526,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 297608,
+          "outward": 14004,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            5953663,
+            5953663,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 691764,
+          "outward": 5124,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6064228,
+            6064228,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 116,
+          "inward": 166711,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6236182,
+            6236182,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 233990,
+          "outward": 150,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6309876,
+            6309876,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 410322,
+          "outward": 392,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6541158,
+            6541158,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 268891,
+          "outward": 466,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6700851,
+            6700851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 64,
+          "inward": 295936,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6772501,
+            6772501,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 150630,
+          "outward": 20,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6864612,
+            6864612,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 176106,
+          "outward": 414,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6926026,
+            6926026,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 278968,
+          "outward": 108,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            6975154,
+            6975154,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 170704,
+          "outward": 68,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7030423,
+            7030423,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 20,
+          "inward": 726628,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7175757,
+            7175757,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 2514078,
+          "outward": 1042,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7454126,
+            7454126,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 34,
+          "inward": 216099,
+          "outward": 5374,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7488951,
+            7488951,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 1000455,
+          "outward": 184,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            7693651,
+            7693651,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 14,
+          "inward": 168887,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8043220,
+            8043220,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 8,
+          "inward": 164282,
+          "outward": 45566,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8178787,
+            8178787,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 20,
+          "inward": 160566,
+          "outward": 8222,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8211542,
+            8211542,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 476184,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8234059,
+            8234059,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 193836,
+          "outward": 0,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8256576,
+            8256576,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 189222,
+          "outward": 12,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8444226,
+            8444226,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 141288,
+          "outward": 92288,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8554501,
+            8554501,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 332889,
+          "outward": 43946,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8649383,
+            8649383,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 6,
+          "inward": 254897,
+          "outward": 144080,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8710768,
+            8710768,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 38,
+          "inward": 1029313,
+          "outward": 119104,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8761806,
+            8761806,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 12,
+          "inward": 170941,
+          "outward": 13004,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8771751,
+            8771751,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 965955,
+          "outward": 149022,
+          "closed_in": 0,
+          "closed_out": 1,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            8771842,
+            8771842,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 2,
+          "inward": 161436,
+          "outward": 20580,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9676851,
+            9676851,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 148827,
+          "outward": 2468,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9705826,
+            9705826,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 44,
+          "inward": 474885,
+          "outward": 404,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        },
+        {
+          "range": [
+            "000000000001",
+            9900276,
+            9900276,
+            1,
+            0,
+            6500000
+          ],
+          "cases": 1,
+          "targets": 4,
+          "inward": 406836,
+          "outward": 1652,
+          "closed_in": 1,
+          "closed_out": 0,
+          "hits": [],
+          "deferred": []
+        }
+      ]
+    }
+  }
+}

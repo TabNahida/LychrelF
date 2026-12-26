@@ -1,0 +1,1496 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164"
+  },
+  "digit_index_sha256": "b74353fa997079a1906f9e82217e05196295af6574c07d2da191611f9f358e58",
+  "modules": {
+    "PairedExamples": {
+      "bases": [
+        20,
+        77,
+        295,
+        2993
+      ],
+      "declarations_checked": 2992,
+      "source_sha256": "0e678763a0a33e8553db1ce5b79acded40722278ca7c6d12bc535f6a17ea9823",
+      "export_sha256": "258a61c78d30cf655e05e686d5d425e5a0ab0b6163c7c164b2d0dc7a412abf5e",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ],
+      "wrong_proof_rejected_by_both": "Catalogue.base77"
+    },
+    "PairedSeeds00": {
+      "bases": [
+        99314
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "ffeea76a4911c9802fadc088bcb3ec93f4ff8cd09fc7fc69070623ef3c72c111",
+      "export_sha256": "583ab7815ea7f02977c92943df21c4a459ffa8c15cc2f8c1eab76c40d4f08813",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds01": {
+      "bases": [
+        75762
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "ff9da6f10d9345bda613558a36780c118eb5e20b71e8583b0d1f2a3639206081",
+      "export_sha256": "8e2e9acac4c396fccce063eaa65b87c982b215a510d4f24d6aedeeec908cb0a9",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds02": {
+      "bases": [
+        93558
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "0bed280cd6e2a862449822acea12ded3402373146fcab84bb079d344e5b9b727",
+      "export_sha256": "7dda1aecb447b50ac93845108c16bf412b07c9aa3a6cdb377f44f0bf1ffa5c7b",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds03": {
+      "bases": [
+        72146
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "626548edd856610cacefcc7f6a10dcfe6f1849d22cb3a36b56109ff7f825cfdc",
+      "export_sha256": "1eac1da97d244c78f2f3bdded67c0bf8eb4a7a38078256f9077ed37243f80916",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds04": {
+      "bases": [
+        91226
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "7f27aff7069593f3bd63fafdf36c3a96ef910cccdd9136b3ad8f513db712b986",
+      "export_sha256": "2ebb6f6fbe9ce870f6b6323f416d67dc223984466e755eb66a1517fe616dcda1",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds05": {
+      "bases": [
+        96182
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "a1b78ae30502791ca45e12c8b2638f51a0dce39ca3924826881b200bdcbf6e93",
+      "export_sha256": "98838fc4077a35f54786bfa6b096bff13d5d6504a2caa493b99ef6e9d6be0baa",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds06": {
+      "bases": [
+        63026
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "bdcdfb28c6d05f3926daa0aa626be6c4578cb5f3a6a9e43bb43a2968e60a883d",
+      "export_sha256": "274579877728d493b7f55cccce769243723b2d88feded1a5ab10454ab9a97247",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds07": {
+      "bases": [
+        64290
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "4007b1c6874aeae7e86d758df1f21e7c9c4e11b2e328d61bd557f81926e1d725",
+      "export_sha256": "289aaffc2a640b3ca0f78e701d73c54348470572c339a78a59403d41307ee259",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds08": {
+      "bases": [
+        72542
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "4a8ffa58b2a5b8e1e0a49d501217e1e063ff57bc64b9a7f11f1b8bfd8b6ac608",
+      "export_sha256": "5341aa4bdd50d50be880501dd8afa3a881eac8bf31867a36a1f16c3b68696fdd",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds09": {
+      "bases": [
+        62354
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "144a61fac2aa146e95a24d129347fd486ed4dfe9cc77070bcf28775722e1d50b",
+      "export_sha256": "18b5eed49d5f98c72e04ef7e636daa0687be8f0d47157f68e335563526fe5c51",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds10": {
+      "bases": [
+        48306
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "577650b2a1c44bae2d00bf850233b7a9fd377471081477e84488429d92b8b891",
+      "export_sha256": "f340a596d36ad007dd4e7d2fdb8a0d7c5caba0ba656f94c83136088a46285642",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds11": {
+      "bases": [
+        40370
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "d5b27e28831b2b8e29ccdb7a46cef879272bea513927439cd65e3e02f016e4b6",
+      "export_sha256": "ae4b383b003c61fdd93092579ef4286e79934501d2d52a9383fa94696bd0e4b4",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds12": {
+      "bases": [
+        65970
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "2a474148097d176444e0793c8a39f9f5bda3ef890b5cbbb61cd8ab485306c963",
+      "export_sha256": "7e9ecad0d50f21f70e0dc9327a40e67f68865a90e305576b55ff5d7d46a6e8f9",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds13": {
+      "bases": [
+        88890
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "7a24c7c88b7b3c789d179e52379e576f6f71fcb5bb2fc2d0cac5cb9816db1d59",
+      "export_sha256": "5fc5d7512e4e26be1f50b010f7eab1dd5ab7052c932e2a2cbf66a1857b605e57",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds14": {
+      "bases": [
+        44946
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "17f4be798b855b52f01c457220719ba5a8a5010fd528eaa2c2c27b4993720ca0",
+      "export_sha256": "d5a842f734d4ead1ada42430584a2e2fd853b6d492cd5af72e7beeb7d480bfee",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds15": {
+      "bases": [
+        45186
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "fca197c8c452171451d3d427b7bcfcd06b037ddb6df41010288d60165b61968a",
+      "export_sha256": "1afbe4ab149d9e7edc1964416a14b34920ec6138ed8ef0bce183448e1fac47d0",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds16": {
+      "bases": [
+        52482
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "46ae4a48da451812418b3dc04dbf4fdb881755a2554d5907b988e4412a1936d5",
+      "export_sha256": "58a096dfa759d6599c6aeb27685242b8e8facf4992746ce559c5f2932a98c0b4",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds17": {
+      "bases": [
+        55286
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "af7157c120b37fce1b1907b7855b8860f341b60d9e35b6ccab88c9f793bb7793",
+      "export_sha256": "7f889d9fac9d95102060711c80b5a517133884ec7ab62b95b07268678c543552",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds18": {
+      "bases": [
+        56798
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "57453851ef434d9ab955f450b93c8e87ebdcea571c64541cdfbe2258d9d09791",
+      "export_sha256": "c63618487a1df1698ae9407bc56d13eaefa7abbb68f8fb04b955f1715b29e273",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds19": {
+      "bases": [
+        66546
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "2b716a071e6e10671f828780b17be1a1625f40c99235e9215ce0a16c26609d7e",
+      "export_sha256": "f72990858b01d747f0757ba9ed4936b2eaf4caab1436e11585a8ccd54a2ddf0a",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds20": {
+      "bases": [
+        68666
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "596e074ac8db8cafb419997d24f4c18d296d9dcd0371ee2caac80972e1a4b7de",
+      "export_sha256": "609ae26cb804eea4a1310d429ff91ec0b032c7d110e45c739031a503d61de392",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds21": {
+      "bases": [
+        54786
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "55b3fefe1d119f54f4ceb73d13e9e1687f2b21b295f2a1154ef981a082c98d6e",
+      "export_sha256": "9517d9ccc5d80af77e948c5f41ff3eb5f9729b6f2af1e7dce922ba3ff51719f7",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds22": {
+      "bases": [
+        45266
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "311f6f370e5716469af12f2f1f1d983664b0a8a52b61b1a85b806ef666b1d558",
+      "export_sha256": "0edfddda48fe27fd2ca30f03d2b35d9bd9bb9d51f3298f66a4d0cda17558336d",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds23": {
+      "bases": [
+        41826
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "fd9699d0883cc48fafcfcc6718275b3773735834d4f250b24671154714c9e159",
+      "export_sha256": "273e7dd8161188b38c67e3dbcac000274a744dd73d907556164ef72a20190d97",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds24": {
+      "bases": [
+        78650
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "a225fe9c946374d25b576f260b287dba6d6e48ffb7bd507db863af59b024a74e",
+      "export_sha256": "7125141d26d1d541633d561d51a25b0e199f9e0c61a41f32fabc89ab1955fde4",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds25": {
+      "bases": [
+        36066
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "5a9e01bc491c4dd0d96905d2c48a55c4d31599639e86e9cf0129ed57fd36ae3d",
+      "export_sha256": "c7cd9064158803037937039f25b61c12be8b927acf5190b4a389a895ba9191b9",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds26": {
+      "bases": [
+        81458
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "54265886aa19427668e5516b778369321ebbcbba51fc86b1d81afd77c19b670c",
+      "export_sha256": "7d4eae01366c20e6ef06925f804de950ca3e3235800b3e5d5e5ce3a2e66d22a2",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds27": {
+      "bases": [
+        75098
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "48cd5ecc5c430488d128bfec760277e167a76ef48118c9da5d6383128cea4d2c",
+      "export_sha256": "d852ae7a54d11a1ab9cff220e81d184f7e230ef6f2aca13553151ec7f83cbf01",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds28": {
+      "bases": [
+        26,
+        59834
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "4eb37ceca7e36ba18d483d0f7b61eafc81382896378af648021ffa24e895bd0a",
+      "export_sha256": "fa4b2808feda492126fbceb36cdfc2392a9ba40f352a2c36e7924080fe064d95",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds29": {
+      "bases": [
+        1538,
+        41682
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "97189c99091b381ef574a05cff15291d5b488325ae340fa64e005d1afae475fb",
+      "export_sha256": "532e7e1c9d2cfd1dee5789bd59cfd17ad183ef7c89c82316547685a213743c9e",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds30": {
+      "bases": [
+        2906,
+        27506
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "9193a7378b3ba0930d243ed0432218ea0742732e97499d7e2ae1e0b6252f1ae7",
+      "export_sha256": "100434ee535dd791634d41bc37158ec64f15fb0bc6bf1eba92166834f806ce90",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds31": {
+      "bases": [
+        1122,
+        3426,
+        21506
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "8a423f91dc6021cb0032dd1571832dddaad5544179ea4ae31352c0f65c8f082f",
+      "export_sha256": "0ed4719d8de0d8f07efc3c1021a8c65adf52dad298998a87749ba7ba36849113",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds32": {
+      "bases": [
+        98,
+        29426,
+        33746
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "ad23722cff2812fcdfca4010baa324e335d5e14e71055aa656e0d38335a33fd2",
+      "export_sha256": "5a0711ea1b915131da2126af4d6d8f1e2545ce11082072a06377e81dc9598456",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds33": {
+      "bases": [
+        50,
+        235,
+        13266,
+        23235
+      ],
+      "declarations_checked": 2992,
+      "source_sha256": "c0fe1846dcb4bfc1057392fc9aa2146c62f62a39e2c10a6ba71a8cc5f045db38",
+      "export_sha256": "4af9c0f6ae59860e377cdce445988667d8904b856b5b28b3cb27735b44841f1c",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds34": {
+      "bases": [
+        619,
+        27038,
+        75206
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "80cb08f9bd5836c8dbf5a5462b503ee0843d9b008b9727350591cf23805609bb",
+      "export_sha256": "46bb93bc4fb48217f5a12b1b23dfc0aa5896ef3d3f65fb5d8a7047378f154090",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds35": {
+      "bases": [
+        17978,
+        90014
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "c18e9b4fad528af7424715af7b63f8ec2068d15e1c79a0973615ebfc9a801cf3",
+      "export_sha256": "fba1a0efa3c6c9c6d21e942edc0b92b7412236069b1bcc7a1f9710a9ae272496",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds36": {
+      "bases": [
+        146,
+        27026,
+        29282,
+        56762
+      ],
+      "declarations_checked": 2992,
+      "source_sha256": "0522b93044ec6608001540b294e301100c16d92454cf5e608a094a74447c71f2",
+      "export_sha256": "a8da518cb80890e48439b258cc4020933db4e812b678d04c35e0a433a495806a",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds37": {
+      "bases": [
+        390,
+        6882,
+        96638
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "41a802b8a6f9b27db4518c9986811469fe128876e50638558a19fe3b434c517b",
+      "export_sha256": "04105a336cad93743c2e38514f26d3e233f1f8544c92bb5a17c144b7a3e85e56",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds38": {
+      "bases": [
+        3074,
+        20226,
+        65798
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "6481bb23844f7b446564af71bd1ecb9fb615b974d2879816e51688f3ec11b0d7",
+      "export_sha256": "8bb9077081a8791cc1f50f2476c1c92e3d0488e975eac3923ba6a471d9f37a38",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds39": {
+      "bases": [
+        467,
+        7610,
+        36050
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "22351d988c3da76a3e4b10626c2976d5f8a83a346490d8dd6c9b2201cb266289",
+      "export_sha256": "086c4be3b9d79063308c85b68cf626773aa9d0adee24c72a3bd5254f9a4df60e",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds40": {
+      "bases": [
+        1106,
+        40254,
+        59774
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "a97d7ee2eef9ee41c717a8af83bcad54474c35e970f8cb8309b3e31e063aeef6",
+      "export_sha256": "eeff417c6ada7df99fd3cb1fd4c7409d5fcbdd77faae85b747bf87ab98648fc3",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds41": {
+      "bases": [
+        34110,
+        78170
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "896d0c1036aca18f781090b2e41572cc927009f8afbde2d016cec16b3e678a4e",
+      "export_sha256": "8c8515617b9d316ba28857f285ad2ed499978d152f99a34d7f060721ca0f1f50",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds42": {
+      "bases": [
+        15026,
+        22874,
+        42162
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "3859ec2d99089342a25ba87fc17db35c9b75677040bab1cec791174cf18255e6",
+      "export_sha256": "962a0a2729f68348110eb4dffbbe43c609028b6cf2ec06de57c4461960f22c8a",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds43": {
+      "bases": [
+        306,
+        19346,
+        54110
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "63808af83e7d8c3d916c3e3344d7f581b665f0e2f0b134eebb7674917368f8d2",
+      "export_sha256": "65b670b800554a6c55016964a98ecf75e0b143c42f8474f13fd9be10338cebae",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds44": {
+      "bases": [
+        31538,
+        47966
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "189aa3a81d8863a924bc5222dfed5e13971cd9ce755219ccf4efb299ab693bcd",
+      "export_sha256": "bf7063b6694a8ea0c63a3e209ca643b0f193158eb5c3a4a5dabde518a62ddec5",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds45": {
+      "bases": [
+        2234,
+        14006,
+        33890
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "5284d2fc3a3effe418317ee14e2cefb23bc66e5233e5cdfbe5435dac68a91351",
+      "export_sha256": "359e38ce1c6a481460f0031daa8e5437a5f5a4caa31a56771b0fb14c3bacb8df",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds46": {
+      "bases": [
+        5315,
+        29186,
+        76742
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "a6bedbda9a72914870e69eefaf871bfca38ba33822308da288914fea1d33b353",
+      "export_sha256": "4ee51a6818df0e97c97093ebda2fc73c9e5150c2c36915ad80b106eef787417b",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds47": {
+      "bases": [
+        1086,
+        28482,
+        46170
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "379971c97a0e28817d620781cb58a66449e6bef169c8f85f5ae674cdb54fbc3c",
+      "export_sha256": "8a97043970a95d8a501f5ff7dc5955ff775d947e4524e0d979977177f22beb6e",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds48": {
+      "bases": [
+        4154,
+        22494,
+        57330
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "c1eba49375c04e35978790f4ea4592e617de5374566b87e90b9df9b459549ae1",
+      "export_sha256": "a5865ed3abee6e7b9dcb8f8d64f89285b3e919123994daa9fb43c04031d4705e",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds49": {
+      "bases": [
+        16866,
+        66930
+      ],
+      "declarations_checked": 2984,
+      "source_sha256": "906db4a5b83eb688b54179a7841bc5a4b5989fb13fe8b1b0e787ca71fcbdacff",
+      "export_sha256": "6483bbca133db1f9faacbf3732408b0507febec097d5c51789e7809f8f608f14",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds50": {
+      "bases": [
+        23990,
+        48446,
+        50558
+      ],
+      "declarations_checked": 2988,
+      "source_sha256": "bd24ce80462c8debd58b286443adb761d0852f526aaf7ba2c0ca4934c4e94fe6",
+      "export_sha256": "61a12839563596abba61267fbb56284f05e9754fd990b2fe710a4d1e33d1f110",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds51": {
+      "bases": [
+        1634,
+        7346,
+        69747,
+        73214
+      ],
+      "declarations_checked": 2992,
+      "source_sha256": "9684d9e934cc078fcfe884ae362f050dd67c869888fe1ad8b20d0be480f5f5e1",
+      "export_sha256": "cb9a00b4aebaf88f527a93edfbd9bd9aee0a802869cbe04581ed6b70e6200919",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds52": {
+      "bases": [
+        4346,
+        4466,
+        5762,
+        11190,
+        11954,
+        15570,
+        32498,
+        81410
+      ],
+      "declarations_checked": 3008,
+      "source_sha256": "f3518dc459de0649deaada26b6650a6164a2cc8d606f3ccda33e8dd04ca24b6b",
+      "export_sha256": "05fea58831df7d8081aded45b7d0fdb443a438e1d80dbf6c4d6c8b72c53abf53",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds53": {
+      "bases": [
+        1286,
+        1398,
+        2418,
+        3307,
+        3714,
+        4706,
+        5490,
+        6259,
+        6966,
+        9606,
+        12755,
+        14646,
+        15746,
+        19398,
+        24186,
+        47450,
+        91075
+      ],
+      "declarations_checked": 3044,
+      "source_sha256": "0b433696d0f150143f62636fcb2cc21c7803f5d6e0d474277361d2c18585ed0d",
+      "export_sha256": "b502da083f3de885f989cda62f692431d2a8290fcb57055567128e6f0dbb4aff",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    },
+    "PairedSeeds54": {
+      "bases": [
+        950,
+        1010,
+        1502,
+        1746,
+        2358,
+        2526,
+        2603,
+        2786,
+        3170,
+        3595,
+        6962,
+        14690,
+        30866
+      ],
+      "declarations_checked": 3028,
+      "source_sha256": "d678258d48875691562a8513c0b48f520f6a09a19dd887dab30b6cfe21c55249",
+      "export_sha256": "9767ee37322aa204512f9353f8da05b48347acfaaa1010b6c64da08f9d89a5be",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ]
+    }
+  }
+}

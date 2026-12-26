@@ -6,9 +6,80 @@
 
 在仓库根目录运行示例。构建依赖和扫描器选项见[原生搜索指南](native-search.zh-CN.md)。下列命令分属不同实验和历史记录，可以按需选用。部分命令会写入 `results/`，若要保留存档结果，请在副本中运行。
 
+## 核对新增成果
+
+在仓库根目录执行下列命令，检查保存的起点、搜索覆盖范围、编码实例和小型十进制证书。
+
+```sh
+xmake -j4
+xmake test
+python3 -B -I scripts/return_seeds.py
+python3 -B -I scripts/single_census.py
+python3 -B -I scripts/return_nine.py
+python3 -B -I scripts/return_minima.py
+python3 -B -I scripts/return_ranges.py
+python3 -B -I scripts/return_codes.py
+python3 -B -I scripts/intersection.py
+python3 -B -I scripts/decimal_bounds.py
+python3 -B -I scripts/quinary.py
+python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/quinary_entrance.py
+python3 -B -I scripts/quinary_codes.py --count 3000
+python3 -B -I scripts/quinary_search.py --count 3000
+python3 -B -I scripts/quinary_palindromes.py
+python3 -B -I scripts/quinary_sets.py
+python3 -B -I scripts/seven.py
+python3 -B -I scripts/middle.py
+```
+
+[原生计算指南](native-search.zh-CN.md)列出了各项完整复算。要重建进位图、重新核验 Lean 证明或检查十进制大证书，
+分别参阅[返回最小值](return-minima.zh-CN.md)、[返回编码](return-codes.zh-CN.md)、[集合相交](lychrel-intersection.zh-CN.md)和[十进制界](decimal-window.zh-CN.md)。
+下文早期命令的按需编译选项仅适用于早期程序。
+
+### 分别复现搜索和证明
+
+[五进制证明](quinary.zh-CN.md)有一段只用整数运算的短程序。下列命令把重新搜索和双内核复验分开。
+限制分支数的反向搜索可能漏解。每个返回的起点都直接复核，无须假设搜索完备。
+
+```sh
+python3 -B -I scripts/quinary_short.py --search
+python3 -B -I scripts/quinary_short.py --lean
+python3 -B -I scripts/quinary_fibers.py --lean
+python3 -B -I scripts/quinary_codes.py --lean
+python3 -B -I scripts/quinary_palindromes.py --search
+python3 -B -I scripts/quinary_palindromes.py --lean
+python3 -B -I scripts/quinary_sets.py --lean
+```
+
+[其他成对增长进制](paired-short.zh-CN.md)可用 `python3 -B -I scripts/paired_seeds.py` 复核已保存的数码。
+下面的完整证明可能需要数小时，分别保存在不同目录中。最大的例子见[分块证明](results.zh-CN.md#4073906-进制的长证明)。
+
+```sh
+python3 -B -I scripts/paired_seeds.py --lean --keep build/paired-lean
+python3 -B -I scripts/block_seed.py --keep build/block-lean
+```
+
+[十进制两端吻合](decimal-ends.zh-CN.md)、[全九数](maximal-repdigits.zh-CN.md)及 [176 步比较](guarded-comparison.zh-CN.md)的复现命令各见相应证明。前两项需要较大规模的有限计算。
+
+### 运行历史核验
+
+历史完整性测试会比对当时的源码校验值，包括旧文档和旧构建文件。运行原版完整 Python 测试时，请用[与证书对应的源码版本](submission-status.md#historical-packages)。
+当前的算术和文档回归测试可用以下命令。
+
+```sh
+python3 -B -m unittest discover -s tests -p test_quinary.py
+python3 -B -m unittest discover -s tests -p test_word_growth.py
+python3 -B -m unittest discover -s tests -p test_new_returns.py
+python3 -B -m unittest discover -s tests -p test_lychrel_intersection.py
+python3 -B -m unittest discover -s tests -p test_decimal_bounds.py
+python3 -B -m unittest discover -s tests -p test_decimal_growth.py
+python3 -B -m unittest discover -s tests -p test_public_docs.py
+```
+
 ## 从仓库根目录运行
 
-使用 Python 3.10 或更高版本，参考库只依赖标准库。主要搜索使用 [C++20、GMP 与 OpenMP](native-search.zh-CN.md)。以下命令默认按需编译原生程序。要复用 `xmake -j4` 的构建结果，可为相应的原生子命令加上 `--bin-dir build/native`。即使选择了其他进制，起点参数也始终按十进制输入。
+使用 Python 3.11 或更高版本，参考库只依赖标准库。主要搜索使用 [C++20、GMP 与 OpenMP](native-search.zh-CN.md)。以下命令默认按需编译原生程序。要复用 `xmake -j4` 的构建结果，可为相应的原生子命令加上 `--bin-dir build/native`。即使选择了其他进制，起点参数也始终按十进制输入。
 
 ```bash
 # 追踪精确数位与进位链。

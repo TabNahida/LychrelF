@@ -1,0 +1,61 @@
+{
+  "base": 7,
+  "first_mark": 7,
+  "before": 7,
+  "after": 4,
+  "strips": [
+    {
+      "layer": 1,
+      "transitions": 12,
+      "tested_edges": 5616,
+      "retained_edges": 1096,
+      "retained_vertices": 618
+    },
+    {
+      "layer": 2,
+      "transitions": 9,
+      "tested_edges": 4148,
+      "retained_edges": 830,
+      "retained_vertices": 520
+    },
+    {
+      "layer": 3,
+      "transitions": 8,
+      "tested_edges": 7332,
+      "retained_edges": 1476,
+      "retained_vertices": 678
+    },
+    {
+      "layer": 4,
+      "transitions": 7,
+      "tested_edges": 6088,
+      "retained_edges": 736,
+      "retained_vertices": 712
+    },
+    {
+      "layer": 5,
+      "transitions": 3,
+      "tested_edges": 108,
+      "retained_edges": 0,
+      "retained_vertices": 0
+    }
+  ],
+  "sources": {
+    "CodedLychrel": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "EndpointGrowth": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "DyadicGrowth": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "Ordinary": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "MiddleDigits": "3c50714539aa5c3837ad3b5da8a6f2dfeee081a9f0fad71adc590eb246d11e36",
+    "SevenEnds": "f5f4217ed792d579acb714a95f5a4b9769b802e8d55aeb3a669f3570fef5433d",
+    "SevenGraph": "dc12c4273ad0e516e5744d683262bcff8312f32e194167593bd1c053c4f52f42",
+    "SevenStrip": "5c471ef88a53f82b67ee2c2615927052da9081dc1c2ae97fa3f2d64751f1cefe",
+    "SevenStripData": "ced85cb81202c6ba604aa59abedd50392c12a0ef8b59529b06f2612c85303c77",
+    "SevenAlternation": "0f4494b7c7bffe834af1a84775d0aec619022a9ca8e29a9357fe9c180df03e03",
+    "SevenExtreme": "abac3b71024711f02ca703f8b21d66d38ef176419f71e076f3cd3eba3916e8bf",
+    "SevenWindow": "f25927a00dd96b198fa57dbef827529d6a256170c7772d5ce845d370be4e0038",
+    "SevenLength": "ac4b5b598b2fe1028ca432bbc8edaa675683b331daa60ce37349538dfe549f58",
+    "SevenObstruction": "2a1d633bc9036cba688e08a9e8a19bf8983fd82442eef6d25e38f5f7d3881528",
+    "SevenShapes": "ccbe1468e27712e1e076624316a1218d2ed54c2c1a858c31518956bbef4045c4"
+  },
+  "native_source": "53dc79b561fec068c63a4ca21d4df8340d2b39f5e792c9192a10d8492312809c"
+}

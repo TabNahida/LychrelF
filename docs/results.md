@@ -10,6 +10,23 @@ connects the main statements to proofs, certificates and replay commands.
 For worked examples of the counting, growth and matrix rank results,
 see [Beyond individual Lychrel numbers](related-research.md).
 
+## New results
+
+| Question | Result | Evidence |
+|---|---|---|
+| Which bases have new seeds? | [One-run searches](return-minima.md) add 62 bases, including 33 odd bases. The full catalogue now has [410 bases](bases.md), including 121 odd bases. | The additional batches cover [seven bases](../results/return_lean.json), [54 bases](../results/single_lean.json) and [base 146866329](../results/nine_lean.json). |
+| How does the catalogue reach 410? | The archived 209, the 62 one-run additions and 13 four-step constructions are joined by [126 more bases](bases.md#base-five-and-other-paired-returns). | [138 paired proofs](../results/paired_lean.json) include 13 previously listed bases. [Base five](quinary.md) contributes one more. The [1,583,958-digit proof](#a-long-proof-in-base-4073906) completes the four-step group. |
+| Can we count orbits rather than starts? | In base five at least 100,017,707,001,094 disjoint trajectories start at 3,000 digits. In base nine at least 394,408,042,824 start at 1,000 digits. | [Base five](quinary-orbits.md) separates a formal lower bound from a stronger graph count. [Base nine](nine-word.md) gives a generating function. |
+| Can a starting palindrome avoid every later palindrome? | Yes in [base five](quinary-palindromes.md), at every length from 1,729 onward. | [Four Lean examples](../formal/QuinaryPalindromes.lean) and a [verified growth inequality](../results/quinary_palindrome_graph.json) for the count. |
+| Can we decide whether two trajectories meet? | In [coded families](return-codes.md) in bases 426, 802, 2313 and 134216195 they meet exactly when the messages agree and the middle lengths are congruent modulo the growth. | [Arbitrary messages and counts](../results/return_proofs.json) were replayed with both kernels. |
+| Can finite automata recognize Lychrel numbers? | In bases 3, 5, 6, 9, 11, 13 and all powers of two, both languages and their difference are [nonregular](lychrel-intersection.md). | [Lean and Nanoda](../results/intersection_lean.json) and the [base-five proof](../results/quinary_sets_lean.json) check unbounded encodings in which set intersection controls palindrome avoidance. |
+| Can the decimal bounds be tightened? | The thirteenth positive-time visit requires at least 97 additions. The long-run upper density is at most $1/11$. | An independent C++ reader checks [the window and potential certificates](decimal-window.md). These calculations have no Lean formalization yet. |
+| What if several blocks can grow? | In base five the minimum return period is 22. In decimal no period through 33 works. | [Word returns](word-exterior.md) and the [435-pair threshold](decimal-ends.md) use finite graph calculations. |
+| What about a decimal string of nines? | For four or more nines any later palindrome takes at least twice the starting length plus 10,000 additions. | [The proof](maximal-repdigits.md) combines a formal bound with [two finite checks](../results/nines.json). |
+
+The [commands](commands.md) separate saved checks, new searches and proof
+replay. The original research package below retains its published counts and bounds.
+
 ## Verified research supplement
 
 The [release guide](verified/README.md) links the Lean sources,
@@ -91,6 +108,23 @@ the positive-time convention.
   [longest displayed seed](base4073906-shell-family.md) in this group
   has 1,583,958 digits in base 4073906.
 
+### A long proof in base 4073906
+
+The [digit file](../results/base4073906_seed_digits.txt.gz) contains
+791,970 digits at each end and 18 in the middle. Checking a reversal
+digit by digit in a single reduction is expensive. Instead
+[BlockReverse](../formal/BlockReverse.lean) checks both directions of
+each smaller block. If two blocks are joined, their reversals join in
+the opposite order, preserving zeros at their declared widths. Reusing
+the two distinct pairs of ends suffices for all four phases.
+
+The [replay report](../results/block_seed.json) records the generated
+module hashes and the two kernel checks of 5,146 declarations.
+[Regenerate the proof](../scripts/block_seed.py) with
+`python3 -B -I scripts/block_seed.py`. This is a large replay.
+The final theorem `BlockSeed.avoid` covers every nonnegative number
+of extra pairs in the family, including the displayed seed.
+
 ## The full inverse orbit of a seven-digit target
 
 For $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$, continue iteration through
@@ -170,9 +204,9 @@ Use the [native build and verification guide](native-search.md)
 to reproduce the computations. The [archival record](submission-status.md)
 identifies the two public snapshots.
 
-## One growing constant run in 200 bases
+## One growing constant run
 
-The [one-run catalogue](ordinary-one-run-families.md) gives
+The original [one-run catalogue](ordinary-one-run-families.md) gives
 infinite families of ordinary Lychrel integers in **200 distinct
 bases**, including **68 odd bases**. For a short, standalone
 proof, take the following digits in **base 4501** and insert k copies
@@ -192,8 +226,8 @@ python3 -B scripts/lifted_orbit.py 608818487 0101
 ```
 
 The mechanism has one constant middle run with finite ends at each
-phase. The period counts individual additions. The least bases at
-the first five attainable periods are
+phase. The period counts individual additions. The table lists the least bases for the first eight
+attainable return lengths. Multiples of a shorter period count.
 
 | Period | Least base | Proof |
 | ---: | ---: | --- |
@@ -202,6 +236,9 @@ the first five attainable periods are
 | 5 | 1,634,662 | [Short-period minima](short-period-minima.md) |
 | 6 | 4 | [All returns through base 200](short-period-minima.md) |
 | 7 | 5,348,360,272 | [All growth rates and all finite widths](period-seven.md) |
+| 8 | 426 | [Least odd base 2313](return-minima.md) |
+| 9 | 3,921 | [Least base 15718074 with growth one](return-minima.md) |
+| 10 | 13 | [A return gaining three digits](base13-one-run.md) |
 
 In [base 13](base13-one-run.md) four two-parameter families attain
 minimum period ten. In [base 197](base197-one-run.md) the $2^m$ codes

@@ -1,0 +1,37 @@
+{
+  "bases": [
+    146866329
+  ],
+  "declarations_checked": 2980,
+  "source_sha256": "b5e37e08d546d73d33f545b994e8f1d83b03bb13846720b681105c1d281029ae",
+  "export_sha256": "b767d5bf8ca93e0abfba9b10cb19a56cab640f5c904bd064bcb7d06747eb97bb",
+  "export": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+      "version": "4.35.0"
+    }
+  },
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "wrong_proof_rejected_by_both": "Catalogue.base146866329",
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164"
+  },
+  "seeds": {
+    "146866329": "19e40779e6d5ed33b7b0f032de7fc872edc1246fbd9a83e9ba98481bc8d5b3f8"
+  }
+}

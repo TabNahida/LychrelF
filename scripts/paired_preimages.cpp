@@ -232,7 +232,7 @@ struct Certificate {
         int bits_kept = 64-std::bit_width(row_bound);
         check(bits_kept>=32, "insufficient arithmetic range");
         vector<Nat> w(g.size(), Nat(1)<<(bits_kept-1)), y(g.size());
-        for (iterations=1; iterations<=1024; ++iterations) {
+        for (iterations=1; iterations<=2048; ++iterations) {
             Nat peak = 0;
             bool sufficient = true;
             for (Id i=0; i<g.size(); ++i) {
@@ -247,6 +247,15 @@ struct Certificate {
             }
             if (sufficient) return w;
             check(peak>0, "zero test vector");
+            // After power iteration, a few tiny coordinates can still
+            // violate the bound due to rounding. Lower only the offending
+            // entries, then test *all* rows again. Never accept a zero vector.
+            if (iterations>=1024) {
+                for (Id i=0; i<g.size(); ++i)
+                    if (Wide(y[i])*scale < Wide(target)*w[i])
+                        w[i] = Nat(Wide(y[i])*scale/target);
+                continue;
+            }
             int shift = int(std::bit_width(peak))-bits_kept;
             for (Id i=0; i<g.size(); ++i)
                 w[i] = shift>=0 ? y[i]>>shift : y[i]<<-shift;

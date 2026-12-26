@@ -11,8 +11,8 @@ $`L_b(D)=\Omega_b(\lambda^{D/2})`$. This holds at all sufficiently
 large lengths of either parity. Equivalently the same construction
 supplies at least order $X^{\log_b(\lambda)/2}$ such integers up
 to $X$, by using the largest fully included length. For example
-the exponents are greater than 0.8476 in base three and 0.7336 in
-base six. The counts allow trajectories to merge. The
+the exponents are greater than 0.8476 in base three, 0.8039 in base
+five and 0.7336 in base six. The counts allow trajectories to merge. The
 [orbit codes](ternary-lychrel.md#3-arbitrary-codes-and-distinct-forward-trajectories)
 address the separate requirement of never merging.
 
@@ -20,6 +20,7 @@ address the separate requirement of never merging.
 | ---: | ---: | ---: | ---: | --- | ---: | ---: |
 | 3 | 6.44 | 4 | 13 | 88, 89 | 1,339,753 | 4,092,480 |
 | 4 | 9.09 | 2 | 12 | 8, 9 | 581,074 | 1,775,308 |
+| 5 | 13.30 | 18 | 13 | 1,629 and 1,716 | 1,301,425 | 4,417,466 |
 | 6 | 13.86 | 1 | 12 | 110, 111 | 2,940,452 | 9,531,380 |
 | 8 | 23.10 | 3 | 12 | 8, 9 | 1,215,422 | 4,452,528 |
 | 9 | 27.37 | 2 | 11 | 104, 99 | 944,283 | 4,973,414 |
@@ -33,8 +34,9 @@ two](power-of-two-preimages.md) analyzes the window with no overflow.
 
 ## 1. A window ending in complementary sums
 
-Take the two certified starting parities for a successful orientation
-in the [paired period table](paired-periods.md). Use these primitive
+Use [quinary lines 1 and 2](quinary.md) for base five. For the other bases take
+the two starting parities in the [paired period table](paired-periods.md).
+Use the following
 overflow and carry strings, extended periodically, and the zero-based
 initial phase in the preceding table.
 
@@ -42,6 +44,7 @@ initial phase in the preceding table.
 | ---: | --- | --- |
 | 3 | 00111 | 11010 |
 | 4 | 001 | 001 |
+| 5 | 0010010101100100010111 | 0110010101011100010101 |
 | 6 | 01 | 10 |
 | 8 | 0001 | 0001 |
 | 9 | 00011 | 00001 |
@@ -55,8 +58,8 @@ period boundary, absorb all new pairs into $M$, keeping $k$ fixed.
 The core and ends can change with time. In all cases
 $`X\ne Y^*`$, where star is reversal. They exclude a palindrome even
 if every pair of the variable strip is changed. The
-[baseline certificates](../results/paired_periods.json) include
-all phases. Only their positive arithmetic identities are needed.
+[baseline certificates](../results/paired_periods.json) and the
+[quinary data](../results/quinary.json) determine all phases. Only their positive arithmetic identities are needed.
 
 During each of $m$ steps allow all $k$ pairs in the strip to change.
 Require the same ends and cores as the baseline at every time.
@@ -77,6 +80,11 @@ ordinary baseline for that time. All earlier words have the fixed
 mismatch, and the baseline is already proved to avoid palindromes
 forever. This proves the desired conclusion for every seed fitting
 the window.
+
+For example the four shortest nonempty quinary strips give 5, 29, 185 and
+1,241 starts, respectively, in **each** parity. After 13 additions all inserted
+pairs have sum four. One more addition merges them into the baseline.
+The inequality $13.3^5>5^8$ puts the exponent strictly above $4/5$.
 
 ## 2. Counting without duplication
 

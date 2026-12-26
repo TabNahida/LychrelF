@@ -11,7 +11,7 @@ Python modules remain available for comparison and for reproducing
 the earlier checkpoints. The older exploratory scripts in this archive
 include Python searches outside the current pipeline.
 
-Use Python 3.10 or later, GCC with OpenMP, the GMP C++ development
+Use Python 3.11 or later, GCC with OpenMP, the GMP C++ development
 headers and libraries, and [xmake](https://xmake.io/) 3.0 or later.
 The [build file](../xmake.lua) uses system libraries directly. On the reference
 64-bit Linux build each scanner digit fits in an unsigned long. Python uses
@@ -24,14 +24,15 @@ xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native
 ~~~
 
-The default release build puts 38 engines and two C++ tests in
+The default release build puts 63 engines and three C++ tests in
 `build/native`. For one engine use `xmake build native_scan`. To use
 a different output root, run `xmake f -o build/other`, rebuild and
 pass `--bin-dir build/other/native` to Python. With Clang installed the
 separate `wide_cuts` target builds the two extra-width variants needed
 for the largest single-run frontiers. They use Clang's unsigned
 `_BitInt` extension and run without OpenMP. They are optional for the
-default replay. Omitting `--bin-dir` from the Python commands builds
+default replay. For the original `replay_ordinary.py` commands only,
+omitting `--bin-dir` builds
 each needed binary separately in a temporary folder with g++. An
 explicit directory must already contain the requested programs. Rebuild
 after editing a native source or header.
@@ -40,6 +41,41 @@ If you extract the source ZIP inside another xmake project, pin the
 build to the extracted directory with `xmake f -P . -m release`,
 `xmake -P . -j4` and `xmake test -P .`. The archive's replay script
 does this automatically.
+
+## Additional searches and checks
+
+These programs use binaries built with xmake, by default in `build/native`.
+Try the [saved checks](commands.md) first. Run large searches and decimal
+proof generation separately to limit peak memory.
+
+| Topic | C++ programs | Check |
+|---|---|---|
+| [Least bases and censuses](return-minima.md) | `return_search`, `return_orbits` | Two carry solvers. Every deferred case must be resolved. Python recounts bases and middle digits and checks the integer identities step by step. |
+| [Return codes](return-codes.md) | `return_codes` | Rebuild useful states and extract loops. Python checks the meeting conditions using individual columns. |
+| [Decimal bounds](decimal-window.md) | `decimal_window`, `decimal_density`, `reduce_decimal_density`, `audit_decimal_window` | The last program uses integer arithmetic on prefixes to check every local inequality separately. |
+| [Base five](quinary.md) | `quinary_search`, `quinary_entrance`, `quinary_palindromes` | Enumerate exterior paths, solve for earlier centers and find palindromic predecessors. Python adds the witnesses forward and verifies every edge used in the palindrome count. |
+| [Paired growth](paired-short.md) | `paired_short`, `audit_paired_short`, `neutral_sieve`, `audit_neutral_sieve` | Compare two enumerations, check the full digits and [bound the density](neutral-sieve.md). |
+| [Several growing words](word-returns.md) | `word_returns`, `word_exterior`, `alternating_strips`, `temporal_center` | Check [minimum periods](word-exterior.md), [alternation](alternating-strips.md) and [joint carry patterns](neutral-windows.md). |
+| [Decimal end matches](decimal-ends.md) | `decimal_ends`, `audit_decimal_ends`, `decimal_ring`, `audit_decimal_ring`, `decimal_layers` | Check the 435-pair threshold, including the separate alternating period 32 and the 434-pair counterexample. |
+| [Decimal nines](maximal-repdigits.md) | `nines` | Compare the native digit stream with a packed-decimal Python calculation at each finite width. |
+| [Constant middle in base seven](seven-window.md) | `seven_layers` | Check the carry transitions used in the width bound. |
+
+```sh
+python3 -B -I scripts/return_seeds.py --search
+python3 -B -I scripts/return_minima.py --scan
+python3 -B -I scripts/return_ranges.py --scan
+python3 -B -I scripts/single_census.py --scan
+python3 -B -I scripts/return_nine.py --scan
+python3 -B -I scripts/return_codes.py --scan --jobs 1
+python3 -B -I scripts/decimal_bounds.py --density
+```
+
+Use `--lean` on each of the three seed batches and the [intersection construction](lychrel-intersection.md)
+to regenerate proofs and check them with two kernels. The codes have
+a separate `return_proofs.py`. For decimal work, `--density` checks the
+stored certificate. The larger `--rebuild` and `--window` runs regenerate
+the frequency and window certificates respectively. These checks are
+independent of the original default replay groups.
 
 ## Search
 

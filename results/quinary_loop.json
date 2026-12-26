@@ -1,0 +1,231 @@
+{
+  "base": 5,
+  "period": 22,
+  "length": 1622,
+  "insertion": 389,
+  "loop": 726,
+  "first_different_low_pair": 460,
+  "phases": [
+    {
+      "phase": 0,
+      "length": 1622,
+      "rate": 1,
+      "outer": [
+        -1,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 1,
+      "length": 1622,
+      "rate": 1,
+      "outer": [
+        -1,
+        1
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 2,
+      "length": 1622,
+      "rate": 5,
+      "outer": [
+        2,
+        1
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 3,
+      "length": 1623,
+      "rate": 1,
+      "outer": [
+        -1,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 4,
+      "length": 1623,
+      "rate": 1,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 5,
+      "length": 1623,
+      "rate": 5,
+      "outer": [
+        2,
+        0
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 6,
+      "length": 1624,
+      "rate": 1,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 7,
+      "length": 1624,
+      "rate": 5,
+      "outer": [
+        3,
+        0
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 8,
+      "length": 1625,
+      "rate": 1,
+      "outer": [
+        -1,
+        0
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 9,
+      "length": 1625,
+      "rate": 5,
+      "outer": [
+        4,
+        1
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 10,
+      "length": 1626,
+      "rate": 5,
+      "outer": [
+        0,
+        0
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 11,
+      "length": 1627,
+      "rate": 1,
+      "outer": [
+        -1,
+        1
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 12,
+      "length": 1627,
+      "rate": 1,
+      "outer": [
+        0,
+        0
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 13,
+      "length": 1627,
+      "rate": 5,
+      "outer": [
+        1,
+        0
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 14,
+      "length": 1628,
+      "rate": 1,
+      "outer": [
+        0,
+        0
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 15,
+      "length": 1628,
+      "rate": 1,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 16,
+      "length": 1628,
+      "rate": 1,
+      "outer": [
+        -1,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 17,
+      "length": 1628,
+      "rate": 5,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 18,
+      "length": 1629,
+      "rate": 1,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 19,
+      "length": 1629,
+      "rate": 5,
+      "outer": [
+        0,
+        0
+      ],
+      "carry": 1
+    },
+    {
+      "phase": 20,
+      "length": 1630,
+      "rate": 5,
+      "outer": [
+        0,
+        1
+      ],
+      "carry": 0
+    },
+    {
+      "phase": 21,
+      "length": 1631,
+      "rate": 5,
+      "outer": [
+        4,
+        0
+      ],
+      "carry": 1
+    }
+  ],
+  "loop_sha256": "08b82d5e33ae45aab68b04a7afa69f6f12beb4f5492850a60223e0cc54c1ed25"
+}

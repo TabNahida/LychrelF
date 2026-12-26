@@ -1,0 +1,114 @@
+{
+  "sources": {
+    "CodedLychrel": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "EndpointGrowth": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "DyadicGrowth": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "Ordinary": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "MiddleDigits": "3c50714539aa5c3837ad3b5da8a6f2dfeee081a9f0fad71adc590eb246d11e36",
+    "MiddleFlat": "87c9ee4b2351148a1c97a9f72a70796efa163f11e6a8aa5aeae7a876f874b78b",
+    "MiddleGrowth": "c0f4939db72f5a078cd62d8864a421e59988644d91d257dda409ba3be3c2b37e",
+    "MiddleDefect": "3586e74f4f818988fa7ae7eaf349ccef8f13b4af915d02a3fe50234b4f72e799",
+    "MiddleBound": "72354c8815e1b6d7d313b39589dde309a56598b5872a1df414736462ca0484cd",
+    "MaximumWord": "5a121c2803480c4380231f596c82dc3109e8cfe2308bf24e769089a61f0981c0",
+    "MaximumFactor": "bf58785389e71b9e438faae31b8d1bc1a0c4ebfc1051e8521b7ec6c87bf9d92d",
+    "MaximumTime": "9e8492ff5ca546b6bb5c499b11f3c1a054ee7924761dd35131369cda312ff060",
+    "MaximumSplit": "1976ce2c2f54b7ddce95966b9d88481833fa0e3e9c8cdaab7b41d50a14ed4acc",
+    "MaximumCross": "af4db1281c59503df0cd4903d23bd31a05d4534c0b5fb35a5cb12f0de2194949",
+    "GuardColumns": "59a8723d1b1f1bbb1f51919a1707170a5262ab9aca6a245affe20da8f9f828d7",
+    "GuardStep": "f5510d1b117bd6bb3febb12216da44bbdf6a0361b683abc77c45afa9d7389e1d",
+    "GuardReference": "df2c72464af71a0cdb175a8c1c308875769863044657e7841e55f1b57b9c7cfa",
+    "GuardTime": "253e7982126d542ef910c086b426971e4a975baf4d8626594f9f11f0d327f4e2",
+    "GuardFirst": "83251b42430629bb3cabd31535fb5d72002bbca03b5ed6a2a2d4adc98e1d10f0",
+    "MarkerHit": "4da2430084ffb397884c5f2a70a5addc29878f798c8cf0597348deffab393c36",
+    "MarkerBand": "e09559d1ff29623a4b535025915cafc32fa74c69d77de9e75e455f7c18ec4bea",
+    "MarkerBudget": "0aaabd1fec301d8788880b8528a6932365087d00c32e61fda1e64c6a15692e8f",
+    "MarkerRun": "bee088976f294a7a634ecdaa66ba198580302d23b62c759cb8df818bfd1aa998",
+    "MarkerBinary": "19987587dea158cda2e02d6d14c23e7035bae60e5b40969e4429dadc7206fead",
+    "MarkerStrip": "9656802ea8f504f6dd76b9614ef761aad56c588718b839eca23eff61b57fa2ba",
+    "MarkerCount": "4a91e599d9c1c60f4f05fc68580d86d37dd8e5e3b404b59c94c5ff507e42debc",
+    "MarkerBound": "e50cec418b16e92a6a79b3d5c20770b39c513d811da2e0e5a966d5a91eecc0a3",
+    "MarkerPattern": "c93676faedd1276b0d08ae2ed9fabc9d2cd572894e5e05f314cfda93af034200",
+    "Markers": "91c248b24bf7701a8d8c27aaf9c17e3c5841efd4bc09a6149c2e7bfe4b6b9702"
+  },
+  "automaton_checks": 420,
+  "planted": 672,
+  "witnesses": [
+    {
+      "base": 2,
+      "digits": 14,
+      "steps": 1,
+      "total": 8192,
+      "with_marker": 4
+    },
+    {
+      "base": 2,
+      "digits": 17,
+      "steps": 1,
+      "total": 65536,
+      "with_marker": 64
+    },
+    {
+      "base": 2,
+      "digits": 20,
+      "steps": 1,
+      "total": 524288,
+      "with_marker": 1024
+    },
+    {
+      "base": 2,
+      "digits": 20,
+      "steps": 2,
+      "total": 524288,
+      "with_marker": 8
+    },
+    {
+      "base": 2,
+      "digits": 23,
+      "steps": 2,
+      "total": 4194304,
+      "with_marker": 128
+    },
+    {
+      "base": 3,
+      "digits": 12,
+      "steps": 1,
+      "total": 354294,
+      "with_marker": 702
+    },
+    {
+      "base": 3,
+      "digits": 13,
+      "steps": 1,
+      "total": 1062882,
+      "with_marker": 2106
+    },
+    {
+      "base": 3,
+      "digits": 14,
+      "steps": 1,
+      "total": 3188646,
+      "with_marker": 10530
+    },
+    {
+      "base": 3,
+      "digits": 14,
+      "steps": 2,
+      "total": 3188646,
+      "with_marker": 2106
+    },
+    {
+      "base": 3,
+      "digits": 15,
+      "steps": 2,
+      "total": 9565938,
+      "with_marker": 6318
+    },
+    {
+      "base": 4,
+      "digits": 12,
+      "steps": 1,
+      "total": 12582912,
+      "with_marker": 13824
+    }
+  ]
+}

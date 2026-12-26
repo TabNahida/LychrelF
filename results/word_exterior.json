@@ -1,0 +1,4189 @@
+{
+  "scope": "Any number of nonempty growing words with arbitrary finite separators",
+  "schedules": 17980,
+  "vertices": 20461833,
+  "edges": 20454655,
+  "tree_checks": 91,
+  "tree_vertices": 4784733,
+  "bases": [
+    {
+      "base": 3,
+      "through": 29,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 6,
+          "edges": 5
+        },
+        {
+          "period": 4,
+          "schedules": 1,
+          "vertices": 4,
+          "edges": 3
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 144,
+          "edges": 148
+        },
+        {
+          "period": 6,
+          "schedules": 2,
+          "vertices": 12,
+          "edges": 10
+        },
+        {
+          "period": 7,
+          "schedules": 3,
+          "vertices": 25,
+          "edges": 22
+        },
+        {
+          "period": 8,
+          "schedules": 3,
+          "vertices": 308,
+          "edges": 310
+        },
+        {
+          "period": 9,
+          "schedules": 5,
+          "vertices": 76,
+          "edges": 71
+        },
+        {
+          "period": 10,
+          "schedules": 7,
+          "vertices": 933,
+          "edges": 934
+        },
+        {
+          "period": 11,
+          "schedules": 7,
+          "vertices": 31,
+          "edges": 24
+        },
+        {
+          "period": 12,
+          "schedules": 12,
+          "vertices": 101,
+          "edges": 89
+        },
+        {
+          "period": 13,
+          "schedules": 13,
+          "vertices": 370,
+          "edges": 357
+        },
+        {
+          "period": 14,
+          "schedules": 22,
+          "vertices": 179,
+          "edges": 157
+        },
+        {
+          "period": 15,
+          "schedules": 28,
+          "vertices": 6502,
+          "edges": 6486
+        },
+        {
+          "period": 16,
+          "schedules": 39,
+          "vertices": 4661,
+          "edges": 4629
+        },
+        {
+          "period": 17,
+          "schedules": 52,
+          "vertices": 1244,
+          "edges": 1192
+        },
+        {
+          "period": 18,
+          "schedules": 76,
+          "vertices": 1619,
+          "edges": 1543
+        },
+        {
+          "period": 19,
+          "schedules": 104,
+          "vertices": 746,
+          "edges": 642
+        },
+        {
+          "period": 20,
+          "schedules": 149,
+          "vertices": 580642,
+          "edges": 581181
+        },
+        {
+          "period": 21,
+          "schedules": 211,
+          "vertices": 5406,
+          "edges": 5195
+        },
+        {
+          "period": 22,
+          "schedules": 298,
+          "vertices": 5797,
+          "edges": 5499
+        },
+        {
+          "period": 23,
+          "schedules": 420,
+          "vertices": 5422,
+          "edges": 5002
+        },
+        {
+          "period": 24,
+          "schedules": 608,
+          "vertices": 43091,
+          "edges": 42494
+        },
+        {
+          "period": 25,
+          "schedules": 858,
+          "vertices": 860763,
+          "edges": 860091
+        },
+        {
+          "period": 26,
+          "schedules": 1238,
+          "vertices": 3621693,
+          "edges": 3620879
+        },
+        {
+          "period": 27,
+          "schedules": 1765,
+          "vertices": 277657,
+          "edges": 275892
+        },
+        {
+          "period": 28,
+          "schedules": 2548,
+          "vertices": 5290125,
+          "edges": 5288749
+        },
+        {
+          "period": 29,
+          "schedules": 3645,
+          "vertices": 79650,
+          "edges": 76005
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "00111",
+          "00101"
+        ],
+        [
+          "00111",
+          "01101"
+        ],
+        [
+          "0011100111",
+          "0010100101"
+        ],
+        [
+          "0011100111",
+          "0110101101"
+        ],
+        [
+          "001110011100111",
+          "001010010100101"
+        ],
+        [
+          "001110011100111",
+          "011010110101101"
+        ],
+        [
+          "00111001110011100111",
+          "00101001010010100101"
+        ],
+        [
+          "00111001110011100111",
+          "00101001010010101101"
+        ],
+        [
+          "00111001110011100111",
+          "01101011010110101101"
+        ],
+        [
+          "0011100111001110011100111",
+          "0010100101001010010100101"
+        ],
+        [
+          "0011100111001110011100111",
+          "0110101101011010110101101"
+        ],
+        [
+          "00111011",
+          "01101001"
+        ],
+        [
+          "0011101100111011",
+          "0110100101101001"
+        ],
+        [
+          "001110110011101100111011",
+          "011010010110100101101001"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "0011100111",
+          "carries": "0010100101",
+          "odd": 0,
+          "levels": [
+            1,
+            3,
+            5,
+            25,
+            15,
+            17,
+            38,
+            48,
+            57,
+            55,
+            76,
+            124,
+            158,
+            170,
+            189,
+            155,
+            158,
+            142,
+            102,
+            97,
+            93,
+            140,
+            213,
+            194,
+            154,
+            112,
+            119,
+            78,
+            48,
+            31,
+            17,
+            14,
+            8,
+            2
+          ],
+          "caps": {},
+          "vertices": 2858,
+          "edges": 2926
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0010100101",
+          "odd": 1,
+          "levels": [
+            1,
+            3,
+            5,
+            25,
+            15,
+            17,
+            38,
+            48,
+            57,
+            55,
+            76,
+            124,
+            158,
+            170,
+            189,
+            155,
+            158,
+            142,
+            102,
+            97,
+            93,
+            140,
+            213,
+            194,
+            154,
+            112,
+            119,
+            78,
+            48,
+            31,
+            17,
+            14,
+            8,
+            2
+          ],
+          "caps": {},
+          "vertices": 2858,
+          "edges": 2926
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0110101101",
+          "odd": 0,
+          "levels": [
+            1,
+            5,
+            4
+          ],
+          "caps": {},
+          "vertices": 10,
+          "edges": 10
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0110101101",
+          "odd": 1,
+          "levels": [
+            1,
+            5,
+            4
+          ],
+          "caps": {},
+          "vertices": 10,
+          "edges": 10
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "11010110101101011010",
+          "odd": 0,
+          "levels": [
+            1,
+            15,
+            69,
+            993,
+            1953,
+            1515,
+            1532,
+            2174,
+            5741,
+            8541,
+            7166,
+            7248,
+            9656,
+            11732,
+            24697,
+            38051,
+            44372,
+            37456,
+            28628,
+            33559,
+            39981,
+            46666,
+            62817,
+            66200,
+            74276,
+            85550,
+            81559,
+            78436,
+            76216,
+            66579,
+            76787,
+            83354,
+            85134,
+            96210,
+            89268,
+            80528,
+            88548
+          ],
+          "caps": {
+            "36": 2
+          }
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "11010110101101011010",
+          "odd": 1,
+          "levels": [
+            1,
+            15,
+            69,
+            993,
+            1953,
+            1515,
+            1532,
+            2174,
+            5741,
+            8541,
+            7166,
+            7248,
+            9656,
+            11732,
+            24697,
+            38051,
+            44372,
+            37456,
+            28628,
+            33559,
+            39981,
+            46666,
+            62817,
+            66200,
+            74276,
+            85550,
+            81559,
+            78436,
+            76216,
+            66579,
+            76787,
+            83354,
+            85134,
+            96210,
+            89268,
+            80528,
+            88548
+          ],
+          "caps": {
+            "36": 2
+          }
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "odd": 0,
+          "levels": [
+            1,
+            23,
+            112,
+            1115,
+            2146,
+            2243,
+            2019,
+            1617,
+            1479,
+            3276,
+            2990,
+            2988,
+            3045,
+            1976,
+            1604,
+            896,
+            688,
+            421,
+            341,
+            121,
+            40,
+            36
+          ],
+          "caps": {},
+          "vertices": 29177,
+          "edges": 29209
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "odd": 1,
+          "levels": [
+            1,
+            19,
+            95,
+            1250,
+            2103,
+            2608,
+            1661,
+            1382,
+            3004,
+            3500,
+            3401,
+            3504,
+            2601,
+            1753,
+            1517,
+            1196,
+            471,
+            312,
+            233,
+            9,
+            49
+          ],
+          "caps": {},
+          "vertices": 30669,
+          "edges": 30699
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "odd": 0,
+          "levels": [
+            1,
+            35,
+            68,
+            42,
+            6
+          ],
+          "caps": {},
+          "vertices": 152,
+          "edges": 152
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "odd": 1,
+          "levels": [
+            1,
+            35,
+            68,
+            42,
+            6
+          ],
+          "caps": {},
+          "vertices": 152,
+          "edges": 152
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "odd": 0,
+          "levels": [
+            1,
+            13,
+            96,
+            652,
+            1343,
+            1472,
+            1244,
+            884,
+            614,
+            374,
+            232,
+            214,
+            53,
+            113,
+            140,
+            124,
+            85,
+            218,
+            352,
+            249,
+            105,
+            33,
+            34,
+            9,
+            1
+          ],
+          "caps": {},
+          "vertices": 8655,
+          "edges": 8655
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "odd": 1,
+          "levels": [
+            1,
+            13,
+            96,
+            652,
+            1343,
+            1472,
+            1244,
+            884,
+            614,
+            374,
+            232,
+            214,
+            53,
+            113,
+            140,
+            124,
+            85,
+            218,
+            352,
+            249,
+            105,
+            33,
+            34,
+            9,
+            1
+          ],
+          "caps": {},
+          "vertices": 8655,
+          "edges": 8655
+        }
+      ],
+      "triples": {
+        "0011100111001110011100111": 360,
+        "001110110011101100111011": 576
+      },
+      "seams": [
+        {
+          "schedule": "00111",
+          "carries": "00101",
+          "slope": 1,
+          "modes": "OOLHH",
+          "levels": [
+            1,
+            1
+          ]
+        },
+        {
+          "schedule": "00111",
+          "carries": "01101",
+          "slope": 1,
+          "modes": "OOLHH",
+          "levels": [
+            1,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0010100101",
+          "slope": 1,
+          "modes": "OOLHHOOHHH",
+          "levels": [
+            1,
+            2
+          ]
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0010100101",
+          "slope": 2,
+          "modes": "OOLHLOOHHH",
+          "levels": [
+            1,
+            2,
+            10,
+            23,
+            34,
+            28,
+            49
+          ]
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0110101101",
+          "slope": 1,
+          "modes": "OOLHHOOHHH",
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "schedule": "0011100111",
+          "carries": "0110101101",
+          "slope": 2,
+          "modes": "OOLHLOOHHH",
+          "levels": [
+            1,
+            3,
+            16,
+            3
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "001010010100101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "001010010100101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHH",
+          "levels": [
+            1,
+            3,
+            22,
+            39,
+            75,
+            28,
+            71
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "001010010100101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHH",
+          "levels": [
+            1,
+            5,
+            37,
+            98,
+            194,
+            91,
+            75,
+            135,
+            274,
+            71
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "001010010100101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHH",
+          "levels": [
+            1,
+            7,
+            49,
+            486,
+            1038,
+            1112,
+            881,
+            332,
+            368,
+            720,
+            190
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "011010110101101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "011010110101101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHH",
+          "levels": [
+            1,
+            3,
+            18
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "011010110101101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHH",
+          "levels": [
+            1,
+            11,
+            71,
+            24
+          ]
+        },
+        {
+          "schedule": "001110011100111",
+          "carries": "011010110101101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHH",
+          "levels": [
+            1,
+            26,
+            254,
+            146
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010100101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010100101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            4,
+            45,
+            55,
+            156,
+            28,
+            91
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010100101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHHOOHHH",
+          "levels": [
+            1,
+            7,
+            84,
+            143,
+            322,
+            173,
+            199,
+            334,
+            394,
+            636,
+            374,
+            714,
+            202,
+            353
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010100101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHHOOHHH",
+          "levels": [
+            1,
+            11,
+            116,
+            802,
+            2003,
+            2009,
+            1161,
+            1019,
+            1779,
+            1696,
+            715
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010100101",
+          "slope": 5,
+          "modes": "OOLHLOOHLHOOLHLOOHHH",
+          "levels": [
+            1,
+            11,
+            196,
+            2126,
+            6677,
+            7430,
+            9204,
+            11805,
+            16993,
+            17741,
+            5933,
+            6289,
+            3906
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            5,
+            23,
+            4
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            5,
+            132,
+            157,
+            192
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHHOOHHH",
+          "levels": [
+            1,
+            9,
+            199,
+            472,
+            1283,
+            125,
+            116,
+            212
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHHOOHHH",
+          "levels": [
+            1,
+            15,
+            173,
+            1687,
+            3452,
+            2478,
+            989,
+            1817,
+            1735,
+            2554,
+            6783,
+            834,
+            923,
+            126
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "00101001010010101101",
+          "slope": 5,
+          "modes": "OOLHLOOHLHOOLHLOOHHH",
+          "levels": [
+            1,
+            15,
+            272,
+            2799,
+            12825,
+            15656,
+            12085,
+            10177,
+            5027,
+            13263,
+            10565,
+            12528,
+            9648,
+            10237,
+            16003,
+            7740,
+            8312,
+            17237,
+            7572,
+            9196,
+            8026,
+            5774,
+            3632,
+            2437,
+            1032,
+            254
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3,
+            18
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHHOOHHH",
+          "levels": [
+            1,
+            11,
+            77,
+            21
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHHOOHHH",
+          "levels": [
+            1,
+            35,
+            386,
+            131
+          ]
+        },
+        {
+          "schedule": "00111001110011100111",
+          "carries": "01101011010110101101",
+          "slope": 5,
+          "modes": "OOLHLOOHLHOOLHLOOHHH",
+          "levels": [
+            1,
+            35,
+            984,
+            1240,
+            138
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0010100101001010010100101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            5
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0010100101001010010100101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            5,
+            90,
+            71,
+            320,
+            28,
+            111
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0010100101001010010100101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            9,
+            175,
+            196,
+            578,
+            377,
+            583,
+            1676,
+            1563,
+            5004,
+            810
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0010100101001010010100101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHHOOHHHOOHHH",
+          "levels": [
+            1,
+            15,
+            238,
+            1228,
+            3926,
+            3628,
+            2045,
+            3505,
+            4987,
+            3314,
+            336
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0010100101001010010100101",
+          "slope": 5,
+          "modes": "OOLHLOOHLHOOLHLOOHHHOOHHH",
+          "levels": [
+            1,
+            15,
+            400,
+            4033,
+            11792,
+            13119,
+            17254,
+            31878,
+            46622,
+            39731,
+            12577,
+            5690
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0110101101011010110101101",
+          "slope": 1,
+          "modes": "OOLHHOOHHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0110101101011010110101101",
+          "slope": 2,
+          "modes": "OOLHLOOHHHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            3,
+            18
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0110101101011010110101101",
+          "slope": 3,
+          "modes": "OOLHLOOHLHOOHHHOOHHHOOHHH",
+          "levels": [
+            1,
+            11,
+            77,
+            21
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0110101101011010110101101",
+          "slope": 4,
+          "modes": "OOLHLOOHLHOOLHHOOHHHOOHHH",
+          "levels": [
+            1,
+            35,
+            404,
+            128
+          ]
+        },
+        {
+          "schedule": "0011100111001110011100111",
+          "carries": "0110101101011010110101101",
+          "slope": 5,
+          "modes": "OOLHLOOHLHOOLHLOOHHHOOHHH",
+          "levels": [
+            1,
+            35,
+            1086,
+            1312,
+            138
+          ]
+        },
+        {
+          "schedule": "00111011",
+          "carries": "01101001",
+          "slope": 1,
+          "modes": "OOLHHOHH",
+          "levels": [
+            1,
+            2,
+            10,
+            20,
+            20,
+            16,
+            25,
+            15,
+            7,
+            6,
+            8,
+            3
+          ]
+        },
+        {
+          "schedule": "00111011",
+          "carries": "01101001",
+          "slope": 2,
+          "modes": "OOLHLOHH",
+          "levels": [
+            1,
+            2,
+            14,
+            20,
+            22,
+            10,
+            8,
+            4,
+            14,
+            9,
+            3,
+            8,
+            4
+          ]
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "slope": 1,
+          "modes": "OOLHHOHHOOHHHOHH",
+          "levels": [
+            1,
+            4,
+            33,
+            94,
+            54,
+            51
+          ]
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "slope": 2,
+          "modes": "OOLHLOHHOOHHHOHH",
+          "levels": [
+            1,
+            4,
+            60,
+            252,
+            473,
+            427,
+            517,
+            492,
+            355,
+            367,
+            534,
+            603,
+            1233,
+            897,
+            633,
+            403,
+            244,
+            173,
+            249,
+            227,
+            204,
+            35
+          ]
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "slope": 3,
+          "modes": "OOLHLOHLOOHHHOHH",
+          "levels": [
+            1,
+            9,
+            66,
+            490,
+            1368,
+            1184,
+            746,
+            1706,
+            2485,
+            2762,
+            2065,
+            1003,
+            675,
+            381,
+            82
+          ]
+        },
+        {
+          "schedule": "0011101100111011",
+          "carries": "0110100101101001",
+          "slope": 4,
+          "modes": "OOLHLOHLOOHLHOHH",
+          "levels": [
+            1,
+            17,
+            206,
+            1462,
+            5506,
+            8372,
+            6826,
+            5585,
+            6665,
+            4291,
+            7354,
+            5521,
+            3853,
+            4005,
+            2625,
+            3211,
+            4131,
+            7415,
+            6536,
+            8044,
+            6692,
+            4149,
+            2786,
+            985,
+            578,
+            378,
+            1125,
+            808
+          ]
+        },
+        {
+          "schedule": "001110110011101100111011",
+          "carries": "011010010110100101101001",
+          "slope": 1,
+          "modes": "OOLHHOHHOOHHHOHHOOHHHOHH",
+          "levels": [
+            1,
+            6,
+            78,
+            280,
+            105,
+            75
+          ]
+        },
+        {
+          "schedule": "001110110011101100111011",
+          "carries": "011010010110100101101001",
+          "slope": 2,
+          "modes": "OOLHLOHHOOHHHOHHOOHHHOHH",
+          "levels": [
+            1,
+            6,
+            170,
+            1224,
+            2948,
+            1465,
+            2573,
+            8390,
+            5239,
+            5084,
+            9228,
+            17458,
+            19526,
+            24405,
+            23902,
+            23475,
+            20002,
+            9094,
+            5113,
+            2443,
+            1473,
+            618,
+            78
+          ]
+        },
+        {
+          "schedule": "001110110011101100111011",
+          "carries": "011010010110100101101001",
+          "slope": 3,
+          "modes": "OOLHLOHLOOHHHOHHOOHHHOHH",
+          "levels": [
+            1,
+            13,
+            178,
+            2548,
+            9416,
+            12383,
+            11814,
+            12605,
+            4060,
+            955,
+            24,
+            28
+          ]
+        },
+        {
+          "schedule": "001110110011101100111011",
+          "carries": "011010010110100101101001",
+          "slope": 4,
+          "modes": "OOLHLOHLOOHLHOHHOOHHHOHH",
+          "levels": [
+            1,
+            29,
+            786,
+            10533,
+            44482,
+            56296,
+            53770,
+            76051,
+            55946,
+            124555,
+            210154,
+            218911,
+            176493,
+            175765,
+            151525,
+            165092,
+            95659,
+            87139,
+            60622,
+            47208,
+            47710,
+            26507,
+            12333,
+            2806,
+            1290
+          ]
+        },
+        {
+          "schedule": "001110110011101100111011",
+          "carries": "011010010110100101101001",
+          "slope": 5,
+          "modes": "OOLHLOHLOOHLHOLHOOHHHOHH",
+          "levels": [
+            1,
+            59,
+            1020,
+            22278,
+            138485,
+            288983,
+            332085,
+            229825,
+            235912,
+            263075,
+            161479,
+            110864,
+            70822,
+            64252,
+            13874,
+            1748,
+            700
+          ]
+        }
+      ],
+      "attainable": [
+        20
+      ]
+    },
+    {
+      "base": 4,
+      "through": 5,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 2,
+          "vertices": 15,
+          "edges": 15
+        },
+        {
+          "period": 4,
+          "schedules": 1,
+          "vertices": 3,
+          "edges": 2
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 223,
+          "edges": 229
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "001",
+          "001"
+        ],
+        [
+          "001",
+          "011"
+        ]
+      ],
+      "moving": [],
+      "centers": [],
+      "seams": [],
+      "attainable": []
+    },
+    {
+      "base": 5,
+      "through": 21,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 8,
+          "edges": 7
+        },
+        {
+          "period": 4,
+          "schedules": 1,
+          "vertices": 7,
+          "edges": 6
+        },
+        {
+          "period": 5,
+          "schedules": 1,
+          "vertices": 238,
+          "edges": 252
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 20,
+          "edges": 17
+        },
+        {
+          "period": 7,
+          "schedules": 2,
+          "vertices": 60,
+          "edges": 58
+        },
+        {
+          "period": 8,
+          "schedules": 5,
+          "vertices": 861,
+          "edges": 859
+        },
+        {
+          "period": 9,
+          "schedules": 5,
+          "vertices": 68,
+          "edges": 63
+        },
+        {
+          "period": 10,
+          "schedules": 9,
+          "vertices": 9451,
+          "edges": 9537
+        },
+        {
+          "period": 11,
+          "schedules": 9,
+          "vertices": 1802,
+          "edges": 1799
+        },
+        {
+          "period": 12,
+          "schedules": 19,
+          "vertices": 296,
+          "edges": 277
+        },
+        {
+          "period": 13,
+          "schedules": 19,
+          "vertices": 355,
+          "edges": 336
+        },
+        {
+          "period": 14,
+          "schedules": 34,
+          "vertices": 1869,
+          "edges": 1835
+        },
+        {
+          "period": 15,
+          "schedules": 42,
+          "vertices": 42919,
+          "edges": 42928
+        },
+        {
+          "period": 16,
+          "schedules": 70,
+          "vertices": 56172,
+          "edges": 56105
+        },
+        {
+          "period": 17,
+          "schedules": 87,
+          "vertices": 111359,
+          "edges": 111280
+        },
+        {
+          "period": 18,
+          "schedules": 144,
+          "vertices": 34581,
+          "edges": 34437
+        },
+        {
+          "period": 19,
+          "schedules": 188,
+          "vertices": 1431,
+          "edges": 1243
+        },
+        {
+          "period": 20,
+          "schedules": 301,
+          "vertices": 1621002,
+          "edges": 1621192
+        },
+        {
+          "period": 21,
+          "schedules": 411,
+          "vertices": 12598,
+          "edges": 12187
+        }
+      ],
+      "alternating_handled_separately": true,
+      "stationary": [
+        [
+          "00011100110010011",
+          "00101010010101101"
+        ],
+        [
+          "00100101",
+          "00101011"
+        ],
+        [
+          "0010010100100101",
+          "0010101100101011"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "00011100110010011",
+          "carries": "00101010010101101",
+          "odd": 0,
+          "levels": [
+            1,
+            22,
+            33,
+            132,
+            355,
+            212,
+            97,
+            130,
+            78,
+            53,
+            46,
+            47,
+            30
+          ],
+          "caps": {},
+          "vertices": 1236,
+          "edges": 1236
+        },
+        {
+          "schedule": "00011100110010011",
+          "carries": "00101010010101101",
+          "odd": 1,
+          "levels": [
+            1,
+            12,
+            30,
+            187,
+            329,
+            198,
+            86,
+            95,
+            61,
+            126,
+            40,
+            93
+          ],
+          "caps": {},
+          "vertices": 1258,
+          "edges": 1258
+        },
+        {
+          "schedule": "0010010100100101",
+          "carries": "0010101100101011",
+          "odd": 0,
+          "levels": [
+            1,
+            19,
+            47,
+            49,
+            11
+          ],
+          "caps": {},
+          "vertices": 127,
+          "edges": 127
+        },
+        {
+          "schedule": "0010010100100101",
+          "carries": "0010101100101011",
+          "odd": 1,
+          "levels": [
+            1,
+            19,
+            47,
+            49,
+            11
+          ],
+          "caps": {},
+          "vertices": 127,
+          "edges": 127
+        }
+      ],
+      "seams": [
+        {
+          "schedule": "00011100110010011",
+          "carries": "00101010010101101",
+          "slope": 1,
+          "modes": "OOOLHHOOHHOOHOOHH",
+          "levels": [
+            1,
+            9,
+            44,
+            19,
+            7,
+            4
+          ]
+        },
+        {
+          "schedule": "00011100110010011",
+          "carries": "00101010010101101",
+          "slope": 2,
+          "modes": "OOOLLHOOHHOOHOOHH",
+          "levels": [
+            1,
+            9,
+            265,
+            232,
+            8
+          ]
+        },
+        {
+          "schedule": "00011100110010011",
+          "carries": "00101010010101101",
+          "slope": 3,
+          "modes": "OOOLLLOOHHOOHOOHH",
+          "levels": [
+            1,
+            9,
+            240,
+            792,
+            1076,
+            602,
+            423,
+            103
+          ]
+        },
+        {
+          "schedule": "00100101",
+          "carries": "00101011",
+          "slope": 1,
+          "modes": "OOLOOHOH",
+          "levels": [
+            1,
+            5,
+            10
+          ]
+        },
+        {
+          "schedule": "0010010100100101",
+          "carries": "0010101100101011",
+          "slope": 1,
+          "modes": "OOLOOHOHOOHOOHOH",
+          "levels": [
+            1,
+            10,
+            16
+          ]
+        },
+        {
+          "schedule": "0010010100100101",
+          "carries": "0010101100101011",
+          "slope": 2,
+          "modes": "OOLOOLOHOOHOOHOH",
+          "levels": [
+            1,
+            26,
+            59,
+            78,
+            43,
+            17
+          ]
+        }
+      ],
+      "attainable": []
+    },
+    {
+      "base": 6,
+      "through": 11,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 2,
+          "edges": 1
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 24,
+          "edges": 26
+        },
+        {
+          "period": 5,
+          "schedules": 1,
+          "vertices": 75,
+          "edges": 75
+        },
+        {
+          "period": 6,
+          "schedules": 5,
+          "vertices": 1811,
+          "edges": 1934
+        },
+        {
+          "period": 7,
+          "schedules": 2,
+          "vertices": 35,
+          "edges": 33
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 220,
+          "edges": 218
+        },
+        {
+          "period": 9,
+          "schedules": 6,
+          "vertices": 30,
+          "edges": 24
+        },
+        {
+          "period": 10,
+          "schedules": 10,
+          "vertices": 1561,
+          "edges": 1554
+        },
+        {
+          "period": 11,
+          "schedules": 10,
+          "vertices": 46,
+          "edges": 36
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "0101",
+          "0101"
+        ],
+        [
+          "010101",
+          "001011"
+        ],
+        [
+          "010101",
+          "010101"
+        ],
+        [
+          "01010101",
+          "01010101"
+        ],
+        [
+          "0101010101",
+          "0101010101"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 0,
+          "levels": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 6,
+          "edges": 9
+        },
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 1,
+          "levels": [
+            1,
+            2,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 6,
+          "edges": 9
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "odd": 0,
+          "levels": [
+            1,
+            8,
+            6,
+            5,
+            10,
+            8,
+            4,
+            8,
+            6,
+            6,
+            10,
+            8,
+            4
+          ],
+          "caps": {},
+          "vertices": 84,
+          "edges": 126
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "odd": 1,
+          "levels": [
+            1,
+            8,
+            6,
+            5,
+            10,
+            8,
+            4,
+            8,
+            6,
+            6,
+            10,
+            8,
+            4
+          ],
+          "caps": {},
+          "vertices": 84,
+          "edges": 126
+        }
+      ],
+      "second_strip": {
+        "pattern": "OLOHOHOHOH",
+        "carries": "0101010101",
+        "vertices": 17759,
+        "edges": 17880,
+        "possible_lengths": [
+          1,
+          2,
+          3
+        ],
+        "loops": [
+          "0010101101",
+          "0100101011",
+          "0101010101",
+          "1010110100",
+          "1011010010",
+          "1101001010"
+        ]
+      },
+      "seams": [
+        {
+          "schedule": "010101",
+          "carries": "001011",
+          "slope": 1,
+          "modes": "OLOHOH",
+          "levels": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "schedule": "010101",
+          "carries": "010101",
+          "slope": 1,
+          "modes": "OLOHOH",
+          "levels": [
+            1,
+            3,
+            8,
+            11,
+            2
+          ]
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "slope": 1,
+          "modes": "OLOHOHOH",
+          "levels": [
+            1,
+            4,
+            18,
+            58,
+            81,
+            20,
+            68,
+            146,
+            186,
+            131,
+            86,
+            46,
+            81,
+            63,
+            3
+          ]
+        }
+      ],
+      "attainable": []
+    },
+    {
+      "base": 7,
+      "through": 21,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 25,
+          "edges": 25
+        },
+        {
+          "period": 4,
+          "schedules": 1,
+          "vertices": 9,
+          "edges": 8
+        },
+        {
+          "period": 5,
+          "schedules": 1,
+          "vertices": 12,
+          "edges": 11
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 690,
+          "edges": 721
+        },
+        {
+          "period": 7,
+          "schedules": 3,
+          "vertices": 12,
+          "edges": 9
+        },
+        {
+          "period": 8,
+          "schedules": 4,
+          "vertices": 763,
+          "edges": 763
+        },
+        {
+          "period": 9,
+          "schedules": 7,
+          "vertices": 1056,
+          "edges": 1053
+        },
+        {
+          "period": 10,
+          "schedules": 9,
+          "vertices": 48,
+          "edges": 39
+        },
+        {
+          "period": 11,
+          "schedules": 11,
+          "vertices": 296,
+          "edges": 285
+        },
+        {
+          "period": 12,
+          "schedules": 20,
+          "vertices": 10592,
+          "edges": 10639
+        },
+        {
+          "period": 13,
+          "schedules": 25,
+          "vertices": 514,
+          "edges": 489
+        },
+        {
+          "period": 14,
+          "schedules": 36,
+          "vertices": 263,
+          "edges": 227
+        },
+        {
+          "period": 15,
+          "schedules": 54,
+          "vertices": 504437,
+          "edges": 504469
+        },
+        {
+          "period": 16,
+          "schedules": 79,
+          "vertices": 174660,
+          "edges": 174589
+        },
+        {
+          "period": 17,
+          "schedules": 110,
+          "vertices": 1604,
+          "edges": 1494
+        },
+        {
+          "period": 18,
+          "schedules": 170,
+          "vertices": 158186,
+          "edges": 158167
+        },
+        {
+          "period": 19,
+          "schedules": 244,
+          "vertices": 5481,
+          "edges": 5237
+        },
+        {
+          "period": 20,
+          "schedules": 363,
+          "vertices": 12701,
+          "edges": 12338
+        },
+        {
+          "period": 21,
+          "schedules": 537,
+          "vertices": 2373247,
+          "edges": 2372711
+        }
+      ],
+      "alternating_handled_separately": true,
+      "stationary": [
+        [
+          "000100101011",
+          "001011011001"
+        ],
+        [
+          "001",
+          "011"
+        ],
+        [
+          "001001",
+          "001001"
+        ],
+        [
+          "001001",
+          "011011"
+        ],
+        [
+          "001001001",
+          "001001011"
+        ],
+        [
+          "001001001",
+          "011011011"
+        ],
+        [
+          "001001001001",
+          "001001001001"
+        ],
+        [
+          "001001001001",
+          "011011011011"
+        ],
+        [
+          "001001001001001",
+          "001001001001011"
+        ],
+        [
+          "001001001001001",
+          "011011011011011"
+        ],
+        [
+          "001001001001001001",
+          "001001001001001001"
+        ],
+        [
+          "001001001001001001",
+          "001001011001001011"
+        ],
+        [
+          "001001001001001001",
+          "011011011011011011"
+        ],
+        [
+          "001001001001001001001",
+          "011011011011011011011"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "001001",
+          "carries": "001001",
+          "odd": 0,
+          "levels": [
+            1,
+            2
+          ],
+          "caps": {},
+          "vertices": 3,
+          "edges": 3
+        },
+        {
+          "schedule": "001001",
+          "carries": "001001",
+          "odd": 1,
+          "levels": [
+            1,
+            2
+          ],
+          "caps": {},
+          "vertices": 3,
+          "edges": 3
+        },
+        {
+          "schedule": "001001",
+          "carries": "011011",
+          "odd": 0,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        },
+        {
+          "schedule": "001001",
+          "carries": "011011",
+          "odd": 1,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "001001001001",
+          "odd": 0,
+          "levels": [
+            1,
+            12,
+            8,
+            6,
+            12,
+            12,
+            6,
+            6
+          ],
+          "caps": {},
+          "vertices": 63,
+          "edges": 63
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "001001001001",
+          "odd": 1,
+          "levels": [
+            1,
+            12,
+            8,
+            6,
+            12,
+            12,
+            6,
+            6
+          ],
+          "caps": {},
+          "vertices": 63,
+          "edges": 63
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "011011011011",
+          "odd": 0,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "011011011011",
+          "odd": 1,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001001001001001",
+          "odd": 0,
+          "levels": [
+            1,
+            44,
+            45,
+            51,
+            246,
+            384,
+            522,
+            396,
+            309,
+            801,
+            1365,
+            1722,
+            3405,
+            3420,
+            3324,
+            4305,
+            4377,
+            6303,
+            6327,
+            6348,
+            6516,
+            4719,
+            4818,
+            7161,
+            7389,
+            5370,
+            5373,
+            5985,
+            6531,
+            6249,
+            5823,
+            6642,
+            7623,
+            7623,
+            7758,
+            7866,
+            8058,
+            7629,
+            7695,
+            8463,
+            10818,
+            11160,
+            9615,
+            8040,
+            7989,
+            8181,
+            8892,
+            6882,
+            5097,
+            5652,
+            5889,
+            5481,
+            6060,
+            6045,
+            5418,
+            5154,
+            5886,
+            5652,
+            5475,
+            4476,
+            4170,
+            3366,
+            3612,
+            3705,
+            2817,
+            2466,
+            3414,
+            5142,
+            5406,
+            5256,
+            3456,
+            2430,
+            2496,
+            1830,
+            1575,
+            1662,
+            2763,
+            3984,
+            3918,
+            3912,
+            3720,
+            4092,
+            4011,
+            4686,
+            5154,
+            6114,
+            7461,
+            7491,
+            7185,
+            7386,
+            6498,
+            6894,
+            5694,
+            5175,
+            5013,
+            3759,
+            3003,
+            2637,
+            2664,
+            2949,
+            3456,
+            2577,
+            2175,
+            1428,
+            606,
+            489,
+            408,
+            213,
+            66,
+            30
+          ],
+          "caps": {},
+          "vertices": 497262,
+          "edges": 497262
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001001001001001",
+          "odd": 1,
+          "levels": [
+            1,
+            44,
+            45,
+            51,
+            246,
+            384,
+            522,
+            396,
+            309,
+            801,
+            1365,
+            1722,
+            3405,
+            3420,
+            3324,
+            4305,
+            4377,
+            6303,
+            6327,
+            6348,
+            6516,
+            4719,
+            4818,
+            7161,
+            7389,
+            5370,
+            5373,
+            5985,
+            6531,
+            6249,
+            5823,
+            6642,
+            7623,
+            7623,
+            7758,
+            7866,
+            8058,
+            7629,
+            7695,
+            8463,
+            10818,
+            11160,
+            9615,
+            8040,
+            7989,
+            8181,
+            8892,
+            6882,
+            5097,
+            5652,
+            5889,
+            5481,
+            6060,
+            6045,
+            5418,
+            5154,
+            5886,
+            5652,
+            5475,
+            4476,
+            4170,
+            3366,
+            3612,
+            3705,
+            2817,
+            2466,
+            3414,
+            5142,
+            5406,
+            5256,
+            3456,
+            2430,
+            2496,
+            1830,
+            1575,
+            1662,
+            2763,
+            3984,
+            3918,
+            3912,
+            3720,
+            4092,
+            4011,
+            4686,
+            5154,
+            6114,
+            7461,
+            7491,
+            7185,
+            7386,
+            6498,
+            6894,
+            5694,
+            5175,
+            5013,
+            3759,
+            3003,
+            2637,
+            2664,
+            2949,
+            3456,
+            2577,
+            2175,
+            1428,
+            606,
+            489,
+            408,
+            213,
+            66,
+            30
+          ],
+          "caps": {},
+          "vertices": 497262,
+          "edges": 497262
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001011001001011",
+          "odd": 0,
+          "levels": [
+            1,
+            44,
+            34
+          ],
+          "caps": {},
+          "vertices": 79,
+          "edges": 79
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001011001001011",
+          "odd": 1,
+          "levels": [
+            1,
+            44,
+            34
+          ],
+          "caps": {},
+          "vertices": 79,
+          "edges": 79
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "011011011011011011",
+          "odd": 0,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "011011011011011011",
+          "odd": 1,
+          "levels": [
+            1,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 4,
+          "edges": 4
+        }
+      ],
+      "seams": [
+        {
+          "schedule": "000100101011",
+          "carries": "001011011001",
+          "slope": 1,
+          "modes": "OOOLOOHOHOHH",
+          "levels": [
+            1,
+            6,
+            11,
+            45,
+            25,
+            35,
+            50,
+            33,
+            1
+          ]
+        },
+        {
+          "schedule": "000100101011",
+          "carries": "001011011001",
+          "slope": 2,
+          "modes": "OOOLOOLOHOHH",
+          "levels": [
+            1,
+            14,
+            38,
+            118,
+            145,
+            120,
+            137,
+            97,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001",
+          "carries": "001001011",
+          "slope": 1,
+          "modes": "OOLOOHOOH",
+          "levels": [
+            1,
+            6,
+            8
+          ]
+        },
+        {
+          "schedule": "001001001",
+          "carries": "011011011",
+          "slope": 1,
+          "modes": "OOLOOHOOH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "001001001001",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOH",
+          "levels": [
+            1,
+            8,
+            3
+          ]
+        },
+        {
+          "schedule": "001001001001",
+          "carries": "011011011011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001001001",
+          "carries": "001001001001011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            10,
+            20
+          ]
+        },
+        {
+          "schedule": "001001001001001",
+          "carries": "001001001001011",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOH",
+          "levels": [
+            1,
+            26,
+            81,
+            112,
+            116,
+            82,
+            194,
+            10
+          ]
+        },
+        {
+          "schedule": "001001001001001",
+          "carries": "011011011011011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001001001",
+          "carries": "011011011011011",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOH",
+          "levels": [
+            1,
+            14,
+            16
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001001001001001",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOHOOH",
+          "levels": [
+            1,
+            12,
+            3
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001001001001001",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            32,
+            186,
+            176,
+            320,
+            363,
+            543,
+            446,
+            792,
+            561,
+            238
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001011001001011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOHOOH",
+          "levels": [
+            1,
+            12,
+            8
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "001001011001001011",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            32,
+            50,
+            48
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "011011011011011011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOHOOH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001001001001",
+          "carries": "011011011011011011",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            14,
+            16
+          ]
+        },
+        {
+          "schedule": "001001001001001001001",
+          "carries": "011011011011011011011",
+          "slope": 1,
+          "modes": "OOLOOHOOHOOHOOHOOHOOH",
+          "levels": [
+            1,
+            4
+          ]
+        },
+        {
+          "schedule": "001001001001001001001",
+          "carries": "011011011011011011011",
+          "slope": 2,
+          "modes": "OOLOOLOOHOOHOOHOOHOOH",
+          "levels": [
+            1,
+            14,
+            16
+          ]
+        },
+        {
+          "schedule": "001001001001001001001",
+          "carries": "011011011011011011011",
+          "slope": 3,
+          "modes": "OOLOOLOOLOOHOOHOOHOOH",
+          "levels": [
+            1,
+            44,
+            162
+          ]
+        }
+      ],
+      "attainable": []
+    },
+    {
+      "base": 8,
+      "through": 7,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 7,
+          "edges": 6
+        },
+        {
+          "period": 4,
+          "schedules": 3,
+          "vertices": 48,
+          "edges": 50
+        },
+        {
+          "period": 5,
+          "schedules": 1,
+          "vertices": 3,
+          "edges": 2
+        },
+        {
+          "period": 6,
+          "schedules": 4,
+          "vertices": 559,
+          "edges": 629
+        },
+        {
+          "period": 7,
+          "schedules": 3,
+          "vertices": 11,
+          "edges": 8
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "0001",
+          "0001"
+        ],
+        [
+          "0001",
+          "0011"
+        ],
+        [
+          "0001",
+          "0111"
+        ],
+        [
+          "0101",
+          "0101"
+        ],
+        [
+          "010101",
+          "010101"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 0,
+          "levels": [
+            1,
+            1
+          ],
+          "caps": {},
+          "vertices": 2,
+          "edges": 2
+        },
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 1,
+          "levels": [
+            1,
+            1
+          ],
+          "caps": {},
+          "vertices": 2,
+          "edges": 2
+        }
+      ],
+      "seams": [
+        {
+          "schedule": "010101",
+          "carries": "010101",
+          "slope": 1,
+          "modes": "OLOHOH",
+          "levels": [
+            1,
+            3,
+            3
+          ]
+        }
+      ],
+      "attainable": []
+    },
+    {
+      "base": 9,
+      "through": 11,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 2,
+          "edges": 1
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 85,
+          "edges": 92
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 141,
+          "edges": 139
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 112,
+          "edges": 109
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 158,
+          "edges": 154
+        },
+        {
+          "period": 8,
+          "schedules": 5,
+          "vertices": 909,
+          "edges": 955
+        },
+        {
+          "period": 9,
+          "schedules": 8,
+          "vertices": 90,
+          "edges": 82
+        },
+        {
+          "period": 10,
+          "schedules": 10,
+          "vertices": 92221,
+          "edges": 96741
+        },
+        {
+          "period": 11,
+          "schedules": 14,
+          "vertices": 1934,
+          "edges": 1921
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "00001110001",
+          "01011010011"
+        ],
+        [
+          "0001100011",
+          "0000100001"
+        ]
+      ],
+      "moving": [
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              8,
+              1
+            ]
+          ],
+          [
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0
+            ],
+            [
+              -1,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              0
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        ]
+      ],
+      "centers": [
+        {
+          "schedule": "00001110001",
+          "carries": "01011010011",
+          "odd": 0,
+          "levels": [
+            1,
+            6,
+            7,
+            3,
+            2,
+            1
+          ],
+          "caps": {},
+          "vertices": 20,
+          "edges": 20
+        },
+        {
+          "schedule": "00001110001",
+          "carries": "01011010011",
+          "odd": 1,
+          "levels": [
+            1,
+            4,
+            7,
+            6,
+            2,
+            2,
+            2
+          ],
+          "caps": {},
+          "vertices": 24,
+          "edges": 24
+        },
+        {
+          "schedule": "0001100011",
+          "carries": "0000100001",
+          "odd": 0,
+          "levels": [
+            1,
+            3,
+            8,
+            29,
+            30,
+            35,
+            80
+          ],
+          "caps": {
+            "6": 1
+          }
+        },
+        {
+          "schedule": "0001100011",
+          "carries": "0000100001",
+          "odd": 1,
+          "levels": [
+            1,
+            3,
+            13,
+            53
+          ],
+          "caps": {
+            "3": 1
+          }
+        }
+      ],
+      "seams": [
+        {
+          "schedule": "00001110001",
+          "carries": "01011010011",
+          "slope": 1,
+          "modes": "OOOOLHHOOOH",
+          "levels": [
+            1,
+            7,
+            6,
+            8,
+            15
+          ]
+        },
+        {
+          "schedule": "0001100011",
+          "carries": "0000100001",
+          "slope": 1,
+          "modes": "OOOLHOOOHH",
+          "levels": [
+            1,
+            3
+          ]
+        }
+      ],
+      "attainable": [
+        10
+      ]
+    },
+    {
+      "base": 11,
+      "through": 5,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 37,
+          "edges": 43
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 42,
+          "edges": 40
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 464,
+          "edges": 475
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "00011",
+          "00101"
+        ],
+        [
+          "001",
+          "001"
+        ],
+        [
+          "001",
+          "011"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "00011",
+          "carries": "00101",
+          "odd": 0,
+          "levels": [
+            1,
+            2
+          ],
+          "caps": {},
+          "vertices": 3,
+          "edges": 3
+        },
+        {
+          "schedule": "00011",
+          "carries": "00101",
+          "odd": 1,
+          "levels": [
+            1,
+            2
+          ],
+          "caps": {},
+          "vertices": 3,
+          "edges": 3
+        }
+      ],
+      "seams": [],
+      "attainable": []
+    },
+    {
+      "base": 12,
+      "through": 13,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 2,
+          "edges": 1
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 21,
+          "edges": 19
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 5,
+          "edges": 3
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 85,
+          "edges": 82
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 576,
+          "edges": 572
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 140,
+          "edges": 134
+        },
+        {
+          "period": 9,
+          "schedules": 7,
+          "vertices": 27,
+          "edges": 20
+        },
+        {
+          "period": 10,
+          "schedules": 12,
+          "vertices": 229,
+          "edges": 217
+        },
+        {
+          "period": 11,
+          "schedules": 13,
+          "vertices": 80,
+          "edges": 67
+        },
+        {
+          "period": 12,
+          "schedules": 24,
+          "vertices": 59209,
+          "edges": 59192
+        },
+        {
+          "period": 13,
+          "schedules": 28,
+          "vertices": 1457,
+          "edges": 1429
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [],
+      "moving": [],
+      "centers": [],
+      "seams": [],
+      "attainable": []
+    },
+    {
+      "base": 13,
+      "through": 9,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 4,
+          "edges": 3
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 28,
+          "edges": 28
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 7,
+          "edges": 5
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 30,
+          "edges": 29
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 22,
+          "edges": 18
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 171,
+          "edges": 167
+        },
+        {
+          "period": 9,
+          "schedules": 7,
+          "vertices": 21,
+          "edges": 14
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [],
+      "moving": [],
+      "centers": [],
+      "seams": [],
+      "attainable": []
+    },
+    {
+      "base": 14,
+      "through": 15,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 6,
+          "edges": 5
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 42,
+          "edges": 41
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 189,
+          "edges": 187
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 59,
+          "edges": 57
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 13,
+          "edges": 9
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 11905,
+          "edges": 12030
+        },
+        {
+          "period": 9,
+          "schedules": 8,
+          "vertices": 168,
+          "edges": 160
+        },
+        {
+          "period": 10,
+          "schedules": 11,
+          "vertices": 203489,
+          "edges": 205174
+        },
+        {
+          "period": 11,
+          "schedules": 15,
+          "vertices": 93,
+          "edges": 78
+        },
+        {
+          "period": 12,
+          "schedules": 23,
+          "vertices": 954,
+          "edges": 932
+        },
+        {
+          "period": 13,
+          "schedules": 31,
+          "vertices": 114,
+          "edges": 83
+        },
+        {
+          "period": 14,
+          "schedules": 47,
+          "vertices": 24753,
+          "edges": 24707
+        },
+        {
+          "period": 15,
+          "schedules": 69,
+          "vertices": 12309,
+          "edges": 12240
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "0010100101",
+          "0001011101"
+        ],
+        [
+          "0101",
+          "0101"
+        ],
+        [
+          "010101",
+          "010101"
+        ],
+        [
+          "01010101",
+          "01010101"
+        ],
+        [
+          "0101010101",
+          "0101010101"
+        ],
+        [
+          "010101010101",
+          "010101010101"
+        ],
+        [
+          "01010101010101",
+          "01010101010101"
+        ]
+      ],
+      "moving": [],
+      "centers": [
+        {
+          "schedule": "0010100101",
+          "carries": "0001011101",
+          "odd": 0,
+          "levels": [
+            1,
+            8,
+            8,
+            18,
+            26,
+            35,
+            14,
+            24,
+            52,
+            22,
+            18,
+            6
+          ],
+          "caps": {},
+          "vertices": 232,
+          "edges": 232
+        },
+        {
+          "schedule": "0010100101",
+          "carries": "0001011101",
+          "odd": 1,
+          "levels": [
+            1,
+            8,
+            11,
+            22,
+            20,
+            40,
+            22,
+            38,
+            68,
+            28,
+            12,
+            6
+          ],
+          "caps": {},
+          "vertices": 276,
+          "edges": 276
+        },
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 0,
+          "levels": [
+            1,
+            2,
+            2
+          ],
+          "caps": {},
+          "vertices": 5,
+          "edges": 5
+        },
+        {
+          "schedule": "0101",
+          "carries": "0101",
+          "odd": 1,
+          "levels": [
+            1,
+            2,
+            2
+          ],
+          "caps": {},
+          "vertices": 5,
+          "edges": 5
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "odd": 0,
+          "levels": [
+            1,
+            8,
+            6,
+            6,
+            2
+          ],
+          "caps": {},
+          "vertices": 23,
+          "edges": 23
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "odd": 1,
+          "levels": [
+            1,
+            8,
+            6,
+            6,
+            2
+          ],
+          "caps": {},
+          "vertices": 23,
+          "edges": 23
+        },
+        {
+          "schedule": "010101010101",
+          "carries": "010101010101",
+          "odd": 0,
+          "levels": [
+            1,
+            26,
+            32,
+            6
+          ],
+          "caps": {},
+          "vertices": 65,
+          "edges": 65
+        },
+        {
+          "schedule": "010101010101",
+          "carries": "010101010101",
+          "odd": 1,
+          "levels": [
+            1,
+            26,
+            32,
+            6
+          ],
+          "caps": {},
+          "vertices": 65,
+          "edges": 65
+        }
+      ],
+      "seams": [
+        {
+          "schedule": "0010100101",
+          "carries": "0001011101",
+          "slope": 1,
+          "modes": "OOLOHOOHOH",
+          "levels": [
+            1,
+            6,
+            5
+          ]
+        },
+        {
+          "schedule": "010101",
+          "carries": "010101",
+          "slope": 1,
+          "modes": "OLOHOH",
+          "levels": [
+            1,
+            3,
+            7,
+            2
+          ]
+        },
+        {
+          "schedule": "01010101",
+          "carries": "01010101",
+          "slope": 1,
+          "modes": "OLOHOHOH",
+          "levels": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "schedule": "0101010101",
+          "carries": "0101010101",
+          "slope": 1,
+          "modes": "OLOHOHOHOH",
+          "levels": [
+            1,
+            5,
+            7
+          ]
+        },
+        {
+          "schedule": "0101010101",
+          "carries": "0101010101",
+          "slope": 2,
+          "modes": "OLOLOHOHOH",
+          "levels": [
+            1,
+            9,
+            37,
+            40
+          ]
+        },
+        {
+          "schedule": "010101010101",
+          "carries": "010101010101",
+          "slope": 1,
+          "modes": "OLOHOHOHOHOH",
+          "levels": [
+            1,
+            6,
+            7
+          ]
+        },
+        {
+          "schedule": "010101010101",
+          "carries": "010101010101",
+          "slope": 2,
+          "modes": "OLOLOHOHOHOH",
+          "levels": [
+            1,
+            11,
+            44,
+            30
+          ]
+        },
+        {
+          "schedule": "01010101010101",
+          "carries": "01010101010101",
+          "slope": 1,
+          "modes": "OLOHOHOHOHOHOH",
+          "levels": [
+            1,
+            7,
+            7
+          ]
+        },
+        {
+          "schedule": "01010101010101",
+          "carries": "01010101010101",
+          "slope": 2,
+          "modes": "OLOLOHOHOHOHOH",
+          "levels": [
+            1,
+            13,
+            51,
+            30
+          ]
+        },
+        {
+          "schedule": "01010101010101",
+          "carries": "01010101010101",
+          "slope": 3,
+          "modes": "OLOLOLOHOHOHOH",
+          "levels": [
+            1,
+            23,
+            161,
+            384,
+            68
+          ]
+        }
+      ],
+      "attainable": []
+    },
+    {
+      "base": 15,
+      "through": 21,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 2,
+          "edges": 1
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 33,
+          "edges": 31
+        },
+        {
+          "period": 5,
+          "schedules": 2,
+          "vertices": 30,
+          "edges": 29
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 45,
+          "edges": 42
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 21,
+          "edges": 17
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 256,
+          "edges": 250
+        },
+        {
+          "period": 9,
+          "schedules": 8,
+          "vertices": 23,
+          "edges": 15
+        },
+        {
+          "period": 10,
+          "schedules": 11,
+          "vertices": 236,
+          "edges": 226
+        },
+        {
+          "period": 11,
+          "schedules": 15,
+          "vertices": 73,
+          "edges": 58
+        },
+        {
+          "period": 12,
+          "schedules": 24,
+          "vertices": 7248,
+          "edges": 7224
+        },
+        {
+          "period": 13,
+          "schedules": 31,
+          "vertices": 1770,
+          "edges": 1739
+        },
+        {
+          "period": 14,
+          "schedules": 48,
+          "vertices": 2011,
+          "edges": 1963
+        },
+        {
+          "period": 15,
+          "schedules": 70,
+          "vertices": 2076,
+          "edges": 2007
+        },
+        {
+          "period": 16,
+          "schedules": 105,
+          "vertices": 6040,
+          "edges": 5935
+        },
+        {
+          "period": 17,
+          "schedules": 150,
+          "vertices": 24265,
+          "edges": 24115
+        },
+        {
+          "period": 18,
+          "schedules": 231,
+          "vertices": 4026153,
+          "edges": 4025922
+        },
+        {
+          "period": 19,
+          "schedules": 339,
+          "vertices": 7975,
+          "edges": 7636
+        },
+        {
+          "period": 20,
+          "schedules": 519,
+          "vertices": 3828,
+          "edges": 3310
+        },
+        {
+          "period": 21,
+          "schedules": 775,
+          "vertices": 22320,
+          "edges": 21545
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [],
+      "moving": [],
+      "centers": [],
+      "seams": [],
+      "attainable": []
+    },
+    {
+      "base": 16,
+      "through": 9,
+      "totals": [
+        {
+          "period": 3,
+          "schedules": 1,
+          "vertices": 3,
+          "edges": 2
+        },
+        {
+          "period": 4,
+          "schedules": 2,
+          "vertices": 59,
+          "edges": 63
+        },
+        {
+          "period": 5,
+          "schedules": 3,
+          "vertices": 27,
+          "edges": 26
+        },
+        {
+          "period": 6,
+          "schedules": 3,
+          "vertices": 71,
+          "edges": 68
+        },
+        {
+          "period": 7,
+          "schedules": 4,
+          "vertices": 12086,
+          "edges": 12620
+        },
+        {
+          "period": 8,
+          "schedules": 6,
+          "vertices": 1183,
+          "edges": 1198
+        },
+        {
+          "period": 9,
+          "schedules": 8,
+          "vertices": 23,
+          "edges": 15
+        }
+      ],
+      "alternating_handled_separately": false,
+      "stationary": [
+        [
+          "00001",
+          "00001"
+        ],
+        [
+          "00001",
+          "00011"
+        ]
+      ],
+      "moving": [],
+      "centers": [],
+      "seams": [],
+      "attainable": []
+    }
+  ]
+}

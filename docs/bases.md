@@ -4,9 +4,13 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-**222 distinct bases** have an explicit example in the two lists below.
-The [209 kernel-checked seeds](#kernel-checked-seeds) include 72 odd bases.
-The [13 further constructions](#four-step-constructions) are in even bases.
+The tables cover **410 distinct bases**, including **121 odd bases**.
+Lean and Nanoda checked at least one explicit seed in each base.
+The [126 additions below](#base-five-and-other-paired-returns),
+[62 other bases](#additional-kernel-checked-seeds),
+[209 archived entries](#kernel-checked-seeds) and
+[13 four-step constructions](#four-step-constructions) are disjoint.
+
 Separately, for **every** $b=2^m$ with $m\ge1$, the integer $b^4+b^3-2$
 [works in that base](power-entrance.md). The lists include 2, 4, 8 and 16
 from that infinite family of bases.
@@ -26,11 +30,250 @@ no decimal example here.
   here can differ from the earlier example.
 - **Earlier + ★** highlights a further contribution in a known base. In
   [base 6](base6-orbits.md#4-relation-to-the-known-families) the new codes
-  separate trajectories from the six earlier ones. In [base 13](base13-one-run.md)
+  separate trajectories from the six earlier ones. In [base 9](nine-word.md) the number of disjoint trajectories grows
+  at least exponentially with the input length. In [base 13](base13-one-run.md)
   four branches classify the shortest one-run returns. In
   [base 146](base146-context-shell-families.md) an asymmetric construction
   gives a family with two parameters. These extensions have their own proofs.
   The table gives one representative per base.
+
+## Base five and other paired returns
+
+**★ Tab Ye · LychrelF.** The [1,595-digit base-five seed](../results/quinary_short.txt)
+joins the 1,622-digit row below after 58 additions. The [base-five proof](quinary.md)
+covers eight returning families. The table uses the first.
+The [paired search](paired-short.md) supplies another 139 rows in 138 bases.
+Base 26 and 12 of the four-step bases already have entries, leaving 125 bases to add here.
+Six have earlier public constructions, marked “Earlier”. In base 295 the
+[two families never meet](paired-short.md#4-two-families-that-can-never-meet).
+
+Click the base for cuts, carries and digit checksums. **Return** means additions / digits gained.
+**Line** refers to the [quinary file](../results/quinary_digits.txt) or the
+[paired digit file](../results/paired_digits.txt.xz). The final column links the Lean theorem
+or its module in the [replay report](../results/paired_lean.json).
+The large modules can be regenerated from the digits.
+
+```sh
+python3 -B -I scripts/paired_seeds.py --base 295
+python3 -B -I scripts/paired_seeds.py --lean --keep build/paired
+```
+
+| Base | Credit | Digits | Return | Line | Theorem or module |
+|---:|---|---:|---:|---:|---|
+| [5](../results/quinary.json#L9) | ★ | 1,622 | 22 / 10 | 1 | [base5](../formal/Quinary.lean#L224) |
+| [20](../results/paired_seeds.json#L7) | Earlier | 208 | 8 / 2 | 1 | [base20](../formal/PairedExamples.lean#L20) |
+| [77](../results/paired_seeds.json#L68) | Earlier | 60 | 6 / 2 | 4 | [base77](../formal/PairedExamples.lean#L34) |
+| [235](../results/paired_seeds.json#L127) | Earlier | 328 | 4 / 2 | 7 | [PairedSeeds33](../results/paired_lean.json#L873) |
+| [295](../results/paired_seeds.json#L146) | ★ | 386 | 7 / 2 | 8 | [base295](../formal/PairedExamples.lean#L49) |
+| [306](../results/paired_seeds.json#L190) | Earlier | 506 | 4 / 2 | 10 | [PairedSeeds43](../results/paired_lean.json#L1143) |
+| [390](../results/paired_seeds.json#L209) | Earlier | 196 | 4 / 2 | 11 | [PairedSeeds37](../results/paired_lean.json#L982) |
+| [467](../results/paired_seeds.json#L228) | Earlier | 282 | 4 / 2 | 12 | [PairedSeeds39](../results/paired_lean.json#L1036) |
+| [619](../results/paired_seeds.json#L247) | ★ | 434 | 4 / 2 | 13 | [PairedSeeds34](../results/paired_lean.json#L901) |
+| [1086](../results/paired_seeds.json#L304) | ★ | 434 | 4 / 2 | 16 | [PairedSeeds47](../results/paired_lean.json#L1250) |
+| [1122](../results/paired_seeds.json#L342) | ★ | 706 | 4 / 2 | 18 | [PairedSeeds31](../results/paired_lean.json#L819) |
+| [1398](../results/paired_seeds.json#L380) | ★ | 2,300 | 4 / 2 | 20 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [1746](../results/paired_seeds.json#L456) | ★ | 1,554 | 4 / 2 | 24 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [2234](../results/paired_seeds.json#L475) | ★ | 3,314 | 4 / 2 | 25 | [PairedSeeds45](../results/paired_lean.json#L1196) |
+| [2358](../results/paired_seeds.json#L494) | ★ | 956 | 4 / 2 | 26 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [2418](../results/paired_seeds.json#L513) | ★ | 2,158 | 4 / 2 | 27 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [2526](../results/paired_seeds.json#L532) | ★ | 1,208 | 4 / 2 | 28 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [2603](../results/paired_seeds.json#L551) | ★ | 1,450 | 4 / 2 | 29 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [2786](../results/paired_seeds.json#L570) | ★ | 1,306 | 4 / 2 | 30 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [2993](../results/paired_seeds.json#L608) | ★ | 328 | 10 / 2 | 32 | [base2993](../formal/PairedExamples.lean#L67) |
+| [3074](../results/paired_seeds.json#L633) | ★ | 624 | 4 / 2 | 33 | [PairedSeeds38](../results/paired_lean.json#L1009) |
+| [3170](../results/paired_seeds.json#L652) | ★ | 1,656 | 4 / 2 | 34 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [3307](../results/paired_seeds.json#L671) | ★ | 2,442 | 4 / 2 | 35 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [3426](../results/paired_seeds.json#L690) | ★ | 6,268 | 4 / 2 | 36 | [PairedSeeds31](../results/paired_lean.json#L819) |
+| [3595](../results/paired_seeds.json#L709) | ★ | 1,568 | 4 / 2 | 37 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [3714](../results/paired_seeds.json#L728) | ★ | 3,584 | 4 / 2 | 38 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [4154](../results/paired_seeds.json#L747) | ★ | 4,806 | 4 / 2 | 39 | [PairedSeeds48](../results/paired_lean.json#L1277) |
+| [4346](../results/paired_seeds.json#L766) | ★ | 2,100 | 4 / 2 | 40 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [4466](../results/paired_seeds.json#L785) | ★ | 5,086 | 4 / 2 | 41 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [4706](../results/paired_seeds.json#L804) | ★ | 2,606 | 4 / 2 | 42 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [5315](../results/paired_seeds.json#L823) | ★ | 3,586 | 4 / 2 | 43 | [PairedSeeds46](../results/paired_lean.json#L1223) |
+| [5490](../results/paired_seeds.json#L842) | ★ | 4,662 | 4 / 2 | 44 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [5762](../results/paired_seeds.json#L861) | ★ | 7,786 | 4 / 2 | 45 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [6259](../results/paired_seeds.json#L880) | ★ | 2,348 | 4 / 2 | 46 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [6882](../results/paired_seeds.json#L899) | ★ | 13,290 | 4 / 2 | 47 | [PairedSeeds37](../results/paired_lean.json#L982) |
+| [6962](../results/paired_seeds.json#L918) | ★ | 1,608 | 4 / 2 | 48 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [6966](../results/paired_seeds.json#L937) | ★ | 3,574 | 4 / 2 | 49 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [7346](../results/paired_seeds.json#L956) | ★ | 14,340 | 4 / 2 | 50 | [PairedSeeds51](../results/paired_lean.json#L1357) |
+| [7610](../results/paired_seeds.json#L975) | ★ | 14,608 | 4 / 2 | 51 | [PairedSeeds39](../results/paired_lean.json#L1036) |
+| [9606](../results/paired_seeds.json#L994) | ★ | 4,036 | 4 / 2 | 52 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [11190](../results/paired_seeds.json#L1013) | ★ | 4,794 | 4 / 2 | 53 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [11954](../results/paired_seeds.json#L1032) | ★ | 5,084 | 4 / 2 | 54 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [12755](../results/paired_seeds.json#L1051) | ★ | 1,384 | 4 / 2 | 55 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [13266](../results/paired_seeds.json#L1070) | ★ | 8,554 | 4 / 2 | 56 | [PairedSeeds33](../results/paired_lean.json#L873) |
+| [14006](../results/paired_seeds.json#L1089) | ★ | 17,284 | 4 / 2 | 57 | [PairedSeeds45](../results/paired_lean.json#L1196) |
+| [14646](../results/paired_seeds.json#L1108) | ★ | 2,146 | 4 / 2 | 58 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [14690](../results/paired_seeds.json#L1127) | ★ | 1,652 | 4 / 2 | 59 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [15026](../results/paired_seeds.json#L1146) | ★ | 28,944 | 4 / 2 | 60 | [PairedSeeds42](../results/paired_lean.json#L1116) |
+| [15570](../results/paired_seeds.json#L1165) | ★ | 8,396 | 4 / 2 | 61 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [15746](../results/paired_seeds.json#L1184) | ★ | 3,978 | 4 / 2 | 62 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [16866](../results/paired_seeds.json#L1203) | ★ | 25,148 | 4 / 2 | 63 | [PairedSeeds49](../results/paired_lean.json#L1304) |
+| [17978](../results/paired_seeds.json#L1222) | ★ | 35,920 | 4 / 2 | 64 | [PairedSeeds35](../results/paired_lean.json#L928) |
+| [19346](../results/paired_seeds.json#L1241) | ★ | 27,410 | 4 / 2 | 65 | [PairedSeeds43](../results/paired_lean.json#L1143) |
+| [19398](../results/paired_seeds.json#L1260) | ★ | 2,466 | 4 / 2 | 66 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [20226](../results/paired_seeds.json#L1279) | ★ | 33,618 | 4 / 2 | 67 | [PairedSeeds38](../results/paired_lean.json#L1009) |
+| [21506](../results/paired_seeds.json#L1298) | ★ | 40,452 | 4 / 2 | 68 | [PairedSeeds31](../results/paired_lean.json#L819) |
+| [22494](../results/paired_seeds.json#L1317) | ★ | 25,662 | 4 / 2 | 69 | [PairedSeeds48](../results/paired_lean.json#L1277) |
+| [22874](../results/paired_seeds.json#L1336) | ★ | 624 | 4 / 2 | 70 | [PairedSeeds42](../results/paired_lean.json#L1116) |
+| [23235](../results/paired_seeds.json#L1355) | ★ | 38,516 | 4 / 2 | 71 | [PairedSeeds33](../results/paired_lean.json#L873) |
+| [23990](../results/paired_seeds.json#L1374) | ★ | 7,492 | 4 / 2 | 72 | [PairedSeeds50](../results/paired_lean.json#L1330) |
+| [24186](../results/paired_seeds.json#L1393) | ★ | 1,916 | 4 / 2 | 73 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [27038](../results/paired_seeds.json#L1431) | ★ | 36,562 | 4 / 2 | 75 | [PairedSeeds34](../results/paired_lean.json#L901) |
+| [27506](../results/paired_seeds.json#L1450) | ★ | 43,748 | 4 / 2 | 76 | [PairedSeeds30](../results/paired_lean.json#L793) |
+| [28482](../results/paired_seeds.json#L1469) | ★ | 25,676 | 4 / 2 | 77 | [PairedSeeds47](../results/paired_lean.json#L1250) |
+| [29186](../results/paired_seeds.json#L1488) | ★ | 17,042 | 4 / 2 | 78 | [PairedSeeds46](../results/paired_lean.json#L1223) |
+| [29282](../results/paired_seeds.json#L1507) | ★ | 35,534 | 4 / 2 | 79 | [PairedSeeds36](../results/paired_lean.json#L954) |
+| [29426](../results/paired_seeds.json#L1526) | ★ | 7,574 | 4 / 2 | 80 | [PairedSeeds32](../results/paired_lean.json#L846) |
+| [30866](../results/paired_seeds.json#L1545) | ★ | 1,842 | 4 / 2 | 81 | [PairedSeeds54](../results/paired_lean.json#L1458) |
+| [31538](../results/paired_seeds.json#L1564) | ★ | 26,810 | 4 / 2 | 82 | [PairedSeeds44](../results/paired_lean.json#L1170) |
+| [32498](../results/paired_seeds.json#L1583) | ★ | 8,128 | 4 / 2 | 83 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [33746](../results/paired_seeds.json#L1602) | ★ | 39,798 | 4 / 2 | 84 | [PairedSeeds32](../results/paired_lean.json#L846) |
+| [33890](../results/paired_seeds.json#L1621) | ★ | 26,798 | 4 / 2 | 85 | [PairedSeeds45](../results/paired_lean.json#L1196) |
+| [34110](../results/paired_seeds.json#L1640) | ★ | 29,080 | 4 / 2 | 86 | [PairedSeeds41](../results/paired_lean.json#L1090) |
+| [36050](../results/paired_seeds.json#L1659) | ★ | 32,610 | 4 / 2 | 87 | [PairedSeeds39](../results/paired_lean.json#L1036) |
+| [36066](../results/paired_seeds.json#L1678) | ★ | 50,816 | 4 / 2 | 88 | [PairedSeeds25](../results/paired_lean.json#L666) |
+| [40254](../results/paired_seeds.json#L1697) | ★ | 15,694 | 4 / 2 | 89 | [PairedSeeds40](../results/paired_lean.json#L1063) |
+| [40370](../results/paired_seeds.json#L1716) | ★ | 79,740 | 4 / 2 | 90 | [PairedSeeds11](../results/paired_lean.json#L316) |
+| [41682](../results/paired_seeds.json#L1735) | ★ | 45,406 | 4 / 2 | 91 | [PairedSeeds29](../results/paired_lean.json#L767) |
+| [41826](../results/paired_seeds.json#L1754) | ★ | 61,590 | 4 / 2 | 92 | [PairedSeeds23](../results/paired_lean.json#L616) |
+| [42162](../results/paired_seeds.json#L1773) | ★ | 17,900 | 4 / 2 | 93 | [PairedSeeds42](../results/paired_lean.json#L1116) |
+| [44946](../results/paired_seeds.json#L1792) | ★ | 75,668 | 4 / 2 | 94 | [PairedSeeds14](../results/paired_lean.json#L391) |
+| [45186](../results/paired_seeds.json#L1811) | ★ | 74,810 | 4 / 2 | 95 | [PairedSeeds15](../results/paired_lean.json#L416) |
+| [45266](../results/paired_seeds.json#L1830) | ★ | 63,500 | 4 / 2 | 96 | [PairedSeeds22](../results/paired_lean.json#L591) |
+| [46170](../results/paired_seeds.json#L1849) | ★ | 20,978 | 4 / 2 | 97 | [PairedSeeds47](../results/paired_lean.json#L1250) |
+| [47450](../results/paired_seeds.json#L1868) | ★ | 1,898 | 4 / 2 | 98 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [47966](../results/paired_seeds.json#L1887) | ★ | 20,400 | 4 / 2 | 99 | [PairedSeeds44](../results/paired_lean.json#L1170) |
+| [48306](../results/paired_seeds.json#L1906) | ★ | 85,474 | 4 / 2 | 100 | [PairedSeeds10](../results/paired_lean.json#L291) |
+| [48446](../results/paired_seeds.json#L1925) | ★ | 25,044 | 4 / 2 | 101 | [PairedSeeds50](../results/paired_lean.json#L1330) |
+| [50558](../results/paired_seeds.json#L1944) | ★ | 14,938 | 4 / 2 | 102 | [PairedSeeds50](../results/paired_lean.json#L1330) |
+| [52482](../results/paired_seeds.json#L1963) | ★ | 74,422 | 4 / 2 | 103 | [PairedSeeds16](../results/paired_lean.json#L441) |
+| [54110](../results/paired_seeds.json#L1982) | ★ | 19,530 | 4 / 2 | 104 | [PairedSeeds43](../results/paired_lean.json#L1143) |
+| [54786](../results/paired_seeds.json#L2001) | ★ | 63,874 | 4 / 2 | 105 | [PairedSeeds21](../results/paired_lean.json#L566) |
+| [55286](../results/paired_seeds.json#L2020) | ★ | 68,108 | 4 / 2 | 106 | [PairedSeeds17](../results/paired_lean.json#L466) |
+| [56762](../results/paired_seeds.json#L2039) | ★ | 2,770 | 4 / 2 | 107 | [PairedSeeds36](../results/paired_lean.json#L954) |
+| [56798](../results/paired_seeds.json#L2058) | ★ | 66,326 | 4 / 2 | 108 | [PairedSeeds18](../results/paired_lean.json#L491) |
+| [57330](../results/paired_seeds.json#L2077) | ★ | 16,992 | 4 / 2 | 109 | [PairedSeeds48](../results/paired_lean.json#L1277) |
+| [59774](../results/paired_seeds.json#L2096) | ★ | 30,640 | 4 / 2 | 110 | [PairedSeeds40](../results/paired_lean.json#L1063) |
+| [59834](../results/paired_seeds.json#L2115) | ★ | 47,428 | 4 / 2 | 111 | [PairedSeeds28](../results/paired_lean.json#L741) |
+| [62354](../results/paired_seeds.json#L2134) | ★ | 91,116 | 4 / 2 | 112 | [PairedSeeds09](../results/paired_lean.json#L266) |
+| [63026](../results/paired_seeds.json#L2153) | ★ | 105,438 | 4 / 2 | 113 | [PairedSeeds06](../results/paired_lean.json#L191) |
+| [64290](../results/paired_seeds.json#L2172) | ★ | 104,602 | 4 / 2 | 114 | [PairedSeeds07](../results/paired_lean.json#L216) |
+| [65798](../results/paired_seeds.json#L2191) | ★ | 13,016 | 4 / 2 | 115 | [PairedSeeds38](../results/paired_lean.json#L1009) |
+| [65970](../results/paired_seeds.json#L2210) | ★ | 78,954 | 4 / 2 | 116 | [PairedSeeds12](../results/paired_lean.json#L341) |
+| [66546](../results/paired_seeds.json#L2229) | ★ | 64,282 | 4 / 2 | 117 | [PairedSeeds19](../results/paired_lean.json#L516) |
+| [66930](../results/paired_seeds.json#L2248) | ★ | 22,050 | 4 / 2 | 118 | [PairedSeeds49](../results/paired_lean.json#L1304) |
+| [68666](../results/paired_seeds.json#L2267) | ★ | 64,074 | 4 / 2 | 119 | [PairedSeeds20](../results/paired_lean.json#L541) |
+| [69747](../results/paired_seeds.json#L2286) | ★ | 23,946 | 4 / 2 | 120 | [PairedSeeds51](../results/paired_lean.json#L1357) |
+| [72146](../results/paired_seeds.json#L2305) | ★ | 141,392 | 4 / 2 | 121 | [PairedSeeds03](../results/paired_lean.json#L116) |
+| [72542](../results/paired_seeds.json#L2324) | ★ | 91,362 | 4 / 2 | 122 | [PairedSeeds08](../results/paired_lean.json#L241) |
+| [73214](../results/paired_seeds.json#L2343) | ★ | 8,524 | 4 / 2 | 123 | [PairedSeeds51](../results/paired_lean.json#L1357) |
+| [75098](../results/paired_seeds.json#L2362) | ★ | 49,526 | 4 / 2 | 124 | [PairedSeeds27](../results/paired_lean.json#L716) |
+| [75206](../results/paired_seeds.json#L2381) | ★ | 10,460 | 4 / 2 | 125 | [PairedSeeds34](../results/paired_lean.json#L901) |
+| [75762](../results/paired_seeds.json#L2400) | ★ | 143,902 | 4 / 2 | 126 | [PairedSeeds01](../results/paired_lean.json#L66) |
+| [76742](../results/paired_seeds.json#L2419) | ★ | 26,616 | 4 / 2 | 127 | [PairedSeeds46](../results/paired_lean.json#L1223) |
+| [78170](../results/paired_seeds.json#L2438) | ★ | 18,358 | 4 / 2 | 128 | [PairedSeeds41](../results/paired_lean.json#L1090) |
+| [78650](../results/paired_seeds.json#L2457) | ★ | 54,106 | 4 / 2 | 129 | [PairedSeeds24](../results/paired_lean.json#L641) |
+| [81410](../results/paired_seeds.json#L2476) | ★ | 6,122 | 4 / 2 | 130 | [PairedSeeds52](../results/paired_lean.json#L1385) |
+| [81458](../results/paired_seeds.json#L2495) | ★ | 50,260 | 4 / 2 | 131 | [PairedSeeds26](../results/paired_lean.json#L691) |
+| [88890](../results/paired_seeds.json#L2514) | ★ | 78,082 | 4 / 2 | 132 | [PairedSeeds13](../results/paired_lean.json#L366) |
+| [90014](../results/paired_seeds.json#L2533) | ★ | 11,546 | 4 / 2 | 133 | [PairedSeeds35](../results/paired_lean.json#L928) |
+| [91075](../results/paired_seeds.json#L2552) | ★ | 3,566 | 4 / 2 | 134 | [PairedSeeds53](../results/paired_lean.json#L1417) |
+| [91226](../results/paired_seeds.json#L2571) | ★ | 127,874 | 4 / 2 | 135 | [PairedSeeds04](../results/paired_lean.json#L141) |
+| [93558](../results/paired_seeds.json#L2590) | ★ | 142,116 | 4 / 2 | 136 | [PairedSeeds02](../results/paired_lean.json#L91) |
+| [96182](../results/paired_seeds.json#L2609) | ★ | 123,562 | 4 / 2 | 137 | [PairedSeeds05](../results/paired_lean.json#L166) |
+| [96638](../results/paired_seeds.json#L2628) | ★ | 33,940 | 4 / 2 | 138 | [PairedSeeds37](../results/paired_lean.json#L982) |
+| [99314](../results/paired_seeds.json#L2647) | ★ | 158,376 | 4 / 2 | 139 | [PairedSeeds00](../results/paired_lean.json#L41) |
+
+## Additional kernel-checked seeds
+
+**★ Tab Ye · LychrelF.** The [return search](return-minima.md)
+adds 62 bases, including 33 odd bases, to the earlier catalogue.
+The [eight- and nine-step batch](../results/return_lean.json) covers
+seven bases. The [single-overflow batch](../results/single_lean.json)
+adds another 54. The [extended nine-step census](../results/nine_lean.json)
+adds base 146866329. Each base links to the actual digits and each theorem
+to its Lean source. For large files use the commands below. Digits are
+given in decimal, most significant first.
+
+**Return** gives the number of additions and the number of new digits
+in one period. Insert any number of copies of the **middle digit** at
+the midpoint of the listed seed. The return and the mismatches hold
+for every such length. Base 802 has a second seed in the digit file.
+The table shows the one selected for kernel replay.
+
+~~~sh
+python3 -B -I scripts/return_seeds.py --base 802
+python3 -B -I scripts/single_census.py --base 106642
+python3 -B -I scripts/return_nine.py --base 146866329
+~~~
+
+| Base | Credit | Digits | Return | Middle digit | Lean proof |
+|---:|---|---:|---:|---:|---|
+| [426](../results/return_seeds.json#L4) | ★ | 1,610 | 8 / 4 | 85 | [base426](../formal/ReturnSeeds.lean#L20) |
+| [802](../results/return_seeds.json#L93) | ★ | 232 | 8 / 2 | 534 | [base802](../formal/ReturnSeeds.lean#L36) |
+| [2313](../results/return_seeds.json#L162) | ★ | 582 | 8 / 2 | 408 | [base2313](../formal/ReturnSeeds.lean#L52) |
+| [21387](../results/return_seeds.json#L208) | ★ | 224 | 8 / 2 | 17612 | [base21387](../formal/ReturnSeeds.lean#L68) |
+| [95660](../results/return_seeds.json#L239) | ★ | 2,880 | 8 / 2 | 78778 | [base95660](../formal/ReturnSeeds.lean#L84) |
+| [106642](../results/single_seeds.json#L4) | ★ | 260 | 4 / 1 | 71094 | [base106642](../formal/SingleSeeds.lean#L20) |
+| [135826](../results/single_seeds.json#L32) | ★ | 112 | 4 / 1 | 108660 | [base135826](../formal/SingleSeeds.lean#L36) |
+| [149383](../results/single_seeds.json#L54) | ★ | 474 | 4 / 1 | 99588 | [base149383](../formal/SingleSeeds.lean#L52) |
+| [216676](../results/single_seeds.json#L91) | ★ | 134 | 4 / 1 | 187785 | [base216676](../formal/SingleSeeds.lean#L68) |
+| [217423](../results/single_seeds.json#L114) | ★ | 64 | 4 / 1 | 144948 | [base217423](../formal/SingleSeeds.lean#L84) |
+| [219826](../results/single_seeds.json#L134) | ★ | 36 | 4 / 1 | 117240 | [base219826](../formal/SingleSeeds.lean#L100) |
+| [255651](../results/single_seeds.json#L153) | ★ | 36 | 4 / 1 | 153390 | [base255651](../formal/SingleSeeds.lean#L116) |
+| [266689](../results/single_seeds.json#L172) | ★ | 150 | 4 / 1 | 88896 | [base266689](../formal/SingleSeeds.lean#L132) |
+| [292006](../results/single_seeds.json#L196) | ★ | 484 | 6 / 1 | 194670 | [base292006](../formal/SingleSeeds.lean#L152) |
+| [385201](../results/single_seeds.json#L236) | ★ | 152 | 4 / 1 | 154080 | [base385201](../formal/SingleSeeds.lean#L168) |
+| [393121](../results/single_seeds.json#L260) | ★ | 80 | 6 / 1 | 131040 | [base393121](../formal/SingleSeeds.lean#L188) |
+| [406201](../results/single_seeds.json#L283) | ★ | 390 | 4 / 1 | 162480 | [base406201](../formal/SingleSeeds.lean#L204) |
+| [421951](../results/single_seeds.json#L317) | ★ | 60 | 4 / 1 | 337560 | [base421951](../formal/SingleSeeds.lean#L220) |
+| [475576](../results/single_seeds.json#L337) | ★ | 184 | 4 / 1 | 190230 | [base475576](../formal/SingleSeeds.lean#L236) |
+| [478826](../results/single_seeds.json#L362) | ★ | 110 | 4 / 1 | 191530 | [base478826](../formal/SingleSeeds.lean#L252) |
+| [523909](../results/single_seeds.json#L384) | ★ | 36 | 6 / 1 | 257796 | [base523909](../formal/SingleSeeds.lean#L272) |
+| [567811](../results/single_seeds.json#L405) | ★ | 1,214 | 6 / 1 | 252360 | [base567811](../formal/SingleSeeds.lean#L292) |
+| [671311](../results/single_seeds.json#L475) | ★ | 86 | 4 / 1 | 223770 | [base671311](../formal/SingleSeeds.lean#L308) |
+| [673264](../results/single_seeds.json#L496) | ★ | 288 | 4 / 1 | 448842 | [base673264](../formal/SingleSeeds.lean#L324) |
+| [893071](../results/single_seeds.json#L525) | ★ | 42 | 4 / 1 | 595380 | [base893071](../formal/SingleSeeds.lean#L340) |
+| [999703](../results/single_seeds.json#L544) | ★ | 872 | 6 / 1 | 111078 | [base999703](../formal/SingleSeeds.lean#L360) |
+| [1721431](../results/single_seeds.json#L600) | ★ | 384 | 4 / 1 | 1147620 | [base1721431](../formal/SingleSeeds.lean#L376) |
+| [2027440](../results/single_seeds.json#L633) | ★ | 204 | 4 / 1 | 675813 | [base2027440](../formal/SingleSeeds.lean#L392) |
+| [2160426](../results/single_seeds.json#L659) | ★ | 252 | 4 / 1 | 432085 | [base2160426](../formal/SingleSeeds.lean#L408) |
+| [2337826](../results/single_seeds.json#L687) | ★ | 162 | 8 / 1 | 1402695 | [base2337826](../formal/SingleSeeds.lean#L432) |
+| [2539441](../results/single_seeds.json#L715) | ★ | 36 | 4 / 1 | 846480 | [base2539441](../formal/SingleSeeds.lean#L448) |
+| [2850409](../results/single_seeds.json#L734) | ★ | 694 | 4 / 1 | 1900272 | [base2850409](../formal/SingleSeeds.lean#L464) |
+| [2940801](../results/single_seeds.json#L780) | ★ | 260 | 4 / 1 | 588160 | [base2940801](../formal/SingleSeeds.lean#L480) |
+| [3941926](../results/single_seeds.json#L808) | ★ | 260 | 4 / 1 | 788385 | [base3941926](../formal/SingleSeeds.lean#L496) |
+| [4157576](../results/single_seeds.json#L836) | ★ | 284 | 4 / 1 | 1663030 | [base4157576](../formal/SingleSeeds.lean#L512) |
+| [4538551](../results/single_seeds.json#L865) | ★ | 594 | 4 / 1 | 907710 | [base4538551](../formal/SingleSeeds.lean#L528) |
+| [4572451](../results/single_seeds.json#L907) | ★ | 114 | 4 / 1 | 1828980 | [base4572451](../formal/SingleSeeds.lean#L544) |
+| [4598176](../results/single_seeds.json#L929) | ★ | 122 | 4 / 1 | 919635 | [base4598176](../formal/SingleSeeds.lean#L560) |
+| [5175026](../results/single_seeds.json#L952) | ★ | 198 | 4 / 1 | 3105015 | [base5175026](../formal/SingleSeeds.lean#L576) |
+| [5191951](../results/single_seeds.json#L978) | ★ | 404 | 4 / 1 | 4153560 | [base5191951](../formal/SingleSeeds.lean#L592) |
+| [5430826](../results/single_seeds.json#L1012) | ★ | 34 | 4 / 1 | 2172330 | [base5430826](../formal/SingleSeeds.lean#L608) |
+| [5527651](../results/single_seeds.json#L1031) | ★ | 156 | 4 / 1 | 3316590 | [base5527651](../formal/SingleSeeds.lean#L624) |
+| [6171426](../results/single_seeds.json#L1055) | ★ | 120 | 4 / 1 | 1234285 | [base6171426](../formal/SingleSeeds.lean#L640) |
+| [6291576](../results/single_seeds.json#L1077) | ★ | 140 | 4 / 1 | 5033260 | [base6291576](../formal/SingleSeeds.lean#L656) |
+| [6632956](../results/single_seeds.json#L1100) | ★ | 60 | 6 / 1 | 2210985 | [base6632956](../formal/SingleSeeds.lean#L676) |
+| [6674167](../results/single_seeds.json#L1122) | ★ | 122 | 8 / 1 | 3140784 | [base6674167](../formal/SingleSeeds.lean#L700) |
+| [6921451](../results/single_seeds.json#L1149) | ★ | 810 | 4 / 1 | 2768580 | [base6921451](../formal/SingleSeeds.lean#L716) |
+| [7146451](../results/single_seeds.json#L1200) | ★ | 332 | 4 / 1 | 2858580 | [base7146451](../formal/SingleSeeds.lean#L732) |
+| [7203367](../results/single_seeds.json#L1231) | ★ | 244 | 4 / 1 | 2401122 | [base7203367](../formal/SingleSeeds.lean#L748) |
+| [7209401](../results/single_seeds.json#L1259) | ★ | 312 | 4 / 1 | 4325640 | [base7209401](../formal/SingleSeeds.lean#L764) |
+| [7269886](../results/single_seeds.json#L1289) | ★ | 412 | 6 / 1 | 1730925 | [base7269886](../formal/SingleSeeds.lean#L784) |
+| [8452657](../results/single_seeds.json#L1326) | ★ | 468 | 4 / 1 | 2817552 | [base8452657](../formal/SingleSeeds.lean#L800) |
+| [8799976](../results/single_seeds.json#L1363) | ★ | 94 | 4 / 1 | 4106655 | [base8799976](../formal/SingleSeeds.lean#L816) |
+| [8896576](../results/single_seeds.json#L1384) | ★ | 614 | 4 / 1 | 3558630 | [base8896576](../formal/SingleSeeds.lean#L832) |
+| [8908426](../results/single_seeds.json#L1427) | ★ | 36 | 8 / 1 | 2375580 | [base8908426](../formal/SingleSeeds.lean#L856) |
+| [9016801](../results/single_seeds.json#L1450) | ★ | 298 | 8 / 1 | 7213440 | [base9016801](../formal/SingleSeeds.lean#L880) |
+| [9062826](../results/single_seeds.json#L1484) | ★ | 50 | 4 / 1 | 3625130 | [base9062826](../formal/SingleSeeds.lean#L896) |
+| [9064297](../results/single_seeds.json#L1504) | ★ | 460 | 4 / 1 | 6042864 | [base9064297](../formal/SingleSeeds.lean#L912) |
+| [9715402](../results/single_seeds.json#L1541) | ★ | 304 | 4 / 1 | 6476934 | [base9715402](../formal/SingleSeeds.lean#L928) |
+| [15718074](../results/return_seeds.json#L380) | ★ | 24,030 | 9 / 1 | 6736317 | [base15718074](../formal/ReturnSeeds.lean#L110) |
+| [134216195](../results/return_seeds.json#L1404) | ★ | 238 | 9 / 1 | 133690886 | [base134216195](../formal/ReturnSeeds.lean#L136) |
+| [146866329](../results/nine_seeds.json#L4) | ★ | 22,362 | 9 / 1 | 20980904 | [base146866329](../formal/NineSeeds.lean#L30) |
 
 ## Kernel-checked seeds
 
@@ -64,7 +307,7 @@ python3 -B scripts/catalogue_digits.py docs/verified/catalogue/starts.tsv --base
 | [4](../results/ordinary_catalog.json#L30) | Earlier | 26 | 6 / 3 | One run | [base4](verified/catalogue/Seeds11.lean#L107) |
 | [6](../results/ordinary_catalog.json#L43) | Earlier + ★ | 110 | 12 / 6 | Paired | [base6](verified/catalogue/Seeds11.lean#L127) |
 | [8](../results/ordinary_catalog.json#L58) | Earlier | 8 | 8 / 2 | Paired | [base8](verified/catalogue/Seeds11.lean#L143) |
-| [9](../results/ordinary_catalog.json#L73) | Earlier | 99 | 10 / 4 | Paired | [base9](verified/catalogue/Seeds11.lean#L161) |
+| [9](../results/ordinary_catalog.json#L73) | Earlier + ★ | 99 | 10 / 4 | Paired | [base9](verified/catalogue/Seeds11.lean#L161) |
 | [11](../results/ordinary_catalog.json#L88) | Earlier | 56 | 6 / 2 | Paired | [base11](verified/catalogue/Seeds11.lean#L175) |
 | [13](../results/ordinary_catalog.json#L103) | Earlier + ★ | 110 | 10 / 3 | One run | [base13](verified/catalogue/Seeds11.lean#L203) |
 | [16](../results/ordinary_catalog.json#L116) | Earlier | 8 | 10 / 2 | Paired | [base16](verified/catalogue/Seeds03.lean#L22) |
@@ -273,29 +516,30 @@ python3 -B scripts/catalogue_digits.py docs/verified/catalogue/starts.tsv --base
 
 For each of these 13 bases a word $A_k$ satisfies $T_b^4(A_k)=A_{k+1}$
 for every $k\ge1$. All four phases have unequal endpoints. This gives
-an infinite orbit from each displayed $A_1$. The evidence consists of
-word identities, arithmetic checks and explicit digits. These examples
-are outside the 209 Lean seed statements.
+an infinite orbit from each displayed $A_1$. The last column gives the length and proof
+for the seed checked by both kernels. In bases 98, 950, 1106, 1538 and 1634 that seed
+is one digit longer than the original construction. Both lengths are shown.
 
-| Base | Credit | Digits in $A_1$ | Derivation | Data |
-|---:|---|---:|---|---|
-| 50 | Earlier | 80 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) |
-| 98 | Earlier | 89 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) |
-| 146 | Earlier + ★ | 166 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) |
-| 950 | ★ | 1,265 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 1010 | ★ | 1,478 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 1106 | ★ | 1,095 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 1286 | ★ | 2,416 | [Proof](base1286-shell-family.md) | [Certificate](../results/base1286_shell_family.json) |
-| 1502 | ★ | 1,852 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 1538 | ★ | 2,039 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 1634 | ★ | 433 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) |
-| 2906 | ★ | 3,740 | [Proof](base2906-smt-family.md) | [Certificate](../results/base2906_shell_family.json) |
-| 27026 | ★ | 9,008 | [Proof](parametric-core-layers.md#5-exact-outer-arithmetic-and-the-ordinary-base-27026-family) | [Certificate](../results/parametric_discovered_shell_family.json) |
-| 4073906 | ★ | 1,583,958 | [Proof](base4073906-shell-family.md) | [Certificate](../results/base4073906_shell_family.json) |
+| Base | Credit | Digits in $A_1$ | Derivation | Data | Checked digits and proof |
+|---:|---|---:|---|---|---|
+| 50 | Earlier | 80 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) | [80](../results/paired_seeds.json#L49) · [PairedSeeds33](../results/paired_lean.json#L873) |
+| 98 | Earlier | 89 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) | [90](../results/paired_seeds.json#L89) · [PairedSeeds32](../results/paired_lean.json#L846) |
+| 146 | Earlier + ★ | 166 | [Proof](extended-base-shell-families.md) | [Certificate](../results/extended_base_shell_families.json) | [166](../results/paired_seeds.json#L108) · [PairedSeeds36](../results/paired_lean.json#L954) |
+| 950 | ★ | 1,265 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [1,266](../results/paired_seeds.json#L266) · [PairedSeeds54](../results/paired_lean.json#L1458) |
+| 1010 | ★ | 1,478 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [1,478](../results/paired_seeds.json#L285) · [PairedSeeds54](../results/paired_lean.json#L1458) |
+| 1106 | ★ | 1,095 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [1,096](../results/paired_seeds.json#L323) · [PairedSeeds40](../results/paired_lean.json#L1063) |
+| 1286 | ★ | 2,416 | [Proof](base1286-shell-family.md) | [Certificate](../results/base1286_shell_family.json) | [2,416](../results/paired_seeds.json#L361) · [PairedSeeds53](../results/paired_lean.json#L1417) |
+| 1502 | ★ | 1,852 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [1,852](../results/paired_seeds.json#L399) · [PairedSeeds54](../results/paired_lean.json#L1458) |
+| 1538 | ★ | 2,039 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [2,040](../results/paired_seeds.json#L418) · [PairedSeeds29](../results/paired_lean.json#L767) |
+| 1634 | ★ | 433 | [Proof](discovered-shell-families.md) | [Certificate](../results/discovered_shell_families.json) | [434](../results/paired_seeds.json#L437) · [PairedSeeds51](../results/paired_lean.json#L1357) |
+| 2906 | ★ | 3,740 | [Proof](base2906-smt-family.md) | [Certificate](../results/base2906_shell_family.json) | [3,740](../results/paired_seeds.json#L589) · [PairedSeeds30](../results/paired_lean.json#L793) |
+| 27026 | ★ | 9,008 | [Proof](parametric-core-layers.md#5-exact-outer-arithmetic-and-the-ordinary-base-27026-family) | [Certificate](../results/parametric_discovered_shell_family.json) | [9,008](../results/paired_seeds.json#L1412) · [PairedSeeds36](../results/paired_lean.json#L954) |
+| 4073906 | ★ | 1,583,958 | [Proof](base4073906-shell-family.md) | [Certificate](../results/base4073906_shell_family.json) | [1,583,958](../results/block_seed.json) · [Lean](../formal/BlockReverse.lean) |
 
 The [full base-4073906 digit file](../results/base4073906_seed_digits.txt.gz)
 has one digit per line. The [separate audit](base4073906-shell-review.md)
-explains how to reproduce the certificate. For the other rows look for
+explains how to reproduce the certificate. The [block proof](results.md#a-long-proof-in-base-4073906)
+checks the entire family in Lean and Nanoda. For the other rows look for
 `seed_k_1` in the linked JSON file. A returning middle word alone does
 not prove existence. For instance [base 52866](terminal-core-centers.md#6-from-a-returning-core-to-an-ordinary-lychrel-family)
 fails the required outer equations.
@@ -309,8 +553,4 @@ fails the required outer equations.
 | 6 | [Tyler B. Hughes's six trajectories](https://mathdiscoveries.org/results/lychrel-base-6-families) and [other period-12 constructions](https://github.com/dew-web/lychrel-self-similar/blob/main/docs/PRIORITY.md). The [comparison](base6-orbits.md#4-relation-to-the-known-families) explains which codes meet those six paths. |
 | 9, 13 | [Base-nine construction](https://github.com/dew-web/lychrel-self-similar/blob/main/base9/RESULT.md) and [central runs in base thirteen](https://doi.org/10.5281/zenodo.25183741). |
 | 50, 98, 146 | [Earlier construction by mizopl](https://doi.org/10.5281/zenodo.23468033) and [related examples](https://github.com/dew-web/lychrel-self-similar/blob/main/docs/PRIORITY.md). |
-
-This is a guide to the evidence in LychrelF. Other projects also
-[report examples](https://github.com/dew-web/lychrel-self-similar#readme)
-in bases **20, 77, 235, 306, 390 and 467**, outside the two lists.
-Those external examples are excluded from the counts above.
+| 20, 77, 235, 306, 390, 467 | [Published constructions and credits from dew-web](https://github.com/dew-web/lychrel-self-similar#readme), including the earlier base-20 work of taco-jpg. The counts here use the seeds checked in this repository. |

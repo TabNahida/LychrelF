@@ -12,13 +12,18 @@
 
 | 想了解的问题 | 从这里开始 | 进一步核验 |
 |---|---|---|
-| 哪些进制已有实例？ | [222 个进制与前人工作](bases.zh-CN.md) | [209 个 Lean 定理](catalogue-lean.zh-CN.md)和[另 13 项构造](bases.zh-CN.md#四步返回构造) |
+| 哪些进制已有实例？ | [410 个进制，其中 121 个为奇数进制](bases.zh-CN.md) | [原目录 209 个](catalogue-lean.zh-CN.md)、[单段增长新增 62 个](return-minima.zh-CN.md)、[四步返回 13 个](bases.zh-CN.md#四步返回构造)和[成对增长新增 126 个](bases.zh-CN.md#五进制与其他成对增长构造) |
+| 如何证明五进制实例永不回文？ | [从具体数码出发的短证明](quinary.zh-CN.md) | [不相交轨道](quinary-orbits.zh-CN.md)与[回文起点](quinary-palindromes.zh-CN.md) |
+| 最短多少步可以返回？ | [多段增长](word-returns.zh-CN.md)与[最短周期](word-exterior.zh-CN.md) | [双段增长](paired-short.zh-CN.md)、[四步返回密度](neutral-sieve.zh-CN.md)与[七进制障碍](seven-window.zh-CN.md) |
+| 只看两端能推断什么？ | [十进制 435 对数位的精确阈值](decimal-ends.zh-CN.md) | [全九数](maximal-repdigits.zh-CN.md)、[中央进位](centre-split.zh-CN.md)与[典型等待时间](typical-delay.zh-CN.md) |
+| 只读一遍需要多少内存？ | [有限步判定的内存下界](guarded-comparison.zh-CN.md) | [无限步判定的集合相交编码](lychrel-intersection.zh-CN.md) |
 | 起点本身是回文时怎么算？ | [两种定义与四进制的 255](positive-steps.zh-CN.md) | [Lean 等价关系](../formal/PositiveSteps.lean)与 [290 的未决问题](verified/appendix-290/README.zh-CN.md) |
 | 怎样从一个例子得到无穷族？ | [4501 进制的 16 位实例](one-overflow-census.zh-CN.md#1-一个独立的-16-位数字示例) | [9213 进制的 18 位实例](one-run-period-three.zh-CN.md#1-一个-18-位数字的例子及一个初等证明)和 [200 个单段增长进制](ordinary-one-run-families.zh-CN.md) |
 | 两个起点以后会相遇吗？ | [三进制](ternary-lychrel.zh-CN.md#3-任意编码与不同的正向轨道)与[六进制](base6-orbits.zh-CN.md)的轨道编码 | [相同位数下的计数](formal-suite.zh-CN.md#同长度下的认证计数)和 [197 进制](base197-one-run.zh-CN.md) |
+| 利克瑞尔数能否用有限状态机识别？ | [把集合相交编码成永不回文](lychrel-intersection.zh-CN.md) | [内核复验报告](../results/intersection_lean.json)和[返回编码的矩阵秩](return-codes.zh-CN.md) |
 | 哪些整数会进入指定轨道？ | [三进制反向搜索](ordinary-ancestry.zh-CN.md)和 [2 的幂进制](power-entrance.zh-CN.md) | [任意进制中七位目标的全部前驱](results.zh-CN.md#七位目标的全部前驱) |
 | 一步相加何时得到回文？ | [镜像数位和与二进制特例](verified/appendix-hit/README.zh-CN.md) | [Lean 证明](verified/appendix-hit/PairRule.lean)和[二进制判据](verified/appendix-hit/PairBinary.lean) |
-| 十进制回文能出现多频繁？ | [前十二次最早时间](verified/appendix-middle/README.zh-CN.md)和[第十二次的等号条件](verified/appendix-exact/README.zh-CN.md) | [频率上界](verified/appendix-seventh/README.zh-CN.md)、[位数增长与 196](verified/appendix-orbit/README.zh-CN.md)、[向更长数位推广](verified/appendix-lift/README.zh-CN.md) |
+| 十进制回文能出现多频繁？ | [前十二次最早时间](verified/appendix-middle/README.zh-CN.md)和[第十二次的等号条件](verified/appendix-exact/README.zh-CN.md) | [第十三次下界与出现频率](decimal-window.zh-CN.md)、[位数增长与 196](verified/appendix-orbit/README.zh-CN.md)、[向更长数位推广](verified/appendix-lift/README.zh-CN.md) |
 | 没找到解的搜索究竟排除了什么？ | [单段相同数字](verified/appendix-frontier/README.zh-CN.md)和[两段周期串](paired-periods.zh-CN.md) | [十进制增长约束](verified/appendix-strict/README.zh-CN.md)与[进位时序](temporal-center.zh-CN.md) |
 | 读取顺序怎样影响矩阵秩？ | [十进制纪录的算术张量几何](verified/appendix-paired/README.zh-CN.md) | [前驱张量](entrance-tensor.zh-CN.md)、[六位切分](six-cuts.zh-CN.md)和[带标记的游走](verified/appendix-atg/README.zh-CN.md) |
 

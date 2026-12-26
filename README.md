@@ -9,7 +9,34 @@ reverse-and-add? LychrelF finds such integers, proves why they work, and
 studies what still prevents a proof in decimal. **The case of 196 in
 base 10 remains open.**
 
-[**222 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
+[**410 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
+
+## A Lychrel number in base 5
+
+**★ Tab Ye · LychrelF.** There is a base-five Lychrel number of **every length from 1,595 digits on**.
+Start with [these 1,595 digits](results/quinary_short.txt), denoted by $u$.
+Split the first [1,622-digit word](results/quinary_digits.txt) into $X,M,Y$ of lengths
+623, 376 and 623. Let $W_5(k)$ insert $k$ fours and $k$ zeros in the two gaps.
+Here $T_b$ means one reverse-and-add in base $b$.
+
+```math
+W_5(k)=X\,4^k M\,0^k Y,\qquad
+T_5^{58}(u)=W_5(0),\qquad T_5^{22}(W_5(k))=W_5(k+5).
+```
+
+The first 58 additions avoid palindromes. Every later phase has a fixed mismatch
+in the outer six pairs of digits, however large $k$ becomes.
+[Check the proof with a short Python program](docs/quinary.md) or read
+[the Lean theorem](formal/QuinaryShort.lean#L15). The [first time at each length](docs/quinary.md#2-lengths-step-counts-and-the-scope-of-the-result)
+is known exactly for this orbit. The global minimum is open.
+
+| What is counted in base 5? | Result |
+|---|---|
+| [1,595-digit inputs](docs/quinary-fibers.md) that reach $T_5(u)$ in one addition | Exactly $2^{525}3^{205}5^{153}$, more than $6.2\times10^{362}$. All are strict Lychrel numbers. |
+| [Starting integers](docs/paired-preimages.md) up to $X$ | At least a constant times $X^{0.8039}$ for sufficiently large $X$. Different starts may merge. |
+| [Trajectories that never meet](docs/quinary-orbits.md) | At 3,000 digits, **100,017,707,001,094** by a Lean proof. Twelve paths and a separate finite certificate raise the bound to **100,017,707,237,414**. |
+| [Starting palindromes](docs/quinary-palindromes.md) that never produce another palindrome | Examples of 1,619, 1,706 and 2,542 digits, and every length from 1,729 on. |
+| [Memory needed to decide membership](docs/lychrel-intersection.md) | At least $2^{\lfloor(D-1745)/12\rfloor}$ states on $D\ge1745$ digits for a deterministic machine reading from left to right. |
 
 ## A Lychrel number in base 3
 
@@ -48,19 +75,23 @@ The project makes no claim of worldwide priority.
 | Base | What LychrelF establishes |
 |---|---|
 | **3** | ★ The seed above and [infinitely many pairwise disjoint trajectories](docs/ternary-lychrel.md#3-arbitrary-codes-and-distinct-forward-trajectories). |
+| **5** | ★ [Eight returning families](docs/quinary.md). The [shortest possible return](docs/word-exterior.md) takes 22 steps, allowing any number of growing words. In base 3 it takes 20. |
 | **6** | ★ [Two families indexed by finite words](docs/base6-orbits.md). Codes with a nonzero symbol give infinitely many disjoint trajectories beyond the six previously described. |
+| **9** | ★ [At least 394,408,042,824 disjoint trajectories](docs/nine-word.md) from 1,000-digit inputs. Existence in base 9 was known. |
 | **13** | ★ [Four two-parameter families](docs/base13-one-run.md) and a classification at the shortest period, 10, for one growing run of a repeated digit. Existence in this base was known. |
+| **295, 619, 2603, 2993** and others | ★ [125 more bases](docs/bases.md#base-five-and-other-paired-returns) from paired growth, including six with prior examples. Base 295 is the [least base for a seven-step return](docs/word-returns.md). Its two families never meet. |
 | **197** | ★ [Binary codes](docs/base197-one-run.md) give $2^m$ disjoint trajectories starting at length $378+470m$ for every $m\ge0$. Six additions grow the middle by three digits. |
-| **2076, 3921, 4501, 9213** and others | ★ The [one-run catalogue](docs/ordinary-one-run-families.md) covers **200 bases** including 4, 13 and 197. Among bases up to one billion, [exactly 148](docs/lifted-one-overflow.md) admit a three-step return of this type. The smallest is 3921. |
+| **426, 802, 2313, 21387, 95660** and others | ★ [62 additional bases](docs/bases.md#additional-kernel-checked-seeds), including 33 odd bases. With one growing run, the [least bases for returns in eight, nine and ten steps](docs/return-minima.md) are **426, 3921 and 13** respectively. |
+| **15718074, 134216195, 146866329** | ★ Only these three bases up to one billion admit a [nine-step one-run return that gains one digit](results/nine_census.json). The seeds have 24,030, 238 and 22,362 digits respectively. |
+| **2076, 3921, 4501, 9213** and others | ★ The [original one-run catalogue](docs/ordinary-one-run-families.md) covers **200 bases** including 4, 13 and 197. Among bases up to one billion, [exactly 148](docs/lifted-one-overflow.md) admit a three-step return of this type. The smallest is 3921. |
 | **950, 1010, 1106, 1286, 1502, 1538, 1634, 2906, 27026, 4073906** | ★ [Four-step constructions](docs/bases.md#four-step-constructions) with explicit seeds. The [base-4073906 seed](docs/base4073906-shell-family.md) has **1,583,958 digits**. |
 | **Every power of two** | For $b=2^m$ with $m\ge1$, the [five-digit seed](docs/power-entrance.md) $b^4+b^3-2$ works. LychrelF proves its exact length growth and counts all ancestors of its second iterate. |
 | **2, 4, 8, 9, 11, 16, 17, 26, 50, 98, 146** | [Reference examples](docs/reference-proofs.md), [paired returns](docs/paired-periods.md) and [four-step families](docs/extended-base-shell-families.md) in bases with earlier constructions. ★ In base 146, an [asymmetric construction](docs/base146-context-shell-families.md) gives a further two-parameter family. |
 
-The [index](docs/bases.md) counts each base once. Lean and Nanoda checked
-one explicit seed in **209 bases**, including **72 odd bases**. Word identities
-and computational certificates cover **13 additional bases**. The
-power-of-two theorem continues beyond this finite list. [Other work](docs/bases.md#earlier-work)
-also reports examples in **20, 77, 235, 306, 390 and 467**, outside the index.
+The [index](docs/bases.md) counts each base once. Lean and Nanoda checked an
+explicit seed in **410 bases, including 121 odd bases**. The
+power-of-two theorem covers infinitely many more. The [credits](docs/bases.md#earlier-work)
+include earlier examples in **20, 77, 235, 306, 390 and 467**.
 
 [VanLandingham's convention](docs/positive-steps.md) tests after the first
 addition. The strict convention also tests the starting number. Every indexed
@@ -80,8 +111,11 @@ different [record holders](docs/verified/appendix-middle/README.md).
 | Include step 0 | 0 | 1 | 2 | 3 | 5 | 7 | 9 | 10 | 11 | 15 | 17 | **52** |
 
 - **Twelfth visit.** The [exact criterion](docs/verified/appendix-exact/README.md) concerns the first term tested. It must be a palindrome made of copies of `10001` separated by 19 or at least 21 zeros. A gap of 20 fails. A single copy works, as in `10000 → 10001`.
-- **Frequency.** If $H(n,t)$ counts palindromes in the first $t$ outputs, then $7H(n,t)\le t+59$. Including the initial value changes 59 to 60. [Both additive constants are sharp](docs/verified/appendix-seventh/README.md).
-- **The orbit of 196.** If the number has gained $g$ digits after $t$ additions, then $2g>t$ holds [only at step 9](docs/verified/appendix-orbit/README.md#the-196-orbit). Any future palindrome would require $2g<t$. Whether one ever appears remains open.
+- **Thirteenth visit.** At least **97** additions are needed. Every 96 consecutive terms contain at most 12 palindromes. Whether step 97 is attainable remains open.
+- **Frequency.** If $H(n,t)$ counts palindromes in the first $t$ outputs, then $11H(n,t)\le t+103$. Including the initial value changes the constant to 104. A separate C++ verifier checks [the new certificates](docs/decimal-window.md). Both additive constants are sharp. The earlier [one-seventh bound](docs/verified/appendix-seventh/README.md) also has a formal proof.
+- **The orbit of 196.** If the number has gained $g$ digits after $t$ additions, then $2g>t$ holds [only at step 9](docs/verified/appendix-orbit/README.md#the-196-orbit). Any future palindrome would require $2g<t$. For $t\ge10000$ we also have $11H(196,t)+9975\le t$. Whether one ever appears remains open.
+- **Repeating ends.** For $1\le p\le33$, a match at both ends at least 435 digits deep is possible exactly at 8, 11, 12, 16, 22, 24, 32 and 33 additions. [The threshold is sharp](docs/decimal-ends.md). None of these matches gives a return with growing blocks.
+- **Strings of nines.** From $D\ge4$ nines, [any later palindrome](docs/maximal-repdigits.md) requires at least $2D+10000$ additions. For 999 the exact wait is 16.
 
 ## Related research
 
@@ -93,6 +127,11 @@ constructs **2,149,991,425 pairwise disjoint Lychrel trajectories** from
 
 | Question | What the search led to |
 |---|---|
+| Can one construction produce many disjoint trajectories? | A [choice of two extensions](docs/switch-codes.md) works on 178 verified returns in 148 bases. For every power-of-two base it gives at least **267,347,509,271** trajectories at 200 digits. |
+| What if we only ask about the next 176 additions? | With 1,000 decimal input digits, an exact deterministic [one-pass test](docs/guarded-comparison.md) needs at least **1,326 bits** at the midpoint. |
+| How long does a typical input wait? | For uniform $D$-digit decimal inputs, the chance of a palindrome by $(4/3-\varepsilon)\log_{10} D$ steps [tends to zero](docs/typical-delay.md) for fixed $0<\varepsilon<4/3$. |
+| Can a finite automaton recognize Lychrel numbers? | **No** in every power-of-two base and in bases 3, 5, 6, 9, 11 and 13. Under either convention the [full language is nonregular](docs/lychrel-intersection.md). Encode two sets at opposite ends of the input. It avoids palindromes forever exactly when the sets intersect. |
+| How many disjoint paths can start at one width? | In base 802 at least **137,438,953,470** start at 1,000 digits. [Return codes](docs/return-codes.md) give exact meeting criteria and counts within four families. |
 | Which starts reach the same number? | We classified every predecessor of [one seven-digit target](docs/entrance-times.md) in every base. In decimal, **921** starts reach **1,098,900**, counting the target itself. Counting from step 1, their first palindromes occur at steps 10 through 13. |
 | Can the same pattern recur at any larger width? | In any base, [a construction using two copies](docs/verified/appendix-lift/README.md) reproduces any finite sequence of palindrome hits and misses at every sufficiently large width. For the first 53 steps from `10000`, **every decimal width from 31 onward** works. |
 | Does digit order change the matrix rank? | For the [twelfth-visit test](docs/verified/appendix-paired/README.md) counting from step 1, the usual middle cut at 256 digits has rank **120,828**. Reading opposite digits together keeps every cut at rank **28 or less** at every width. This is one application of arithmetic tensor geometry (ATG). |
@@ -109,12 +148,24 @@ can be proved for auxiliary carry maps.
 ## Check the results
 
 From the repository root with Python 3.11 or later, verify the ternary family,
-print the selected seed and check all 231 witnesses in the finite catalogue.
+print the selected seed and check all 231 original witnesses and the
+additional batches.
 
 ```sh
 python3 -B scripts/verify_ternary.py
 python3 -B scripts/ordinary_catalog.py --base 3
 python3 -B scripts/ordinary_catalog.py
+python3 -B -I scripts/return_seeds.py
+python3 -B -I scripts/single_census.py
+python3 -B -I scripts/return_nine.py
+python3 -B -I scripts/quinary.py
+python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/quinary_entrance.py
+python3 -B -I scripts/quinary_palindromes.py
+python3 -B -I scripts/quinary_codes.py --count 3000
+python3 -B -I scripts/quinary_sets.py
+python3 -B -I scripts/paired_seeds.py
 ```
 
 Build the [C++20 search programs](docs/native-search.md) with
@@ -128,8 +179,9 @@ python3 -B scripts/replay_ordinary.py --bin-dir build/native --groups scan
 ~~~
 
 The [verification guide](docs/verified/README.md) covers **562 named results**
-checked by Lean and Nanoda, the 209 separate seed statements and the
-computations outside those proofs.
+checked by Lean and Nanoda, the original 209 seed statements and the
+computations outside those proofs. See [results and proofs](docs/results.md)
+for the new batches and replay commands.
 
 ## Citation and scope
 

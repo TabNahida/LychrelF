@@ -34,6 +34,24 @@ and 821,223,649. Thus **at least 2,149,991,425 trajectories** have a
 
 [Lean counting proof](../formal/OrbitCounts.lean) · [Counts in bases three and six](formal-suite.md#certified-counts-at-the-same-length) · [More families from closed walks](paired-orbits.md)
 
+**A second count.** In [base 802](return-codes.md) the ends cost 428 digits
+and each bit costs 16. At width 1,000 there is room for at most 35 bits.
+Counting from the empty word gives $2^{36}-1$ messages. Pad each with
+copies of the middle digit. One cycle gains two digits. Starting before
+the first gain or after it, with the padding adjusted to fit, realizes
+both parities for the original central length. This gives **137,438,953,470
+disjoint trajectories**. The same codes yield an identity submatrix of
+order $2^{36}-1$ for the finite return test.
+
+**Why counting starts is different.** In [base five](quinary-orbits.md)
+a code in the middle can survive indefinitely. At 3,000 digits a single
+choice of center already gives 100,017,707,001,094 disjoint trajectories.
+By contrast, [splitting each opposite sum](paired-preimages.md) produces
+many starting values that merge after just one addition. Both results are
+lower bounds, on different sets. The [switch construction](switch-codes.md)
+also works in every power-of-two base. A [different construction in
+base nine](nine-word.md) counts paths by a rational generating function.
+
 ## 2. Which starts merge into a given target?
 
 Take the seven-digit target $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$ and count
@@ -88,14 +106,25 @@ outputs and $g$ for the increase in digit count over the same steps.
 
 | Scope | Bound | What it tells us |
 |---|---|---|
-| Every positive decimal input | $7H(n,t)\le t+59$ | The long-run upper density is at most $1/7$. At $n=10000$ and $t=18$ there are 11 hits, so 59 cannot be lowered. |
-| The orbit of 196, $t\ge100$ | $7H(196,t)+82\le t$ | A stronger restriction holds throughout the future of this particular orbit. |
+| Every positive decimal input | $11H(n,t)\le t+103$ | The long-run upper density is at most $1/11$. At $n=10000$ and $t=18$ there are 11 hits, so 103 cannot be lowered. |
+| The orbit of 196, $t\ge10000$ | $11H(196,t)+9975\le t$ | A stronger restriction holds throughout the future of this particular orbit. |
 | The orbit of 196, $t\ge0$ | $2g>t$ exactly at $t=9$ | A future palindrome requires $2g<t$ at that step. This is a necessary condition. |
 
-The [frequency proof](verified/appendix-seventh/README.md) and
+The [frequency proof](decimal-window.md) and
 [growth proof](verified/appendix-orbit/README.md#the-196-orbit) extend
 finite initial calculations by induction. Whether 196 ever reaches a
-palindrome and whether any orbit attains limiting density $1/7$ remain open.
+palindrome and whether any orbit attains limiting density $1/11$ remain open.
+
+A [separate certificate for the thirteenth visit](decimal-window.md) limits
+every 96 consecutive outputs to 12 palindromes. Substituting $t=96$ in
+the uniform frequency bound alone gives 18. Different arguments give
+the stronger bounds at short and long time scales.
+
+**Special inputs and typical inputs.** Start from $D$ decimal nines with
+$D\ge4$. If a palindrome ever recurs, it takes [at least](maximal-repdigits.md) $2D+10000$ additions. For a uniform random $D$-digit integer,
+the [probability of a palindrome](typical-delay.md) by
+$(4/3-\varepsilon)\log_{10} D$ tends to zero for fixed $0<\varepsilon<4/3$.
+Neither statement decides whether 196 ever reaches a palindrome.
 
 ## 5. Why does reading the digits from both ends help?
 
@@ -121,6 +150,30 @@ the natural order in base 32 needs real rank at least 512 and the paired
 order needs just 1. These are ranks of specified matrices. They do not
 give a general running-time bound for Lychrel searches.
 
+**A fixed target.** At 1,595 digits, testing whether a base-five input
+has the [same first image as the short seed](quinary-fibers.md) gives a
+matrix of rank $2^{525}3^{205}5^{153}$ at the ordinary middle cut.
+Putting opposite positions together gives a sharp maximum of five.
+The [palindromic examples](quinary-palindromes.md) also yield an
+identity submatrix for the difference of the two Lychrel indicators.
+
+**A longer time limit.** Take a 1,000-digit decimal input and ask if any
+of its first 176 additions produces a palindrome. A deterministic algorithm
+reading once from the high end needs [at least 1,326 bits](guarded-comparison.md)
+at the midpoint. Two equal-size parts of the input encode a comparison.
+Their possible values give a triangular submatrix with $10^{399}$ rows and ones on the diagonal.
+
+**What if we iterate forever?** In base three encode two sets of $m$
+bits each at opposite ends of an $82+14m$ digit integer. All $4^m$
+starts merge at step 10. Exactly $3^m$ of them visit a palindrome once,
+at step 1. The rest avoid palindromes forever. The [intersection construction](lychrel-intersection.md)
+gives a submatrix of rank exactly $2^m-1$ under either Lychrel convention.
+A singleton suffix recovers any chosen bit of the prefix. A deterministic
+single pass from the high end must therefore distinguish at least $2^m$
+states. This also works in bases [5](quinary-palindromes.md), 6, 9, 11, 13 and every power-of-two base.
+Whether pairing keeps the rank bounded for the full infinite-time test
+remains open.
+
 ## 6. Which growth patterns can be ruled out?
 
 **Ordinary orbits.** In bases 25 and 26 the [lower limit of the average
@@ -143,6 +196,18 @@ one billion](lifted-one-overflow.md). For **each fixed period**, the
 [proportion of bases](one-overflow-density.md) admitting a return with
 $g=1$ tends to zero. This leaves open whether there are infinitely many
 such bases and how often other constructions work.
+
+In the same range, [only three bases](return-minima.md) work in nine
+steps with $g=1$. Allowing all growth rates drops the least base for a
+nine-step return to 3921 by repeating a three-step return three times.
+This distinction matters when counting primitive periods.
+
+**Allowing several growing words.** The [minimum return periods](word-exterior.md)
+in bases three, five, six and nine are 20, 22, 12 and 10 respectively.
+In [decimal](decimal-ends.md), two ends of 435 digits can agree again
+after 8, 11, 12, 16, 22, 24, 32 or 33 steps among the first 33.
+None of those eight cases closes into a growing return. This distinguishes
+a long match from an identity that holds for all sufficiently large widths.
 
 ## 7. What did the carry calculations settle?
 

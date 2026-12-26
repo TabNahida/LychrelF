@@ -27,6 +27,29 @@ local function engine(name, options)
 end
 
 engine("native_scan", {gmp = true, openmp = true})
+engine("return_search", {openmp = true})
+engine("audit_decimal_window", {openmp = true})
+engine("decimal_window")
+engine("decimal_ends", {openmp = true})
+engine("decimal_layers")
+engine("decimal_ring", {openmp = true})
+engine("audit_decimal_ring", {openmp = true})
+engine("audit_decimal_ends", {openmp = true})
+engine("decimal_density")
+engine("reduce_decimal_density")
+engine("seven_layers")
+engine("paired_short")
+engine("quinary_search")
+engine("quinary_entrance")
+engine("quinary_palindromes")
+engine("word_returns")
+engine("word_exterior", {gmp = true})
+engine("alternating_strips")
+engine("audit_paired_short")
+engine("neutral_sieve", {openmp = true})
+engine("audit_neutral_sieve", {openmp = true})
+engine("marker_scan")
+engine("nines", {openmp = true})
 for _, name in ipairs({
     "atg_entropy", "power_preimage", "certify_ancestry", "audit_ancestry",
     "paired_orbits", "entrance_tensor", "five_chains"
@@ -36,7 +59,7 @@ end
 
 for _, name in ipairs({
     "growth_means", "alternating_groups", "short_ancestors", "six_cuts",
-    "atg_strips", "orbit_tensor", "orbit_entropy", "power_ancestors",
+    "return_codes", "return_orbits", "atg_strips", "orbit_tensor", "orbit_entropy", "power_ancestors",
     "paired_periods", "audit_paired_periods", "paired_preimages", "temporal_center",
     "one_run_graph", "base197_raw_graph", "one_overflow_forward", "one_overflow_reverse",
     "period_three_digits", "period_three_sums", "period_four_pairs", "audit_period_four_pairs",
@@ -48,6 +71,15 @@ for _, name in ipairs({
 end
 
 -- Only the widest schedules need Clang's _BitInt. Keep these builds serial.
+target("return_search_wide")
+    set_default(false)
+    set_kind("binary")
+    set_toolchains("clang")
+    set_warnings("all", "extra")
+    add_defines("WIDE_RETURN")
+    add_files("scripts/return_search.cpp")
+target_end()
+
 for _, name in ipairs({"one_run_frontiers", "audit_one_run_frontiers"}) do
     engine(name, {openmp = true})
     target(name .. "_wide")
@@ -66,11 +98,11 @@ target("wide_cuts")
     add_deps("one_run_frontiers_wide", "audit_one_run_frontiers_wide")
 target_end()
 
-for _, name in ipairs({"check_one_run_tables", "check_period_seven_layers"}) do
+for _, name in ipairs({"check_one_run_tables", "check_period_seven_layers", "check_return_search"}) do
     target(name)
         set_kind("binary")
         add_files("tests/" .. name .. ".cpp")
-        if name == "check_one_run_tables" then
+        if name == "check_one_run_tables" or name == "check_return_search" then
             openmp()
         end
         add_tests("default")

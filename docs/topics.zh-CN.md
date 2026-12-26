@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 520 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 542 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,15 +12,15 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (19)
-4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (22)
+3. [证明与核查附录](#专题-3--证明与核查附录) (20)
+4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (28)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (11)
-6. [张量秩与熵](#专题-6--张量秩与熵) (7)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (11)
-8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (21)
+6. [张量秩与熵](#专题-6--张量秩与熵) (9)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (19)
+8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
-10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (35)
-11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (26)
+10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
+11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (29)
 12. [122 进制](#专题-12--122-进制) (18)
 13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (38)
 14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (21)
@@ -59,6 +59,7 @@
 
 | 简体中文 | English |
 |---|---|
+| [十进制轨道中，回文能出现多频繁？](decimal-window.zh-CN.md) | [How often can a decimal orbit hit a palindrome?](decimal-window.md) |
 | [四进制起点 290 的 4194304 步核验](verified/appendix-290/README.zh-CN.md) | [Base four, seed 290, through 4,194,304 additions](verified/appendix-290/README.md) |
 | [带标记闭游走的精确矩阵秩](verified/appendix-atg/README.zh-CN.md) | [Exact matrix ranks for a marked closed walk](verified/appendix-atg/README.md) |
 | [任意截断上限下两种定义的计数差](verified/appendix-conventions/README.zh-CN.md) | [Counting the difference between the two conventions at any cutoff](verified/appendix-conventions/README.md) |
@@ -85,6 +86,12 @@
 
 | 简体中文 | English |
 |---|---|
+| [一个五进制利克瑞尔数](quinary.zh-CN.md) | [A Lychrel number in base five](quinary.md) |
+| [五进制中永不相遇的轨道有多少条](quinary-orbits.zh-CN.md) | [Counting base-five trajectories that never meet](quinary-orbits.md) |
+| [五进制中有多少个起点会在第一步汇合？](quinary-fibers.zh-CN.md) | [How many base-five starts merge in one addition?](quinary-fibers.md) |
+| [五进制利克瑞尔数的起点可以是回文](quinary-palindromes.zh-CN.md) | [Palindromic Lychrel numbers in base five](quinary-palindromes.md) |
+| [九进制下互不相交的利克瑞尔轨道计数](nine-word.zh-CN.md) | [Counting disjoint Lychrel trajectories in base nine](nine-word.md) |
+| [从一次成对返回构造指数多条互不相交的轨道](switch-codes.zh-CN.md) | [From one paired return to exponentially many disjoint trajectories](switch-codes.md) |
 | [1286 进制混合核心族的两两分离与计数](base1286-mixed-tail-separation.zh-CN.md) | [Pairwise separation and counting of the base-1286 mixed core families](base1286-mixed-tail-separation.md) |
 | [1286 进制中经验证的无穷外壳族](base1286-shell-family.zh-CN.md) | [A certified infinite shell family in base 1286](base1286-shell-family.md) |
 | [十三进制的四个双参数利克瑞尔数族](base13-one-run.zh-CN.md) | [Four two-parameter Lychrel families in base thirteen](base13-one-run.md) |
@@ -132,6 +139,8 @@
 
 | 简体中文 | English |
 |---|---|
+| [在时限内检测回文，需要多少内存？](guarded-comparison.zh-CN.md) | [Memory needed to detect a palindrome within a time limit](guarded-comparison.md) |
+| [有限自动机能识别利克瑞尔数吗？](lychrel-intersection.zh-CN.md) | [Can a finite automaton recognize Lychrel numbers?](lychrel-intersection.md) |
 | [一族利克瑞尔数起点的算术张量几何](atg-carry-cuts.zh-CN.md) | [Arithmetic tensor geometry of a family of ordinary Lychrel seeds](atg-carry-cuts.md) |
 | [数位对字母表下典型进位切分的熵](atg-digit-entropy.zh-CN.md) | [Entropy of a typical carry cut in the digit-pair alphabet](atg-digit-entropy.md) |
 | [近似完整进位表的代价](atg-entropy.zh-CN.md) | [The cost of approximating the full carry table](atg-entropy.md) |
@@ -146,6 +155,14 @@
 
 | 简体中文 | English |
 |---|---|
+| [任意多个数块同时增长时，返回所需的最小进制](word-returns.zh-CN.md) | [Least bases for a return with any number of growing blocks](word-returns.md) |
+| [小进制下的最短返回步数](word-exterior.zh-CN.md) | [Minimum return lengths in small bases](word-exterior.md) |
+| [两段等长增长时的短周期回归](paired-short.zh-CN.md) | [Short returns with two growing blocks](paired-short.md) |
+| [四步回归能出现在多大比例的进制中](neutral-sieve.zh-CN.md) | [How common can a four-step return be?](neutral-sieve.md) |
+| [五进制与七进制的交替溢出](alternating-strips.zh-CN.md) | [Alternating overflows in bases five and seven](alternating-strips.md) |
+| [五种联合模式在任意正整数倍周期下的障碍](neutral-windows.zh-CN.md) | [Five obstructions at every multiple of a joint pattern](neutral-windows.md) |
+| [十进制数的首尾何时能同时重现？](decimal-ends.zh-CN.md) | [When can both ends of a decimal number return?](decimal-ends.md) |
+| [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) | [How long can a constant middle persist in base seven?](seven-window.md) |
 | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) | [A necessary base congruence for alternating neutral returns](alternating-groups.md) |
 | [正比例的进制中存在数位增长](dyadic-growth.zh-CN.md) | [Digit growth in a positive proportion of bases](dyadic-growth.md) |
 | [无限制轨道经验证的局部增长界](growth-means.zh-CN.md) | [Certified local growth bounds for unrestricted trajectories](growth-means.md) |
@@ -164,6 +181,7 @@
 
 | 简体中文 | English |
 |---|---|
+| [八步、九步、十步返回的最小进制](return-minima.zh-CN.md) | [Least bases for returns in eight, nine and ten steps](return-minima.md) |
 | [与溢出间隔无关的密度定理](active-prime-density.zh-CN.md) | [A density theorem independent of the overflow gaps](active-prime-density.md) |
 | [完整的返回语言与五十种二进制轨道编码](lifted-languages.zh-CN.md) | [Entire return languages and fifty binary orbit codes](lifted-languages.md) |
 | [对十亿个进制中周期 3 和周期 5 的普查](lifted-one-overflow.zh-CN.md) | [A billion-base census at periods three and five](lifted-one-overflow.md) |
@@ -216,6 +234,7 @@
 
 | 简体中文 | English |
 |---|---|
+| [用二进制编码构造永不相遇的轨道](return-codes.zh-CN.md) | [Binary codes for trajectories that never meet](return-codes.md) |
 | [对三种分支状态编解码器的独立复核](branch-core-codec-review.zh-CN.md) | [Independent review of the three branch-state codecs](branch-core-codec-review.md) |
 | [50、98 和 1286 进制的完整有限状态核心编解码器](branch-core-codecs.zh-CN.md) | [Complete finite-state core codecs in bases 50, 98, and 1286](branch-core-codecs.md) |
 | [分支核心的完整字面值表](branch-core-literal-tables.zh-CN.md) | [Complete branch-core literal tables](branch-core-literal-tables.md) |
@@ -258,6 +277,9 @@
 
 | 简体中文 | English |
 |---|---|
+| [中央数位何时必然出现差异？](centre-split.zh-CN.md) | [When must the central digits stop agreeing?](centre-split.md) |
+| [一串 9 何时可能再遇到回文？](maximal-repdigits.zh-CN.md) | [Can a string of nines reach another palindrome?](maximal-repdigits.md) |
+| [大多数整数在多长时间内不会出现回文？](typical-delay.zh-CN.md) | [How long do most integers avoid palindromes?](typical-delay.md) |
 | [26 进制中心问题中的两种末端进位](compatible-center-returns.zh-CN.md) | [Both terminal carries in the base-26 center problem](compatible-center-returns.md) |
 | [周期 4 带来的 122 进制中心新构造](compatible-higher-periods.zh-CN.md) | [Period four opens a new base-122 center route](compatible-higher-periods.md) |
 | [相容进制 122 和 26 中前缀的时间返回](compatible-temporal-heads.zh-CN.md) | [Temporal prefix returns in compatible bases 122 and 26](compatible-temporal-heads.md) |

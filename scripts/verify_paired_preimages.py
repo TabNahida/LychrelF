@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check weighted carry graphs for ordinary starting integers in seven bases."""
+"""Check weighted carry graphs for ordinary starting integers in eight bases."""
 
 import argparse
 from itertools import product
@@ -12,6 +12,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.native import executable  # noqa: E402
+from scripts import quinary  # noqa: E402
 from scripts.verify_paired_periods import PRIMARY, check, digest, read, verify_example  # noqa: E402
 
 SOURCE = ROOT / "scripts/paired_preimages.cpp"
@@ -23,6 +24,7 @@ SMALL = ((3, "00111", "11010", 0, 2, 5414),
          (6, "01", "10", 1, 2, 8196))
 JOBS = ((3, "00111", "11010", 4, 13, 6440),
         (4, "001", "001", 2, 12, 9090),
+        (5, quinary.BITS, quinary.CASES[0][1], 18, 13, 13300),
         (6, "01", "10", 1, 12, 13860),
         (8, "0001", "0001", 3, 12, 23100),
         (9, "00011", "00001", 2, 11, 27370),
@@ -48,21 +50,35 @@ def step(b, word):
     return "".join(reversed(buf))
 
 
-def frames(data, job, odd=0):
-    """Recheck the infinite baseline, the mismatch and the boundary at k=0."""
-    b, bits, carries, start, m, _ = job
+def samples_for(data, b, bits, carries, odd):
+    if b == 5:
+        task, word = list(quinary.inputs())[odd]
+        check((bits, carries, odd) == task[1:4], "quinary orientation")
+        quinary.paired.certify(task, word)
+        w = task[4]
+        rows = []
+        for v, a in quinary.paired.phases(task, word):
+            text = "".join(map(str, v))
+            rows.append((text[:w], a, text[w:-w], text[-w:]))
+        return len(rows), rows
     r = next(h for row in data["rows"] if row["base"] == b for h in row["neutral"]
              if h["bits"] == extend(bits, 0, row["period"])
              and h["carries"] == extend(carries, 0, row["period"])
              and "example" in h["centers"][0])
     p = verify_example(b, r, r["centers"][odd])
-    samples = r["centers"][odd]["example"]["phases"]
+    return p, r["centers"][odd]["example"]["phases"]
+
+
+def frames(data, job, odd=0):
+    """Recheck the infinite baseline, the mismatch and the boundary at k=0."""
+    b, bits, carries, start, m, _ = job
+    p, samples = samples_for(data, b, bits, carries, odd)
     check(all(x != y[::-1] for x, a, middle, y in samples), "missing fixed mismatch")
     check(start < p and p % len(bits) == p % len(carries) == 0, "periodic extension")
     out = []
     for i in range(start, start+m+2):
         x, a, middle, y = samples[i % p]
-        j = (i//p)*(r["bits"].count("1")//2)
+        j = (i//p)*(extend(bits, 0, p).count("1")//2)
         core = DIGITS[a]*j + middle + DIGITS[b-1-a]*j
         c, delta = int(carries[i % len(carries)]), int(bits[i % len(bits)])
         out.append((x, core, y, b**delta*c-1, c))
@@ -140,6 +156,7 @@ def run(jobs=SMALL+JOBS, bin_dir=None):
             print("Verified", line.strip(), flush=True)
             rows.append(row)
     return {"source_sha256": digest(SOURCE), "primary_sha256": digest(PRIMARY),
+            "quinary_sha256": digest(quinary.DIGITS),
             "verifier_sha256": digest(Path(__file__)), "rows": rows}
 
 

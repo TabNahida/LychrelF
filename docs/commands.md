@@ -9,9 +9,91 @@ scanner options see [native searches](native-search.md). The longer
 commands below reproduce individual studies and historical runs. Some
 write to `results/`. Use a separate copy to preserve archived reports.
 
+## Checking the new results
+
+From the repository root run the following commands to check saved
+seeds, search coverage, coded examples and a small decimal certificate.
+
+```sh
+xmake -j4
+xmake test
+python3 -B -I scripts/return_seeds.py
+python3 -B -I scripts/single_census.py
+python3 -B -I scripts/return_nine.py
+python3 -B -I scripts/return_minima.py
+python3 -B -I scripts/return_ranges.py
+python3 -B -I scripts/return_codes.py
+python3 -B -I scripts/intersection.py
+python3 -B -I scripts/decimal_bounds.py
+python3 -B -I scripts/quinary.py
+python3 -B -I scripts/quinary_short.py
+python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/quinary_entrance.py
+python3 -B -I scripts/quinary_codes.py --count 3000
+python3 -B -I scripts/quinary_search.py --count 3000
+python3 -B -I scripts/quinary_palindromes.py
+python3 -B -I scripts/quinary_sets.py
+python3 -B -I scripts/seven.py
+python3 -B -I scripts/middle.py
+```
+
+See the [native guide](native-search.md) for larger runs. Details of
+graph searches, kernel replay and larger certificates appear in
+[minimum returns](return-minima.md), [return codes](return-codes.md),
+[set intersection](lychrel-intersection.md) and [decimal bounds](decimal-window.md).
+The on-demand compilation options below apply to the earlier programs.
+
+### Reproduce the search and the proof separately
+
+The [base-five proof](quinary.md) includes a short integer-only check.
+For a new search followed by dual-kernel replay, run these as separate jobs.
+The backward search with a limit on retained branches can miss solutions.
+Each returned start is checked without assuming search completeness.
+
+```sh
+python3 -B -I scripts/quinary_short.py --search
+python3 -B -I scripts/quinary_short.py --lean
+python3 -B -I scripts/quinary_fibers.py --lean
+python3 -B -I scripts/quinary_codes.py --lean
+python3 -B -I scripts/quinary_palindromes.py --search
+python3 -B -I scripts/quinary_palindromes.py --lean
+python3 -B -I scripts/quinary_sets.py --lean
+```
+
+For the [other paired bases](paired-short.md), replay the saved digits with
+`python3 -B -I scripts/paired_seeds.py`. The full proof jobs below can
+take hours. Use a separate folder for each job. See the [block proof](results.md#a-long-proof-in-base-4073906)
+for the largest example.
+
+```sh
+python3 -B -I scripts/paired_seeds.py --lean --keep build/paired-lean
+python3 -B -I scripts/block_seed.py --keep build/block-lean
+```
+
+For [end matches](decimal-ends.md), [all nines](maximal-repdigits.md)
+and [the 176-step comparison](guarded-comparison.md) use the commands in
+the individual proofs. The first two require large finite calculations.
+
+### Running historical checks
+
+The historical integrity checks compare exact source hashes, including
+the old documentation and build files. To run the full original Python
+test suite use a checkout of [the matching source package](submission-status.md#historical-packages).
+For current arithmetic and document regression tests, use
+
+```sh
+python3 -B -m unittest discover -s tests -p test_quinary.py
+python3 -B -m unittest discover -s tests -p test_word_growth.py
+python3 -B -m unittest discover -s tests -p test_new_returns.py
+python3 -B -m unittest discover -s tests -p test_lychrel_intersection.py
+python3 -B -m unittest discover -s tests -p test_decimal_bounds.py
+python3 -B -m unittest discover -s tests -p test_decimal_growth.py
+python3 -B -m unittest discover -s tests -p test_public_docs.py
+```
+
 ## Run from the repository root
 
-Use Python 3.10 or later. The reference library needs only the standard
+Use Python 3.11 or later. The reference library needs only the standard
 library. The primary searches use [C++20, GMP and OpenMP](native-search.md).
 The commands below compile their native engine on demand. Add
 `--bin-dir build/native` to a native subcommand to reuse the binaries from

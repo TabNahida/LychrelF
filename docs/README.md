@@ -19,13 +19,18 @@ explaining why digit order changes the rank of a palindrome test.
 
 | Question | Start here | Further evidence |
 |---|---|---|
-| Which bases have examples? | [Index of 222 bases and prior work](bases.md) | [209 Lean statements](catalogue-lean.md) and [13 more constructions](bases.md#four-step-constructions) |
+| Which bases have examples? | [410 bases, including 121 odd bases](bases.md) | [209 archived proofs](catalogue-lean.md), [62 one-run additions](return-minima.md), [13 four-step constructions](bases.md#four-step-constructions) and [126 more bases](bases.md#base-five-and-other-paired-returns) |
+| How was the base-five example proved? | [A short proof from the digits](quinary.md) | [Disjoint trajectories](quinary-orbits.md) and [palindromic starts](quinary-palindromes.md) |
+| What is the shortest possible return? | [Many growing words](word-returns.md) and [minimum periods](word-exterior.md) | [Two growing words](paired-short.md), [four-step density](neutral-sieve.md) and [the base-seven obstruction](seven-window.md) |
+| How much can we infer from the ends alone? | [A sharp 435-pair threshold in decimal](decimal-ends.md) | [All nines](maximal-repdigits.md), [the middle carry](centre-split.md) and [typical waiting times](typical-delay.md) |
+| What can a single pass decide? | [Memory lower bounds for finite time](guarded-comparison.md) | [Set intersection for infinite time](lychrel-intersection.md) |
 | Does a palindromic input count? | [Two definitions and the example 255 in base four](positive-steps.md) | [Lean equivalence](../formal/PositiveSteps.lean) and [the remaining question about 290](verified/appendix-290/README.md) |
 | How can one seed give an infinite family? | [16-digit example in base 4501](one-overflow-census.md#1-a-standalone-16-digit-example) | [18 digits in base 9213](one-run-period-three.md#1-an-18-digit-example-and-an-elementary-proof) and [200 one-run bases](ordinary-one-run-families.md) |
 | Can two seeds meet later? | [Orbit codes in base 3](ternary-lychrel.md#3-arbitrary-codes-and-distinct-forward-trajectories) and [base 6](base6-orbits.md) | [Same-width counts](formal-suite.md#certified-counts-at-the-same-length) and [base 197](base197-one-run.md) |
+| Can a finite automaton recognize Lychrel numbers? | [Encoding set intersection as palindrome avoidance](lychrel-intersection.md) | [Kernel replay](../results/intersection_lean.json) and [rank of return codes](return-codes.md) |
 | Which integers enter a given orbit? | [Ternary ancestors](ordinary-ancestry.md) and [powers of two](power-entrance.md) | [Seven-digit target in every base](results.md#the-full-inverse-orbit-of-a-seven-digit-target) |
 | When can a single addition make a palindrome? | [Opposite-digit sums and the binary exception](verified/appendix-hit/README.md) | [Lean proof](verified/appendix-hit/PairRule.lean) and [binary test](verified/appendix-hit/PairBinary.lean) |
-| How often can decimal palindromes occur? | [First twelve records](verified/appendix-middle/README.md) and [the twelfth equality case](verified/appendix-exact/README.md) | [Density bound](verified/appendix-seventh/README.md), [growth and 196](verified/appendix-orbit/README.md) and [replication at larger widths](verified/appendix-lift/README.md) |
+| How often can decimal palindromes occur? | [First twelve records](verified/appendix-middle/README.md) and [the twelfth equality case](verified/appendix-exact/README.md) | [Visit thirteen and frequency](decimal-window.md), [growth and 196](verified/appendix-orbit/README.md) and [replication at larger widths](verified/appendix-lift/README.md) |
 | What do the negative searches rule out? | [One repeated digit](verified/appendix-frontier/README.md) and [two periodic words](paired-periods.md) | [Decimal growth constraints](verified/appendix-strict/README.md) and [carry schedules](temporal-center.md) |
 | How does digit order affect matrix rank? | [Arithmetic tensor geometry of the decimal records](verified/appendix-paired/README.md) | [Ancestor tensors](entrance-tensor.md), [six-digit cuts](six-cuts.md) and [marked walks](verified/appendix-atg/README.md) |
 

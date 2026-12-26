@@ -1,0 +1,105 @@
+{
+  "base": 5,
+  "steps": 15,
+  "target_phase": 9,
+  "prefix_digits": 623,
+  "high": [
+    "000402",
+    "030402"
+  ],
+  "low": [
+    "000000",
+    "030000"
+  ],
+  "before_tiles": "2002402",
+  "tile_width": 6,
+  "threshold": 1745,
+  "width_per_bit": 12,
+  "residues": [
+    {
+      "residue": 0,
+      "line": 2,
+      "suffix": "0001302004034130",
+      "width": 1752,
+      "initial_parameter": 23
+    },
+    {
+      "residue": 1,
+      "line": 1,
+      "suffix": "000111443102424130",
+      "width": 1669,
+      "initial_parameter": 25
+    },
+    {
+      "residue": 2,
+      "line": 2,
+      "suffix": "00012321004034130",
+      "width": 1754,
+      "initial_parameter": 24
+    },
+    {
+      "residue": 3,
+      "line": 1,
+      "suffix": "0240204424130",
+      "width": 1659,
+      "initial_parameter": 20
+    },
+    {
+      "residue": 4,
+      "line": 2,
+      "suffix": "000111443102424130",
+      "width": 1756,
+      "initial_parameter": 25
+    },
+    {
+      "residue": 5,
+      "line": 1,
+      "suffix": "04424130",
+      "width": 1649,
+      "initial_parameter": 15
+    },
+    {
+      "residue": 6,
+      "line": 2,
+      "suffix": "0240204424130",
+      "width": 1746,
+      "initial_parameter": 20
+    },
+    {
+      "residue": 7,
+      "line": 1,
+      "suffix": "000132024424130",
+      "width": 1663,
+      "initial_parameter": 22
+    },
+    {
+      "residue": 8,
+      "line": 2,
+      "suffix": "04424130",
+      "width": 1736,
+      "initial_parameter": 15
+    },
+    {
+      "residue": 9,
+      "line": 1,
+      "suffix": "0001302004034130",
+      "width": 1665,
+      "initial_parameter": 23
+    },
+    {
+      "residue": 10,
+      "line": 2,
+      "suffix": "000132024424130",
+      "width": 1750,
+      "initial_parameter": 22
+    },
+    {
+      "residue": 11,
+      "line": 1,
+      "suffix": "00012321004034130",
+      "width": 1667,
+      "initial_parameter": 24
+    }
+  ],
+  "checked_integer_inputs": 84
+}

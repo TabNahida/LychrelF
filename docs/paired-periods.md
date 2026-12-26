@@ -2,6 +2,11 @@
 
 **English** · [简体中文](paired-periods.zh-CN.md) · [Topic index](topics.md)
 
+**Later results.** The [short-period census](paired-short.md) covers many
+more bases at periods 4, 5 and 7. In base five the [22-step construction](quinary.md)
+uses two growing blocks. The [minimum-period proof](word-exterior.md) allows
+any number of blocks. The tables below retain the original search limits.
+
 ## 1. What is classified
 
 Fix ordinary reverse-and-add $T_b$. Consider a canonical word
