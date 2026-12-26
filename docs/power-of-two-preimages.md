@@ -176,7 +176,7 @@ by bit zero. It counts paths backwards and uses the counts to
 select the seed of any given index without searching for its entrance.
 The following enclosures are for this $m$-step graph only. Longer
 windows with overflows can improve the lower bounds, as in the
-[seven-base table](paired-preimages.md).
+[nine-base table](paired-preimages.md). A [fixed block of eight pairs](power-roots.md) also preserves the growth rate while excluding all earlier ancestors for $m\ge2$.
 
 | $b$ | Lower endpoint for $\lambda_m$ | Upper endpoint |
 | ---: | ---: | ---: |

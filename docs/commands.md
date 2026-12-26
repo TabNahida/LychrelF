@@ -28,6 +28,8 @@ python3 -B -I scripts/decimal_bounds.py
 python3 -B -I scripts/quinary.py
 python3 -B -I scripts/quinary_short.py
 python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/root_blocks.py
+python3 -B -I scripts/power_roots.py
 python3 -B -I scripts/quinary_entrance.py
 python3 -B -I scripts/quinary_codes.py --count 3000
 python3 -B -I scripts/quinary_search.py --count 3000
@@ -54,6 +56,8 @@ Each returned start is checked without assuming search completeness.
 python3 -B -I scripts/quinary_short.py --search
 python3 -B -I scripts/quinary_short.py --lean
 python3 -B -I scripts/quinary_fibers.py --lean
+python3 -B -I scripts/root_blocks.py --lean
+python3 -B -I scripts/power_roots.py --lean
 python3 -B -I scripts/quinary_codes.py --lean
 python3 -B -I scripts/quinary_palindromes.py --search
 python3 -B -I scripts/quinary_palindromes.py --lean
@@ -74,6 +78,14 @@ For [end matches](decimal-ends.md), [all nines](maximal-repdigits.md)
 and [the 176-step comparison](guarded-comparison.md) use the commands in
 the individual proofs. The first two require large finite calculations.
 
+The [nine-base graph bounds](root-images.md) require separate integer checks for the number of inputs and the number of first images. For a single [power-of-two target](power-roots.md), the final command selects a predecessor by its zero-based rank.
+
+```sh
+python3 -B -I scripts/verify_paired_preimages.py --bin-dir build/native
+python3 -B -I scripts/root_images.py --bin-dir build/native
+python3 -B -I scripts/power_roots.py --base 4 --digits 23 --index 0
+```
+
 ### Running historical checks
 
 The historical integrity checks compare exact source hashes, including
@@ -83,6 +95,7 @@ For current arithmetic and document regression tests, use
 
 ```sh
 python3 -B -m unittest discover -s tests -p test_quinary.py
+python3 -B -m unittest discover -s tests -p test_roots.py
 python3 -B -m unittest discover -s tests -p test_word_growth.py
 python3 -B -m unittest discover -s tests -p test_new_returns.py
 python3 -B -m unittest discover -s tests -p test_lychrel_intersection.py

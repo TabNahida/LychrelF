@@ -18,6 +18,7 @@ address the separate requirement of never merging.
 
 | Base | $\lambda$ | Phase | Steps $m$ | Fixed lengths | Vertices | Edges |
 | ---: | ---: | ---: | ---: | --- | ---: | ---: |
+| 2 | 3.56 | 0 | 16 | 9, 10 | 948,254 | 2,055,022 |
 | 3 | 6.44 | 4 | 13 | 88, 89 | 1,339,753 | 4,092,480 |
 | 4 | 9.09 | 2 | 12 | 8, 9 | 581,074 | 1,775,308 |
 | 5 | 13.30 | 18 | 13 | 1,629 and 1,716 | 1,301,425 | 4,417,466 |
@@ -34,14 +35,13 @@ two](power-of-two-preimages.md) analyzes the window with no overflow.
 
 ## 1. A window ending in complementary sums
 
-Use [quinary lines 1 and 2](quinary.md) for base five. For the other bases take
-the two starting parities in the [paired period table](paired-periods.md).
-Use the following
-overflow and carry strings, extended periodically, and the zero-based
-initial phase in the preceding table.
+In binary start with $H_2$ and $Q_{2,1}$ in the [power-of-two family](power-of-two-family.md). Insert the variable pairs just inside the first and last two digits. With $k$ neutral pairs these words become $H_{k+2}$ and $Q_{k+2,1}$. Use [quinary lines 1 and 2](quinary.md) for base five. For the remaining bases take the two starting parities in the [paired period table](paired-periods.md).
+
+In all nine bases the same exponents still hold when counting only [starts with no predecessor](root-images.md). For example, the binary exponent exceeds 0.9159. Extend the following growth and carry strings periodically and use the zero-based starting phase in the first table.
 
 | Base | Overflow $\delta$ | Carry $c$ |
 | ---: | --- | --- |
+| 2 | 10 | 10 |
 | 3 | 00111 | 11010 |
 | 4 | 001 | 001 |
 | 5 | 0010010101100100010111 | 0110010101011100010101 |

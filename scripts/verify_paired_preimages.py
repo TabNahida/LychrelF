@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check weighted carry graphs for ordinary starting integers in eight bases."""
+"""Check weighted carry graphs for ordinary starting integers in nine bases."""
 
 import argparse
 from itertools import product
@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.native import executable  # noqa: E402
 from scripts import quinary  # noqa: E402
+from lychrelf.powers import power_of_two_family  # noqa: E402
 from scripts.verify_paired_periods import PRIMARY, check, digest, read, verify_example  # noqa: E402
 
 SOURCE = ROOT / "scripts/paired_preimages.cpp"
@@ -22,7 +23,8 @@ DIGITS = "0123456789ABCDEF"
 # number of steps to neutral sums, lower factor in thousandths
 SMALL = ((3, "00111", "11010", 0, 2, 5414),
          (6, "01", "10", 1, 2, 8196))
-JOBS = ((3, "00111", "11010", 4, 13, 6440),
+JOBS = ((2, "10", "10", 0, 16, 3560),
+        (3, "00111", "11010", 4, 13, 6440),
         (4, "001", "001", 2, 12, 9090),
         (5, quinary.BITS, quinary.CASES[0][1], 18, 13, 13300),
         (6, "01", "10", 1, 12, 13860),
@@ -51,6 +53,16 @@ def step(b, word):
 
 
 def samples_for(data, b, bits, carries, odd):
+    if b == 2:
+        check(bits == carries == "10", "binary labels")
+        rows = []
+        # Start at H_2 or Q_{2,1}. Wrapping once adds one neutral pair.
+        for i in range(4):
+            cycle, phase = divmod(1+2*odd+i, 4)
+            word = power_of_two_family(2, 2+cycle)[phase][::-1]
+            text = "".join(map(str, word))
+            rows.append((text[:2], i%2, text[2:-2], text[-2:]))
+        return 4, rows
     if b == 5:
         task, word = list(quinary.inputs())[odd]
         check((bits, carries, odd) == task[1:4], "quinary orientation")
@@ -89,7 +101,7 @@ def frames(data, job, odd=0):
     return p, out
 
 
-def literal_count(b, rows, k):
+def literal_count(b, rows, k, *, images=False):
     """Exhaust all sum labels by actual whole-integer additions.
 
     A single realization suffices per sum list. The unchanged shell
@@ -120,7 +132,7 @@ def literal_count(b, rows, k):
             X, N, Y, _, _ = rows[-1]
             check(step(b, w) == X+DIGITS[high]*k+N+DIGITS[b-1-high]*k+Y,
                   "failure to join")
-            total += prod(b-abs(b-1-q) for q in sums)
+            total += 1 if images else prod(b-abs(b-1-q) for q in sums)
     return total
 
 

@@ -54,6 +54,8 @@ base nine](nine-word.md) counts paths by a rational generating function.
 
 ## 2. Which starts merge into a given target?
 
+In base four, the 23-digit number `11321111123121220023201` has exactly 48 positive-time ancestors. Every one reaches it in one step, has no predecessor and never encounters a palindrome. The [formula for powers of two](power-roots.md) covers all lengths from 23 for bases at least four. In [nine specific bases](root-images.md) the number of such targets and the number of ancestors both grow at least exponentially in the input length. Different first images may still merge later.
+
 Take the seven-digit target $`A_b=[1,0,b-1,b-2,b-1,0,0]_b`$ and count
 every positive integer that reaches it, including the target itself.
 The [complete inverse classification](results.md#the-full-inverse-orbit-of-a-seven-digit-target)

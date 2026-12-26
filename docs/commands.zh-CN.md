@@ -24,6 +24,8 @@ python3 -B -I scripts/decimal_bounds.py
 python3 -B -I scripts/quinary.py
 python3 -B -I scripts/quinary_short.py
 python3 -B -I scripts/quinary_fibers.py
+python3 -B -I scripts/root_blocks.py
+python3 -B -I scripts/power_roots.py
 python3 -B -I scripts/quinary_entrance.py
 python3 -B -I scripts/quinary_codes.py --count 3000
 python3 -B -I scripts/quinary_search.py --count 3000
@@ -46,6 +48,8 @@ python3 -B -I scripts/middle.py
 python3 -B -I scripts/quinary_short.py --search
 python3 -B -I scripts/quinary_short.py --lean
 python3 -B -I scripts/quinary_fibers.py --lean
+python3 -B -I scripts/root_blocks.py --lean
+python3 -B -I scripts/power_roots.py --lean
 python3 -B -I scripts/quinary_codes.py --lean
 python3 -B -I scripts/quinary_palindromes.py --search
 python3 -B -I scripts/quinary_palindromes.py --lean
@@ -62,6 +66,14 @@ python3 -B -I scripts/block_seed.py --keep build/block-lean
 
 [十进制两端吻合](decimal-ends.zh-CN.md)、[全九数](maximal-repdigits.zh-CN.md)及 [176 步比较](guarded-comparison.zh-CN.md)的复现命令各见相应证明。前两项需要较大规模的有限计算。
 
+[九个进制的增长界](root-images.zh-CN.md)需要分别核对起点数和第一次输出数的整数证书。对[二次幂进制中的单个目标](power-roots.zh-CN.md)，最后一条命令按从零开始的编号选择前驱。
+
+```sh
+python3 -B -I scripts/verify_paired_preimages.py --bin-dir build/native
+python3 -B -I scripts/root_images.py --bin-dir build/native
+python3 -B -I scripts/power_roots.py --base 4 --digits 23 --index 0
+```
+
 ### 运行历史核验
 
 历史完整性测试会比对当时的源码校验值，包括旧文档和旧构建文件。运行原版完整 Python 测试时，请用[与证书对应的源码版本](submission-status.md#historical-packages)。
@@ -69,6 +81,7 @@ python3 -B -I scripts/block_seed.py --keep build/block-lean
 
 ```sh
 python3 -B -m unittest discover -s tests -p test_quinary.py
+python3 -B -m unittest discover -s tests -p test_roots.py
 python3 -B -m unittest discover -s tests -p test_word_growth.py
 python3 -B -m unittest discover -s tests -p test_new_returns.py
 python3 -B -m unittest discover -s tests -p test_lychrel_intersection.py

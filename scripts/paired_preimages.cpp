@@ -1,7 +1,10 @@
 // Weighted paths into a neutral strip. See docs/paired-preimages.md.
-// Compile with g++ -std=c++20 -O3 -Wall -Wextra.
+// Build with xmake -b paired_preimages.
 // Input rows: base, overflow bits and carries in chronological order,
 // and a proposed lower growth factor in thousandths.
+// --roots appends the number of fixed outer sums and their values.
+// This mode counts different first images and seeks a closed walk
+// whose initial sums forbid every two-step ancestor of these images.
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -9,6 +12,7 @@
 #include <cstdlib>
 #include <iostream>
 #include <limits>
+#include <set>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -159,6 +163,73 @@ struct Layer {
     }
 };
 
+// Suppose a predecessor of a start existed. Its length would be the
+// same as the start's or one digit shorter. Track both sets of possible
+// high offsets and low carries. A sum is read from the START, so the
+// opposite digits of the hypothetical predecessor are unknown.
+struct Inverse {
+    std::array<std::array<Nat, 31>, 38> next{};
+    static constexpr Nat initial = (Nat(1)<<2) | (Nat(1)<<6);
+
+    explicit Inverse(int b) {
+        for (int s : {1, b}) {
+            auto state = [s](int a, int c) { return (s==1 ? 0 : 4)+2*(a+1)+c; };
+            for (int a=-1; a<s; ++a)
+                for (int c : {0, 1})
+                    for (int q=0; q<=2*b-2; ++q)
+                        for (int y=0; y<b; ++y) {
+                            int x = (q+c)%b, h = q+b*a-s*y;
+                            if (-1<=h && h<s)
+                                next[state(a,c)][x+y] |= Nat(1)<<state(h,(q+c)/b);
+                        }
+        }
+    }
+
+    Nat read(Nat active, int sum) const {
+        Nat after = 0;
+        for (; active; active &= active-1)
+            after |= next[std::countr_zero(active)][sum];
+        return after;
+    }
+};
+
+// Vertex IDs in the final layer are assigned by a backward breadth-first
+// traversal from zero. A smaller successor always exists away from zero.
+// Only the output sum list matters. Python independently verifies the
+// closed walk, the inverse obstruction and the width of the fixed shell.
+vector<Id> obstruction(const Graph& g, int b, const vector<int>& outer) {
+    Inverse inverse(b);
+    Nat start = Inverse::initial;
+    for (int q : outer) start = inverse.read(start,q);
+    struct Node { Id vertex, previous, sum; Nat possible; };
+    vector<Node> queue{{0,0,0,start}};
+    std::set<std::pair<Id,Nat>> seen{{0,start}};
+    for (Id i=0; i<queue.size(); ++i) {
+        const auto u = queue[i];
+        if (!u.possible) {
+            vector<Id> result;
+            for (Id j=i; j; j=queue[j].previous) result.push_back(queue[j].sum);
+            std::reverse(result.begin(), result.end());
+            for (Id v=u.vertex; v; ) {
+                check(g.start[v]<g.start[v+1], "no edge back to root");
+                Id a = g.edges[g.start[v]]; // sorted by destination, then label
+                check((a>>5)<v, "missing descending edge");
+                result.push_back(a & mask);
+                v = a>>5;
+            }
+            return result;
+        }
+        for (Id j=g.start[u.vertex]; j<g.start[u.vertex+1]; ++j) {
+            Id edge = g.edges[j], v = edge>>5, q = edge & mask;
+            Nat possible = inverse.read(u.possible, q);
+            if (!seen.emplace(v, possible).second) continue;
+            check(queue.size()<2000000, "inverse search limit, no decision");
+            queue.push_back({v,i,q,possible});
+        }
+    }
+    throw std::runtime_error("no obstruction in this graph");
+}
+
 // Independent positive-certificate checks. Reconstruct each edge directly
 // from the integer coefficient equations, with no reference to Layer.
 // A valid subgraph alone suffices for the lower bound.
@@ -166,9 +237,13 @@ struct Certificate {
     int base;
     std::string bits, carries;
     Nat target;
+    bool images = false;
+    vector<int> outer;
+
+    int multiplicity(int q) const { return images ? 1 : base-std::abs(q-base+1); }
 
     void validate() const {
-        check(3<=base && base<=16, "base");
+        check(2<=base && base<=16, "base");
         check(!bits.empty() && bits.size()==carries.size(), "time window");
         check((bits+carries).find_first_not_of("01")==std::string::npos, "labels");
         check(target>0 && target<=Nat(base*base)*scale, "target");
@@ -200,7 +275,7 @@ struct Certificate {
                 int q = *it & mask;
                 check(j<g.size() && q<=2*base-2, "label range");
                 loop |= !i && !j && q==base-1;
-                weight += base-std::abs(q-base+1);
+                weight += multiplicity(q);
                 Nat s = g.key[i], t = g.key[j];
                 for (char bit : bits) {
                     int u = bit=='1' ? base : 1;
@@ -239,7 +314,7 @@ struct Certificate {
                 Nat value = 0;
                 for (Id k=g.start[i]; k<g.start[i+1]; ++k) {
                     Id a = g.edges[k];
-                    value += w[a>>5]*(base-std::abs(int(a & mask)-base+1));
+                    value += w[a>>5]*multiplicity(a & mask);
                 }
                 peak = std::max(peak, value);
                 y[i] = value;
@@ -271,6 +346,8 @@ struct Certificate {
             layer.prepend(g);
         }
         Nat bound = verify_graph(g);
+        vector<Id> block;
+        if (images) block = obstruction(g,base,outer);
         int iterations;
         vector<Nat> w = witness(g, bound, iterations);
         g.transpose();
@@ -282,7 +359,7 @@ struct Certificate {
             for (Id i=g.start[j]; i<g.start[j+1]; ++i) {
                 Id a = g.edges[i];
                 int q = a & mask;
-                int ways = 1+std::min(q, base-1)-std::max(0, q+1-base);
+                int ways = images ? 1 : 1+std::min(q, base-1)-std::max(0, q+1-base);
                 y[a>>5] += Wide(ways)*w[j];
             }
         }
@@ -307,7 +384,7 @@ struct Certificate {
             for (Id j=0; j<g.size(); ++j) if (w[j]) {
                 for (Id i=g.start[j]; i<g.start[j+1]; ++i) {
                     Id a = g.edges[i];
-                    y[a>>5] += Wide(base-std::abs(int(a & mask)-base+1))*w[j];
+                    y[a>>5] += Wide(multiplicity(a & mask))*w[j];
                 }
             }
             for (Id i=0; i<g.size(); ++i) {
@@ -316,15 +393,29 @@ struct Certificate {
             }
             std::cout << ' ' << w[0];
         }
+        if (images) {
+            std::cout << ' ' << block.size();
+            for (Id q : block) std::cout << ' ' << q;
+        }
         std::cout << std::endl;
     }
 };
 
-int main() {
+int main(int argc, char** argv) {
     try {
         Certificate job;
+        job.images = argc==2 && std::string(argv[1])=="--roots";
+        check(argc==1 || job.images, "usage: paired_preimages [--roots]");
         while (std::cin >> job.base) {
             check(bool(std::cin >> job.bits >> job.carries >> job.target), "incomplete job");
+            job.validate();
+            if (job.images) {
+                int width;
+                check(bool(std::cin >> width) && 0<width && width<=100000, "outer width");
+                job.outer.resize(width);
+                for (int& q : job.outer)
+                    check(bool(std::cin >> q) && 0<=q && q<=2*job.base-2, "outer sum");
+            }
             job.run();
         }
         check(std::cin.eof(), "bad input");

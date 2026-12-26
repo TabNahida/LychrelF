@@ -14,6 +14,7 @@ see [Beyond individual Lychrel numbers](related-research.md).
 
 | Question | Result | Evidence |
 |---|---|---|
+| Can all predecessors have no predecessors of their own? | Yes. For $b=2^m$ with $m\ge2$, there is a target at **every width from 23 onward**. Both target and ancestors are strict Lychrel numbers. | [Exact count](power-roots.md) · [Lean](../formal/RootCount.lean) · [Nine-base growth bounds](root-images.md) |
 | Which bases have new seeds? | [One-run searches](return-minima.md) add 62 bases, including 33 odd bases. The full catalogue now has [410 bases](bases.md), including 121 odd bases. | The additional batches cover [seven bases](../results/return_lean.json), [54 bases](../results/single_lean.json) and [base 146866329](../results/nine_lean.json). |
 | How does the catalogue reach 410? | The archived 209, the 62 one-run additions and 13 four-step constructions are joined by [126 more bases](bases.md#base-five-and-other-paired-returns). | [138 paired proofs](../results/paired_lean.json) include 13 previously listed bases. [Base five](quinary.md) contributes one more. The [1,583,958-digit proof](#a-long-proof-in-base-4073906) completes the four-step group. |
 | Can we count orbits rather than starts? | In base five at least 100,017,707,001,094 disjoint trajectories start at 3,000 digits. In base nine at least 394,408,042,824 start at 1,000 digits. | [Base five](quinary-orbits.md) separates a formal lower bound from a stronger graph count. [Base nine](nine-word.md) gives a generating function. |

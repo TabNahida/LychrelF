@@ -1,8 +1,8 @@
 {
-  "source_sha256": "39bf55316e359fc32b3d18a64d1ea978cefe037fc4b51b47a1aa3db9aeee6089",
+  "source_sha256": "ba2a7205b1129b256e5029bfc61f354ab4daaa4c64c1755a092ef7bed4ed91a1",
   "primary_sha256": "755710e22358a77622eb95fc48453d2c2cef7134b1950041faad655c2ed8f6bc",
   "quinary_sha256": "921f6d300ac0d94e6ebf172522630e8347b84204f6cdbf3b359633d71c422c08",
-  "verifier_sha256": "176f49bbe8dc91ed81a7d687a743d8f7f0ca6c2dc1cb8097fefb04a75bbd58ab",
+  "verifier_sha256": "5c31afedae48d4cab15f7dc15a6e40c8677403c68b6377e40afda1b4b59ae8f6",
   "rows": [
     {
       "base": 3,
@@ -59,6 +59,34 @@
       ],
       "literal_lengths_through": 4,
       "tested_sum_lists": 32208
+    },
+    {
+      "base": 2,
+      "period": 4,
+      "start": 0,
+      "steps_to_neutral": 16,
+      "bits": "1010101010101010",
+      "carries": "1010101010101010",
+      "factor_thousandths": 3560,
+      "vertices": 948254,
+      "edges": 2055022,
+      "largest_row_sum": 34,
+      "iterations": 141,
+      "support": 948254,
+      "root_coordinate": 260087038085544398,
+      "floor_minimum_thousandths": 3560,
+      "base_lengths": [
+        9,
+        10
+      ],
+      "short_returns": [
+        2,
+        4,
+        8,
+        26
+      ],
+      "literal_lengths_through": 4,
+      "tested_sum_lists": 240
     },
     {
       "base": 3,
