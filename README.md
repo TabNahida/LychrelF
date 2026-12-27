@@ -151,6 +151,7 @@ constructs **2,149,991,425 pairwise disjoint Lychrel trajectories** from
 | Question | What the search led to |
 |---|---|
 | Can one construction produce many disjoint trajectories? | A [choice of two extensions](docs/switch-codes.md) works on 178 verified returns in 148 bases. For every power-of-two base it gives at least **267,347,509,271** trajectories at 200 digits. |
+| Can we predict exactly when two trajectories meet? | In every power-of-two base, [moving cuts](docs/power-cuts.md) give [an exact test and first meeting time](docs/cut-meetings.md). At 200 digits this family has [**5,247,838,801,737,110,643 disjoint classes**](docs/cut-counts.md). Lean verifies the class count and the latest possible meeting. |
 | Can two unequal growing words have unrelated periods? | If the longer word varies, [its least period and the shorter word’s length must share a factor](docs/coprime-overlap.md) greater than one, in every base. This excludes one digit opposite a nonconstant triple at any return time. |
 | What if we only ask about the next 176 additions? | With 1,000 decimal input digits, an exact deterministic [one-pass test](docs/guarded-comparison.md) needs at least **1,326 bits** at the midpoint. |
 | How long does a typical input wait? | For uniform $D$-digit decimal inputs, the chance of a palindrome by $(4/3-\varepsilon)\log_{10} D$ steps [tends to zero](docs/typical-delay.md) for fixed $0<\varepsilon<4/3$. |

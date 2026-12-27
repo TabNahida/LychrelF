@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 571 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 574 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -14,7 +14,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (35)
-5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (16)
+5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (19)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (9)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (33)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
@@ -132,6 +132,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Depth-one Lychrel targets in 210 bases](alternating-roots.md) | [210 个进制中的深度一利克瑞尔目标](alternating-roots.zh-CN.md) |
 | [Which integers can reverse-and-add produce?](two-widths.md) | [哪些整数能由反转相加得到？](two-widths.zh-CN.md) |
 | [Exact radix shifts and Lychrel targets with two input widths](radix-shift.md) | [精确移位与有两种前驱位数的利克瑞尔目标](radix-shift.zh-CN.md) |
+| [Moving cuts in every power-of-two base](power-cuts.md) | [任意二次幂进制中的分段演化](power-cuts.zh-CN.md) |
+| [When do two moving-cut trajectories first meet?](cut-meetings.md) | [两条分段轨道何时首次会合？](cut-meetings.zh-CN.md) |
+| [Counting moving-cut seeds, intermediate values and disjoint trajectories](cut-counts.md) | [分段起点、各步数值与互不相交轨道的计数](cut-counts.zh-CN.md) |
 | [Complete ancestor counts in power-of-two bases](power-roots.md) | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) |
 | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) |
 | [First palindromes on the way to the seven-digit target](entrance-times.md) | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) |
