@@ -1,0 +1,40 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "declarations_checked": 1990,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "export_sha256": "43a1d25f120618d5557d001ab41e9406ea9243a279835708db039bae917870ff",
+  "wrong_proof_rejected_by_both": "CutTime.expand",
+  "statements": [
+    "theorem CutTime.expand :",
+    "  forall {g : CutTime.Gates} {i : Nat} {x y : CutTime.Path g},",
+    "  LT.lt (CutTime.Path.sum x i) (CutTime.Path.sum y i) → LT.lt",
+    "    (HSub.hSub (CutTime.Path.sum y i) (CutTime.Path.sum x i))",
+    "    (HSub.hSub (CutTime.Path.sum y (HAdd.hAdd i (OfNat.ofNat 1))) (CutTime.Path.sum x (HAdd.hAdd i (OfNat.ofNat 1)))) :=",
+    "  _",
+    "",
+    "theorem CutTime.unique :",
+    "  forall {g : CutTime.Gates} {p : Nat} {x y : CutTime.Path g},",
+    "  LT.lt (OfNat.ofNat 0) p → CutTime.Period (CutTime.Path.sum x) p → CutTime.Period (CutTime.Path.sum y) p → And",
+    "    (Eq (CutTime.Path.sum x) (CutTime.Path.sum y))",
+    "    (And (Eq (CutTime.Path.h x) (CutTime.Path.h y)) (Eq (CutTime.Path.l x) (CutTime.Path.l y))) :=",
+    "  _",
+    "",
+    "theorem CutTime.shorter :",
+    "  forall {g : CutTime.Gates} {p s : Nat} {x : CutTime.Path g},",
+    "  LT.lt (OfNat.ofNat 0) p → CutTime.Period (CutTime.Path.sum x) p → CutTime.Period (CutTime.Gates.a g) s →",
+    "  CutTime.Period (CutTime.Gates.c g) s → CutTime.Period (CutTime.Gates.high g) s → CutTime.Period",
+    "      (CutTime.Gates.low g) s →",
+    "  And (CutTime.Period (CutTime.Path.sum x) s)",
+    "    (And (CutTime.Period (CutTime.Path.h x) s) (CutTime.Period (CutTime.Path.l x) s)) :=",
+    "  _",
+    "",
+    "axiom propext {a b : Sort 0} : Iff a b → Eq a b",
+    "",
+    "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)",
+    "",
+    "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α"
+  ]
+}

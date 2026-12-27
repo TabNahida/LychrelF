@@ -1,0 +1,1133 @@
+{
+  "through": 47,
+  "scan": [
+    {
+      "schedule": "01010101",
+      "direct": {
+        "starts": 2,
+        "bound": 4,
+        "visits": 2241,
+        "height": 125,
+        "back": 6,
+        "heads": 6,
+        "live": 239,
+        "longest": 21,
+        "checks": 43,
+        "raw": 0
+      },
+      "inverse": {
+        "starts": 2,
+        "bound": 4,
+        "visits": 4302,
+        "height": 153,
+        "back": 7,
+        "heads": 7,
+        "live": 466,
+        "longest": 20,
+        "checks": 53,
+        "raw": 0
+      }
+    },
+    {
+      "schedule": "00001110001",
+      "direct": {
+        "starts": 1,
+        "bound": 4,
+        "visits": 1145,
+        "height": 56,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 37,
+        "checks": 5,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 4,
+        "visits": 1145,
+        "height": 56,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 37,
+        "checks": 5,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "000100010001",
+      "direct": {
+        "starts": 1,
+        "bound": 3,
+        "visits": 3568,
+        "height": 69,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 41,
+        "checks": 8,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 3,
+        "visits": 3910,
+        "height": 69,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 41,
+        "checks": 8,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "0101010101010101",
+      "direct": {
+        "starts": 2,
+        "bound": 15,
+        "visits": 339324,
+        "height": 633,
+        "back": 6,
+        "heads": 6,
+        "live": 239,
+        "longest": 527,
+        "checks": 209,
+        "raw": 0
+      },
+      "inverse": {
+        "starts": 2,
+        "bound": 15,
+        "visits": 671791,
+        "height": 629,
+        "back": 7,
+        "heads": 7,
+        "live": 466,
+        "longest": 527,
+        "checks": 270,
+        "raw": 0
+      }
+    },
+    {
+      "schedule": "0000111000100001110001",
+      "direct": {
+        "starts": 1,
+        "bound": 15,
+        "visits": 24910,
+        "height": 86,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 67,
+        "checks": 16,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 15,
+        "visits": 24881,
+        "height": 86,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 67,
+        "checks": 16,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "000100010001000100010001",
+      "direct": {
+        "starts": 1,
+        "bound": 6,
+        "visits": 22673815,
+        "height": 1343,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 1368,
+        "checks": 14,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 6,
+        "visits": 22658084,
+        "height": 1343,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 1368,
+        "checks": 14,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "010101010101010101010101",
+      "direct": {
+        "starts": 2,
+        "bound": 35,
+        "visits": 96488020,
+        "height": 3425,
+        "back": 6,
+        "heads": 6,
+        "live": 239,
+        "longest": 3308,
+        "checks": 1132,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 2,
+        "bound": 35,
+        "visits": 195986025,
+        "height": 3421,
+        "back": 7,
+        "heads": 7,
+        "live": 466,
+        "longest": 3308,
+        "checks": 1380,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "01010101010101010101010101010101",
+      "direct": {
+        "starts": 2,
+        "bound": 63,
+        "visits": 7985648520,
+        "height": 17623,
+        "back": 6,
+        "heads": 6,
+        "live": 239,
+        "longest": 17715,
+        "checks": 6540,
+        "raw": 8
+      },
+      "inverse": {
+        "starts": 2,
+        "bound": 63,
+        "visits": 21464014433,
+        "height": 17754,
+        "back": 7,
+        "heads": 7,
+        "live": 466,
+        "longest": 17716,
+        "checks": 7785,
+        "raw": 8
+      }
+    },
+    {
+      "schedule": "000011100010000111000100001110001",
+      "direct": {
+        "starts": 1,
+        "bound": 35,
+        "visits": 807016,
+        "height": 188,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 169,
+        "checks": 36,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 35,
+        "visits": 803561,
+        "height": 188,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 169,
+        "checks": 36,
+        "raw": 1
+      }
+    },
+    {
+      "schedule": "000100010001000100010001000100010001",
+      "direct": {
+        "starts": 1,
+        "bound": 20,
+        "visits": 3175978,
+        "height": 151,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 108,
+        "checks": 42,
+        "raw": 2
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 20,
+        "visits": 3168299,
+        "height": 152,
+        "back": 2,
+        "heads": 2,
+        "live": 64,
+        "longest": 109,
+        "checks": 42,
+        "raw": 2
+      }
+    },
+    {
+      "schedule": "0101010101010101010101010101010101010101",
+      "direct": {
+        "starts": 2,
+        "bound": 99,
+        "visits": 229460366,
+        "height": 1786,
+        "back": 6,
+        "heads": 6,
+        "live": 239,
+        "longest": 1669,
+        "checks": 46855,
+        "raw": 19
+      },
+      "inverse": {
+        "starts": 2,
+        "bound": 99,
+        "visits": 462601455,
+        "height": 1782,
+        "back": 7,
+        "heads": 7,
+        "live": 466,
+        "longest": 1669,
+        "checks": 55183,
+        "raw": 26
+      }
+    },
+    {
+      "schedule": "00001110001000011100010000111000100001110001",
+      "direct": {
+        "starts": 1,
+        "bound": 63,
+        "visits": 5599105,
+        "height": 266,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 247,
+        "checks": 64,
+        "raw": 1
+      },
+      "inverse": {
+        "starts": 1,
+        "bound": 63,
+        "visits": 5584861,
+        "height": 266,
+        "back": 1,
+        "heads": 1,
+        "live": 29,
+        "longest": 247,
+        "checks": 64,
+        "raw": 1
+      }
+    }
+  ],
+  "projections": {
+    "01010101": {
+      "primitive": "01010101",
+      "discard": 21,
+      "periods": []
+    },
+    "00001110001": {
+      "primitive": "00001110001",
+      "discard": 38,
+      "periods": [
+        1
+      ]
+    },
+    "000100010001": {
+      "primitive": "000100010001",
+      "discard": 42,
+      "periods": [
+        1
+      ]
+    },
+    "0101010101010101": {
+      "primitive": "01010101",
+      "discard": 528,
+      "periods": []
+    },
+    "0000111000100001110001": {
+      "primitive": "00001110001",
+      "discard": 68,
+      "periods": [
+        1
+      ]
+    },
+    "000100010001000100010001": {
+      "primitive": "000100010001",
+      "discard": 1369,
+      "periods": [
+        1
+      ]
+    },
+    "010101010101010101010101": {
+      "primitive": "01010101",
+      "discard": 3309,
+      "periods": [
+        20
+      ]
+    },
+    "01010101010101010101010101010101": {
+      "primitive": "01010101",
+      "discard": 17716,
+      "periods": [
+        20,
+        48,
+        61
+      ]
+    },
+    "000011100010000111000100001110001": {
+      "primitive": "00001110001",
+      "discard": 170,
+      "periods": [
+        1
+      ]
+    },
+    "000100010001000100010001000100010001": {
+      "primitive": "000100010001",
+      "discard": 109,
+      "periods": [
+        1,
+        9
+      ]
+    },
+    "0101010101010101010101010101010101010101": {
+      "primitive": "01010101",
+      "discard": 1670,
+      "periods": [
+        20,
+        48,
+        61,
+        64,
+        69,
+        92,
+        97
+      ]
+    },
+    "00001110001000011100010000111000100001110001": {
+      "primitive": "00001110001",
+      "discard": 248,
+      "periods": [
+        1
+      ]
+    }
+  },
+  "walks": {
+    "01010101": [
+      {
+        "period": 20,
+        "cut": [
+          "aabqcnbe",
+          "cfaibcaj",
+          "dmalarcr",
+          "beahapdf",
+          "ancnatdl",
+          "crdvcfbi",
+          "dmbqdnct",
+          "beajdkde",
+          "aqcrdodg",
+          "akdibidc",
+          "cnbeaabq",
+          "bcajcfai",
+          "arcrdmal",
+          "apdfbeah",
+          "atdlancn",
+          "cfbicrdv",
+          "dnctdmbq",
+          "dkdebeaj",
+          "dodgaqcr",
+          "bidcakdi"
+        ],
+        "widths": [
+          [
+            20,
+            20
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 48,
+        "cut": [
+          "adadaldg",
+          "akadakdc",
+          "cjapcrdo",
+          "dmatdjdo",
+          "becjbqdk",
+          "audeafdc",
+          "akbqcrdg",
+          "cfajdibi",
+          "bocrdoba",
+          "cpdqbfar",
+          "didgbvci",
+          "bqdgavca",
+          "aqddaodj",
+          "ahbeakdg",
+          "akanaldc",
+          "agahatdd",
+          "cjahahbm",
+          "bgahcjan",
+          "anapdead",
+          "adalbmcj",
+          "adakbabd",
+          "cvceafai",
+          "dibocncr",
+          "dkandmdi",
+          "dkapdsds",
+          "dlatdlds",
+          "beahbmdg",
+          "amahajdc",
+          "cfalcrbm",
+          "dqatdbar",
+          "beapdlcf",
+          "ancnbqdm",
+          "ahcvchbe",
+          "cqdebgaf",
+          "cabnanap",
+          "dabvcfap",
+          "dhamdfas",
+          "dlapdocr",
+          "dkatdldi",
+          "dcasdpdo",
+          "docjbmdo",
+          "bmdicpdo",
+          "ardsdidg",
+          "cjbmdsdk",
+          "cvcsdsdl",
+          "dqdnbabr",
+          "bibeanch",
+          "ajanaldi"
+        ],
+        "widths": [
+          [
+            48,
+            48
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 61,
+        "cut": [
+          "aabgbkcf",
+          "adaeaqdi",
+          "cjadakbi",
+          "dialcjar",
+          "dkcnbgah",
+          "dodecpat",
+          "bqdscvcj",
+          "aabndvcb",
+          "crcpdsdr",
+          "djdmbmds",
+          "dodgandk",
+          "dodoapds",
+          "dsddalbm",
+          "dsdlahar",
+          "dpbfcnat",
+          "ddardeal",
+          "dcagbeak",
+          "doahchas",
+          "dhatdmap",
+          "dgadbeah",
+          "dcakafao",
+          "ddcicncr",
+          "dscabodm",
+          "dsdjaqds",
+          "dsdlatdl",
+          "dgbeahbm",
+          "dcamahaj",
+          "bmcfalcr",
+          "ardqatdb",
+          "cfbeapdl",
+          "dmancnbq",
+          "beahcvch",
+          "afcqdebg",
+          "apcabnan",
+          "apdabvcf",
+          "asdhamdf",
+          "crdlapdo",
+          "didkatdl",
+          "dodcasdp",
+          "dodocjbm",
+          "dobmdicp",
+          "dgardsdi",
+          "dgasdlbq",
+          "bicfbeaj",
+          "ctbkclcj",
+          "cvctdqdm",
+          "bgdmbabn",
+          "ardganaf",
+          "apdhadcn",
+          "aldoatde",
+          "cjdcahbm",
+          "dmdcacaq",
+          "dsdsapcn",
+          "dgbeatdj",
+          "dcamahbm",
+          "ddagalct",
+          "becmalde",
+          "aabgcnbi",
+          "cjaqcvch",
+          "dialbkbs",
+          "becvcdaf"
+        ],
+        "widths": [
+          [
+            61,
+            61
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 64,
+        "cut": [
+          "aababrdg",
+          "cnafckbm",
+          "diatdian",
+          "dcaodhah",
+          "dkasddas",
+          "dlatdpcr",
+          "dhcrbndq",
+          "bncbarba",
+          "ardbacct",
+          "crbjcucv",
+          "dvcpdibk",
+          "dgbkdkan",
+          "bmcpbicn",
+          "babdardi",
+          "aabbagbe",
+          "apcladaq",
+          "apdvcvce",
+          "cjbidqbl",
+          "diandcan",
+          "doatdhao",
+          "ddalddas",
+          "beakdcag",
+          "afaobeci",
+          "cvcibude",
+          "bcdeaudt",
+          "babecmbb",
+          "claabgan",
+          "diapclal",
+          "bicjbgcn",
+          "ancvcsde",
+          "crdvcudp",
+          "dfdgbkds",
+          "brdgaaba",
+          "ckbmcnaf",
+          "diandiat",
+          "dhahdcao",
+          "ddasdkas",
+          "dpcrdlat",
+          "bndqdhcr",
+          "arbabncb",
+          "acctardb",
+          "cucvcrbj",
+          "dibkdvcp",
+          "dkandgbk",
+          "bicnbmcp",
+          "ardibabd",
+          "agbeaabb",
+          "adaqapcl",
+          "cvceapdv",
+          "dqblcjbi",
+          "dcandian",
+          "dhaodoat",
+          "ddasddal",
+          "dcagbeak",
+          "beciafao",
+          "budecvci",
+          "audtbcde",
+          "cmbbbabe",
+          "bganclaa",
+          "claldiap",
+          "bgcnbicj",
+          "csdeancv",
+          "cudpcrdv",
+          "bkdsdfdg"
+        ],
+        "widths": [
+          [
+            64,
+            64
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 69,
+        "cut": [
+          "aabababc",
+          "crcpajcs",
+          "bgdeapdi",
+          "aabmahbe",
+          "adaeahaj",
+          "adakcfad",
+          "adcmcbak",
+          "ascudbac",
+          "akdmddag",
+          "crbmdgao",
+          "dvcpdocr",
+          "bidqbabh",
+          "aqdgbabb",
+          "cudlcpaj",
+          "dibmdeap",
+          "ddaabfcq",
+          "dlcjaqcu",
+          "dtdvcqdu",
+          "bebedibe",
+          "aqctdgaf",
+          "asdfbicf",
+          "aoddaqde",
+          "albicabn",
+          "cfancabv",
+          "dqatdfai",
+          "dcalddao",
+          "bicqdoal",
+          "arbgdcah",
+          "adbabmcf",
+          "ciaabudv",
+          "bgadaebe",
+          "ajcjadam",
+          "apdialah",
+          "ahdgadah",
+          "asdkcjad",
+          "akdodead",
+          "cqbidcag",
+          "deardkas",
+          "dpcrdlat",
+          "bndqdhcr",
+          "arbabncb",
+          "acctardb",
+          "cucvcrbj",
+          "dibkdvcp",
+          "dkandgbk",
+          "bicnbmcp",
+          "ardibabd",
+          "agbeaabb",
+          "adaqapcl",
+          "cvceapdv",
+          "dqblcjbi",
+          "dcandian",
+          "dhaodoat",
+          "ddasddal",
+          "dcagbeak",
+          "beciafao",
+          "budecvci",
+          "audtbcde",
+          "cmbbbabe",
+          "deajaabu",
+          "dkadadcg",
+          "dkapcrcu",
+          "dhaldmbo",
+          "bjcndkba",
+          "ardmdkct",
+          "atdpdobc",
+          "cjbqddan",
+          "bgcldoal",
+          "babkdccj"
+        ],
+        "widths": [
+          [
+            69,
+            69
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 92,
+        "cut": [
+          "aabfasdd",
+          "ahcocrdl",
+          "atdmdidk",
+          "asdpdodc",
+          "cjbmdodo",
+          "dicpdobm",
+          "dsdidgar",
+          "dlbqdgas",
+          "beajbicf",
+          "clcjctbk",
+          "dqdmcvct",
+          "babnbgdm",
+          "anafardg",
+          "adcnapdh",
+          "atdealdo",
+          "ahbmcjdc",
+          "acaqdmdc",
+          "apcndsds",
+          "atdjdgbe",
+          "asdpbich",
+          "aobbancb",
+          "acajasdb",
+          "aocjapdh",
+          "asdvcqdd",
+          "akdobhbe",
+          "aldcajan",
+          "atddagah",
+          "ahbmcjah",
+          "cjanbgah",
+          "deadanap",
+          "ddakcfap",
+          "bqcrdmcn",
+          "clbkbmbc",
+          "bcafajba",
+          "ajcvcicp",
+          "apdidqde",
+          "aodsbidg",
+          "ahdcardk",
+          "atdocjbm",
+          "atdtdfaj",
+          "addgbiad",
+          "crdcamap",
+          "boddagcn",
+          "budhcudi",
+          "audtdmdd",
+          "aodhbmdg",
+          "asddaabf",
+          "crdlahco",
+          "didkatdm",
+          "dodcasdp",
+          "dodocjbm",
+          "dobmdicp",
+          "dgardsdi",
+          "dgasdlbq",
+          "bicfbeaj",
+          "ctbkclcj",
+          "cvctdqdm",
+          "bgdmbabn",
+          "ardganaf",
+          "apdhadcn",
+          "aldoatde",
+          "cjdcahbm",
+          "dmdcacaq",
+          "dsdsapcn",
+          "dgbeatdj",
+          "bichasdp",
+          "ancbaobb",
+          "asdbacaj",
+          "apdhaocj",
+          "cqddasdv",
+          "bhbeakdo",
+          "ajanaldc",
+          "agahatdd",
+          "cjahahbm",
+          "bgahcjan",
+          "anapdead",
+          "cfapddak",
+          "dmcnbqcr",
+          "bmbcclbk",
+          "ajbabcaf",
+          "cicpajcv",
+          "dqdeapdi",
+          "bidgaods",
+          "ardkahdc",
+          "cjbmatdo",
+          "dfajatdt",
+          "biadaddg",
+          "amapcrdc",
+          "agcnbodd",
+          "cudibudh",
+          "dmddaudt",
+          "bmdgaodh"
+        ],
+        "widths": [
+          [
+            92,
+            92
+          ]
+        ],
+        "neutral": false
+      },
+      {
+        "period": 97,
+        "cut": [
+          "aababrdg",
+          "cnafckbm",
+          "diatdian",
+          "dcaodhah",
+          "dkasddas",
+          "dlatdpcr",
+          "ddahdobo",
+          "dgaodcaj",
+          "doapdscr",
+          "dhatdldq",
+          "beasbnbi",
+          "ajadbvch",
+          "adadamdf",
+          "akadakdc",
+          "cjapcrdo",
+          "dmatdjdo",
+          "becjbqdk",
+          "audeafdc",
+          "akbqcrdg",
+          "cfajdibi",
+          "bocrdoba",
+          "cpdqbfar",
+          "didgbvci",
+          "bqdgavca",
+          "aqddaodj",
+          "ahbeakdg",
+          "akanaldc",
+          "agahatdd",
+          "cjahahbm",
+          "bgahcjan",
+          "anapdead",
+          "cfapddak",
+          "dmcnbqcr",
+          "bmbcclbk",
+          "ajbabcaf",
+          "cicpajcv",
+          "dqdeapdi",
+          "bidgaods",
+          "ardkahdc",
+          "cjbmatdo",
+          "dfajatdt",
+          "biadaddg",
+          "amapcrdc",
+          "agcnbodd",
+          "cudibudh",
+          "dmddaudt",
+          "bmdgaodh",
+          "aabfasdd",
+          "apclalbq",
+          "apdvcvcd",
+          "cjbidqbl",
+          "diandcan",
+          "doatdhao",
+          "ddalddas",
+          "beakdcag",
+          "afaobeci",
+          "cvcibude",
+          "bcdeaudt",
+          "babecmbb",
+          "claabgan",
+          "diapclal",
+          "bicjbgcn",
+          "ancvcsde",
+          "crdvcudp",
+          "dfdgbkds",
+          "brdgaaba",
+          "ckbmcnaf",
+          "diandiat",
+          "dhahdcao",
+          "ddasdkas",
+          "dpcrdlat",
+          "bndqdhcr",
+          "arbabncb",
+          "acctardb",
+          "cucvcrbj",
+          "dibkdvcp",
+          "dkandgbk",
+          "bicnbmcp",
+          "ardibabd",
+          "agbeaabb",
+          "adaqapcl",
+          "cvceapdv",
+          "dqblcjbi",
+          "dcandian",
+          "dhaodoat",
+          "ddasddal",
+          "dcagbeak",
+          "beciafao",
+          "budecvci",
+          "audtbcde",
+          "cmbbbabe",
+          "bganclaa",
+          "claldiap",
+          "bgcnbicj",
+          "csdeancv",
+          "cudpcrdv",
+          "bkdsdfdg"
+        ],
+        "widths": [
+          [
+            97,
+            97
+          ]
+        ],
+        "neutral": false
+      }
+    ],
+    "00001110001": [
+      {
+        "period": 1,
+        "cut": [
+          "bbccavabbca"
+        ],
+        "widths": [
+          [
+            1,
+            1
+          ]
+        ],
+        "neutral": true
+      }
+    ],
+    "000100010001": [
+      {
+        "period": 1,
+        "cut": [
+          "bbcvcbcabcba"
+        ],
+        "widths": [
+          [
+            1,
+            1
+          ]
+        ],
+        "neutral": true
+      },
+      {
+        "period": 9,
+        "cut": [
+          "abddcbalcbdj",
+          "acbrcbatdbdc",
+          "adaibccjbcdl",
+          "cbalcbdjabdd",
+          "cbatdbdcacbr",
+          "bccjbcdladai",
+          "cbdjabddcbal",
+          "dbdcacbrcbat",
+          "bcdladaibccj"
+        ],
+        "widths": [
+          [
+            9,
+            9
+          ]
+        ],
+        "neutral": false
+      }
+    ]
+  },
+  "seams": [
+    {
+      "pattern": "OOOLOOOHOOOHOOOHOOOHOOOHOOOHOOOHOOOH",
+      "carries": "001010110101001010110101001010110101",
+      "levels": [
+        1,
+        27,
+        8
+      ]
+    },
+    {
+      "pattern": "OOOLOOOLOOOHOOOHOOOHOOOHOOOHOOOHOOOH",
+      "carries": "001010110101001010110101001010110101",
+      "levels": [
+        1,
+        99,
+        155,
+        12
+      ]
+    },
+    {
+      "pattern": "OOOLOOOLOOOLOOOHOOOHOOOHOOOHOOOHOOOH",
+      "carries": "001010110101001010110101001010110101",
+      "levels": [
+        1,
+        351,
+        3243,
+        160
+      ]
+    },
+    {
+      "pattern": "OOOLOOOLOOOLOOOLOOOHOOOHOOOHOOOHOOOH",
+      "carries": "001010110101001010110101001010110101",
+      "levels": [
+        1,
+        1215,
+        5299,
+        21722,
+        620
+      ]
+    },
+    {
+      "pattern": "OOOOLHHOOOHOOOOHHHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        28,
+        21
+      ]
+    },
+    {
+      "pattern": "OOOOLLHOOOHOOOOHHHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        28,
+        366,
+        368
+      ]
+    },
+    {
+      "pattern": "OOOOLLLOOOHOOOOHHHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        28,
+        306,
+        5418,
+        552
+      ]
+    },
+    {
+      "pattern": "OOOOLLLOOOLOOOOHHHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        103,
+        188,
+        3310,
+        37015,
+        14696
+      ]
+    },
+    {
+      "pattern": "OOOOLLLOOOLOOOOLHHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        439,
+        3344,
+        35840,
+        107802,
+        46404
+      ]
+    },
+    {
+      "pattern": "OOOOLLLOOOLOOOOLLHOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        439,
+        7682,
+        133984,
+        258783,
+        156516,
+        48
+      ]
+    },
+    {
+      "pattern": "OOOOLLLOOOLOOOOLLLOOOHOOOOHHHOOOHOOOOHHHOOOH",
+      "carries": "00111010011001110100110011101001100111010011",
+      "levels": [
+        1,
+        439,
+        6473,
+        359750,
+        682095,
+        473664,
+        578678,
+        968
+      ]
+    }
+  ]
+}

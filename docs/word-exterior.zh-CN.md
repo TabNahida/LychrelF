@@ -27,7 +27,7 @@ W(k)=X_0 U_1^k X_1\cdots U_m^k X_m,\qquad T_b^p W(k)=W(k+h).
 | 7 | 42 | [无，另行计算](seven-returns.zh-CN.md) |
 | 8 | 7 | 无。[8 步可行](paired-periods.zh-CN.md)。 |
 | 9 | 11 | [10 步，两段常数](paired-periods.zh-CN.md)或[一段四位词](nine-word.zh-CN.md) |
-| 10 | 33 | [无，另行计算](decimal-ends.zh-CN.md) |
+| 10 | 47 | [无，另行计算](decimal-circuits.zh-CN.md) |
 | 11 | 5 | 无。[6 步可行](paired-periods.zh-CN.md)。 |
 | 12 | 13 | 无 |
 | 13 | 9 | 无。[10 步可行](base13-one-run.zh-CN.md)。 |

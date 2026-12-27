@@ -33,7 +33,7 @@ length when that proves a minimum.
 | 7 | 42 | [None, by a separate computation](seven-returns.md) |
 | 8 | 7 | None. [8 works](paired-periods.md). |
 | 9 | 11 | [10 with two runs](paired-periods.md) or [one four-digit word](nine-word.md) |
-| 10 | 33 | [None, by a separate computation](decimal-ends.md) |
+| 10 | 47 | [None, by a separate computation](decimal-circuits.md) |
 | 11 | 5 | None. [6 works](paired-periods.md). |
 | 12 | 13 | None |
 | 13 | 9 | None. [10 works](base13-one-run.md). |

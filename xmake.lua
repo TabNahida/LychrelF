@@ -46,6 +46,7 @@ engine("audit_decimal_window", {openmp = true})
 engine("decimal_window")
 engine("decimal_ends", {openmp = true})
 engine("decimal_layers")
+engine("decimal_seams")
 engine("decimal_insertions", {gmp = true})
 engine("decimal_middle")
 engine("decimal_fill")
@@ -128,7 +129,21 @@ for _, name in ipairs({
     target_end()
 end
 
-for _, name in ipairs({"decimal_palindrome", "audit_decimal_palindrome"}) do
+for _, name in ipairs({"decimal_narrow", "audit_decimal_narrow"}) do
+    target(name)
+        set_default(false)
+        set_kind("binary")
+        set_toolchains("clang")
+        set_warnings("all", "extra")
+        if name:find("^audit_") then
+            add_defines("REVERSE_SEGMENTS")
+        end
+        add_files("scripts/decimal_circuits.cpp")
+    target_end()
+end
+
+for _, name in ipairs({"decimal_circuits", "audit_decimal_circuits",
+                       "decimal_palindrome", "audit_decimal_palindrome"}) do
     target(name)
         set_default(false)
         set_kind("binary")
