@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 640 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 641 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -20,7 +20,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
-11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (46)
+11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (47)
 12. [Base 122](#topic-12--base-122) (18)
 13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (44)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (24)
@@ -389,6 +389,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [The mark that prevents one extra pair](binary-marks.md) | [为什么连一对也不能再加](binary-marks.zh-CN.md) |
 | [All patterns at the binary alternating limit](binary-patterns.md) | [二进制交替上界的全部取等模式](binary-patterns.zh-CN.md) |
 | [How many binary patterns repeat at every depth?](binary-loops.md) | [二进制中有多少种模式能延伸到任意深度？](binary-loops.zh-CN.md) |
+| [The last possible pair before binary repetition is forced](binary-finite.md) | [二进制中迫使无限延伸的精确门槛](binary-finite.zh-CN.md) |
 | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) |
 | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) |
 | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) |
