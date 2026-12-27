@@ -1,0 +1,150 @@
+{
+  "base": 4,
+  "quaternary_round_steps": 3,
+  "sharp_delay": 9,
+  "first_affine_round": 20,
+  "prefix_trees": 406,
+  "search_rounds": 22,
+  "classes_checked": 21137602,
+  "inputs_covered": 1855425871764,
+  "minimum_width": 32,
+  "delayed_inputs_at_minimum": 575424,
+  "merge_after_two": 11864891970935974230,
+  "witnesses": [
+    {
+      "width": 32,
+      "sums": "63424522136432",
+      "least": 5496081291824266224,
+      "quaternary": "10301012000031002333312233233300",
+      "inputs": 559872
+    },
+    {
+      "width": 32,
+      "sums": "63424522156016",
+      "least": 5496083435348491248,
+      "quaternary": "10301012000230033103312233233300",
+      "inputs": 15552
+    }
+  ],
+  "census": [
+    {
+      "width": 16,
+      "classes": 2,
+      "inputs": 324,
+      "through_eight": 0,
+      "survivors": 0
+    },
+    {
+      "width": 17,
+      "classes": 8,
+      "inputs": 1296,
+      "through_eight": 2,
+      "survivors": 0
+    },
+    {
+      "width": 18,
+      "classes": 14,
+      "inputs": 5184,
+      "through_eight": 1,
+      "survivors": 0
+    },
+    {
+      "width": 19,
+      "classes": 56,
+      "inputs": 20736,
+      "through_eight": 4,
+      "survivors": 0
+    },
+    {
+      "width": 20,
+      "classes": 98,
+      "inputs": 82944,
+      "through_eight": 3,
+      "survivors": 0
+    },
+    {
+      "width": 21,
+      "classes": 392,
+      "inputs": 331776,
+      "through_eight": 26,
+      "survivors": 0
+    },
+    {
+      "width": 22,
+      "classes": 686,
+      "inputs": 1327104,
+      "through_eight": 39,
+      "survivors": 0
+    },
+    {
+      "width": 23,
+      "classes": 2744,
+      "inputs": 5308416,
+      "through_eight": 177,
+      "survivors": 0
+    },
+    {
+      "width": 24,
+      "classes": 4802,
+      "inputs": 21233664,
+      "through_eight": 303,
+      "survivors": 0
+    },
+    {
+      "width": 25,
+      "classes": 19208,
+      "inputs": 84934656,
+      "through_eight": 1223,
+      "survivors": 0
+    },
+    {
+      "width": 26,
+      "classes": 33614,
+      "inputs": 339738624,
+      "through_eight": 2178,
+      "survivors": 0
+    },
+    {
+      "width": 27,
+      "classes": 134456,
+      "inputs": 1358954496,
+      "through_eight": 8535,
+      "survivors": 0
+    },
+    {
+      "width": 28,
+      "classes": 235298,
+      "inputs": 5435817984,
+      "through_eight": 14837,
+      "survivors": 0
+    },
+    {
+      "width": 29,
+      "classes": 941192,
+      "inputs": 21743271936,
+      "through_eight": 59796,
+      "survivors": 0
+    },
+    {
+      "width": 30,
+      "classes": 1647086,
+      "inputs": 86973087744,
+      "through_eight": 104842,
+      "survivors": 0
+    },
+    {
+      "width": 31,
+      "classes": 6588344,
+      "inputs": 347892350976,
+      "through_eight": 417873,
+      "survivors": 0
+    },
+    {
+      "width": 32,
+      "classes": 11529602,
+      "inputs": 1391569403904,
+      "through_eight": 730783,
+      "survivors": 2
+    }
+  ]
+}

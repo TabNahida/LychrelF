@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 621 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 622 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -23,7 +23,7 @@
 11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (30)
 12. [122 进制](#专题-12--122-进制) (18)
 13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (44)
-14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (21)
+14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (22)
 15. [二进分层与后缀](#专题-15--二进分层与后缀) (24)
 16. [平台段、缓冲区与吸收](#专题-16--平台段缓冲区与吸收) (16)
 17. [辅助映射与平稳进位](#专题-17--辅助映射与平稳进位) (31)
@@ -476,6 +476,7 @@
 | [每条无限四进制 Q 轨道最终都呈周期增长](quaternary-auxiliary-normalization.zh-CN.md) | [Every infinite quaternary Q orbit eventually has periodic growth](quaternary-auxiliary-normalization.md) |
 | [有限缺陷使显式四进制缓冲族终止](quaternary-buffer-fronts.zh-CN.md) | [Finite defects terminate the explicit quaternary buffer family](quaternary-buffer-fronts.md) |
 | [精确四进制核心嵌入与平稳包裹结构的退出](quaternary-core-embedding.zh-CN.md) | [An exact quaternary core embedding and stationary-wrapper exits](quaternary-core-embedding.md) |
+| [四进制第一层稳定数位的九轮上界](quad-delay.zh-CN.md) | [Nine rounds for the first stable quaternary layer](quad-delay.md) |
 | [四进制 Q 的精确归一化像语言](quaternary-normalized-images.zh-CN.md) | [The exact normalized-image language for quaternary Q](quaternary-normalized-images.md) |
 | [每条无限四进制 Q 轨道最终都呈两映射增长](quaternary-period-collapse.zh-CN.md) | [Every infinite quaternary Q orbit eventually has two-map growth](quaternary-period-collapse.md) |
 | [四进制 Q 没有最小周期为 2 或 3 的归一化环](quaternary-period-exclusions.zh-CN.md) | [Quaternary Q has no normalized cycles of least period two or three](quaternary-period-exclusions.md) |
