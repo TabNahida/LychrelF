@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 622 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 623 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -23,7 +23,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (30)
 12. [Base 122](#topic-12--base-122) (18)
 13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (44)
-14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (22)
+14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (23)
 15. [Dyadic arguments and suffixes](#topic-15--dyadic-arguments-and-suffixes) (24)
 16. [Plateaus, buffers and absorption](#topic-16--plateaus-buffers-and-absorption) (16)
 17. [Auxiliary maps and stationary carries](#topic-17--auxiliary-maps-and-stationary-carries) (31)
@@ -477,6 +477,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Finite defects terminate the explicit quaternary buffer family](quaternary-buffer-fronts.md) | [有限缺陷使显式四进制缓冲族终止](quaternary-buffer-fronts.zh-CN.md) |
 | [An exact quaternary core embedding and stationary-wrapper exits](quaternary-core-embedding.md) | [精确四进制核心嵌入与平稳包裹结构的退出](quaternary-core-embedding.zh-CN.md) |
 | [Nine rounds for the first stable quaternary layer](quad-delay.md) | [四进制第一层稳定数位的九轮上界](quad-delay.zh-CN.md) |
+| [The first three quaternary layers take at most 9, 11 and 14 rounds](quad-layers.md) | [四进制前三层的最迟出现轮数为 9、11 和 14](quad-layers.zh-CN.md) |
 | [The exact normalized-image language for quaternary Q](quaternary-normalized-images.md) | [四进制 Q 的精确归一化像语言](quaternary-normalized-images.zh-CN.md) |
 | [Every infinite quaternary Q orbit eventually has two-map growth](quaternary-period-collapse.md) | [每条无限四进制 Q 轨道最终都呈两映射增长](quaternary-period-collapse.zh-CN.md) |
 | [Quaternary Q has no normalized cycles of least period two or three](quaternary-period-exclusions.md) | [四进制 Q 没有最小周期为 2 或 3 的归一化环](quaternary-period-exclusions.zh-CN.md) |

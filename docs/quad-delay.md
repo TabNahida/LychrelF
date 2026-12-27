@@ -12,6 +12,8 @@ The exponents in this word denote repetitions. **Nine is the best possible wait 
 
 By the [growth dichotomy](binary-rate.md), every positive orbit with $3D(t)-t$ bounded above eventually has such a phase. Here $D(t)$ denotes the width after $t$ additions. The conclusion controls digits at growing depth. It leaves open whether every orbit in this phase eventually passes the [six-step affine test](slow-returns.md).
 
+The [next two layers](quad-layers.md) appear by rounds **11 and 14**. Grouping layers in threes guarantees three more every 14 rounds.
+
 ## 1. The middle after three additions
 
 At a round boundary the [phase theorem](../formal/SlowRegime.lean) forces `10 C 00`. Retain the width $m$ of $C$, including leading zeros. With $B=4^m$ and fixed-width reversal $R_m$, a row $(a,f)$ takes $w$ to the following value if it lies in $[0,B)$.

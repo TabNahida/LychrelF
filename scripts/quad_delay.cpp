@@ -1,5 +1,6 @@
 // Shortest possible delay-nine inputs. QuadFilter.lean supplies the
 // necessary six sums. Each class coalesces after one ordinary addition.
+#include "quad_round.hpp"
 #include <algorithm>
 #include <array>
 #include <cstdint>
@@ -8,33 +9,11 @@
 
 namespace {
 using namespace std;
-using Wide = __uint128_t;
-using U = uint64_t;
+using namespace lychrel::quaternary;
 constexpr int max_width = 28;
 constexpr int rounds = 22;
 static_assert(2 * (max_width + rounds) <= 128);
 constexpr int prefix[] = {6, 3, 4, 2, 4};
-U flip(U x) {
-    x = ((x & 0x3333333333333333ULL) << 2) | ((x >> 2) & 0x3333333333333333ULL);
-    x = ((x & 0x0f0f0f0f0f0f0f0fULL) << 4) | ((x >> 4) & 0x0f0f0f0f0f0f0f0fULL);
-    return __builtin_bswap64(x);
-}
-Wide reverse4(Wide x, int width) {
-    return ((Wide(flip(U(x))) << 64) | flip(U(x >> 64))) >> (128 - 2 * width);
-}
-// Zero signals an undefined step. A successful result always starts with 3.
-Wide step(Wide x, int width) {
-    Wide power = Wide(1) << (2 * width);
-    for (int i = 0; i < 2; ++i) {
-        x += reverse4(x, width);
-        if (x < power)
-            return 0;
-        x -= power;
-    }
-    x += reverse4(x, width) + 1;
-    return x < power ? 3 * power + x : 0;
-}
-
 struct Count {
     int m;
     U classes = 0, inputs = 0, through_eight = 0, survivors = 0;

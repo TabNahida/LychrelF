@@ -1,0 +1,47 @@
+{
+  "base": 4,
+  "schedule": "001",
+  "through_layer_three": [
+    9,
+    11,
+    14
+  ],
+  "shortest": [
+    {
+      "layer": 2,
+      "delay": 11,
+      "width": 38,
+      "classes": 38,
+      "inputs": 41713056,
+      "least": 22511981363720524856304,
+      "quaternary": "10301012002000020023123313230233233300",
+      "first_three": [
+        8,
+        11,
+        11
+      ],
+      "affine_round": 11,
+      "merge_step": 7,
+      "merge_value": 435367894083273261157665,
+      "projected_signatures": 16494852
+    },
+    {
+      "layer": 3,
+      "delay": 14,
+      "width": 48,
+      "classes": 10,
+      "inputs": 405876096,
+      "least": 23605523388080941025623210992,
+      "quaternary": "103010120020000300000300103200103301131233233300",
+      "first_three": [
+        8,
+        10,
+        14
+      ],
+      "affine_round": 13,
+      "merge_step": 4,
+      "merge_value": 114247911344813651126073042465,
+      "projected_signatures": 31978682
+    }
+  ]
+}
