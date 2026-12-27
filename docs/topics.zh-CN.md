@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 577 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 580 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -15,8 +15,8 @@
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (35)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (22)
-6. [张量秩与熵](#专题-6--张量秩与熵) (9)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (33)
+6. [张量秩与熵](#专题-6--张量秩与熵) (10)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (35)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -166,6 +166,7 @@
 | [近似判定给定数位串是否属于轨道](orbit-entropy.zh-CN.md) | [Approximation of literal orbit membership](orbit-entropy.md) |
 | [具体轨道编码的精确算术张量几何](orbit-tensor.zh-CN.md) | [Exact arithmetic tensor geometry for the literal orbit codes](orbit-tensor.md) |
 | [六位前驱张量的全部十种平衡切分](six-cuts.zh-CN.md) | [All ten balanced cuts of the six-digit ancestor tensor](six-cuts.md) |
+| [十进制补零张量的两种数位顺序](tenfold-rank.zh-CN.md) | [Two digit orders for the decimal shift tensor](tenfold-rank.md) |
 
 [返回主题列表](#按主题浏览)
 
@@ -193,6 +194,8 @@
 | [十进制八步回归与 560 种中央插入串](decimal-insertions.zh-CN.md) | [Eight-step decimal returns and the 560 possible insertions](decimal-insertions.md) |
 | [十进制中有多少种两端能每八步重现？](decimal-streams.zh-CN.md) | [How many decimal ends can repeat every eight steps?](decimal-streams.md) |
 | [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) | [When both original halves reappear within twelve steps](decimal-halves.md) |
+| [哪些十进制起点会走到自身的十倍？](decimal-tenfold.zh-CN.md) | [All decimal inputs that ever reach ten times their value](decimal-tenfold.md) |
+| [所有两步补零起点的无回文步数下界](tenfold-steps.zh-CN.md) | [Palindrome avoidance for every two-step decimal shift](tenfold-steps.md) |
 | [七进制在 42 步内没有增长串返回](seven-returns.zh-CN.md) | [No growing-word return through 42 steps in base seven](seven-returns.md) |
 | [七进制的同数字中段能持续多久？](seven-window.zh-CN.md) | [How long can a constant middle persist in base seven?](seven-window.md) |
 | [交替中性返回对进制的必要同余条件](alternating-groups.zh-CN.md) | [A necessary base congruence for alternating neutral returns](alternating-groups.md) |
