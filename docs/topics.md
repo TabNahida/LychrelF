@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 601 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 603 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -22,7 +22,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
 11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (30)
 12. [Base 122](#topic-12--base-122) (18)
-13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (40)
+13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (42)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (21)
 15. [Dyadic arguments and suffixes](#topic-15--dyadic-arguments-and-suffixes) (24)
 16. [Plateaus, buffers and absorption](#topic-16--plateaus-buffers-and-absorption) (16)
@@ -430,6 +430,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Half-rate padding and finite normalized binary waiting dynamics](binary-waiting-half-rate.md) | [半速填充与有限的归一化二进制等待动力学](binary-waiting-half-rate.zh-CN.md) |
 | [Actual binary waiting loops: infinite families and reset compatibility](binary-waiting-loops.md) | [二进制实际等待环的无穷族与重置兼容性](binary-waiting-loops.zh-CN.md) |
 | [Three-width cycle bands and exclusion of primitive period six](binary-waiting-periods.md) | [跨三种位数的环带与本原周期 6 的排除](binary-waiting-periods.zh-CN.md) |
+| [Every infinite binary wait settles into a two-cycle](half-cycles.md) | [二进制无限等待必定进入二循环](half-cycles.zh-CN.md) |
+| [An exact four-step criterion for minimum binary growth](binary-rate.md) | [二进制最慢增长的四步充要判据](binary-rate.zh-CN.md) |
 | [Independent review of the binary zero-buffer barrier](binary-zero-buffer-barrier-review.md) | [对二进制零缓冲障碍的独立复核](binary-zero-buffer-barrier-review.zh-CN.md) |
 | [A conditional zero-buffer barrier for the binary normal form](binary-zero-buffer-barrier.md) | [二进制标准形在特定条件下的零缓冲障碍](binary-zero-buffer-barrier.zh-CN.md) |
 | [Three zero guards force the binary prefix carry](binary-zero-guard-prefix.md) | [三个保护零位如何强制二进制前缀进位](binary-zero-guard-prefix.zh-CN.md) |

@@ -17,7 +17,7 @@ Let $b=2^r$, $R=r+1$, $n=b-1$ and $T$ denote reverse-and-add. Count the $D$-digi
 
 ## 1. Read alternating pairs from two numbers
 
-Write $U=x$, $V=T^R(U)$. By the certificate theorem, both have the form $10\,C\,00$ and $T^R(V)=P_1(U)$, where $P_1$ inserts $n$ after the two leading digits and zero before the last two. Index the pairs from zero outside in. During one round the first $r$ additions keep the width. The last adds one digit and moves the high output of column $i$ to index $i+1$ while the low output stays at $i$.
+Write $U=x$, $V=T^R(U)$. By the certificate theorem, both have the form `10 C 00` and $T^R(V)=P_1(U)$, where $P_1$ inserts $n$ after the two leading digits and zero before the last two. Index the pairs from zero outside in. During one round the first $r$ additions keep the width. The last adds one digit and moves the high output of column $i$ to index $i+1$ while the low output stays at $i$.
 
 A cut $(A,F,a,f)$ records carries. For the first $r$ additions, $A$ encodes the high carries leaving the pair and $F$ the low carries entering it. Use binary, earliest bit first. The last addition contributes bits $a,f$ in the same directions. The next cut $(C,D',c,d)$ has the high carries entering and low carries leaving the pair. The state is $(H,L,t,w)$ with high input $H$, low output $L$, active cut $t$ and waiting cut $w$.
 
@@ -35,7 +35,7 @@ Start at $(n,0,t_0,t_0)$ with $t_0=(n,0,0,1)$. The first high digit past the two
 * Read pair $i$ of $V$ first, starting at $i=2$. The output is in $P_1(U)$. Its high digit $Y$ is high digit $i$ of $U$. Its low digit $L$ is low digit $i-1$ of $U$.
 * Read pair $i$ of $U$ next. Its low output is the digit $E$ just chosen in $V$. Its high output is high digit $i+1$ of $V$. Repeat with the two updated cuts.
 
-After $D-4$ edges the waiting row is finished and the active row has one central digit left. Write $t^*$ for the cut swapping high and low fields. Accept exactly if $w=w^*$ and an edge to $(L,H,w,t^*)$ is possible. The latter uses the same central digit on both sides and enforces its carries. These tests join the two half calculations with no missing column.
+After $D-4$ edges the waiting row is finished and the active row has one central digit left. Write $t^\ast$ for the cut swapping high and low fields. Accept exactly if $w=w^\ast$ and an edge to $(L,H,w,t^\ast)$ is possible. The latter uses the same central digit on both sides and enforces its carries. These tests join the two half calculations with no missing column.
 
 For reconstruction number the vertices on the path $0$ through $D-4$ in order of visit, including repeats. Write `10`, the high fields at odd positions in order, the low fields at positive even positions in reverse order, and `00`. All the carries are forced by the actual additions, so each word has just one path.
 

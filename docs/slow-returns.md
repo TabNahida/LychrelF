@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** In binary take any $D$-bit number $x$ with $D\ge4$. Perform four ordinary reverse-and-add steps. If the answer is $2x+3\cdot2^{D-1}$, the orbit never visits a palindrome. For instance $84$ passes since its first four outputs are $105,180,225,360$. Distinct passing inputs with the same width have trajectories that never meet.
 
+**Binary converse.** [Bounded excess over half growth](binary-rate.md) is equivalent to eventually passing the four-step test. For an input satisfying the displayed test below, [every positive index reduces to one](half-cycles.md) in binary.
+
 ## 1. A test in every power-of-two base
 
 Take $b=2^r$, $r\ge1$. Put $R=r+1$, $n=b-1$ and write $T$ for adding the base-$b$ digit reversal, dropping leading zeros in the reversal. For any $D$-digit input with $D\ge4$ and any positive integer $h$, set $P=b^h$. Check only
