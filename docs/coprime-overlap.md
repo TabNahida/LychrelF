@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** A return with two growing words cannot put a nonconstant triple opposite a single repeated digit. This holds in **every base, at every return time**. The following more general restriction comes from the way a longer word overlaps its own reversal.
 
+When both outer growing words vary, [the paired-period theorem](strip-periods.md) also compares their **least** periods in bases three and above. It applies with any number of intervening growing words.
+
 ## 1. Statement
 
 Let $b\ge2$. Fix two nonempty words of lengths $u<w$, separated and surrounded by arbitrary fixed words. Either word can come first. For example, with $T_b$ denoting ordinary reverse-and-add, suppose
