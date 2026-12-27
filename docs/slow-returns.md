@@ -23,6 +23,8 @@ T^{2jhR}(x)=(10\, n^{jh} C\,0^{jh}00)_b .
 
 Here powers inside digit strings mean repetition. Every $R$ additions increase width by exactly one. Each sample $x_j=T^{jR}(x)$ satisfies the same test with the same $h$ and its new width $D+j$. This is a sufficient test. The [counting graph](slow-graph.md) gives every solution for $h=1$.
 
+The [least passing index](slow-periods.md) divides every other one and is unchanged across complete rounds. For [indices one through seven](slow-rings.md), testing index one always suffices.
+
 ## 2. Why the equality fixes the outer digits
 
 The target lies in $[b^{D+2h-1},b^{D+2h})$. To see this, divide it by $P^2$. The result is a weighted average of $x$ and $(b+1)b^{D-2}$, both within the starting width. The target ends in zero. Whenever a positive output ends in zero, the outer input digits must sum to $b$, so this last step added a digit.
