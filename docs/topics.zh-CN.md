@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 580 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 584 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -14,7 +14,7 @@
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (35)
-5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (22)
+5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (26)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (35)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
@@ -138,6 +138,10 @@
 | [三步后恰好追加三个零的二进制回文](triple-pal.zh-CN.md) | [Binary palindromes that gain three trailing zeros in three additions](triple-pal.md) |
 | [一次精确补零即可证明严格利克瑞尔性质](shift-certificate.zh-CN.md) | [One exact shift certifies a strict Lychrel number](shift-certificate.md) |
 | [两次连续补零的间隔何时可以不同？](shift-rigidity.zh-CN.md) | [When can two successive shifts have different delays?](shift-rigidity.md) |
+| [一步补零后，最早何时出现回文？](one-shift.zh-CN.md) | [The first possible palindrome after a one-step shift](one-shift.md) |
+| [倍数公式能维持多少步？](shift-duration.zh-CN.md) | [How long the doubling formula lasts](shift-duration.md) |
+| [梅森进制的全部单零移位](mersenne-shifts.zh-CN.md) | [All one-digit shifts in Mersenne bases](mersenne-shifts.md) |
+| [哪些补零轨道从回文出发？](pal-shift.zh-CN.md) | [Which shifts start at a palindrome?](pal-shift.md) |
 | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) | [Complete ancestor counts in power-of-two bases](power-roots.md) |
 | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) |
 | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) | [First palindromes on the way to the seven-digit target](entrance-times.md) |

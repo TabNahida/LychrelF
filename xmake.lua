@@ -26,6 +26,7 @@ local function engine(name, options)
     target_end()
 end
 
+engine("one_shift")
 engine("audit_tenfold_steps", {openmp = true})
 engine("tenfold_steps", {openmp = true})
 engine("radix_certificate")
