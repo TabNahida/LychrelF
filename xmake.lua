@@ -26,6 +26,7 @@ local function engine(name, options)
     target_end()
 end
 
+engine("alternating_roots", {gmp = true})
 engine("deep_centers")
 engine("deep_profiles")
 engine("quad_spectrum")
