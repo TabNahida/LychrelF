@@ -1,0 +1,53 @@
+{
+  "digit_lines_sha256": "420c7083052b2ce0193bf27bc8b378a72f139f06d2320a0c7d87f389d148b210",
+  "bases": 1,
+  "odd_bases": 0,
+  "digits": 6158,
+  "entries": [
+    {
+      "line": 1,
+      "base": 5954,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 959,
+      "radius": 2120,
+      "length": 6158,
+      "seed_sha256": "2959cb66b616ced9871e9efa5f5d82fb880c25daa3800f21b81c626617e03e38",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "disjoint_orbits": [
+    {
+      "base": 5954,
+      "offset": 94,
+      "phase_four": 4479,
+      "next_seed": 4478
+    }
+  ],
+  "switches": [
+    {
+      "source": "deep_centers",
+      "base": 5954,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "initial_width": 6158,
+      "long_phase": 2,
+      "long_width": 6159,
+      "switch": 4241,
+      "first_difference": 2,
+      "input_sha256": "2959cb66b616ced9871e9efa5f5d82fb880c25daa3800f21b81c626617e03e38"
+    }
+  ]
+}

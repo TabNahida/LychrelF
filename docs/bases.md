@@ -4,10 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **544 distinct bases**, including **132 odd bases**.
+The tables cover **545 distinct bases**, including **132 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
 The [two odd bases with disjoint pairs](#disjoint-eight-step-pairs),
-[three bases with repeated exterior schedules](#repeated-exterior-schedules),
+[four bases with repeated exterior schedules](#repeated-exterior-schedules),
 [121 new four-step bases](#four-step-survey),
 [eight six- and eight-step bases](#six-and-eight-steps),
 [126 other paired bases](#base-five-and-other-paired-returns),
@@ -59,6 +59,9 @@ These [three examples](center-powers.md) also give the shortest returns in their
 | [1446](../results/center_powers.json#L9) | ★ | 464 | 10 / 2 | [1](../results/center_powers.txt#L1) | `base1446` |
 | [1794](../results/center_powers.json#L34) | ★ | 4,012 | 8 / 4 | [2](../results/center_powers.txt#L2) | `base1794` |
 | [3702](../results/center_powers.json#L57) | ★ | 5,552 | 8 / 4 | [3](../results/center_powers.txt#L3) | `base3702` |
+| [5954](../results/deep_centers.json#L9) | ★ | 6,158 | 8 / 4 | [1](../results/deep_centers.txt#L1) | `base5954` |
+
+In [base 5954](deep-centers.md), the [two-kernel check](../results/deep_centers_lean.json) covers the 6,158-digit start of an eight-step return. [Two 6,155-digit starts](../results/deep_starts.txt) enter the family after five and nine additions. The [disjointness theorem](../results/deep_starts_lean.json) separates their trajectories for all time.
 
 ## Four-step survey
 

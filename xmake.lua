@@ -26,6 +26,8 @@ local function engine(name, options)
     target_end()
 end
 
+engine("deep_centers")
+engine("deep_profiles")
 engine("quad_spectrum")
 engine("native_scan", {gmp = true, openmp = true})
 engine("return_search", {openmp = true})
