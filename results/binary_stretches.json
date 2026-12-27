@@ -1,0 +1,726 @@
+{
+  "steps": 4194304,
+  "common_bits": 2387000,
+  "rows": [
+    {
+      "seed": 4262,
+      "checkpoints": [
+        {
+          "step": 16,
+          "bits": 25,
+          "optional": 4,
+          "last_at": 14,
+          "longest_completed_wait": 1,
+          "wait_start": 0,
+          "hex_sha256": "b834cb0aa4c976c42369b0b6f983fe2b1b33f9d0d378efb017cff9aa74d1f115"
+        },
+        {
+          "step": 32,
+          "bits": 37,
+          "optional": 8,
+          "last_at": 30,
+          "longest_completed_wait": 3,
+          "wait_start": 18,
+          "hex_sha256": "9bc07710f6350dece5d8279285e43d0094d3ded634db1cd3123fdddbf909fc32"
+        },
+        {
+          "step": 64,
+          "bits": 57,
+          "optional": 12,
+          "last_at": 52,
+          "longest_completed_wait": 5,
+          "wait_start": 32,
+          "hex_sha256": "02b163ee892ad7df75ab7974d03946a837eab8b19a1b21e159bd3c219709973f"
+        },
+        {
+          "step": 128,
+          "bits": 98,
+          "optional": 21,
+          "last_at": 126,
+          "longest_completed_wait": 11,
+          "wait_start": 104,
+          "hex_sha256": "3b36c2248f171958d3ea1beef60588d13f6c8b3d446d1d9d3295bd5832d1336b"
+        },
+        {
+          "step": 256,
+          "bits": 173,
+          "optional": 32,
+          "last_at": 226,
+          "longest_completed_wait": 21,
+          "wait_start": 174,
+          "hex_sha256": "5e9a9c6d2f89fffe55fec22a604842fb89b4cd55afeeb6f7085f4cb3cd327bfd"
+        },
+        {
+          "step": 512,
+          "bits": 325,
+          "optional": 56,
+          "last_at": 458,
+          "longest_completed_wait": 30,
+          "wait_start": 228,
+          "hex_sha256": "bd8a8cc77289333e663a78bbf4f914d3ebbe01f405d2a68977e7550cc5367dc7"
+        },
+        {
+          "step": 1024,
+          "bits": 617,
+          "optional": 92,
+          "last_at": 1010,
+          "longest_completed_wait": 42,
+          "wait_start": 804,
+          "hex_sha256": "3ec3fe075783dbb71f5f934f47be1f997447b96bcb3a8968f8c81169a52c7060"
+        },
+        {
+          "step": 2048,
+          "bits": 1209,
+          "optional": 172,
+          "last_at": 2030,
+          "longest_completed_wait": 52,
+          "wait_start": 1636,
+          "hex_sha256": "4c208ca7374b6b65ddba31ac6753ae2028a3eea8bea85be1cf92cdfff75d27ce"
+        },
+        {
+          "step": 4096,
+          "bits": 2384,
+          "optional": 323,
+          "last_at": 4026,
+          "longest_completed_wait": 132,
+          "wait_start": 3752,
+          "hex_sha256": "e9d95f47d956fbb8683cac95f616d10f5d932dcea0735b167c117a978e31e6bd"
+        },
+        {
+          "step": 8192,
+          "bits": 4708,
+          "optional": 599,
+          "last_at": 8172,
+          "longest_completed_wait": 132,
+          "wait_start": 3752,
+          "hex_sha256": "cebfc2b84ebf624db9cfe4e746026c41cfff4aa28bcd894e2be8bcdd399de8db"
+        },
+        {
+          "step": 16384,
+          "bits": 9446,
+          "optional": 1241,
+          "last_at": 16348,
+          "longest_completed_wait": 132,
+          "wait_start": 3752,
+          "hex_sha256": "c962df14811196f091eacc9a018bfd9331e3cfff11859b06ec962163dc9634a0"
+        },
+        {
+          "step": 32768,
+          "bits": 18901,
+          "optional": 2504,
+          "last_at": 32762,
+          "longest_completed_wait": 134,
+          "wait_start": 30406,
+          "hex_sha256": "477310183f1f51db1f4c4a015245de10c79407eb866874479f80ab343fa0c55f"
+        },
+        {
+          "step": 65536,
+          "bits": 37351,
+          "optional": 4570,
+          "last_at": 65396,
+          "longest_completed_wait": 218,
+          "wait_start": 43278,
+          "hex_sha256": "1458436b21f378726c78967d042559b58d5d0e1e2a026b0f1e77c0919bd35a9c"
+        },
+        {
+          "step": 131072,
+          "bits": 74981,
+          "optional": 9432,
+          "last_at": 131060,
+          "longest_completed_wait": 218,
+          "wait_start": 43278,
+          "hex_sha256": "e2b1f818e815b0e56252c85b87edcd6c746ab6bebb7bae2f2f27cdb9b8aa9b25"
+        },
+        {
+          "step": 262144,
+          "bits": 149509,
+          "optional": 18424,
+          "last_at": 262098,
+          "longest_completed_wait": 266,
+          "wait_start": 235480,
+          "hex_sha256": "51306c7440a44da877943de7b830805d63300f3e80214f1e812a9bfcd5f271f9"
+        },
+        {
+          "step": 524288,
+          "bits": 298427,
+          "optional": 36270,
+          "last_at": 523986,
+          "longest_completed_wait": 266,
+          "wait_start": 235480,
+          "hex_sha256": "b4f0359f83c48bfed3418918632523964a18253d00bcb659e56cbe607b0f9148"
+        },
+        {
+          "step": 1048576,
+          "bits": 596743,
+          "optional": 72442,
+          "last_at": 1048458,
+          "longest_completed_wait": 272,
+          "wait_start": 681170,
+          "hex_sha256": "3b1c2d11ffae21e656b2157d4a6665ad1d384b6d45e3a0400dd884e3b1eec1b8"
+        },
+        {
+          "step": 2097152,
+          "bits": 1192497,
+          "optional": 143908,
+          "last_at": 2097080,
+          "longest_completed_wait": 341,
+          "wait_start": 1322070,
+          "hex_sha256": "f1ddabd2b24c3eadf5ce8ca66ac1414a249fb3557bc3f9404ae63025bf9a54bd"
+        },
+        {
+          "step": 4194304,
+          "bits": 2386501,
+          "optional": 289336,
+          "last_at": 4194276,
+          "longest_completed_wait": 341,
+          "wait_start": 1322070,
+          "hex_sha256": "6e798bd513b8bcf2871e61145ad99e0bdfcca49ba0b8b88de744cac50ebb4a76"
+        }
+      ],
+      "next_optional": 4194316,
+      "at_width": 4195168,
+      "last_32_bits": "200005fa",
+      "at_width_sha256": "61125e817c2f8d51f6511242622c0203e5fcba0add3f5a2873a30ecde6faf43a"
+    },
+    {
+      "seed": 17498,
+      "checkpoints": [
+        {
+          "step": 16,
+          "bits": 27,
+          "optional": 4,
+          "last_at": 14,
+          "longest_completed_wait": 2,
+          "wait_start": 6,
+          "hex_sha256": "68c64e3e5ba229af9f234c54e8d7d856a3b599375c9b1cc0809bb85aa7169a17"
+        },
+        {
+          "step": 32,
+          "bits": 39,
+          "optional": 8,
+          "last_at": 28,
+          "longest_completed_wait": 2,
+          "wait_start": 6,
+          "hex_sha256": "0a376174783fd5b6611a488c27ce1d8001e9df85c38ad9c3059b058fb3ea37e3"
+        },
+        {
+          "step": 64,
+          "bits": 60,
+          "optional": 13,
+          "last_at": 62,
+          "longest_completed_wait": 8,
+          "wait_start": 42,
+          "hex_sha256": "74ea57891de4d3a9a1ddbfd9206859b2f2769e6d0d0ce0a6bc2a560921484418"
+        },
+        {
+          "step": 128,
+          "bits": 98,
+          "optional": 19,
+          "last_at": 104,
+          "longest_completed_wait": 12,
+          "wait_start": 70,
+          "hex_sha256": "30440aabfb31087fd6b082ea24d95ecb40b968097cb1609a60d12c46ae14b4c8"
+        },
+        {
+          "step": 256,
+          "bits": 174,
+          "optional": 31,
+          "last_at": 210,
+          "longest_completed_wait": 14,
+          "wait_start": 140,
+          "hex_sha256": "fc4be709826f133a1ef29425bf0e6e967e848970dc9670eeb14f6bf4dec799db"
+        },
+        {
+          "step": 512,
+          "bits": 322,
+          "optional": 51,
+          "last_at": 436,
+          "longest_completed_wait": 34,
+          "wait_start": 212,
+          "hex_sha256": "b071e94e06f667f6215c516bfc241a0493f0a65e1bed96a76bf0527781f415ef"
+        },
+        {
+          "step": 1024,
+          "bits": 614,
+          "optional": 87,
+          "last_at": 1016,
+          "longest_completed_wait": 55,
+          "wait_start": 438,
+          "hex_sha256": "8b4de4a422ae19ef0ef2d77340bd87db01fb71b741bd13e3fd9996920aeb7048"
+        },
+        {
+          "step": 2048,
+          "bits": 1210,
+          "optional": 171,
+          "last_at": 2034,
+          "longest_completed_wait": 69,
+          "wait_start": 1198,
+          "hex_sha256": "d8cfc55191a54e546bdf92479c0db3941b449c11cb26ca2b1c12e7b728c158f1"
+        },
+        {
+          "step": 4096,
+          "bits": 2413,
+          "optional": 350,
+          "last_at": 4080,
+          "longest_completed_wait": 88,
+          "wait_start": 3894,
+          "hex_sha256": "905937407c182d55bd917068ea61508ceab80c0f2a00336025a3b479976eb6f7"
+        },
+        {
+          "step": 8192,
+          "bits": 4669,
+          "optional": 558,
+          "last_at": 8118,
+          "longest_completed_wait": 142,
+          "wait_start": 4876,
+          "hex_sha256": "56e0623179d92c23b873a7962aa6ad296e51cf8ceddbae47f47a4b06dc3acc50"
+        },
+        {
+          "step": 16384,
+          "bits": 9360,
+          "optional": 1153,
+          "last_at": 16378,
+          "longest_completed_wait": 142,
+          "wait_start": 4876,
+          "hex_sha256": "3f73c4b5da19b2737e78090c5cbb8d17e6d4e056df7db1a08fa92a5c951a360f"
+        },
+        {
+          "step": 32768,
+          "bits": 18602,
+          "optional": 2203,
+          "last_at": 32758,
+          "longest_completed_wait": 177,
+          "wait_start": 26708,
+          "hex_sha256": "c2ea89be8424996c90bd69dbfb375197c35b97c6eb77a739a92cb430af6d5aa1"
+        },
+        {
+          "step": 65536,
+          "bits": 37442,
+          "optional": 4659,
+          "last_at": 65532,
+          "longest_completed_wait": 177,
+          "wait_start": 26708,
+          "hex_sha256": "a85f264a7ac959e61f625aa609bc95cd366a545187444b4616b1fba5562ffefb"
+        },
+        {
+          "step": 131072,
+          "bits": 74715,
+          "optional": 9164,
+          "last_at": 131054,
+          "longest_completed_wait": 200,
+          "wait_start": 97644,
+          "hex_sha256": "47b3ca0feb6eb8f2e35f82ef0eadd6981b0075b135313fd43e0a2cce45c3bfa1"
+        },
+        {
+          "step": 262144,
+          "bits": 149003,
+          "optional": 17916,
+          "last_at": 262084,
+          "longest_completed_wait": 200,
+          "wait_start": 97644,
+          "hex_sha256": "69efeb43a547270599c0169d9acedc4d8f758a20db70f424517e2751bdbd8b52"
+        },
+        {
+          "step": 524288,
+          "bits": 298137,
+          "optional": 35978,
+          "last_at": 524140,
+          "longest_completed_wait": 377,
+          "wait_start": 465692,
+          "hex_sha256": "55dd8675a92cb7e0aaf0391018084dfc0ce643af82bfbff0c3c0d12deb6c7725"
+        },
+        {
+          "step": 1048576,
+          "bits": 596420,
+          "optional": 72117,
+          "last_at": 1048574,
+          "longest_completed_wait": 426,
+          "wait_start": 874086,
+          "hex_sha256": "f07fcce4cbc25b27bd8ca3381ec34aced5780612be17bf3ded8dd053776b2800"
+        },
+        {
+          "step": 2097152,
+          "bits": 1192857,
+          "optional": 144266,
+          "last_at": 2097100,
+          "longest_completed_wait": 426,
+          "wait_start": 874086,
+          "hex_sha256": "da19ec0e5a4d641c0309ecdebf758653c568ded29caa01be312f48c5ef99b9a8"
+        },
+        {
+          "step": 4194304,
+          "bits": 2384384,
+          "optional": 287217,
+          "last_at": 4194302,
+          "longest_completed_wait": 426,
+          "wait_start": 874086,
+          "hex_sha256": "35eab34b30f661fd4a5900fb8cfe443de8fb1a3d60b8987798da1d50b451ccb6"
+        }
+      ],
+      "next_optional": 4194304,
+      "at_width": 4198910,
+      "last_32_bits": "0b0be1fe",
+      "at_width_sha256": "2ce7d51c65cb42167ccac565b9ecfec07d7ffc97bb56f818245f2d8e6df7bb45"
+    },
+    {
+      "seed": 33378,
+      "checkpoints": [
+        {
+          "step": 16,
+          "bits": 27,
+          "optional": 3,
+          "last_at": 8,
+          "longest_completed_wait": 1,
+          "wait_start": 0,
+          "hex_sha256": "10206d2c7377be006ff26a36108c06daee23902015766f67d5ce1a3bffe56320"
+        },
+        {
+          "step": 32,
+          "bits": 35,
+          "optional": 3,
+          "last_at": 8,
+          "longest_completed_wait": 1,
+          "wait_start": 0,
+          "hex_sha256": "05799a1679b66addd990cfcdb9afadfbaf22e673e146291a053cf90719758ec7"
+        },
+        {
+          "step": 64,
+          "bits": 57,
+          "optional": 9,
+          "last_at": 60,
+          "longest_completed_wait": 11,
+          "wait_start": 10,
+          "hex_sha256": "dbf709213bdfdca0b6a4de8f0e174101e87962b596fe2c119a1c40451df218fb"
+        },
+        {
+          "step": 128,
+          "bits": 95,
+          "optional": 15,
+          "last_at": 98,
+          "longest_completed_wait": 11,
+          "wait_start": 10,
+          "hex_sha256": "7a9f309bb2ac31ad69efc6cc8fc41675c30d60c0696fd5aa24ccd57c0b986daa"
+        },
+        {
+          "step": 256,
+          "bits": 171,
+          "optional": 27,
+          "last_at": 234,
+          "longest_completed_wait": 20,
+          "wait_start": 184,
+          "hex_sha256": "0c356a43ce2a3f765be56f275a1d92d249a607f8d15acc45112400f24c9e19db"
+        },
+        {
+          "step": 512,
+          "bits": 327,
+          "optional": 55,
+          "last_at": 502,
+          "longest_completed_wait": 20,
+          "wait_start": 184,
+          "hex_sha256": "a369eedee8f2b971f2d1691aa72b617d1e5d9e3ce7f73ef0f1415169322c04d8"
+        },
+        {
+          "step": 1024,
+          "bits": 631,
+          "optional": 103,
+          "last_at": 1012,
+          "longest_completed_wait": 33,
+          "wait_start": 794,
+          "hex_sha256": "85513fca6a42eb7ff0a9a3cb7e5fc0b08ea56f2a26598f6dbd128e44565536b8"
+        },
+        {
+          "step": 2048,
+          "bits": 1247,
+          "optional": 207,
+          "last_at": 1980,
+          "longest_completed_wait": 39,
+          "wait_start": 1462,
+          "hex_sha256": "29d207b619f43110ddcc6beaf843265e4d17314a582d8c21fc4466bdb240bd66"
+        },
+        {
+          "step": 4096,
+          "bits": 2351,
+          "optional": 287,
+          "last_at": 4016,
+          "longest_completed_wait": 142,
+          "wait_start": 2480,
+          "hex_sha256": "71cee5d012cad371a32f837c68bcf58e9fa5d2f126e54613ae8a7e14eb62d259"
+        },
+        {
+          "step": 8192,
+          "bits": 4642,
+          "optional": 530,
+          "last_at": 8190,
+          "longest_completed_wait": 232,
+          "wait_start": 4018,
+          "hex_sha256": "4a20caa1d93073f8b0e27359c06f280b13b99119f6b5cdec7dfc12dc29deedbb"
+        },
+        {
+          "step": 16384,
+          "bits": 9262,
+          "optional": 1054,
+          "last_at": 16376,
+          "longest_completed_wait": 232,
+          "wait_start": 4018,
+          "hex_sha256": "a4932f11befab0de10f0aa8d634aac812ae42492c6ded07c381688be365b9f60"
+        },
+        {
+          "step": 32768,
+          "bits": 18617,
+          "optional": 2217,
+          "last_at": 32758,
+          "longest_completed_wait": 232,
+          "wait_start": 4018,
+          "hex_sha256": "bf107379b3a3f48eb598bb120171c6e7be970bf6dece5f3ad6a08f6922a74f91"
+        },
+        {
+          "step": 65536,
+          "bits": 37068,
+          "optional": 4284,
+          "last_at": 65532,
+          "longest_completed_wait": 232,
+          "wait_start": 4018,
+          "hex_sha256": "4db1f50e82d3137cf9a641a1c800fcad6ebe55dbeff70645693c0c63da60d3af"
+        },
+        {
+          "step": 131072,
+          "bits": 74435,
+          "optional": 8883,
+          "last_at": 131046,
+          "longest_completed_wait": 305,
+          "wait_start": 98248,
+          "hex_sha256": "0105acf822103d90c0842751fc5cd5e8c9433d631a965abc892a91bbf38facac"
+        },
+        {
+          "step": 262144,
+          "bits": 149207,
+          "optional": 18119,
+          "last_at": 262142,
+          "longest_completed_wait": 305,
+          "wait_start": 98248,
+          "hex_sha256": "ccc257c793965e2556d0e9bd1bdb1033c3e2c5b17d0f8b90cb5e846e65045795"
+        },
+        {
+          "step": 524288,
+          "bits": 298154,
+          "optional": 35994,
+          "last_at": 524268,
+          "longest_completed_wait": 305,
+          "wait_start": 98248,
+          "hex_sha256": "5ba9ac0d9aee004e794ba30e25e0059d85c1636413b10f59b11754add93dbb91"
+        },
+        {
+          "step": 1048576,
+          "bits": 595570,
+          "optional": 71266,
+          "last_at": 1048568,
+          "longest_completed_wait": 325,
+          "wait_start": 661642,
+          "hex_sha256": "9b9f87333f0c77539bf3bcc19ed379be41e4d6c5615a401bed8d5449480291db"
+        },
+        {
+          "step": 2097152,
+          "bits": 1190228,
+          "optional": 141636,
+          "last_at": 2097148,
+          "longest_completed_wait": 325,
+          "wait_start": 661642,
+          "hex_sha256": "6c3303d3ddcac33da01fdfdc798d2328c3708d5f09ea2010c07f4ef55730a202"
+        },
+        {
+          "step": 4194304,
+          "bits": 2384167,
+          "optional": 286999,
+          "last_at": 4194292,
+          "longest_completed_wait": 398,
+          "wait_start": 3461570,
+          "hex_sha256": "4ecbf59568049887f0db05f6621c58f9a60ca15beccdec48cc2ece581b2d2a20"
+        }
+      ],
+      "next_optional": 4194306,
+      "at_width": 4199146,
+      "last_32_bits": "10000036",
+      "at_width_sha256": "fd24859de36cb6d71132574240d9f7f798ddaced9eda67eba31b3c2d8deb24b4"
+    },
+    {
+      "seed": 33898,
+      "checkpoints": [
+        {
+          "step": 16,
+          "bits": 27,
+          "optional": 3,
+          "last_at": 8,
+          "longest_completed_wait": 1,
+          "wait_start": 0,
+          "hex_sha256": "29a23a8ecf4ca4f821a995a635ae99f184aea4b462704b92bd7d0a9bec6185e4"
+        },
+        {
+          "step": 32,
+          "bits": 39,
+          "optional": 7,
+          "last_at": 28,
+          "longest_completed_wait": 3,
+          "wait_start": 10,
+          "hex_sha256": "5a4905d55585a52bed281517f3d7eba2603f650d6d621e81b071b1e783ded6df"
+        },
+        {
+          "step": 64,
+          "bits": 60,
+          "optional": 12,
+          "last_at": 46,
+          "longest_completed_wait": 3,
+          "wait_start": 10,
+          "hex_sha256": "4cd06f2355683316cbce0153cfb7cd8668629d9a419e28c92fe25f9dcf079da4"
+        },
+        {
+          "step": 128,
+          "bits": 104,
+          "optional": 24,
+          "last_at": 126,
+          "longest_completed_wait": 8,
+          "wait_start": 48,
+          "hex_sha256": "05ab9329e8eecd8b361a4223247964db8492bfe66851a326da426b8a5aa0bdab"
+        },
+        {
+          "step": 256,
+          "bits": 181,
+          "optional": 37,
+          "last_at": 252,
+          "longest_completed_wait": 20,
+          "wait_start": 128,
+          "hex_sha256": "232534434745277a26e6eca2ed6dddc7a0a35e71ca32dc8cac96abbad53467da"
+        },
+        {
+          "step": 512,
+          "bits": 332,
+          "optional": 60,
+          "last_at": 504,
+          "longest_completed_wait": 33,
+          "wait_start": 428,
+          "hex_sha256": "30fac4f1a8b87605319ae2e94d3b85e472c442d05f83dc376aadf92eda9fb352"
+        },
+        {
+          "step": 1024,
+          "bits": 627,
+          "optional": 99,
+          "last_at": 980,
+          "longest_completed_wait": 43,
+          "wait_start": 658,
+          "hex_sha256": "d37d131f87d5cb879ac71d1efe7521d79c57f1bb997af0441090b87df6d2a066"
+        },
+        {
+          "step": 2048,
+          "bits": 1255,
+          "optional": 215,
+          "last_at": 1990,
+          "longest_completed_wait": 43,
+          "wait_start": 658,
+          "hex_sha256": "86d9d2213f0f03f801fc52d526cdabd5e94d204e0aaee401d81121d0b0a8f76f"
+        },
+        {
+          "step": 4096,
+          "bits": 2403,
+          "optional": 339,
+          "last_at": 4058,
+          "longest_completed_wait": 102,
+          "wait_start": 2322,
+          "hex_sha256": "332cf62906f193f9ea06d34715955e05e514082d6fb34e2964af9ec9f6e0746b"
+        },
+        {
+          "step": 8192,
+          "bits": 4722,
+          "optional": 610,
+          "last_at": 8092,
+          "longest_completed_wait": 140,
+          "wait_start": 5488,
+          "hex_sha256": "ee6cc12982c2017b7c0d5e1d5d5c3001e35622be990284a681370cbefc305e3b"
+        },
+        {
+          "step": 16384,
+          "bits": 9404,
+          "optional": 1196,
+          "last_at": 16372,
+          "longest_completed_wait": 140,
+          "wait_start": 5488,
+          "hex_sha256": "2c3b413085b2f5c15857a92130908bcef4f62cccffc3736f1de2171cb7d92bac"
+        },
+        {
+          "step": 32768,
+          "bits": 18751,
+          "optional": 2351,
+          "last_at": 32648,
+          "longest_completed_wait": 196,
+          "wait_start": 19786,
+          "hex_sha256": "0fbd347c89b6ddbedba11d468a64b7d4594f000c9244ae09fdacefb0b8e93cb2"
+        },
+        {
+          "step": 65536,
+          "bits": 37340,
+          "optional": 4556,
+          "last_at": 65534,
+          "longest_completed_wait": 196,
+          "wait_start": 19786,
+          "hex_sha256": "e657b1ec98df53ae9ee129d950ca512305e621818056aa43a314aef37a7685d5"
+        },
+        {
+          "step": 131072,
+          "bits": 74770,
+          "optional": 9218,
+          "last_at": 131070,
+          "longest_completed_wait": 196,
+          "wait_start": 19786,
+          "hex_sha256": "3532b49e723b44721d5ffe924e3089c98899081cefb6ecd7ba450426370adc5d"
+        },
+        {
+          "step": 262144,
+          "bits": 149515,
+          "optional": 18427,
+          "last_at": 262142,
+          "longest_completed_wait": 215,
+          "wait_start": 162802,
+          "hex_sha256": "c72438ee128d0b9858c66971f7f32b5aefd86582f21203c3dd194f663897483f"
+        },
+        {
+          "step": 524288,
+          "bits": 298326,
+          "optional": 36166,
+          "last_at": 524270,
+          "longest_completed_wait": 354,
+          "wait_start": 382770,
+          "hex_sha256": "8b78f2c538485d47a9784971707e375dc4f07043e1319755678b216bdf50178d"
+        },
+        {
+          "step": 1048576,
+          "bits": 596859,
+          "optional": 72555,
+          "last_at": 1048572,
+          "longest_completed_wait": 354,
+          "wait_start": 382770,
+          "hex_sha256": "877be868e6df3094e22fa351b51ec679ba6ab9c8fdba7e22219e3bde05f7faac"
+        },
+        {
+          "step": 2097152,
+          "bits": 1192477,
+          "optional": 143885,
+          "last_at": 2097128,
+          "longest_completed_wait": 358,
+          "wait_start": 1559322,
+          "hex_sha256": "bc3ffc1658eb9a2fc38dc4e9c79dc7decdbd659e50fb314aaa4162ca8c074781"
+        },
+        {
+          "step": 4194304,
+          "bits": 2384090,
+          "optional": 286922,
+          "last_at": 4194266,
+          "longest_completed_wait": 358,
+          "wait_start": 1559322,
+          "hex_sha256": "34bc30e4bd53afce93a83d4ba451e51bb06e00b0a79aedacff39263f9c60d7e2"
+        }
+      ],
+      "next_optional": 4194336,
+      "at_width": 4199372,
+      "last_32_bits": "5e1d2fd0",
+      "at_width_sha256": "6b62911483c4b1363f36b58a2acf43484b8d430a0b4d344c4a2e8132dde138a4"
+    }
+  ]
+}

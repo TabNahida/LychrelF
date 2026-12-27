@@ -1,0 +1,257 @@
+{
+  "sha256": "6b78bbbda39750b9695bafd827510b117d66931fb56dff930cec772a7ae3672f",
+  "references": [
+    {
+      "seed": 4262,
+      "step": 9,
+      "target": 501207
+    },
+    {
+      "seed": 17498,
+      "step": 9,
+      "target": 1645155
+    },
+    {
+      "seed": 33378,
+      "step": 9,
+      "target": 4384011
+    },
+    {
+      "seed": 33898,
+      "step": 9,
+      "target": 4579443
+    }
+  ],
+  "outcomes": [
+    {
+      "code": 0,
+      "size": 39256,
+      "least": 1,
+      "greatest_delay": 89,
+      "least_at_delay": 19962,
+      "count_at_delay": 4,
+      "palindromic_inputs": 351
+    },
+    {
+      "code": 1,
+      "size": 26042,
+      "least": 22,
+      "greatest_delay": 566,
+      "least_at_delay": 33896,
+      "count_at_delay": 4,
+      "palindromic_inputs": 157
+    },
+    {
+      "code": 2,
+      "size": 86,
+      "least": 4262,
+      "greatest_delay": 9,
+      "least_at_delay": 4262,
+      "count_at_delay": 4,
+      "palindromic_inputs": 1
+    },
+    {
+      "code": 3,
+      "size": 46,
+      "least": 17498,
+      "greatest_delay": 9,
+      "least_at_delay": 17498,
+      "count_at_delay": 20,
+      "palindromic_inputs": 0
+    },
+    {
+      "code": 4,
+      "size": 49,
+      "least": 33378,
+      "greatest_delay": 9,
+      "least_at_delay": 33378,
+      "count_at_delay": 12,
+      "palindromic_inputs": 1
+    },
+    {
+      "code": 5,
+      "size": 56,
+      "least": 33898,
+      "greatest_delay": 9,
+      "least_at_delay": 33898,
+      "count_at_delay": 8,
+      "palindromic_inputs": 0
+    }
+  ],
+  "counts": [
+    {
+      "through": 4261,
+      "positive": [
+        1510,
+        0,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        1484,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 8191,
+      "positive": [
+        2979,
+        15,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        2935,
+        14,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 16383,
+      "positive": [
+        6010,
+        32,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        5946,
+        31,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 17497,
+      "positive": [
+        6426,
+        32,
+        0,
+        0,
+        0
+      ],
+      "strict": [
+        6361,
+        31,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 24575,
+      "positive": [
+        9270,
+        40,
+        10,
+        0,
+        0
+      ],
+      "strict": [
+        9182,
+        39,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 32767,
+      "positive": [
+        12715,
+        44,
+        36,
+        0,
+        0
+      ],
+      "strict": [
+        12608,
+        43,
+        36,
+        0,
+        0
+      ]
+    },
+    {
+      "through": 40959,
+      "positive": [
+        15850,
+        49,
+        36,
+        6,
+        4
+      ],
+      "strict": [
+        15730,
+        48,
+        36,
+        6,
+        4
+      ]
+    },
+    {
+      "through": 49151,
+      "positive": [
+        19108,
+        54,
+        36,
+        6,
+        4
+      ],
+      "strict": [
+        18976,
+        53,
+        36,
+        6,
+        4
+      ]
+    },
+    {
+      "through": 57343,
+      "positive": [
+        22461,
+        59,
+        46,
+        39,
+        40
+      ],
+      "strict": [
+        22318,
+        58,
+        46,
+        38,
+        40
+      ]
+    },
+    {
+      "through": 65535,
+      "positive": [
+        26042,
+        86,
+        46,
+        49,
+        56
+      ],
+      "strict": [
+        25885,
+        85,
+        46,
+        48,
+        56
+      ]
+    }
+  ],
+  "palindromic_referrals": [
+    7511,
+    52659
+  ]
+}
