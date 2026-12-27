@@ -23,6 +23,8 @@ The [first-layer proof](quad-delay.md) explains the schedule and the first row. 
 103010120020000300000300103200103301131233233300
 ```
 
+The [seven-layer extension](quad-sweeps.md) also proves sharp deadlines of 16, 18, 20 and 22 rounds and improves the estimate at larger depths.
+
 ## 1. Bounds that work at every depth
 
 Let $M(k)$ be the maximum, over all starts in this phase, of the first round with at least $k$ layers. For $k=3a+r$ with $0\le r<3$, put $(e_0,e_1,e_2)=(0,9,11)$. Then

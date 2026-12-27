@@ -102,13 +102,15 @@ class Interpolants(q.Hints):
         return rows
 
     def lean_bound(self, n):
-        rows = self.build(n)
-        module = MODULE.get(n-1, "QuadPeel")
-        folder = MODULE[n][4:]
+        return self.render(n, self.build(n), MODULE, NAMES, R, "quad_layers", 20000000)
+
+    def render(self, n, rows, modules, names, deadlines, script, budget):
+        module = modules.get(n-1, "QuadPeel")
+        folder = modules[n][4:]
         lines = ["import "+module, "",
-                 "/-! Prefix implications. Rebuild with scripts/quad_layers.py. -/",
+                 "/-! Prefix implications. Rebuild with scripts/"+script+".py. -/",
                  "namespace Quaternary", "namespace "+folder, "set_option maxRecDepth 8192",
-                 "set_option maxHeartbeats 20000000", "",
+                 "set_option maxHeartbeats "+str(budget), "",
                  "def p0 : Tree := .no", "def p1 : Tree := .yes"]
         index = {0: "p0", 1: "p1"}
 
@@ -127,14 +129,14 @@ class Interpolants(q.Hints):
             tree = f"(guard {j})" if j else "p1"
             check_def = f"theorem c{i} : check {k} G {tree} {name(dest)} {name(src)}=true :="
             checks.extend([check_def, "  by decide +kernel"])
-            arg = f"(block {n-j} {j} {NAMES[n-j]} h e {i} (by decide))" if j else "(always _)"
+            arg = f"(block {n-j} {j} {names[n-j]} h e {i} (by decide))" if j else "(always _)"
             rhs = f"r{i+1}" if dest != 1 else "(always _)"
             proof.append(f"  have r{i} := sound c{i} (h {i}) {arg} {rhs}")
         end = ["", "end "+folder, "open "+folder+" in",
-               f"theorem {NAMES[n]} : Bound {n} {R[n]} := by", "  intro w h",
+               f"theorem {names[n]} : Bound {n} {deadlines[n]} := by", "  intro w h",
                "  apply Classical.byContradiction", "  intro e"]
         lines += [""]+checks+end+proof+["  exact never _ r0", "",
-                                        "#print axioms "+NAMES[n], "end Quaternary", ""]
+                                        "#print axioms "+names[n], "end Quaternary", ""]
         return "\n".join(lines)
 
 

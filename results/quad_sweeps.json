@@ -1,0 +1,43 @@
+{
+  "base": 4,
+  "schedule": "001",
+  "deadlines": [
+    9,
+    11,
+    14,
+    16,
+    18,
+    20,
+    22
+  ],
+  "certificates": [
+    {
+      "layer": 4,
+      "deadline": 16,
+      "transitions": 23,
+      "max_depth": 10,
+      "trees": 533
+    },
+    {
+      "layer": 5,
+      "deadline": 18,
+      "transitions": 25,
+      "max_depth": 12,
+      "trees": 807
+    },
+    {
+      "layer": 6,
+      "deadline": 20,
+      "transitions": 27,
+      "max_depth": 15,
+      "trees": 1375
+    },
+    {
+      "layer": 7,
+      "deadline": 22,
+      "transitions": 29,
+      "max_depth": 18,
+      "trees": 2170
+    }
+  ]
+}
