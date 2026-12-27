@@ -50,7 +50,7 @@ Put $M=P/2$. Let $[h]_k$ denote exactly $k$ binary digits, with leading zeros. I
 | $d=1$ | $(2,1)$ | $[M-2]_{L-1}0$ | — |
 | $d=3$ | $(1,b-1)$ | $1^{L-3}010$ | — |
 | $d=2$ | $(2,1)$ | $[M-6]_{L-1}0$ | $1^{L-2}0$ |
-| $d=P/8+3$ | $(1,b-1)$ | $10[P/32-4]_{L-3}0$ | $10\,1^{L-6}010$ |
+| $d=P/8+3$ | $(1,b-1)$ | $10[P/32-4]_{L-3}0$ | $10\ 1^{L-6}010$ |
 
 In the second row, divide $2b(b-M)-1$ by $M-1$ to obtain quotient $q$ and remainder $h$. Then $1\le q\lt b$. The first $L-1$ additions take $(1,q)$ to $(b,q-1)$, and the final addition restores $(1,q)$. In the last row the first word ends at $(3,3(b-1)/4)$. The next two additions reach $(13,b-1)$, from which the remaining bits return to $(1,b-1)$.
 
