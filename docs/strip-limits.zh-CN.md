@@ -66,7 +66,7 @@ L_i=1+A_{J_i+1}-A_{J_i},\quad H_i=1+B_{J_i+1}-B_{J_i},
 
 ## 复验与适用范围
 
-参见[上界证明](strip-parity.zh-CN.md)和[周期 2 的特殊情形](strip-two.zh-CN.md)。[FareyActual.lean](../formal/FareyActual.lean) 把所有情况接到普通整数的实际数位。[复验报告](../results/strip_limits_lean.json)记录了两个内核核验的 5,753 条声明。两个内核都拒绝了被故意改坏的 `Ribbon.Farey.integerRule` 证明。
+参见[上界证明](strip-parity.zh-CN.md)和[周期 2 的特殊情形](strip-two.zh-CN.md)。[FareyActual.lean](../formal/FareyActual.lean) 把所有情况接到普通整数的实际数位。[复验报告](../results/strip_limits_lean.json)记录了两个内核核验的 5,753 条声明。两个内核都拒绝了被故意改坏的 `Ribbon.Farey.integerRule` 证明。当两侧最小周期都至少为三时，[等号情形的分类](strip-shapes.zh-CN.md)还列出了所有可能的数位模式。
 
 [C++ 枚举器](../scripts/strip_limits.cpp)遍历低位字、四种边界状态和能延伸到高位字首个周期的所有合法前缀，再将两侧固定的字延伸到首次失败。在[核验的 164 组参数](../results/strip_limits.json)中，连同起始状态计数，共有 545,677,436 对最小周期符合要求的字达到这个首周期。Python 还验证了 3、4、5、10 和 257 进制的 1,445 次实际加法。
 

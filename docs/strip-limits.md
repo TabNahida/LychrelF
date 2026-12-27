@@ -66,7 +66,7 @@ For a jump of size 1 or 2 the larger increment occurs on a nonempty proper inter
 
 ## Verification and scope
 
-See [the upper bounds](strip-parity.md) and [the period-two exception](strip-two.md). [FareyActual.lean](../formal/FareyActual.lean) connects all cases to the digits of ordinary integers. The [replay](../results/strip_limits_lean.json) checked 5,753 declarations in both kernels. Each kernel rejected a corrupted proof of `Ribbon.Farey.integerRule`.
+See [the upper bounds](strip-parity.md) and [the period-two exception](strip-two.md). [FareyActual.lean](../formal/FareyActual.lean) connects all cases to the digits of ordinary integers. The [replay](../results/strip_limits_lean.json) checked 5,753 declarations in both kernels. Each kernel rejected a corrupted proof of `Ribbon.Farey.integerRule`. For periods of at least three, the [classification of equality](strip-shapes.md) also lists all possible pairs.
 
 The [native census](../scripts/strip_limits.cpp) enumerates low words, the four boundary states and all legal high prefixes through one high period. It then extends the two fixed words to failure. In the [164 cases checked](../results/strip_limits.json), 545,677,436 primitive pairs with their starting states reached this first period. Python also verifies 1,445 actual additions in bases 3, 4, 5, 10 and 257.
 
