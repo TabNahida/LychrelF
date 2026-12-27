@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 598 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 601 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -14,7 +14,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (37)
-5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (36)
+5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (39)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (37)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
@@ -154,6 +154,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [All shifts in three families of bases](shift-languages.md) | [三族进制的全部定步补零解](shift-languages.zh-CN.md) |
 | [Fibonacci counts and sharp ranks for the three shift families](shift-rank.md) | [三族补零解的斐波那契计数与精确秩](shift-rank.zh-CN.md) |
 | [Symmetric packets preserve every palindrome time before a shift](complement-packets.md) | [对称拼接保留移位前的每个回文时刻](complement-packets.zh-CN.md) |
+| [One equality that proves an orbit avoids palindromes](slow-returns.md) | [用一个等式证明整条轨道避开回文](slow-returns.zh-CN.md) |
+| [Counting all two-round certificates in every power-of-two base](slow-graph.md) | [二的幂次进制中所有两轮证书的计数](slow-graph.zh-CN.md) |
+| [Why one graph works for all powers of two beyond binary](slow-bits.md) | [四进制的计数图为什么适用于更高的二次幂进制](slow-bits.zh-CN.md) |
 | [Complete ancestor counts in power-of-two bases](power-roots.md) | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) |
 | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) |
 | [First palindromes on the way to the seven-digit target](entrance-times.md) | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) |

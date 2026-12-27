@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 598 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 601 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -14,7 +14,7 @@
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (37)
-5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (36)
+5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (39)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (37)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
@@ -154,6 +154,9 @@
 | [三族进制的全部定步补零解](shift-languages.zh-CN.md) | [All shifts in three families of bases](shift-languages.md) |
 | [三族补零解的斐波那契计数与精确秩](shift-rank.zh-CN.md) | [Fibonacci counts and sharp ranks for the three shift families](shift-rank.md) |
 | [对称拼接保留移位前的每个回文时刻](complement-packets.zh-CN.md) | [Symmetric packets preserve every palindrome time before a shift](complement-packets.md) |
+| [用一个等式证明整条轨道避开回文](slow-returns.zh-CN.md) | [One equality that proves an orbit avoids palindromes](slow-returns.md) |
+| [二的幂次进制中所有两轮证书的计数](slow-graph.zh-CN.md) | [Counting all two-round certificates in every power-of-two base](slow-graph.md) |
+| [四进制的计数图为什么适用于更高的二次幂进制](slow-bits.zh-CN.md) | [Why one graph works for all powers of two beyond binary](slow-bits.md) |
 | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) | [Complete ancestor counts in power-of-two bases](power-roots.md) |
 | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) |
 | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) | [First palindromes on the way to the seven-digit target](entrance-times.md) |
