@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 626 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 629 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -20,7 +20,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
-11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (32)
+11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (35)
 12. [Base 122](#topic-12--base-122) (18)
 13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (44)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (24)
@@ -375,6 +375,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A coprimality obstruction for unequal growing words](coprime-overlap.md) | [不等长增长字的互素障碍](coprime-overlap.zh-CN.md) |
 | [Which two least periods can face each other after one addition?](strip-periods.md) | [反转相加一次后，两侧可以有哪些最小周期？](strip-periods.zh-CN.md) |
 | [Why coprime output periods fail from base three onward](strip-obstruction.md) | [为什么从三进制起互素输出周期不能共存](strip-obstruction.zh-CN.md) |
+| [Exact lengths of two periodic output strips](strip-limits.md) | [两段周期输出的精确长度](strip-limits.zh-CN.md) |
+| [Why the parity of the periods changes the ceiling](strip-parity.md) | [周期的奇偶性为何会改变上限](strip-parity.zh-CN.md) |
+| [When one output alternates](strip-two.md) | [当输出的一侧交替变化时](strip-two.zh-CN.md) |
 | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) |
 | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) |
 | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) |

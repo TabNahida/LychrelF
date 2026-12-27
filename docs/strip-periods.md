@@ -16,7 +16,7 @@ m\ge uv+2(u'+v'-1),
 
 some addition displays two such prefixes of least periods $u,v$ if and only if $\gcd(u,v)>1$. Here the least periods refer to the full periodic words. On the positive side one can use the **same** pair of words for all $m\ge1$. The input can have exactly $2m+6$ digits, with no output overflow. On the negative side even one segment of this length is impossible, at any depth. The [finite bound](../formal/RibbonFinite.lean) can be attained to within one column.
 
-The [integer examples](../results/strip_periods.json) start after two outer pairs. Read the low word from right to left. In the last row $3\cdot5+2(3+5-1)=29$, so 28 is exact.
+The [integer examples](../results/strip_periods.json) start after two outer pairs. Read the low word from right to left. In the last row $3\cdot5+2(3+5-1)=29$, so 28 is exact. The [exact limit theorem](strip-limits.md) gives the maximum for every coprime pair, including smaller bases and alternating words.
 
 | Base | Low word | High word | Pairs shown | Arbitrarily long? |
 |---:|---|---|---:|---|
