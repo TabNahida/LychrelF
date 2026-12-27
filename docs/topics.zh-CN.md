@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 638 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 639 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -20,7 +20,7 @@
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
-11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (44)
+11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (45)
 12. [122 进制](#专题-12--122-进制) (18)
 13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (44)
 14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (24)
@@ -387,6 +387,7 @@
 | [为什么模三决定二进制例外](binary-phases.zh-CN.md) | [Why modulo three governs the binary exception](binary-phases.md) |
 | [二进制反转相加能排满两个共同周期吗？](binary-ceiling.zh-CN.md) | [Two joint periods in a binary sum](binary-ceiling.md) |
 | [为什么连一对也不能再加](binary-marks.zh-CN.md) | [The mark that prevents one extra pair](binary-marks.md) |
+| [二进制交替上界的全部取等模式](binary-patterns.zh-CN.md) | [All patterns at the binary alternating limit](binary-patterns.md) |
 | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) |
 | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) |
 | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) |
