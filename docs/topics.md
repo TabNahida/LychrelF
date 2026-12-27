@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 584 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 587 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -14,7 +14,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
 3. [Verification appendices](#topic-3--verification-appendices) (20)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (35)
-5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (26)
+5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (29)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (35)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
@@ -142,6 +142,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [How long the doubling formula lasts](shift-duration.md) | [倍数公式能维持多少步？](shift-duration.zh-CN.md) |
 | [All one-digit shifts in Mersenne bases](mersenne-shifts.md) | [梅森进制的全部单零移位](mersenne-shifts.zh-CN.md) |
 | [Which shifts start at a palindrome?](pal-shift.md) | [哪些补零轨道从回文出发？](pal-shift.zh-CN.md) |
+| [Palindromes on the way to a one-digit shift](shift-visits.md) | [补零之前的回文时刻](shift-visits.zh-CN.md) |
+| [Arbitrarily many consecutive palindromes before a shift](visit-chain.md) | [补零前的连续回文可以任意长](visit-chain.zh-CN.md) |
+| [Checking every width for intermediate palindromes](visit-search.md) | [如何穷尽补零前的全部回文时刻](visit-search.zh-CN.md) |
 | [Complete ancestor counts in power-of-two bases](power-roots.md) | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) |
 | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) |
 | [First palindromes on the way to the seven-digit target](entrance-times.md) | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) |
