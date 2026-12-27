@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 563 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 564 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -13,7 +13,7 @@
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
-4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (33)
+4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (34)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (13)
 6. [张量秩与熵](#专题-6--张量秩与熵) (9)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (32)
@@ -90,6 +90,7 @@
 | [五进制中永不相遇的轨道有多少条](quinary-orbits.zh-CN.md) | [Counting base-five trajectories that never meet](quinary-orbits.md) |
 | [五进制中有多少个起点会在第一步汇合？](quinary-fibers.zh-CN.md) | [How many base-five starts merge in one addition?](quinary-fibers.md) |
 | [一个 1,598 位五进制目标的全部祖先](quinary-basin.zh-CN.md) | [The full ancestry of a 1,598-digit quinary target](quinary-basin.md) |
+| [五进制每个位数的无前驱起点与一步像](quinary-mass.zh-CN.md) | [Quinary roots and first images at every length](quinary-mass.md) |
 | [五进制利克瑞尔数的起点可以是回文](quinary-palindromes.zh-CN.md) | [Palindromic Lychrel numbers in base five](quinary-palindromes.md) |
 | [九进制下互不相交的利克瑞尔轨道计数](nine-word.zh-CN.md) | [Counting disjoint Lychrel trajectories in base nine](nine-word.md) |
 | [从一次成对返回构造指数多条互不相交的轨道](switch-codes.zh-CN.md) | [From one paired return to exponentially many disjoint trajectories](switch-codes.md) |

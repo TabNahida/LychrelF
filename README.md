@@ -13,8 +13,8 @@ base 10 remains open.**
 
 ## A Lychrel number in base 5
 
-**★ Tab Ye · LychrelF.** There is a base-five Lychrel number of **every length from 1,590 digits on**.
-Start with [these 1,590 digits](results/quinary_span.txt), denoted by $u$.
+**★ Tab Ye · LychrelF.** There is a base-five Lychrel number of **every length from 1,589 digits on**.
+Let $u$ be the [first of these two 1,589-digit numbers](results/quinary_heads.txt#L1).
 Split the first [1,622-digit word](results/quinary_digits.txt) into $X,M,Y$ of lengths
 623, 376 and 623. Let $W_5(k)$ insert $k$ fours and $k$ zeros in the two gaps.
 Here $T_b$ means one reverse-and-add in base $b$.
@@ -27,14 +27,14 @@ T_5^{69}(u)=W_5(0),\qquad T_5^{22}(W_5(k))=W_5(k+5).
 The first 69 additions avoid palindromes. Every later phase has a fixed mismatch
 in the outer six pairs of digits, however large $k$ becomes.
 [Check the proof with a short Python program](docs/quinary.md) or read
-[the Lean theorem](formal/QuinarySpan.lean#L15). The [first time at each length](docs/quinary.md#2-lengths-step-counts-and-the-scope-of-the-result)
+[the Lean theorem](formal/QuinaryHeads.lean#L33). The [first time at each length](docs/quinary.md#2-lengths-step-counts-and-the-scope-of-the-result)
 is known exactly for this orbit. The global minimum is open.
 
 | What is counted in base 5? | Result |
 |---|---|
 | [All ancestors of a fixed target](docs/quinary-basin.md) reached by a second [1,592-digit seed](results/quinary_earlier.txt) at step 14 | More than $5.74\times10^{569}$ starts of exactly 1,592 digits. Every positive-time ancestor has 1,592 to 1,597 digits and arrives within 14 steps. |
 | [One-step mergers](docs/quinary-fibers.md) for the earlier [1,595-digit example](results/quinary_short.txt) | Its first image has exactly $2^{525}3^{205}5^{153}$ proper ancestors, all strict Lychrel numbers with no predecessor. |
-| [Starting integers](docs/paired-preimages.md) up to $X$ | At least a constant times $X^{0.8039}$ for large $X$, even counting only [starts with no predecessor](docs/root-images.md). Their distinct first images number at least a constant times $X^{0.4827}$. |
+| [Roots and first images](docs/quinary-mass.md) at each input width $D\ge1589$ | More than $3.65^{D-625}$ strict examples have no predecessor. They give more than $2.21^{D-1050}$ distinct first images. Every proper ancestor of each image arrives in one step. |
 | [Trajectories that never meet](docs/quinary-orbits.md) | At 3,000 digits, **100,017,707,001,094** by a Lean proof. Twelve paths and a separate finite certificate raise the bound to **100,017,707,237,414**. |
 | [Starting palindromes](docs/quinary-palindromes.md) that never produce another palindrome | Examples of 1,619, 1,706 and 2,542 digits, and every length from 1,729 on. |
 | [Memory needed to decide membership](docs/lychrel-intersection.md) | At least $2^{\lfloor(D-1745)/12\rfloor}$ states on $D\ge1745$ digits for a deterministic machine reading from left to right. |

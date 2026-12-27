@@ -213,7 +213,7 @@ The [kernel report](../results/short_cycles_lean.json) checks each starting inte
 
 ## Base five and other paired returns
 
-**★ Tab Ye · LychrelF.** The [1,590-digit base-five seed](../results/quinary_span.txt)
+**★ Tab Ye · LychrelF.** The [first 1,589-digit base-five seed](../results/quinary_heads.txt#L1)
 joins the 1,622-digit row below after 69 additions. The [base-five proof](quinary.md)
 covers eight returning families. The table uses the first.
 The [paired search](paired-short.md) supplies another 139 rows in 138 bases.

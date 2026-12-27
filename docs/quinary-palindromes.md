@@ -11,7 +11,7 @@ for testing Lychrel membership.
 These examples separate the [two conventions](positive-steps.md).
 Write $L_0$ for avoidance from time zero and $L_1$ for avoidance from time one.
 The difference $L_1\setminus L_0$ counts precisely the starting values studied here.
-For comparison, [strict examples](quinary.md) exist at every length from 1,590 digits.
+For comparison, [strict examples](quinary.md) exist at every length from 1,589 digits.
 
 ## 1. Four examples
 

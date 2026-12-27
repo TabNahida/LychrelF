@@ -46,7 +46,7 @@ x_i+b c_{i+1}-c_i=q_i=y_i+b d_i-d_{i+1}.
 Two consequences suffice for bases four and above.
 
 1. Two opposite outputs are equal or differ by one modulo $b$. When the positions are neighbors straddling a reflection axis, $c_{i+1}=d_{i+1}$, so their ordinary difference has absolute value at most one for $b\ge3$.
-2. If both outputs lie in a common ordinary interval $\{a,a+1\}$ and $b\ge3$, then $c_{i+1}=d_i$. Therefore $x_i-y_i=c_i-c_{i+2}$. Sums over any number of columns differ by at most two.
+2. If both outputs lie in a common ordinary interval $`\{a,a+1\}`$ and $b\ge3$, then $c_{i+1}=d_i$. Therefore $x_i-y_i=c_i-c_{i+2}$. Sums over any number of columns differ by at most two.
 
 Pick two neighboring unequal digits of the long word. They are $a,a+1$ in some order by the first observation. Every digit on either side can face both of them. For $b\ge4$ the only digits at cyclic distance at most one from both are $a,a+1$. The second observation now implies that the two words have the same mean. In fact summing over three common periods is enough. If $S,T$ are the digit sums in periods $u,r$, then
 
@@ -76,7 +76,7 @@ If $x_{i+2}=0$, this implies $y_{i+2}\le y_i$ for all alignments. If $x_{i+2}=1$
 
 ## 5. Binary
 
-Read the following six segments in the carry direction, centered on the input reflection axis. None can occur. To check a segment, enumerate all symmetric lists of raw sums in $\{0,1,2\}$ and both initial carries. Allow all three sums even for a single center column, since a translated axis need not pass through the actual middle digit.
+Read the following six segments in the carry direction, centered on the input reflection axis. None can occur. To check a segment, enumerate all symmetric lists of raw sums in $`\{0,1,2\}`$ and both initial carries. Allow all three sums even for a single center column, since a translated axis need not pass through the actual middle digit.
 
 `0010` · `1101` · `000111` · `111000` · `0001100` · `1110011`
 

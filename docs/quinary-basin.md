@@ -77,7 +77,7 @@ There are 18 histories. Their lengths give the following arrival times.
 
 For each history a directed acyclic graph reads opposite sums from outside in.
 Its last vertex specifies a set of possible center digits or the empty gap.
-To prepend one addition with growth $g\in\{0,1\}$, write the interior constraint as
+To prepend one addition with growth $`g\in\{0,1\}`$, write the interior constraint as
 
 ```math
 S(X)+a\,5^{|X|}+c=[Y],\qquad |Y|-|X|=g,\qquad S(X)=[X]+[X^*].
@@ -91,7 +91,7 @@ and the new low carry $c'$. The source sum and new correction must be
 H+L=r,\qquad q=L+5c'-c,\qquad a'=q+5a-5^gH .
 ```
 
-Require $0\le q\le8$, $-1\le a'<5^g$ and $c'\in\{0,1\}$.
+Require $0\le q\le8$, $-1\le a'<5^g$ and $`c'\in\{0,1\}`$.
 These cut bounds follow from the remaining interior equation and
 $0\le S(X)<2\cdot5^{|X|}$. At the outermost cut $q>0$ and growth forces $H=1$.
 At the last zero or one digit, check the entire remaining equality directly.

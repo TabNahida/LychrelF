@@ -61,7 +61,9 @@ struct Profiles {
     int budget;
     // Centers allow padding on both sides. The separate complete-numeral
     // mode requires canonical input and output at the outermost cut.
-    bool full = false;
+    bool full = false, strip = false;
+    int endHigh = 0, endLow = 0;
+    Id cap = 12000000;
     vector<int> sizes;
     int width;
     Id root = 0;
@@ -99,7 +101,7 @@ struct Profiles {
         if (budget && n && sizes[n] >= budget)
             return 0;
         ++sizes[n];
-        if (nodes.size() >= 12000000)
+        if (nodes.size() >= cap)
             throw std::runtime_error("profile limit, no decision");
         v = nodes.size();
         nodes.append(row);
@@ -149,7 +151,10 @@ struct Profiles {
         auto &result = buffers[n];
         result.resize(1);
         result[0] = 0;
-        if (n == 0) {
+        if (n == 0 && strip) {
+            if (a == endHigh && c == endLow && row[0] == (1u << b))
+                result[0] = 1u << b;
+        } else if (n == 0) {
             int z = a + c;
             if (scale == 1 ? (!z && ((row[0] >> b) & 1)) : (0 <= z && z < b && ((row[0] >> z) & 1)))
                 result[0] |= 1u << b;
@@ -288,6 +293,12 @@ void emit(const Id *data, size_t n) {
     if (!std::cout)
         throw std::runtime_error("DAG output failed");
 }
+void stream_graph(const Profiles &p) {
+    const Id header[] = {Id(p.width), p.root, Id(p.nodes.size()), Id(p.nodes.raw.size())};
+    emit(header, 4);
+    emit(p.nodes.off.data(), p.nodes.off.size());
+    emit(p.nodes.raw.data(), p.nodes.raw.size());
+}
 void basin(const string &target, int depth = 0, const Profiles *later = nullptr) {
     if (depth > 2048)
         throw std::runtime_error("depth limit, no decision");
@@ -306,17 +317,14 @@ void basin(const string &target, int depth = 0, const Profiles *later = nullptr)
             emit(&end, 1);
             continue;
         }
-        const Id header[] = {Id(p.width), p.root, Id(p.nodes.size()), Id(p.nodes.raw.size())};
-        emit(header, 4);
-        emit(p.nodes.off.data(), p.nodes.off.size());
-        emit(p.nodes.raw.data(), p.nodes.raw.size());
+        stream_graph(p);
         basin(target, depth + 1, &p);
     }
 }
 
 // Follow a specified history with unrestricted ends. As in --expand, a
 // positive per-width budget discards continuations. Recheck every witness.
-void history() {
+void history(bool prefixes) {
     string word, bits;
     int budget;
     if (!(std::cin >> word >> bits >> budget) || word.size() > 4096 || word[0] == '0' ||
@@ -331,6 +339,7 @@ void history() {
         if (w <= 0)
             throw std::invalid_argument("nonpositive input width");
         Profiles p(w, budget);
+        p.cap = 96000000;
         p.full = true;
         if (i)
             p.prepend(r, g ? b : 1, 0, 0);
@@ -339,8 +348,52 @@ void history() {
         if (!p.root)
             throw std::runtime_error("lost history at depth " + std::to_string(i + 1));
         r = std::move(p);
+        if (prefixes || i + 1 == bits.size())
+            std::cout << r.example() << '\n';
     }
-    std::cout << r.example() << '\n';
+}
+
+// Two fixed cuts bound a strip of opposite sums. At the inner edge
+// require the prescribed carries instead of closing at the center.
+void segment(bool audit) {
+    string sums;
+    int depth, budget;
+    while (std::cin >> sums) {
+        if (!(std::cin >> depth >> budget) || sums.empty() || sums.size() > 2048 ||
+            sums.find_first_not_of("012345678") != string::npos || depth < 1 || depth > 256 ||
+            budget < 0)
+            throw std::invalid_argument("invalid strip");
+        struct Cut {
+            int g, a, c, h, d;
+        };
+        vector<Cut> rows(depth);
+        for (auto &[g, a, c, h, d] : rows)
+            if (!(std::cin >> g >> a >> c >> h >> d) || (g != 0 && g != 1) || a < -1 ||
+                a >= (g ? 5 : 1) || h < -1 || h >= (g ? 5 : 1) || c < 0 || c > 1 || d < 0 || d > 1)
+                throw std::invalid_argument("invalid cuts");
+        const int w = 2 * int(sums.size());
+        Profiles r(w);
+        r.root = r.save({1u << b});
+        for (auto it = sums.rbegin(); it != sums.rend(); ++it)
+            r.root = r.save({0, (r.root << 4) + Id(*it - '0')});
+        if (audit)
+            stream_graph(r);
+        for (int k = depth; k-- > 0;) {
+            auto [g, a, c, h, d] = rows[k];
+            Profiles p(w, budget);
+            p.strip = true;
+            p.endHigh = h;
+            p.endLow = d;
+            p.prepend(r, g ? b : 1, a, c);
+            if (!p.root)
+                throw std::runtime_error("no retained strip");
+            if (audit || !k)
+                stream_graph(p);
+            r = std::move(p);
+        }
+    }
+    if (!std::cin.eof())
+        throw std::invalid_argument("truncated strip");
 }
 } // namespace
 
@@ -350,8 +403,12 @@ int main(int argc, char **argv) try {
         expand();
         return 0;
     }
-    if (argc == 2 && string(argv[1]) == "--history") {
-        history();
+    if (argc == 2 && (string(argv[1]) == "--strips" || string(argv[1]) == "--audit-strips")) {
+        segment(string(argv[1]) == "--audit-strips");
+        return 0;
+    }
+    if (argc == 2 && (string(argv[1]) == "--history" || string(argv[1]) == "--prefixes")) {
+        history(string(argv[1]) == "--prefixes");
         return 0;
     }
     if (argc == 2 && string(argv[1]) == "--basin") {
@@ -367,7 +424,9 @@ int main(int argc, char **argv) try {
         return 0;
     }
     if (argc != 1)
-        throw std::invalid_argument("usage: quinary_entrance [--expand|--history|--basin]");
+        throw std::invalid_argument(
+            "usage: quinary_entrance "
+            "[--expand|--history|--prefixes|--basin|--strips|--audit-strips]");
     string bits, carries, word;
     int phase, depth;
     while (std::cin >> bits) {

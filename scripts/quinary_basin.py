@@ -122,7 +122,7 @@ def check_literal(target, g, now):
     check(rows[offsets[v]] == 1 << (center[0] if center else 5), "literal center")
 
 
-def check_layer(later, w, g, now):
+def check_layer(later, w, g, now, strip=None):
     """Reconstruct every retained row and every rejection from the output side.
 
     Choose a split of each known sum, then a low carry. These determine
@@ -133,6 +133,10 @@ def check_layer(later, w, g, now):
         check(now is None, "zero width")
         return
     root, offsets, rows = later
+    if strip is not None:
+        outside_a, outside_c, inside_a, inside_c = strip
+    else:
+        outside_a = outside_c = 0
     result = {}
     if now is not None:
         _, off, raw = now
@@ -167,7 +171,9 @@ def check_layer(later, w, g, now):
         suffix = rows[start]
         flags = 0
         arcs = set()
-        if n <= 1:
+        if strip is not None and n == 0:
+            flags = 32 if a == inside_a and c == inside_c and suffix == 32 else 0
+        elif n <= 1:
             for d in range(1 if n == 0 else 5):
                 z = 2*d+a*5**n+c
                 if not 0 <= z < 5**(n+g) or (n == w and (not d or z < 5**(n+g-1))):
@@ -181,17 +187,22 @@ def check_layer(later, w, g, now):
             for j in range(start+1, end):
                 child, s = divmod(rows[j], 16)
                 for q, h, left, high in moves[a, c, s]:
-                    if n == w and (not q or not high or (g and high != 1)):
+                    if strip is None and n == w and (not q or not high or (g and high != 1)):
                         continue
                     u = build(child, h, left, n-2)
                     if u:
                         arcs.add(16*u+q)
         key = (flags, *sorted(arcs))
-        ans = 0 if key == (0,) else result[key]
+        # The lower-bound strip search may discard an entire new row.
+        # The complete ancestry search must account for every nonempty row.
+        if strip is not None:
+            ans = result.get(key, 0)
+        else:
+            ans = 0 if key == (0,) else result[key]
         memo[k] = ans
         return ans
 
-    got = build(root, 0, 0, w)
+    got = build(root, outside_a, outside_c, w)
     check(got == (now[0] if now else 0), "root differs")
 
 
