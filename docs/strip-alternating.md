@@ -6,6 +6,8 @@
 
 The first matched position fixes the phase on both sides. Record two low digits and the first $v$ high digits, including any zeros. Each pair is realizable in an ordinary positive integer. Different inputs or different carry assignments for the same words count once. Swapping periods gives the same count by reading both strips backwards and interchanging them.
 
+In [base three](ternary-strips.md), only two or six patterns occur. The high word is fixed by its first digit and the low pair.
+
 ## 1. Exact counts
 
 Write $g=2$ in base four and $g=1$ otherwise. For $v\ge5$ put $t=(v-5)/2$.

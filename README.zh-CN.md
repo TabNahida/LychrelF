@@ -137,6 +137,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 哪些起点一步得到回文？ | ★ [数位判据与精确计数](docs/pal-landings.zh-CN.md)。十位十进制起点中，恰有 52,488 个一步得到十一位回文，只产生 16 个不同的结果。 |
 | 不等长的两个增长字可以随意搭配吗？ | 若长字的数位不全相同，[它的最小周期与短字的长度必须有大于一的公因数](docs/coprime-overlap.zh-CN.md)。任何进制、任何步数都排除一侧单个数位、另一侧非恒定三位字的回归。 |
 | 同一次相加的输出两侧能出现哪些周期？ | ★ 在任意 $b\ge3$ 的进制里，两段非常数周期字能任意延长，[当且仅当它们的最小周期有大于一的公因数](docs/strip-periods.zh-CN.md)。[证明](docs/strip-obstruction.zh-CN.md)进一步给出[任意互素周期对的精确上限](docs/strip-limits.zh-CN.md)。周期 3 与 5 在**三进制能匹配 20 对**，在**所有更大进制能匹配 28 对**。另见[奇偶性](docs/strip-parity.zh-CN.md)和[周期 2](docs/strip-two.zh-CN.md)的推导。 十进制中恰有 [14 种模式](docs/strip-shapes.zh-CN.md)达到 28 对。 |
+| 一侧交替时，有多少种模式能达到上限？ | ★ 三进制的[六行构造](docs/ternary-strips.zh-CN.md)给出 2 种或 6 种模式。从四进制起，[模式数可以指数增长](docs/strip-alternating.zh-CN.md)。十进制中周期 2 与 9 有 462 种模式，可用[四个进位状态](docs/strip-states.zh-CN.md)推导。 |
 | 只问前 176 步是否出现回文呢？ | 输入 1,000 位十进制数，从左到右[只读一遍](docs/guarded-comparison.zh-CN.md)的确定性精确算法在中点至少需要 **1,326 比特**。 |
 | 典型输入要等多久？ | 对均匀选取的 $D$ 位十进制数，固定 $0<\varepsilon<4/3$，在 $(4/3-\varepsilon)\log_{10} D$ 步内遇到回文的概率[趋于零](docs/typical-delay.zh-CN.md)。 |
 | 能用有限状态机识别利克瑞尔数吗？ | **不行**。在所有 2 的正整数次幂进制和 3、5、6、9、11、13 进制，两种定义下的完整语言都[不是正则语言](docs/lychrel-intersection.zh-CN.md)。把两个集合分别写入数的两端，就能让它是否永远避开回文恰好取决于两集合有无交集。 |
