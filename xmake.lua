@@ -26,6 +26,8 @@ local function engine(name, options)
     target_end()
 end
 
+engine("audit_carry_records")
+engine("carry_records")
 engine("visit_widths", {gmp = true})
 engine("audit_shift_visits", {openmp = true})
 engine("shift_visits", {openmp = true})
