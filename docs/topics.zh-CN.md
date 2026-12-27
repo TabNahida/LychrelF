@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 611 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 613 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (37)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (39)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -236,6 +236,8 @@
 | [周期 3 至 6 中单段增长的最小进制](short-period-minima.zh-CN.md) | [Least bases for one growing run at periods three through six](short-period-minima.md) |
 | [给定时序的任意倍数下的中心障碍](temporal-center.zh-CN.md) | [Center obstructions at every multiple of a schedule](temporal-center.md) |
 | [无穷多个进制中适用于所有轨道的增长界](two-pair-growth.zh-CN.md) | [A growth bound for every trajectory in infinitely many bases](two-pair-growth.md) |
+| [从两对数位得到的增位下界与四类例外](dyadic-rates.zh-CN.md) | [Digit growth from two pairs and the four exceptional distances](dyadic-rates.md) |
+| [两对数位增位阈值的证明](dyadic-cycles.zh-CN.md) | [Proof of the two-pair growth thresholds](dyadic-cycles.md) |
 
 [返回主题列表](#按主题浏览)
 
