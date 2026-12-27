@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 570 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 571 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -22,7 +22,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
 11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (30)
 12. [Base 122](#topic-12--base-122) (18)
-13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (39)
+13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (40)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (21)
 15. [Dyadic arguments and suffixes](#topic-15--dyadic-arguments-and-suffixes) (24)
 16. [Plateaus, buffers and absorption](#topic-16--plateaus-buffers-and-absorption) (16)
@@ -371,6 +371,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Actual completed binary returns and a core reinjection interface](binary-completed-returns.md) | [二进制中实际完成的返回与核心重新注入条件](binary-completed-returns.zh-CN.md) |
 | [Binary cores with two independent parameters](binary-core-dynamics.md) | [带两个独立参数的二进制核心](binary-core-dynamics.zh-CN.md) |
 | [Which binary Lychrel numbers have parents of two widths?](binary-overlap.md) | [哪些位数有能从两种前驱位数到达的二进制利克瑞尔数？](binary-overlap.zh-CN.md) |
+| [How large can both binary parent sets be?](binary-peak.md) | [二进制两种位数的前驱能同时有多少？](binary-peak.zh-CN.md) |
 | [Fixed temporal carry constraints exclude the first binary periodic targets](binary-fixed-temporal-boundaries.md) | [用固定的时间进位约束排除首批二进制周期目标](binary-fixed-temporal-boundaries.zh-CN.md) |
 | [A finite obstruction for visible binary returns with flexible carries](binary-flexible-returns.md) | [允许进位变化时二进制可见返回的有限障碍](binary-flexible-returns.zh-CN.md) |
 | [Guarded returns and component-specific finite path bounds](binary-guarded-return-bounds.md) | [带限制条件的返回与各分量的有限路径界](binary-guarded-return-bounds.zh-CN.md) |
