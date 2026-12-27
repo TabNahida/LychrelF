@@ -1,0 +1,212 @@
+[
+  {
+    "witness": {
+      "base": 61,
+      "start": [
+        1,
+        60,
+        112,
+        22
+      ],
+      "three": "001100",
+      "four": [
+        {
+          "incoming": "001101",
+          "end": [
+            1,
+            60,
+            112,
+            60
+          ]
+        },
+        {
+          "incoming": "010001",
+          "end": [
+            1,
+            60,
+            114,
+            60
+          ]
+        },
+        {
+          "incoming": "000111",
+          "end": [
+            1,
+            60,
+            113,
+            54
+          ]
+        },
+        {
+          "incoming": "111111",
+          "end": [
+            1,
+            60,
+            92,
+            53
+          ]
+        },
+        {
+          "incoming": "0000000",
+          "end": [
+            59,
+            105,
+            53,
+            31
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "base": 61,
+      "depth": 3,
+      "lower": {
+        "mean": "1/6",
+        "potential_span": 6,
+        "length": 6,
+        "carries": "011000",
+        "overflow": "000010",
+        "start_blocks": [
+          383205,
+          14925
+        ]
+      },
+      "upper": {
+        "mean": "1/2",
+        "potential_span": 3,
+        "length": 24,
+        "carries": "001000000010000010001000",
+        "overflow": "010101010101010101010101",
+        "start_blocks": [
+          111811,
+          223411
+        ]
+      },
+      "layers": [
+        {
+          "candidates": 120,
+          "candidate_edges": 240,
+          "vertices": 120,
+          "edges": 240
+        },
+        {
+          "candidates": 14520,
+          "candidate_edges": 29040,
+          "vertices": 13801,
+          "edges": 27602
+        },
+        {
+          "candidates": 1669921,
+          "candidate_edges": 3339842,
+          "vertices": 1352847,
+          "edges": 2705694
+        }
+      ]
+    }
+  },
+  {
+    "witness": {
+      "base": 125,
+      "start": [
+        1,
+        124,
+        240,
+        22
+      ],
+      "three": "0001100",
+      "four": [
+        {
+          "incoming": "1001101",
+          "end": [
+            1,
+            124,
+            240,
+            124
+          ]
+        },
+        {
+          "incoming": "0010001",
+          "end": [
+            1,
+            124,
+            242,
+            124
+          ]
+        },
+        {
+          "incoming": "0000111",
+          "end": [
+            1,
+            124,
+            241,
+            118
+          ]
+        },
+        {
+          "incoming": "1111111",
+          "end": [
+            1,
+            124,
+            204,
+            133
+          ]
+        },
+        {
+          "incoming": "00000000",
+          "end": [
+            115,
+            217,
+            173,
+            75
+          ]
+        }
+      ]
+    },
+    "graph": {
+      "base": 125,
+      "depth": 3,
+      "lower": {
+        "mean": "1/7",
+        "potential_span": 7,
+        "length": 7,
+        "carries": "0110000",
+        "overflow": "0000100",
+        "start_blocks": [
+          3296757,
+          125085
+        ]
+      },
+      "upper": {
+        "mean": "1/2",
+        "potential_span": 3,
+        "length": 50,
+        "carries": "10000010001000100000101011101000100000001010000000",
+        "overflow": "01010101010101010101010101010101010101010101010101",
+        "start_blocks": [
+          2488623,
+          1941783
+        ]
+      },
+      "layers": [
+        {
+          "candidates": 248,
+          "candidate_edges": 496,
+          "vertices": 248,
+          "edges": 496
+        },
+        {
+          "candidates": 61752,
+          "candidate_edges": 123504,
+          "vertices": 60015,
+          "edges": 120030
+        },
+        {
+          "candidates": 14943735,
+          "candidate_edges": 29887470,
+          "vertices": 12689078,
+          "edges": 25378156
+        }
+      ]
+    }
+  }
+]

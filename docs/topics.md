@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 613 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 615 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (39)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (41)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -238,6 +238,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A growth bound for every trajectory in infinitely many bases](two-pair-growth.md) | [无穷多个进制中适用于所有轨道的增长界](two-pair-growth.zh-CN.md) |
 | [Digit growth from two pairs and the four exceptional distances](dyadic-rates.md) | [从两对数位得到的增位下界与四类例外](dyadic-rates.zh-CN.md) |
 | [Proof of the two-pair growth thresholds](dyadic-cycles.md) | [两对数位增位阈值的证明](dyadic-cycles.zh-CN.md) |
+| [Why four pairs improve growth in bases just below a power of two](four-pairs.md) | [为什么多看一对数位能提高一族进制的增位下界](four-pairs.zh-CN.md) |
+| [Five consecutive tight gaps and no sixth](five-gaps.md) | [取等间隔可以连续五次，但不能连续六次](five-gaps.zh-CN.md) |
 
 [Back to topics](#browse-by-topic)
 
