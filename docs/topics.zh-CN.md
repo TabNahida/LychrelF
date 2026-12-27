@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 588 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 597 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -13,8 +13,8 @@
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
-4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (35)
-5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (29)
+4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (37)
+5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (36)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (36)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
@@ -94,6 +94,7 @@
 | [五进制利克瑞尔数的起点可以是回文](quinary-palindromes.zh-CN.md) | [Palindromic Lychrel numbers in base five](quinary-palindromes.md) |
 | [九进制下互不相交的利克瑞尔轨道计数](nine-word.zh-CN.md) | [Counting disjoint Lychrel trajectories in base nine](nine-word.md) |
 | [从一次成对返回构造指数多条互不相交的轨道](switch-codes.zh-CN.md) | [From one paired return to exponentially many disjoint trajectories](switch-codes.md) |
+| [混用不同长度的中心](mixed-centers.zh-CN.md) | [Mixing centers of different lengths](mixed-centers.md) |
 | [1286 进制混合核心族的两两分离与计数](base1286-mixed-tail-separation.zh-CN.md) | [Pairwise separation and counting of the base-1286 mixed core families](base1286-mixed-tail-separation.md) |
 | [1286 进制中经验证的无穷外壳族](base1286-shell-family.zh-CN.md) | [A certified infinite shell family in base 1286](base1286-shell-family.md) |
 | [十三进制的四个双参数利克瑞尔数族](base13-one-run.zh-CN.md) | [Four two-parameter Lychrel families in base thirteen](base13-one-run.md) |
@@ -106,6 +107,7 @@
 | [1446、1794 和 3702 进制的最短回归](center-powers.zh-CN.md) | [Shortest returns in bases 1446, 1794 and 3702](center-powers.md) |
 | [1045 与 2889 进制中互不相交的八步轨道对](eight-examples.zh-CN.md) | [Disjoint eight-step pairs in bases 1045 and 2889](eight-examples.md) |
 | [5954 进制从 6155 位起的两条不相交轨道](deep-centers.zh-CN.md) | [Two disjoint trajectories in base 5954 from 6,155 digits](deep-centers.md) |
+| [17666 进制实例与 5954 进制的四条不相交轨道](center-branches.zh-CN.md) | [Base 17666 and four disjoint trajectories in base 5954](center-branches.md) |
 | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) |
 | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) |
 | [26 进制中带独立核心参数的可重复核心环](base26-core-loops.zh-CN.md) | [Repeatable base-26 core loops with an independent core parameter](base26-core-loops.md) |
@@ -145,6 +147,13 @@
 | [补零之前的回文时刻](shift-visits.zh-CN.md) | [Palindromes on the way to a one-digit shift](shift-visits.md) |
 | [补零前的连续回文可以任意长](visit-chain.zh-CN.md) | [Arbitrarily many consecutive palindromes before a shift](visit-chain.md) |
 | [如何穷尽补零前的全部回文时刻](visit-search.zh-CN.md) | [Checking every width for intermediate palindromes](visit-search.md) |
+| [从进位记录反推出未知进制](carry-inversion.zh-CN.md) | [Recovering an unknown base from the carries](carry-inversion.md) |
+| [移位起点最短可以有几位？](short-shifts.zh-CN.md) | [How short can a shift be?](short-shifts.md) |
+| [从七位起每个长度都能实现任意步数](nonzero-shifts.zh-CN.md) | [Every delay at every width from seven onward](nonzero-shifts.md) |
+| [短移位的全进制枚举](carry-census.zh-CN.md) | [An all-base census of short shifts](carry-census.md) |
+| [三族进制的全部定步补零解](shift-languages.zh-CN.md) | [All shifts in three families of bases](shift-languages.md) |
+| [三族补零解的斐波那契计数与精确秩](shift-rank.zh-CN.md) | [Fibonacci counts and sharp ranks for the three shift families](shift-rank.md) |
+| [对称拼接保留移位前的每个回文时刻](complement-packets.zh-CN.md) | [Symmetric packets preserve every palindrome time before a shift](complement-packets.md) |
 | [二次幂进制中的完整祖先计数](power-roots.zh-CN.md) | [Complete ancestor counts in power-of-two bases](power-roots.md) |
 | [前驱总数与无回文进入路径的计数](ancestor-counts.zh-CN.md) | [Counts of ancestors and of clear incoming paths](ancestor-counts.md) |
 | [进入七位目标的路径上首次出现的回文](entrance-times.zh-CN.md) | [First palindromes on the way to the seven-digit target](entrance-times.md) |

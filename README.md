@@ -9,7 +9,7 @@ reverse-and-add? LychrelF finds such integers, proves why they work, and
 studies what still prevents a proof in decimal. **The case of 196 in
 base 10 remains open.**
 
-[**545 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
+[**546 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
 
 ## A Lychrel number in base 5
 
@@ -80,6 +80,7 @@ The project makes no claim of worldwide priority.
 | **6** | ★ [Two families indexed by finite words](docs/base6-orbits.md). Codes with a nonzero symbol give infinitely many disjoint trajectories beyond the six previously described. |
 | **9** | ★ [At least 394,408,042,824 disjoint trajectories](docs/nine-word.md) from 1,000-digit inputs. Existence in base 9 was known. |
 | **13** | ★ [Four two-parameter families](docs/base13-one-run.md) and a classification at the shortest period, 10, for one growing run of a repeated digit. Existence in this base was known. |
+| **17666** | ★ [A 33,078-digit strict Lychrel number](docs/center-branches.md) grows by four digits every eight steps. Two disjoint trajectories occur at each width from there on. In base 5954 the same method gives four trajectories from 7,768 digits. |
 | **5954** | ★ [Two disjoint trajectories from 6,155 digits](docs/deep-centers.md). Neither start has a predecessor. They enter a family growing by four digits every eight steps after five and nine additions respectively. |
 | **1045, 2889** | ★ [Two disjoint trajectories in each odd base](docs/eight-examples.md), starting at 2,646 and 859 digits respectively. Both grow by two digits in eight steps. At 3,000 digits there are at least 2,482 and 109,972 disjoint trajectories. |
 | **1446, 1794, 3702** | ★ [The shortest growing-word returns](docs/center-powers.md) take 10, 8 and 8 additions. The three seeds have 464, 4,012 and 5,552 digits. Through base 100,001 exactly 182 bases admit a return in seven steps or fewer. |
@@ -95,7 +96,7 @@ The project makes no claim of worldwide priority.
 | **2, 4, 8, 9, 11, 16, 17, 26, 50, 98, 146** | [Reference examples](docs/reference-proofs.md), [paired returns](docs/paired-periods.md) and [four-step families](docs/extended-base-shell-families.md) in bases with earlier constructions. ★ In base 146, an [asymmetric construction](docs/base146-context-shell-families.md) gives a further two-parameter family. |
 
 The [index](docs/bases.md) counts each base once. Lean and Nanoda checked an
-explicit seed in **545 bases, including 132 odd bases**. The
+explicit seed in **546 bases, including 132 odd bases**. The
 power-of-two theorem covers infinitely many more. The [credits](docs/bases.md#earlier-work)
 include earlier examples in **20, 77, 235, 306, 390 and 467**.
 
@@ -153,10 +154,13 @@ constructs **2,149,991,425 pairwise disjoint Lychrel trajectories** from
 | Question | What the search led to |
 |---|---|
 | Can one construction produce many disjoint trajectories? | A [choice of two extensions](docs/switch-codes.md) works on 178 verified returns in 148 bases. For every power-of-two base it gives at least **267,347,509,271** trajectories at 200 digits. |
+| Can centers of different lengths be combined? | [Mixing four choices](docs/mixed-centers.md) in base 5954 gives at least **495,349,473,100** disjoint trajectories at 40,000 digits. In base 126 two choices give **171,022** trajectories at 1,000 digits. |
 | Can we predict exactly when two trajectories meet? | In every power-of-two base, [moving cuts](docs/power-cuts.md) give [an exact test and first meeting time](docs/cut-meetings.md). At 200 digits this family has [**5,247,838,801,737,110,643 disjoint classes**](docs/cut-counts.md). Lean verifies the class count and the latest possible meeting. |
 | Can a finite test certify a whole orbit in an unknown base? | [Two equal delays](docs/shift-rigidity.md) for two successive multiplications by the base force a power-of-two base and a strict Lychrel number. In base $b=2^r$, [one shift](docs/shift-certificate.md) after $r+1$ additions already suffices. Lean proves the classification and counts. |
 | How soon can a shift lead to a palindrome? | After a one-step shift in base $b\ge3$, the [earliest possible palindrome](docs/one-shift.md) occurs at step $1+\lfloor\log_2 b\rfloor$. The [multiplier formula](docs/shift-duration.md) lasts at most one more step. In base $2^q-1$ the [only shift delays](docs/mersenne-shifts.md) are 1 and $q$. A [palindromic input](docs/pal-shift.md) forces a power-of-two base. |
 | How long can palindromes persist before a shift? | A [nine-digit construction](docs/visit-chain.md) gives any prescribed positive run length as the base varies. In bases through one million, [65 bases admit an intermediate palindrome](docs/shift-visits.md) from a nonpalindromic start. The census gives all 69 nonempty schedules and their exact widths. |
+| Can we infer the base from carries alone? | For any shift $T_b^p(x)=bx$, $p\ge2$, the [carry record determines both the base and the input](docs/carry-inversion.md). The [all-base search](docs/carry-census.md) gives 3,523 nonpalindromic starts in 296 bases. Requiring no palindrome before the shift gives [one shortest word](docs/short-shifts.md) of six digits in base $2^p-1$ for every delay. With a nonzero units digit, [every width from seven on](docs/nonzero-shifts.md) works in one base per delay. |
+| What can half the digits tell us? | In [three infinite families of bases](docs/shift-languages.md), either half determines each shift solution. In one family the counts follow [Fibonacci and Lucas numbers](docs/shift-rank.md) with periodic corrections. [Complementary blocks](docs/complement-packets.md) preserve every palindrome time before a shift in **any base**. |
 | Can three additions prove that a palindrome never returns? | [Yes in binary if the result is eight times the start](docs/triple-pal.md). Lean classifies every such palindrome. At 200 bits **20,659,429,692,245** of them give mutually disjoint trajectories under the positive-step definition. |
 | Can two unequal growing words have unrelated periods? | If the longer word varies, [its least period and the shorter word’s length must share a factor](docs/coprime-overlap.md) greater than one, in every base. This excludes one digit opposite a nonconstant triple at any return time. |
 | What if we only ask about the next 176 additions? | With 1,000 decimal input digits, an exact deterministic [one-pass test](docs/guarded-comparison.md) needs at least **1,326 bits** at the midpoint. |

@@ -1,0 +1,65 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164"
+  },
+  "digit_index_sha256": "f1afe007eb82253f4e8006be3e5bb8eefd7e4deff199af0f710c01d330f3ef2b",
+  "modules": {
+    "Branch5954": {
+      "bases": [
+        5954
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "513f7bcbc86ffc1132d38f1544fddf2c817bb82d51f1b6efb95c195acacfbea4",
+      "export_sha256": "81b58d543f86a447a02108297e15fac778435ef811e6299acd35c1c431291c66",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ],
+      "wrong_proof_rejected_by_both": "Catalogue.base5954"
+    },
+    "Branch17666": {
+      "bases": [
+        17666
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "da969b77c08ff250cfa7ffc1fc61a115bb4162130d6d5fb05cb622650ad80f6c",
+      "export_sha256": "38baa8c60fa8b3460ab64751d2f1b13c712f890045ea2287b213da297b75f112",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ],
+      "wrong_proof_rejected_by_both": "Catalogue.base17666"
+    }
+  }
+}

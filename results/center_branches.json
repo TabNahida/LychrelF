@@ -1,0 +1,145 @@
+{
+  "digit_lines_sha256": "e212ff1eca939420e4d16af5895a649813b4b45fb7062661914abaa1113d0986",
+  "bases": 2,
+  "odd_bases": 0,
+  "digits": 40846,
+  "entries": [
+    {
+      "line": 1,
+      "base": 5954,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 959,
+      "radius": 2925,
+      "length": 7768,
+      "seed_sha256": "a5a97ca1e1036365bf9f114fc874c6da9de8a9449cfa9b38c779734e7f81b077",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 2,
+      "base": 17666,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 6920,
+      "radius": 9619,
+      "length": 33078,
+      "seed_sha256": "edcaeb52b9c297be3bfe8577fa07e7e8dc30a62e483db4a877eb0887b3447596",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "disjoint_orbits": [
+    {
+      "base": 5954,
+      "offset": 94,
+      "phase_four": 4479,
+      "next_seed": 4478
+    },
+    {
+      "base": 17666,
+      "offset": 307,
+      "phase_four": 9716,
+      "next_seed": 883
+    }
+  ],
+  "switches": [
+    {
+      "source": "center_branches",
+      "base": 5954,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "initial_width": 7768,
+      "long_phase": 2,
+      "long_width": 7769,
+      "switch": 5851,
+      "first_difference": 2,
+      "input_sha256": "a5a97ca1e1036365bf9f114fc874c6da9de8a9449cfa9b38c779734e7f81b077"
+    },
+    {
+      "source": "center_branches",
+      "base": 17666,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "initial_width": 33078,
+      "long_phase": 2,
+      "long_width": 33079,
+      "switch": 19239,
+      "first_difference": 2,
+      "input_sha256": "edcaeb52b9c297be3bfe8577fa07e7e8dc30a62e483db4a877eb0887b3447596"
+    }
+  ],
+  "alignment": [
+    {
+      "base": 5954,
+      "width": 7768,
+      "orbits": 4,
+      "first_differences": [
+        [
+          1858,
+          4478,
+          4479
+        ],
+        [
+          961,
+          5953,
+          2976
+        ],
+        [
+          961,
+          5953,
+          2976
+        ],
+        [
+          961,
+          5953,
+          2976
+        ],
+        [
+          961,
+          5953,
+          2976
+        ],
+        [
+          1053,
+          4478,
+          4479
+        ]
+      ]
+    },
+    {
+      "base": 17666,
+      "width": 33078,
+      "orbits": 2,
+      "first_differences": [
+        [
+          7227,
+          883,
+          9716
+        ]
+      ]
+    }
+  ]
+}
