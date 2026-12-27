@@ -131,6 +131,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 补零后最早何时能出现回文？ | 在进制 $b\ge3$ 下，若第一步就补零，[最早回文时刻](docs/one-shift.zh-CN.md)是第 $1+\lfloor\log_2 b\rfloor$ 步。[倍数公式](docs/shift-duration.zh-CN.md)至多再维持一步。对进制 $2^q-1$，[补零步数](docs/mersenne-shifts.zh-CN.md)只能是 1 或 $q$。从[回文起点补零](docs/pal-shift.zh-CN.md)的进制必为二次幂。 |
 | 补零之前，回文能连续出现多久？ | 允许进制变化时，[九位数构造](docs/visit-chain.zh-CN.md)能实现任意正长度的连续回文。进制不超过一百万时，从非回文起点出发，[有 65 个进制能在补零前遇到回文](docs/shift-visits.zh-CN.md)。分类给出全部 69 种非空时刻组合及其可行位数。 |
 | 单凭进位能反推出进制吗？ | 对任意移位 $T_b^p(x)=bx$，只要 $p\ge2$，[进位记录就能唯一确定进制和起点](docs/carry-inversion.zh-CN.md)。[全进制搜索](docs/carry-census.zh-CN.md)给出 296 个进制里的 3,523 个非回文起点。若要求移位前全程无回文，每种步数都只有[一个最短解](docs/short-shifts.zh-CN.md)，在 $2^p-1$ 进制下恰为六位。若末位非零，[七位起的所有长度](docs/nonzero-shifts.zh-CN.md)在每种步数下可用同一进制实现。 |
+| 多少层进位计数能确定进制？ | ★ 在交替增位回归中，[每层四个计数](docs/rim-radix.zh-CN.md)即可。若进制数值用 $k$ 个二进制位表示，至多读[两倍位数再加两层](docs/rim-prefix.zh-CN.md)。[126 和 127 进制](docs/rim-neighbors.zh-CN.md)各有一个 28 位数，前 13 层的记录完全相同。 |
 | 只知道一半数位，能否恢复整个解？ | [三族无穷多个进制](docs/shift-languages.zh-CN.md)的定步补零解都能从任意一端的半段数位恢复。其中一族的计数由[斐波那契数和卢卡斯数](docs/shift-rank.zh-CN.md)加上周期修正给出。[互补块拼接](docs/complement-packets.zh-CN.md)能在**任意进制**下保留移位前的每个回文时刻。 |
 | 三次加法能证明回文此后永不再回文吗？ | [二进制回文在第三步恰好变为自身八倍](docs/triple-pal.zh-CN.md)就可以。Lean 给出了全部解。仅 200 位就有 **20,659,429,692,245** 个这样的正步定义利克瑞尔数，轨道两两不交。 |
 | 回文能连续出现多少次？ | ★ [各进制的精确上限](docs/pal-chains.zh-CN.md)，十进制 4 次，三进制 5 次，七进制 8 次。二进制[隔一步最多连续四次回文](docs/pal-spacing.zh-CN.md)，在 200 位时恰有 355,578,467,742 个起点达到上限。 |
