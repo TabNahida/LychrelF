@@ -1,4 +1,4 @@
-"""Four alternating returns built with a complete on-stack cycle test."""
+"""Six alternating returns built with a complete on-stack cycle test."""
 from hashlib import sha256
 import json
 import lzma
@@ -19,7 +19,8 @@ class BroadCenterTests(unittest.TestCase):
     def test_digits_and_cycles(self):
         self.assertEqual(sha256(lzma.decompress(broad.DIGITS.read_bytes())).hexdigest(),
                          self.report["digit_lines_sha256"])
-        self.assertEqual(self.report["digits"], 514010)
+        self.assertEqual(self.report["digits"], 700498)
+        self.assertEqual(sum(self.report["visits"]), 28_264_447_547)
         for j, x, q in zip(broad.JOBS, self.seeds, self.report["entries"], strict=True):
             self.assertEqual((q["base"], q["length"], q["seed_sha256"]),
                              (j[0], len(x), broad.pairs.fingerprint(x)))
@@ -27,7 +28,7 @@ class BroadCenterTests(unittest.TestCase):
             self.assertEqual([y[0] != y[-1] for y, _ in rows], [True]*8)
 
     def test_mixed_counts(self):
-        self.assertEqual([r["marker"] for r in self.report["mixed"]], [36, 278, 107, 19])
+        self.assertEqual([r["marker"] for r in self.report["mixed"]], [36, 278, 107, 19, 173, 24])
         for job, item in zip(broad.JOBS, self.report["mixed"], strict=True):
             b, _, _, _, w, r = job
             self.assertEqual(item["base"], b)

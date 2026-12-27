@@ -4,7 +4,7 @@
 
 [项目首页](../README.zh-CN.md) · [成果与证明](results.zh-CN.md) · [复现验证](verified/README.zh-CN.md)
 
-这里列出 **550 个不同进制**，其中 **132 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
+这里列出 **552 个不同进制**，其中 **132 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
 [两组八步轨道](#成对的八步轨道)、[外段周期重复的 9 个进制](#外段周期重复)、[四步普查新增的 121 个进制](#四步普查)、[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
 [原目录的 209 个进制](#经内核核验的起点)和[四步返回的 13 个进制](#四步返回构造)互不重复。
 
@@ -42,8 +42,10 @@
 | [22242](../results/broad_centers.json#L32) | ★ | 87,664 | 8 / 4 | 2 | `base22242` |
 | [29754](../results/broad_centers.json#L55) | ★ | 129,318 | 8 / 4 | 3 | `base29754` |
 | [42626](../results/broad_centers.json#L78) | ★ | 28,180 | 8 / 4 | 4 | `base42626` |
+| [63870](../results/broad_centers.json#L101) | ★ | 114,802 | 8 / 4 | 5 | `base63870` |
+| [90866](../results/broad_centers.json#L124) | ★ | 71,686 | 8 / 4 | 6 | `base90866` |
 
-[四个新进制](broad-centers.zh-CN.md)的行号指向解压后的[完整数位](../results/broad_centers.txt.xz)。[双内核报告](../results/broad_centers_lean.json)逐一核对了这些起点。
+[六个新进制](broad-centers.zh-CN.md)的行号指向解压后的[完整数位](../results/broad_centers.txt.xz)。[双内核报告](../results/broad_centers_lean.json)逐一核对了这些起点。
 
 [新一组中心](center-branches.zh-CN.md)在 17666 进制下给出两条不相交的轨道，在 5954 进制下与先前的中心合计给出四条。[两个内核](../results/center_branches_lean.json)已核验两个新起点。
 

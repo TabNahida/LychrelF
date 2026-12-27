@@ -4,7 +4,7 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **550 distinct bases**, including **132 odd bases**.
+The tables cover **552 distinct bases**, including **132 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
 The [two odd bases with disjoint pairs](#disjoint-eight-step-pairs),
 [nine bases with repeated exterior schedules](#repeated-exterior-schedules),
@@ -65,8 +65,10 @@ These [three examples](center-powers.md) also give the shortest returns in their
 | [22242](../results/broad_centers.json#L32) | ★ | 87,664 | 8 / 4 | 2 | `base22242` |
 | [29754](../results/broad_centers.json#L55) | ★ | 129,318 | 8 / 4 | 3 | `base29754` |
 | [42626](../results/broad_centers.json#L78) | ★ | 28,180 | 8 / 4 | 4 | `base42626` |
+| [63870](../results/broad_centers.json#L101) | ★ | 114,802 | 8 / 4 | 5 | `base63870` |
+| [90866](../results/broad_centers.json#L124) | ★ | 71,686 | 8 / 4 | 6 | `base90866` |
 
-For the [four new bases](broad-centers.md), line numbers refer to the decompressed [digit file](../results/broad_centers.txt.xz). [Both kernels](../results/broad_centers_lean.json) checked each starting value.
+For the [six new bases](broad-centers.md), line numbers refer to the decompressed [digit file](../results/broad_centers.txt.xz). [Both kernels](../results/broad_centers_lean.json) checked each starting value.
 
 The [new centers](center-branches.md) give two disjoint trajectories in base 17666 and, together with the earlier center, four in base 5954. [Both kernels](../results/center_branches_lean.json) checked the two new starts.
 

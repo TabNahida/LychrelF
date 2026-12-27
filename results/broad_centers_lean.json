@@ -7,7 +7,7 @@
     "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
     "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164"
   },
-  "digit_index_sha256": "b1edd69d0b562cf60277963f6e885fdff7e94f1b9d0bf7168abb2205489d1f2f",
+  "digit_index_sha256": "5161d405899e525b70904e35944d3854ea54a98135548046901f40d255dcce79",
   "modules": {
     "Broad8762": {
       "bases": [
@@ -112,6 +112,58 @@
         "nanoda_bin"
       ],
       "wrong_proof_rejected_by_both": "Catalogue.base42626"
+    },
+    "Broad63870": {
+      "bases": [
+        63870
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "007b0c2028634bcb7f829b0bf9deed57b2f26bcb4897d09902ca7888202f0483",
+      "export_sha256": "5017699771b844eb24db8b535a01112c496c6e59ee42a31d96bfabf6989f4749",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ],
+      "wrong_proof_rejected_by_both": "Catalogue.base63870"
+    },
+    "Broad90866": {
+      "bases": [
+        90866
+      ],
+      "declarations_checked": 2980,
+      "source_sha256": "49d749937d1a4ce904082fb187724a6d59c858eba7fb91c350fdac016a3bd2db",
+      "export_sha256": "3ee0eb2f6ff87da2239786cd8b0b194fc483086fdb2f183a326a41cd501dd2ad",
+      "export": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+          "version": "4.35.0"
+        }
+      },
+      "kernel_replay": [
+        "leanchecker",
+        "nanoda_bin"
+      ],
+      "wrong_proof_rejected_by_both": "Catalogue.base90866"
     }
   }
 }

@@ -108,7 +108,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Disjoint eight-step pairs in bases 1045 and 2889](eight-examples.md) | [1045 与 2889 进制中互不相交的八步轨道对](eight-examples.zh-CN.md) |
 | [Two disjoint trajectories in base 5954 from 6,155 digits](deep-centers.md) | [5954 进制从 6155 位起的两条不相交轨道](deep-centers.zh-CN.md) |
 | [Base 17666 and four disjoint trajectories in base 5954](center-branches.md) | [17666 进制实例与 5954 进制的四条不相交轨道](center-branches.zh-CN.md) |
-| [Four more bases with an eight-step return](broad-centers.md) | [再有四个进制得到八步回归](broad-centers.zh-CN.md) |
+| [Six more bases with an eight-step return](broad-centers.md) | [再有六个进制得到八步回归](broad-centers.zh-CN.md) |
 | [The complete base-26 language of exact returning cores](base26-complete-core-language.md) | [26 进制中精确返回核心的完整语言](base26-complete-core-language.zh-CN.md) |
 | [The base-26 core map and its outer carry constraints](base26-core-analysis.md) | [26 进制核心映射及其外围进位约束](base26-core-analysis.zh-CN.md) |
 | [Repeatable base-26 core loops with an independent core parameter](base26-core-loops.md) | [26 进制中带独立核心参数的可重复核心环](base26-core-loops.zh-CN.md) |
