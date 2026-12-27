@@ -1,0 +1,170 @@
+{
+  "short_overlaps": [
+    {
+      "y": "1001",
+      "long": 1,
+      "short": 1,
+      "palindrome": true,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "101101",
+      "long": 2,
+      "short": 1,
+      "palindrome": true,
+      "after_three": "101101000",
+      "positive_step_avoidance": true
+    },
+    {
+      "y": "1010001",
+      "long": 1,
+      "short": 2,
+      "palindrome": false,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "10011001",
+      "long": 2,
+      "short": 2,
+      "palindrome": true,
+      "first_positive_palindrome": 10
+    },
+    {
+      "y": "10111101",
+      "long": 4,
+      "short": 1,
+      "palindrome": true,
+      "after_three": "10111101000",
+      "positive_step_avoidance": true
+    },
+    {
+      "y": "100101001",
+      "long": 2,
+      "short": 2,
+      "palindrome": true,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "101100101",
+      "long": 2,
+      "short": 2,
+      "palindrome": false,
+      "first_positive_palindrome": 4
+    },
+    {
+      "y": "1001001001",
+      "long": 2,
+      "short": 2,
+      "palindrome": true,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "1010010001",
+      "long": 1,
+      "short": 4,
+      "palindrome": false,
+      "after_three": "1011110100000",
+      "positive_step_avoidance": true
+    },
+    {
+      "y": "1010110101",
+      "long": 4,
+      "short": 2,
+      "palindrome": true,
+      "after_three": "1011110100000",
+      "positive_step_avoidance": true
+    },
+    {
+      "y": "1011111101",
+      "long": 8,
+      "short": 1,
+      "palindrome": true,
+      "after_three": "1011111101000",
+      "positive_step_avoidance": true
+    },
+    {
+      "y": "10010001001",
+      "long": 2,
+      "short": 2,
+      "palindrome": true,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "10100011001",
+      "long": 4,
+      "short": 2,
+      "palindrome": false,
+      "first_positive_palindrome": 8
+    },
+    {
+      "y": "10101010101",
+      "long": 4,
+      "short": 2,
+      "palindrome": true,
+      "first_positive_palindrome": 2
+    },
+    {
+      "y": "10111001101",
+      "long": 4,
+      "short": 2,
+      "palindrome": false,
+      "first_positive_palindrome": 6
+    }
+  ],
+  "strict_witnesses": [
+    {
+      "width": 10,
+      "y": "1010010001",
+      "steps": 3,
+      "arrival": "1011110100000"
+    },
+    {
+      "width": 12,
+      "y": "101001110001",
+      "steps": 11,
+      "arrival": "1011111110100000000"
+    },
+    {
+      "width": 13,
+      "y": "1010011011001",
+      "steps": 3,
+      "arrival": "1010100010110100"
+    },
+    {
+      "width": 14,
+      "y": "10100011010001",
+      "steps": 3,
+      "arrival": "10111111010000000"
+    },
+    {
+      "width": 15,
+      "y": "101110001101101",
+      "steps": 5,
+      "arrival": "1011111110100000000"
+    },
+    {
+      "width": 16,
+      "y": "1010010110110001",
+      "steps": 7,
+      "arrival": "101111111101000000000"
+    },
+    {
+      "width": 17,
+      "y": "10100101100101001",
+      "steps": 9,
+      "arrival": "10111111111010000000000"
+    },
+    {
+      "width": 18,
+      "y": "101001111101001001",
+      "steps": 7,
+      "arrival": "10111111111010000000000"
+    },
+    {
+      "width": 19,
+      "y": "1010011111101001001",
+      "steps": 5,
+      "arrival": "10111111111010000000000"
+    }
+  ]
+}

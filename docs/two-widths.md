@@ -8,7 +8,7 @@
 1098999900+99998901=200999799+997999002=1198998801.
 ```
 
-Fix the output width $D$. The number with both types of parent is **the same in all odd bases**. It also agrees across all even bases greater than two. Binary has its own formula. These counts concern a single step. The [power-of-two construction](radix-shift.md) proves when two input widths can occur for targets avoiding palindromes forever.
+Fix the output width $D$. The number with both types of parent is **the same in all odd bases**. It also agrees across all even bases greater than two. Binary has its own formula. These counts concern a single step. The [power-of-two construction](radix-shift.md) and its [binary counterpart](binary-overlap.md) prove when two input widths can occur for targets avoiding palindromes forever.
 
 ## 1. Range size and roots
 

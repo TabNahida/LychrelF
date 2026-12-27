@@ -2,7 +2,7 @@
 
 **English** · [简体中文](radix-shift.zh-CN.md) · [Topic index](topics.md)
 
-**★ Tab Ye · LychrelF.** In every base $b=2^r$ with $r\ge2$, a strict Lychrel number with parents of two different widths exists at **every width from seven onwards**. Seven is sharp, and at that width the strict target is unique. In base 4 it is $1131201_4$. It has one seven-digit parent and 16 six-digit parents.
+**★ Tab Ye · LychrelF.** In every base $b=2^r$ with $r\ge2$, a strict Lychrel number with parents of two different widths exists at **every width from seven onwards**. Seven is sharp, and at that width the strict target is unique. In base 4 it is $1131201_4$. It has one seven-digit parent and 16 six-digit parents. [Binary](binary-overlap.md) has a different threshold and a gap at eleven bits.
 
 The construction also explains how a strictly increasing trajectory can keep appending one zero at fixed time intervals, for any prescribed finite number of intervals. We give the first correction term exactly. This part includes binary.
 

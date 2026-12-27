@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 569 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 570 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -22,7 +22,7 @@
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
 11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (30)
 12. [122 进制](#专题-12--122-进制) (18)
-13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (38)
+13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (39)
 14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (21)
 15. [二进分层与后缀](#专题-15--二进分层与后缀) (24)
 16. [平台段、缓冲区与吸收](#专题-16--平台段缓冲区与吸收) (16)
@@ -370,6 +370,7 @@
 | [任意位数下的有限外围返回与空图判据的局限](binary-buffer-return.zh-CN.md) | [All-width finite exterior returns and the limit of graph emptiness](binary-buffer-return.md) |
 | [二进制中实际完成的返回与核心重新注入条件](binary-completed-returns.zh-CN.md) | [Actual completed binary returns and a core reinjection interface](binary-completed-returns.md) |
 | [带两个独立参数的二进制核心](binary-core-dynamics.zh-CN.md) | [Binary cores with two independent parameters](binary-core-dynamics.md) |
+| [哪些位数有能从两种前驱位数到达的二进制利克瑞尔数？](binary-overlap.zh-CN.md) | [Which binary Lychrel numbers have parents of two widths?](binary-overlap.md) |
 | [用固定的时间进位约束排除首批二进制周期目标](binary-fixed-temporal-boundaries.zh-CN.md) | [Fixed temporal carry constraints exclude the first binary periodic targets](binary-fixed-temporal-boundaries.md) |
 | [允许进位变化时二进制可见返回的有限障碍](binary-flexible-returns.zh-CN.md) | [A finite obstruction for visible binary returns with flexible carries](binary-flexible-returns.md) |
 | [带限制条件的返回与各分量的有限路径界](binary-guarded-return-bounds.zh-CN.md) | [Guarded returns and component-specific finite path bounds](binary-guarded-return-bounds.md) |
