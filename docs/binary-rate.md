@@ -22,6 +22,8 @@ For $D_0\ge4$, call a pair successful when its first step keeps the width. Its s
 
 Every one of these conditions proves strict palindrome avoidance from time zero. In practice stop at the first failed pair or the first passing sample. The bound applies to this fixed phase. A failure leaves open what happens after a later change of phase. The [cycle proof](half-cycles.md) explains why every successful infinite wait reaches the test.
 
+The [shorter decision bound](half-limits.md) reduces the sufficient number of pairs from $2^{D_0-2}+5$ to $O(1.306205^{D_0})$. At 44 bits, 292,133 pairs suffice.
+
 ## 2. Why bounded error is enough
 
 The growth argument works for every $b=2^r$, $r\ge1$. Use base-$b$ lengths and put $R=r+1$. In $R$ steps at least one digit must be gained. Until a carry creates a digit, the sum of the outside digits at least doubles. Define $E(t)=R D_t-t$. Thus

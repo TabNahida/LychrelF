@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 608 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 609 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -22,7 +22,7 @@
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
 11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (30)
 12. [122 进制](#专题-12--122-进制) (18)
-13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (43)
+13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (44)
 14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (21)
 15. [二进分层与后缀](#专题-15--二进分层与后缀) (24)
 16. [平台段、缓冲区与吸收](#专题-16--平台段缓冲区与吸收) (16)
@@ -436,6 +436,7 @@
 | [跨三种位数的环带与本原周期 6 的排除](binary-waiting-periods.zh-CN.md) | [Three-width cycle bands and exclusion of primitive period six](binary-waiting-periods.md) |
 | [二进制无限等待必定进入二循环](half-cycles.zh-CN.md) | [Every infinite binary wait settles into a two-cycle](half-cycles.md) |
 | [二进制最慢增长的四步充要判据](binary-rate.zh-CN.md) | [An exact four-step criterion for minimum binary growth](binary-rate.md) |
+| [缩短二进制最慢增长相位的判定时间](half-limits.zh-CN.md) | [A shorter decision time for the binary minimum-growth phase](half-limits.md) |
 | [四个问题决定 65,536 以下的二进制起点](binary-frontier.zh-CN.md) | [Four questions decide all binary inputs below 65,536](binary-frontier.md) |
 | [对二进制零缓冲障碍的独立复核](binary-zero-buffer-barrier-review.zh-CN.md) | [Independent review of the binary zero-buffer barrier](binary-zero-buffer-barrier-review.md) |
 | [二进制标准形在特定条件下的零缓冲障碍](binary-zero-buffer-barrier.zh-CN.md) | [A conditional zero-buffer barrier for the binary normal form](binary-zero-buffer-barrier.md) |

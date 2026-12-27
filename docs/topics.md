@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 608 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 609 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -22,7 +22,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
 11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (30)
 12. [Base 122](#topic-12--base-122) (18)
-13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (43)
+13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (44)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (21)
 15. [Dyadic arguments and suffixes](#topic-15--dyadic-arguments-and-suffixes) (24)
 16. [Plateaus, buffers and absorption](#topic-16--plateaus-buffers-and-absorption) (16)
@@ -436,6 +436,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Three-width cycle bands and exclusion of primitive period six](binary-waiting-periods.md) | [跨三种位数的环带与本原周期 6 的排除](binary-waiting-periods.zh-CN.md) |
 | [Every infinite binary wait settles into a two-cycle](half-cycles.md) | [二进制无限等待必定进入二循环](half-cycles.zh-CN.md) |
 | [An exact four-step criterion for minimum binary growth](binary-rate.md) | [二进制最慢增长的四步充要判据](binary-rate.zh-CN.md) |
+| [A shorter decision time for the binary minimum-growth phase](half-limits.md) | [缩短二进制最慢增长相位的判定时间](half-limits.zh-CN.md) |
 | [Four questions decide all binary inputs below 65,536](binary-frontier.md) | [四个问题决定 65,536 以下的二进制起点](binary-frontier.zh-CN.md) |
 | [Independent review of the binary zero-buffer barrier](binary-zero-buffer-barrier-review.md) | [对二进制零缓冲障碍的独立复核](binary-zero-buffer-barrier-review.zh-CN.md) |
 | [A conditional zero-buffer barrier for the binary normal form](binary-zero-buffer-barrier.md) | [二进制标准形在特定条件下的零缓冲障碍](binary-zero-buffer-barrier.zh-CN.md) |
