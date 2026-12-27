@@ -83,6 +83,14 @@ python3 -B -I scripts/four_survey.py
 python3 -B -I scripts/four_survey.py --lean
 ```
 
+The [extension through base 500,001](four-extension.md) adds 130 examples. Recover the bases of the 123 two-digit returns from the carry totals with the second command.
+
+```sh
+python3 -B -I scripts/four_survey.py --extension
+python3 -B -I scripts/rim_radix.py --extension
+python3 -B -I scripts/four_survey.py --extension --lean --workers 1
+```
+
 For the [eight six- and eight-step seeds](short-cycles.md), first check
 the digit lines. The last command reconstructs their search paths and
 checks their proofs.

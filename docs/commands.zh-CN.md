@@ -72,6 +72,14 @@ python3 -B -I scripts/four_survey.py
 python3 -B -I scripts/four_survey.py --lean
 ```
 
+[四步普查续表](four-extension.zh-CN.md)覆盖到 500001 进制，共有 130 个实例。第二条命令仅凭进位总数还原其中增长两位的 123 个进制。
+
+```sh
+python3 -B -I scripts/four_survey.py --extension
+python3 -B -I scripts/rim_radix.py --extension
+python3 -B -I scripts/four_survey.py --extension --lean --workers 1
+```
+
 复核[六步或八步的八个起点](short-cycles.zh-CN.md)时，先检查数位文件。
 最后一条命令重建搜索路径并检查证明。
 

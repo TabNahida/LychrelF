@@ -188,7 +188,7 @@ def modules(entries):
         yield batch
 
 
-def formal(folder, data, workers):
+def formal(folder, data, workers, region=four_survey.ORIGINAL):
     folder.mkdir(parents=True, exist_ok=True)
     kernels = replay.Kernels(folder)
     kernels.common()
@@ -198,7 +198,7 @@ def formal(folder, data, workers):
         kernels.compile(key, goals)
 
     def proof(j, batch):
-        name = f"Four{j:03}"
+        name = f"{region.prefix}{j:03}"
         text = PREAMBLE+"".join(statement(*t) for t in batch)+"\nend Catalogue\n"
         (folder/(name+".lean")).write_text(text)
         expected = {r["base"]: value(r["base"], seed) for r, seed in batch}
@@ -208,7 +208,8 @@ def formal(folder, data, workers):
     # Do not queue all multi-megabyte digit lists at once.
     reports, tasks = {}, deque()
     with ThreadPoolExecutor(workers) as pool:
-        for j, group in enumerate(modules(four_survey.read(data["entries"])), 1):
+        entries = four_survey.read(data["entries"], path=region.residues)
+        for j, group in enumerate(modules(entries), 1):
             tasks.append(pool.submit(proof, j, group))
             if len(tasks) >= workers:
                 name, report = tasks.popleft().result()
@@ -219,4 +220,4 @@ def formal(folder, data, workers):
     check([b for m in reports.values() for b in m["bases"]] ==
           [r["base"] for r in data["entries"]], "proof coverage")
     return dict(inputs={p: replay.digest(ROOT/p) for p in inputs},
-                digit_index_sha256=replay.digest(four_survey.REPORT), modules=reports)
+                digit_index_sha256=replay.digest(region.report), modules=reports)

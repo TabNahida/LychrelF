@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 644 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 645 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (50)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (51)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -202,6 +202,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Least bases for a return with any number of growing blocks](word-returns.md) | [任意多个数块同时增长时，返回所需的最小进制](word-returns.zh-CN.md) |
 | [Six-step returns in exactly 16 bases through 100,001](six-returns.md) | [到 100001 进制为止，恰好 16 个进制有六步回归](six-returns.zh-CN.md) |
 | [Four-step returns in 289 bases through 250,001](four-survey.md) | [到 250001 进制为止，恰好 289 个进制有四步返回](four-survey.zh-CN.md) |
+| [Four-step returns in 419 bases through 500,001](four-extension.md) | [到 500001 进制为止，恰好 419 个进制有四步返回](four-extension.zh-CN.md) |
 | [Reversing packed digits in the Lean kernel](packed-digits.md) | [在 Lean 内核中反转打包数位](packed-digits.zh-CN.md) |
 | [Which bases allow a three-digit interior in six steps?](triple-spectrum.md) | [哪些进制允许六步回归的三位块内部结构？](triple-spectrum.zh-CN.md) |
 | [Which bases allow a four-digit interior in eight alternating steps?](quad-spectrum.md) | [哪些进制允许八步交替回归的四位块内部结构？](quad-spectrum.zh-CN.md) |

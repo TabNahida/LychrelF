@@ -10,7 +10,9 @@ using lychrel::outer::Match;
 using namespace std;
 
 constexpr Id exterior_limit = 35000000;
-constexpr Id four_limit = 140000000;
+// Fail closed if the two exterior frontiers cannot be completed.
+// This is a work ceiling, not a bound on the length of a return.
+constexpr Id fourLimit(int b) { return b > 250001 ? 460000000 : 140000000; }
 constexpr Id single_limit = 20000000;
 
 string flip(string c) {
@@ -74,7 +76,7 @@ void four(int lo, int hi) {
             if (r == -1)
                 continue;
             if (hit == '?') {
-                hit = ex.run(b, targets(c), four_limit, false);
+                hit = ex.run(b, targets(c), fourLimit(b), false);
                 t.outer += ex.left.head + ex.right.head;
                 if (hit == '?')
                     throw runtime_error("exterior limit at " + to_string(b) + " " + c);
@@ -187,7 +189,7 @@ void witness(int b, const string &bits, const string &c, int odd) {
     if (goal < 0)
         throw runtime_error("missing center at " + to_string(b));
     Match ex(bits);
-    if (ex.run(b, {c}, bits == "0101" ? four_limit : exterior_limit, false) != 'H')
+    if (ex.run(b, {c}, bits == "0101" ? fourLimit(b) : exterior_limit, false) != 'H')
         throw runtime_error("missing exterior at " + to_string(b));
     auto path = s.path(goal);
     cout << b << " " << bits << " " << c << " " << ex.digits.size() << " " << odd << " "

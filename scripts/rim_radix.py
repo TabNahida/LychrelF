@@ -223,14 +223,50 @@ def verify():
                 adjacent_bases=checks)
 
 
+def extension():
+    """Check the new two-digit growth cases using just a prefix of the table."""
+    from scripts import four_survey
+    region = four_survey.EXTENSION
+    data = json.loads(region.report.read_text())
+    four_survey.verify(data, region)
+    results = []
+    for r, x in four_survey.read(data["entries"], path=region.residues):
+        if r["growth"] != 2:
+            continue
+        b = r["base"]
+        d = 2+(b*b-1).bit_length()
+        check(d < r["width"], "prefix reaches the middle")
+        rows = record(b, x, 2, None, d)
+        v = list(symbols(rows))
+        actual, depth = identify(2, v)
+        check(actual == b, "prefix mismatch")
+        score, coeff = 0, 0
+        for change, inc in v[:depth]:
+            score, coeff = change-2*score, inc-2*coeff
+        entry = dict(base=b, depth=depth, bound=d, score=score, coefficient=coeff)
+        if b == 497201:
+            entry["counts"] = rows[:depth+1]
+        results.append(entry)
+    check(len(results) == 123, "coverage")
+    return dict(count=len(results), max_depth=max(r["depth"] for r in results),
+                examples=results)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--lean", action="store_true")
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--extension", action="store_true",
+                    help="use the four-step extension to base 500001")
     args = ap.parse_args()
-    data = verify()
-    store(REPORT, data, args.write)
-    print("Recovered", data["records"], "records in", data["bases"], "bases")
+    if args.extension:
+        data = extension()
+        store(ROOT/"results/rim_extension.json", data, args.write)
+        print("Recovered", data["count"], "bases from up to", data["max_depth"], "layers")
+    else:
+        data = verify()
+        store(REPORT, data, args.write)
+        print("Recovered", data["records"], "records in", data["bases"], "bases")
     if args.lean:
         with TemporaryDirectory() as tmp:
             store(LEAN, proof_replay.verify(Path(tmp), MODULES, KEYS), args.write)

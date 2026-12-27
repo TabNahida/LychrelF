@@ -79,11 +79,12 @@ class PublicDocsTests(unittest.TestCase):
     def test_base_index(self):
         en, zh = (list(base_rows((ROOT / "docs" / name).read_text(encoding="utf-8")))
                   for name in ("bases.md", "bases.zh-CN.md"))
-        self.assertEqual(len(en), 552)
+        self.assertEqual(len(en), 674)
         bases = {int(re.search(r"\d+", row[0])[0]) for row in en}
         self.assertEqual(len(bases), len(en))
-        self.assertEqual(sum(b % 2 for b in bases), 132)
+        self.assertEqual(sum(b % 2 for b in bases), 137)
         self.assertNotIn(10, bases)
+        self.assertTrue({254603, 311947, 353219, 423987, 497201} <= bases)
         self.assertTrue({8762, 17666, 22242, 29754, 42626, 63870, 90866} <= bases)
         self.assertEqual(en, zh)
 

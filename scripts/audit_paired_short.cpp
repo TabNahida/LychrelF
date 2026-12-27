@@ -158,7 +158,7 @@ void four(int lo, int hi) {
                     continue;
             }
             if (w == -2) {
-                w = distance(ex, b, c, 140000000);
+                w = distance(ex, b, c, b > 250001 ? 700000000 : 140000000);
                 t.outer += ex.work;
             }
             if (w == -1)

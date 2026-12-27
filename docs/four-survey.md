@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** Exactly **289** bases from 2 through 250,001 admit the four-step identity below. Each admits a starting integer that avoids palindromes from time zero. This is a classification of a form of return. Other trajectories may exist in the excluded bases.
 
+The [next interval](four-extension.md) raises the cumulative count to 419 bases through 500,001.
+
 | How the word grows | 2–100,001 | 100,002–250,001 | Total |
 |---|---:|---:|---:|
 | One digit in a constant run | 5 | 6 | 11 |

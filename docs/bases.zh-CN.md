@@ -4,8 +4,8 @@
 
 [项目首页](../README.zh-CN.md) · [成果与证明](results.zh-CN.md) · [复现验证](verified/README.zh-CN.md)
 
-这里列出 **552 个不同进制**，其中 **132 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
-[两组八步轨道](#成对的八步轨道)、[外段周期重复的 9 个进制](#外段周期重复)、[四步普查新增的 121 个进制](#四步普查)、[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
+这里列出 **674 个不同进制**，其中 **137 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
+[两组八步轨道](#成对的八步轨道)、[外段周期重复的 9 个进制](#外段周期重复)、[四步普查续表新增的 122 个进制](#四步普查续表)、[四步普查新增的 121 个进制](#四步普查)、[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
 [原目录的 209 个进制](#经内核核验的起点)和[四步返回的 13 个进制](#四步返回构造)互不重复。
 
 另有一个无穷系列的结论，对**每个** $b=2^m$ 且 $m\ge1$，整数 $b^4+b^3-2$ [都满足要求](power-entrance.zh-CN.md)。表中只列出了该系列中的 2、4、8、16。
@@ -50,6 +50,135 @@
 [新一组中心](center-branches.zh-CN.md)在 17666 进制下给出两条不相交的轨道，在 5954 进制下与先前的中心合计给出四条。[两个内核](../results/center_branches_lean.json)已核验两个新起点。
 
 在 [5954 进制](deep-centers.zh-CN.md)中，[双内核复核](../results/deep_centers_lean.json)的 6158 位起点给出八步回归。另有[两个 6155 位起点](../results/deep_starts.txt)在第 5 步和第 9 步进入该族。[轨道分离定理](../results/deep_starts_lean.json)保证两条轨道永不相交。
+
+## 四步普查续表
+
+[第二区间](four-extension.zh-CN.md)共有 130 个实例。其中增长一位的七个进制及 406898 进制已在下文列出，余下 122 个列在这里。用 `python3 -B -I scripts/four_survey.py --extension --base 254603` 并替换进制即可还原[残差文件](../results/four_extension.txt.xz)中对应行的数位。末列链接到[双内核核验结果](../results/four_extension_lean.json)。
+
+| 进制 | 来源 | 位数 | 步数 / 增长 | 行 | Lean |
+|---:|---|---:|---:|---:|---|
+| [250826](../results/four_extension.json#L10) | ★ | 16,740 | 4 / 2 | 1 | [Extension001](../results/four_extension_lean.json#L15) |
+| [254603](../results/four_extension.json#L29) | ★ | 30,234 | 4 / 2 | 2 | [Extension001](../results/four_extension_lean.json#L15) |
+| [254826](../results/four_extension.json#L48) | ★ | 310,014 | 4 / 2 | 3 | [Extension002](../results/four_extension_lean.json#L42) |
+| [258826](../results/four_extension.json#L86) | ★ | 4,534 | 4 / 2 | 5 | [Extension002](../results/four_extension_lean.json#L42) |
+| [261326](../results/four_extension.json#L105) | ★ | 185,230 | 4 / 2 | 6 | [Extension003](../results/four_extension_lean.json#L69) |
+| [262010](../results/four_extension.json#L124) | ★ | 11,412 | 4 / 2 | 7 | [Extension003](../results/four_extension_lean.json#L69) |
+| [262658](../results/four_extension.json#L143) | ★ | 306,432 | 4 / 2 | 8 | [Extension004](../results/four_extension_lean.json#L95) |
+| [264076](../results/four_extension.json#L162) | ★ | 7,506 | 4 / 2 | 9 | [Extension004](../results/four_extension_lean.json#L95) |
+| [264626](../results/four_extension.json#L181) | ★ | 154,940 | 4 / 2 | 10 | [Extension005](../results/four_extension_lean.json#L121) |
+| [265106](../results/four_extension.json#L200) | ★ | 383,636 | 4 / 2 | 11 | [Extension006](../results/four_extension_lean.json#L146) |
+| [265142](../results/four_extension.json#L219) | ★ | 176,752 | 4 / 2 | 12 | [Extension007](../results/four_extension_lean.json#L171) |
+| [266498](../results/four_extension.json#L238) | ★ | 492,968 | 4 / 2 | 13 | [Extension008](../results/four_extension_lean.json#L196) |
+| [271230](../results/four_extension.json#L276) | ★ | 384,044 | 4 / 2 | 15 | [Extension010](../results/four_extension_lean.json#L246) |
+| [272326](../results/four_extension.json#L295) | ★ | 30,208 | 4 / 2 | 16 | [Extension011](../results/four_extension_lean.json#L271) |
+| [279410](../results/four_extension.json#L314) | ★ | 294,926 | 4 / 2 | 17 | [Extension011](../results/four_extension_lean.json#L271) |
+| [281826](../results/four_extension.json#L333) | ★ | 1,420 | 4 / 2 | 18 | [Extension011](../results/four_extension_lean.json#L271) |
+| [281858](../results/four_extension.json#L352) | ★ | 142,642 | 4 / 2 | 19 | [Extension012](../results/four_extension_lean.json#L298) |
+| [282076](../results/four_extension.json#L371) | ★ | 18,810 | 4 / 2 | 20 | [Extension012](../results/four_extension_lean.json#L298) |
+| [282750](../results/four_extension.json#L390) | ★ | 13,958 | 4 / 2 | 21 | [Extension012](../results/four_extension_lean.json#L298) |
+| [283826](../results/four_extension.json#L409) | ★ | 374,498 | 4 / 2 | 22 | [Extension013](../results/four_extension_lean.json#L325) |
+| [285906](../results/four_extension.json#L428) | ★ | 22,272 | 4 / 2 | 23 | [Extension014](../results/four_extension_lean.json#L350) |
+| [286430](../results/four_extension.json#L447) | ★ | 514,338 | 4 / 2 | 24 | [Extension015](../results/four_extension_lean.json#L375) |
+| [287954](../results/four_extension.json#L466) | ★ | 127,682 | 4 / 2 | 25 | [Extension016](../results/four_extension_lean.json#L400) |
+| [288006](../results/four_extension.json#L485) | ★ | 16,018 | 4 / 2 | 26 | [Extension016](../results/four_extension_lean.json#L400) |
+| [288198](../results/four_extension.json#L504) | ★ | 81,106 | 4 / 2 | 27 | [Extension016](../results/four_extension_lean.json#L400) |
+| [292242](../results/four_extension.json#L523) | ★ | 191,946 | 4 / 2 | 28 | [Extension017](../results/four_extension_lean.json#L427) |
+| [292514](../results/four_extension.json#L542) | ★ | 27,678 | 4 / 2 | 29 | [Extension017](../results/four_extension_lean.json#L427) |
+| [293250](../results/four_extension.json#L561) | ★ | 394,744 | 4 / 2 | 30 | [Extension018](../results/four_extension_lean.json#L453) |
+| [293586](../results/four_extension.json#L580) | ★ | 374,360 | 4 / 2 | 31 | [Extension019](../results/four_extension_lean.json#L478) |
+| [294330](../results/four_extension.json#L599) | ★ | 194,532 | 4 / 2 | 32 | [Extension020](../results/four_extension_lean.json#L503) |
+| [296946](../results/four_extension.json#L618) | ★ | 353,300 | 4 / 2 | 33 | [Extension021](../results/four_extension_lean.json#L528) |
+| [300726](../results/four_extension.json#L637) | ★ | 177,192 | 4 / 2 | 34 | [Extension022](../results/four_extension_lean.json#L553) |
+| [303326](../results/four_extension.json#L656) | ★ | 69,540 | 4 / 2 | 35 | [Extension022](../results/four_extension_lean.json#L553) |
+| [303474](../results/four_extension.json#L675) | ★ | 97,134 | 4 / 2 | 36 | [Extension022](../results/four_extension_lean.json#L553) |
+| [306182](../results/four_extension.json#L694) | ★ | 253,776 | 4 / 2 | 37 | [Extension023](../results/four_extension_lean.json#L580) |
+| [307410](../results/four_extension.json#L713) | ★ | 99,828 | 4 / 2 | 38 | [Extension024](../results/four_extension_lean.json#L605) |
+| [308282](../results/four_extension.json#L732) | ★ | 33,094 | 4 / 2 | 39 | [Extension024](../results/four_extension_lean.json#L605) |
+| [309110](../results/four_extension.json#L751) | ★ | 609,404 | 4 / 2 | 40 | [Extension025](../results/four_extension_lean.json#L631) |
+| [310050](../results/four_extension.json#L770) | ★ | 203,194 | 4 / 2 | 41 | [Extension026](../results/four_extension_lean.json#L656) |
+| [311947](../results/four_extension.json#L789) | ★ | 112,842 | 4 / 2 | 42 | [Extension026](../results/four_extension_lean.json#L656) |
+| [312158](../results/four_extension.json#L808) | ★ | 110,422 | 4 / 2 | 43 | [Extension027](../results/four_extension_lean.json#L682) |
+| [313826](../results/four_extension.json#L827) | ★ | 517,022 | 4 / 2 | 44 | [Extension028](../results/four_extension_lean.json#L707) |
+| [315986](../results/four_extension.json#L846) | ★ | 408,218 | 4 / 2 | 45 | [Extension029](../results/four_extension_lean.json#L732) |
+| [317586](../results/four_extension.json#L865) | ★ | 139,886 | 4 / 2 | 46 | [Extension030](../results/four_extension_lean.json#L757) |
+| [317826](../results/four_extension.json#L884) | ★ | 22,762 | 4 / 2 | 47 | [Extension030](../results/four_extension_lean.json#L757) |
+| [320076](../results/four_extension.json#L903) | ★ | 44,742 | 4 / 2 | 48 | [Extension030](../results/four_extension_lean.json#L757) |
+| [320318](../results/four_extension.json#L922) | ★ | 188,658 | 4 / 2 | 49 | [Extension031](../results/four_extension_lean.json#L784) |
+| [322826](../results/four_extension.json#L941) | ★ | 63,496 | 4 / 2 | 50 | [Extension031](../results/four_extension_lean.json#L784) |
+| [323202](../results/four_extension.json#L960) | ★ | 211,112 | 4 / 2 | 51 | [Extension032](../results/four_extension_lean.json#L810) |
+| [324076](../results/four_extension.json#L979) | ★ | 6,180 | 4 / 2 | 52 | [Extension032](../results/four_extension_lean.json#L810) |
+| [326274](../results/four_extension.json#L998) | ★ | 104,180 | 4 / 2 | 53 | [Extension032](../results/four_extension_lean.json#L810) |
+| [328076](../results/four_extension.json#L1017) | ★ | 27,208 | 4 / 2 | 54 | [Extension032](../results/four_extension_lean.json#L810) |
+| [328562](../results/four_extension.json#L1036) | ★ | 198,318 | 4 / 2 | 55 | [Extension033](../results/four_extension_lean.json#L838) |
+| [328826](../results/four_extension.json#L1055) | ★ | 49,984 | 4 / 2 | 56 | [Extension033](../results/four_extension_lean.json#L838) |
+| [333314](../results/four_extension.json#L1074) | ★ | 191,546 | 4 / 2 | 57 | [Extension034](../results/four_extension_lean.json#L864) |
+| [334170](../results/four_extension.json#L1093) | ★ | 445,064 | 4 / 2 | 58 | [Extension035](../results/four_extension_lean.json#L889) |
+| [337526](../results/four_extension.json#L1112) | ★ | 35,270 | 4 / 2 | 59 | [Extension036](../results/four_extension_lean.json#L914) |
+| [340826](../results/four_extension.json#L1131) | ★ | 6,394 | 4 / 2 | 60 | [Extension036](../results/four_extension_lean.json#L914) |
+| [344978](../results/four_extension.json#L1150) | ★ | 278,380 | 4 / 2 | 61 | [Extension036](../results/four_extension_lean.json#L914) |
+| [346076](../results/four_extension.json#L1169) | ★ | 14,342 | 4 / 2 | 62 | [Extension036](../results/four_extension_lean.json#L914) |
+| [346578](../results/four_extension.json#L1188) | ★ | 16,834 | 4 / 2 | 63 | [Extension037](../results/four_extension_lean.json#L942) |
+| [351326](../results/four_extension.json#L1207) | ★ | 64,818 | 4 / 2 | 64 | [Extension037](../results/four_extension_lean.json#L942) |
+| [353219](../results/four_extension.json#L1226) | ★ | 53,284 | 4 / 2 | 65 | [Extension037](../results/four_extension_lean.json#L942) |
+| [353326](../results/four_extension.json#L1245) | ★ | 10,154 | 4 / 2 | 66 | [Extension037](../results/four_extension_lean.json#L942) |
+| [356222](../results/four_extension.json#L1264) | ★ | 432,186 | 4 / 2 | 67 | [Extension038](../results/four_extension_lean.json#L970) |
+| [356466](../results/four_extension.json#L1283) | ★ | 117,896 | 4 / 2 | 68 | [Extension039](../results/four_extension_lean.json#L995) |
+| [357506](../results/four_extension.json#L1302) | ★ | 185,480 | 4 / 2 | 69 | [Extension039](../results/four_extension_lean.json#L995) |
+| [359346](../results/four_extension.json#L1321) | ★ | 522,892 | 4 / 2 | 70 | [Extension040](../results/four_extension_lean.json#L1021) |
+| [360076](../results/four_extension.json#L1340) | ★ | 13,510 | 4 / 2 | 71 | [Extension041](../results/four_extension_lean.json#L1046) |
+| [360826](../results/four_extension.json#L1359) | ★ | 1,110 | 4 / 2 | 72 | [Extension041](../results/four_extension_lean.json#L1046) |
+| [360926](../results/four_extension.json#L1378) | ★ | 372,198 | 4 / 2 | 73 | [Extension042](../results/four_extension_lean.json#L1072) |
+| [365426](../results/four_extension.json#L1397) | ★ | 475,402 | 4 / 2 | 74 | [Extension043](../results/four_extension_lean.json#L1097) |
+| [373746](../results/four_extension.json#L1416) | ★ | 2,954 | 4 / 2 | 75 | [Extension044](../results/four_extension_lean.json#L1122) |
+| [373958](../results/four_extension.json#L1435) | ★ | 46,998 | 4 / 2 | 76 | [Extension044](../results/four_extension_lean.json#L1122) |
+| [377826](../results/four_extension.json#L1454) | ★ | 11,076 | 4 / 2 | 77 | [Extension044](../results/four_extension_lean.json#L1122) |
+| [380222](../results/four_extension.json#L1473) | ★ | 217,036 | 4 / 2 | 78 | [Extension044](../results/four_extension_lean.json#L1122) |
+| [386076](../results/four_extension.json#L1511) | ★ | 137,516 | 4 / 2 | 80 | [Extension045](../results/four_extension_lean.json#L1151) |
+| [386226](../results/four_extension.json#L1530) | ★ | 373,012 | 4 / 2 | 81 | [Extension046](../results/four_extension_lean.json#L1176) |
+| [387170](../results/four_extension.json#L1549) | ★ | 149,228 | 4 / 2 | 82 | [Extension047](../results/four_extension_lean.json#L1201) |
+| [387326](../results/four_extension.json#L1568) | ★ | 53,762 | 4 / 2 | 83 | [Extension047](../results/four_extension_lean.json#L1201) |
+| [388226](../results/four_extension.json#L1587) | ★ | 269,522 | 4 / 2 | 84 | [Extension048](../results/four_extension_lean.json#L1227) |
+| [391518](../results/four_extension.json#L1606) | ★ | 70,016 | 4 / 2 | 85 | [Extension048](../results/four_extension_lean.json#L1227) |
+| [392882](../results/four_extension.json#L1625) | ★ | 455,740 | 4 / 2 | 86 | [Extension049](../results/four_extension_lean.json#L1253) |
+| [397826](../results/four_extension.json#L1644) | ★ | 701,198 | 4 / 2 | 87 | [Extension050](../results/four_extension_lean.json#L1278) |
+| [401626](../results/four_extension.json#L1663) | ★ | 8,244 | 4 / 2 | 88 | [Extension051](../results/four_extension_lean.json#L1303) |
+| [402826](../results/four_extension.json#L1682) | ★ | 27,852 | 4 / 2 | 89 | [Extension051](../results/four_extension_lean.json#L1303) |
+| [412638](../results/four_extension.json#L1739) | ★ | 750,592 | 4 / 2 | 92 | [Extension053](../results/four_extension_lean.json#L1355) |
+| [412934](../results/four_extension.json#L1758) | ★ | 533,108 | 4 / 2 | 93 | [Extension054](../results/four_extension_lean.json#L1380) |
+| [413330](../results/four_extension.json#L1777) | ★ | 659,674 | 4 / 2 | 94 | [Extension055](../results/four_extension_lean.json#L1405) |
+| [414326](../results/four_extension.json#L1796) | ★ | 29,372 | 4 / 2 | 95 | [Extension056](../results/four_extension_lean.json#L1430) |
+| [416886](../results/four_extension.json#L1815) | ★ | 788,944 | 4 / 2 | 96 | [Extension057](../results/four_extension_lean.json#L1455) |
+| [416978](../results/four_extension.json#L1834) | ★ | 275,628 | 4 / 2 | 97 | [Extension058](../results/four_extension_lean.json#L1480) |
+| [421938](../results/four_extension.json#L1853) | ★ | 282,108 | 4 / 2 | 98 | [Extension059](../results/four_extension_lean.json#L1505) |
+| [423987](../results/four_extension.json#L1891) | ★ | 88,534 | 4 / 2 | 100 | [Extension060](../results/four_extension_lean.json#L1531) |
+| [430466](../results/four_extension.json#L1910) | ★ | 368,092 | 4 / 2 | 101 | [Extension061](../results/four_extension_lean.json#L1556) |
+| [435654](../results/four_extension.json#L1929) | ★ | 183,814 | 4 / 2 | 102 | [Extension062](../results/four_extension_lean.json#L1581) |
+| [436826](../results/four_extension.json#L1948) | ★ | 5,212 | 4 / 2 | 103 | [Extension062](../results/four_extension_lean.json#L1581) |
+| [438866](../results/four_extension.json#L1967) | ★ | 6,414 | 4 / 2 | 104 | [Extension062](../results/four_extension_lean.json#L1581) |
+| [441826](../results/four_extension.json#L1986) | ★ | 26,012 | 4 / 2 | 105 | [Extension062](../results/four_extension_lean.json#L1581) |
+| [446546](../results/four_extension.json#L2005) | ★ | 548,064 | 4 / 2 | 106 | [Extension063](../results/four_extension_lean.json#L1609) |
+| [448076](../results/four_extension.json#L2024) | ★ | 6,848 | 4 / 2 | 107 | [Extension064](../results/four_extension_lean.json#L1634) |
+| [455138](../results/four_extension.json#L2043) | ★ | 329,748 | 4 / 2 | 108 | [Extension064](../results/four_extension_lean.json#L1634) |
+| [457826](../results/four_extension.json#L2062) | ★ | 9,988 | 4 / 2 | 109 | [Extension064](../results/four_extension_lean.json#L1634) |
+| [461574](../results/four_extension.json#L2081) | ★ | 657,712 | 4 / 2 | 110 | [Extension065](../results/four_extension_lean.json#L1661) |
+| [472694](../results/four_extension.json#L2100) | ★ | 119,322 | 4 / 2 | 111 | [Extension066](../results/four_extension_lean.json#L1686) |
+| [476306](../results/four_extension.json#L2138) | ★ | 790,656 | 4 / 2 | 113 | [Extension067](../results/four_extension_lean.json#L1712) |
+| [477326](../results/four_extension.json#L2157) | ★ | 35,968 | 4 / 2 | 114 | [Extension068](../results/four_extension_lean.json#L1737) |
+| [477570](../results/four_extension.json#L2176) | ★ | 258,744 | 4 / 2 | 115 | [Extension068](../results/four_extension_lean.json#L1737) |
+| [478326](../results/four_extension.json#L2195) | ★ | 15,468 | 4 / 2 | 116 | [Extension068](../results/four_extension_lean.json#L1737) |
+| [478386](../results/four_extension.json#L2214) | ★ | 570,310 | 4 / 2 | 117 | [Extension069](../results/four_extension_lean.json#L1764) |
+| [480498](../results/four_extension.json#L2252) | ★ | 796,226 | 4 / 2 | 119 | [Extension071](../results/four_extension_lean.json#L1814) |
+| [482658](../results/four_extension.json#L2271) | ★ | 209,104 | 4 / 2 | 120 | [Extension072](../results/four_extension_lean.json#L1839) |
+| [484076](../results/four_extension.json#L2290) | ★ | 84,482 | 4 / 2 | 121 | [Extension072](../results/four_extension_lean.json#L1839) |
+| [488658](../results/four_extension.json#L2309) | ★ | 539,204 | 4 / 2 | 122 | [Extension073](../results/four_extension_lean.json#L1865) |
+| [489278](../results/four_extension.json#L2328) | ★ | 312,236 | 4 / 2 | 123 | [Extension074](../results/four_extension_lean.json#L1890) |
+| [489326](../results/four_extension.json#L2347) | ★ | 5,930 | 4 / 2 | 124 | [Extension074](../results/four_extension_lean.json#L1890) |
+| [490826](../results/four_extension.json#L2366) | ★ | 112,884 | 4 / 2 | 125 | [Extension075](../results/four_extension_lean.json#L1916) |
+| [492402](../results/four_extension.json#L2385) | ★ | 236,072 | 4 / 2 | 126 | [Extension075](../results/four_extension_lean.json#L1916) |
+| [492890](../results/four_extension.json#L2404) | ★ | 120,356 | 4 / 2 | 127 | [Extension076](../results/four_extension_lean.json#L1942) |
+| [493326](../results/four_extension.json#L2423) | ★ | 268,972 | 4 / 2 | 128 | [Extension077](../results/four_extension_lean.json#L1967) |
+| [493826](../results/four_extension.json#L2442) | ★ | 7,918 | 4 / 2 | 129 | [Extension077](../results/four_extension_lean.json#L1967) |
+| [497201](../results/four_extension.json#L2461) | ★ | 28,892 | 4 / 2 | 130 | [Extension077](../results/four_extension_lean.json#L1967) |
 
 ## 四步普查
 

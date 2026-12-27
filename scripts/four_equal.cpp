@@ -18,15 +18,15 @@ int main() try {
             throw std::invalid_argument("base or digit");
 #ifdef INDIVIDUAL_CUTS
         audit.b = b;
-        int w = audit.solve(b, {audit.target(d)}, 360000000);
+        int w = audit.solve(b, {audit.target(d)}, b > 250001 ? 810000000 : 360000000);
         if (w == -2)
             throw std::runtime_error("individual search incomplete at " + std::to_string(b));
         std::cout << b << " " << d << " " << std::max(w, 0) << " " << audit.work;
 #else
         search.digits.assign(1, d);
-        auto a = search.solve(b, 140000000, false);
+        auto a = search.solve(b, b > 250001 ? 460000000 : 140000000, false);
         if (a.kind == '?')
-            throw std::runtime_error("product search incomplete");
+            throw std::runtime_error("product search incomplete at " + std::to_string(b));
         std::cout << b << " " << d << " " << a.seed.size() / 2 << " " << a.inward + a.outward;
         for (auto x : a.seed)
             std::cout << " " << x;

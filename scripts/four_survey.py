@@ -1,4 +1,4 @@
-"""Four-step returns through base 250001 and three further examples.
+"""Four-step returns from base 100002 onwards and individual larger examples.
 
 The C++ programs search. The digit file alone suffices for the positive
 proofs, including an independent interpolation in ordinary base-b digits.
@@ -6,8 +6,9 @@ proofs, including an independent interpolation in ordinary base-b digits.
 from __future__ import annotations
 
 import argparse
-from collections import Counter
+from collections import Counter, deque
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
 from hashlib import sha256
 import json
 import lzma
@@ -31,9 +32,26 @@ EXTRA = [(406898, "0101", "0101", 0, 224187, 15),
          (1828994, "0101", "0101", 0, 30247, 20)]
 
 
-def ranges():
-    for lo in range(FIRST, LAST+1, CHUNK):
-        yield lo, min(lo+CHUNK-1, LAST)
+@dataclass(frozen=True)
+class Region:
+    first: int
+    last: int
+    report: Path
+    residues: Path
+    proofs: Path
+    prefix: str
+    extra: tuple = ()
+
+
+ORIGINAL = Region(FIRST, LAST, REPORT, DIGITS, LEAN, "Four", tuple(EXTRA))
+EXTENSION = Region(LAST+1, 500001, ROOT/"results/four_extension.json",
+                   ROOT/"results/four_extension.txt.xz",
+                   ROOT/"results/four_extension_lean.json", "Extension")
+
+
+def ranges(region=ORIGINAL):
+    for lo in range(region.first, region.last+1, CHUNK):
+        yield lo, min(lo+CHUNK-1, region.last)
 
 
 def requests(lo, hi, growth):
@@ -106,13 +124,24 @@ def batch(folder, cache, lo, hi):
                 primary=neutral["primary"][0], audit=neutral["audit"][0]), hits+more+cases
 
 
-def search(folder, cache, workers):
-    batches, found = [], []
+def pieces(folder, cache, workers, region):
+    """Submit a bounded window and yield in base order, including slow jobs."""
     with ThreadPoolExecutor(workers) as pool:
-        for stats, hits in pool.map(lambda r: batch(folder, cache, *r), ranges()):
-            batches.append(stats)
-            found.extend(hits)
-    found.extend((job, None) for job in EXTRA)
+        waiting = deque()
+        for lo, hi in ranges(region):
+            waiting.append(pool.submit(batch, folder, cache, lo, hi))
+            if len(waiting) >= workers:
+                yield waiting.popleft().result()
+        while waiting:
+            yield waiting.popleft().result()
+
+
+def search(folder, cache, workers, region=ORIGINAL):
+    batches, found = [], []
+    for stats, hits in pieces(folder, cache, workers, region):
+        batches.append(stats)
+        found.extend(hits)
+    found.extend((job, None) for job in region.extra)
     found.sort(key=lambda item: item[0][0])
     return batches, found
 
@@ -217,10 +246,17 @@ def read(rows, base=None, path=DIGITS):
                 yield r, restore(r["base"], line)
 
 
-def survey(folder, cache, workers, dest=None):
-    batches, found = search(folder, cache, workers)
-    rows = []
-    for j, (job, seed) in enumerate(found, 1):
+def survey(folder, cache, workers, dest=None, region=ORIGINAL):
+    batches, rows = [], []
+
+    def ordered():
+        for stats, hits in pieces(folder, cache, workers, region):
+            batches.append(stats)
+            yield from sorted(hits, key=lambda item: item[0][0])
+        for job in region.extra:
+            yield job, None
+
+    for j, (job, seed) in enumerate(ordered(), 1):
         b = job[0]
         print("Verify", j, b, flush=True)
         if seed is None:
@@ -231,21 +267,21 @@ def survey(folder, cache, workers, dest=None):
             check(restore(b, line) == seed, "codec")
             dest.write(line)
     bases = {r["base"] for r in rows}
-    return dict(first=FIRST, last=LAST, bases=len(bases), odd_bases=sum(b%2 for b in bases),
+    return dict(first=region.first, last=region.last, bases=len(bases), odd_bases=sum(b%2 for b in bases),
                 digits=sum(r["length"] for r in rows), entries=rows, batches=batches)
 
 
-def verify(data):
-    check((data["first"], data["last"]) == (FIRST, LAST), "domain")
+def verify(data, region=ORIGINAL):
+    check((data["first"], data["last"]) == (region.first, region.last), "domain")
     rows = data["entries"]
     check([r["line"] for r in rows] == list(range(1, len(rows)+1)), "line numbers")
     bases = [r["base"] for r in rows]
-    check(bases == sorted(set(bases)) and min(bases) >= FIRST and
-          [job_for(r) for r in rows if r["base"] > LAST] == EXTRA, "base list")
+    check(bases == sorted(set(bases)) and min(bases) >= region.first and
+          [job_for(r) for r in rows if r["base"] > region.last] == list(region.extra), "base list")
     check(data["bases"] == len(rows) and data["odd_bases"] == sum(b%2 for b in bases) and
           data["digits"] == sum(r["length"] for r in rows), "record totals")
     counts = Counter()
-    for (a, b), block in zip(ranges(), data["batches"], strict=True):
+    for (a, b), block in zip(ranges(region), data["batches"], strict=True):
         check((block["first"], block["last"]) == (a, b), "coverage")
         within = [r for r in rows if a <= r["base"] <= b]
         for k in ("primary", "audit"):
@@ -262,6 +298,18 @@ def verify(data):
                   and min(t["forward"], t["inverse"]) > 0 and
                   len(bytes.fromhex(t["distance_sha256"])) == 32, "equal coverage")
             counts[g] += n
+    if region == EXTENSION:
+        check((counts[1], counts[2]) == (104444, 24444), "extension equal-digit counts")
+        check(Counter("paired" if "carries" in r else r["growth"] for r in rows) ==
+              {1: 7, 2: 39, "paired": 84}, "extension four-step classes")
+        check(len(rows) == 130 and data["odd_bases"] == 10 and data["digits"] == 25660080,
+              "extension size")
+        old = json.loads(REPORT.read_text())["entries"]
+        shared = [r for r in old if region.first <= r["base"] <= region.last]
+        check(len(shared) == 1 and shared[0]["base"] == 406898 and
+              any(r == dict(shared[0], line=r["line"]) for r in rows),
+              "repeat of the earlier standalone seed")
+        return
     check((counts[1], counts[2]) == (62668, 14668), "equal-digit counts")
     check(Counter("paired" if "carries" in r else r["growth"] for r in rows) ==
           {1: 6, 2: 37, "paired": 84}, "four-step classes")
@@ -269,9 +317,9 @@ def verify(data):
           "survey size")
 
 
-def verify_digits(data, base=None):
+def verify_digits(data, base=None, region=ORIGINAL):
     found = False
-    for r, seed in read(data["entries"], base):
+    for r, seed in read(data["entries"], base, region.residues):
         check(dict(line=r["line"], **certify(job_for(r), seed)) == r, "digit certificate")
         found = True
         if base is not None:
@@ -284,39 +332,41 @@ def main():
     ap.add_argument("--bin-dir", type=Path, default=ROOT/"build/native")
     ap.add_argument("--cache", type=Path)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--extension", action="store_true", help="use bases 250002 to 500001")
     ap.add_argument("--search", action="store_true")
     ap.add_argument("--base", type=int)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--lean", action="store_true")
     ap.add_argument("--keep", type=Path)
     a = ap.parse_args()
+    region = EXTENSION if a.extension else ORIGINAL
     if a.workers < 1 or a.keep and not a.lean or a.write and not (a.search or a.lean):
         ap.error("positive workers required, --keep needs --lean, --write needs --search or --lean")
     if a.base is not None and (a.write or a.search or a.lean):
         ap.error("--base only extracts an existing word")
     if a.search and a.write:
         with TemporaryDirectory(dir=ROOT/"results") as tmp:
-            path = Path(tmp)/DIGITS.name
+            path = Path(tmp)/region.residues.name
             with lzma.open(path, "wt", preset=4) as out:
-                data = survey(a.bin_dir, a.cache, a.workers, out)
-            verify(data)
-            path.replace(DIGITS)
+                data = survey(a.bin_dir, a.cache, a.workers, out, region)
+            verify(data, region)
+            path.replace(region.residues)
     elif a.search:
-        data = survey(a.bin_dir, a.cache, a.workers)
-        verify(data)
+        data = survey(a.bin_dir, a.cache, a.workers, region=region)
+        verify(data, region)
     else:
-        data = json.loads(REPORT.read_text())
-        verify(data)
-        verify_digits(data, a.base)
+        data = json.loads(region.report.read_text())
+        verify(data, region)
+        verify_digits(data, a.base, region)
     if a.base is not None:
         return
-    store(REPORT, data, a.search and a.write)
+    store(region.report, data, a.search and a.write)
     print("Verified four-step constructions in", data["bases"], "bases", flush=True)
     if a.lean:
         from scripts import packed_proofs
         with TemporaryDirectory() as tmp:
-            records = packed_proofs.formal(a.keep or Path(tmp), data, a.workers)
-            store(LEAN, records, a.write)
+            records = packed_proofs.formal(a.keep or Path(tmp), data, a.workers, region)
+            store(region.proofs, records, a.write)
 
 
 if __name__ == "__main__":

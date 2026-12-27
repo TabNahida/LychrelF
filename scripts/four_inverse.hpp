@@ -80,7 +80,12 @@ struct FourInverse : Engine {
             ++depth;
             next.clear();
             // Keep small searches (including the previous census) inverse-only.
-            bool reverse = b <= 100001 || seen.count < 500000 || seen.count <= 3 * front.count;
+            // Expanding a whole layer in either direction preserves
+            // the shortest distance. In the upper range a skewed
+            // frontier can make the cumulative count misleading.
+            bool reverse = b <= 100001 || seen.count < 500000 ||
+                           (b <= 250001 ? seen.count <= 3 * front.count
+                                        : !first && level.size() <= outer.size());
             if (reverse) {
                 for (Key k : level) {
                     if (expand(k)) {
