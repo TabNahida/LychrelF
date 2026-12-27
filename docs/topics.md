@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 636 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 638 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -20,7 +20,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
-11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (42)
+11. [Outer digits, centers and compatibility](#topic-11--outer-digits-centers-and-compatibility) (44)
 12. [Base 122](#topic-12--base-122) (18)
 13. [Binary trajectories and waiting times](#topic-13--binary-trajectories-and-waiting-times) (44)
 14. [Base four and joint core conditions](#topic-14--base-four-and-joint-core-conditions) (24)
@@ -385,6 +385,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Six rows for all ternary alternating matches](ternary-strips.md) | [六行写出全部三进制交替极值模式](ternary-strips.zh-CN.md) |
 | [The exact binary exception for coprime periods](binary-strips.md) | [互素周期在二进制中的全部例外](binary-strips.zh-CN.md) |
 | [Why modulo three governs the binary exception](binary-phases.md) | [为什么模三决定二进制例外](binary-phases.zh-CN.md) |
+| [Two joint periods in a binary sum](binary-ceiling.md) | [二进制反转相加能排满两个共同周期吗？](binary-ceiling.zh-CN.md) |
+| [The mark that prevents one extra pair](binary-marks.md) | [为什么连一对也不能再加](binary-marks.zh-CN.md) |
 | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) |
 | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) |
 | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) |
