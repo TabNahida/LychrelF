@@ -16,6 +16,8 @@ Thus a prior interval of width $w$ leaves at most one base when $3^d>w^g$. For a
 
 For example, when $m=3$ even a partial match fixes the base through one billion after 11 layers. These are sufficient conditions. Digit inequalities or multiple constraints together can decide sooner.
 
+For a [primitive list of gaps](primitive-spacing.md), the stronger uniform bound $M\ge3^d$ holds. [Integer inputs](spacing-construction.md) attain it at every depth.
+
 ## 1. Three choices per layer
 
 Use the offset differences $x_j$ from the [inversion proof](cadence-radix.md). Over the odd part of $M$, the operator $T$ defined by $T_i(x)=a_i^{-1}x_{i+1}-x_i$ has $Tx_j=x_{j-1}$ and $x_0=0$. The first row is nonzero. In particular neither 1 nor 2 annihilates it. Form the sums

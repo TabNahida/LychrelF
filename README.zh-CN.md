@@ -134,6 +134,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 单凭进位能反推出进制吗？ | 对任意移位 $T_b^p(x)=bx$，只要 $p\ge2$，[进位记录就能唯一确定进制和起点](docs/carry-inversion.zh-CN.md)。[全进制搜索](docs/carry-census.zh-CN.md)给出 296 个进制里的 3,523 个非回文起点。若要求移位前全程无回文，每种步数都只有[一个最短解](docs/short-shifts.zh-CN.md)，在 $2^p-1$ 进制下恰为六位。若末位非零，[七位起的所有长度](docs/nonzero-shifts.zh-CN.md)在每种步数下可用同一进制实现。 |
 | 多少层进位计数能确定进制？ | ★ 在交替增位回归中，[每层四个计数](docs/rim-radix.zh-CN.md)即可。若进制数值用 $k$ 个二进制位表示，至多读[两倍位数再加两层](docs/rim-prefix.zh-CN.md)。[126 和 127 进制](docs/rim-neighbors.zh-CN.md)各有一个 28 位数，前 13 层的记录完全相同。 |
 | 增位间距不等时能反推什么？ | ★ [五层进位](docs/cadence-radix.zh-CN.md)就能在 100 亿以内认出 13 进制。[两种算法](docs/cadence-spacing.zh-CN.md)还原了 248 个进制的全部 261 份记录。允许任意重复字时，只要周期固定、两端固定字的长度有界，就[只有有限多个进制](docs/cadence-limit.zh-CN.md)，中间间隔可以任意长。 |
+| 进位相同的两个进制能有多近？ | ★ 若增位之间都有普通步、至少一处超过一步，且间隔列表没有更短周期，那么前 $d$ 层进位相同的两个不同进制[至少相差](docs/primitive-spacing.zh-CN.md) $3^d$。每个深度都有[取等实例](docs/spacing-construction.zh-CN.md)，四层时可取 101 和 182 进制。 |
 | 只知道一半数位，能否恢复整个解？ | [三族无穷多个进制](docs/shift-languages.zh-CN.md)的定步补零解都能从任意一端的半段数位恢复。其中一族的计数由[斐波那契数和卢卡斯数](docs/shift-rank.zh-CN.md)加上周期修正给出。[互补块拼接](docs/complement-packets.zh-CN.md)能在**任意进制**下保留移位前的每个回文时刻。 |
 | 三次加法能证明回文此后永不再回文吗？ | [二进制回文在第三步恰好变为自身八倍](docs/triple-pal.zh-CN.md)就可以。Lean 给出了全部解。仅 200 位就有 **20,659,429,692,245** 个这样的正步定义利克瑞尔数，轨道两两不交。 |
 | 回文能连续出现多少次？ | ★ [各进制的精确上限](docs/pal-chains.zh-CN.md)，十进制 4 次，三进制 5 次，七进制 8 次。二进制[隔一步最多连续四次回文](docs/pal-spacing.zh-CN.md)，在 200 位时恰有 355,578,467,742 个起点达到上限。 |
