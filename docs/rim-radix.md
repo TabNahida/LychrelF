@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** Erase all the digits, including the base. Keep just four carry counts per layer of an alternating return, reading in from the ends. If we know which two cuts agree, **the base is unique**. In fact a [short prefix](rim-prefix.md) suffices even without a repetition. The counts can forget which time slot contributed each bit.
 
+For [other growth schedules](cadence-radix.md) a weighted record gives a related uniqueness theorem. A [uniform finiteness bound](cadence-limit.md) also applies to words with any number of growing blocks.
+
 ## 1. An example
 
 Consider $2g$ additions in base $b\ge5$, alternating an ordinary step and a step that grows by one digit. At each depth count the low and high carry bits in the $g$ ordinary additions, then in the $g$ growing additions. The first record of the [survey](../results/rim_radix.json) gives these counts $(C,R,E,H)$ in order, with equal cuts at 8 and 9.

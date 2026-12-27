@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 645 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 648 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (51)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (54)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -217,6 +217,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Reading the base of an alternating return from carry counts](rim-radix.md) | [从进位计数读出交替增位回归的进制](rim-radix.zh-CN.md) |
 | [How many layers identify the base?](rim-prefix.md) | [读多少层就能确定进制？](rim-prefix.zh-CN.md) |
 | [Adjacent bases with the same carry counts](rim-neighbors.md) | [进位计数相同的相邻进制](rim-neighbors.zh-CN.md) |
+| [Recovering a base when the growth steps do not alternate](cadence-radix.md) | [非交替增位时如何反推回归进制](cadence-radix.zh-CN.md) |
+| [How far apart are bases sharing the same carries?](cadence-spacing.md) | [相同进位记录能对应相距多远的进制？](cadence-spacing.zh-CN.md) |
+| [Bounding the base without bounding the middle](cadence-limit.md) | [不限制中间段长度时的进制上界](cadence-limit.zh-CN.md) |
 | [A sharp end-match threshold in base seven](seven-matches.md) | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) |
 | [A 21,145-pair threshold for decimal end matches](decimal-depth.md) | [十进制首尾重合的 21145 对精确阈值](decimal-depth.zh-CN.md) |
 | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) |
