@@ -8,7 +8,7 @@
 \boxed{\displaystyle\liminf_{t\to\infty}\frac{\ell_t}{t}\ge\frac{22}{22L-1}>\frac1L.}
 ```
 
-起点至少十位时，还有有限步不等式 $22t\le(22L-1)(\ell_t-\ell_0)+22L+21$。在[局部图](growth-means.zh-CN.md)中，必须观察外侧**五对**相对数位，才能严格提高 $1/L$ 这个下界。只看四对时仍有恰好达到 $1/L$ 的循环。这处理了[两对数位估计](dyadic-rates.zh-CN.md)中的又一族例外。若干具体进制还有[更强的精确结果](mersenne-streaks.zh-CN.md)。
+起点至少十位时，还有有限步不等式 $22t\le(22L-1)(\ell_t-\ell_0)+22L+21$。在[局部图](growth-means.zh-CN.md)中，必须观察外侧**五对**相对数位，才能严格提高 $1/L$ 这个下界。只看四对时仍有恰好达到 $1/L$ 的循环。这处理了[两对数位估计](dyadic-rates.zh-CN.md)中的又一族例外。[连续取等精确上限](mersenne-caps.zh-CN.md)给出了适用于整个进制族的更强增长下界。
 
 ## 1. 五对数位记录什么
 

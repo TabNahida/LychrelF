@@ -1,0 +1,116 @@
+{
+  "automata": 54,
+  "states": 5896,
+  "products_for_n_3_through_9": [
+    3248,
+    34607,
+    272708,
+    39449,
+    7757,
+    2534,
+    1087
+  ],
+  "products": 361390,
+  "exclusions": [
+    {
+      "gaps": 8,
+      "pairs": 5,
+      "minimum_L": 6,
+      "violations": {
+        "outer": 30,
+        "inner": 30
+      },
+      "classes": [
+        {
+          "start_L": 6,
+          "unbounded": false,
+          "count": 28
+        },
+        {
+          "start_L": 6,
+          "unbounded": true,
+          "count": 14
+        },
+        {
+          "start_L": 7,
+          "unbounded": false,
+          "count": 6
+        },
+        {
+          "start_L": 7,
+          "unbounded": true,
+          "count": 6
+        },
+        {
+          "start_L": 8,
+          "unbounded": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "gaps": 9,
+      "pairs": 5,
+      "minimum_L": 5,
+      "violations": {
+        "outer": 17,
+        "inner": 0
+      },
+      "classes": [
+        {
+          "start_L": 5,
+          "unbounded": false,
+          "count": 17
+        }
+      ]
+    },
+    {
+      "gaps": 6,
+      "pairs": 4,
+      "minimum_L": 5,
+      "violations": {
+        "outer": 0,
+        "inner": 0
+      },
+      "classes": [
+        {
+          "start_L": 5,
+          "unbounded": false,
+          "count": 41
+        },
+        {
+          "start_L": 5,
+          "unbounded": true,
+          "count": 14
+        },
+        {
+          "start_L": 6,
+          "unbounded": false,
+          "count": 14
+        },
+        {
+          "start_L": 6,
+          "unbounded": true,
+          "count": 17
+        }
+      ]
+    }
+  ],
+  "maxima": [
+    {
+      "L": 5,
+      "base": 31,
+      "initial": 9,
+      "after_growth": 8
+    },
+    {
+      "minimum_L": 6,
+      "initial": 8,
+      "after_growth": 7
+    }
+  ],
+  "attainment": [
+    "results/five_pairs.json",
+    "results/scale_digits.json"
+  ]
+}

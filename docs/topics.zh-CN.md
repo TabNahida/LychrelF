@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 619 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 621 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (45)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (47)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -242,6 +242,8 @@
 | [取等间隔可以连续五次，但不能连续六次](five-gaps.zh-CN.md) | [Five consecutive tight gaps and no sixth](five-gaps.md) |
 | [梅森进制的五对数位障碍](five-pairs.zh-CN.md) | [A five-pair obstruction in Mersenne bases](five-pairs.md) |
 | [梅森进制的最慢增位纪录与七进制例外](mersenne-streaks.zh-CN.md) | [Exact slow streaks in Mersenne bases and the exception at seven](mersenne-streaks.md) |
+| [所有梅森进制在增位前后的连续取等上限](mersenne-caps.zh-CN.md) | [Exact tight streaks before and after a digit increase](mersenne-caps.md) |
+| [54 个有限自动机怎样覆盖所有指数](bit-coverage.zh-CN.md) | [How 54 finite automata cover every exponent](bit-coverage.md) |
 | [连续八次取等，只改一位就能决定回文](scale-digits.zh-CN.md) | [Eight tight gaps and a one-digit palindrome switch](scale-digits.md) |
 | [固定七十位，控制八次增位](isolated-centers.zh-CN.md) | [Seventy fixed digits force eight increases](isolated-centers.md) |
 

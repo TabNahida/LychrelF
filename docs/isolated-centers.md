@@ -4,7 +4,7 @@
 
 **★ Tab Ye · LychrelF.** For any $b=2^L-1$ with $L\ge5$, fix the 35 digits at each end of [the input $X(C)$](scale-digits.md). The center $C$ may be any word, including the empty word. All these inputs share the same first and last 27 digits at each time $0\le t\le8L+1$, regardless of width. They all gain a digit at $jL+1$ for $1\le j\le8$ and nowhere else in this window. Only $2L$ can be a palindrome time.
 
-This gives **$b^{D-70}$ inputs at every width $D\ge70$**. In bases 63 through 2047 of this form, the [exact upper bounds](mersenne-streaks.md) show that the streak is as long as possible. In larger bases this construction is a lower bound.
+This gives **$b^{D-70}$ inputs at every width $D\ge70$**. For every $L\ge6$ they all attain the [exact maximum of eight tight gaps](mersenne-caps.md). In base 31 one more tight gap is possible from other starts.
 
 ## 1. How far can a carry travel?
 

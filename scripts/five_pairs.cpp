@@ -112,13 +112,16 @@ class Search {
         return false;
     }
 
-    bool find(Node u, unsigned d, unsigned n, Node &answer) {
+    bool find(Node u, unsigned d, unsigned n, Node *answer) {
         for (unsigned x = d == 0; x < (d ? radix : 4u); ++x) {
             const Node v = u * radix + x;
             if (!allowed(v, d + 1, n))
                 continue;
             if (d + 1 == depth) {
-                answer = v;
+                // A null answer requests a complete rejection table.
+                if (!answer)
+                    continue;
+                *answer = v;
                 return true;
             }
             if (find(v, d + 1, n, answer))
@@ -140,11 +143,13 @@ class Search {
         }
     }
 
-    void certify(unsigned n) {
+    void certify(unsigned n, bool boundary) {
         if (!n || n > 32)
             throw std::invalid_argument("gap count outside 1..32");
         Node start = 0;
-        if (find(0, 0, n + 1, start))
+        if (boundary)
+            find(0, 0, n, nullptr);
+        else if (find(0, 0, n + 1, &start))
             throw std::runtime_error("longer tight streak found");
         // Freeze the rejection table before looking for the lower bound.
         std::vector<std::array<Node, 3>> rows;
@@ -153,19 +158,21 @@ class Search {
                 if (r.impossible)
                     rows.push_back({d, u, r.impossible});
         std::sort(rows.begin(), rows.end());
-        if (!find(0, 0, n, start) || !allowed(start, depth, n, true) || path.size() != n)
-            throw std::runtime_error("no attaining path");
-        const auto a = decode(start, depth);
-        for (unsigned j = 0; j < depth; j++)
-            std::cout << (j ? " " : "") << a[j];
-        std::cout << '\n';
-        for (auto it = path.rbegin(); it != path.rend(); ++it) {
-            if (it != path.rbegin())
-                std::cout << ' ';
-            for (unsigned mask = std::bit_floor(*it) >> 1; mask; mask >>= 1)
-                std::cout << ((*it & mask) != 0);
+        if (!boundary) {
+            if (!find(0, 0, n, &start) || !allowed(start, depth, n, true) || path.size() != n)
+                throw std::runtime_error("no attaining path");
+            const auto a = decode(start, depth);
+            for (unsigned j = 0; j < depth; j++)
+                std::cout << (j ? " " : "") << a[j];
+            std::cout << '\n';
+            for (auto it = path.rbegin(); it != path.rend(); ++it) {
+                if (it != path.rbegin())
+                    std::cout << ' ';
+                for (unsigned mask = std::bit_floor(*it) >> 1; mask; mask >>= 1)
+                    std::cout << ((*it & mask) != 0);
+            }
+            std::cout << '\n';
         }
-        std::cout << '\n';
         for (auto [d, u, n0] : rows)
             std::cout << d << ' ' << u << ' ' << n0 << '\n';
     }
@@ -182,10 +189,11 @@ unsigned argument(const char *input) {
 
 int main(int argc, char **argv) {
     try {
-        if (argc != 4)
-            throw std::invalid_argument("usage: five_pairs BASE PAIRS GAPS");
+        const bool boundary = argc == 5 && std::string(argv[4]) == "--boundary";
+        if (argc != 4 && !boundary)
+            throw std::invalid_argument("usage: five_pairs BASE PAIRS GAPS [--boundary]");
         std::ios::sync_with_stdio(false);
-        Search(argument(argv[1]), argument(argv[2])).certify(argument(argv[3]));
+        Search(argument(argv[1]), argument(argv[2])).certify(argument(argv[3]), boundary);
         return 0;
     } catch (const std::exception &e) {
         std::cerr << e.what() << '\n';

@@ -15,7 +15,7 @@ Begin with any positive integer. Each gap runs up to and including the next incr
 | 15 | 15 | 18 | 7 |
 | 31 | 9 | 16 | 5 |
 | 63 | 8 | 12 | 5 |
-| 127, 255, 511, 1023, 2047 | 8 | 13 | 5 |
+| Every $2^L-1$ with $L\ge7$ | 8 | 13 | 5 |
 
 The [data](../results/five_pairs.json) give the digits from most to least significant and every gap length. For example, the following 18 digits in base 15 give fifteen tight gaps. Their lengths are on the second line. The displayed widths are examples, with no minimality claim.
 
@@ -24,7 +24,7 @@ The [data](../results/five_pairs.json) give the digits from most to least signif
 5 4  4 4 4 4  4 4  4  3 5  4 4 4  4
 ```
 
-A finite maximum $K$ implies a growth lower bound $(K+1)/(L(K+1)-1)$ for the limit inferior of digit count divided by elapsed steps. It gives $16/63$ in base 15, $10/49$ in base 31 and $9/53$ in base 63. In base three the earlier [cycle mean](growth-means.md) gives the stronger asymptotic bound $5/9$. A finite record need not repeat at the optimal long-run rate.
+The [all-exponent proof](mersenne-caps.md) gives the full last row and shows that each finite maximum $K$ drops by one after growth. The resulting lower bound $K/(KL-1)$ for the limit inferior of digit count divided by elapsed steps gives $15/59$ in base 15, $9/44$ in base 31 and $8/47$ in base 63. The [uniform construction](scale-digits.md) and the [shorter examples](../results/scale_digits.json) give attaining starts.
 
 ## 2. How many pairs are necessary?
 

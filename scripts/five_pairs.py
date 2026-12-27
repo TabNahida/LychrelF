@@ -86,7 +86,7 @@ def columns(b, sums, c):
     return tuple(out), longer
 
 
-def verify_table(b, depth, n, data):
+def verify_table(b, depth, n, data, *, residual=None):
     """A record (x,k) excludes k tight gaps starting at the prefix x."""
     width = b.bit_length()
     extent = 2*b-1
@@ -143,6 +143,9 @@ def verify_table(b, depth, n, data):
     while todo:
         x = todo.pop()
         if x in table:
+            continue
+        if len(x) == depth and residual is not None:
+            residual.append(x)
             continue
         check(len(x) < depth, f"uncovered root {b} {x}")
         for word in small_inputs(b, x):

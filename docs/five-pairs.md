@@ -8,7 +8,7 @@
 \boxed{\displaystyle\liminf_{t\to\infty}\frac{\ell_t}{t}\ge\frac{22}{22L-1}>\frac1L.}
 ```
 
-If the initial width is at least ten, the stronger finite statement is $22t\le(22L-1)(\ell_t-\ell_0)+22L+21$. The strict improvement over $1/L$ first appears with **five** pairs of opposite digits in the [local graph](growth-means.md). Four pairs still admit a loop at exactly $1/L$. This settles another exceptional family of the [two-pair bound](dyadic-rates.md). For sharper constants in individual bases see [exact streaks](mersenne-streaks.md).
+If the initial width is at least ten, the stronger finite statement is $22t\le(22L-1)(\ell_t-\ell_0)+22L+21$. The strict improvement over $1/L$ first appears with **five** pairs of opposite digits in the [local graph](growth-means.md). Four pairs still admit a loop at exactly $1/L$. This settles another exceptional family of the [two-pair bound](dyadic-rates.md). The [exact streak theorem](mersenne-caps.md) gives stronger growth bounds for this entire family.
 
 ## 1. What five pairs remember
 
