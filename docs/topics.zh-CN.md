@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 605 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 608 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -14,7 +14,7 @@
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
-5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (39)
+5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (42)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (37)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
@@ -134,6 +134,9 @@
 | [没有前驱的利克瑞尔数](root-images.zh-CN.md) | [Lychrel numbers with no predecessor](root-images.md) |
 | [210 个进制中的深度一利克瑞尔目标](alternating-roots.zh-CN.md) | [Depth-one Lychrel targets in 210 bases](alternating-roots.md) |
 | [哪些整数能由反转相加得到？](two-widths.zh-CN.md) | [Which integers can reverse-and-add produce?](two-widths.md) |
+| [一次反转相加何时得到回文？](pal-landings.zh-CN.md) | [When does one addition produce a palindrome?](pal-landings.md) |
+| [连续多少项可以都是回文？](pal-chains.zh-CN.md) | [How many consecutive terms can be palindromes?](pal-chains.md) |
+| [二进制隔一步最多连续四个回文](pal-spacing.zh-CN.md) | [Four binary palindromes two additions apart](pal-spacing.md) |
 | [精确移位与有两种前驱位数的利克瑞尔目标](radix-shift.zh-CN.md) | [Exact radix shifts and Lychrel targets with two input widths](radix-shift.md) |
 | [任意二次幂进制中的分段演化](power-cuts.zh-CN.md) | [Moving cuts in every power-of-two base](power-cuts.md) |
 | [两条分段轨道何时首次会合？](cut-meetings.zh-CN.md) | [When do two moving-cut trajectories first meet?](cut-meetings.md) |
