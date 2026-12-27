@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 617 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 619 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (43)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (45)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -242,6 +242,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Five consecutive tight gaps and no sixth](five-gaps.md) | [取等间隔可以连续五次，但不能连续六次](five-gaps.zh-CN.md) |
 | [A five-pair obstruction in Mersenne bases](five-pairs.md) | [梅森进制的五对数位障碍](five-pairs.zh-CN.md) |
 | [Exact slow streaks in Mersenne bases and the exception at seven](mersenne-streaks.md) | [梅森进制的最慢增位纪录与七进制例外](mersenne-streaks.zh-CN.md) |
+| [Eight tight gaps and a one-digit palindrome switch](scale-digits.md) | [连续八次取等，只改一位就能决定回文](scale-digits.zh-CN.md) |
+| [Seventy fixed digits force eight increases](isolated-centers.md) | [固定七十位，控制八次增位](isolated-centers.zh-CN.md) |
 
 [Back to topics](#browse-by-topic)
 

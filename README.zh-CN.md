@@ -150,6 +150,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 最外两对数位能预测怎样的增位速度？ | [两对数位定理](docs/dyadic-rates.zh-CN.md)给出适用于所有正整数起点的增位率下界。96 至 127 进制中，**28 个进制**长期平均至少每六步增一位，另有两个进制至少每 13 步增两位。[四类例外](docs/dyadic-cycles.zh-CN.md)在局部模型中都有显式闭路。 |
 | 什么时候多看一对数位就能提高下界？ | 在[比二的幂小三的进制](docs/four-pairs.zh-CN.md)中，从 61 进制起，第四对数位能严格提高前三对所给的下界。例如在 61 进制里，每条正整数轨道长期平均至少**每 35 步增六位**。模型中[取等的间隔](docs/five-gaps.zh-CN.md)能连续出现五次，不能连续六次。 |
 | 最慢增位能连续保持多久？ | 在[比二的幂小一的进制](docs/five-pairs.zh-CN.md)中，只有七进制可以连续保持任意多次。正整数上的[精确上限](docs/mersenne-streaks.zh-CN.md)在 3、15、31 进制分别是 5、15、9 次，在 63 到 2047 的六个梅森进制都是 8 次。 |
+| 两头都一样，能判断中途有无回文吗？ | 在 $b=2^L-1$、 $L\ge5$ 时，任意 $D\ge71$ 都能[只改中央一位](docs/scale-digits.zh-CN.md)，让两条轨道在 $8L+1$ 步内前后各 $\lfloor(D-17)/2\rfloor$ 位始终相同，却只有一条在 $2L$ 步时成为回文。[固定七十位](docs/isolated-centers.zh-CN.md)还能让中央任意填充都连续八次取等。 |
 | 一种成功的构造能覆盖多少进制？ | 固定周期，每次返回时两端恢复原状，中间一段相同数字增长一位。随着进制上限提高，[允许这种构造的进制比例](docs/one-overflow-density.zh-CN.md)趋于**零**。其他构造仍有可能。 |
 | 重复进位环能产生新的进制吗？ | [十五位目录](docs/complete-carry-pumping-catalogue.zh-CN.md)中的 **245,322 个模板**已全部分类。在每个模板的指定位置重复同一个环，无论重复多少次，都无法得到另一个可用的进制。 |
 
@@ -181,11 +182,11 @@ python3 -B -I scripts/paired_seeds.py
 
 用 [xmake](xmake.lua)、GCC、OpenMP 和 GMP 构建 [C++20 搜索程序](docs/native-search.zh-CN.md)。Python 负责调度实验和独立核验算术。以下命令复现扫描器测试。
 
-~~~sh
+```sh
 xmake -j4
 xmake test
 python3 -B scripts/replay_ordinary.py --bin-dir build/native --groups scan
-~~~
+```
 
 [验证指南](docs/verified/README.zh-CN.md)列出了经 Lean 和 Nanoda 核验的 **562 项具名结果**、原目录中 209 个具体起点的定理，以及形式化证明之外的计算。新增证明和复现命令见[成果与证明](docs/results.zh-CN.md)。
 
