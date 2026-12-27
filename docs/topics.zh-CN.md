@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 597 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 598 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (37)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (36)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (36)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (37)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -196,6 +196,7 @@
 | [在 Lean 内核中反转打包数位](packed-digits.zh-CN.md) | [Reversing packed digits in the Lean kernel](packed-digits.md) |
 | [哪些进制允许六步回归的三位块内部结构？](triple-spectrum.zh-CN.md) | [Which bases allow a three-digit interior in six steps?](triple-spectrum.md) |
 | [哪些进制允许八步交替回归的四位块内部结构？](quad-spectrum.zh-CN.md) | [Which bases allow a four-digit interior in eight alternating steps?](quad-spectrum.md) |
+| [8191 以内哪些进制允许八步回归？](eight-returns.zh-CN.md) | [Which bases through 8191 admit an eight-step return?](eight-returns.md) |
 | [小进制下的最短返回步数](word-exterior.zh-CN.md) | [Minimum return lengths in small bases](word-exterior.md) |
 | [两段等长增长时的短周期回归](paired-short.zh-CN.md) | [Short returns with two growing blocks](paired-short.md) |
 | [四步回归能出现在多大比例的进制中](neutral-sieve.zh-CN.md) | [How common can a four-step return be?](neutral-sieve.md) |

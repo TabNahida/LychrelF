@@ -6,7 +6,8 @@ namespace lychrel::returns {
 // The exterior root must be expanded before applying these symmetries.
 using K = std::uint64_t;
 
-class Symmetry {
+template<class Packed> class CutSymmetry {
+    using K = Packed;
     int parts, width, block, field, first, shift;
     K ordinary, offset, mask, even = 0, extent = 0;
 
@@ -25,10 +26,10 @@ class Symmetry {
     }
 
 public:
-    explicit Symmetry(const Layout &l) :
+    explicit CutSymmetry(const Layout &l) :
         parts(l.g), width(l.p), block(2*l.ordinary/parts), field(l.field),
         first(2*parts), shift(2*width) {
-        if (width % parts || shift+parts*field > 64)
+        if (width % parts || shift+parts*field > int(8*sizeof(K)))
             throw std::invalid_argument("unequal groups or excessive key width");
         mask = (K(1) << first) - 1;
         ordinary = ((K(1) << shift) - 1) ^ mask;
@@ -53,4 +54,5 @@ public:
         return best;
     }
 };
+using Symmetry = CutSymmetry<K>;
 } // namespace lychrel::returns
