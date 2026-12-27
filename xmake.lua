@@ -26,6 +26,7 @@ local function engine(name, options)
     target_end()
 end
 
+engine("quad_spectrum")
 engine("native_scan", {gmp = true, openmp = true})
 engine("return_search", {openmp = true})
 engine("audit_decimal_window", {openmp = true})

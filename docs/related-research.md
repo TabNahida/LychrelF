@@ -58,7 +58,7 @@ These also stay separate from all 3,016,407 paths counted by the
 [constant-run language](base197-one-run.md). For a single nonconstant
 growing word the [shortest return](six-returns.md) takes six additions.
 The [interior carry calculation](triple-spectrum.md) allows exactly
-$6/49$ of bases in the alternating six-step case.
+$6/49$ of bases in the alternating six-step case. For [four digits and eight alternating steps](quad-spectrum.md) the fraction is $205142/845325$. In both tests the decimal interior passes and the required finite ends fail.
 
 ## 2. Which starts merge into a given target?
 
