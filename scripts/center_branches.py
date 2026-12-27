@@ -53,7 +53,7 @@ def align(job, seed):
         tab = switch_codes.rows(target, word)
         for i in (0, 4):
             state = tab[i]
-            check((state.left, state.right, state.high) == (seed[:w], seed[-w:], b-1),
+            check((state.left, state.right, state.high) == (seed[:w], seed[-w:], (b-1)*int(job[2][-1])),
                   "incompatible exterior")
             pairs.certify(target, state.word([]))
             rows.append(state.word([0]*(radius-target[5])))
@@ -87,22 +87,22 @@ def source(job, x):
     return pairs.ct.PREAMBLE+pairs.theorem(job, x)+"\nend Catalogue\n"
 
 
-def record(modules):
+def record(modules, index=REPORT):
     return dict(inputs={"formal/"+m+".lean": replay.digest(ROOT/"formal"/(m+".lean"))
                         for m in replay.MODULES},
-                digit_index_sha256=replay.digest(REPORT), modules=modules)
+                digit_index_sha256=replay.digest(index), modules=modules)
 
 
-def formal(folder, report, seeds):
+def formal(folder, report, seeds, *, jobs=JOBS, title='Branch', text=source, index=REPORT):
     k = replay.Kernels(folder)
     k.common()
     modules = {}
-    for job, x, row in zip(JOBS, seeds, report["entries"], strict=True):
-        name = f"Branch{job[0]}"
-        (k.folder/f"{name}.lean").write_text(source(job, x))
+    for job, x, row in zip(jobs, seeds, report["entries"], strict=True):
+        name = f"{title}{job[0]}"
+        (k.folder/f"{name}.lean").write_text(text(job, x))
         k.export(name, [job[0]])
         modules[name] = replay.replay(k, name, [row], controls=True)
-    return record(modules)
+    return record(modules, index)
 
 
 def main():

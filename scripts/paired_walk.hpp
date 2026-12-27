@@ -53,11 +53,16 @@ template <class Key, int Bits> struct Navigator {
         }
         return false;
     }
-    void lift(Key target, const vector<Alt> &steps) {
+    void lift(Key target, const vector<Alt> &steps, bool flip = false) {
         outer::Match outside("01");
-        if (outside.run(base, {c.substr(0, 2)}, 4000000, false) != 'H')
+        string carries = c;
+        if (flip) {
+            for (char &k : carries)
+                k = k == '0' ? '1' : '0';
+        }
+        if (outside.run(base, {carries.substr(0, 2)}, 4000000, false) != 'H')
             throw runtime_error("no exterior");
-        cout << base << " 01010101 " << c << " " << outside.digits.size() << " 0 " << steps.size()
+        cout << base << " 01010101 " << carries << " " << outside.digits.size() << " 0 " << steps.size()
              << "\nO";
         for (auto [a, d] : outside.digits)
             cout << " " << a << " " << d;
@@ -70,8 +75,16 @@ template <class Key, int Bits> struct Navigator {
                 for (int i = 0; i < 4; i++)
                     cuts[(center.shift + 4 * j + i) % 8] = g.at(s, i);
             }
-            for (auto v : cuts)
+            // Reflect the entire center to serve the complementary exterior.
+            // Phase indices here refer to 01010101, before the group rotation.
+            for (int i = 0; i < 8; ++i) {
+                auto v = cuts[i];
+                if (flip) {
+                    v.a = (i % 4 == 1 ? base : 1) - 2 - v.a;
+                    v.d = 2 - (i % 4 == 3 ? base : 1) - v.d;
+                }
                 cout << " " << v.a << " " << v.d;
+            }
         };
         Key x = root();
         emit(x);

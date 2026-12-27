@@ -4,8 +4,8 @@
 
 [项目首页](../README.zh-CN.md) · [成果与证明](results.zh-CN.md) · [复现验证](verified/README.zh-CN.md)
 
-这里列出 **546 个不同进制**，其中 **132 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
-[两组八步轨道](#成对的八步轨道)、[外段周期重复的 4 个进制](#外段周期重复)、[四步普查新增的 121 个进制](#四步普查)、[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
+这里列出 **550 个不同进制**，其中 **132 个是奇数进制**。每个进制至少有一个明确起点通过 Lean 和 Nanoda 复核。
+[两组八步轨道](#成对的八步轨道)、[外段周期重复的 9 个进制](#外段周期重复)、[四步普查新增的 121 个进制](#四步普查)、[六步或八步的 8 个进制](#六步和八步)、[另外 126 个进制](#五进制与其他成对增长构造)、[另 62 个进制](#新增的内核核验起点)、
 [原目录的 209 个进制](#经内核核验的起点)和[四步返回的 13 个进制](#四步返回构造)互不重复。
 
 另有一个无穷系列的结论，对**每个** $b=2^m$ 且 $m\ge1$，整数 $b^4+b^3-2$ [都满足要求](power-entrance.zh-CN.md)。表中只列出了该系列中的 2、4、8、16。
@@ -37,7 +37,13 @@
 | [1794](../results/center_powers.json#L34) | ★ | 4,012 | 8 / 4 | [2](../results/center_powers.txt#L2) | `base1794` |
 | [3702](../results/center_powers.json#L57) | ★ | 5,552 | 8 / 4 | [3](../results/center_powers.txt#L3) | `base3702` |
 | [5954](../results/deep_centers.json#L9) | ★ | 6,158 | 8 / 4 | [1](../results/deep_centers.txt#L1) | `base5954` |
+| [8762](../results/broad_centers.json#L9) | ★ | 268,848 | 8 / 4 | 1 | `base8762` |
 | [17666](../results/center_branches.json#L32) | ★ | 33,078 | 8 / 4 | [2](../results/center_branches.txt#L2) | `base17666` |
+| [22242](../results/broad_centers.json#L32) | ★ | 87,664 | 8 / 4 | 2 | `base22242` |
+| [29754](../results/broad_centers.json#L55) | ★ | 129,318 | 8 / 4 | 3 | `base29754` |
+| [42626](../results/broad_centers.json#L78) | ★ | 28,180 | 8 / 4 | 4 | `base42626` |
+
+[四个新进制](broad-centers.zh-CN.md)的行号指向解压后的[完整数位](../results/broad_centers.txt.xz)。[双内核报告](../results/broad_centers_lean.json)逐一核对了这些起点。
 
 [新一组中心](center-branches.zh-CN.md)在 17666 进制下给出两条不相交的轨道，在 5954 进制下与先前的中心合计给出四条。[两个内核](../results/center_branches_lean.json)已核验两个新起点。
 

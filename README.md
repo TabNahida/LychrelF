@@ -9,7 +9,7 @@ reverse-and-add? LychrelF finds such integers, proves why they work, and
 studies what still prevents a proof in decimal. **The case of 196 in
 base 10 remains open.**
 
-[**546 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
+[**550 bases**](docs/bases.md) · [Decimal records](#what-can-be-proved-in-decimal) · [Related research](#related-research) · [Results and proofs](docs/results.md) · [Verification](docs/verified/README.md) · [Research guide](docs/README.md) · [Topic index](docs/topics.md)
 
 ## A Lychrel number in base 5
 
@@ -80,6 +80,7 @@ The project makes no claim of worldwide priority.
 | **6** | ★ [Two families indexed by finite words](docs/base6-orbits.md). Codes with a nonzero symbol give infinitely many disjoint trajectories beyond the six previously described. |
 | **9** | ★ [At least 394,408,042,824 disjoint trajectories](docs/nine-word.md) from 1,000-digit inputs. Existence in base 9 was known. |
 | **13** | ★ [Four two-parameter families](docs/base13-one-run.md) and a classification at the shortest period, 10, for one growing run of a repeated digit. Existence in this base was known. |
+| **8762, 22242, 29754, 42626** | ★ [Four strict Lychrel numbers](docs/broad-centers.md) with 268,848, 87,664, 129,318 and 28,180 digits respectively. In each base two disjoint trajectories occur at every width from the one listed. |
 | **17666** | ★ [A 33,078-digit strict Lychrel number](docs/center-branches.md) grows by four digits every eight steps. Two disjoint trajectories occur at each width from there on. In base 5954 the same method gives four trajectories from 7,768 digits. |
 | **5954** | ★ [Two disjoint trajectories from 6,155 digits](docs/deep-centers.md). Neither start has a predecessor. They enter a family growing by four digits every eight steps after five and nine additions respectively. |
 | **1045, 2889** | ★ [Two disjoint trajectories in each odd base](docs/eight-examples.md), starting at 2,646 and 859 digits respectively. Both grow by two digits in eight steps. At 3,000 digits there are at least 2,482 and 109,972 disjoint trajectories. |
@@ -97,7 +98,7 @@ The project makes no claim of worldwide priority.
 | **2, 4, 8, 9, 11, 16, 17, 26, 50, 98, 146** | [Reference examples](docs/reference-proofs.md), [paired returns](docs/paired-periods.md) and [four-step families](docs/extended-base-shell-families.md) in bases with earlier constructions. ★ In base 146, an [asymmetric construction](docs/base146-context-shell-families.md) gives a further two-parameter family. |
 
 The [index](docs/bases.md) counts each base once. Lean and Nanoda checked an
-explicit seed in **546 bases, including 132 odd bases**. The
+explicit seed in **550 bases, including 132 odd bases**. The
 power-of-two theorem covers infinitely many more. The [credits](docs/bases.md#earlier-work)
 include earlier examples in **20, 77, 235, 306, 390 and 467**.
 

@@ -4,10 +4,10 @@
 
 [Project](../README.md) · [Results](results.md) · [Proof replay](verified/README.md)
 
-The tables cover **546 distinct bases**, including **132 odd bases**.
+The tables cover **550 distinct bases**, including **132 odd bases**.
 Lean and Nanoda checked at least one explicit seed in each base.
 The [two odd bases with disjoint pairs](#disjoint-eight-step-pairs),
-[four bases with repeated exterior schedules](#repeated-exterior-schedules),
+[nine bases with repeated exterior schedules](#repeated-exterior-schedules),
 [121 new four-step bases](#four-step-survey),
 [eight six- and eight-step bases](#six-and-eight-steps),
 [126 other paired bases](#base-five-and-other-paired-returns),
@@ -60,7 +60,13 @@ These [three examples](center-powers.md) also give the shortest returns in their
 | [1794](../results/center_powers.json#L34) | ★ | 4,012 | 8 / 4 | [2](../results/center_powers.txt#L2) | `base1794` |
 | [3702](../results/center_powers.json#L57) | ★ | 5,552 | 8 / 4 | [3](../results/center_powers.txt#L3) | `base3702` |
 | [5954](../results/deep_centers.json#L9) | ★ | 6,158 | 8 / 4 | [1](../results/deep_centers.txt#L1) | `base5954` |
+| [8762](../results/broad_centers.json#L9) | ★ | 268,848 | 8 / 4 | 1 | `base8762` |
 | [17666](../results/center_branches.json#L32) | ★ | 33,078 | 8 / 4 | [2](../results/center_branches.txt#L2) | `base17666` |
+| [22242](../results/broad_centers.json#L32) | ★ | 87,664 | 8 / 4 | 2 | `base22242` |
+| [29754](../results/broad_centers.json#L55) | ★ | 129,318 | 8 / 4 | 3 | `base29754` |
+| [42626](../results/broad_centers.json#L78) | ★ | 28,180 | 8 / 4 | 4 | `base42626` |
+
+For the [four new bases](broad-centers.md), line numbers refer to the decompressed [digit file](../results/broad_centers.txt.xz). [Both kernels](../results/broad_centers_lean.json) checked each starting value.
 
 The [new centers](center-branches.md) give two disjoint trajectories in base 17666 and, together with the earlier center, four in base 5954. [Both kernels](../results/center_branches_lean.json) checked the two new starts.
 

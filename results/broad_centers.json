@@ -1,0 +1,182 @@
+{
+  "digit_lines_sha256": "dc6f8bc0c6cb31c30a1beef5c33e7c7722e22de7a06a98c64f64f1a50ba80998",
+  "bases": 4,
+  "odd_bases": 0,
+  "digits": 514010,
+  "entries": [
+    {
+      "line": 1,
+      "base": 8762,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 878,
+      "radius": 133546,
+      "length": 268848,
+      "seed_sha256": "315b4ebe5236594fa9598bd2a3f806dce4bc425c4504cdcbcb69c3043cedc69c",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 2,
+      "base": 22242,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "10101010",
+      "parity": 0,
+      "width": 3654,
+      "radius": 40178,
+      "length": 87664,
+      "seed_sha256": "f7f98e9334040fe52275f378442754ceb2ec73dcfd204e98ee04028cb5f5e3f3",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 3,
+      "base": 29754,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "10101010",
+      "parity": 0,
+      "width": 10053,
+      "radius": 54606,
+      "length": 129318,
+      "seed_sha256": "a371759adbcb911408c9559fab006ab8f395bdac126c89a89569e6873e7c6765",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "line": 4,
+      "base": 42626,
+      "period": 8,
+      "growth": 4,
+      "schedule": "01010101",
+      "carries": "01010101",
+      "parity": 0,
+      "width": 1387,
+      "radius": 12703,
+      "length": 28180,
+      "seed_sha256": "02b2d99a57e9a621dbc66a94065fe448d3cc9d201c0675ecfbf8c56d184d43d3",
+      "mismatch": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "visits": [
+    10424009042,
+    7350007830,
+    7663252514,
+    448851633
+  ],
+  "alignment": [
+    {
+      "base": 8762,
+      "width": 268848,
+      "orbits": 2,
+      "first_differences": [
+        [
+          914,
+          536,
+          535
+        ]
+      ]
+    },
+    {
+      "base": 22242,
+      "width": 87664,
+      "orbits": 2,
+      "first_differences": [
+        [
+          3932,
+          15756,
+          15755
+        ]
+      ]
+    },
+    {
+      "base": 29754,
+      "width": 129318,
+      "orbits": 2,
+      "first_differences": [
+        [
+          10161,
+          23193,
+          8317
+        ]
+      ]
+    },
+    {
+      "base": 42626,
+      "width": 28180,
+      "orbits": 2,
+      "first_differences": [
+        [
+          1406,
+          35083,
+          35084
+        ]
+      ]
+    }
+  ],
+  "mixed": [
+    {
+      "base": 8762,
+      "marker": 36,
+      "digits": 1000000,
+      "disjoint": 393938
+    },
+    {
+      "base": 22242,
+      "marker": 278,
+      "digits": 1000000,
+      "disjoint": 254206041794266124442770
+    },
+    {
+      "base": 29754,
+      "marker": 107,
+      "digits": 1000000,
+      "disjoint": 3331875491154966
+    },
+    {
+      "base": 42626,
+      "marker": 19,
+      "digits": 1000000,
+      "disjoint": 237170255656676953867898603230477133362028406460362751089543531517066730
+    }
+  ]
+}
