@@ -138,6 +138,7 @@ T_3^{55}(s)=W(5),\qquad T_3^{20}(W(k))=W(k+6)\quad(k\ge 0).
 | 不等长的两个增长字可以随意搭配吗？ | 若长字的数位不全相同，[它的最小周期与短字的长度必须有大于一的公因数](docs/coprime-overlap.zh-CN.md)。任何进制、任何步数都排除一侧单个数位、另一侧非恒定三位字的回归。 |
 | 同一次相加的输出两侧能出现哪些周期？ | ★ 在任意 $b\ge3$ 的进制里，两段非常数周期字能任意延长，[当且仅当它们的最小周期有大于一的公因数](docs/strip-periods.zh-CN.md)。[证明](docs/strip-obstruction.zh-CN.md)进一步给出[任意互素周期对的精确上限](docs/strip-limits.zh-CN.md)。周期 3 与 5 在**三进制能匹配 20 对**，在**所有更大进制能匹配 28 对**。另见[奇偶性](docs/strip-parity.zh-CN.md)和[周期 2](docs/strip-two.zh-CN.md)的推导。 十进制中恰有 [14 种模式](docs/strip-shapes.zh-CN.md)达到 28 对。 |
 | 两个互素周期何时能任意延伸？ | ★ 若周期都大于一，[仅限二进制](docs/binary-strips.zh-CN.md)，周期必须为 2 与 $6k+3$，两侧可以互换。两个短块即可构造全部情形，[模三证明](docs/binary-phases.zh-CN.md)排除其他组合。 [排满两个共同周期](docs/binary-ceiling.zh-CN.md)就要求一侧周期为 2。若另一个奇周期 $v$ 与 3 互素，[最大长度](docs/binary-marks.zh-CN.md)恰为 $4v$ 对。 |
+| 二进制一侧交替时有多少种模式？ | ★ [全周期计数公式](docs/binary-loops.zh-CN.md)给出最小周期为 2 和 9 时的 **108 种**模式，每种都可以延伸到任意深度。最小周期为 2 和 11 时，[4 种模式](docs/binary-patterns.zh-CN.md)达到有限上界 44 对。 |
 | 一侧交替时，有多少种模式能达到上限？ | ★ 三进制的[六行构造](docs/ternary-strips.zh-CN.md)给出 2 种或 6 种模式。从四进制起，[模式数可以指数增长](docs/strip-alternating.zh-CN.md)。十进制中周期 2 与 9 有 462 种模式，可用[四个进位状态](docs/strip-states.zh-CN.md)推导。 |
 | 只问前 176 步是否出现回文呢？ | 输入 1,000 位十进制数，从左到右[只读一遍](docs/guarded-comparison.zh-CN.md)的确定性精确算法在中点至少需要 **1,326 比特**。 |
 | 典型输入要等多久？ | 对均匀选取的 $D$ 位十进制数，固定 $0<\varepsilon<4/3$，在 $(4/3-\varepsilon)\log_{10} D$ 步内遇到回文的概率[趋于零](docs/typical-delay.zh-CN.md)。 |
