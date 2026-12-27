@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 631 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 633 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -20,7 +20,7 @@
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
-11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (37)
+11. [外围数位、中心与兼容性](#专题-11--外围数位中心与兼容性) (39)
 12. [122 进制](#专题-12--122-进制) (18)
 13. [二进制轨道与等待时间](#专题-13--二进制轨道与等待时间) (44)
 14. [四进制与联合核心条件](#专题-14--四进制与联合核心条件) (24)
@@ -380,6 +380,8 @@
 | [当输出的一侧交替变化时](strip-two.zh-CN.md) | [When one output alternates](strip-two.md) |
 | [达到周期上限的全部数位模式](strip-shapes.zh-CN.md) | [All pairs attaining the period limit](strip-shapes.md) |
 | [三进制极值情形的最后两个位置](strip-edge.zh-CN.md) | [The last two positions in the ternary extremal case](strip-edge.md) |
+| [一侧交替时的极值模式数](strip-alternating.zh-CN.md) | [Counting pairs with one alternating output](strip-alternating.md) |
+| [用四个进位状态推导交替模式数](strip-states.zh-CN.md) | [Four carry states for the alternating count](strip-states.md) |
 | [对周期主体障碍的独立复核](periodic-bulk-review.zh-CN.md) | [Independent review of the periodic bulk obstruction](periodic-bulk-review.md) |
 | [任意外层边界下的局部溢出障碍](periodic-local-obstructions.zh-CN.md) | [Local overflow obstructions with arbitrary exterior boundaries](periodic-local-obstructions.md) |
 | [周期数位块的精确多项式反转](periodic-polynomial-orbits.zh-CN.md) | [Exact polynomial reversal for periodic digit blocks](periodic-polynomial-orbits.md) |
