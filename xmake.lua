@@ -26,6 +26,7 @@ local function engine(name, options)
     target_end()
 end
 
+engine("triple_pal")
 engine("power_cuts")
 engine("two_widths")
 engine("alternating_roots", {gmp = true})
