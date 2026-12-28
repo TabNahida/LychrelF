@@ -224,6 +224,8 @@ At step 34 a [42,340-digit input](../results/decimal_21144.txt) repeats 21,144 d
 
 A [53-step return](decimal-53.md) reaches 21,276 digits on each side. The first and last 10,000 digits recur for 1,195 rounds. Round 1,196 falls one digit short at the low end.
 
+How little of such an orbit identifies its growth pattern? If at least 2,655 sums return within 53 steps, [one reading of four sums](decimal-identify.md) suffices. Reading only the outermost sum can require 36 consecutive observations. Both bounds are sharp.
+
 **A palindrome during a return.** Through 47 steps, [28 returning pair sums](decimal-palindrome.md) exclude even a single palindrome in that interval. With 27 pairs, all exceptions have their palindrome at step 27 and their match at step 40. A [variable-spacing construction](decimal-spacing.md) gives 84,814,248 distinct palindromes from 1,000-digit inputs alone.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can

@@ -80,6 +80,8 @@ For the eleven-step pattern, let $d\ge21145$ be the least comparison depth and l
 
 Consequently, an infinite chain of deep returns at these spacings could use only the alternating pattern or the four-step pattern. The reasoning also covers an initial overlap for this last conclusion, since the width increases on each turn and one can restart with fixed depth 21,145 at a later stage. These consequences use the cited finite searches as well as the phase proof. No such infinite chain is established.
 
+The [four-sum classification](decimal-identify.md) covers all spacings through 53 from a depth of 2,655 pairs. It includes four additional growth patterns. Three sums may then be ambiguous even when the spacing is known to be 53.
+
 ## 6. Reproduction
 
 ```sh
