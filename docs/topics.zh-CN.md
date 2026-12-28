@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 652 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 657 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (58)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (63)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -224,6 +224,11 @@
 | [由 d 层进位得到最优间距 3ᵈ](primitive-spacing.zh-CN.md) | [A sharp gap of 3ᵈ from d layers of carries](primitive-spacing.md) |
 | [实际整数如何达到进位间距下界](spacing-construction.zh-CN.md) | [When the carry gap is attained by actual integers](spacing-construction.md) |
 | [用一个中心位接合两端的进位](spacing-middle.zh-CN.md) | [Closing two carry fronts with one middle digit](spacing-middle.md) |
+| [等间隔增长重复任意次时的最小进制差](uniform-spacing.zh-CN.md) | [The exact base gap for any number of equal growth intervals](uniform-spacing.md) |
+| [更长的时间周期为什么会放大分母](uniform-period.zh-CN.md) | [How a longer time period forces a larger denominator](uniform-period.md) |
+| [两端进位不一致能否改变周期](uniform-carries.zh-CN.md) | [When disagreement at a carry can change the period](uniform-carries.md) |
+| [进位记录随轮次改变时的最小间距](uniform-varying.zh-CN.md) | [The smallest gap when the carry record changes between rounds](uniform-varying.md) |
+| [用一个中央数位达到两种间距界](uniform-examples.zh-CN.md) | [One central digit attains both spacing bounds](uniform-examples.md) |
 | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) | [A sharp end-match threshold in base seven](seven-matches.md) |
 | [十进制首尾重合的 21145 对精确阈值](decimal-depth.zh-CN.md) | [A 21,145-pair threshold for decimal end matches](decimal-depth.md) |
 | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) |

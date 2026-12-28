@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 652 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 657 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (10)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (58)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (63)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -224,6 +224,11 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A sharp gap of 3ᵈ from d layers of carries](primitive-spacing.md) | [由 d 层进位得到最优间距 3ᵈ](primitive-spacing.zh-CN.md) |
 | [When the carry gap is attained by actual integers](spacing-construction.md) | [实际整数如何达到进位间距下界](spacing-construction.zh-CN.md) |
 | [Closing two carry fronts with one middle digit](spacing-middle.md) | [用一个中心位接合两端的进位](spacing-middle.zh-CN.md) |
+| [The exact base gap for any number of equal growth intervals](uniform-spacing.md) | [等间隔增长重复任意次时的最小进制差](uniform-spacing.zh-CN.md) |
+| [How a longer time period forces a larger denominator](uniform-period.md) | [更长的时间周期为什么会放大分母](uniform-period.zh-CN.md) |
+| [When disagreement at a carry can change the period](uniform-carries.md) | [两端进位不一致能否改变周期](uniform-carries.zh-CN.md) |
+| [The smallest gap when the carry record changes between rounds](uniform-varying.md) | [进位记录随轮次改变时的最小间距](uniform-varying.zh-CN.md) |
+| [One central digit attains both spacing bounds](uniform-examples.md) | [用一个中央数位达到两种间距界](uniform-examples.zh-CN.md) |
 | [A sharp end-match threshold in base seven](seven-matches.md) | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) |
 | [A 21,145-pair threshold for decimal end matches](decimal-depth.md) | [十进制首尾重合的 21145 对精确阈值](decimal-depth.zh-CN.md) |
 | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) |
