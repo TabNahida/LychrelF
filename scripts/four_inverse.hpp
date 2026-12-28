@@ -46,7 +46,7 @@ struct FourInverse : Engine {
 
     Seen front;
     std::vector<Key> outer;
-    void forward(Key k, bool first) {
+    template <class Submit> void emit(Key k, bool first, Submit submit) const {
         Interval x[16], y[16];
         int nx = options(x, k & 0xffffff, first), ny = options(y, k >> 24, first);
         for (int i = 0; i < nx; i++)
@@ -59,9 +59,14 @@ struct FourInverse : Engine {
                 if (q < a.lo || q > a.hi || z < d.lo || z > d.hi)
                     continue;
                 Key t = a.cut(q) | (d.cut(z) << 24);
-                if (front.take(t))
-                    next.push_back(t);
+                submit(t);
             }
+    }
+    void forward(Key k, bool first) {
+        emit(k, first, [&](Key t) {
+            if (front.take(t))
+                next.push_back(t);
+        });
     }
     size_t work;
     int solve(int base, const std::vector<Key> &targets, size_t limit) {

@@ -47,6 +47,9 @@ ORIGINAL = Region(FIRST, LAST, REPORT, DIGITS, LEAN, "Four", tuple(EXTRA))
 EXTENSION = Region(LAST+1, 500001, ROOT/"results/four_extension.json",
                    ROOT/"results/four_extension.txt.xz",
                    ROOT/"results/four_extension_lean.json", "Extension")
+MILLION = Region(EXTENSION.last+1, 1000001, ROOT/"results/four_million.json",
+                 ROOT/"results/four_million.txt.xz",
+                 ROOT/"results/four_million_lean.json", "Million")
 
 
 def ranges(region=ORIGINAL):
@@ -298,15 +301,20 @@ def verify(data, region=ORIGINAL):
                   and min(t["forward"], t["inverse"]) > 0 and
                   len(bytes.fromhex(t["distance_sha256"])) == 32, "equal coverage")
             counts[g] += n
-    if region == EXTENSION:
-        check((counts[1], counts[2]) == (104444, 24444), "extension equal-digit counts")
-        check(Counter("paired" if "carries" in r else r["growth"] for r in rows) ==
-              {1: 7, 2: 39, "paired": 84}, "extension four-step classes")
-        check(len(rows) == 130 and data["odd_bases"] == 10 and data["digits"] == 25660080,
-              "extension size")
+    if region in (EXTENSION, MILLION):
+        if region == MILLION:
+            totals, classes, sizes, shared_base = ((208888, 48888), {1: 3, 2: 59, "paired": 114},
+                                                   (176, 12, 86475162), 732086)
+        else:
+            totals, classes, sizes, shared_base = ((104444, 24444), {1: 7, 2: 39, "paired": 84},
+                                                   (130, 10, 25660080), 406898)
+        check((counts[1], counts[2]) == totals, "extension equal-digit counts")
+        check(Counter("paired" if "carries" in r else r["growth"] for r in rows) == classes,
+              "extension four-step classes")
+        check((len(rows), data["odd_bases"], data["digits"]) == sizes, "extension size")
         old = json.loads(REPORT.read_text())["entries"]
         shared = [r for r in old if region.first <= r["base"] <= region.last]
-        check(len(shared) == 1 and shared[0]["base"] == 406898 and
+        check(len(shared) == 1 and shared[0]["base"] == shared_base and
               any(r == dict(shared[0], line=r["line"]) for r in rows),
               "repeat of the earlier standalone seed")
         return
@@ -332,14 +340,16 @@ def main():
     ap.add_argument("--bin-dir", type=Path, default=ROOT/"build/native")
     ap.add_argument("--cache", type=Path)
     ap.add_argument("--workers", type=int, default=3)
-    ap.add_argument("--extension", action="store_true", help="use bases 250002 to 500001")
+    interval = ap.add_mutually_exclusive_group()
+    interval.add_argument("--extension", action="store_true", help="use bases 250002 to 500001")
+    interval.add_argument("--million", action="store_true", help="use bases 500002 to 1000001")
     ap.add_argument("--search", action="store_true")
     ap.add_argument("--base", type=int)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--lean", action="store_true")
     ap.add_argument("--keep", type=Path)
     a = ap.parse_args()
-    region = EXTENSION if a.extension else ORIGINAL
+    region = MILLION if a.million else EXTENSION if a.extension else ORIGINAL
     if a.workers < 1 or a.keep and not a.lean or a.write and not (a.search or a.lean):
         ap.error("positive workers required, --keep needs --lean, --write needs --search or --lean")
     if a.base is not None and (a.write or a.search or a.lean):

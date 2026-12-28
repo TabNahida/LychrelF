@@ -2,6 +2,7 @@
 // A resource stop is never interpreted as nonexistence.
 #include "paired_join.hpp"
 #include "paired_meet.hpp"
+#include "product_four.hpp"
 
 namespace {
 using namespace lychrel::returns;
@@ -14,6 +15,7 @@ constexpr Id exterior_limit = 35000000;
 // This is a work ceiling, not a bound on the length of a return.
 constexpr Id fourLimit(int b) { return b > 250001 ? 460000000 : 140000000; }
 constexpr Id single_limit = 20000000;
+constexpr Id fourCenterLimit(int b) { return b > 500001 ? 180000000 : single_limit; }
 
 string flip(string c) {
     for (auto &x : c)
@@ -76,13 +78,33 @@ void four(int lo, int hi) {
             if (r == -1)
                 continue;
             if (hit == '?') {
-                hit = ex.run(b, targets(c), fourLimit(b), false);
-                t.outer += ex.left.head + ex.right.head;
+                if (b > 500001) {
+                    // First check reachability without materializing a large parent tree.
+                    std::vector<Key> goals;
+                    for (const auto &v : targets(c))
+                        goals.push_back(ex.tail(v));
+                    ProductFour sparse;
+                    int w = sparse.run(b, goals, 2000000000);
+                    t.outer += sparse.visits;
+                    if (w == -1)
+                        continue;
+                    if (w < 0)
+                        throw runtime_error("product limit at " + to_string(b) + " " + c);
+                    hit = ex.run(b, targets(c), fourLimit(b), false);
+                    t.outer += ex.left.head + ex.right.head;
+                    if (hit != 'H' || int(ex.digits.size()) != w)
+                        throw runtime_error("product path at " + to_string(b) + " " + c);
+                } else {
+                    hit = ex.run(b, targets(c), fourLimit(b), false);
+                    t.outer += ex.left.head + ex.right.head;
+                }
                 if (hit == '?')
                     throw runtime_error("exterior limit at " + to_string(b) + " " + c);
             }
             if (hit != 'H')
                 continue;
+            if (r == -2 && b > 500001)
+                r = radius(s, fourCenterLimit(b), t);
             if (r == -2)
                 throw runtime_error("center limit at " + to_string(b));
             if (r < 0)
@@ -185,7 +207,7 @@ void other(int p, int lo, int hi) {
 
 void witness(int b, const string &bits, const string &c, int odd) {
     Center s(b, bits, c, odd);
-    int goal = s.solve(s.n == 1 ? single_limit : 2000000);
+    int goal = s.solve(s.n == 1 ? (bits == "0101" ? fourCenterLimit(b) : single_limit) : 2000000);
     if (goal < 0)
         throw runtime_error("missing center at " + to_string(b));
     Match ex(bits);

@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 651 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 652 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (10)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (57)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (58)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -203,6 +203,7 @@
 | [到 100001 进制为止，恰好 16 个进制有六步回归](six-returns.zh-CN.md) | [Six-step returns in exactly 16 bases through 100,001](six-returns.md) |
 | [到 250001 进制为止，恰好 289 个进制有四步返回](four-survey.zh-CN.md) | [Four-step returns in 289 bases through 250,001](four-survey.md) |
 | [到 500001 进制为止，恰好 419 个进制有四步返回](four-extension.zh-CN.md) | [Four-step returns in 419 bases through 500,001](four-extension.md) |
+| [前一百万个进制中有 595 个存在四步返回](four-million.zh-CN.md) | [Four-step returns in 595 of the first million bases](four-million.md) |
 | [在 Lean 内核中反转打包数位](packed-digits.zh-CN.md) | [Reversing packed digits in the Lean kernel](packed-digits.md) |
 | [哪些进制允许六步回归的三位块内部结构？](triple-spectrum.zh-CN.md) | [Which bases allow a three-digit interior in six steps?](triple-spectrum.md) |
 | [哪些进制允许八步交替回归的四位块内部结构？](quad-spectrum.zh-CN.md) | [Which bases allow a four-digit interior in eight alternating steps?](quad-spectrum.md) |

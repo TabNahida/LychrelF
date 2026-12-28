@@ -2,7 +2,7 @@
 // for 0101, common-bit packing for odd periods, and independent
 // center solvers. No grouped center or product of inverse cuts.
 #include "return_cuts.hpp"
-#include "four_inverse.hpp"
+#include "four_orbit.hpp"
 #include <map>
 #include <set>
 namespace {
@@ -110,7 +110,7 @@ struct Four {
 // Reverse from all actual exterior orientations of this center class.
 // Bits in an ordinary slot are c and 1-c. The overflow cut stores
 // C and Z separately, with Z=b*C-1 here.
-int distance(FourInverse &s, int base, string c, size_t limit) {
+int distance(OrbitFour &s, int base, string c, size_t limit) {
     s.b = base;
     vector<Key> targets;
     for (int r : {0, 2})
@@ -134,7 +134,7 @@ struct Totals {
 
 void four(int lo, int hi) {
     Four s;
-    FourInverse ex;
+    OrbitFour ex;
     Totals t;
     for (int b = lo; b <= hi; b++)
         for (int a = 0; a < 8; a++) {
@@ -158,11 +158,20 @@ void four(int lo, int hi) {
                     continue;
             }
             if (w == -2) {
-                w = distance(ex, b, c, b > 250001 ? 700000000 : 140000000);
+                w = distance(ex, b, c,
+                             b > 500001   ? 2000000000
+                             : b > 250001 ? 700000000
+                                          : 140000000);
                 t.outer += ex.work;
             }
             if (w == -1)
                 continue;
+            if (b > 500001 && w >= 0 && r == -2) {
+                r = s.run(b, c, 180000000);
+                t.inner += s.queue.size();
+                if (r == -1)
+                    continue;
+            }
             if (w < 0 || r < 0)
                 throw runtime_error("resource limit in base " + to_string(b) + " " + c);
             cout << "H " << b << " 0101 " << c << " 0 " << w << " " << r << endl;

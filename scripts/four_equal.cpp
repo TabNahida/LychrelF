@@ -1,7 +1,7 @@
 // 0101 with two equal strips. Search for each allowed digit separately.
 #include <string>
 #ifdef INDIVIDUAL_CUTS
-#include "four_inverse.hpp"
+#include "four_orbit.hpp"
 #else
 #include "return_cuts.hpp"
 #endif
@@ -9,7 +9,7 @@
 int main() try {
     int b, d;
 #ifdef INDIVIDUAL_CUTS
-    FourInverse audit;
+    OrbitFour audit;
 #else
     lychrel::returns::Search search("0101");
 #endif
@@ -18,7 +18,10 @@ int main() try {
             throw std::invalid_argument("base or digit");
 #ifdef INDIVIDUAL_CUTS
         audit.b = b;
-        int w = audit.solve(b, {audit.target(d)}, b > 250001 ? 810000000 : 360000000);
+        int w = audit.solve(b, {audit.target(d)},
+                            b > 500001   ? 2000000000
+                            : b > 250001 ? 810000000
+                                         : 360000000);
         if (w == -2)
             throw std::runtime_error("individual search incomplete at " + std::to_string(b));
         std::cout << b << " " << d << " " << std::max(w, 0) << " " << audit.work;

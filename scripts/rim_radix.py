@@ -223,10 +223,10 @@ def verify():
                 adjacent_bases=checks)
 
 
-def extension():
+def extension(million=False):
     """Check the new two-digit growth cases using just a prefix of the table."""
     from scripts import four_survey
-    region = four_survey.EXTENSION
+    region = four_survey.MILLION if million else four_survey.EXTENSION
     data = json.loads(region.report.read_text())
     four_survey.verify(data, region)
     results = []
@@ -244,10 +244,10 @@ def extension():
         for change, inc in v[:depth]:
             score, coeff = change-2*score, inc-2*coeff
         entry = dict(base=b, depth=depth, bound=d, score=score, coefficient=coeff)
-        if b == 497201:
+        if b == (960739 if million else 497201):
             entry["counts"] = rows[:depth+1]
         results.append(entry)
-    check(len(results) == 123, "coverage")
+    check(len(results) == (173 if million else 123), "coverage")
     return dict(count=len(results), max_depth=max(r["depth"] for r in results),
                 examples=results)
 
@@ -256,12 +256,16 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--lean", action="store_true")
     ap.add_argument("--write", action="store_true")
-    ap.add_argument("--extension", action="store_true",
-                    help="use the four-step extension to base 500001")
+    interval = ap.add_mutually_exclusive_group()
+    interval.add_argument("--extension", action="store_true",
+                          help="use the four-step extension to base 500001")
+    interval.add_argument("--million", action="store_true",
+                          help="use the four-step census from base 500002 to 1000001")
     args = ap.parse_args()
-    if args.extension:
-        data = extension()
-        store(ROOT/"results/rim_extension.json", data, args.write)
+    if args.extension or args.million:
+        data = extension(args.million)
+        path = "rim_million.json" if args.million else "rim_extension.json"
+        store(ROOT/"results"/path, data, args.write)
         print("Recovered", data["count"], "bases from up to", data["max_depth"], "layers")
     else:
         data = verify()
