@@ -14,7 +14,7 @@ c_2=\frac15,\qquad c_b=\frac{2r}{r+2}\quad(b\ge3),
 \qquad r=1+\lfloor\log_2(b-1)\rfloor .
 ```
 
-In particular **$c_{10}=4/3$**. The logarithm is of the number of
+This argument gives **$c_{10}=4/3$**. A [decimal refinement](decimal-typical.md) reaches $11/6$ even without the $\varepsilon$ loss. The logarithm is of the number of
 digits. The bound is asymptotic and the constants are sufficient.
 A delay tending to infinity with the input width is compatible with
 every trajectory eventually hitting a palindrome. The result gives

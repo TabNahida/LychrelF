@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 686 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 687 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (29)
+3. [Verification appendices](#topic-3--verification-appendices) (30)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -67,6 +67,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) |
 | [A false palindrome at step seven can be arbitrarily early](decimal-gap.md) | [第七步的回文误报可以任意早](decimal-gap.zh-CN.md) |
 | [Counting decimal blocks that preserve the step-seven error](decimal-gap-blocks.md) | [保留第七步误报的十进制数字块有多少](decimal-gap-blocks.zh-CN.md) |
+| [A longer wait for random decimal inputs](decimal-typical.md) | [随机十进制整数首次回文时间的下界](decimal-typical.zh-CN.md) |
 | [How many different decimal parents can have parents of their own?](decimal-ancestry.md) | [十进制中，同一整数的多少个前驱还能再向前追溯？](decimal-ancestry.zh-CN.md) |
 | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) |
 | [Base four, seed 290, through 4,194,304 additions](verified/appendix-290/README.md) | [四进制起点 290 的 4194304 步核验](verified/appendix-290/README.zh-CN.md) |

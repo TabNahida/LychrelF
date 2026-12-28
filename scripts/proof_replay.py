@@ -41,7 +41,7 @@ def negative(k, proof, options, target):
     damaged.unlink()
 
 
-def verify(folder, modules, keys):
+def verify(folder, modules, keys, *, axioms=None):
     folder = folder.resolve()
     folder.mkdir(exist_ok=True, parents=True)
     k = replay.Kernels(folder)
@@ -49,11 +49,15 @@ def verify(folder, modules, keys):
         path = folder/(name+".lean")
         shutil.copyfile(ROOT/"formal"/path.name, path)
         k.compile(name)
-    return verify_export(k, modules[-1], keys)
+    return verify_export(k, modules[-1], keys, axioms=axioms)
 
 
-def verify_export(k, module, keys):
+def verify_export(k, module, keys, *, axioms=None):
     """Recheck the whole dependency closure, including generated modules."""
+    # Some constructive proofs omit choice. Allow only an explicitly narrower set.
+    if axioms is None:
+        axioms = replay.AXIOMS
+    check(set(axioms) <= set(replay.AXIOMS), "unexpected permitted axiom")
     folder, target = k.folder, keys[0]
     proof = folder/(module+".ndjson")
     with proof.open("wb") as out:
@@ -61,7 +65,7 @@ def verify_export(k, module, keys):
     terms = folder/"statements.txt"
     terms.write_text("")
     cfg = folder/"config.json"
-    options = dict(permitted_axioms=replay.AXIOMS, unpermitted_axiom_hard_error=True,
+    options = dict(permitted_axioms=axioms, unpermitted_axiom_hard_error=True,
                    nat_extension=True, string_extension=True, print_success_message=True)
     cfg.write_text(json.dumps(dict(options, export_file_path=proof.name, pp_declars=keys,
                               pp_output_path=terms.name, pp_options=dict(proofs=False, width=120))))
@@ -71,7 +75,7 @@ def verify_export(k, module, keys):
     statements = terms.read_text()
     check(re.findall(r"^theorem ([\w.]+)", statements, re.M) == keys, "theorem list")
     check(sorted(re.findall(r"^axiom ([\w.]+?)(?:\.\{| )", statements, re.M))
-          == sorted(replay.AXIOMS), "axiom list")
+          == sorted(axioms), "axiom list")
     msg = k.run("leanchecker", "--from-export", proof)
     check("Lean default kernel accepts the solution" in msg, msg)
     negative(k, proof, options, target)

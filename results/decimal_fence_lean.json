@@ -1,0 +1,34 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "declarations_checked": 1947,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "export_sha256": "1cf7419d4065c5fb473fb0fb2c81e98149e7386b53c941e0da280bb53cee672d",
+  "wrong_proof_rejected_by_both": "DecimalTypical.all_positions",
+  "statements": [
+    "theorem DecimalTypical.all_positions :",
+    "  forall {k w : Nat} {P : List Nat → Bool} (A : List Nat),",
+    "  DecimalTypical.Fenced k w P → (forall (n : Nat),",
+    "  LE.le",
+    "    (HMul.hMul (HPow.hPow (HPow.hPow (List.length A) w) n)",
+    "      (Marker.Count.avoid A w P (HAdd.hAdd (HSub.hSub w (OfNat.ofNat 1)) n)))",
+    "    (HMul.hMul (HPow.hPow (List.length A) (HAdd.hAdd (HSub.hSub w (OfNat.ofNat 1)) n))",
+    "      (HPow.hPow (HSub.hSub (HPow.hPow (List.length A) w) (Marker.Count.block A w P)) n))) :=",
+    "  _",
+    "",
+    "theorem DecimalTypical.disjoint :",
+    "  forall {k w : Nat} {P : List Nat → Bool}, DecimalTypical.Fenced k w P → Marker.Count.Separate w P :=",
+    "  _",
+    "",
+    "axiom propext {a b : Sort 0} : Iff a b → Eq a b",
+    "",
+    "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Sort 0} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)"
+  ],
+  "inputs": {
+    "formal/MarkerCount.lean": "4a91e599d9c1c60f4f05fc68580d86d37dd8e5e3b404b59c94c5ff507e42debc",
+    "formal/MarkerBound.lean": "e50cec418b16e92a6a79b3d5c20770b39c513d811da2e0e5a966d5a91eecc0a3",
+    "formal/DecimalFence.lean": "76f7660922ecfbc8da0709cb328593aa5c328b3505fddd3eec10806e76406b1f"
+  }
+}

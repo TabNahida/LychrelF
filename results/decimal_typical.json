@@ -1,0 +1,757 @@
+{
+  "summary": {
+    "prefixes": 41,
+    "horizon": 11,
+    "growth_words": 390,
+    "vertices": 40093092,
+    "edges": 138468818,
+    "return_bound": 40,
+    "collar_bound": 14
+  },
+  "front": {
+    "vertices": 116964,
+    "edges": 350892,
+    "iterations": 76,
+    "span": 149
+  },
+  "patterns": {
+    "000010": {
+      "anchor": "DBACEB",
+      "left": "0FBF",
+      "right": "B900",
+      "guard_sums": [
+        2,
+        3
+      ],
+      "excursion": "A44ICF",
+      "graph": {
+        "vertices": 946,
+        "edges": 2282,
+        "iterations": 14,
+        "return_bound": 9,
+        "value": 276985528386,
+        "maximum": 1021476178954
+      }
+    },
+    "0000111000": {
+      "anchor": "CAADEPEBBA",
+      "left": "031451",
+      "right": "C21000",
+      "guard_sums": [
+        3,
+        7
+      ],
+      "excursion": "C29GA8E9A351",
+      "graph": {
+        "vertices": 2562226,
+        "edges": 8737980,
+        "iterations": 15,
+        "return_bound": 20,
+        "value": 24548315189,
+        "maximum": 583215982291
+      }
+    },
+    "00010": {
+      "anchor": "CBCEB",
+      "left": "054",
+      "right": "DB10",
+      "guard_sums": [
+        2,
+        1
+      ],
+      "excursion": "9",
+      "graph": {
+        "vertices": 250,
+        "edges": 588,
+        "iterations": 32,
+        "return_bound": 7,
+        "value": 240629990807,
+        "maximum": 646819141341
+      }
+    },
+    "00011000": {
+      "anchor": "CCCRWDDB",
+      "left": "17811",
+      "right": "H8100",
+      "guard_sums": [
+        0,
+        2
+      ],
+      "excursion": "HF7D298811",
+      "graph": {
+        "vertices": 67744,
+        "edges": 230090,
+        "iterations": 11,
+        "return_bound": 15,
+        "value": 20304610524,
+        "maximum": 634721708189
+      }
+    },
+    "000111000": {
+      "anchor": "CAAYPJADD",
+      "left": "1423D0",
+      "right": "B21000",
+      "guard_sums": [
+        2,
+        4
+      ],
+      "excursion": "A30388H19GC413D0",
+      "graph": {
+        "vertices": 676928,
+        "edges": 2306664,
+        "iterations": 14,
+        "return_bound": 20,
+        "value": 14291428838,
+        "maximum": 656839315472
+      }
+    },
+    "001000": {
+      "anchor": "CBEBDB",
+      "left": "074",
+      "right": "C300",
+      "guard_sums": [
+        6,
+        1
+      ],
+      "excursion": "DF1CG6",
+      "graph": {
+        "vertices": 1516,
+        "edges": 4652,
+        "iterations": 13,
+        "return_bound": 12,
+        "value": 57007512315,
+        "maximum": 962297935692
+      }
+    },
+    "0010010": {
+      "anchor": "DBHBCZC",
+      "left": "061H",
+      "right": "A4300",
+      "guard_sums": [
+        1,
+        0
+      ],
+      "excursion": "A81H",
+      "graph": {
+        "vertices": 7704,
+        "edges": 24464,
+        "iterations": 43,
+        "return_bound": 21,
+        "value": 1925096038,
+        "maximum": 575158588522
+      }
+    },
+    "00100110": {
+      "anchor": "CDQBCKOD",
+      "left": "35D5",
+      "right": "F2000",
+      "guard_sums": [
+        4,
+        5
+      ],
+      "excursion": "HG57D5",
+      "graph": {
+        "vertices": 9332,
+        "edges": 31228,
+        "iterations": 24,
+        "return_bound": 19,
+        "value": 175682458704,
+        "maximum": 835085610535
+      }
+    },
+    "00100111000": {
+      "anchor": "BAMDAOJHACB",
+      "left": "0C7AIA",
+      "right": "3F000000",
+      "guard_sums": [
+        8,
+        4
+      ],
+      "excursion": "1I9E1F99B16GAB9CIA",
+      "graph": {
+        "vertices": 8759486,
+        "edges": 30543066,
+        "iterations": 27,
+        "return_bound": 30,
+        "value": 5458740970,
+        "maximum": 772442000972
+      }
+    },
+    "001010": {
+      "anchor": "CAWDZC",
+      "left": "06ED1",
+      "right": "D300",
+      "guard_sums": [
+        5,
+        7
+      ],
+      "excursion": "BA4FD1",
+      "graph": {
+        "vertices": 2888,
+        "edges": 8538,
+        "iterations": 66,
+        "return_bound": 21,
+        "value": 155702521,
+        "maximum": 832500996479
+      }
+    },
+    "001011000": {
+      "anchor": "CDZCSUDBA",
+      "left": "028GC6",
+      "right": "FA3000",
+      "guard_sums": [
+        5,
+        7
+      ],
+      "excursion": "GA60C64F5GC6",
+      "graph": {
+        "vertices": 393536,
+        "edges": 1354798,
+        "iterations": 19,
+        "return_bound": 22,
+        "value": 46710774446,
+        "maximum": 648747364203
+      }
+    },
+    "0010111000": {
+      "anchor": "DCQAXHWDBB",
+      "left": "13G9AA",
+      "right": "EB000000",
+      "guard_sums": [
+        7,
+        8
+      ],
+      "excursion": "EA9F9A621CAA",
+      "graph": {
+        "vertices": 3439406,
+        "edges": 11819552,
+        "iterations": 22,
+        "return_bound": 26,
+        "value": 15878838451,
+        "maximum": 911740813844
+      }
+    },
+    "0011000": {
+      "anchor": "ABTRBCC",
+      "left": "2B349",
+      "right": "0A200",
+      "guard_sums": [
+        4,
+        1
+      ],
+      "excursion": "107I19",
+      "graph": {
+        "vertices": 17554,
+        "edges": 59534,
+        "iterations": 13,
+        "return_bound": 13,
+        "value": 193150767718,
+        "maximum": 1033892141532
+      }
+    },
+    "00111000": {
+      "anchor": "AAIKUBCD",
+      "left": "01850",
+      "right": "47530000",
+      "guard_sums": [
+        3,
+        0
+      ],
+      "excursion": "1GAG9E6B3850",
+      "graph": {
+        "vertices": 175742,
+        "edges": 596824,
+        "iterations": 15,
+        "return_bound": 18,
+        "value": 29363107468,
+        "maximum": 707318754216
+      }
+    },
+    "010000": {
+      "anchor": "CSCBAB",
+      "left": "0A2",
+      "right": "C2200",
+      "guard_sums": [
+        5,
+        8
+      ],
+      "excursion": "C471EB69C2A2",
+      "graph": {
+        "vertices": 590,
+        "edges": 1454,
+        "iterations": 14,
+        "return_bound": 14,
+        "value": 197412887785,
+        "maximum": 695925919266
+      }
+    },
+    "0100010": {
+      "anchor": "DEBCCZC",
+      "left": "09E",
+      "right": "I000",
+      "guard_sums": [
+        3,
+        6
+      ],
+      "excursion": "E44E",
+      "graph": {
+        "vertices": 5672,
+        "edges": 18230,
+        "iterations": 21,
+        "return_bound": 38,
+        "value": 174765977849,
+        "maximum": 551686362283
+      }
+    },
+    "01000110": {
+      "anchor": "DSDAAGZC",
+      "left": "02DFC",
+      "right": "C60000",
+      "guard_sums": [
+        4,
+        8
+      ],
+      "excursion": "C4142DFC",
+      "graph": {
+        "vertices": 8926,
+        "edges": 24578,
+        "iterations": 114,
+        "return_bound": 25,
+        "value": 229065694,
+        "maximum": 558374538130
+      }
+    },
+    "01000111000": {
+      "anchor": "DLBCCTLWDDC",
+      "left": "06EBDF",
+      "right": "H00000",
+      "guard_sums": [
+        4,
+        8
+      ],
+      "excursion": "A2DE3B1B4689B9DE0G91IF",
+      "graph": {
+        "vertices": 6588322,
+        "edges": 22781424,
+        "iterations": 23,
+        "return_bound": 32,
+        "value": 43170537809,
+        "maximum": 660965733894
+      }
+    },
+    "010010": {
+      "anchor": "AODBZC",
+      "left": "1EI42",
+      "right": "3600",
+      "guard_sums": [
+        3,
+        7
+      ],
+      "excursion": "4H42",
+      "graph": {
+        "vertices": 2002,
+        "edges": 6338,
+        "iterations": 60,
+        "return_bound": 36,
+        "value": 159938532792,
+        "maximum": 733902024889
+      }
+    },
+    "0100110": {
+      "anchor": "ATBCKOD",
+      "left": "2268",
+      "right": "5000",
+      "guard_sums": [
+        2,
+        3
+      ],
+      "excursion": "594B89A3B668",
+      "graph": {
+        "vertices": 2468,
+        "edges": 8226,
+        "iterations": 17,
+        "return_bound": 18,
+        "value": 5853391771,
+        "maximum": 845954962035
+      }
+    },
+    "0100111000": {
+      "anchor": "DLDAMLLBCB",
+      "left": "02B0DF",
+      "right": "D60000",
+      "guard_sums": [
+        2,
+        3
+      ],
+      "excursion": "CB3F41D1CBAAHF",
+      "graph": {
+        "vertices": 2318612,
+        "edges": 8046158,
+        "iterations": 23,
+        "return_bound": 31,
+        "value": 80480367693,
+        "maximum": 1011246158755
+      }
+    },
+    "01010": {
+      "anchor": "ALAEB",
+      "left": "0956",
+      "right": "100",
+      "guard_sums": [
+        1,
+        1
+      ],
+      "excursion": "0E2E06",
+      "graph": {
+        "vertices": 750,
+        "edges": 2204,
+        "iterations": 72,
+        "return_bound": 27,
+        "value": 3532988305,
+        "maximum": 954291931902
+      }
+    },
+    "01011000": {
+      "anchor": "AMALWDCB",
+      "left": "06G1",
+      "right": "60000",
+      "guard_sums": [
+        7,
+        3
+      ],
+      "excursion": "1D2D44G1",
+      "graph": {
+        "vertices": 102994,
+        "edges": 353986,
+        "iterations": 18,
+        "return_bound": 22,
+        "value": 131754306861,
+        "maximum": 1063298030512
+      }
+    },
+    "010111000": {
+      "anchor": "DSDKHKCBA",
+      "left": "01D8GC",
+      "right": "CB00000",
+      "guard_sums": [
+        1,
+        6
+      ],
+      "excursion": "H401CA14111E140EBC",
+      "graph": {
+        "vertices": 900172,
+        "edges": 3087438,
+        "iterations": 21,
+        "return_bound": 26,
+        "value": 383234608,
+        "maximum": 733656015930
+      }
+    },
+    "011000": {
+      "anchor": "BWJBCA",
+      "left": "071E",
+      "right": "6000",
+      "guard_sums": [
+        7,
+        7
+      ],
+      "excursion": "1B2D0D171E",
+      "graph": {
+        "vertices": 4576,
+        "edges": 15426,
+        "iterations": 7,
+        "return_bound": 14,
+        "value": 146271559426,
+        "maximum": 1037727203342
+      }
+    },
+    "0111000": {
+      "anchor": "AUWWDBB",
+      "left": "544F3",
+      "right": "75000",
+      "guard_sums": [
+        7,
+        8
+      ],
+      "excursion": "33C2C139F3",
+      "graph": {
+        "vertices": 45762,
+        "edges": 153932,
+        "iterations": 14,
+        "return_bound": 18,
+        "value": 172413970127,
+        "maximum": 571977530954
+      }
+    },
+    "1000": {
+      "anchor": "ZCCD",
+      "left": "0C9",
+      "right": "700",
+      "guard_sums": [
+        4,
+        0
+      ],
+      "excursion": "823686C9",
+      "graph": {
+        "vertices": 92,
+        "edges": 292,
+        "iterations": 7,
+        "return_bound": 12,
+        "value": 271503518338,
+        "maximum": 725993203205
+      }
+    },
+    "10010": {
+      "anchor": "GCBOD",
+      "left": "06E0",
+      "right": "IB00",
+      "guard_sums": [
+        2,
+        8
+      ],
+      "excursion": "9450",
+      "graph": {
+        "vertices": 530,
+        "edges": 1650,
+        "iterations": 55,
+        "return_bound": 25,
+        "value": 21598851977,
+        "maximum": 646730794039
+      }
+    },
+    "100110": {
+      "anchor": "VBCJZC",
+      "left": "17DH",
+      "right": "14000",
+      "guard_sums": [
+        5,
+        2
+      ],
+      "excursion": "09G09I174H",
+      "graph": {
+        "vertices": 686,
+        "edges": 2286,
+        "iterations": 22,
+        "return_bound": 15,
+        "value": 310250618,
+        "maximum": 682882082228
+      }
+    },
+    "100111000": {
+      "anchor": "GACQJWDCB",
+      "left": "45I9A0",
+      "right": "I940000",
+      "guard_sums": [
+        6,
+        3
+      ],
+      "excursion": "90574200H97210",
+      "graph": {
+        "vertices": 626248,
+        "edges": 2146160,
+        "iterations": 25,
+        "return_bound": 29,
+        "value": 68556225092,
+        "maximum": 648110069603
+      }
+    },
+    "101000": {
+      "anchor": "PAVDCC",
+      "left": "5FGCE",
+      "right": "4000",
+      "guard_sums": [
+        3,
+        7
+      ],
+      "excursion": "2910334758583E",
+      "graph": {
+        "vertices": 2188,
+        "edges": 7334,
+        "iterations": 14,
+        "return_bound": 17,
+        "value": 20207605974,
+        "maximum": 661920215118
+      }
+    },
+    "1010010": {
+      "anchor": "ICLBCOD",
+      "left": "5IID1",
+      "right": "932000",
+      "guard_sums": [
+        2,
+        8
+      ],
+      "excursion": "98968941",
+      "graph": {
+        "vertices": 12412,
+        "edges": 41180,
+        "iterations": 21,
+        "return_bound": 35,
+        "value": 102509950743,
+        "maximum": 889117037194
+      }
+    },
+    "10100110": {
+      "anchor": "TDLCBJOD",
+      "left": "083HG",
+      "right": "600000",
+      "guard_sums": [
+        6,
+        0
+      ],
+      "excursion": "646299A0838G",
+      "graph": {
+        "vertices": 10212,
+        "edges": 34568,
+        "iterations": 21,
+        "return_bound": 22,
+        "value": 117804086198,
+        "maximum": 605286763057
+      }
+    },
+    "10100111000": {
+      "anchor": "GAQADRSLBCC",
+      "left": "079HIB0",
+      "right": "00000",
+      "guard_sums": [
+        6,
+        1
+      ],
+      "excursion": "09428141250G900919HI20",
+      "graph": {
+        "vertices": 8707678,
+        "edges": 30097186,
+        "iterations": 34,
+        "return_bound": 40,
+        "value": 12390286081,
+        "maximum": 674030983612
+      }
+    },
+    "101010": {
+      "anchor": "OCYCEB",
+      "left": "04",
+      "right": "90000",
+      "guard_sums": [
+        2,
+        3
+      ],
+      "excursion": "9E6D935004",
+      "graph": {
+        "vertices": 4582,
+        "edges": 14170,
+        "iterations": 57,
+        "return_bound": 31,
+        "value": 10623839798,
+        "maximum": 940347061443
+      }
+    },
+    "101011000": {
+      "anchor": "QDWDURBCC",
+      "left": "27GHH5",
+      "right": "800000",
+      "guard_sums": [
+        7,
+        2
+      ],
+      "excursion": "83G92507B920447885",
+      "graph": {
+        "vertices": 477774,
+        "edges": 1642714,
+        "iterations": 25,
+        "return_bound": 32,
+        "value": 139180243963,
+        "maximum": 904861400556
+      }
+    },
+    "1010111000": {
+      "anchor": "TDPCZWRADB",
+      "left": "2IIBIG",
+      "right": "51000000",
+      "guard_sums": [
+        1,
+        8
+      ],
+      "excursion": "5131350383379H03658992IG",
+      "graph": {
+        "vertices": 3874444,
+        "edges": 13311622,
+        "iterations": 30,
+        "return_bound": 39,
+        "value": 58896113674,
+        "maximum": 653095869737
+      }
+    },
+    "1011000": {
+      "anchor": "HAWJABD",
+      "left": "5CCCA",
+      "right": "000",
+      "guard_sums": [
+        8,
+        8
+      ],
+      "excursion": "021161622014333A",
+      "graph": {
+        "vertices": 27368,
+        "edges": 93364,
+        "iterations": 15,
+        "return_bound": 22,
+        "value": 100924432084,
+        "maximum": 702171288320
+      }
+    },
+    "10111000": {
+      "anchor": "ODOOYDDD",
+      "left": "0H92G4",
+      "right": "940000",
+      "guard_sums": [
+        0,
+        2
+      ],
+      "excursion": "569C2518304D9274",
+      "graph": {
+        "vertices": 239484,
+        "edges": 812798,
+        "iterations": 23,
+        "return_bound": 26,
+        "value": 41330453019,
+        "maximum": 780861958176
+      }
+    },
+    "11000": {
+      "anchor": "YVDBC",
+      "left": "0789",
+      "right": "4000",
+      "guard_sums": [
+        2,
+        5
+      ],
+      "excursion": "66D95789",
+      "graph": {
+        "vertices": 1204,
+        "edges": 3994,
+        "iterations": 10,
+        "return_bound": 13,
+        "value": 199075527379,
+        "maximum": 705738819592
+      }
+    },
+    "111000": {
+      "anchor": "PWHACC",
+      "left": "19HCE",
+      "right": "30000",
+      "guard_sums": [
+        8,
+        7
+      ],
+      "excursion": "29A54711883E",
+      "graph": {
+        "vertices": 12086,
+        "edges": 39846,
+        "iterations": 14,
+        "return_bound": 17,
+        "value": 433380727062,
+        "maximum": 981839721803
+      }
+    }
+  }
+}
