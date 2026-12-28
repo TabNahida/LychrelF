@@ -10,7 +10,7 @@ If the inserted word has $L$ symbols, the prediction is still step 7 and every a
 
 Delete the inserted block for a moment. Start with `1F70I0I0`. For all 128 high-carry choices the cut just after the first pair has the same seven codes, in the [notation for the step-seven proof](decimal-gap.md). The first six are `2 2 0 21 0 11`. The last code is zero. The first-pair sums at times 0 through 7 are `1 3 7 14 5 10 1 2`. Growth occurs on the fourth and sixth additions.
 
-Take the six codes as a vertex $s$. A directed edge consumes one further pair at all six times. Start its sum at some $a\in\{0,\ldots,18\}$. In one row write $x$ for the current sum and $b'$ for a trial high carry on the other side of the new column. Require the high carry to agree and form
+Take the six codes as a vertex $s$. A directed edge consumes one further pair at all six times. Start its sum at some $a\in\lbrace 0,\ldots,18\rbrace$. In one row write $x$ for the current sum and $b'$ for a trial high carry on the other side of the new column. Require the high carry to agree and form
 
 ```math
 b=\left\lfloor\frac{x+b'}{10}\right\rfloor,\quad

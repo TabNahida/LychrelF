@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 689 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 690 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (32)
+3. [证明与核查附录](#专题-3--证明与核查附录) (33)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -71,6 +71,7 @@
 | [随机十进制整数首次回文时间的下界](decimal-typical.zh-CN.md) | [A longer wait for random decimal inputs](decimal-typical.md) |
 | [十进制中，同一整数的多少个前驱还能再向前追溯？](decimal-ancestry.zh-CN.md) | [How many different decimal parents can have parents of their own?](decimal-ancestry.md) |
 | [十进制每个足够大的尺度都有大批根一步合流](decimal-roots.zh-CN.md) | [Many roots merge in one step at every large decimal scale](decimal-roots.md) |
+| [十进制任意轨道的一步合流下界，指数提高到 11/21](decimal-crowds.zh-CN.md) | [A stronger exponent for one-step mergers into any decimal orbit](decimal-crowds.md) |
 | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) |
 | [四进制起点 290 的 4194304 步核验](verified/appendix-290/README.zh-CN.md) | [Base four, seed 290, through 4,194,304 additions](verified/appendix-290/README.md) |
 | [带标记闭游走的精确矩阵秩](verified/appendix-atg/README.zh-CN.md) | [Exact matrix ranks for a marked closed walk](verified/appendix-atg/README.md) |

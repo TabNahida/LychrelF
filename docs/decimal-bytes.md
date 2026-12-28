@@ -6,7 +6,7 @@ The [196 computation](decimal-orbit.md) records the first unequal pair at each s
 
 ## 1. What passes through a group of four?
 
-Read in the direction of addition. Let $q_i$ be a sum of opposite digits, $0\le q_i\le18$. For a carry $e\in\{0,1\}$ into the first column, pack one sum per byte. In hexadecimal the threshold is `0x09090909`.
+Read in the direction of addition. Let $q_i$ be a sum of opposite digits, $0\le q_i\le18$. For a carry $e\in\lbrace 0,1\rbrace$ into the first column, pack one sum per byte. In hexadecimal the threshold is `0x09090909`.
 
 ```math
 W=q_0+256q_1+256^2q_2+256^3q_3,\qquad N=9(1+256+256^2+256^3).

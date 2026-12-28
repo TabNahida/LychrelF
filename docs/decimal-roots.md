@@ -4,6 +4,8 @@
 
 Pick any positive decimal integer $n$ and keep applying reverse-and-add $T$, continuing even after palindromes. Its orbit must repeatedly receive large families of new starting points. Each family consists entirely of **nonpalindromic roots**, meaning positive integers that are not palindromes and have no positive predecessor. All members of a family reach the **same** orbit term in one addition.
 
+[Counting active positions over many steps](decimal-crowds.md) raises the asymptotic power of $D$ in the exponent from $1/2$ to $11/21$. The explicit estimate below gives more roots for most computational sizes.
+
 ## 1. A family at every large scale
 
 Let $w(x)$ be the number of digits of $x$, and $k\ge0$ an integer. Choose an integer $D$ satisfying
@@ -39,7 +41,7 @@ In particular each of the four is Lychrel exactly when 196 is. The first 57 step
 
 Index opposite pairs from zero. A sum $q_i$ is *active* if $1\le q_i\le17$. The other two values, 0 and 18, fix both digits. Colour an input column by 0, 18 or active. Write $l_i,h_i$ for the two output digits produced by the same input sum, before allowing for a new leading digit.
 
-Two local implications drive the proof. They follow from the [ordinary column equations](../formal/DecimalStretches.lean). For adjacent input sums $a,b$ and boundary carries $u,v\in\{0,1\}$, the two low digits come from $a+10b+u$ and the two high digits from $10a+b+v$, taking only the last two digits of each. This also gives a quick exhaustive check with $19^2\cdot4=1444$ cases.
+Two local implications drive the proof. They follow from the [ordinary column equations](../formal/DecimalStretches.lean). For adjacent input sums $a,b$ and boundary carries $u,v\in\lbrace 0,1\rbrace$, the two low digits come from $a+10b+u$ and the two high digits from $10a+b+v$, taking only the last two digits of each. This also gives a quick exhaustive check with $19^2\cdot4=1444$ cases.
 
 * If the width stays the same and $l_i+h_i=l_{i+1}+h_{i+1}$ is 0 or 18, the two input columns belong to the same class.
 * If the width grows and $l_{i+1}+h_i$ is 0 or 18, the two input columns again belong to the same class. The first output sum cannot be extreme because the new leading digit is one.
@@ -50,7 +52,7 @@ If every block contains an active pair, select one from each. Otherwise take a b
 
 ## 4. Excluding both predecessor widths
 
-Within two further steps we can keep at least $r$ usable pairs and find an interior sum $q_p$ between 2 and 16. Indeed, until such a sum occurs, each chosen pair has sum 1 or 17. Its two output digits are both in $\{1,2\}$ or both in $\{7,8\}$ respectively. This preserves activity at its index. A level step immediately produces the desired sum. On growth, if the desired sum still fails to appear, two adjacent positions must have the same sum 1 or 17. The next step then suffices even if it grows. See the [two-step proof](../formal/DecimalSupply.lean).
+Within two further steps we can keep at least $r$ usable pairs and find an interior sum $q_p$ between 2 and 16. Indeed, until such a sum occurs, each chosen pair has sum 1 or 17. Its two output digits are both in $\lbrace 1,2\rbrace$ or both in $\lbrace 7,8\rbrace$ respectively. This preserves activity at its index. A level step immediately produces the desired sum. On growth, if the desired sum still fails to appear, two adjacent positions must have the same sum 1 or 17. The next step then suffices even if it grows. See the [two-step proof](../formal/DecimalSupply.lean).
 
 Write $A_i,B_i$ for the high and low digits in the new root. Choose the preceding low digit $B_{p-1}$ as 0 or 9, whichever permits its split. Put
 
