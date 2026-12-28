@@ -111,6 +111,8 @@ certify infinite avoidance.
 
 ## 4. What is known for all future steps of 196?
 
+**What the outer digits can prove.** If the first three sums are $7,18,7$, every middle avoids a palindrome for nine steps. The decimal integer `196196` shows that nine is optimal. [A table for the first four pairs](decimal-delay.md) gives the exact answer for every choice of sums. It also shows why choosing an independent carry at each step can give the wrong answer even with arbitrarily many extra pairs.
+
 Write $H(n,t)$ for the number of palindromes among the first $t$ decimal
 outputs and $g$ for the increase in digit count over the same steps.
 

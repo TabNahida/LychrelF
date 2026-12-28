@@ -22,6 +22,8 @@ The first split forbids a leading zero. Sum 18 forces two nines. The third split
 
 These are three verified choices of $k$. Neither minimality nor a general linear rule for all horizons is asserted.
 
+With no required zeros the earliest possible palindrome is at step 10. With one zero pair it is at step 14. Both are sharp over [every finite middle](decimal-delay.md).
+
 ## What is known at a cut
 
 Index the sums from zero, writing $q_i$ for the sum in the reference orbit of 196. Read the **whole** number in each direction, padding with zeros only after its full length. Initially this gives $7,18,7,0,0,\ldots$. At each step keep

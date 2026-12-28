@@ -1,0 +1,348 @@
+// For each prescribed outer sum word (one to four pairs), find the first
+// positive time attainable by any finite decimal completion.  A lower
+// bound and an actual completion must agree or the program fails.
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cstdint>
+#include <iostream>
+#include <map>
+#include <stdexcept>
+#include <string>
+#include <unordered_set>
+#include <utility>
+#include <vector>
+namespace {
+using namespace std;
+using U = unsigned int;
+const string alphabet = "0123456789ABCDEFGHI";
+int K;
+constexpr int horizon = 22;
+struct Arc {
+    int v, u;
+    bool same;
+};
+vector<Arc> edge[26][19];
+// The remaining block x of width m (leading zeros retained) changes to
+// x+reverse_m(x)+a*10^m+b, and its width increases by e.  The letters
+// encode e=0, a=0,-1 or e=1, a=-1,...,9. The low bit is b.
+int offset(int u) { return u < 4 ? -(u / 2) : u / 2 - 3; }
+int pack(bool e, int a, int b) { return (e ? 6 + 2 * a : -2 * a) + b; }
+struct Outer {
+    U next;
+    int u;
+    bool same;
+};
+// Both choices for the carry into the last prescribed high column.
+// h and l are the same sum word weighted in opposite directions.
+array<Outer, 2> outer(U id) {
+    int n = 1, h = 0, l = 0;
+    U w = id;
+    for (int j = 0; j < K; j++) {
+        int q = w % 19;
+        w /= 19;
+        h += q * n;
+        l = l * 10 + q;
+        n *= 10;
+    }
+    array<Outer, 2> out;
+    for (int b = 0; b < 2; b++) {
+        bool grow = h + b >= n;
+        int d = grow ? 10 : 1;
+        int y = (h + b) / d, x = l % n, t = n / 10;
+        int u = pack(grow, h - d * y, l / n);
+        bool same = true;
+        U z = 0;
+        for (int j = 0; j < K; j++) {
+            int high = y / t, low = x % 10;
+            if (high != low)
+                same = false;
+            z = 19 * z + high + low;
+            y %= t;
+            x /= 10;
+            t /= 10;
+        }
+        out[b] = {z, u, same};
+    }
+    return out;
+}
+// Try the empty center before a single digit.  Even with growth at every
+// step, at most 1+horizon decimal digits are needed, including padding.
+int center(const string &w) {
+    for (int j = -1; j < 10; j++) {
+        __int128 n = j < 0 ? 1 : 10;
+        __int128 a = max(j, 0);
+        bool ok = true;
+        for (unsigned char u : w) {
+            __int128 rev = 0, d = a;
+            for (__int128 p = 1; p < n; p *= 10)
+                rev = rev * 10 + d % 10, d /= 10;
+            __int128 y = a + rev + n * offset(u) + (u & 1);
+            if (u >= 4)
+                n *= 10;
+            if (y < 0 || y >= n) {
+                ok = false;
+                break;
+            }
+            a = y;
+        }
+        if (ok) {
+            __int128 rev = 0, d = a;
+            for (__int128 p = 1; p < n; p *= 10)
+                rev = rev * 10 + d % 10, d /= 10;
+            if (rev == a)
+                return j;
+        }
+    }
+    return -2;
+}
+// Peel one more pair. Its input sum q and low carry fix the low
+// output digit x. Each possible high digit y gives a residual offset
+// v=q+10*a-10^e*y for the interior and a new outer sum x+y.
+void setup() {
+    for (int u = 0; u < 26; u++) {
+        int a = offset(u), b = u & 1;
+        int d = u < 4 ? 1 : 10;
+        for (int q = 0; q <= 18; q++) {
+            int x = (q + b) % 10, c = (q + b) / 10;
+            for (int y = 0; y < 10; y++) {
+                int v = q + 10 * a - d * y;
+                if (v >= -1 && v < d)
+                    edge[u][q].push_back({x + y, pack(u >= 4, v, c), x == y});
+            }
+        }
+    }
+}
+string spelling(U z) {
+    string s;
+    for (int j = 0; j < K; j++)
+        s = alphabet[z % 19] + s, z /= 19;
+    return s;
+}
+// A lookahead set for the next pair: 19 sums, empty, or 10 central
+// digits.  Track a superset of all possible remaining centers as we
+// assemble a time word.  The last transition must match at both ends.
+struct Jump {
+    U next[30]{}, chunks[3][1024]{}, pal = 0;
+    void init(int u) {
+        for (int q = 0; q < 19; q++)
+            for (auto e : edge[u][q]) {
+                next[q] |= 1u << e.v;
+                if (e.same)
+                    pal |= 1u << q;
+            }
+        for (int j = -1; j < 10; j++) {
+            int t = j < 0 ? 1 : 10;
+            int v = 2 * max(0, j) + offset(u) * t + (u & 1);
+            if (u >= 4)
+                t *= 10;
+            if (v < 0 || v >= t)
+                continue;
+            int key = t == 1 ? 19 : t == 10 ? v + 20 : v / 10 + v % 10;
+            next[j + 20] = 1u << key;
+            if (t < 100 || v / 10 == v % 10)
+                pal |= 1u << (j + 20);
+        }
+        for (int i = 0; i < 3; i++)
+            for (int j = 1; j < 1024; j++) {
+                chunks[i][j] = chunks[i][j & (j - 1)] | next[10 * i + countr_zero((U)j)];
+            }
+    }
+    U operator()(U mask) {
+        return chunks[0][mask & 1023] | chunks[1][mask >> 10 & 1023] | chunks[2][mask >> 20];
+    }
+} jump[26];
+
+using Big = uint64_t;
+vector<unsigned char> dist;
+// Certified exclusion by a finite prefix.  state=2 leaves the high carry
+// free. Otherwise it fixes that carry to 0 or 1. A growing step may
+// impose the two-step constraint proved in docs/decimal-delay.md.
+bool fits(Big z, int n, int k, Big scale, int state) {
+    if (dist[z / scale] > n)
+        return false;
+    int q[11], lo[11], hi[12], l = 0;
+    hi[0] = 1;
+    for (int j = k; j-- > 0;)
+        q[j] = z % 19, z /= 19;
+    for (int j = 0; j < k; j++)
+        lo[j] = (q[j] + l) % 10, l = (q[j] + l) / 10;
+    for (int bit = 0; bit <= 1; bit++) {
+        if (state != 2 && state != bit)
+            continue;
+        int c = bit;
+        for (int j = k; j-- > 0;)
+            hi[j + 1] = (q[j] + c) % 10, c = (q[j] + c) / 10;
+        bool same = true;
+        Big y = 0;
+        for (int j = 0; j < k; j++) {
+            int t = hi[j + 1 - c];
+            same &= lo[j] == t;
+            y = 19 * y + lo[j] + t;
+        }
+        int flag = c && bit && !l && hi[k] == 0 ? 0 : c && !bit && l && hi[k] == 9 ? 1 : 2;
+        if (same || (n > 1 && fits(y, n - 1, k, scale, flag)))
+            return true;
+    }
+    return false;
+}
+// Split on one further initial sum at a time.  Stopping at depth nine
+// can only weaken the exclusion. A hit must still have a real witness.
+bool possible(Big z, int n, int k, Big scale) {
+    if (!fits(z, n, k, scale, 2))
+        return false;
+    if (k >= 9)
+        return true;
+    for (int a = 0; a < 19; a++)
+        if (possible(19 * z + a, n, k + 1, 19 * scale))
+            return true;
+    return false;
+}
+// Enumerate boundary histories that can end with matching outer digits.
+void getRoots(U v, int n, string &path, U reach, vector<string> &roots) {
+
+    if (dist[v] > n)
+        return;
+    for (auto e : outer(v)) {
+        if (n == 1 && (!e.same || !(jump[e.u].pal & reach)))
+            continue;
+        U nz = jump[e.u](reach);
+        if (!nz)
+            continue;
+        path.push_back(e.u);
+        if (n == 1)
+            roots.push_back(path);
+        else
+            getRoots(e.next, n - 1, path, nz, roots);
+        path.pop_back();
+    }
+}
+std::map<vector<string>, string> cache;
+// A breadth-first search with all possible histories as sources. At a
+// fixed depth first check all empty and one-digit centers, then extend
+// each history by one pair. Earlier visits dominate later visits.
+string solve(U v, int n) {
+    string path;
+    vector<string> roots;
+    getRoots(v, n, path, (1u << 30) - 1, roots);
+    if (auto a = cache.find(roots); a != cache.end())
+        return a->second;
+    unordered_set<string> seen;
+    vector<pair<string, string>> prev;
+    for (const auto &w : roots)
+        if (seen.insert(w).second)
+            prev.emplace_back(w, "");
+    size_t top = 0;
+    for (size_t base = 0; base < prev.size(); base = top) {
+        top = prev.size();
+        string answer;
+        for (size_t i = base; i < top; i++) {
+            int z = center(prev[i].first);
+            if (z == -1) {
+                answer = prev[i].second + "_";
+                break;
+            }
+            if (z >= 0 && answer.empty())
+                answer = prev[i].second + to_string(z);
+        }
+        if (!answer.empty()) {
+
+            if (roots.size() < 201)
+                return cache[roots] = answer;
+            return answer;
+        }
+        for (size_t step = base; step < top; step++) {
+            auto [w, path] = prev[step];
+            int m = w.size();
+            // mask[j] keeps sums admitting a chain to the last step.
+            U mask[horizon + 1] = {};
+            mask[m] = (1u << 19) - 1;
+            for (int j = m; j-- > 0;) {
+                int u = w[j];
+                for (int q = 0; q < 19; q++)
+                    for (auto e : edge[u][q])
+                        if ((e.same || j + 1 < m) && (mask[j + 1] >> e.v & 1))
+                            mask[j] |= 1u << q;
+                if (!mask[j])
+                    break;
+            }
+            string sub(m, 0);
+
+            auto dfs = [&](auto &&self, int head, int p, int q, U reach) -> void {
+                if (p == m) {
+                    if (seen.insert(sub).second) {
+                        prev.emplace_back(sub, path + alphabet[head]);
+                    }
+                    return;
+                }
+                int u = w[p];
+                for (auto e : edge[u][q])
+                    if ((e.same || p + 1 < m) && (mask[p + 1] >> e.v & 1)) {
+                        if (p + 1 == m && !(jump[e.u].pal & reach))
+                            continue;
+                        U nxt = jump[e.u](reach);
+                        if (!nxt)
+                            continue;
+                        sub[p] = e.u;
+                        self(self, head, p + 1, e.v, nxt);
+                    }
+            };
+            for (U bits = mask[0]; bits; bits &= bits - 1) {
+                int q = countr_zero(bits);
+                dfs(dfs, q, 0, q, (1u << 30) - 1);
+            }
+        }
+    }
+    throw runtime_error("no witness for " + spelling(v));
+}
+// Shortest time when the high carry may be chosen afresh every step.
+void init() {
+    setup();
+    for (int u = 0; u < 26; u++)
+        jump[u].init(u);
+    U n = 1;
+    for (int i = 0; i < K; i++)
+        n *= 19;
+    dist.resize(n, 255);
+    vector<U> todo;
+    for (U j = n / 19; j < n; j++) {
+        auto x = outer(j);
+        if (x[0].same || x[1].same)
+            dist[j] = 1;
+        else
+            todo.push_back(j);
+    }
+    for (int t = 2; !todo.empty() && t < 255; t++) {
+        U m = 0;
+        for (U j : todo) {
+            auto x = outer(j);
+            if (dist[x[0].next] < t || dist[x[1].next] < t)
+                dist[j] = t;
+            else
+                todo[m++] = j;
+        }
+        todo.resize(m);
+    }
+}
+} // namespace
+int main(int argc, char **argv) try {
+    if (argc != 2 || string(argv[1]).size() != 1 || argv[1][0] < '1' || argv[1][0] > '4')
+        throw invalid_argument("usage: decimal_delay PAIRS  (1..4)");
+    K = argv[1][0] - '0';
+    init();
+    for (U j = dist.size() / 19; j < dist.size(); j++) {
+        int h = dist[j];
+        for (; h <= horizon; h++)
+            if (possible(j, h, K, 1))
+                break;
+        if (h > horizon)
+            throw runtime_error("uncertified horizon");
+        string answer = solve(j, h);
+        cout << spelling(j) << " " << int(dist[j]) << " " << h << " " << answer << "\n";
+    }
+    if (!cout)
+        throw runtime_error("write error");
+} catch (const std::exception &e) {
+    std::cerr << e.what() << '\n';
+    return 1;
+}
