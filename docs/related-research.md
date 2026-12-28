@@ -238,6 +238,8 @@ One can also minimize the largest middle left unchecked over the entire sequence
 
 For a fixed comparison depth, [four returns](decimal-neutral.md) eleven steps apart require an initial middle of at least 25 digits once 58 pairs are watched. With twelve steps between comparisons and 71 pairs watched, the neutral type needs 19 digits. Both limits are attained for every greater depth as well.
 
+At the same fixed depth, a [fifth neutral return](decimal-fifth.md) at spacing twelve requires a middle of 25 digits. Two different prefix depths give the same 591 profiles and the same count of 329,455,106,538 starts.
+
 Adding a fifth eleven-step return costs at least five more digits. The [general bound](decimal-terminal.md) for $R\ge5$ is $r\ge4R+10$ at depths of at least 58. The method also bounds how often the inner sums can deviate from a particular eight-pair pattern.
 
 Do the sums and the digits really give different problems? At 71 pairs, a [160-digit integer](decimal-fixed.md) achieves nine twelve-step returns for sums, while the shortest literal match takes 161 digits.

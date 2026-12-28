@@ -19,7 +19,7 @@ namespace {
 using namespace std;
 using Wide = uint64_t;
 using Big = __uint128_t;
-constexpr int maxWidth = 25, maxRounds = 12;
+constexpr int maxWidth = 30, maxRounds = 12;
 void require(bool ok, const char *message) {
     if (!ok)
         throw runtime_error(message);
@@ -42,7 +42,7 @@ struct Counts {
 struct Test {
     array<unsigned short, 10000> flip{};
     Big ten[39];
-    Wide size[13];
+    Wide size[maxWidth / 2 + 1];
     vector<Path> paths;
     vector<pair<int, Wide>> prefixes;
     int depth, cap = 0;
@@ -53,7 +53,7 @@ struct Test {
         for (int i = 1; i <= 38; i++)
             ten[i] = 10 * ten[i - 1];
         size[0] = 1;
-        for (int i = 1; i <= 12; i++)
+        for (int i = 1; i <= maxWidth / 2; i++)
             size[i] = 19 * size[i - 1];
         map<int, int> index;
         Path p{};
@@ -303,7 +303,7 @@ struct Test {
 int main(int argc, char **argv) try {
     require(argc == 6 || argc == 8, "decimal_fixed MIN MAX FROM_ROUND DEPTH FILE [--cap M]");
     int lo = stoi(argv[1]), hi = stoi(argv[2]), k = stoi(argv[3]), d = stoi(argv[4]);
-    require(0 <= d && d <= 11 && 2 <= k && k <= maxRounds && 0 <= lo && lo <= hi && hi <= maxWidth,
+    require(0 <= d && d <= 14 && 2 <= k && k <= maxRounds && 0 <= lo && lo <= hi && hi <= maxWidth,
             "options");
     Test solver(d, argv[5]);
     if (argc == 8) {

@@ -16,6 +16,8 @@ Reverse the decimal digits of a positive integer and add, continuing through pal
 
 The [earlier minima](decimal-lifetime.md) at spacing eleven are 2, 6 and 15. At spacing twelve the first two neutral minima are 2 and 7. The [exterior classification](decimal-tracking.md) also permits a second type at spacing twelve. Its nine-pair cycle allows shorter middles. These are finite statements about matching ends.
 
+The [fifth neutral round](decimal-fifth.md) at spacing twelve raises the minimum from 19 to 25 digits.
+
 ## 2. Reconstruct an integer
 
 In the [table](../results/decimal_neutral.json) each entry in `cases` gives the phase, the string of pair sums, the single middle digit and the number of integers. Read `0` to `9` as usual and `A` to `I` as 10 to 18. Look up $(H,u,v,L)$ at that phase under `frames`. With $h$ the length of $H$, form the word below. Powers repeat one digit.

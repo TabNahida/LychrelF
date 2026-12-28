@@ -1,7 +1,6 @@
-// Twelve-step decimal returns, at fixed depth or with a cap on the
-// unchecked middle (--cap). Store 48 BCD digits per
-// thread for the first seven comparisons. Replay surviving profiles
-// with the ordinary single-digit routine on the host.
+// Twelve-step decimal returns with fixed depth or a cap on the unchecked
+// middle. A device thread holds 48 BCD digits. The host checks surviving
+// profiles digit by digit and finishes the remaining rounds.
 #include <cuda_runtime.h>
 #include <array>
 #include <algorithm>
@@ -18,8 +17,8 @@ namespace {
 using Digit = unsigned char;
 using Small = unsigned;
 using Wide = unsigned long long;
-constexpr int turns = 7, total_rounds = 12, width_limit = 25;
-static_assert(width_limit + 3 * turns < 48); // spare nibble for the carry
+constexpr int total_rounds = 12, width_limit = 30;
+static_assert(width_limit + 3 * 5 < 48); // at least five rounds plus a spare nibble
 constexpr Small capacity = 1 << 20;
 struct Path {
     int name, group;
@@ -31,7 +30,7 @@ struct Hit {
 };
 struct Stats {
     Small size;
-    Small frequency[turns + 1];
+    Small frequency[8];
 };
 using Clock = chrono::steady_clock;
 void require(bool a, const char *m) {
@@ -122,7 +121,7 @@ struct Packed {
             out |= Wide(at(i) + at(w - 1 - i)) << (5 * i);
         return out;
     }
-    template <int top, bool moving>
+    template <int top, bool moving, int turns>
     __device__ __forceinline__ bool part(const Small *table, int &slot, int &w, int &j, int &round,
                                          Wide &last, int cap) {
         do {
@@ -153,22 +152,22 @@ struct Packed {
         } while (w / 8 == top);
         return true;
     }
-    template <bool moving>
+    template <bool moving, int turns>
     __device__ __forceinline__ int rounds(const Small *table, int slot, int w, int cap) {
         Wide last = 0;
         int j = 0, r = 0;
-        if (w < 8 && !part<0, moving>(table, slot, w, j, r, last, cap))
+        if (w < 8 && !part<0, moving, turns>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 16 && !part<1, moving>(table, slot, w, j, r, last, cap))
+        if (w < 16 && !part<1, moving, turns>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 24 && !part<2, moving>(table, slot, w, j, r, last, cap))
+        if (w < 24 && !part<2, moving, turns>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 32 && !part<3, moving>(table, slot, w, j, r, last, cap))
+        if (w < 32 && !part<3, moving, turns>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 40 && !part<4, moving>(table, slot, w, j, r, last, cap))
+        if (w < 40 && !part<4, moving, turns>(table, slot, w, j, r, last, cap))
             return r;
         if (w < 48)
-            part<5, moving>(table, slot, w, j, r, last, cap);
+            part<5, moving, turns>(table, slot, w, j, r, last, cap);
         return r;
     }
 };
@@ -194,7 +193,7 @@ __global__ void tails(Head *out, Small n, Small start, int m, int k) {
         x.put(m / 2, code);
     out[slot] = {x, start + slot, 0};
 }
-template <bool moving>
+template <bool moving, int turns>
 __global__ void check_all(const Head *tails, Small n, int width, const Head *starts, Small idx,
                           const Small *data, Hit *hits, Stats *stats, int save, int cap) {
     Small a = blockIdx.x * blockDim.x + threadIdx.x;
@@ -207,7 +206,7 @@ __global__ void check_all(const Head *tails, Small n, int width, const Head *sta
 #pragma unroll
     for (int k = 0; k < 6; k++)
         v.d[k] = p.value.d[k] | z.value.d[k];
-    int r = v.rounds<moving>(data + 24 * (p.row >> 4), p.row & 15, width, cap);
+    int r = v.rounds<moving, turns>(data + 24 * (p.row >> 4), p.row & 15, width, cap);
     if (r >= 2) {
         Small mask = __match_any_sync(__activemask(), r);
         if ((threadIdx.x & 31) == __ffs(mask) - 1)
@@ -390,6 +389,16 @@ struct Solver {
         return r;
     }
     void search(int m, int threshold) {
+        // Spare nibble for a carry, even when the final width is reached.
+        if (m <= 26 && threshold > 6)
+            runPacked<7>(m, threshold);
+        else if (m <= 29 && threshold > 5)
+            runPacked<6>(m, threshold);
+        else
+            runPacked<5>(m, threshold);
+    }
+    template <int turns> void runPacked(int m, int threshold) {
+        require(m + 3 * turns < 48, "packed width");
         require(!cap || (15 <= m && m <= cap && cap <= m + 1), "cap or parity");
         auto start = Clock::now();
         require((!k || 2 * k + 2 <= m) && m <= width_limit, "width");
@@ -410,62 +419,76 @@ struct Solver {
             prefixes.push_back({x, encoded, Small(base * 16 + 2 * (i - base))});
         }
         require(prefixes.size() < (1ull << 32) - 65536, "prefix count");
-        Device<Head> starts(prefixes.size());
-        starts.write(prefixes.data(), prefixes.size());
+        constexpr size_t chunk = 1ull << 23;
+        Device<Head> starts(min(chunk, prefixes.size()));
         Wide size = power(m / 2 - k, 19) * (m % 2 ? 10 : 1);
         require(size < (1ull << 32) - capacity, "tail count");
+        require(prefixes.size() <= UINT64_MAX / size, "search too large");
         vector<Hit> hits;
         Wide checked = 0, count[total_rounds + 1]{};
         auto elapsed = [&]() { return chrono::duration<double>(Clock::now() - start).count(); };
-        for (Small off = 0; off < size; off += capacity) {
-            Small n = min<Wide>(capacity, size - off);
-            tails<<<(n + 127) / 128, 128>>>(tail.p, n, off, m, k);
-            gpu(cudaGetLastError());
-            Small batch =
-                min(65535u, (save < turns && !(cap && save >= 4) ? capacity : (1u << 25)) / n);
-            for (Small i = 0; i < prefixes.size(); i += batch) {
-                Small number = min(batch, Small(prefixes.size()) - i);
-                gpu(cudaMemset(stats.p, 0, sizeof(Stats)));
-                dim3 grid((n + 127) / 128, number);
-                if (cap)
-                    check_all<true><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p, queue.p,
-                                                   stats.p, save, cap);
-                else
-                    check_all<false><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p, queue.p,
-                                                    stats.p, save, 0);
+        for (size_t first = 0; first < prefixes.size(); first += chunk) {
+            Small limit = min(chunk, prefixes.size() - first);
+            starts.write(prefixes.data() + first, limit);
+            for (Small off = 0; off < size; off += capacity) {
+                Small n = min<Wide>(capacity, size - off);
+                tails<<<(n + 127) / 128, 128>>>(tail.p, n, off, m, k);
                 gpu(cudaGetLastError());
-                Stats z;
-                gpu(cudaMemcpy(&z, stats.p, sizeof(Stats), cudaMemcpyDeviceToHost));
-                Small expected = 0;
-                for (int j = save; j <= turns; j++)
-                    expected += z.frequency[j];
-                require(z.size == expected && z.size <= capacity, "hit count");
-                Wide total = 0;
-                for (int j = turns; j >= 2; j--) {
-                    total += z.frequency[j];
-                    count[j] += total;
-                }
-                if (z.size) {
-                    hits.resize(z.size);
-                    gpu(cudaMemcpy(hits.data(), queue.p, z.size * sizeof(Hit),
-                                   cudaMemcpyDeviceToHost));
-                    for (auto hit : hits) {
-                        auto &v = prefixes.at(hit.prefix);
-                        Wide code = v.index + power(k, 19) * hit.index;
-                        int row = int(v.row >> 4) + (v.row & 15) / 2;
-                        int r = test(m, row, code);
-                        require(hit.rounds == Small(min(turns, r)) && r >= save,
-                                "continuation replay");
-                        for (int s = turns + 1; s <= r; s++)
-                            ++count[s];
-                        if (r >= threshold)
-                            cout << "F " << m << " " << paths[row].name << " " << code << " " << r
-                                 << "\n";
+                // A full batch usually returns few hits. If it exceeds the
+                // queue, retry that same range in smaller batches. Neither
+                // counters nor output are committed before this succeeds.
+                Small batch = min(65535u, (1u << 25) / n);
+                for (Small i = 0; i < limit;) {
+                    Small number = min(batch, limit - i);
+                    gpu(cudaMemset(stats.p, 0, sizeof(Stats)));
+                    dim3 grid((n + 127) / 128, number);
+                    if (cap)
+                        check_all<true, turns><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p,
+                                                              queue.p, stats.p, save, cap);
+                    else
+                        check_all<false, turns><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p,
+                                                               queue.p, stats.p, save, 0);
+                    gpu(cudaGetLastError());
+                    Stats z;
+                    gpu(cudaMemcpy(&z, stats.p, sizeof(Stats), cudaMemcpyDeviceToHost));
+                    Small expected = 0;
+                    for (int j = save; j <= turns; j++)
+                        expected += z.frequency[j];
+                    require(z.size == expected, "hit count");
+                    if (z.size > capacity) {
+                        require(number > 1, "queue too small for one prefix");
+                        batch = number / 2;
+                        continue;
                     }
+                    Wide total = 0;
+                    for (int j = turns; j >= 2; j--) {
+                        total += z.frequency[j];
+                        count[j] += total;
+                    }
+                    if (z.size) {
+                        hits.resize(z.size);
+                        gpu(cudaMemcpy(hits.data(), queue.p, z.size * sizeof(Hit),
+                                       cudaMemcpyDeviceToHost));
+                        for (auto hit : hits) {
+                            auto &v = prefixes.at(first + hit.prefix);
+                            Wide code = v.index + power(k, 19) * hit.index;
+                            int row = int(v.row >> 4) + (v.row & 15) / 2;
+                            int r = test(m, row, code);
+                            require(hit.rounds == Small(min(turns, r)) && r >= save,
+                                    "continuation replay");
+                            for (int s = turns + 1; s <= r; s++)
+                                ++count[s];
+                            if (r >= threshold)
+                                cout << "F " << m << " " << paths[row].name << " " << code << " "
+                                     << r << "\n";
+                        }
+                    }
+                    i += number;
+                    checked += Wide(n) * number;
+                    if ((checked % (1ull << 32)) < Wide(n) * number)
+                        cerr << m << " " << checked << " " << count[turns] << " " << elapsed()
+                             << endl;
                 }
-                checked += Wide(n) * number;
-                if ((checked % (1ull << 32)) < Wide(n) * number)
-                    cerr << m << " " << checked << " " << count[turns] << " " << elapsed() << endl;
             }
         }
         require(checked == size * prefixes.size(), "missed trial");
@@ -480,7 +503,7 @@ struct Solver {
 int main(int argc, char **argv) try {
     require(argc == 6 || argc == 8, "cuda_fixed MIN MAX FROM_ROUND DEPTH FILE [--cap M]");
     int lo = stoi(argv[1]), hi = stoi(argv[2]), k = stoi(argv[3]), d = stoi(argv[4]);
-    require(d >= 0 && d <= 11 && k >= 2 && k <= total_rounds && 0 <= lo && lo <= hi &&
+    require(d >= 0 && d <= 14 && k >= 2 && k <= total_rounds && 0 <= lo && lo <= hi &&
                 hi <= width_limit,
             "args");
     gpu(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));
