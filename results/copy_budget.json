@@ -1,0 +1,71 @@
+{
+  "upper": {
+    "raw_states": 2345778,
+    "raw_edges": 9383112,
+    "classes": [
+      25,
+      28
+    ],
+    "outer_edges": 62,
+    "middle_edges": 203,
+    "inequalities": 6462,
+    "maximum": 10,
+    "maximum_196": 7
+  },
+  "lower": {
+    "reference": [
+      8,
+      39,
+      20
+    ],
+    "center": [
+      10,
+      25,
+      18
+    ],
+    "examples": [
+      {
+        "steps": 10,
+        "outer_digits": 60,
+        "middle_digits": 60,
+        "last_insufficient_padding": 5,
+        "digits": 190
+      },
+      {
+        "steps": 20,
+        "outer_digits": 120,
+        "middle_digits": 120,
+        "last_insufficient_padding": 11,
+        "digits": 382
+      },
+      {
+        "steps": 30,
+        "outer_digits": 180,
+        "middle_digits": 180,
+        "last_insufficient_padding": 17,
+        "digits": 574
+      },
+      {
+        "steps": 40,
+        "outer_digits": 240,
+        "middle_digits": 240,
+        "last_insufficient_padding": 23,
+        "digits": 766
+      },
+      {
+        "steps": 100,
+        "outer_digits": 600,
+        "middle_digits": 600,
+        "last_insufficient_padding": 59,
+        "digits": 1918
+      },
+      {
+        "steps": 160,
+        "outer_digits": 960,
+        "middle_digits": 960,
+        "last_insufficient_padding": 95,
+        "digits": 3070
+      }
+    ]
+  }
+}

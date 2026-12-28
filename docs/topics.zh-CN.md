@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 657 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 658 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -15,7 +15,7 @@
 3. [证明与核查附录](#专题-3--证明与核查附录) (20)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
-6. [张量秩与熵](#专题-6--张量秩与熵) (10)
+6. [张量秩与熵](#专题-6--张量秩与熵) (11)
 7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (63)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
@@ -183,6 +183,7 @@
 | 简体中文 | English |
 |---|---|
 | [在时限内检测回文，需要多少内存？](guarded-comparison.zh-CN.md) | [Memory needed to detect a palindrome within a time limit](guarded-comparison.md) |
+| [两端的副本保持同步需要多少个零？](copy-budget.zh-CN.md) | [How many zeros keep two copies in step?](copy-budget.md) |
 | [有限自动机能识别利克瑞尔数吗？](lychrel-intersection.zh-CN.md) | [Can a finite automaton recognize Lychrel numbers?](lychrel-intersection.md) |
 | [一族利克瑞尔数起点的算术张量几何](atg-carry-cuts.zh-CN.md) | [Arithmetic tensor geometry of a family of ordinary Lychrel seeds](atg-carry-cuts.md) |
 | [数位对字母表下典型进位切分的熵](atg-digit-entropy.zh-CN.md) | [Entropy of a typical carry cut in the digit-pair alphabet](atg-digit-entropy.md) |

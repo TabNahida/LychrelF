@@ -105,6 +105,8 @@ sharper row, including the 1,000-digit example.
 
 ## 3. A construction for all bases
 
+In decimal, the [exact universal rate](copy-budget.md) improves the padding in the copying argument below to $\lfloor(3t+10)/5\rfloor$ zeros per side for $t$ steps.
+
 There is a useful extension of [copying a finite trajectory](verified/appendix-lift/README.md).
 Suppose the two ends of a longer word are both exact copies of a
 positive number $x$, in the same left-to-right order. Next to the
