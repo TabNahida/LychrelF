@@ -8,6 +8,8 @@ The [extension to 54 pairs](decimal-watch.md) gives all sharp constants below 58
 
 A [fourth return](decimal-neutral.md) at spacing eleven requires a middle of at least 25 digits at every depth from 58. The same calculation gives the exact three- and four-round minima at spacing twelve for the neutral exterior.
 
+The [last four returns](decimal-terminal.md) constrain all earlier ones. At spacing eleven and depth at least 58, $R\ge4$ implies $r\ge4R+9$, with equality possible only at $R=4$.
+
 ## 1. How long can the ends agree?
 
 Let $T$ add the decimal reversal, continuing through palindromes. Write the initial positive integer as $P X Q$, where both ends have length $d$ and the middle $X$ has length $r$. At each of the times $p,2p,\ldots,Rp$ require the same first and last $d$ digits as at time zero. A weaker test keeps only the $d$ opposite sums, in order from the outside. The comparison depth stays fixed as the number grows. Everything between the ends may change.

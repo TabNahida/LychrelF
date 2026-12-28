@@ -243,6 +243,52 @@ struct Solver {
         throw std::runtime_error("partition has not proved the requested slope");
     }
 
+    // Incoming excess indexed by the starting phase. If a step removes
+    // at least l digits, its charge minus the drop in width is at most
+    // fee - period*l. A transition to an internal node permits every
+    // extension of its known prefix. Unreachable entries stay at missing.
+    void incoming() {
+        for (int i = 0; i < period; i++) {
+            for (auto *z : leaves[i])
+                z->score.fill(missing);
+            for (auto *z : inside[i])
+                z->score.fill(missing);
+            roots[i].score[i] = 0;
+        }
+        for (int pass = 0; pass < 200; ++pass) {
+            bool changed = false;
+            auto transfer = [&](const Node *src, Node *dst, int delta) {
+                for (int s = 0; s < period; s++) {
+                    int v = src->score[s];
+                    if (v > missing && dst->score[s] < v + delta) {
+                        dst->score[s] = v + delta;
+                        changed = true;
+                    }
+                }
+            };
+            for (int i = 0; i < period; i++) {
+                // 'inside' is postorder, so distribute from the top down.
+                for (auto j = inside[i].rbegin(); j != inside[i].rend(); ++j)
+                    for (auto &child : (*j)->child)
+                        transfer(*j, &child, 0);
+                for (auto *z : leaves[i])
+                    for (auto [dest, loss] : z->arcs)
+                        transfer(z, dest, z->fee - period * loss);
+            }
+            if (!changed) {
+                for (int i = 0; i < period; i++)
+                    for (auto z : leaves[i]) {
+                        std::cout << i << " " << spell(z->prefix);
+                        for (int j = 0; j < period; j++)
+                            std::cout << " " << z->score[j];
+                        std::cout << "\n";
+                    }
+                return;
+            }
+        }
+        throw std::runtime_error("incoming iteration limit");
+    }
+
     // Optional finite search. Reject a prefix only if every possible next
     // prefix already violates a certified bound or cannot take another step.
     bool possible(int i, const Sums &q, int m, int steps, int budget) {
@@ -289,7 +335,7 @@ struct Solver {
 int main(int argc, char **argv) try {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
-    require(argc == 3 || argc == 5, "decimal_lifetime PERIOD BONUS [WIDTH ROUNDS]");
+    require(3 <= argc && argc <= 5, "decimal_lifetime PERIOD BONUS [WIDTH ROUNDS | incoming]");
     int p = std::stoi(argv[1]), extra = std::stoi(argv[2]);
     require((p == 11 || p == 12) && ((extra == 11 && p == 11) || extra == 0), "unknown case");
     Solver solver(p, extra);
@@ -297,7 +343,10 @@ int main(int argc, char **argv) try {
     solver.solve();
     if (argc == 3)
         solver.print();
-    else {
+    else if (argc == 4) {
+        require(string(argv[3]) == "incoming", "invalid potential request");
+        solver.incoming();
+    } else {
         int m = std::stoi(argv[3]), rounds = std::stoi(argv[4]);
         require(extra == 0 && m >= 2 && m <= 30 && rounds >= 1 && rounds <= 12, "bad query");
         Sums q;
