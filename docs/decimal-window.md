@@ -33,6 +33,10 @@ local bound below from that point gives
 11H(196,t)+9975\le t\quad(t\ge10000).
 ```
 
+The [longer check](decimal-orbit.md) rules out the first 10,000,701
+steps. Applying the general inequality after this prefix gives
+$11H(196,t)\le\max(0,t-10000598)$.
+
 In particular $11H(196,t)<t$ for every positive $t$. This does not
 exclude a first palindrome. The question whether 196 is a Lychrel
 number remains open.
