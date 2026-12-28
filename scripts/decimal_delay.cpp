@@ -1,10 +1,11 @@
-// For each prescribed outer sum word (one to five pairs), find the first
+// For each prescribed outer sum word (one to six pairs), find the first
 // positive time attainable by any finite decimal completion.  A lower
 // bound and an actual completion must agree or the program fails.
 #include <algorithm>
 #include <array>
 #include <bit>
 #include <cstdint>
+#include <fstream>
 #include <iostream>
 #include <map>
 #include <random>
@@ -19,7 +20,7 @@ using namespace std;
 using U = unsigned int;
 const string alphabet = "0123456789ABCDEFGHI";
 int K;
-constexpr int horizon = 30;
+constexpr int horizon = 39;
 struct Arc {
     int v, u;
     bool same;
@@ -71,6 +72,9 @@ array<Outer, 2> outer(U id) {
 // Try the empty center before a single digit.  Even with growth at every
 // step, at most 1+horizon decimal digits are needed, including padding.
 int center(const string &w) {
+    // A center that grows to at most 37 digits fits with its temporary offsets.
+    if (w.size() > 36 && count_if(w.begin(), w.end(), [](int c) { return c >= 4; }) > 36)
+        throw runtime_error("center too wide for the shortcut");
     for (int j = -1; j < 10; j++) {
         __int128 n = j < 0 ? 1 : 10;
         __int128 a = max(j, 0);
@@ -156,12 +160,12 @@ struct Jump {
 } jump[26];
 
 using Big = uint64_t;
-vector<unsigned char> dist;
+vector<unsigned char> dist, dist7;
 // Certified exclusion by a finite prefix.  state=2 leaves the high carry
 // free. Otherwise it fixes that carry to 0 or 1. A growing step may
 // impose the two-step constraint proved in docs/decimal-delay.md.
 template <class Descend> bool branch(Big z, int k, int n, int state, Descend descend) {
-    int q[12], lo[12], hi[13], l = 0;
+    int q[14], lo[14], hi[15], l = 0;
     hi[0] = 1;
     for (int j = k; j-- > 0;)
         q[j] = z % 19, z /= 19;
@@ -208,7 +212,8 @@ bool possible(Big z, int n, int k, Big scale) {
 // witness. Large searches of middle histories are used only if the short
 // direct search below fails.
 struct Probe {
-    static constexpr int last = 12;
+    static constexpr int last = 14;
+    int depth = 12;
     struct Memo {
         Big key = 0;
         uint8_t ruledOut = 0, possible = 255;
@@ -220,7 +225,9 @@ struct Probe {
     bool match(Big word, int k, int n, int state) {
         if (dist[word / scale[k]] > n)
             return false;
-        Big key = (word * 16 + k) * 3 + state;
+        if (k >= 7 && !dist7.empty() && dist7[word / (scale[k] / 19)] > n)
+            return false;
+        Big key = (word + 2 * scale[k] * dist.size()) * 3 + state;
         Memo &slot = cache[(key * UINT64_C(0x9e3779b97f4a7c15)) >> (64 - 23)];
         Memo a = slot.key == key ? slot : Memo{key};
         if (a.ruledOut >= n)
@@ -239,7 +246,7 @@ struct Probe {
     bool live(Big word, int k, int n) {
         if (!match(word, k, n, 2))
             return false;
-        if (k == last)
+        if (k == depth)
             return true;
         for (int a = 0; a < 19; a++)
             if (live(19 * word + a, k + 1, n))
@@ -251,8 +258,8 @@ struct Probe {
     Wide ten[39]{};
     int flip[10000]{};
     Probe() {
-        scale[5] = 1;
-        for (int j = 6; j <= last; j++)
+        scale[K] = 1;
+        for (int j = K + 1; j <= last; j++)
             scale[j] = 19 * scale[j - 1];
         ten[0] = 1;
         for (int j = 1; j <= 38; j++)
@@ -322,7 +329,7 @@ struct Probe {
         if (find(v, 5, n, 9, budget, s))
             return s;
         budget = 4000;
-        if (find(v, 5, n, last, budget, s))
+        if (find(v, 5, n, 12, budget, s))
             return s;
         return {};
     }
@@ -355,7 +362,10 @@ std::map<vector<string>, string> cache;
 // A breadth-first search with all possible histories as sources. At a
 // fixed depth first check all empty and one-digit centers, then extend
 // each history by one pair. Earlier visits dominate later visits.
-string solve(U v, int n, size_t width = 0, U rngSeed = 0) {
+string solve(U v, int n, size_t width = 0, U rngSeed = 0, bool *exhausted = nullptr) {
+    bool clipped = false;
+    if (exhausted)
+        *exhausted = false;
     string path;
     vector<string> roots;
     getRoots(v, n, path, (1u << 30) - 1, roots);
@@ -377,13 +387,14 @@ string solve(U v, int n, size_t width = 0, U rngSeed = 0) {
     for (size_t base = 0; base < prev.size(); base = top) {
         top = prev.size();
         if (width && top - base > width) {
+            clipped = true;
             for (size_t i = base; i < base + width; i++)
                 swap(prev[i], prev[i + gen() % (top - i)]);
             top = base + width;
             prev.resize(top);
         }
-        if (width && (++level > 100 || seen.size() > 3000000))
-            break;
+        if (width && (++level > (K == 6 ? 340 : 100) || seen.size() > (K == 6 ? 4500000 : 3000000)))
+            return {};
         string answer;
         for (size_t i = base; i < top; i++) {
             int z = center(prev[i].first);
@@ -396,7 +407,7 @@ string solve(U v, int n, size_t width = 0, U rngSeed = 0) {
         }
         if (!answer.empty()) {
 
-            if (roots.size() < 201)
+            if (roots.size() < (K == 6 ? 15000 : 201))
                 return cache[roots] = answer;
             return answer;
         }
@@ -442,6 +453,8 @@ string solve(U v, int n, size_t width = 0, U rngSeed = 0) {
             }
         }
     }
+    if (exhausted)
+        *exhausted = !clipped;
     if (width)
         return {};
     throw runtime_error("no witness for " + spelling(v));
@@ -475,8 +488,158 @@ void init() {
         todo.resize(m);
     }
 }
+// Stages for six pairs. Each pass is a stream of "word d h middle".
+// A question mark means the time is only a lower bound. The cached
+// distances speed up searches. The separate audit reads no cache.
+constexpr U six = 19 * 19 * 19 * 19 * 19 * 19;
+vector<unsigned char> labels(int pairs) {
+    K = pairs;
+    U size = pairs == 6 ? six : 19 * six;
+    vector<array<U, 2>> next(size);
+    vector<unsigned char> d(size, 255);
+    vector<U> active;
+    active.reserve(size - size / 19);
+    for (U j = size / 19; j < size; ++j) {
+        auto [a, b] = outer(j);
+        if (a.same || b.same)
+            d[j] = 1;
+        else {
+            next[j] = {a.next, b.next};
+            active.push_back(j);
+        }
+    }
+    for (int t = 1; !active.empty(); ++t) {
+        U n = 0;
+        for (U v : active) {
+            auto [a, b] = next[v];
+            if (min(d[a], d[b]) <= t)
+                d[v] = t + 1;
+            else
+                active[n++] = v;
+        }
+        if (n == active.size() || t >= 254)
+            throw runtime_error("infinite free distance");
+        active.resize(n);
+    }
+    return d;
+}
+void prepare(const char *file) {
+    ofstream cacheFile(file, ios::binary);
+    if (!cacheFile)
+        throw runtime_error("distance file");
+    for (int k : {6, 7}) {
+        auto v = labels(k);
+        cacheFile.write(reinterpret_cast<const char *>(v.data()), v.size());
+    }
+    cacheFile.close();
+    if (!cacheFile)
+        throw runtime_error("writing distance file");
+}
+
+string sixWitness(Probe &p, U v, int &t) {
+    // First try actual short middles. The thresholds affect only how
+    // soon we switch to finding a witness by stripping outer pairs.
+    for (; t <= 39; t++) {
+        if (!p.live(v, 6, t))
+            continue;
+        string ans;
+        int budget = 300;
+        if (p.find(v, 6, t, 12, budget, ans))
+            return ans;
+        bool exhausted = false;
+        ans = solve(v, t, 55, 119, &exhausted);
+        if (!ans.empty())
+            return ans;
+        if (exhausted)
+            continue;
+        budget = 1000;
+        if (p.find(v, 6, t, 14, budget, ans))
+            return ans;
+        for (auto [w, seed] :
+             {pair{180, 207}, pair{850, 400}, pair{1300, 727}, pair{2100, 717}, pair{4800, 556},
+              pair{3102, 3126}, pair{18000, 531}, pair{75000, 210}}) {
+            ans = solve(v, t, w, seed, &exhausted);
+            if (!ans.empty())
+                return ans;
+            if (exhausted)
+                break;
+        }
+        if (!exhausted)
+            throw runtime_error("inconclusive witness search for " + spelling(v));
+    }
+    throw runtime_error("time exceeds 39 for " + spelling(v));
+}
+void sixRun(const string &mode, const char *file) {
+    if (mode == "prepare")
+        return prepare(file);
+    if (mode != "plan" && mode != "refine" && mode != "finish")
+        throw invalid_argument("decimal_delay 6 prepare|plan|refine|finish CACHE");
+    ifstream stream(file, ios::binary);
+    auto read = [&](vector<unsigned char> &v, U n) {
+        v.resize(n);
+        if (!stream.read(reinterpret_cast<char *>(v.data()), n))
+            throw runtime_error("truncated distance file");
+    };
+    read(dist, six);
+    read(dist7, 19 * six);
+    if (stream.peek() != EOF)
+        throw runtime_error("trailing distance data");
+    if (mode == "plan") {
+        for (U i = six / 19; i < six; i++) {
+            auto first = dist7.begin() + 19 * i;
+            int t = *min_element(first, first + 19);
+            if (t < dist[i] || t > 39)
+                throw runtime_error("bad distance");
+            cout << spelling(i) << " " << int(dist[i]) << " " << t << " ?\n";
+        }
+        return;
+    }
+    if (mode == "finish") {
+        setup();
+        for (int u = 0; u < 26; u++)
+            jump[u].init(u);
+    }
+    Probe p;
+    p.depth = mode == "refine" ? 12 : 14;
+    string w, z;
+    int d, t;
+    while (cin >> w) {
+        if (!(cin >> d >> t >> z) || w.size() != 6 || w.front() == '0' || d < 1 || t < d || t > 39)
+            throw runtime_error("invalid comparison row");
+        U v = 0;
+        for (char c : w) {
+            auto j = alphabet.find(c);
+            if (j == string::npos)
+                throw runtime_error("pair sum");
+            v = v * 19 + U(j);
+        }
+        if (d != dist[v])
+            throw runtime_error("free label");
+        if (z == "?") {
+            if (mode == "refine") {
+                while (t <= 39 && !p.live(v, 6, t))
+                    ++t;
+                if (t > 39)
+                    throw runtime_error("bound exceeds 39");
+            } else
+                z = sixWitness(p, v, t);
+        }
+        cout << w << " " << d << " " << t << " " << z << "\n";
+    }
+    if (!cin.eof())
+        throw runtime_error("input");
+}
 } // namespace
 int main(int argc, char **argv) try {
+    if (argc == 4 && string(argv[1]) == "6") {
+        ios::sync_with_stdio(false);
+        cin.tie(nullptr);
+        K = 6;
+        sixRun(argv[2], argv[3]);
+        if (!cout.flush())
+            throw runtime_error("write error");
+        return 0;
+    }
     if (argc != 2 || string(argv[1]).size() != 1 || argv[1][0] < '1' || argv[1][0] > '5')
         throw invalid_argument("usage: decimal_delay PAIRS  (1..5)");
     K = argv[1][0] - '0';
