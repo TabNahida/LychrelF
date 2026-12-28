@@ -1,0 +1,65 @@
+[
+  {
+    "zeros": 16667,
+    "steps": 100000,
+    "limit": 4096,
+    "reference_width": 41490,
+    "fixed_pairs": 73,
+    "tail_states": 135808034,
+    "sum_of_lengths": 856619,
+    "cuts": {
+      "bytes": 800000,
+      "sha256": "f51cea3c6bb74f87997b9feac4b2846c3b17187309d805fdc40871ef34e81a20"
+    },
+    "transcript_sha256": "8c80d6543b133d753c90680beba6ceaf35879750cec4dca9cedcc5ca080f19a6",
+    "max_agreement": 28,
+    "continuation": {
+      "initial_pairs": 73,
+      "steps": 99,
+      "final_pairs": 1,
+      "max_agreement": 7
+    }
+  },
+  {
+    "zeros": 166667,
+    "steps": 1000000,
+    "limit": 4096,
+    "reference_width": 414302,
+    "fixed_pairs": 934,
+    "tail_states": 1369666032,
+    "sum_of_lengths": 8578260,
+    "cuts": {
+      "bytes": 8000000,
+      "sha256": "cffa6bf19fcb4032bbff0000e877963d4a31c041a7b1fafb39f7bc267d74f356"
+    },
+    "transcript_sha256": "14784e81ec54034d2b23ce2ad9959db22f27ab0c39f416f39384dd33bd1e64e7",
+    "max_agreement": 30,
+    "continuation": {
+      "initial_pairs": 934,
+      "steps": 1327,
+      "final_pairs": 4,
+      "max_agreement": 14
+    }
+  },
+  {
+    "zeros": 1666667,
+    "steps": 10000000,
+    "limit": 6144,
+    "reference_width": 4139969,
+    "fixed_pairs": 13833,
+    "tail_states": 19401041810,
+    "sum_of_lengths": 89293566,
+    "cuts": {
+      "bytes": 80000000,
+      "sha256": "4be03928665f67b01f056e682786225ee56067c6b2ba14fac21acc8e0b8369fe"
+    },
+    "transcript_sha256": "3274084f40d240c62171b378081733396c4ffe8d9281f5e548551ffdbba7656f",
+    "max_agreement": 40,
+    "continuation": {
+      "initial_pairs": 13833,
+      "steps": 19558,
+      "final_pairs": 8,
+      "max_agreement": 20
+    }
+  }
+]

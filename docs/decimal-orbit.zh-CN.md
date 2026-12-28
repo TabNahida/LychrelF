@@ -29,6 +29,8 @@
 11H(196,t)\le\max(0,t-10000598).
 ```
 
+改用 13,833 对数字可以[再保证 19,558 步](decimal-guard.zh-CN.md)，相应常数提高到 $10019455$。
+
 ## 复核方法
 
 [CPU 程序](../scripts/decimal_orbit.cpp)在支持 AVX2 时以[每组 32 位](../scripts/decimal_add.hpp)计算，也可逐位运行。[CUDA 程序](../scripts/cuda_orbit.cu)沿进位的反方向越过连续的和 9，独立求出每个位置的进位。各次相加依次执行。同一次相加中的许多位可以在显卡上并行计算。

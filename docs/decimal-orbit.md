@@ -29,6 +29,8 @@ Let $H(n,t)$ count palindromes at steps 1 through $t$. Apply the [universal boun
 11H(196,t)\le\max(0,t-10000598).
 ```
 
+Using 13,833 pairs instead gives [19,558 further steps](decimal-guard.md) and improves the constant to $10019455$.
+
 ## Reproduction
 
 The [CPU program](../scripts/decimal_orbit.cpp) uses [blocks of 32 digits](../scripts/decimal_add.hpp) with AVX2 where available, with a scalar fallback. The [CUDA program](../scripts/cuda_orbit.cu) determines each incoming carry by looking backwards past sums of nine. The launch order is sequential across additions. Each GPU launch processes many digits of one addition in parallel.
