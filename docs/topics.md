@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 663 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 664 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -15,7 +15,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 3. [Verification appendices](#topic-3--verification-appendices) (24)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
-6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (11)
+6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
 7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (64)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
@@ -188,6 +188,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 |---|---|
 | [Memory needed to detect a palindrome within a time limit](guarded-comparison.md) | [在时限内检测回文，需要多少内存？](guarded-comparison.zh-CN.md) |
 | [How many zeros keep two copies in step?](copy-budget.md) | [两端的副本保持同步需要多少个零？](copy-budget.zh-CN.md) |
+| [Copying the full orbit of 196 through ten million steps](decimal-copy.md) | [完整复制 196 的一千万步轨道](decimal-copy.zh-CN.md) |
 | [Can a finite automaton recognize Lychrel numbers?](lychrel-intersection.md) | [有限自动机能识别利克瑞尔数吗？](lychrel-intersection.zh-CN.md) |
 | [Arithmetic tensor geometry of a family of ordinary Lychrel seeds](atg-carry-cuts.md) | [一族利克瑞尔数起点的算术张量几何](atg-carry-cuts.zh-CN.md) |
 | [Entropy of a typical carry cut in the digit-pair alphabet](atg-digit-entropy.md) | [数位对字母表下典型进位切分的熵](atg-digit-entropy.zh-CN.md) |

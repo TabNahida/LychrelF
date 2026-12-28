@@ -19,6 +19,8 @@ More zeros always meet the same guarantee. Each time the reference is asymmetric
 
 **Optimal universal rate.** If $\lfloor (at+c)/b\rfloor$ works for every $x$ and every $t$, for nonnegative integers $a,b,c$ with $b>0$, then $5a\ge3b$. With $a=3$ and $b=5$ one must have $c\ge10$. This only asserts optimality among those formulas. Already at $t=1$ a single zero per side suffices.
 
+For 196 the [recorded growth sequence](decimal-copy.md) lowers the sufficient padding for ten million steps from 6,000,001 to **5,376,822** zeros on each side.
+
 ## 1. When is a zero needed?
 
 At one step let $w$ be the current reference width and $k$ the remaining padding. Number the outside pairs from zero. The first pair beyond the zeros has index $i=w+k$. Let $e$ be the extra leading digit of the reference sum (zero if absent), and $h$ the carry from pair $i$ toward the high copy. Both are bits.
