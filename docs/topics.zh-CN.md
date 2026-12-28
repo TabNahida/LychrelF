@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 684 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 686 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (27)
+3. [证明与核查附录](#专题-3--证明与核查附录) (29)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -65,6 +65,8 @@
 | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) |
 | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) | [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) |
 | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) |
+| [第七步的回文误报可以任意早](decimal-gap.zh-CN.md) | [A false palindrome at step seven can be arbitrarily early](decimal-gap.md) |
+| [保留第七步误报的十进制数字块有多少](decimal-gap-blocks.zh-CN.md) | [Counting decimal blocks that preserve the step-seven error](decimal-gap-blocks.md) |
 | [十进制中，同一整数的多少个前驱还能再向前追溯？](decimal-ancestry.zh-CN.md) | [How many different decimal parents can have parents of their own?](decimal-ancestry.md) |
 | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) |
 | [四进制起点 290 的 4194304 步核验](verified/appendix-290/README.zh-CN.md) | [Base four, seed 290, through 4,194,304 additions](verified/appendix-290/README.md) |
