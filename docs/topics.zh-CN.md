@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 666 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 667 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (66)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (67)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -237,6 +237,7 @@
 | [用一个中央数位达到两种间距界](uniform-examples.zh-CN.md) | [One central digit attains both spacing bounds](uniform-examples.md) |
 | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) | [A sharp end-match threshold in base seven](seven-matches.md) |
 | [十进制首尾重合的 21145 对精确阈值](decimal-depth.zh-CN.md) | [A 21,145-pair threshold for decimal end matches](decimal-depth.md) |
+| [十进制前 52 步首尾重现的精确上限](decimal-exterior.zh-CN.md) | [Sharp decimal end matches through 52 steps](decimal-exterior.md) |
 | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) |
 | [十进制回文的 28 对精确判据](decimal-palindrome.zh-CN.md) | [A sharp 28-pair test for decimal palindromes](decimal-palindrome.md) |
 | [十进制 27 对反例的全部位数](decimal-spacing.zh-CN.md) | [All widths of the 27-pair decimal exception](decimal-spacing.md) |

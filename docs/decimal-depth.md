@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** A 42,340-digit integer returns to its first and last **21,144 digits** after 34 reverse-and-add steps. Its middle grows from 52 to 66 digits. This is the longest possible match among all the waiting times through 47 that have a finite bound.
 
+The [complete table through step 52](decimal-exterior.md) gives each spacing its own sharp bound and also covers overlapping digits.
+
 ## 1. The precise statement
 
 Let $T$ denote ordinary decimal reverse-and-add, continued even after a palindrome. Write $q_j$ for the sum of the two digits at distance $j$ from opposite ends, starting at $j=0$. Use positive inputs of at least $2d$ digits. Fix $1\le p\le47$ and $d\ge21145$. The following are equivalent.

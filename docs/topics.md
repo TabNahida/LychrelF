@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 666 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 667 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (66)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (67)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -237,6 +237,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [One central digit attains both spacing bounds](uniform-examples.md) | [用一个中央数位达到两种间距界](uniform-examples.zh-CN.md) |
 | [A sharp end-match threshold in base seven](seven-matches.md) | [七进制首尾重合的精确阈值](seven-matches.zh-CN.md) |
 | [A 21,145-pair threshold for decimal end matches](decimal-depth.md) | [十进制首尾重合的 21145 对精确阈值](decimal-depth.zh-CN.md) |
+| [Sharp decimal end matches through 52 steps](decimal-exterior.md) | [十进制前 52 步首尾重现的精确上限](decimal-exterior.zh-CN.md) |
 | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) |
 | [A sharp 28-pair test for decimal palindromes](decimal-palindrome.md) | [十进制回文的 28 对精确判据](decimal-palindrome.zh-CN.md) |
 | [All widths of the 27-pair decimal exception](decimal-spacing.md) | [十进制 27 对反例的全部位数](decimal-spacing.zh-CN.md) |
