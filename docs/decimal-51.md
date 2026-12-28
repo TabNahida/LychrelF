@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** At 51 decimal additions a number can pass through a palindrome and recover its first and last **28 digits**. Every starting width from **67** works. Requiring a 29th pair to return rules out every palindrome in the interval for all spacings through 60. The same cutoff holds for matches of sums.
 
+The [62-step classification](decimal-four.md) extends the 29-pair cutoff through step 61. Through step 64 the sharp cutoff rises to 38 pairs.
+
 ## 1. The sharp test
 
 Continue decimal reverse-and-add $T$ even at palindromes. For each $j$ starting at zero let $q_j$ be the sum of the digits at distance $j$ from the two ends. Compare a positive $x$ of at least $d$ digits with its image after $p$ additions. Overlap is allowed.

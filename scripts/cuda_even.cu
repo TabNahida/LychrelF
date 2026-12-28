@@ -204,6 +204,10 @@ struct Frontier : Scan<State> {
         require(right.size() <= 65536, "tail count");
         tailD.copy(right.data(), right.size());
         for (int b = 1; b <= 18; b++) {
+            // The two shortest alternating cycles have large descendant
+            // sets at period 64. Give each starting sum its own batch.
+            if (p == 64 && b >= 6)
+                dispatch();
             digit[0] = b;
             list(1, 1);
         }

@@ -13,14 +13,53 @@ struct Trace : Automaton {
     vector<Total> widths;
     Trace(string s, int d) : p(s.size()), depth(d), bits(move(s)), widths(d + 1) {}
 
+    // With no specified terminal words, retain every rotation that
+    // admits two more rows. Neither row has to close. On the first
+    // row the suffix sets only test that some final sum is possible.
+    Total opened = 0, tested = 0;
+    bool twice(const string &w) {
+        States suffix;
+        Mask start = left(w, sums, suffix);
+        if (!start)
+            return false;
+        ++opened;
+        auto next = [&](auto &&self, int i, int q, Mask live) -> bool {
+            require(++tested <= 3000000000ull, "open cap, no decision");
+            for (auto [r, u] : arc[int(w[i])][q]) {
+                if (!(suffix[i + 1] >> r & 1))
+                    continue;
+                Mask possible = step(dest[int(u)], live);
+                if (possible && (i + 1 == p || self(self, i + 1, r, possible)))
+                    return true;
+            }
+            return false;
+        };
+        for (; start; start &= start - 1)
+            if (next(next, 0, countr_zero(start), sums))
+                return true;
+        return false;
+    }
     void emit(const string &row, bool equal) {
-        if (!wanted.contains(row))
+        Total positions = 0;
+        if (wanted.empty()) {
+            string rotated = row;
+            for (int i = 0; i < p; ++i) {
+                if (twice(rotated))
+                    positions |= Total(1) << i;
+                rotate(rotated.begin(), rotated.begin() + 1, rotated.end());
+            }
+            if (!positions)
+                return;
+        } else if (!wanted.contains(row))
             return;
         require(++hits <= 500000, "too many matches");
         string label = row;
         for (int i = 0; i < p; i++)
             label[i] = char('a' + row[i] - 4 * (bits[i] - '0'));
-        cout << "F " << label << " " << half << " " << int(equal) << "\n";
+        cout << "F " << label << " " << half << " " << int(equal);
+        if (wanted.empty())
+            cout << " " << positions;
+        cout << "\n";
     }
 
     void visit(const string &w, int layer, bool equal) {
@@ -68,6 +107,8 @@ struct Trace : Automaton {
         for (char c : bits)
             row += char(c == '1' ? 6 : 0);
         visit(row, 0, true);
+        if (wanted.empty())
+            cout << "O " << opened << " " << tested << "\n";
         cout << "L";
         for (auto x : widths)
             cout << " " << x;
@@ -80,7 +121,7 @@ int main() try {
     string s, w;
     int d, n;
     require(cin >> s >> d >> n && s.size() >= 2 && s.size() <= maxTime &&
-                s.find_first_not_of("01") == string::npos && 1 <= d && d <= 64 && 1 <= n &&
+                s.find_first_not_of("01") == string::npos && 1 <= d && d <= 64 && 0 <= n &&
                 n <= 500000,
             "header");
     Trace t(s, d);

@@ -277,24 +277,24 @@ def pairs(cases, record):
         yield a, b
 
 
-def overlaps(cases, outside):
+def overlaps(cases, outside, depth=28):
     tested, distinct = 0, set()
-    for (_, _, j), (a, b) in zip(cases, outside, strict=True):
+    for (s, _, j), (a, b) in zip(cases, outside, strict=True):
         q = dp.sums(a, b)
-        for k in range(28):
+        for k in range(depth):
             tail = q[k:]
             if tail != tail[::-1] or len(tail) % 2 and tail[len(tail)//2] % 2:
                 continue
             # One representative suffices from the first addition on.
             # For a mark at zero each sum is even, so this split is equal.
-            n = 28+k
+            n = depth+k
             left = "".join(str((u+1)//2) for u in q[:n//2])
             right = "".join(str(u//2) for u in reversed(q[:n//2]))
             x = left+(str(q[n//2]//2) if n % 2 else "")+right
-            check(len(x) == n and x[0] != "0" and dp.sums(x[:28], x[-28:]) == q,
+            check(len(x) == n and x[0] != "0" and dp.sums(x[:depth], x[-depth:]) == q,
                   "overlap profile")
-            seq = dp.iterate(x, 51)
-            check(seq[j] != seq[j][::-1] or dp.sums(seq[-1][:28], seq[-1][-28:]) != q,
+            seq = dp.iterate(x, len(s))
+            check(seq[j] != seq[j][::-1] or dp.sums(seq[-1][:depth], seq[-1][-depth:]) != q,
                   "overlapping solution")
             tested += 1
             distinct.add((j, x))
@@ -339,16 +339,18 @@ def middles(cases, folder, cuda):
     return hits
 
 
-def population(cases, outside, hits):
+def population(cases, outside, hits, depth=28, period=51, expected=None):
     """Count disjoint profiles once, including all admissible digit splits."""
+    if expected is None:
+        expected = {(67, 12): 87, (67, 13): 53, (67, 14): 24, (68, 34): 2, (67, 34): 1}
     profiles = set()
     trajectories = defaultdict(list)
     marks = Counter()
     totals = {}
     for case, n, words in hits:
-        check(0 <= case < len(cases) and n in (11, 12) and words, "unexpected hit")
+        check(0 <= case < len(cases) and (2*depth+n, cases[case][2]) in expected and words, "unexpected hit")
         s, w, j = cases[case]
-        check(0 < j < 51, "expected an interior visit")
+        check(0 < j < period, "expected an interior visit")
         a, b = outside[case]
         for word in words:
             q, _ = decode(word, j, n)
@@ -362,16 +364,16 @@ def population(cases, outside, hits):
             profiles.add(profile)
             left, right, sums = dp.least_and_count(whole, True)
             y = left+z+right
-            seq = dp.iterate(x, 51)
+            seq = dp.iterate(x, period)
             check([t for t, v in enumerate(seq) if v == v[::-1]] == [j], "palindrome visit")
             check(dp.iterate(y, 1)[1] == seq[1], "first image")
-            check(seq[-1][:28] == a and seq[-1][-28:] == b and
-                  int(x[28])+int(x[-29]) != int(seq[-1][28])+int(seq[-1][-29]), "digit return")
+            check(seq[-1][:depth] == a and seq[-1][-depth:] == b and
+                  int(x[depth])+int(x[-depth-1]) != int(seq[-1][depth])+int(seq[-1][-depth-1]), "digit return")
             check("".join(str(len(t)-len(v)) for v, t in zip(seq, seq[1:])) == s, "schedule")
-            # Verify every cut offset independently using the two 28-digit blocks.
+            # Verify every cut offset independently using both outer blocks.
             for u, v, bit, (offset, carry) in zip(seq[:-1], seq[1:], s, dp.unpack(s, w), strict=True):
-                check(int(u[:28])+int(u[-28:][::-1]) == 10**int(bit)*int(v[:28])+offset and
-                      int(u[-28:])+int(u[:28][::-1]) == int(v[-28:])+carry*10**28,
+                check(int(u[:depth])+int(u[-depth:][::-1]) == 10**int(bit)*int(v[:depth])+offset and
+                      int(u[-depth:])+int(u[:depth][::-1]) == int(v[-depth:])+carry*10**depth,
                       "boundary equation")
             size = len(x)
             trajectories[size].append((seq[1], seq[j], seq[-1]))
@@ -381,10 +383,9 @@ def population(cases, outside, hits):
             group["sums"] += sums
             group["least_digits"] = min(group["least_digits"], x)
             group["least_sums"] = min(group["least_sums"], y)
-    check(marks == {(67, 12): 87, (67, 13): 53, (67, 14): 24, (67, 34): 1, (68, 34): 2},
-          "unexpected distribution")
+    check(marks == expected, "unexpected distribution")
     counts = []
-    for size in (67, 68):
+    for size in sorted({k[0] for k in marks}):
         groups = [dict(mark=j, profiles=marks[m, j], **totals[m, j])
                   for m, j in sorted(totals) if m == size]
         distinct = [len(set(v[i] for v in trajectories[size])) for i in range(3)]

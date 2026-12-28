@@ -172,7 +172,9 @@ __global__ void grow(const State *input, State *output, Output *status, U length
         int i = 0;
         for (;;) {
             while (i < p) {
-                if (++work > 2097152) {
+                // One 64-step marked alternating cut has an unusually large fan-out.
+                constexpr U bound = is_same_v<State, Marked> ? (1u << 28) : (1u << 21);
+                if (++work > bound) {
                     atomicExch(&status->fail, j + 1);
                     return;
                 }
