@@ -113,6 +113,8 @@ certify infinite avoidance.
 
 **What the outer digits can prove.** If the first three sums are $7,18,7$, every middle avoids a palindrome for nine steps. The decimal integer `196196` shows that nine is optimal. [A table for the first four pairs](decimal-delay.md) gives the exact answer for every choice of sums. It also shows why choosing an independent carry at each step can give the wrong answer even with arbitrarily many extra pairs.
 
+[With five pairs](decimal-quints.md) the maximum rises from 22 to **30**. There are 99,451 inputs where the free carry model predicts a hit too early. The greatest discrepancy is 22 additions.
+
 Write $H(n,t)$ for the number of palindromes among the first $t$ decimal
 outputs and $g$ for the increase in digit count over the same steps.
 

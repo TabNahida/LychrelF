@@ -6,6 +6,8 @@ Consider the decimal starts `196196` and `393494`. Their outer sums, read inward
 
 This is a limit on what the ends alone can establish. It gives no palindrome time for 196 itself. See the [longer zero buffers](decimal-guard.md) for a different guarantee for those inputs.
 
+The [five-pair sequel](decimal-quints.md) gives the next complete table, with a maximum of 30 and four sharp examples checked by Lean.
+
 ## 1. A minimum for every sum word
 
 Let $q_i$ be the sum of the digits at distance $i$ from opposite ends, starting at zero. Fix $q=(q_0,\ldots,q_{k-1})$ and allow any positive starting integer with at least $2k$ digits and these sums. The first sum ranges from 1 to 18, the others from 0 to 18. Minimize the first **positive** palindrome time over these starts and call the result $h(q)$. The middle may be empty, even or odd in length, and may start or end in zero.

@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 681 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 682 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (25)
+3. [Verification appendices](#topic-3--verification-appendices) (26)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -63,6 +63,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [The first ten million additions from 196 and 701 forced steps](decimal-orbit.md) | [196 的前一千万次反转相加及随后必然无回文的 701 步](decimal-orbit.zh-CN.md) |
 | [An arbitrary middle with the first ten million mismatches of 196](decimal-guard.md) | [中部任意，前一千万步的首个差异位置与 196 相同](decimal-guard.zh-CN.md) |
 | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) |
+| [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) |
 | [How many different decimal parents can have parents of their own?](decimal-ancestry.md) | [十进制中，同一整数的多少个前驱还能再向前追溯？](decimal-ancestry.zh-CN.md) |
 | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) |
 | [Base four, seed 290, through 4,194,304 additions](verified/appendix-290/README.md) | [四进制起点 290 的 4194304 步核验](verified/appendix-290/README.zh-CN.md) |

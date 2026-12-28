@@ -1,4 +1,4 @@
-// For each prescribed outer sum word (one to four pairs), find the first
+// For each prescribed outer sum word (one to five pairs), find the first
 // positive time attainable by any finite decimal completion.  A lower
 // bound and an actual completion must agree or the program fails.
 #include <algorithm>
@@ -7,6 +7,8 @@
 #include <cstdint>
 #include <iostream>
 #include <map>
+#include <random>
+#include <memory>
 #include <stdexcept>
 #include <string>
 #include <unordered_set>
@@ -17,7 +19,7 @@ using namespace std;
 using U = unsigned int;
 const string alphabet = "0123456789ABCDEFGHI";
 int K;
-constexpr int horizon = 22;
+constexpr int horizon = 30;
 struct Arc {
     int v, u;
     bool same;
@@ -158,10 +160,8 @@ vector<unsigned char> dist;
 // Certified exclusion by a finite prefix.  state=2 leaves the high carry
 // free. Otherwise it fixes that carry to 0 or 1. A growing step may
 // impose the two-step constraint proved in docs/decimal-delay.md.
-bool fits(Big z, int n, int k, Big scale, int state) {
-    if (dist[z / scale] > n)
-        return false;
-    int q[11], lo[11], hi[12], l = 0;
+template <class Descend> bool branch(Big z, int k, int n, int state, Descend descend) {
+    int q[12], lo[12], hi[13], l = 0;
     hi[0] = 1;
     for (int j = k; j-- > 0;)
         q[j] = z % 19, z /= 19;
@@ -181,10 +181,15 @@ bool fits(Big z, int n, int k, Big scale, int state) {
             y = 19 * y + lo[j] + t;
         }
         int flag = c && bit && !l && hi[k] == 0 ? 0 : c && !bit && l && hi[k] == 9 ? 1 : 2;
-        if (same || (n > 1 && fits(y, n - 1, k, scale, flag)))
+        if (same || (n > 1 && descend(y, flag)))
             return true;
     }
     return false;
+}
+bool fits(Big z, int n, int k, Big scale, int state) {
+    if (dist[z / scale] > n)
+        return false;
+    return branch(z, k, n, state, [&](Big y, int flag) { return fits(y, n - 1, k, scale, flag); });
 }
 // Split on one further initial sum at a time.  Stopping at depth nine
 // can only weaken the exclusion. A hit must still have a real witness.
@@ -198,12 +203,141 @@ bool possible(Big z, int n, int k, Big scale) {
             return true;
     return false;
 }
+// Extra search for five prescribed pairs. The two carry constraints and
+// splitting are necessary conditions only. Always finish with a finite
+// witness. Large searches of middle histories are used only if the short
+// direct search below fails.
+struct Probe {
+    static constexpr int last = 12;
+    struct Memo {
+        Big key = 0;
+        uint8_t ruledOut = 0, possible = 255;
+    };
+    vector<Memo> cache = vector<Memo>(1u << 23);
+    Big scale[last + 1]{};
+    // Memoize bounds on the first matching step. Values 0 and 1 fix the
+    // next high carry. Value 2 permits either. A hash collision is a miss.
+    bool match(Big word, int k, int n, int state) {
+        if (dist[word / scale[k]] > n)
+            return false;
+        Big key = (word * 16 + k) * 3 + state;
+        Memo &slot = cache[(key * UINT64_C(0x9e3779b97f4a7c15)) >> (64 - 23)];
+        Memo a = slot.key == key ? slot : Memo{key};
+        if (a.ruledOut >= n)
+            return false;
+        if (a.possible <= n)
+            return true;
+        bool ok =
+            branch(word, k, n, state, [&](Big y, int flag) { return match(y, k, n - 1, flag); });
+        if (ok)
+            a.possible = n;
+        else
+            a.ruledOut = n;
+        slot = a;
+        return ok;
+    }
+    bool live(Big word, int k, int n) {
+        if (!match(word, k, n, 2))
+            return false;
+        if (k == last)
+            return true;
+        for (int a = 0; a < 19; a++)
+            if (live(19 * word + a, k + 1, n))
+                return true;
+        return false;
+    }
+
+    using Wide = __uint128_t;
+    Wide ten[39]{};
+    int flip[10000]{};
+    Probe() {
+        scale[5] = 1;
+        for (int j = 6; j <= last; j++)
+            scale[j] = 19 * scale[j - 1];
+        ten[0] = 1;
+        for (int j = 1; j <= 38; j++)
+            ten[j] = ten[j - 1] * 10;
+        for (int j = 0; j < 10000; j++)
+            flip[j] = flip[j / 10] / 10 + j % 10 * 1000;
+    }
+    Wide reverseDigits(Wide v) const {
+        Wide y = 0;
+        while (v >= 10000) {
+            y = 10000 * y + flip[v % 10000];
+            v /= 10000;
+        }
+        if (v >= 1000)
+            return y * 10000 + flip[v];
+        if (v >= 100)
+            return y * 1000 + flip[v] / 10;
+        if (v >= 10)
+            return y * 100 + flip[v] / 100;
+        return y * 10 + v;
+    }
+    // This is just a witness finder. Test both parities, with the empty
+    // center followed by digits 0..9. If the number gets too large for
+    // the shortcut, the general search is still available.
+    bool literal(Big word, int k, int t, string &s) {
+        Wide lo = 0, hi = 0;
+        for (int i = 0; i < k; i++) {
+            int a = word % 19;
+            word /= 19;
+            lo = lo * 10 + a;
+            hi += ten[i] * a;
+        }
+        for (int z = -1; z <= 9; z++) {
+            Wide y = lo + hi * ten[k + (z >= 0)] + ten[k] * (2 * max(0, z));
+            for (int j = 1; j <= t && y < ten[38]; j++) {
+                Wide r = reverseDigits(y);
+                if (y == r) {
+                    if (j != t)
+                        throw runtime_error("wrong lower bound");
+                    s += z < 0 ? '_' : char('0' + z);
+                    return true;
+                }
+                y += r;
+            }
+        }
+        return false;
+    }
+    bool find(Big v, int k, int n, int depth, int &budget, string &s) {
+        if (!match(v, k, n, 2))
+            return false;
+        --budget;
+        if (literal(v, k, n, s))
+            return true;
+        if (k < depth) {
+            for (int a = 0; a < 19 && budget; a++) {
+                s += alphabet[a];
+                if (find(19 * v + a, k + 1, n, depth, budget, s))
+                    return true;
+                s.pop_back();
+            }
+        }
+        return false;
+    }
+    string shortCenter(U v, int n) {
+        string s;
+        int budget = 200;
+        if (find(v, 5, n, 9, budget, s))
+            return s;
+        budget = 4000;
+        if (find(v, 5, n, last, budget, s))
+            return s;
+        return {};
+    }
+};
+
 // Enumerate boundary histories that can end with matching outer digits.
 void getRoots(U v, int n, string &path, U reach, vector<string> &roots) {
 
     if (dist[v] > n)
         return;
-    for (auto e : outer(v)) {
+    auto moves = outer(v);
+    for (int i = 0; i < 2; i++) {
+        auto e = moves[i];
+        if (i && moves[0].next == e.next && moves[0].u == e.u && moves[0].same == e.same)
+            continue;
         if (n == 1 && (!e.same || !(jump[e.u].pal & reach)))
             continue;
         U nz = jump[e.u](reach);
@@ -221,10 +355,14 @@ std::map<vector<string>, string> cache;
 // A breadth-first search with all possible histories as sources. At a
 // fixed depth first check all empty and one-digit centers, then extend
 // each history by one pair. Earlier visits dominate later visits.
-string solve(U v, int n) {
+string solve(U v, int n, size_t width = 0, U rngSeed = 0) {
     string path;
     vector<string> roots;
     getRoots(v, n, path, (1u << 30) - 1, roots);
+    if (width) {
+        sort(roots.begin(), roots.end());
+        roots.erase(unique(roots.begin(), roots.end()), roots.end());
+    }
     if (auto a = cache.find(roots); a != cache.end())
         return a->second;
     unordered_set<string> seen;
@@ -232,9 +370,20 @@ string solve(U v, int n) {
     for (const auto &w : roots)
         if (seen.insert(w).second)
             prev.emplace_back(w, "");
-    size_t top = 0;
+    // A bounded frontier only selects witnesses. Nothing is inferred
+    // from a failed trial. The lower proof uses all possible carries.
+    mt19937 gen(rngSeed);
+    size_t top = 0, level = 0;
     for (size_t base = 0; base < prev.size(); base = top) {
         top = prev.size();
+        if (width && top - base > width) {
+            for (size_t i = base; i < base + width; i++)
+                swap(prev[i], prev[i + gen() % (top - i)]);
+            top = base + width;
+            prev.resize(top);
+        }
+        if (width && (++level > 100 || seen.size() > 3000000))
+            break;
         string answer;
         for (size_t i = base; i < top; i++) {
             int z = center(prev[i].first);
@@ -293,6 +442,8 @@ string solve(U v, int n) {
             }
         }
     }
+    if (width)
+        return {};
     throw runtime_error("no witness for " + spelling(v));
 }
 // Shortest time when the high carry may be chosen afresh every step.
@@ -326,18 +477,43 @@ void init() {
 }
 } // namespace
 int main(int argc, char **argv) try {
-    if (argc != 2 || string(argv[1]).size() != 1 || argv[1][0] < '1' || argv[1][0] > '4')
-        throw invalid_argument("usage: decimal_delay PAIRS  (1..4)");
+    if (argc != 2 || string(argv[1]).size() != 1 || argv[1][0] < '1' || argv[1][0] > '5')
+        throw invalid_argument("usage: decimal_delay PAIRS  (1..5)");
     K = argv[1][0] - '0';
     init();
+    auto probe = K == 5 ? make_unique<Probe>() : nullptr;
     for (U j = dist.size() / 19; j < dist.size(); j++) {
         int h = dist[j];
-        for (; h <= horizon; h++)
-            if (possible(j, h, K, 1))
-                break;
-        if (h > horizon)
-            throw runtime_error("uncertified horizon");
-        string answer = solve(j, h);
+        string answer;
+        if (probe) {
+            // If a witness already attains the free lower bound there
+            // is no need to test any deeper exclusions for this row.
+            answer = probe->shortCenter(j, h);
+            if (answer.empty()) {
+                while (h <= horizon && !probe->live(j, K, h))
+                    ++h;
+                if (h > horizon)
+                    throw runtime_error("uncertified horizon");
+                if (h != dist[j])
+                    answer = probe->shortCenter(j, h);
+                if (answer.empty()) {
+                    for (U width : {500u, 3500u, 10000u, 24000u}) {
+                        answer = solve(j, h, width, 116 + width);
+                        if (!answer.empty())
+                            break;
+                    }
+                }
+                if (answer.empty())
+                    throw runtime_error("no witness for " + spelling(j));
+            }
+        } else {
+            for (; h <= 22; h++)
+                if (possible(j, h, K, 1))
+                    break;
+            if (h > 22)
+                throw runtime_error("uncertified horizon");
+            answer = solve(j, h);
+        }
         cout << spelling(j) << " " << int(dist[j]) << " " << h << " " << answer << "\n";
     }
     if (!cout)

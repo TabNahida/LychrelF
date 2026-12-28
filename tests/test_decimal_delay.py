@@ -52,7 +52,7 @@ class DecimalDelay(unittest.TestCase):
     def test_native_search(self):
         text = "".join(d.db.run("decimal_delay", k) for k in (1, 2, 3))
         self.assertEqual(text.splitlines(), self.rows[:18+342+6498])
-        for k in (0, 5, "2x"):
+        for k in (0, 6, "2x"):
             with self.assertRaises(ValueError):
                 d.db.run("decimal_delay", k)
 
