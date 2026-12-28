@@ -100,7 +100,7 @@ After pruning and deduplication, 899 initial cuts lead to **101,510** distinct m
 
 The [51 starting values](../results/decimal_exterior_seeds.txt) include references to the existing 434- and 21,144-pair examples. [Lean](../formal/DecimalExterior.lean) proves the orbit, agreement and absence of palindromes for each, reusing [the 34-step proof](../formal/DecimalRecord.lean). [Both kernels](../results/decimal_exterior_lean.json) check the exports. Python also checks the first mismatched pair and the gain bits. The upper bounds use exhaustive computation and the arguments above.
 
-The first command uses the saved data and the standard library. The second adds [proof replay](verified/README.md). The native check repeats the last layers on the CPU. Only the last two commands need CUDA. The full scan allocates 6 GiB for its two frontiers plus device overhead.
+The first command uses the saved data and the standard library. The second adds [proof replay](verified/README.md). The native check repeats the last layers on the CPU. Only the last two commands need CUDA. By default, the two frontiers occupy 6 GiB plus device overhead. Adding `--capacity 16777216` reduces the frontier allocation to 2 GiB. The full run has also been checked at this capacity.
 
 ```sh
 python3 -B -I scripts/decimal_exterior.py

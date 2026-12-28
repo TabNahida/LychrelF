@@ -100,7 +100,7 @@ H(9,1)\ O(0,c), \qquad H(-1,0)\ O(-1,c).
 
 [51 个起点](../results/decimal_exterior_seeds.txt)中，434 对和 21144 对的实例直接引用已有文件。[Lean](../formal/DecimalExterior.lean) 对每个实例证明迭代终值、首尾重现和全程非回文，其中沿用 [34 步证明](../formal/DecimalRecord.lean)。导出的证明由[两个内核](../results/decimal_exterior_lean.json)检查。Python 另查第一对不同的数位及增位串。上界依据穷举计算和上述论证。
 
-第一条命令只用已存数据和标准库，第二条增加[证明复检](verified/README.zh-CN.md)。原生复核用 CPU 重算最后几层。只有最后两条需要 CUDA。完整搜索的两组前沿共占 6 GiB 显存，此外还需设备运行开销。
+第一条命令只用已存数据和标准库，第二条增加[证明复检](verified/README.zh-CN.md)。原生复核用 CPU 重算最后几层。只有最后两条需要 CUDA。两组前沿默认共占 6 GiB 显存，此外还有设备运行开销。加上 `--capacity 16777216` 可将前沿显存降为 2 GiB。这个配置也已完整复验。
 
 ```sh
 python3 -B -I scripts/decimal_exterior.py

@@ -19,7 +19,7 @@ private theorem pad_value (k : Nat) : value (pad k) = 0 := zeros _ _ rfl
 
 private theorem pad_length (k : Nat) : (pad k).length = k := by simp [pad]
 
-private theorem duplicate (n k x : Nat) (hn : 0 < n) (hk : n ≤ k)
+theorem duplicate (n k x : Nat) (hn : 0 < n) (hk : n ≤ k)
     (lo : 10^(n-1) ≤ x) (hi : x < 10^n) :
     let d := fun y => (digits (by decide : 1 < 10) y).reverse
     d (twin k x) = d x ++ pad (k-n) ++ d x ∧
@@ -51,7 +51,7 @@ theorem orbit_add (x a b : Nat) :
   | zero => rfl
   | succ b ih => exact congrArg (fun z => z + Ordinary.rev 10 z) ih
 
-private theorem commute {k x y : Nat} {ns : List Nat}
+theorem commute {k x y : Nat} {ns : List Nat}
     (hs : ∀ n ∈ ns, n ≤ k) (ok : march 10 7 x ns = some y) :
     Ordinary.orbit 10 (twin k x) ns.length = twin k y := by
   induction ns generalizing x with

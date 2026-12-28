@@ -1,6 +1,7 @@
 // Shortest middle of an actual decimal return passing through a palindrome.
 // The two outside words have been fixed. One choice per inner sum suffices.
 #include <cstdint>
+#include <array>
 #include <iostream>
 #include <stdexcept>
 #include <string>
@@ -11,26 +12,41 @@ using Int = __int128_t;
 using std::string;
 Int scale[34];
 
-Int reverse(Int x, int w) {
-    Int y = 0;
-    while (w-- > 0) {
+// Reverse four digits at a time, retaining zeros in the prescribed width.
+constexpr auto flip = [] {
+    std::array<int, 10000> t{};
+    for (int i = 0; i < 10000; i++)
+        t[i] = i % 10 * 1000 + i / 10 % 10 * 100 + i / 100 % 10 * 10 + i / 1000;
+    return t;
+}();
+template <class UInt> UInt reverseBlocks(UInt x, int w) {
+    UInt y = 0;
+    while (w >= 4) {
+        y = y * 10000 + flip[x % 10000];
+        x /= 10000;
+        w -= 4;
+    }
+    while (w--) {
         y = y * 10 + x % 10;
         x /= 10;
     }
     return y;
 }
+Int reverse(Int x, int w) {
+    return w <= 19 ? reverseBlocks(std::uint64_t(x), w) : reverseBlocks(__uint128_t(x), w);
+}
 
 struct Search {
-    int p, mark, n[48];
-    Int offset[48];
+    int p, mark, n[65];
+    Int offset[65];
     std::uint64_t trials = 0;
     string sums;
     std::vector<string> hits;
 
     Search(const string &bits, const string &word, int t, int width)
         : p(int(bits.size())), mark(t) {
-        if (bits.size() < 2 || bits.size() > 47 || word.size() != bits.size() || t < 0 || t > p ||
-            width < 0 || width > 10)
+        if (bits.size() < 2 || bits.size() > 64 || word.size() != bits.size() || t < 0 || t > p ||
+            width < 0 || width > 12)
             throw std::invalid_argument("bounds");
         n[0] = width;
         for (int i = 0; i < p; ++i) {
@@ -45,8 +61,13 @@ struct Search {
         }
     }
 
+    // The first sum is linear in the pair sums. For a mark at
+    // time zero, the enumeration uses identical input digits in each pair.
     bool accept(Int w) const {
-        for (int i = 0; i < p; ++i) {
+        w += offset[0];
+        if (w < 0 || w >= scale[n[1]])
+            return false;
+        for (int i = 1; i < p; ++i) {
             Int v = reverse(w, n[i]);
             if (i == mark && v != w)
                 return false;
@@ -70,9 +91,9 @@ struct Search {
         }
         bool equal = i == j || mark == 0;
         for (int q = 0; q <= 18; q += equal ? 2 : 1) {
-            int h = equal ? q / 2 : (q > 9 ? 9 : q);
+
             sums.push_back(char('a' + q));
-            visit(i + 1, w + h * scale[j] + (i == j ? 0 : (q - h) * scale[i]));
+            visit(i + 1, w + q * (scale[j] + (i == j ? 0 : scale[i])));
             sums.pop_back();
         }
     }

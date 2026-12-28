@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** A decimal integer can pass through a palindrome and later recover 27 digits at each end. Through 47 steps, one extra pair rules out every palindrome in between, including both endpoints. The result also holds when only **sums** return.
 
+The [51-step classification](decimal-51.md) extends this exclusion through step 50 and finds the first exception at 51. Through 60 steps, 29 pairs suffice.
+
 ## 1. The test
 
 Let $T$ be decimal reverse-and-add. Continue the iteration even at a palindrome. Write $q_j$ for the sum of the digits at distance $j$ from the left and right ends, starting at zero. Compare $d$ pairs of a positive $x$ of at least $d$ digits. The pairs can overlap.

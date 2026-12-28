@@ -300,13 +300,13 @@ def parse(lines, p):
     return sorted(cuts), stats
 
 
-def search(folder, cache_dir):
+def search(folder, cache_dir, capacity=50331648):
     chunks = []
     for p, k in MAXIMUM.items():
         scans = []
         for direction in range(2):
             print('CUDA', p, 'inverse' if direction else 'forward', flush=True)
-            options = (str(p), str(k-(p in EXTRA)), str(direction), "50331648", *OMIT.get(p, ()))
+            options = (str(p), str(k-(p in EXTRA)), str(direction), str(capacity), *OMIT.get(p, ()))
             text = native(folder/"cuda_exterior", options, "", cache_dir)
             lines = text.splitlines()
             parse(lines, p)
@@ -434,11 +434,13 @@ def main():
     ap.add_argument("--lean", action="store_true")
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--cache", type=Path)
+    ap.add_argument("--capacity", type=int, default=50331648,
+                    help="CUDA slots per frontier (64 bytes each). A full frontier aborts the run.")
     ap.add_argument("--bin-dir", type=Path, default=ROOT/"build/native")
     args = ap.parse_args()
     if args.write and not (args.search or args.lean):
         ap.error("--write requires --search or --lean")
-    data = search(args.bin_dir, args.cache) if args.search else DATA.read_text()
+    data = search(args.bin_dir, args.cache, args.capacity) if args.search else DATA.read_text()
     record = verify(data, args.bin_dir if args.search or args.native else None)
     code, names = source()
     write = args.write and args.search
