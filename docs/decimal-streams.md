@@ -6,6 +6,8 @@
 
 These bounds grow linearly with the width. A longer guarantee can require a different input. See also [the 560 insertions and the sharp bounds on consecutive returns](decimal-insertions.md).
 
+The [four-pair refinement](decimal-tails.md) raises 254 to **914** for the same initial sums and 260 to **920** for actual returns. It also identifies a subset protected through step **1,022**. The simpler bounds below explain how to start from just one unknown carry.
+
 ## 1. An extendible outside word
 
 In the [paired exterior graph](paired-periods.md), draw one edge per pair of positions from opposite ends. The eight steps close in time on these positions. The radial direction runs from the outside toward an unspecified center. Keep a prefix if it can be followed by arbitrarily many more edges. This defines **extendible**. One finite integer need not follow such a path indefinitely.
