@@ -226,6 +226,8 @@ A [53-step return](decimal-53.md) reaches 21,276 digits on each side. The first 
 
 How little of such an orbit identifies its growth pattern? If at least 2,655 sums return within 53 steps, [one reading of four sums](decimal-identify.md) suffices. Reading only the outermost sum can require 36 consecutive observations. Both bounds are sharp.
 
+Can deeper and deeper matches occur far apart? If at least 71 pairs match at every comparison twelve steps apart, [all the depths are bounded](decimal-ceiling.md) on a single orbit. A sharp estimate for the underlying digit sums is attained by a 151-digit integer whose regular depth jumps from 71 to 76 in one step.
+
 **A palindrome during a return.** Through 47 steps, [28 returning pair sums](decimal-palindrome.md) exclude even a single palindrome in that interval. With 27 pairs, all exceptions have their palindrome at step 27 and their match at step 40. A [variable-spacing construction](decimal-spacing.md) gives 84,814,248 distinct palindromes from 1,000-digit inputs alone.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can

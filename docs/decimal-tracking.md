@@ -16,6 +16,8 @@ M=\max_{0\le j<R}(W_j-2d_j),\qquad R\ge3\quad\Longrightarrow\quad M\ge R+7 .
 
 Thus even gaps that grow sublinearly with time cannot suffice forever. Indeed their running maximum is still sublinear. The same argument applies after any finite initial segment. A **fixed** depth is a different question. Here $W_{j+1}=W_j+3$, so a fixed depth would leave a gap growing by three per round. The estimate alone does not rule that out, or settle the fate of 196.
 
+One can also [bound the depth itself](decimal-ceiling.md). In an infinite sequence of these comparisons, no subsequence of depths could tend to infinity.
+
 ## 2. Sharp minima and counts
 
 For each number of rounds the least possible $M$ is the same for both tests. The last column counts integers at **each** stated starting width, requiring literal digit equality. In the table $k\ge0$. No other widths attain these minima.

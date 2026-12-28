@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 674 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 675 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (74)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (75)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -253,6 +253,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A 53-step decimal return with 21,276 digits at each end](decimal-53.md) | [十进制 53 步后首尾各重现 21,276 位](decimal-53.zh-CN.md) |
 | [Four digit sums identify seven decimal growth patterns](decimal-identify.md) | [用四对数位和识别十进制的七种增位节奏](decimal-identify.zh-CN.md) |
 | [How much of a decimal integer can return every twelve steps?](decimal-tracking.md) | [十进制数每十二步能重现多长的首尾？](decimal-tracking.zh-CN.md) |
+| [A ceiling on recurring decimal depth](decimal-ceiling.md) | [十进制回返深度的上界](decimal-ceiling.zh-CN.md) |
 | [When both original halves reappear within twelve steps](decimal-halves.md) | [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) |
 | [All decimal inputs that ever reach ten times their value](decimal-tenfold.md) | [哪些十进制起点会走到自身的十倍？](decimal-tenfold.zh-CN.md) |
 | [Palindrome avoidance for every two-step decimal shift](tenfold-steps.md) | [所有两步补零起点的无回文步数下界](tenfold-steps.zh-CN.md) |
