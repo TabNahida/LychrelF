@@ -13,6 +13,8 @@ M(2r+1)=\left\lceil F_{r+1}/2\right\rceil\quad(r\ge0).
 
 For instance the answers at widths 20 and 21 are 34 and 45. The [Lean theorem](../formal/DecimalMaximum.lean) proves both the upper bound and attainment for ordinary integers. The width restriction applies to $x$ and $y$. It matters when the first step adds a digit.
 
+The [unrestricted count](decimal-parents.md) allows both earlier widths to vary. For 20-digit and 21-digit targets the respective maxima become 290 and 556.
+
 ## Two targets on the orbit of 196
 
 Put $w=T^t(196)$ and $N=T(w)$. The table shows **how many decimal digits** each exact count has. In these two cases every possible width is accounted for. A root is an integer with no positive predecessor.
