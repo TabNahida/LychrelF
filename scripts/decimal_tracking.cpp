@@ -28,10 +28,10 @@ int read(int low, int high) {
     return v;
 }
 
-using Prefix = uint32_t; // first pair in the units place, at most seven pairs
+using Prefix = uint64_t; // first pair in the units place, at most eleven pairs
 constexpr auto powers(int b) {
     array<int64_t, 19> p{1};
-    for (int i = 1; i <= (b == 10 ? 18 : 7); ++i)
+    for (int i = 1; i <= (b == 10 ? 18 : 11); ++i)
         p[i] = b * p[i - 1];
     return p;
 }
@@ -130,6 +130,35 @@ struct Search {
             w.swap(v);
         }
         return v;
+    }
+
+    // Save the possible leading sums without fixing a center. In this
+    // file alone the outermost pair is most significant, so truncating
+    // a prefix amounts to dividing by a power of nineteen.
+    void filter(int k, int f, int t) {
+        for (int z = 0; z < int(rows.size()); z++) {
+            const auto &r = rows[z];
+            if (r.depth > 73 || !r.live[f][t])
+                continue;
+            const auto &codes = prefixes(z, f, t, k);
+            if (codes.empty())
+                continue;
+            vector<Prefix> sorted;
+            sorted.reserve(codes.size());
+            for (Prefix x : codes) {
+                Prefix y = 0;
+                for (int j = 0; j < k; j++, x /= 19)
+                    y = 19 * y + x % 19;
+                sorted.push_back(y);
+            }
+            sort(sorted.begin(), sorted.end());
+            cout << z << " " << sorted.size();
+            for (Prefix x : sorted)
+                cout << " " << x;
+            cout << "\n";
+        }
+        cout.flush();
+        require(bool(cout), "filter output");
     }
 
     static int64_t symmetric(int64_t v, int width) {
@@ -396,15 +425,23 @@ struct Layers {
 int main(int argc, char **argv) try {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    require(argc == 2, "decimal_tracking small|layers");
+    require(argc == 2 || argc == 5, "decimal_tracking small|layers|prefixes DEPTH PARITY ROUNDS");
     string mode = argv[1];
-    if (mode == "small") {
+    if (mode == "prefixes" && argc == 5) {
+        int k = stoi(argv[2]), f = stoi(argv[3]), t = stoi(argv[4]);
+        require(1 <= t && t <= 8 && (f == 0 || f == 1) && k >= 1 && k <= 11 &&
+                    k <= 2 + (3 * (t - 1) + (t % 2 ? 0 : f)) / 2,
+                "prefix options");
+        Search a;
+        a.input();
+        a.filter(k, f, t);
+    } else if (mode == "small" && argc == 2) {
         Search a;
         a.input();
         for (auto [m, t] :
              map<int, int>{{3, 2}, {4, 2}, {9, 3}, {10, 3}, {11, 4}, {13, 6}, {15, 8}})
             a.solve(m, t);
-    } else if (mode == "layers")
+    } else if (mode == "layers" && argc == 2)
         Layers{}.solve();
     else
         throw invalid_argument("mode");

@@ -1,4 +1,5 @@
-// Fixed-depth twelve-step decimal returns. Store 48 BCD digits per
+// Twelve-step decimal returns, at fixed depth or with a cap on the
+// unchecked middle (--cap). Store 48 BCD digits per
 // thread for the first seven comparisons. Replay surviving profiles
 // with the ordinary single-digit routine on the host.
 #include <cuda_runtime.h>
@@ -104,9 +105,26 @@ struct Packed {
     }
     // A switch is needed only when the growing word crosses an
     // eight-digit boundary. A cut encodes both possible high carries.
-    template <int top>
-    __device__ __forceinline__ bool part(const Small *table, int &slot, int &w, int &j,
-                                         int &round) {
+    // Nine extra sums suffice while r <= 6. The minimum input
+    // middle is 15 digits in this mode, hence 18 after one round.
+    __device__ __forceinline__ Small at(int i) const {
+        Small v = 0;
+#pragma unroll
+        for (int j = 0; j < 6; j++)
+            if (i / 8 == j)
+                v = d[j];
+        return (v >> (4 * (i % 8))) & 15;
+    }
+    __device__ __forceinline__ Wide pairs(int w) const {
+        Wide out = 0;
+#pragma unroll
+        for (int i = 0; i < 9; i++)
+            out |= Wide(at(i) + at(w - 1 - i)) << (5 * i);
+        return out;
+    }
+    template <int top, bool moving>
+    __device__ __forceinline__ bool part(const Small *table, int &slot, int &w, int &j, int &round,
+                                         Wide &last, int cap) {
         do {
             int shift = 4 * (w & 7);
             Small u = table[12 * slot + j];
@@ -122,32 +140,42 @@ struct Packed {
             w += (u >> 1) & 1u;
             if (++j == 12) {
                 j = 0;
+                if constexpr (moving) {
+                    Wide word = pairs(w);
+                    int need = (w - 3 - cap + 1) / 2;
+                    if (((last ^ word) & ((1ull << (5 * need)) - 1)) != 0)
+                        return false;
+                    last = word;
+                }
                 if (++round == turns)
                     return false;
             }
         } while (w / 8 == top);
         return true;
     }
-    __device__ __forceinline__ int rounds(const Small *table, int slot, int w) {
+    template <bool moving>
+    __device__ __forceinline__ int rounds(const Small *table, int slot, int w, int cap) {
+        Wide last = 0;
         int j = 0, r = 0;
-        if (w < 8 && !part<0>(table, slot, w, j, r))
+        if (w < 8 && !part<0, moving>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 16 && !part<1>(table, slot, w, j, r))
+        if (w < 16 && !part<1, moving>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 24 && !part<2>(table, slot, w, j, r))
+        if (w < 24 && !part<2, moving>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 32 && !part<3>(table, slot, w, j, r))
+        if (w < 32 && !part<3, moving>(table, slot, w, j, r, last, cap))
             return r;
-        if (w < 40 && !part<4>(table, slot, w, j, r))
+        if (w < 40 && !part<4, moving>(table, slot, w, j, r, last, cap))
             return r;
         if (w < 48)
-            part<5>(table, slot, w, j, r);
+            part<5, moving>(table, slot, w, j, r, last, cap);
         return r;
     }
 };
 struct Head {
     Packed value;
-    Small index, row;
+    Wide index;
+    Small row;
 };
 
 __global__ void tails(Head *out, Small n, Small start, int m, int k) {
@@ -166,8 +194,9 @@ __global__ void tails(Head *out, Small n, Small start, int m, int k) {
         x.put(m / 2, code);
     out[slot] = {x, start + slot, 0};
 }
+template <bool moving>
 __global__ void check_all(const Head *tails, Small n, int width, const Head *starts, Small idx,
-                          const Small *data, Hit *hits, Stats *stats, int save) {
+                          const Small *data, Hit *hits, Stats *stats, int save, int cap) {
     Small a = blockIdx.x * blockDim.x + threadIdx.x;
     if (a >= n)
         return;
@@ -178,7 +207,7 @@ __global__ void check_all(const Head *tails, Small n, int width, const Head *sta
 #pragma unroll
     for (int k = 0; k < 6; k++)
         v.d[k] = p.value.d[k] | z.value.d[k];
-    int r = v.rounds(data + 24 * (p.row >> 4), p.row & 15, width);
+    int r = v.rounds<moving>(data + 24 * (p.row >> 4), p.row & 15, width, cap);
     if (r >= 2) {
         Small mask = __match_any_sync(__activemask(), r);
         if ((threadIdx.x & 31) == __ffs(mask) - 1)
@@ -187,7 +216,7 @@ __global__ void check_all(const Head *tails, Small n, int width, const Head *sta
     if (r >= save) {
         Small slot = atomicAdd(&stats->size, 1u);
         if (slot < capacity)
-            hits[slot] = {i, z.index, Small(r)};
+            hits[slot] = {i, Small(z.index), Small(r)};
     }
 }
 
@@ -298,8 +327,9 @@ struct Solver {
     Device<Hit> queue{capacity};
     Device<Head> tail{capacity};
     map<int, int> index;
-    vector<pair<int, Small>> masks;
+    vector<pair<int, Wide>> masks;
     const int k;
+    int cap = 0;
     Solver(int depth, string file) : paths(read_paths()), labels(24 * paths.size()), k(depth) {
         auto transitions = dispatch(paths);
         labels.write(transitions.data(), transitions.size());
@@ -316,7 +346,7 @@ struct Solver {
         while (in >> name) {
             require(bool(in >> count) && count > 0, "size");
             for (int i = 0; i < count; i++) {
-                Small x;
+                Wide x;
                 require(bool(in >> x) && x < power(k, 19), "prefix");
                 masks.emplace_back(index.at(name), x);
             }
@@ -343,6 +373,12 @@ struct Solver {
             for (; j < p.stop; j++) {
                 Word y = x;
                 if (step(y, n + 3 * r, paths[j])) {
+                    if (cap) {
+                        int w = n + 3 * r;
+                        for (int h = 0; 2 * h < w - cap; h++)
+                            if (x[h] + x[w - 1 - h] != y[h] + y[w + 2 - h])
+                                return r;
+                    }
                     x = y;
                     break;
                 }
@@ -354,13 +390,15 @@ struct Solver {
         return r;
     }
     void search(int m, int threshold) {
+        require(!cap || (15 <= m && m <= cap && cap <= m + 1), "cap or parity");
         auto start = Clock::now();
         require((!k || 2 * k + 2 <= m) && m <= width_limit, "width");
         int save = min(turns, threshold);
         vector<Head> prefixes;
+        prefixes.reserve(masks.size());
         for (auto [i, mask] : masks) {
             Packed x{};
-            Small j = mask, encoded = 0;
+            Wide j = mask, encoded = 0;
             for (int n = k; n-- > 0;) {
                 int q = j % 19;
                 j /= 19;
@@ -383,12 +421,18 @@ struct Solver {
             Small n = min<Wide>(capacity, size - off);
             tails<<<(n + 127) / 128, 128>>>(tail.p, n, off, m, k);
             gpu(cudaGetLastError());
-            Small batch = min(65535u, (save < turns ? capacity : (1u << 25)) / n);
+            Small batch =
+                min(65535u, (save < turns && !(cap && save >= 4) ? capacity : (1u << 25)) / n);
             for (Small i = 0; i < prefixes.size(); i += batch) {
                 Small number = min(batch, Small(prefixes.size()) - i);
                 gpu(cudaMemset(stats.p, 0, sizeof(Stats)));
-                check_all<<<dim3((n + 127) / 128, number), 128>>>(tail.p, n, m, starts.p, i,
-                                                                  labels.p, queue.p, stats.p, save);
+                dim3 grid((n + 127) / 128, number);
+                if (cap)
+                    check_all<true><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p, queue.p,
+                                                   stats.p, save, cap);
+                else
+                    check_all<false><<<grid, 128>>>(tail.p, n, m, starts.p, i, labels.p, queue.p,
+                                                    stats.p, save, 0);
                 gpu(cudaGetLastError());
                 Stats z;
                 gpu(cudaMemcpy(&z, stats.p, sizeof(Stats), cudaMemcpyDeviceToHost));
@@ -434,13 +478,17 @@ struct Solver {
 };
 } // namespace
 int main(int argc, char **argv) try {
-    require(argc == 6, "cuda_fixed MIN MAX FROM_ROUND DEPTH FILE");
+    require(argc == 6 || argc == 8, "cuda_fixed MIN MAX FROM_ROUND DEPTH FILE [--cap M]");
     int lo = stoi(argv[1]), hi = stoi(argv[2]), k = stoi(argv[3]), d = stoi(argv[4]);
-    require(d >= 0 && d <= 7 && k >= 2 && k <= total_rounds && 0 <= lo && lo <= hi &&
+    require(d >= 0 && d <= 11 && k >= 2 && k <= total_rounds && 0 <= lo && lo <= hi &&
                 hi <= width_limit,
             "args");
     gpu(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));
     Solver s(d, argv[5]);
+    if (argc == 8) {
+        require(string(argv[6]) == "--cap" && stoi(argv[7]) > 0, "gap cap");
+        s.cap = stoi(argv[7]);
+    }
     for (int i = lo; i <= hi; i++)
         s.search(i, k);
     cout.flush();

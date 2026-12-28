@@ -230,6 +230,8 @@ Can deeper and deeper matches occur far apart? If at least 71 pairs match at eve
 
 For the nine-pair type, the [sharp relation between the two extreme depths](decimal-peaks.md) separates sums from literal digits at three rounds. A 157-digit integer reaches the four-round bound with depths 78, 76, 73 and 73.
 
+One can also minimize the largest middle left unchecked over the entire sequence. For [six rounds](decimal-caps.md) the answer is 24 digits. The least witness uses depths 71, 75, 75, 75, 75, 77. Even if only the sums must match, a maximum of 23 is impossible.
+
 For a fixed comparison depth, [four returns](decimal-neutral.md) eleven steps apart require an initial middle of at least 25 digits once 58 pairs are watched. With twelve steps between comparisons and 71 pairs watched, the neutral type needs 19 digits. Both limits are attained for every greater depth as well.
 
 Adding a fifth eleven-step return costs at least five more digits. The [general bound](decimal-terminal.md) for $R\ge5$ is $r\ge4R+10$ at depths of at least 58. The method also bounds how often the inner sums can deviate from a particular eight-pair pattern.

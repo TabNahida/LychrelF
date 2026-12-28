@@ -20,6 +20,8 @@ M=\max_{0\le j<R}(W_j-2d_j),\qquad R\ge3\quad\Longrightarrow\quad M\ge R+7 .
 
 九对循环型的[峰值上界](decimal-peaks.zh-CN.md)可取等，当 $R\ge4$ 时给出 $M\ge\lfloor5R/2\rfloor+1$。
 
+无论比较镜像和还是逐位匹配，[第四至第六轮的精确最小值](decimal-caps.zh-CN.md)依次为 16、21、24 位。
+
 若[固定深度](decimal-fixed.zh-CN.md)并使初始空隙尽可能小，得到的是另一列数。逐位比较和只看数位和所需的最小总位数，到第九轮首次不同。
 
 ## 2. 精确最小值与计数

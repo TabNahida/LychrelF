@@ -545,6 +545,47 @@ def verify(folder,read=False):
                 groups=stats, one_round=word,short=short_search(ex,out))
 
 
+def track_family(proofs, keys, name, x, depths, limit):
+    """Emit a twelve-step tracking certificate for one attaining family."""
+    def word(s):
+        return "["+",".join(s)+"]"
+
+    i = halves.phase(x)
+    steps = halves.images(x,12*len(depths))
+    # DecimalTracking.ends reverses words of at most 64 digits.
+    copies = 3 if len(steps[-1]) <= 186 else 4
+    w = 34+9*copies
+    enough = "enough" if copies == 3 else "enough4"
+    check(len(steps[-1])-2*w <= 64 and min(depths) >= w, "tracking width")
+    for t,y in enumerate(steps):
+        h,u,v,l = halves.frames()[(i+t)%12]
+        check(y.startswith(h+u*copies) and y.endswith(v*copies+l), "exterior shape")
+    keys.append("DecimalTracking."+name)
+    for j,d in enumerate(depths):
+        a,b = steps[j*12],steps[j*12+12]
+        left,right = word(a[w:d]),word(a[-d:-w])
+        middle = a[d:-d]
+        other = b[d:-d]
+        check(b[w:d]==a[w:d] and b[-d:-w]==a[-d:-w], "stated agreement")
+        m = len(middle)
+        value = int(middle)+int(middle[::-1])
+        ys = [int(v[w:-w]) for v in steps[12*j+1:12*j+12]]
+        if not j:
+            proofs.extend([f"theorem {name} (k : Nat) (x : Word 10)",
+                           f"    (width : x.length = {m}) (sum : total x = {value}) :",
+                           f"    Tracks {limit} {len(depths)} (num row{i} ({copies}+k)",
+                           f"      ({left} ++ x ++ {right})) := by"])
+        arg = "x" if j==0 else word(middle)
+        inputs = "width sum" if j==0 else "(by decide +kernel) (by decide +kernel)"
+        proofs.extend([f"  refine step (p:=row{i}) (k:={copies}+k) (a:={left})",
+                       f"    (b:={right}) (x:={arg}) (u:={m}) (s:={value})",
+                       f"    {word(other)}",
+                       "    ["+",\n     ".join(str(y) for y in ys)+"]",
+                       f"    edge{i} (by decide +kernel) ({enough} (by decide +kernel) k)",
+                       f"    {inputs} (by decide +kernel) ?_"])
+    proofs.extend(["  trivial",f"#print axioms {name}",""])
+
+
 def programs(data):
     """An extension by six digits rotates the phase. Three rotations add
     one whole copy of each nine-digit block, parameterized by k in Lean.
@@ -573,46 +614,14 @@ def programs(data):
 
     keys = []
     proofs = header("DecimalTrackFrames")
-    def family(name,x,depths,limit):
-        i = halves.phase(x)
-        steps = halves.images(x,12*len(depths))
-        w = 34+9*3
-        for t,y in enumerate(steps):
-            h,u,v,l = halves.frames()[(i+t)%12]
-            check(y.startswith(h+u*3) and y.endswith(v*3+l), "exterior shape")
-        keys.append("DecimalTracking."+name)
-        for j,d in enumerate(depths):
-            a,b = steps[j*12],steps[j*12+12]
-            left,right = word(a[w:d]),word(a[-d:-w])
-            middle = a[d:-d]
-            other = b[d:-d]
-            check(b[w:d]==a[w:d] and b[-d:-w]==a[-d:-w], "stated agreement")
-            m = len(middle)
-            value = int(middle)+int(middle[::-1])
-            ys = [int(v[w:-w]) for v in steps[12*j+1:12*j+12]]
-            if not j:
-                proofs.extend([f"theorem {name} (k : Nat) (x : Word 10)",
-                               f"    (width : x.length = {m}) (sum : total x = {value}) :",
-                               f"    Tracks {limit} {len(depths)} (num row{i} (3+k)",
-                               f"      ({left} ++ x ++ {right})) := by"])
-            arg = "x" if j==0 else word(middle)
-            inputs = "width sum" if j==0 else "(by decide +kernel) (by decide +kernel)"
-            proofs.extend([f"  refine step (p:=row{i}) (k:=3+k) (a:={left})",
-                           f"    (b:={right}) (x:={arg}) (u:={m}) (s:={value})",
-                           f"    {word(other)}",
-                           "    ["+",\n     ".join(str(y) for y in ys)+"]",
-                           f"    edge{i} (by decide +kernel) (enough (by decide +kernel) k)",
-                           f"    {inputs} (by decide +kernel) ?_"])
-        proofs.extend(["  trivial",f"#print axioms {name}",""])
-
     for j,group in enumerate(data["short"]["cases"]):
         seed = group["seed"]
         cap = 4 if j==0 else 10
         for i in range(3):
-            family(f"template{j}_{i}",seed,[d+3*i for d in group["depths"]],cap)
+            track_family(proofs, keys, f"template{j}_{i}",seed,[d+3*i for d in group["depths"]],cap)
             seed = halves.pad(seed)
         for rec in group["boundary"]:
-            family(f"short{j}",rec["seed"],rec["depths"],cap)
+            track_family(proofs, keys, f"short{j}",rec["seed"],rec["depths"],cap)
     end = ["end DecimalTracking",""]
     return {"DecimalTrackFrames":"\n".join(frames+end),
             "DecimalTrackExamples":"\n".join(proofs+end)}, keys

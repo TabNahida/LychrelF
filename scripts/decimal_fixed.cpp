@@ -1,4 +1,5 @@
-// Enumerate all decimal centers compatible with a fixed twelve-step exterior.
+// Enumerate decimal centers compatible with a twelve-step exterior.
+// In --cap mode also compare the extra sums required as width grows.
 // The CPU represents each center as a whole integer with a known width.
 // Above 33 input digits in a round, and for an independent replay of every reported hit,
 // compute the additions digit by digit.
@@ -18,7 +19,7 @@ namespace {
 using namespace std;
 using Wide = uint64_t;
 using Big = __uint128_t;
-constexpr int maxWidth = 22, maxRounds = 12;
+constexpr int maxWidth = 25, maxRounds = 12;
 void require(bool ok, const char *message) {
     if (!ok)
         throw runtime_error(message);
@@ -41,10 +42,10 @@ struct Counts {
 struct Test {
     array<unsigned short, 10000> flip{};
     Big ten[39];
-    Wide size[12];
+    Wide size[13];
     vector<Path> paths;
     vector<pair<int, Wide>> prefixes;
-    int depth;
+    int depth, cap = 0;
     Test(int k, const char *file) : depth(k) {
         for (int i = 0; i < 10000; i++)
             flip[i] = i % 10 * 1000 + i / 10 % 10 * 100 + i / 100 % 10 * 10 + i / 1000;
@@ -52,7 +53,7 @@ struct Test {
         for (int i = 1; i <= 38; i++)
             ten[i] = 10 * ten[i - 1];
         size[0] = 1;
-        for (int i = 1; i <= 11; i++)
+        for (int i = 1; i <= 12; i++)
             size[i] = 19 * size[i - 1];
         map<int, int> index;
         Path p{};
@@ -128,7 +129,8 @@ struct Test {
     }
     // x is the input plus its fixed-width reverse at the first addition.
     // Unsigned subtraction wraps a negative output above the accepted range.
-    template <class Int> bool attempt(Int x, int n, const Path &path, Big &result) const {
+    template <class Int, bool moving>
+    bool attempt(Int x, int n, const Path &path, Big &result, Big &image) const {
         // After twelve additions the width rises by three. For n<=15
         // the pair sum is below 2*10^18 and 64 bits suffice. For n<=33
         // the corresponding bound is 2*10^36 in 128 bits.
@@ -141,6 +143,8 @@ struct Test {
             }
             if (x >= b)
                 return false;
+            if constexpr (moving)
+                image = x;
             x += reverse(x, n);
         }
         result = x;
@@ -184,6 +188,12 @@ struct Test {
             for (int j = p.start; j < p.end; j++) {
                 auto b = a;
                 if (slow(b, n + 3 * r, paths[j])) {
+                    if (cap) {
+                        int w = n + 3 * r;
+                        for (int h = 0; 2 * h < w - cap; h++)
+                            if (a[h] + a[w - 1 - h] != b[h] + b[w + 2 - h])
+                                return r;
+                    }
                     ok = true;
                     a = b;
                     break;
@@ -194,22 +204,33 @@ struct Test {
         }
         return maxRounds;
     }
-    int check(Big pair, int m, int row, Wide code) const {
+    template <bool moving> int check(Big pair, int m, int row, Wide code) const {
         const Path &p = paths[row];
         int r = 0;
+        Big last = 0, image = 0;
         for (int n = m; r < maxRounds; n += 3) {
             if (n > 33)
                 return replay(code, m, row);
             int end = r ? p.end : row + 1;
             int i = r ? p.start : row;
             for (; i < end; i++) {
-                bool ok = n <= 15 ? attempt<Wide>(pair, n, paths[i], pair)
-                                  : attempt<Big>(pair, n, paths[i], pair);
+                bool ok = n <= 15 ? attempt<Wide, moving>(pair, n, paths[i], pair, image)
+                                  : attempt<Big, moving>(pair, n, paths[i], pair, image);
                 if (ok)
                     break;
             }
             if (i == end)
                 break;
+            if constexpr (moving) {
+                for (int j = 0; 2 * j < n - cap; j++) {
+                    auto sum = [&](Big v, int width) {
+                        return v / ten[j] % 10 + v / ten[width - 1 - j] % 10;
+                    };
+                    if (sum(last, n) != sum(image, n + 3))
+                        return r;
+                }
+                last = image;
+            }
             ++r;
         }
         return r;
@@ -228,7 +249,10 @@ struct Test {
     void run(int m, int threshold) {
         auto start = chrono::steady_clock::now();
         require(!depth || 2 * depth + 2 <= m, "middle width");
+        require(!cap || (15 <= m && m <= cap && cap <= m + 1), "cap or parity");
         Wide rest = size[m / 2 - depth] * (m % 2 ? 10 : 1);
+        require(prefixes.size() <= size_t(INT32_MAX) && prefixes.size() <= UINT64_MAX / rest,
+                "search too large");
         constexpr int tile = 131072;
         vector<Big> values(tile);
         vector<Counts> locals(omp_get_max_threads());
@@ -243,7 +267,8 @@ struct Test {
                 auto &local = locals[omp_get_thread_num()];
                 for (int j = 0; j < n; ++j) {
                     Wide code = outer + (base + j) * size[depth];
-                    int r = check(values[j] + add, m, row, code);
+                    int r = cap ? check<true>(values[j] + add, m, row, code)
+                                : check<false>(values[j] + add, m, row, code);
                     ++local.count[r];
                     if (r >= threshold)
                         local.hits.push_back({row, code, r});
@@ -276,11 +301,15 @@ struct Test {
 };
 } // namespace
 int main(int argc, char **argv) try {
-    require(argc == 6, "decimal_fixed MIN MAX FROM_ROUND DEPTH FILE");
+    require(argc == 6 || argc == 8, "decimal_fixed MIN MAX FROM_ROUND DEPTH FILE [--cap M]");
     int lo = stoi(argv[1]), hi = stoi(argv[2]), k = stoi(argv[3]), d = stoi(argv[4]);
-    require(0 <= d && d <= 6 && 2 <= k && k <= maxRounds && 0 <= lo && lo <= hi && hi <= maxWidth,
+    require(0 <= d && d <= 11 && 2 <= k && k <= maxRounds && 0 <= lo && lo <= hi && hi <= maxWidth,
             "options");
     Test solver(d, argv[5]);
+    if (argc == 8) {
+        require(string(argv[6]) == "--cap" && stoi(argv[7]) > 0, "gap cap");
+        solver.cap = stoi(argv[7]);
+    }
     for (int m = lo; m <= hi; m++)
         solver.run(m, k);
     cout.flush();
