@@ -33,7 +33,7 @@
 
 ## 复核方法
 
-[CPU 程序](../scripts/decimal_orbit.cpp)在支持 AVX2 时以[每组 32 位](../scripts/decimal_add.hpp)计算，也可逐位运行。[CUDA 程序](../scripts/cuda_orbit.cu)沿进位的反方向越过连续的和 9，独立求出每个位置的进位。各次相加依次执行。同一次相加中的许多位可以在显卡上并行计算。
+[CPU 程序](../scripts/decimal_orbit.cpp)在支持 AVX2 时以[每组 32 位](../scripts/decimal_add.hpp)计算，也可逐位运行。[CUDA 程序](../scripts/cuda_orbit.cu)原先在每一列反向越过连续的和 9 查找进位，现在用 `--scalar` 仍可复算。默认使用[四字节进位算法](decimal-bytes.zh-CN.md)。各次相加依次执行。同一次相加中的许多位可以在显卡上并行计算。
 
 两种程序在两个步数下分别得到了逐字节一致的记录。每份记录包含各步增位与否、回文时刻、首个差异的位置分布及其时间序列，以及最后的整数。报告中的散列值用于识别这些数据。[Python 核验器](../scripts/decimal_orbit.py)还用普通整数加法比对了 44 个较小的算例，其中包括 196 的前一万步。
 

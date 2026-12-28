@@ -8,9 +8,31 @@ from scripts import decimal_orbit as d
 class DecimalOrbit(unittest.TestCase):
     def test_native(self):
         self.assertEqual(d.controls(), 44)
-        for args in (("010", 2), (196, 0), ("123X", 7), (196, 10000001), (196, -1)):
+        for args in (("010", 2), (196, 0), ("123X", 7), (196, 100000001), (196, -1)):
             with self.assertRaises(ValueError):
                 d.db.run("decimal_orbit", *args)
+
+    def test_word_arithmetic(self):
+        from scripts import decimal_bytes
+        from hashlib import sha256
+        self.assertEqual(decimal_bytes.exhaustive(), 260642)
+        proof = json.loads(decimal_bytes.REPORT.read_text())
+        self.assertEqual(proof["wrong_proof_rejected_by_both"], "DecimalBytes.decimal")
+        path = "formal/DecimalBytes.lean"
+        self.assertEqual(proof["inputs"][path], sha256((d.ROOT/path).read_bytes()).hexdigest())
+
+    def test_resume_from_stdin(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as tmp:
+            p = Path(tmp)/"point.dec"
+            for token in ("", "  ", "0", "01", "10 9", "1X", "-1"):
+                p.write_text(token)
+                with self.assertRaises(ValueError):
+                    d.db.run("decimal_orbit", "-", 129, source=p)
+            s = "1"+"096"*70
+            p.write_text(s+"\n")
+            self.assertEqual(d.db.run("decimal_orbit", "-", 129, source=p), d.direct(s, 129))
 
     def test_prefix_for_all_carries(self):
         rng = random.Random(512)

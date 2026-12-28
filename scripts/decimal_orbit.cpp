@@ -1,5 +1,6 @@
 // Decimal reverse-and-add with the width change and the first unequal
 // pair recorded at every step.  Position zero is the outermost pair.
+#include "decimal_seed.hpp"
 #include <algorithm>
 #include <charconv>
 #include <chrono>
@@ -26,13 +27,13 @@ int main(int argc, char **argv) try {
     }
     if (!cuts && !periodic && argc != 3 && !(argc == 4 && std::string_view(argv[3]) == "scalar"))
         throw std::invalid_argument(
-            "usage: decimal_orbit SEED STEPS [scalar | --cuts FILE | --matches PERIOD]");
-    std::string seed = argv[1], arg = argv[2];
+            "usage: decimal_orbit (SEED|-) STEPS [scalar | --cuts FILE | --matches PERIOD]");
+    std::string seed = orbit_digits::read_seed(argv[1]), arg = argv[2];
     Index t = 0;
     auto [p, ec] = std::from_chars(arg.data(), arg.data() + arg.size(), t);
-    if (seed.empty() || seed[0] == '0' || seed.size() > 1000000 ||
+    if (seed.empty() || seed[0] == '0' || seed.size() > 100000000 ||
         seed.find_first_not_of("0123456789") != std::string::npos || ec != std::errc{} ||
-        p != arg.data() + arg.size() || t < 1 || t > 10000000)
+        p != arg.data() + arg.size() || t < 1 || t > 100000000)
         throw std::invalid_argument("invalid seed or step count");
     auto start = Clock::now();
     auto add = routine(argc == 4);
@@ -91,7 +92,7 @@ int main(int argc, char **argv) try {
             };
             auto sum = [&](unsigned p) { return p < n ? int(x[p] + x[n - 1 - p]) : 0; };
             unsigned m = read(4), r = read(2);
-            if (!m || m > 10000003)
+            if (!m || m > 100000003)
                 throw std::runtime_error("bad cut");
             unsigned p = m;
             while (p && sum(p - 1) == 9)

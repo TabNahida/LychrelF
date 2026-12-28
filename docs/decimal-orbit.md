@@ -33,7 +33,7 @@ Using 13,833 pairs instead gives [19,558 further steps](decimal-guard.md) and im
 
 ## Reproduction
 
-The [CPU program](../scripts/decimal_orbit.cpp) uses [blocks of 32 digits](../scripts/decimal_add.hpp) with AVX2 where available, with a scalar fallback. The [CUDA program](../scripts/cuda_orbit.cu) determines each incoming carry by looking backwards past sums of nine. The launch order is sequential across additions. Each GPU launch processes many digits of one addition in parallel.
+The [CPU program](../scripts/decimal_orbit.cpp) uses [blocks of 32 digits](../scripts/decimal_add.hpp) with AVX2 where available, with a scalar fallback. The [CUDA program](../scripts/cuda_orbit.cu) originally looked backwards past sums of nine at each position. This remains available with `--scalar`. The default now uses [four-byte carry arithmetic](decimal-bytes.md). The launch order is sequential across additions. Each GPU launch processes many digits of one addition in parallel.
 
 The two programs produced byte-identical transcripts at both horizons. Each transcript contains the growth bits, palindrome times, the histogram and time series of first mismatches, and the final integer. The hashes identify these data. The [Python checker](../scripts/decimal_orbit.py) also compares against ordinary integer addition in 44 smaller cases including the first 10,000 steps of 196.
 
