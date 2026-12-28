@@ -190,3 +190,20 @@ for _, name in ipairs({"check_one_run_tables", "check_period_seven_layers", "che
         add_tests("default")
     target_end()
 end
+
+-- CUDA is optional. By default the device driver compiles portable PTX.
+-- For an offline architecture-specific build use e.g. xmake f --cuda_arch=sm_120.
+option("cuda_arch")
+    set_showmenu(true)
+    set_description("CUDA architecture for optional decimal searches")
+    set_default("compute_75")
+option_end()
+for _, name in ipairs({"cuda_window"}) do
+    target(name)
+        set_default(false)
+        set_kind("binary")
+        add_files("scripts/" .. name .. ".cu")
+        add_cugencodes(get_config("cuda_arch") or "compute_75")
+        add_cuflags("-O3", "-std=c++20", {force = true})
+    target_end()
+end

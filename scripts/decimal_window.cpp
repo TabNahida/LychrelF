@@ -15,6 +15,61 @@
 namespace {
 using namespace decimal;
 constexpr Index branch_tag = 224;
+// The fast path fits 25 sums in a single word. The second lane is only
+// touched by the deep leaves of the palindrome-start forest. Keep the
+// depth within the independent reader's 128-bit decimal arithmetic.
+constexpr int deep = 37;
+static_assert((deep - depth_limit) * 5 < 64);
+struct Prefix {
+    Word first;
+    std::uint64_t extra;
+    Prefix(Word a = 0, std::uint64_t b = 0) : first(a), extra(b) {}
+    int get(int i) const {
+        return i < depth_limit ? (first >> (5 * i)) & 31 : (extra >> (5 * (i - depth_limit))) & 31;
+    }
+    Prefix push(int k, int x) const {
+        if (k < depth_limit)
+            return {first + (Word(x) << (5 * k))};
+        return {first, extra + (std::uint64_t(x) << (5 * (k - depth_limit)))};
+    }
+    Prefix trim(int k) const {
+        if (k < depth_limit)
+            return {first & (31 * masks[k])};
+        return {first, extra & ((std::uint64_t(1) << (5 * (k - depth_limit))) - 1)};
+    }
+};
+struct Step {
+    Prefix sums;
+    bool match;
+};
+
+Step full_image(Prefix q, int k, int bit) {
+    int high[deep + 1];
+    for (int i = k - 1; i >= 0; i--) {
+        int x = q.get(i) + bit;
+        high[i + 1] = x % 10;
+        bit = x / 10;
+    }
+    high[0] = bit;
+    Prefix z;
+    bool match = true;
+    int carry = 0;
+    for (int i = 0; i < k; i++) {
+        int x = q.get(i) + carry;
+        carry = x / 10;
+        x %= 10;
+        int y = high[i + 1 - bit];
+        match &= x == y;
+        z = z.push(i, x + y);
+    }
+    return {z, match};
+}
+Step add(Prefix q, int k, int bit) {
+    if (k > depth_limit)
+        return full_image(q, k, bit);
+    auto [z, h] = image(q.first, k, bit);
+    return {Prefix(z), h};
+}
 
 // A score fits in one byte. A larger tag indexes a tiny array containing
 // only the children that actually branched. Its allocation doubles on demand.
@@ -54,7 +109,7 @@ class Forest {
     void split(Handle i, int k) {
         if (branch(i))
             return;
-        if (k == depth_limit || rows.size() >= limit)
+        if (k == deep || rows.size() >= limit)
             throw std::length_error("depth or row limit reached without a certificate");
         auto &row = rows[i.row];
         Index count = 0;
@@ -80,13 +135,12 @@ class Forest {
             std::cerr << index << " rows, " << probes << " demands\n";
     }
 
-    std::pair<Handle, int> find(Word z, int k, Index r) const {
+    std::pair<Handle, int> find(Prefix z, int k, Index r) const {
         Handle i{0, r};
         int n = 0;
         while (n < k && branch(i)) {
-            i = {child(i), Index(z) & 31};
+            i = {child(i), Index(z.get(n))};
             ++n;
-            z >>= 5;
         }
         return {i, n};
     }
@@ -94,11 +148,12 @@ class Forest {
     // Demand a bound of at least t for r visits. Time decreases across each
     // transition. A failed demand splits the shallowest implicated leaves.
     // A changed destination shorter than the source calls for a fresh lookup.
-    bool prove(Handle i, Word q, int k, Index r, int t, int shortest, int source) {
+    bool prove(Handle i, Prefix q, int k, Index r, int t, int shortest, int source,
+               bool even = false) {
         if (t <= int(score(i)))
             return true;
         if (!r) {
-            if (shortest >= depth_limit)
+            if (shortest >= deep)
                 throw std::length_error("depth limit reached without a certificate");
             return false;
         }
@@ -106,10 +161,9 @@ class Forest {
         if (!branch(i)) {
             bool ok = true;
             for (int bit = 0; bit < 2 && !branch(i); ++bit) {
-                auto [z, match] = image(q, k, bit);
+                auto [z, match] = add(q, k, bit);
                 auto [j, depth] = find(z, k, r - match);
-                if (prove(j, z & (31 * masks[depth]), depth, r - match, t - 1,
-                          std::min(k, shortest), k))
+                if (prove(j, z.trim(depth), depth, r - match, t - 1, std::min(k, shortest), k))
                     continue;
                 if (branch(j) && depth < k && depth < shortest) {
                     --bit;
@@ -132,10 +186,14 @@ class Forest {
         if (k < source)
             return false;
         Index u = child(i);
-        for (Index x = !k; x < radix; ++x)
-            if (!prove({u, x}, q + (Word(x) << (5 * k)), k + 1, r, t, shortest, 0))
+        // Restrict only the starting prefix. Subsequent steps can have
+        // odd sums. Partial coverage cannot raise the subtree minimum.
+        const Index step = even ? 2 : 1;
+        for (Index x = k ? 0 : step; x < radix; x += step)
+            if (!prove({u, x}, q.push(k, x), k + 1, r, t, shortest, 0, even))
                 return false;
-        rows[u].minimum = t;
+        if (!even)
+            rows[u].minimum = t;
         return true;
     }
 
@@ -155,7 +213,7 @@ class Forest {
         }
     }
 
-public:
+  public:
     explicit Forest(Index maximum) : limit(maximum) {
         rows.reserve(limit);
         pool.reserve(2 * limit + 100);
@@ -163,13 +221,19 @@ public:
         rows.resize(1); // slot zero is always d(q,0) = 0
     }
 
-    void run(Index levels, int target) {
+    void run(Index levels, int target, bool even) {
         // The early times are additional goals to certify, never assumptions.
         constexpr int lower[] = {0, 1, 2, 3, 4, 6, 8, 10, 11, 12, 16, 18, 53};
-        for (Index i = 1; i <= levels; ++i)
+        for (Index i = 1; i <= levels; ++i) {
+            // One addition can give at most one visit.
+            if (even)
+                rows[0].label[i] = i;
             split({0, i}, 0);
+        }
+        if (even && !prove({0, levels}, 0, 0, levels, target, deep, 0, true))
+            throw std::runtime_error("unresolved palindrome-start demand");
         for (Index i = levels; i; --i)
-            if (!prove({0, i}, 0, 0, i, i == levels ? target : lower[i], depth_limit, 0))
+            if (!prove({0, i}, 0, 0, i, i == levels && !even ? target : lower[i], deep, 0))
                 throw std::runtime_error("unresolved demand");
         for (Index i = 1; i <= levels; ++i)
             emit({0, i}, 0);
@@ -190,10 +254,12 @@ Index argument(std::string_view s, Index upper) {
 } // namespace
 
 int main(int argc, char **argv) try {
-    if (argc != 4)
-        throw std::invalid_argument("usage: decimal_window VISITS MINIMUM MAX_ROWS > certificate.bin");
-    Index r = argument(argv[1], 13), t = argument(argv[2], branch_tag - 1);
-    Forest(argument(argv[3], 1000000000)).run(r, t);
+    bool even = argc == 5 && std::string_view(argv[4]) == "even";
+    if (argc != 4 && !even)
+        throw std::invalid_argument(
+            "usage: decimal_window VISITS MINIMUM MAX_ROWS [even] > certificate.bin");
+    Index r = argument(argv[1], even ? 12 : 13), t = argument(argv[2], branch_tag - 1);
+    Forest(argument(argv[3], 1000000000)).run(r, t, even);
 } catch (const std::exception &error) {
     std::cerr << error.what() << '\n';
     return 1;

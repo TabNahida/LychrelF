@@ -15,7 +15,7 @@ namespace {
 using Index = std::uint32_t;
 using Count = std::uint64_t;
 using Wide = __uint128_t;
-constexpr int depth_limit = 25;
+constexpr int depth_limit = 37;
 constexpr Index first_node = 256;
 
 int argument(std::string_view s, int lower, int upper) {
@@ -92,6 +92,17 @@ class Tree {
 
 public:
     Index root = 0, rows = 0;
+    // A palindrome has even opposite sums, including zero padding.
+    // A short leaf bounds every continuation, even when the general
+    // price of an internal vertex is attained on an odd child.
+    Index palindrome(Index i, bool outer = true) const {
+        if (i < first_node)
+            return i;
+        Index best = 255;
+        for (Index q = outer ? 2 : 0; q <= 18; q += 2)
+            best = std::min(best, palindrome(descend(i, q), false));
+        return best;
+    }
     Tree() = default; // d(q,0) = 0
     explicit Tree(Input &in, bool upper = false) : density(upper) { root = read(in, 0); }
     Index score(Index i) const { return i < first_node ? i : at(i).extreme; }
@@ -214,8 +225,9 @@ int main(int argc, char **argv) try {
                   << s.leaves << ' ' << s.depth << ' ' << 2 * s.nontrivial << std::endl;
         return 0;
     }
-    if (argc != 4)
-        throw std::invalid_argument("usage: audit_decimal_window FILE (VISITS MINIMUM | density B A C)");
+    bool even = argc == 5 && std::string_view(argv[4]) == "even";
+    if (argc != 4 && !even)
+        throw std::invalid_argument("usage: audit_decimal_window FILE (VISITS MINIMUM [even] | density B A C)");
     int levels = argument(argv[2], 1, 18);
     Index target = argument(argv[3], 1, 223);
     Input in(argv[1]);
@@ -229,7 +241,10 @@ int main(int argc, char **argv) try {
     }
     if (in.next() != -1)
         throw std::runtime_error("trailing data");
-    if (previous.score(previous.root) < target)
+    Index bound = even ? previous.palindrome(previous.root) : previous.score(previous.root);
+    if (even)
+        std::cout << "even " << bound << std::endl;
+    if (bound < target)
         throw std::runtime_error("claimed bound not reached");
 } catch (const std::exception &error) {
     std::cerr << error.what() << '\n';

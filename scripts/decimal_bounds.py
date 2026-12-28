@@ -45,7 +45,7 @@ def image(q, bit):
     return tuple(int(x)+int(y) for x, y in zip(a, b)), a == b
 
 
-def small_forest(data: bytes, visits: int):
+def small_forest(data: bytes, visits: int, *, even=False):
     """Separate recursive checker for the demonstration (depth at most 3)."""
     stream = iter(data)
 
@@ -77,7 +77,9 @@ def small_forest(data: bytes, visits: int):
                 shorter = lookup(previous, z)
                 bound = shorter if match else max(shorter, lookup(level, z))
                 check(t <= 1+bound, "invalid visit bound")
-        minima.append(level[0])
+        # Even sums restrict only the starting leaf. Check every edge above.
+        minima.append(min(t for q, t in leaves if all(d % 2 == 0 for d in q))
+                      if even else level[0])
         previous = level
     check(next(stream, None) is None, "trailing bytes")
     return tuple(minima)

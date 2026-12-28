@@ -4,13 +4,13 @@
 
 Continue reverse-and-add even after a palindrome. For any positive
 decimal input $n$, let $H(n,t)$ count palindromes at steps 1 through
-$t$, and let $H_0(n,t)$ include step 0 as well. Two different finite
+$t$, and let $H_0(n,t)$ include step 0 as well. Several finite
 certificates give the following results at **every** input width.
 
 * **Thirteenth visit.** Counting from step 1, the thirteenth visit
-  requires at least **97 additions**. Any 96 consecutive terms contain
+  requires at least **101 additions**. Any 100 consecutive terms contain
   at most 12 palindromes. Counting the initial term, the lower bound
-  is step 96. Attainability remains open here.
+  is step 100. Attainability remains open here.
 * **Frequency.** For every $t\ge0$,
 
 ```math
@@ -95,7 +95,24 @@ A palindrome at the start of a window can be counted as a virtual
 output. Take its own digits as the sum sequence with carry zero.
 The two streams agree, the new sums are the real paired sums of the
 palindrome, and the inequalities hold for that first edge as well.
-This proves the statement for any 96 consecutive terms.
+Thus the earlier calculation covers any 96 consecutive terms.
+
+The stronger observation is that **every** paired sum of a palindrome is
+even. In the [new forest](../results/decimal/hundred.json), minimize
+$d_{12}$ only over starting leaves whose entire prefixes are even.
+At the root this permits `2, 4, ..., 18`, and deeper down also `0`.
+As soon as one addition has occurred the restriction disappears.
+In fact the readers check both carry options for all nontrivial leaves,
+including the ones with odd sums. The unrestricted minimum is still 53.
+The even minimum is **100**. The converse of the parity test is unnecessary.
+
+If a window contains thirteen hits, restart at its first hit. The
+twelfth *further* hit must be at least 100 positions away, so the window
+contains at least 101 terms. If the first hit counts at step 1 or later,
+the thirteenth is at step 101 or later. A smaller check illustrates the
+same distinction. Nine further hits require at least 15 steps from a
+palindrome, attained by 10001 at times `0, 1, 2, 3, 5, 8, 9, 10, 11, 15`
+including the starting hit.
 
 ## 3. A bound for arbitrarily long segments
 
@@ -152,7 +169,8 @@ a full Lean and Nanoda replay.
 | Certificate | Maximum depth | Leaves | Directed tests |
 |---|---:|---:|---:|
 | Small forest through step 18 | 2 | 2,826 | 5,268 |
-| Thirteenth visit | 23 | 5,727,304,386 | 11,408,789,218 |
+| Earlier bound of 97 | 23 | 5,727,304,386 | 11,408,789,218 |
+| 100 consecutive terms | 27 | 9,637,736,022 | 19,204,148,146 |
 | Frequency | 25 | 546,893,730 | 1,093,787,460 |
 
 A preorder byte 255 starts a branch with 18 children at the root
@@ -178,11 +196,29 @@ The first command after the build cross-checks a 2,983-byte forest in
 Python and C++ and tests damaged certificates. The next expands the
 price table and checks every edge. Allow 12 GiB of RAM. The two
 larger searches below are optional. Use a 64-bit machine with tens of
-GiB of memory. The thirteenth-visit forest alone takes about 6 GB on
+GiB of memory. The earlier thirteenth-visit forest alone takes about 6 GB on
 disk and is regenerated locally.
 
 ```sh
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_bounds.py --rebuild --keep build/density
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_bounds.py --window --keep build/visits
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_bounds.py --forest build/visits/window.bin
+```
+
+For the 100-term bound the [generator](../scripts/decimal_window.cpp)
+builds a 10,173,165,801-byte file locally. The [driver](../scripts/decimal_hundred.py)
+always runs the CPU audit. The optional [CUDA reader](../scripts/cuda_window.cu)
+expands the tree by depth and propagates carry bits on the GPU. The two
+audits produced identical per-tree totals, minima and depths. The file
+digest identifies the run. A digest alone cannot replace either audit.
+
+The first command below runs small controls, including the 15-step
+example. The second regenerates and checks the full certificate. The
+last two commands require a CUDA installation and a compatible GPU.
+
+```sh
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --generate build/hundred.bin
+xmake -b cuda_window
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --cuda --forest build/hundred.bin
 ```

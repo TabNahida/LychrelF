@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from scripts import decimal_bounds as db
+from scripts import decimal_hundred as dh
 
 
 class DecimalBoundsTests(unittest.TestCase):
@@ -51,6 +52,22 @@ class DecimalBoundsTests(unittest.TestCase):
         self.assertEqual([r["bound"] for r in forest["levels"]], [*db.EARLY[:-1], 53, db.WINDOW])
         self.assertEqual(forest["bytes"], sum(r["branches"]*19 for r in forest["levels"]))
 
+    def test_hundred_terms(self):
+        data = json.loads(dh.REPORT.read_text())
+        levels = data["levels"]
+        self.assertEqual([r["bound"] for r in levels], [*db.EARLY[:-1], 53])
+        self.assertEqual(data["from_palindrome"], dh.SPAN)
+        self.assertEqual(len(levels), dh.VISITS)
+        self.assertEqual(data["bytes"], sum(19*r["branches"] for r in levels))
+        self.assertEqual(sum(r["edge_checks"] for r in levels), 19_204_148_146)
+        self.assertEqual(max(r["depth"] for r in levels), 27)
+        # An odd leading sum at a short leaf is ineligible.
+        sample = b"\xff"+bytes([0, 1])*9
+        self.assertEqual(db.small_forest(sample, 1), (0,))
+        self.assertEqual(db.small_forest(sample, 1, even=True), (1,))
+        with self.assertRaises(ValueError):
+            db.small_forest(sample.replace(b"\0", b"\2"), 1, even=True)
+
     @unittest.skipUnless(all((db.ENGINE / name).is_file() for name in
                             ("decimal_window", "audit_decimal_window")), "build with xmake")
     def test_native_demo(self):
@@ -58,5 +75,7 @@ class DecimalBoundsTests(unittest.TestCase):
             env = dict(os.environ, OMP_NUM_THREADS="2")
             subprocess.run([sys.executable, "-I", "-B", str(db.ROOT/"scripts/decimal_bounds.py"),
                             "--keep", work], env=env, check=True, capture_output=True)
+            subprocess.run([sys.executable, "-I", "-B", str(db.ROOT/"scripts/decimal_hundred.py")],
+                           env=env, check=True, capture_output=True)
             with self.assertRaises(ValueError):
                 db.small_forest((Path(work)/"demo.bin").read_bytes()[:-1], 12)
