@@ -18,6 +18,8 @@ Thus even gaps that grow sublinearly with time cannot suffice forever. Indeed th
 
 One can also [bound the depth itself](decimal-ceiling.md). In an infinite sequence of these comparisons, no subsequence of depths could tend to infinity.
 
+For the nine-pair type, a [sharp bound on the peak](decimal-peaks.md) gives $M\ge\lfloor5R/2\rfloor+1$ once $R\ge4$.
+
 At [fixed depth](decimal-fixed.md), minimizing the initial gap gives a different sequence, with a first distinction between total widths for digits and sums at round nine.
 
 ## 2. Sharp minima and counts

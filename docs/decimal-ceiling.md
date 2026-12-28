@@ -16,7 +16,9 @@ a+b\le w+8 .
 
 This is a bound even for a single exceptional peak, wherever it occurs. The largest unchecked gap $M$ in $R$ comparisons satisfies $2M\ge 3R-19$. Indeed $w-2a\le M$ at the shallowest comparison and $w+3(R-1)-2b\le M$ at the last. The former [gap estimate](decimal-tracking.md) is stronger for small $R$.
 
-To prove this, measure something at **every step**. At phase $i$ use the [twelve rows](../scripts/decimal_halves.py) $(h_i,u_i,v_i,l_i)$. From the high end read $h_i$ followed by copies of $u_i$. From the low end read $l_i$ backwards, then copies of $v_i$ backwards. These give reference sums $q(d,i)$ at zero-based pair indices $d$. The first 34 pairs lead into a nine-pair cycle. Phase advances by one at each addition, modulo twelve. The width increases exactly at phases $3,7,11$.
+For $R\ge4$, the [sharp bound](decimal-peaks.md) for this type is $5b+a+8\le3w$. In particular $6M\ge15R+1$.
+
+To prove $a+b\le w+8$, measure something at **every step**. At phase $i$ use the [twelve rows](../scripts/decimal_halves.py) $(h_i,u_i,v_i,l_i)$. From the high end read $h_i$ followed by copies of $u_i$. From the low end read $l_i$ backwards, then copies of $v_i$ backwards. These give reference sums $q(d,i)$ at zero-based pair indices $d$. The first 34 pairs lead into a nine-pair cycle. Phase advances by one at each addition, modulo twelve. The width increases exactly at phases $3,7,11$.
 
 Write $D_t$ for the longest initial string of sums matching this reference at time $t$, capped at half the width, rounded down. Call this the **regular depth**. Suppose that throughout steps $0,\ldots,T$ the phases and width increases follow this schedule, $D_t\ge n\ge37$ and $w\ge2n+9$. The sharp inequality is
 

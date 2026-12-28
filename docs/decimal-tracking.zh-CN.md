@@ -18,6 +18,8 @@ M=\max_{0\le j<R}(W_j-2d_j),\qquad R\ge3\quad\Longrightarrow\quad M\ge R+7 .
 
 还可以直接[限制深度本身](decimal-ceiling.zh-CN.md)。在一段无限延续的比较中，任何深度子列都不可能趋于无穷。
 
+九对循环型的[峰值上界](decimal-peaks.zh-CN.md)可取等，当 $R\ge4$ 时给出 $M\ge\lfloor5R/2\rfloor+1$。
+
 若[固定深度](decimal-fixed.zh-CN.md)并使初始空隙尽可能小，得到的是另一列数。逐位比较和只看数位和所需的最小总位数，到第九轮首次不同。
 
 ## 2. 精确最小值与计数
