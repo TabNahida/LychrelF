@@ -230,6 +230,8 @@ Can deeper and deeper matches occur far apart? If at least 71 pairs match at eve
 
 For a fixed comparison depth, [four returns](decimal-neutral.md) eleven steps apart require an initial middle of at least 25 digits once 58 pairs are watched. With twelve steps between comparisons and 71 pairs watched, the neutral type needs 19 digits. Both limits are attained for every greater depth as well.
 
+Do the sums and the digits really give different problems? At 71 pairs, a [160-digit integer](decimal-fixed.md) achieves nine twelve-step returns for sums, while the shortest literal match takes 161 digits.
+
 **A palindrome during a return.** Through 47 steps, [28 returning pair sums](decimal-palindrome.md) exclude even a single palindrome in that interval. With 27 pairs, all exceptions have their palindrome at step 27 and their match at step 40. A [variable-spacing construction](decimal-spacing.md) gives 84,814,248 distinct palindromes from 1,000-digit inputs alone.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can

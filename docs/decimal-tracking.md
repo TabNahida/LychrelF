@@ -18,6 +18,8 @@ Thus even gaps that grow sublinearly with time cannot suffice forever. Indeed th
 
 One can also [bound the depth itself](decimal-ceiling.md). In an infinite sequence of these comparisons, no subsequence of depths could tend to infinity.
 
+At [fixed depth](decimal-fixed.md), minimizing the initial gap gives a different sequence, with a first distinction between total widths for digits and sums at round nine.
+
 ## 2. Sharp minima and counts
 
 For each number of rounds the least possible $M$ is the same for both tests. The last column counts integers at **each** stated starting width, requiring literal digit equality. In the table $k\ge0$. No other widths attain these minima.
