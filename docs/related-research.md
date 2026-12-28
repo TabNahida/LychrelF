@@ -228,6 +228,8 @@ How little of such an orbit identifies its growth pattern? If at least 2,655 sum
 
 Can deeper and deeper matches occur far apart? If at least 71 pairs match at every comparison twelve steps apart, [all the depths are bounded](decimal-ceiling.md) on a single orbit. A sharp estimate for the underlying digit sums is attained by a 151-digit integer whose regular depth jumps from 71 to 76 in one step.
 
+For a fixed comparison depth, [four returns](decimal-neutral.md) eleven steps apart require an initial middle of at least 25 digits once 58 pairs are watched. With twelve steps between comparisons and 71 pairs watched, the neutral type needs 19 digits. Both limits are attained for every greater depth as well.
+
 **A palindrome during a return.** Through 47 steps, [28 returning pair sums](decimal-palindrome.md) exclude even a single palindrome in that interval. With 27 pairs, all exceptions have their palindrome at step 27 and their match at step 40. A [variable-spacing construction](decimal-spacing.md) gives 84,814,248 distinct palindromes from 1,000-digit inputs alone.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can
