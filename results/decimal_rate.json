@@ -1,0 +1,156 @@
+{
+  "neutral": {
+    "bytes": 77201,
+    "sha256": "6d9cf77f587077eb1915a288f45a75fb039f6cf1cf96eca9046e5529db0bc043"
+  },
+  "terminal": {
+    "bytes": 3203,
+    "sha256": "44c50b6190af5e701bd3af393ca826753443d6802e2f27c32f36346a69cc9587"
+  },
+  "charge": 167,
+  "pair": 83,
+  "graph": {
+    "vertices": 4216562,
+    "leaves": 3994632,
+    "transitions": 5405740,
+    "depth": 30,
+    "refinement": {
+      "bytes": 2903185,
+      "sha256": "2c5d615ee2a62048640f9e4f72ce7c92111835bde368386ca985e85d114dba80"
+    },
+    "labels": {
+      "bytes": 202394976,
+      "sha256": "08fc5f1c6a052135ec05c6581666d981cbb4be35d92aaadaad71d25ae4832494"
+    },
+    "maxima": [
+      330,
+      330,
+      330,
+      330,
+      413,
+      413,
+      248,
+      247,
+      330,
+      329,
+      329,
+      329
+    ]
+  },
+  "final": [
+    {
+      "width": 19,
+      "prefixes": 0,
+      "profiles": 595,
+      "exceptions": 595,
+      "generated": 12920,
+      "removed_by_step": {
+        "1": 58,
+        "2": 100,
+        "3": 152,
+        "4": 285
+      },
+      "budgets": {
+        "5": 595
+      }
+    },
+    {
+      "width": 20,
+      "prefixes": 12739,
+      "profiles": 14,
+      "exceptions": 14,
+      "generated": 68,
+      "removed_by_step": {
+        "2": 14
+      },
+      "budgets": {
+        "5": 14
+      }
+    },
+    {
+      "width": 21,
+      "prefixes": 32307,
+      "profiles": 362,
+      "exceptions": 349,
+      "generated": 2518,
+      "removed_by_step": {
+        "1": 19,
+        "2": 151,
+        "3": 165,
+        "4": 14
+      },
+      "budgets": {
+        "4": 349
+      }
+    },
+    {
+      "width": 22,
+      "prefixes": 19723,
+      "profiles": 149,
+      "exceptions": 26,
+      "generated": 11722,
+      "removed_by_step": {
+        "1": 5,
+        "2": 1,
+        "3": 3,
+        "4": 15,
+        "7": 1,
+        "8": 1
+      },
+      "budgets": {
+        "4": 26
+      }
+    },
+    {
+      "width": 23,
+      "prefixes": 7857,
+      "profiles": 124,
+      "exceptions": 109,
+      "generated": 163,
+      "removed_by_step": {
+        "1": 74,
+        "2": 28,
+        "3": 7
+      },
+      "budgets": {
+        "3": 109
+      }
+    },
+    {
+      "width": 24,
+      "prefixes": 5992,
+      "profiles": 443,
+      "exceptions": 263,
+      "generated": 60434,
+      "removed_by_step": {
+        "1": 78,
+        "2": 154,
+        "3": 15,
+        "5": 7,
+        "6": 7,
+        "7": 2
+      },
+      "budgets": {
+        "3": 263
+      }
+    },
+    {
+      "width": 25,
+      "prefixes": 2,
+      "profiles": 0,
+      "exceptions": 0,
+      "generated": 0,
+      "removed_by_step": {},
+      "budgets": {}
+    },
+    {
+      "width": 26,
+      "prefixes": 2,
+      "profiles": 0,
+      "exceptions": 0,
+      "generated": 0,
+      "removed_by_step": {},
+      "budgets": {}
+    }
+  ]
+}

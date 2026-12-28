@@ -101,10 +101,10 @@ struct Count {
     }
 };
 void solve(const std::string &x) {
-    if (x.empty() || x.size() > 10000000 || x.front() == '0' ||
+    if (x.empty() || x.size() > 100000000 || x.front() == '0' ||
         x.find_first_not_of("0123456789") != std::string::npos)
         throw std::invalid_argument(
-            "expected a positive decimal word of at most ten million digits");
+            "expected a positive decimal word of at most one hundred million digits");
     Product parents;
     Count reached, grand;
     std::size_t n = x.size();

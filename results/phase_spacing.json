@@ -1,0 +1,274 @@
+{
+  "small_scans": 216,
+  "independent_words": 294840,
+  "pairs": 261,
+  "sha256": "a0c110bb94645e25467022c642af85c8407f16b75433bfd84f59e5e4c66e9c86",
+  "table": [
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 2,
+      "necklaces": 1,
+      "maximizing": 1,
+      "score": 1,
+      "word": "01",
+      "gap": 45
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 3,
+      "necklaces": 2,
+      "maximizing": 1,
+      "score": 9,
+      "word": "001",
+      "gap": 21
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 5,
+      "necklaces": 6,
+      "maximizing": 6,
+      "score": 1,
+      "word": "00001",
+      "gap": 3069
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 7,
+      "necklaces": 18,
+      "maximizing": 18,
+      "score": 1,
+      "word": "0000001",
+      "gap": 49149
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 11,
+      "necklaces": 186,
+      "maximizing": 2,
+      "score": 89,
+      "word": "00010001101",
+      "gap": 141381
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 13,
+      "necklaces": 630,
+      "maximizing": 630,
+      "score": 1,
+      "word": "0000000000001",
+      "gap": 201326589
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 17,
+      "necklaces": 7710,
+      "maximizing": 7710,
+      "score": 1,
+      "word": "00000000000000001",
+      "gap": 51539607549
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 19,
+      "necklaces": 27594,
+      "maximizing": 27594,
+      "score": 1,
+      "word": "0000000000000000001",
+      "gap": 824633720829
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 23,
+      "necklaces": 364722,
+      "maximizing": 2,
+      "score": 178481,
+      "word": "00000001010101001111001",
+      "gap": 1182793869
+    },
+    {
+      "ordinary": 2,
+      "depth": 2,
+      "rounds": 25,
+      "necklaces": 1342182,
+      "maximizing": 6,
+      "score": 1100586419201,
+      "word": "0000100001000010000100001",
+      "gap": 3069
+    },
+    {
+      "ordinary": 4,
+      "depth": 2,
+      "rounds": 5,
+      "necklaces": 6,
+      "maximizing": 2,
+      "score": 25,
+      "word": "00011",
+      "gap": 629145
+    },
+    {
+      "ordinary": 4,
+      "depth": 2,
+      "rounds": 25,
+      "necklaces": 1342182,
+      "maximizing": 2,
+      "score": 30223174313430832355737625,
+      "word": "0001100011000110001100011",
+      "gap": 629145
+    },
+    {
+      "ordinary": 5,
+      "depth": 3,
+      "rounds": 11,
+      "necklaces": 186,
+      "maximizing": 2,
+      "score": 89,
+      "word": "00001010011",
+      "gap": 389030044216004183
+    },
+    {
+      "ordinary": 6,
+      "depth": 2,
+      "rounds": 13,
+      "necklaces": 630,
+      "maximizing": 8,
+      "score": 79,
+      "word": "0000011011111",
+      "gap": 241020020999119107615471
+    },
+    {
+      "ordinary": 10,
+      "depth": 2,
+      "rounds": 11,
+      "necklaces": 186,
+      "maximizing": 2,
+      "score": 979,
+      "word": "00001001101",
+      "gap": 1356414628774547667003753254543451
+    }
+  ],
+  "examples": [
+    {
+      "gap": 21,
+      "bases": [
+        65,
+        86
+      ],
+      "digits": [
+        [
+          1,
+          21,
+          19,
+          16,
+          20
+        ],
+        [
+          1,
+          28,
+          25,
+          21,
+          27
+        ]
+      ],
+      "records": [
+        [
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            9,
+            5,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "gap": 147,
+      "bases": [
+        23,
+        170
+      ],
+      "digits": [
+        [
+          1,
+          7,
+          5,
+          5,
+          8,
+          6,
+          6
+        ],
+        [
+          1,
+          56,
+          40,
+          38,
+          60,
+          41,
+          55
+        ]
+      ],
+      "records": [
+        [
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          [
+            9,
+            5,
+            6
+          ],
+          [
+            2,
+            2,
+            3
+          ]
+        ],
+        [
+          [
+            5,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            4
+          ]
+        ]
+      ]
+    }
+  ]
+}

@@ -40,7 +40,10 @@ class EightTests(unittest.TestCase):
         for mode in eight.MODES:
             out = eight.batch(ENGINE.parent, None, sample, mode)
             rows.append(eight.parse(out, sample))
-            for case in ("16", "8192", "114", "17bad"):
+            # 8192 is the first case using labels wider than 64 bits.
+            wide = eight.batch(ENGINE.parent, None, [8192], mode)
+            self.assertEqual(wide.split()[:5], ["8192", "21", "96", "75", "0"])
+            for case in ("16", "32768", "114", "17bad"):
                 proc = subprocess.run([ENGINE, mode, "100000"], input=case+"\n",
                                       capture_output=True, text=True, timeout=30)
                 self.assertNotEqual(proc.returncode, 0, (case, proc.stdout))

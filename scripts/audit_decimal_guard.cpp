@@ -230,10 +230,10 @@ int main(int argc, char **argv) try {
             "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT [--width WIDTH]");
     std::ifstream f(argv[1], std::ios::binary), g(argv[2]);
     require(f && g, "could not open input");
-    int k = positive(argv[3], 10000000);
+    int k = positive(argv[3], 100000000);
     int n = explicitWidth ? positive(argv[7], 1000000) : 0;
     require(!explicitWidth || 2 * k <= n, "overlapping ends");
-    verify(f, g, explicitWidth ? k : k + 3, positive(argv[4], 10000000), positive(argv[5], 65536),
+    verify(f, g, explicitWidth ? k : k + 3, positive(argv[4], 100000000), positive(argv[5], 65536),
            n);
 } catch (const std::exception &e) {
     std::cerr << e.what() << '\n';

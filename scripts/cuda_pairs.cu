@@ -3,6 +3,9 @@
 // Compare the entire transcript against decimal_orbit and cuda_orbit.
 // Consecutive launches, including those in a graph, are stream-ordered.
 #include "decimal_seed.hpp"
+#include "decimal_frontier.hpp"
+#include <memory>
+#include <cstdio>
 #include <cuda_runtime.h>
 #include <algorithm>
 #include <charconv>
@@ -166,7 +169,109 @@ __global__ void step(const uint4 *__restrict__ words, uint4 *__restrict__ out, D
 }
 __global__ void advance(Index *base, Index n) { *base += n; }
 
-void solve(const std::string &seed, Index t, bool warp) {
+// For a guarded run, copy only the neighbourhood of the moving cut.
+// Compute the next group on the GPU while the CPU processes the previous
+// one. The window is a performance choice. Every access is range checked.
+constexpr Index span = 128;
+constexpr int window = 512;
+__global__ void sample(const uint4 *in, const Data *rows, const Index *base, Index j,
+                       const int *anchor, Byte *strip) {
+    int k = threadIdx.x;
+    int n = rows[*base + j].width;
+    strip[window * j + k] = val(reinterpret_cast<const Byte *>(in), n, *anchor + k);
+}
+
+struct Batch {
+    int start;
+    Data rows[span + 1];
+    Byte q[span * window];
+};
+struct HostBatches {
+    Batch *p;
+    HostBatches() { cudaOK(cudaMallocHost(&p, 2 * sizeof(Batch))); }
+    ~HostBatches() { cudaFreeHost(p); }
+    HostBatches(const HostBatches &) = delete;
+    HostBatches &operator=(const HostBatches &) = delete;
+};
+struct Protection {
+    guard_frontier::Frontier state;
+    Buffer<int> start{1};
+    Buffer<Byte> strip{window * span};
+    HostBatches batches;
+    using Closer = int (*)(std::FILE *);
+    std::unique_ptr<std::FILE, Closer> file;
+    Index processed = 0;
+    Clock::time_point began = Clock::now();
+
+    Protection(int depth, int limit, const char *path)
+        : state(depth, limit), file(std::fopen(path, "wbx"), std::fclose) {
+        if (!file)
+            throw std::runtime_error("need a new writable cut file");
+    }
+    Batch &batch(Index offset) { return batches.p[(offset / span) % 2]; }
+
+    void plan(Index offset, cudaStream_t stream) {
+        auto &b = batch(offset);
+        // The boundary never moves inward. Reserve space for the full
+        // uncertain suffix, even if it reaches the maximum length.
+        b.start = state.m + guard_frontier::Frontier::maxlen - window;
+        cudaOK(cudaMemcpyAsync(start.p, &b.start, sizeof(int), cudaMemcpyHostToDevice, stream));
+    }
+    void finish_batch(Index offset, Index count, const Data *rows, cudaStream_t stream) {
+        auto &b = batch(offset);
+        cudaOK(cudaMemcpyAsync(b.q, strip.p, count * window, cudaMemcpyDeviceToHost, stream));
+        cudaOK(cudaMemcpyAsync(b.rows, rows + offset, (count + 1) * sizeof(Data),
+                               cudaMemcpyDeviceToHost, stream));
+        if (offset)
+            consume(offset - span, span);
+        cudaOK(cudaStreamSynchronize(stream));
+    }
+    void consume(Index offset, Index count) {
+        if (offset != processed)
+            throw std::logic_error("out-of-order batch");
+        auto &b = batch(offset);
+        Byte record[8 * span];
+        int used = 0;
+        auto emit = [&](unsigned v, int bytes) {
+            for (int j = 0; j < bytes; ++j)
+                record[used++] = Byte(v >> (8 * j));
+        };
+        for (Index i = 0; i < count; ++i) {
+            auto in = b.rows[i], out = b.rows[i + 1];
+            auto q = [&](int j) {
+                if (j < b.start || j >= b.start + window)
+                    throw std::runtime_error("cut left the GPU window at " +
+                                             std::to_string(processed));
+                return int(b.q[i * window + (j - b.start)]);
+            };
+            guard_frontier::reference(state, q);
+            guard_frontier::write_cut(state, q, emit);
+            if (out.width - in.width > 1 || in.matching >= in.width / 2 ||
+                out.matching >= out.width / 2 ||
+                !state.update(q, out.width - in.width, out.matching + 1))
+                throw std::runtime_error("no certificate at " + std::to_string(processed + 1));
+            ++processed;
+            if (processed % 100000 == 0)
+                std::cerr << processed << " " << out.width << " " << state.m << " " << state.work
+                          << " " << std::chrono::duration<double>(Clock::now() - began).count()
+                          << std::endl;
+        }
+        if (used != int(8 * count) || std::fwrite(record, 8, count, file.get()) != count)
+            throw std::runtime_error("cut write failed");
+    }
+    void finish(Index t, Index n, const std::vector<Byte> &host) {
+        if (processed != t)
+            throw std::runtime_error("incomplete guard");
+        guard_frontier::reference(
+            state, [&](int i) { return i < int(n) ? int(host[i]) + host[n - 1 - i] : 0; });
+        if (std::fclose(file.release()) != 0)
+            throw std::runtime_error("cut close failed");
+        std::cerr << "checked " << t << " " << n << " " << state.m << " " << state.work << " "
+                  << state.layers << "\n";
+    }
+};
+
+void solve(const std::string &seed, Index t, bool warp, Protection *guard) {
     auto start = Clock::now();
     Index n = seed.size(), cap = (t + n + 1) / 2;
     Buffer<uint4> a((cap + 15) / 16), b((cap + 15) / 16);
@@ -184,10 +289,15 @@ void solve(const std::string &seed, Index t, bool warp) {
     cudaOK(cudaMemcpy(table.p, &begin, sizeof begin, cudaMemcpyHostToDevice));
     cudaStream_t stream;
     cudaOK(cudaStreamCreate(&stream));
-    constexpr Index span = 128, block = 128;
+    constexpr Index block = 128;
     Index perBlock = warp ? warpWidth * (block / 32) : 16 * block;
     Index grid = std::min<Index>(1280, (cap + perBlock - 1) / perBlock);
     auto launch = [&](Index j) {
+        if (guard) {
+            sample<<<1, window, 0, stream>>>(j % 2 ? b.p : a.p, table.p, base.p, j, guard->start.p,
+                                             guard->strip.p);
+            cudaOK(cudaGetLastError());
+        }
         if (warp)
             warpStep<<<grid, block, 0, stream>>>(reinterpret_cast<const Byte *>(j % 2 ? b.p : a.p),
                                                  reinterpret_cast<Byte *>(j % 2 ? a.p : b.p),
@@ -209,7 +319,11 @@ void solve(const std::string &seed, Index t, bool warp) {
         cudaOK(cudaStreamEndCapture(stream, &graph));
         cudaOK(cudaGraphInstantiate(&exec, graph, 0));
         for (Index i = 0; i < t / span; i++) {
+            if (guard)
+                guard->plan(i * span, stream);
             cudaOK(cudaGraphLaunch(exec, stream));
+            if (guard)
+                guard->finish_batch(i * span, span, table.p, stream);
             if (i % 128 == 127)
                 cudaOK(cudaStreamSynchronize(stream));
         }
@@ -217,8 +331,16 @@ void solve(const std::string &seed, Index t, bool warp) {
         cudaOK(cudaGraphExecDestroy(exec));
         cudaOK(cudaGraphDestroy(graph));
     }
-    for (Index i = 0; i < t % span; ++i)
+    Index left = t % span;
+    if (guard && left)
+        guard->plan(t - left, stream);
+    for (Index i = 0; i < left; ++i)
         launch(i);
+    if (guard) {
+        if (left)
+            guard->finish_batch(t - left, left, table.p, stream);
+        guard->consume(t - (left ? left : span), left ? left : span);
+    }
     cudaOK(cudaStreamSynchronize(stream));
     cudaOK(cudaStreamDestroy(stream));
 
@@ -243,6 +365,8 @@ void solve(const std::string &seed, Index t, bool warp) {
     for (Index i = 0; i < after.size(); i++)
         if (host[i] + host[m - 1 - i] != after[i])
             throw std::runtime_error("final sum");
+    if (guard)
+        guard->finish(t, m, host);
     Index last = 0;
     while (last < m / 2 && host[last] == host[m - 1 - last])
         ++last;
@@ -293,8 +417,10 @@ void solve(const std::string &seed, Index t, bool warp) {
 } // namespace
 int main(int argc, char **argv) try {
     bool warp = argc == 4 && std::string(argv[3]) == "--warp";
-    if (argc != 3 && !warp)
-        throw std::invalid_argument("usage: cuda_pairs (SEED|-) STEPS [--warp]");
+    bool protect = argc == 7 && std::string(argv[3]) == "--guard";
+    if (argc != 3 && !warp && !protect)
+        throw std::invalid_argument(
+            "usage: cuda_pairs (SEED|-) STEPS [--warp | --guard ZEROS LIMIT NEW_CUTS]");
     std::string arg = argv[2], seed = orbit_digits::read_seed(argv[1]);
     Index t = 0;
     auto [end, error] = std::from_chars(arg.data(), arg.data() + arg.size(), t);
@@ -303,7 +429,15 @@ int main(int argc, char **argv) try {
         end != arg.data() + arg.size() || !t || t > 100000000)
         throw std::invalid_argument("invalid seed or steps");
     cudaOK(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));
-    solve(seed, t, warp);
+    std::unique_ptr<Protection> guard;
+    if (protect) {
+        if (seed != "196")
+            throw std::invalid_argument("guard requires seed 196");
+        int depth = guard_frontier::positive(argv[4], 100000000) + 3;
+        int limit = guard_frontier::positive(argv[5], 65536);
+        guard = std::make_unique<Protection>(depth, limit, argv[6]);
+    }
+    solve(seed, t, warp, guard.get());
 } catch (const std::exception &e) {
     std::cerr << e.what() << "\n";
     return 1;

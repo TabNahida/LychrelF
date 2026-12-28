@@ -16,6 +16,7 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts import decimal_53 as example, decimal_bounds as db, decimal_guard as guard  # noqa: E402
+from scripts import decimal_53_long as large  # noqa: E402
 from scripts.return_seeds import check, store  # noqa: E402
 
 REPORT = ROOT/"results/decimal_53_rounds.json"
@@ -25,16 +26,17 @@ PROTECTED, LIMIT = 113736, 16384
 SAMPLES = (1, 2, 100, 500, 1000, 1136, 1137, 1195, 1196, 2000, 2136, 2145, 2259, 2262, 2263)
 
 
-def split_counts(seed, fixed=0):
+def split_counts(seed, fixed=0, width=WIDTH):
     """Allow all ordered splits except a leading zero outside a fixed prefix."""
     counts = Counter()
-    for i in range(fixed, WIDTH):
+    check(0 <= fixed <= width <= len(seed)//2, "invalid split range")
+    for i in range(fixed, width):
         q = int(seed[i])+int(seed[-1-i])
         choices = min(19-q, q+1)-int(not i and q <= 9)
         check(1 <= choices <= 10, "split multiplicity")
         counts[choices] += 1
     n = prod(k**v for k, v in counts.items())
-    # No decimal rendering of a 16,488-digit integer is needed.
+    # Avoid rendering tens of thousands of digits just to extract an exponent.
     power = n.bit_length()*30103//100000
     while 10**power > n:
         power -= 1
@@ -85,54 +87,71 @@ def read_depth(tape, final, steps, width):
     return depth
 
 
-def verify(folder, cuda):
-    seed = example.DIGITS.read_text().strip()
-    check(int(seed[0])+int(seed[-1]) == 7, "initial nonpalindrome")
-    steps = PERIOD*ROUNDS
-    matches = (seed, steps, "--matches", PERIOD)
-    full = db.run("decimal_orbit", *matches)
-    if cuda:
-        check(full == db.run("cuda_orbit", *matches), "CUDA return mismatches")
+LONG_REPORT = ROOT/"results/decimal_53_long_rounds.json"
+LONG_SAMPLES = (1, 2, 3, 5, 6, 1000, 2000, 2500, 2933, 2934, 3000, 3069, 3070, 4000, 4067,
+                4068, 4255, 4256, 5000, 5076, 5077, 5312, 5313, 5314, 6000)
+
+
+def verify(folder, cuda, long=False):
+    if long:
+        witness = large.WITNESS
+        rounds, protected, samples = 6000, 269054, LONG_SAMPLES
+        first, failure, splits = (50036, 50037, 50036), 5314, (0, 10000, 21145, 40000)
+    else:
+        witness = example.WITNESS
+        rounds, protected, samples = ROUNDS, PROTECTED, SAMPLES
+        first, failure, splits = (WIDTH, WIDTH, WIDTH), ROUNDS, (0, 10000, 11348)
+    seed = witness.digits.read_text().strip()
+    width = witness.width
+    check(len(seed) == witness.length and
+          any((int(seed[i])+int(seed[-1-i])) % 2 for i in range(width)), "odd sum")
+    steps = PERIOD*rounds
+
+    def replay(*options):
+        out = db.run("decimal_orbit", "-", *options, source=witness.digits)
+        if cuda:
+            check(out == db.run("cuda_orbit", "-", *options, source=witness.digits),
+                  "CUDA orbit mismatch")
+        return out
+
+    full = replay(steps, "--matches", PERIOD)
     lines, body = full.split("growth ")
-    table = read_matches(lines.splitlines(), ROUNDS, len(seed))
-    check(table[0] == (WIDTH, WIDTH, WIDTH), "first return")
+    table = read_matches(lines.splitlines(), rounds, len(seed))
+    check(table[0] == first and table[failure-1] == (1, 0, 0) and
+          all(a and b and q for a, b, q in table[:failure-1]), "first or failed return")
     plain = "growth "+body
-    check(plain == db.run("decimal_orbit", seed, steps, "scalar"), "scalar replay")
+    check(plain == db.run("decimal_orbit", "-", steps, "scalar", source=witness.digits),
+          "scalar replay")
     growth, mismatch, end = unpack(plain, len(seed), steps)
-    check(growth[:PERIOD] == BITS and table[-1] == (1, 0, 0) and
-          seed[0] == end[0] and seed[1] != end[1] and seed[-1] != end[-1],
-          "terminal comparison")
+    check(growth[:PERIOD] == witness.pattern, "growth pattern")
 
     cuts, transcript = folder/"cuts.bin", folder/"orbit.txt"
-    db.run("decimal_guard", "--seed", WIDTH, PROTECTED, LIMIT, source=example.DIGITS, output=cuts)
-    args = (seed, PROTECTED, "--cuts", cuts)
-    early = db.run("decimal_orbit", *args)
-    if cuda:
-        check(early == db.run("cuda_orbit", *args), "CUDA cut replay")
-    gains, positions, last = unpack(early, len(seed), PROTECTED)
+    db.run("decimal_guard", "--seed", width, protected, LIMIT, source=witness.digits, output=cuts)
+    early = replay(protected, "--cuts", cuts)
+    gains, positions, last = unpack(early, len(seed), protected)
     check(growth.startswith(gains) and mismatch.startswith(positions), "prefix replay")
     transcript.write_text(early)
-    audit = db.run("audit_decimal_guard", cuts, transcript, WIDTH, PROTECTED, LIMIT,
+    audit = db.run("audit_decimal_guard", cuts, transcript, width, protected, LIMIT,
                    "--width", len(seed))
     t, n, fixed, tested, total = map(int, audit.split())
-    check(t == PROTECTED and n == len(last), "audited time interval")
-    depths = read_depth(cuts.read_bytes(), fixed, t, WIDTH)
+    check(t == protected and n == len(last), "audited time interval")
+    depths = read_depth(cuts.read_bytes(), fixed, t, width)
     rows = []
     best = len(seed)
     for i, (a, b, q) in enumerate(table, 1):
         best = min(a, b, best)
-        protected = depths[i*PERIOD] if i*PERIOD <= t else None
-        if protected is not None:
-            check(protected <= best, "periodic reference")
-        if i in SAMPLES:
-            rows.append(dict(round=i, high=a, low=b, sums=q, minimum=best, guaranteed=protected))
+        guaranteed = depths[i*PERIOD] if i*PERIOD <= t else None
+        if guaranteed is not None:
+            check(guaranteed <= best, "periodic reference")
+        if i in samples:
+            rows.append(dict(round=i, high=a, low=b, sums=q, minimum=best, guaranteed=guaranteed))
     check(first_change(growth) >= t and first_change(mismatch) > t, "53-step pattern")
-    return dict(spacing=PERIOD, growth=BITS, digits=db.digest(example.DIGITS),
-                rounds=ROUNDS, steps=steps, last_width=len(end), no_palindrome=True,
+    return dict(spacing=PERIOD, growth=witness.pattern, digits=db.digest(witness.digits),
+                rounds=rounds, steps=steps, last_width=len(end), no_palindrome=True,
                 first_different_gain_index=first_change(growth),
                 first_different_mismatch_time=first_change(mismatch),
                 returns_sha256=filehash(lines), orbit_sha256=filehash(plain),
-                splits=[split_counts(seed, k) for k in (0, 10000, 11348)],
+                splits=[split_counts(seed, k, width) for k in splits],
                 family=dict(steps=t, limit=LIMIT, final_depth=fixed, tails=tested,
                             tail_lengths=total, cuts=db.digest(cuts), orbit_sha256=filehash(early)),
                 checks=rows)
@@ -142,11 +161,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--cuda", action="store_true")
+    parser.add_argument("--long", action="store_true", help="use the 100,078-digit example")
     args = parser.parse_args()
     with TemporaryDirectory() as tmp:
-        report = verify(Path(tmp), args.cuda)
-    store(REPORT, report, args.write)
-    print("Checked", ROUNDS, "rounds and verified", PROTECTED, "steps for every middle.")
+        report = verify(Path(tmp), args.cuda, args.long)
+    store(LONG_REPORT if args.long else REPORT, report, args.write)
+    print("Checked", report["rounds"], "rounds and verified", report["family"]["steps"],
+          "steps for every middle.")
 
 
 if __name__ == "__main__":

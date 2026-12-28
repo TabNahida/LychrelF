@@ -18,7 +18,19 @@
 #include <vector>
 namespace lychrel::joins {
 using namespace std;
+// The alternating eight-step seam has four wide gates. At
+// b = 8192 its label needs 68 bits. Other engines keep 64-bit keys.
+#ifdef LYCHRELF_WIDE_JOIN
+using U = __uint128_t;
+struct LabelHash {
+    size_t operator()(U x) const {
+        return uint64_t(x) ^ (uint64_t(x >> 64) * 0x9e3779b97f4a7c15ULL);
+    }
+};
+#else
 using U = uint64_t;
+using LabelHash = std::hash<U>;
+#endif
 using Id = uint32_t;
 constexpr int cap = 24;
 struct Cut {
@@ -49,14 +61,14 @@ struct Group {
     int pos[48];
     U mask[48];
     deque<Node> nodes;
-    unordered_map<U, Id> ids;
+    unordered_map<U, Id, LabelHash> ids;
     Group(int base, vector<Gate> gates) : b(base), n(gates.size()), gate(gates) {
         int w = 0;
         for (int i = 0; i < n; i++) {
             pos[i] = w;
             int k = gate[i].width();
             w += k;
-            if (w > 64)
+            if (w > int(8 * sizeof(U)))
                 throw length_error("packed label");
             mask[i] = (U(1) << k) - 1;
         }

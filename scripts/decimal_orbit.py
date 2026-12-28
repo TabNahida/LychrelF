@@ -147,7 +147,7 @@ def parse(text, t):
     return growth, trace, last, frequencies
 
 
-def report(text, t):
+def report(text, t, *, extension=None):
     growth, trace, word, frequencies = parse(text, t)
     high = 0
     records = []
@@ -170,7 +170,8 @@ def report(text, t):
                 growth_sha256=digest(growth), mismatch_sha256=digest(trace),
                 integer_sha256=digest(word), transcript_sha256=digest(text),
                 sums=[encoded[i:i+64] for i in range(0, 512, 64)],
-                continuation=fixed_prefix(sums, LENGTH_EXTENSION.get(t, 103)))
+                continuation=fixed_prefix(sums, LENGTH_EXTENSION.get(t, 103)
+                                          if extension is None else extension))
 
 
 def compare(cpu, cuda=None):

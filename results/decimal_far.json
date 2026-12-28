@@ -1,0 +1,354 @@
+{
+  "seed": 196,
+  "base": 10,
+  "independent_digit_replay_intervals": [
+    [
+      0,
+      26000000
+    ],
+    [
+      50000000,
+      100000000
+    ]
+  ],
+  "parent_count_order": [
+    "parents",
+    "parents_with_predecessors",
+    "parents_without_predecessors",
+    "two_step_predecessors"
+  ],
+  "endpoints": [
+    {
+      "orbit": {
+        "steps": 50000000,
+        "digits": 20696760,
+        "hits": [],
+        "first_mismatch": [
+          34529782,
+          6506879,
+          3765409,
+          1986386,
+          1225894,
+          758013,
+          466858,
+          286550,
+          178691,
+          110472,
+          68694,
+          43033,
+          27085,
+          17051,
+          10690,
+          6803,
+          4352,
+          2689,
+          1616,
+          1102,
+          752,
+          418,
+          290,
+          167,
+          105,
+          74,
+          50,
+          39,
+          21,
+          14,
+          7,
+          2,
+          4,
+          4,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "records": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            70,
+            7
+          ],
+          [
+            105,
+            11
+          ],
+          [
+            1237,
+            12
+          ],
+          [
+            1430,
+            13
+          ],
+          [
+            3461,
+            15
+          ],
+          [
+            3940,
+            16
+          ],
+          [
+            9777,
+            28
+          ],
+          [
+            429911,
+            30
+          ],
+          [
+            3020298,
+            32
+          ],
+          [
+            5277641,
+            40
+          ],
+          [
+            21917038,
+            43
+          ]
+        ],
+        "initial_digits": "9024388011864033937831737636852844371417222085425111995057951390",
+        "final_digits": "0930597515892215234803217250634581587357471387293413681208833208",
+        "growth_sha256": "6ece8135a013ef5b1e16ecfb735b3c2efc385d4cc4111303ed31d8c26cae3b6f",
+        "mismatch_sha256": "33c374a5404e5dcfccb077e53c6233ddebac316a2a60bf93443ee393331988a1",
+        "integer_sha256": "b5cd4d0c23effe2f86908a16a9233d39157bc79ed413fbe25e00994d4f23b05f",
+        "transcript_sha256": "9c75aec137cfe46f162bb1f7ac5664af9809793113a7962afa789b6b1cb1f426",
+        "sums": [
+          "H0476GG032GC7176I5EG62E7EB6DGA3G986D193E3450G974A233IHA1AEIA16I0",
+          "IAA417G69E9GG71I392BF00F9B065A9452FH55HG97888B989F9ACH170AGAIGAG",
+          "H56F9I8CHE7DBB71901184A8E8A40HDD999GIH0A7A8G7871HCGB9C7FCHI23I99",
+          "A86D50159537769637F2CG34G095A969C7C425155D5A3IGB97I7385C8E39DC00",
+          "DE4HI6IBA499998IG151E25IGEH1I1A5GGA2I4045G906H6A9FDA9GF26C8A9IH4",
+          "893207B39AA8IE6F2DIF2H4IGF6C7G58AE4113BAG911E97I01F318EDEIGG994E",
+          "06A9IGI9CIDD9791I139GF8I734C43D4D975F42G5DIH1II2AF3B4ADG5641C2B8",
+          "0BA82238413A4GC8E9H715162AI01E524EBGFHEHGH3BE2HIIGD8BII4FFIEIBAD"
+        ],
+        "continuation": {
+          "initial_pairs": 512,
+          "steps": 686,
+          "final_pairs": 3,
+          "max_agreement": 14
+        }
+      },
+      "parent_counts": [
+        {
+          "digits": 6779866,
+          "first": "18809951061266904352278850607527",
+          "sha256": "988f9e44aaeca4a7892b3fb7aed027384b5bdc0af7ae6aacad20f186ec3b83d8"
+        },
+        {
+          "digits": 114099,
+          "first": "10151817190032393110373391917778",
+          "sha256": "c3749363bd517a3792cb1be9cb751a43395c2b5b31e0cd08d229ec9efedf193a"
+        },
+        {
+          "digits": 6779866,
+          "first": "18809951061266904352278850607527",
+          "sha256": "f8fc598fb7da115002c30adcaaee2580b648244f4dd2b04b06bc12be421dd471"
+        },
+        {
+          "digits": 7078491,
+          "first": "41245601300964005522302173886753",
+          "sha256": "6bcfdd2e5bf361297570c7ba9b7d63a9a81a8239c08d5e08d050189fd21e588a"
+        }
+      ]
+    },
+    {
+      "orbit": {
+        "steps": 100000000,
+        "digits": 41388546,
+        "hits": [],
+        "first_mismatch": [
+          69048594,
+          13020639,
+          7534341,
+          3974981,
+          2453893,
+          1515822,
+          931155,
+          572374,
+          356399,
+          221046,
+          137305,
+          86464,
+          54298,
+          33960,
+          21548,
+          13536,
+          8716,
+          5521,
+          3413,
+          2151,
+          1431,
+          841,
+          575,
+          366,
+          208,
+          148,
+          99,
+          67,
+          35,
+          23,
+          18,
+          9,
+          9,
+          5,
+          1,
+          4,
+          2,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "records": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            25,
+            4
+          ],
+          [
+            70,
+            7
+          ],
+          [
+            105,
+            11
+          ],
+          [
+            1237,
+            12
+          ],
+          [
+            1430,
+            13
+          ],
+          [
+            3461,
+            15
+          ],
+          [
+            3940,
+            16
+          ],
+          [
+            9777,
+            28
+          ],
+          [
+            429911,
+            30
+          ],
+          [
+            3020298,
+            32
+          ],
+          [
+            5277641,
+            40
+          ],
+          [
+            21917038,
+            43
+          ]
+        ],
+        "initial_digits": "9974438904743885498437291072615778309430527499482082313623341214",
+        "final_digits": "4032433154123902839057151240128776062612926248946884464098354689",
+        "growth_sha256": "b5d9ac39128d82bb0e597fa5911b565551945f2cc10b2bb5a0cb6c43a858fc6a",
+        "mismatch_sha256": "40011db589c82e5100348dfd21d76faf6b1ffd106d02da517d606bd360289cbb",
+        "integer_sha256": "d178026b7f3bd1aa2304da26f06f1d6579a410304d4ea2402c8a06e215889a23",
+        "transcript_sha256": "67df08ab2cd313db4337f40dccaa907dc7506c7e9ebfe2155cf20a89625e9a63",
+        "sums": [
+          "IHD896GI08D87GGB8IG85D4I31D4C1BEEG519851A3E99I7G40H5527B36683518",
+          "64452DCE9ID9G63BA3BE9C3BCCCB6EDCF9A493396998G279E9DA7296IB118258",
+          "GG195ECFAEC545CDD8EG20F0E2F6G7E997D891893A3BIEBIDI9897CF2E9E993F",
+          "404841EG93II2464536D4ECA76CIEAFHI3IC2AI9F3065E9B913EA2HD9D65B069",
+          "6E2G7EAIII873F9AH7IFIH78734IEE6I8FC30AIFI9G1I5AIFI3HBFEI26D2F6D9",
+          "7BFC8AABH669FC47334E0948G3EE2C0E7A9AEEB9G9C3EI8396EH9G83215C749C",
+          "DD6BFDG9H218985B9H7EE4F3BHIF4BACEI1D591GE104DA8H804376D6BDA5C855",
+          "991EAIG3AGI9E3I536GAI0715700BBG35CD34886CIF442FBA9I3739G2HG62FHH"
+        ],
+        "continuation": {
+          "initial_pairs": 512,
+          "steps": 717,
+          "final_pairs": 4,
+          "max_agreement": 12
+        }
+      },
+      "parent_counts": [
+        {
+          "digits": 13361471,
+          "first": "38504464867307327526970839792174",
+          "sha256": "4c999c5cab41ad1463ec887b6d247acb054cbb9aaed6d201dc6754a1bfdf6ea7"
+        },
+        {
+          "digits": 210983,
+          "first": "46364055769516645710952981099576",
+          "sha256": "a2a6c7450cbad6c52fb7a41dcfe380f78e73f5a96da1abbde70bdc32968a3c48"
+        },
+        {
+          "digits": 13361471,
+          "first": "38504464867307327526970839792174",
+          "sha256": "4cc6a5cc91b4e5fd204a9e3233d8274d0325ae37a1dc75c73a99b819ee5708d6"
+        },
+        {
+          "digits": 13962534,
+          "first": "55414585775200911348192706026829",
+          "sha256": "48ccae735118ee16b7597d09c8ad1e35a51482e24cb140b179d54f8b3e6eb95c"
+        }
+      ],
+      "extended": {
+        "initial_pairs": 65536,
+        "steps": 92776,
+        "final_pairs": 2,
+        "max_agreement": 20
+      }
+    }
+  ]
+}

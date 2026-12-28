@@ -1,15 +1,19 @@
 // Eight-step exclusions. The caller omits known positive bases and
 // those with shorter returns. Every rejection is by exhaustion. A
 // budget stop is an error unless another test completes the exclusion.
+#define LYCHRELF_WIDE_JOIN
 #include "paired_join.hpp"
+#undef LYCHRELF_WIDE_JOIN
 #include "exact_buckets.hpp"
 #include "search_journal.hpp"
 #include "paired_meet.hpp"
 #include "return_symmetry.hpp"
+#include <array>
 #include <map>
 #include <memory>
 #include <set>
 #include <tuple>
+#include <unordered_set>
 
 namespace {
 using namespace std;
@@ -412,6 +416,125 @@ char wideReverse(int b, bool audit, const set<Key> &goals, Count &total) {
     return 'O';
 }
 
+// The queue can revisit a cut. Only equal keys may suppress work.
+// Store a sparse set of complete keys permanently and remember the
+// last four keys in each cache line. A collision only evicts a key.
+// Every 2048th level is permanent, so a walk surviving indefinitely
+// would require infinitely many different keys from a finite set.
+struct SparseFrontier {
+    struct Hash {
+        size_t operator()(Key x) const {
+            uint64_t a = uint64_t(x) ^ uint64_t(x >> 64) * 0x283a767271515267ULL;
+            a = (a ^ (a >> 30)) * 0xbf58476d1ce4e5b9ULL;
+            a = (a ^ (a >> 27)) * 0x94d049bb133111ebULL;
+            return a ^ (a >> 31);
+        }
+    };
+    using Line = array<Key, 4>;
+    vector<Line> recent = vector<Line>(1 << 18);
+    unordered_set<Key, Hash> pinned;
+    deque<Key> pending;
+    Count level = 0, left = 0, visits = 0;
+
+    void add(Key k) {
+        auto h = Hash{}(k);
+        auto &line = recent[(h >> 24) & (recent.size() - 1)];
+        auto tag = k + 1;
+        if (tag && (line[0] == tag || line[1] == tag || line[2] == tag || line[3] == tag))
+            return;
+        line = {tag, line[0], line[1], line[2]};
+        // The denser prefix catches early mergers before their descendants fan out.
+        size_t mask = visits < 64000000 ? 63 : 2047;
+        if ((visits < 100000 || level % 2048 == 0 || (h & mask) == 0) && !pinned.insert(k).second)
+            return;
+        pending.push_back(k);
+    }
+
+    Key pop() {
+        if (!left) {
+            left = pending.size();
+            ++level;
+        }
+        --left;
+        ++visits;
+        Key k = pending.front();
+        pending.pop_front();
+        return k;
+    }
+};
+
+char sparseReverse(int b, bool audit, const set<Key> &goals, Count &total) {
+    Inward in(alt);
+    in.radix(b);
+    Outward out(alt);
+    out.radix(b);
+    CutSymmetry<Key> sym(in);
+    SparseFrontier q;
+    map<Key, vector<Key>> roots;
+    for (auto edge : in.edges(0, true, audit))
+        sym.each(edge.to, [&](Key x) { roots[x & ~in.choices].push_back(x); });
+    for (auto t : goals)
+        q.add(sym.canonical(t));
+    while (!q.pending.empty()) {
+        if (q.visits && q.visits % 1000000000 == 0)
+            cerr << b << " outer " << q.visits << " queue " << q.pending.size() << "\n";
+        if (q.visits >= 50000000000ULL || q.pending.size() > 25000000)
+            return '?';
+        Key k = q.pop();
+        auto it = roots.find(k & ~in.choices);
+        if (it != roots.end())
+            for (auto x : it->second)
+                if (meet(x, k, in.choices))
+                    return 'H';
+        for (auto e : out.edges(k, audit))
+            q.add(sym.canonical(e));
+    }
+    total += q.visits;
+    return 'O';
+}
+
+// Groups L,O,H,O need more than 32 bits in the extended interval.
+// For the alternating carry both orientations have the same root.
+Count sparseCenter(int b) {
+    Center first(b, alt, alt, 0), second(b, alt, alt, 1);
+    const auto &g = first.cols.at(0);
+    for (const auto *c : {&first, &second}) {
+        require(c->cols.size() == 2, "center shape");
+        for (const auto &part : c->cols)
+            require(part.nodes.at(0).x == g.nodes.at(0).x, "center rotation");
+    }
+    SparseFrontier q;
+    auto add = [&](Key x, Key y) {
+        if (x > y)
+            swap(x, y);
+        require(!(y >> 64), "center field");
+        q.add(x | (y << 64));
+    };
+    add(g.nodes[0].x, g.nodes[0].x);
+    vector<Key> left;
+    while (!q.pending.empty()) {
+        if (q.visits && q.visits % 1000000000 == 0)
+            cerr << b << " gap " << q.visits << " queue " << q.pending.size() << "\n";
+        if (q.visits >= 50000000000ULL || q.pending.size() > 25000000)
+            throw runtime_error("incomplete wide center");
+        auto key = q.pop();
+        auto x = g.inspect(uint64_t(key)), y = g.inspect(key >> 64);
+        if (x.final == y.demand && y.final == x.demand)
+            throw runtime_error("viable wide center");
+        left.clear();
+        auto take = [&](Key u) { left.push_back(u); };
+        g.undo(take, x, 3, y.demand, 0);
+        if (left.empty())
+            continue;
+        auto join = [&](Key v) {
+            for (auto u : left)
+                add(u, v);
+        };
+        g.undo(join, y, 3, x.demand, 0);
+    }
+    return q.visits;
+}
+
 // The initial parity only rotates by two steps for this repeated
 // two-bit carry. Check the initial state in both orientations.
 Count longCenter(int b, const string &c) {
@@ -469,7 +592,7 @@ template <class Record> struct Test {
     // Unrestricted exterior graphs, with no symmetry. Every possible
     // primitive length is <= growth for growth at most four. For g<=2
     // a large graph may instead use the exact target search below.
-    bool graph(const string &bits, int g) {
+    bool graph(const string &bits, int g, bool canUseTriple) {
         Inward in(bits);
         in.radix(b);
         Queue<K> q;
@@ -477,7 +600,7 @@ template <class Record> struct Test {
         // Legal nonroot cuts have nonzero overflow masks.
         q.add(0);
         for (Id i = 0; i < q.v.size(); ++i) {
-            if (g <= 2 && q.v.size() > 5000)
+            if ((g <= 2 && q.v.size() > 5000) || (canUseTriple && q.v.size() > 250000))
                 return false;
             reject(q.v.size() <= limit, bits + " incomplete exterior");
             for (auto e : in.edges(q.v[i], i == 0, audit)) {
@@ -511,13 +634,11 @@ template <class Record> struct Test {
     }
 
     // With g=3 a neutral outer region would leave a central constant
-    // digit d with n | 255d and gcd(n,255) | d. This fallback is used
-    // only when that arithmetic list is empty. The two extremes are
-    // excluded by the center split lemma. A single triple uses all
-    // three possible axes, with the other two sums equal.
+    // digit d with n | 255d and gcd(n,255) | d. When the arithmetic
+    // test allows it, include every neutral carry target. A single
+    // triple uses all three axes, with the other two sums equal.
     void three(const string &s) {
         int n = b - 1, M = gcd(n, 255);
-        reject(gcd(M, n / M) == 1, s + " possible neutral core");
         Inward in(s);
         Outward out(s);
         in.radix(b);
@@ -528,6 +649,12 @@ template <class Record> struct Test {
         middles(flat, n, 8, 3, audit);
         for (int d : flat)
             q.add(in.stable(d));
+        if (gcd(M, n / M) > 1) {
+            Match m(s);
+            m.in.radix(b);
+            for (const auto &c : all_carries)
+                q.add(m.tail(c));
+        }
         for (int D = 1; D < 3 * n; D++) {
             if (255 * D % n || D % M)
                 continue;
@@ -589,6 +716,19 @@ template <class Record> struct Test {
             return;
         Match outer(bits);
         auto target = all_carries;
+        if (b > 8191 && bits == "00010001") {
+            // A failed small center in both width parities removes
+            // the carry target. A cap or a hit keeps it in the set.
+            erase_if(target, [&](const string &carry) {
+                for (int i = 0; i < 2; i++) {
+                    Center ctr(b, bits, carry, i);
+                    if (ctr.solve(min(limit, Id(20000))) != -1)
+                        return false;
+                }
+                stats.gap++;
+                return true;
+            });
+        }
         while (!target.empty()) {
             char status = outer.run(b, target, limit, audit);
             stats.outward += outer.left.keys.size() + outer.right.keys.size();
@@ -724,7 +864,16 @@ template <class Record> struct Test {
             }
             bool deep = b == 1676 || b == 4336 || b == 4376 || b == 6359 || b == 6401 ||
                         b == 7176 || b == 7326 || b == 7926;
-            auto status = deep && !mode ? large(targets) : exterior(targets, limit);
+            char status;
+            if (b > 8191 && !targets.empty()) {
+                if constexpr (sizeof(K) > 8) {
+                    status = exterior(targets, limit);
+                    if (status == '?')
+                        status = sparseReverse(b, audit, targets, stats.large);
+                } else
+                    throw logic_error("expected a wide cut");
+            } else
+                status = deep && !mode ? large(targets) : exterior(targets, limit);
             reject(status == 'N' || status == 'I' || status == 'O',
                    string(mode ? "quad " : "flat ") + status);
         }
@@ -742,7 +891,7 @@ template <class Record> struct Test {
         K root = 0;
         for (int i = 0; i < 8; i++)
             root |= K(g.gate[i].neutral(c[i] - '0')) << g.pos[i];
-        vector<uint64_t> queue{uint64_t(root)};
+        vector<K> queue{root};
         int loops = 0;
         for (Id i = 0; i < queue.size(); ++i) {
             if (queue.size() > cap)
@@ -769,6 +918,8 @@ template <class Record> struct Test {
         auto pack = [](K x, K y) -> Key {
             if (x > y)
                 swap(x, y);
+            if (Key(y) >> 64)
+                throw logic_error("center half");
             return x | (Key(y) << 64);
         };
         Queue<Key> q;
@@ -778,7 +929,7 @@ template <class Record> struct Test {
             if (q.v.size() > cap)
                 return '?';
             stats.centers++;
-            auto x = g.inspect(K(q.v[i])), y = g.inspect(K(q.v[i] >> 64));
+            auto x = g.inspect(uint64_t(q.v[i])), y = g.inspect(uint64_t(q.v[i] >> 64));
             if (x.final == y.demand && y.final == x.demand)
                 return 'H';
             left.clear();
@@ -813,6 +964,42 @@ template <class Record> struct Test {
             return wideReverse(b, audit, targets, stats.large);
     }
 
+    // A negative result from either side is enough. Only an
+    // exhausted center in *both* parities eliminates a carry.
+    void broadNeutral(const string &c, const set<K> &target) {
+        if constexpr (sizeof(K) > 8) {
+            auto status = exterior(target, min(limit, Id(40000)));
+            // A short center exclusion can save billions of reverse visits.
+            // In particular, a very large exterior need not admit a center.
+            if (status == '?' || status == 'H') {
+                if (impossible(c, min(limit, Id(320000)))) {
+                    ++stats.closed;
+                    return;
+                }
+                if (status == '?')
+                    status = exterior(target, min(limit, Id(3500000)));
+                if (status == '?' || status == 'H') {
+                    if (impossible(c, limit)) {
+                        ++stats.closed;
+                        return;
+                    }
+                    if (status == '?')
+                        status = exterior(target, limit);
+                }
+            }
+            if (status == '?')
+                status = sparseReverse(b, audit, target, stats.large);
+            if (status == 'H' && c == alt && seam(c, 0, limit)) {
+                stats.centers += sparseCenter(b);
+                ++stats.closed;
+                return;
+            }
+            reject(status == 'I' || status == 'O', "wide neutral " + c + " " + status);
+            ++stats.inaccessible;
+        } else
+            throw logic_error("expected a wide cut");
+    }
+
     void neutral() {
         Match m(alt);
         m.in.radix(b);
@@ -834,6 +1021,10 @@ template <class Record> struct Test {
                 continue;
             }
             set<K> target{sym.canonical(m.tail(c))};
+            if (b > 8191) {
+                broadNeutral(c, target);
+                continue;
+            }
             auto status = exterior(target, min(limit, Id(200000)));
             if (status == '?' || status == 'H') {
                 if (impossible(c, 320000)) {
@@ -863,7 +1054,7 @@ template <class Record> struct Test {
     }
 
     void run() {
-        reject(17 <= b && b <= 8191, "base");
+        reject(17 <= b && b <= 32767, "base");
         for (auto &s : all_carries) {
             int g = count(s.begin(), s.end(), '1');
             if (!g || g > 4 || s == alt)
@@ -874,12 +1065,17 @@ template <class Record> struct Test {
                     first = false;
             if (!first)
                 continue;
+            bool viaTriple = g == 3 && b > 8191 && (s == "00010101" || s == "00100101");
             if (g == 3 && s == "00010101" && b == 3217) {
                 three(s);
                 continue;
             }
-            if (!graph(s, g))
-                small(s, g);
+            if (!graph(s, g, viaTriple)) {
+                if (viaTriple)
+                    three(s);
+                else
+                    small(s, g);
+            }
         }
         // Unequal widths one and three are excluded by reflection.
         one();
