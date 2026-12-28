@@ -42,13 +42,13 @@ Thus $n=a-6$ is valid throughout, with room to spare since $w\ge2a$. Stop at a w
 
 ## 2. A local implication with seven pairs
 
-Cut after $d\ge34$ regular pairs, leaving $s$ digits $X$. Write $X^*$ for reversal in that width. The exterior fixes the offsets $A,B$. With ordinary steps O, growing steps H and growing steps that also advance the cut by one pair L, put $(h,l)=(0,0),(1,0),(0,1)$ respectively. The new middle $Y$ of width $s+h-l$ satisfies
+Cut after $d\ge34$ regular pairs, leaving $s$ digits $X$. Write $X^{\ast}$ for reversal in that width. The exterior fixes the offsets $A,B$. With ordinary steps O, growing steps H and growing steps that also advance the cut by one pair L, put $(h,l)=(0,0),(1,0),(0,1)$ respectively. The new middle $Y$ of width $s+h-l$ satisfies
 
 ```math
-10^lY=X+X^*+A10^s+B .
+10^lY=X+X^{\ast}+A10^s+B .
 ```
 
-In the stationary case let $P,Q$ be the old high and low blocks and $P',Q'$ the new ones, all of length $d$. Then $A=P+Q^*-10^hP'$ and $10^d B=P^*+Q-Q'$. For L first use H, then subtract the extra output digits from $A,B$ respectively. Knowing the reference sums through the **later** cut in both words suffices. The low output digits are determined from the input sums by carrying from the right. The output sums then fix the high digits.
+In the stationary case let $P,Q$ be the old high and low blocks and $P',Q'$ the new ones, all of length $d$. Then $A=P+Q^{\ast}-10^hP'$ and $10^d B=P^{\ast}+Q-Q'$. For L first use H, then subtract the extra output digits from $A,B$ respectively. Knowing the reference sums through the **later** cut in both words suffices. The low output digits are determined from the input sums by carrying from the right. The output sums then fix the high digits.
 
 In the next column let $q$ be the input sum and $y,x$ the output digits, high and low. The new sum is $y+x$. The offsets for the remaining interior obey
 

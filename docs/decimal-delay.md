@@ -45,7 +45,7 @@ e=1,\quad (U_k,L_k,h_k(y))=(0,1,9)&\Longrightarrow U_k(y)=1.
 \end{aligned}
 ```
 
-For the first row, an outgoing carry of 1 in $y$ forces $\ell_k(y)=9$ and $U_{k+1}(y)=1$. In $x$, the two column equations now give $q_k=9$, $L_{k+1}=0$, $U_{k+1}=1$ and $h_{k+1}(y)=0$. This repeats the contradiction one column deeper, forcing nines forever in a word eventually zero. In the second row an outgoing zero forces $\ell_k(y)=0$ and $U_{k+1}(y)=0$. As $L_k=1$ the only possible sum is again 9, with $L_{k+1}=1$, $U_{k+1}=0$ and $h_{k+1}(y)=9$. The same descent applies.
+For the first row, the contrary assumption $U_k(y)=1$ forces $\ell_k(y)=9$ and $U_{k+1}(y)=1$. In $x$, the two column equations now give $q_k=9$, $L_{k+1}=0$, $U_{k+1}=1$ and $h_{k+1}(y)=0$. This repeats the contradiction one column deeper, forcing nines forever in a word eventually zero. In the second row the assumption $U_k(y)=0$ forces $\ell_k(y)=0$ and $U_{k+1}(y)=0$. As $L_k=1$ the only possible sum is again 9, with $L_{k+1}=1$, $U_{k+1}=0$ and $h_{k+1}(y)=9$. The same descent applies.
 
 ## 3. Why looking farther in can still fail
 
