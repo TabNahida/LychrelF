@@ -1,0 +1,33 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "declarations_checked": 2929,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "export_sha256": "7fcc37d0dc77b824212400d411630894ebc845e779e385ee5a644a6758d3ffb6",
+  "wrong_proof_rejected_by_both": "DecimalWatch.example_54_14",
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndAgreement.lean": "d49d338b6d13887b5277190f2d398213be9b3936cc05c0c49283e53cb1ed23c7",
+    "formal/DecimalWatch.lean": "ac0bce7b81d35fa3ad1e2d984ee6abea98dd04ccf38363b3c24b7d95b9d63282",
+    "formal/DecimalWatchExamples.lean": "bc17b194d3030b8720d02ba5e5a93906ae7794bafb8c8e7e90fa3cb71b69830e"
+  },
+  "theorems": [
+    "DecimalWatch.example_54_14",
+    "DecimalWatch.example_55_1",
+    "DecimalWatch.example_55_2",
+    "DecimalWatch.example_55_3",
+    "DecimalWatch.example_56_1",
+    "DecimalWatch.example_56_2",
+    "DecimalWatch.example_57_1",
+    "DecimalWatch.certify",
+    "DecimalWatch.test_ok",
+    "DecimalWatch.frame_ok"
+  ]
+}

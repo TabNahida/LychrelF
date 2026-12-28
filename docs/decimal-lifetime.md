@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** The [eleven-step construction](end-recurrence.md) can repeat for any prescribed number of rounds. Can one decimal integer keep doing it forever? **No**, even if we watch only the sums of the outermost 58 opposite pairs. In fact we can bound the number of rounds by counting the digits we leave unwatched.
 
+The [extension to 54 pairs](decimal-watch.md) gives all sharp constants below 58 down to that depth, including an exceptional 14-round match at 139 digits.
+
 ## 1. How long can the ends agree?
 
 Let $T$ add the decimal reversal, continuing through palindromes. Write the initial positive integer as $P X Q$, where both ends have length $d$ and the middle $X$ has length $r$. At each of the times $p,2p,\ldots,Rp$ require the same first and last $d$ digits as at time zero. A weaker test keeps only the $d$ opposite sums, in order from the outside. The comparison depth stays fixed as the number grows. Everything between the ends may change.
