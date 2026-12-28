@@ -118,7 +118,7 @@ struct Audit {
     std::vector<Key> current{0}, input;
     Collector out;
     Key tested = 0, layers = 0;
-    Audit(int k, int cap) : m(k + 3), limit(cap), out(cap) {}
+    Audit(int depth, int cap) : m(depth), limit(cap), out(cap) {}
     void advance(std::istream &f, int grow, int first) {
         int count = int(read(f, 4)), run = int(read(f, 2)), pivot = int(read(f, 1)),
             cin = int(read(f, 1));
@@ -185,7 +185,8 @@ struct Audit {
         l = take;
     }
 };
-void verify(std::istream &cuts, std::istream &transcript, int k, int steps, int cap) {
+void verify(std::istream &cuts, std::istream &transcript, int depth, int steps, int cap,
+            int width = 0) {
     std::string name, bits, hits, counts, line, first;
     std::getline(transcript, line);
     require(line.starts_with("growth "), "missing growth");
@@ -198,10 +199,15 @@ void verify(std::istream &cuts, std::istream &transcript, int k, int steps, int 
     require(line.starts_with("first "), "missing mismatch positions");
     first = line.substr(6);
     require(bits.size() == unsigned(steps) && first.size() == unsigned(steps) + 1 &&
-                first[0] == 'A',
+                (width || first[0] == 'A'),
             "wrong length");
-    Audit a(k, cap);
-    int n = 3;
+    if (width) {
+        char c = first[0];
+        int where = (c >= 'A' && c <= 'Z' ? c - 'A' : c >= 'a' && c <= 'z' ? c - 'a' + 26 : -1);
+        require(0 <= where && where < depth, "unprotected initial mismatch");
+    }
+    Audit a(depth, cap);
+    int n = width ? width : 3;
     auto start = Clock::now();
     for (int i = 0; i < steps; i++) {
         int e = bits[i] - '0';
@@ -219,11 +225,16 @@ void verify(std::istream &cuts, std::istream &transcript, int k, int steps, int 
 }
 } // namespace
 int main(int argc, char **argv) try {
-    require(argc == 6, "usage: audit_decimal_guard CUTS ORBIT ZEROS STEPS LIMIT");
+    const bool explicitWidth = argc == 8 && std::string_view(argv[6]) == "--width";
+    require(argc == 6 || explicitWidth,
+            "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT [--width WIDTH]");
     std::ifstream f(argv[1], std::ios::binary), g(argv[2]);
     require(f && g, "could not open input");
-    verify(f, g, positive(argv[3], 10000000), positive(argv[4], 10000000),
-           positive(argv[5], 65536));
+    int k = positive(argv[3], 10000000);
+    int n = explicitWidth ? positive(argv[7], 1000000) : 0;
+    require(!explicitWidth || 2 * k <= n, "overlapping ends");
+    verify(f, g, explicitWidth ? k : k + 3, positive(argv[4], 10000000), positive(argv[5], 65536),
+           n);
 } catch (const std::exception &e) {
     std::cerr << e.what() << '\n';
     return 1;

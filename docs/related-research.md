@@ -222,6 +222,8 @@ None of those eight cases closes into a growing return. This distinguishes
 a long match from an identity that holds for all sufficiently large widths.
 At step 34 a [42,340-digit input](../results/decimal_21144.txt) repeats 21,144 digits on each side. For [the first 47 steps](decimal-depth.md), only multiples of 8, 11 or 12 allow deeper matches.
 
+A [53-step return](decimal-53.md) reaches 21,276 digits on each side. The first and last 10,000 digits recur for 1,195 rounds. Round 1,196 falls one digit short at the low end.
+
 **A palindrome during a return.** Through 47 steps, [28 returning pair sums](decimal-palindrome.md) exclude even a single palindrome in that interval. With 27 pairs, all exceptions have their palindrome at step 27 and their match at step 40. A [variable-spacing construction](decimal-spacing.md) gives 84,814,248 distinct palindromes from 1,000-digit inputs alone.
 
 **Repeated end matches.** In [base seven](seven-matches.md), 41 steps can

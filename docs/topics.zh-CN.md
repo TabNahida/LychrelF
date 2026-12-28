@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 672 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 673 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (72)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (73)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -250,6 +250,7 @@
 | [用十进制八步外层延长无回文区间](decimal-tails.zh-CN.md) | [Longer palindrome-free intervals from eight-step decimal ends](decimal-tails.md) |
 | [十进制首尾每十一步能连续重现多少轮？](decimal-lifetime.zh-CN.md) | [How long can decimal ends repeat every eleven steps?](decimal-lifetime.md) |
 | [十进制从 54 对起的十一步精确上界](decimal-watch.zh-CN.md) | [Sharp eleven-step bounds from 54 decimal pairs](decimal-watch.md) |
+| [十进制 53 步后首尾各重现 21,276 位](decimal-53.zh-CN.md) | [A 53-step decimal return with 21,276 digits at each end](decimal-53.md) |
 | [十进制数每十二步能重现多长的首尾？](decimal-tracking.zh-CN.md) | [How much of a decimal integer can return every twelve steps?](decimal-tracking.md) |
 | [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) | [When both original halves reappear within twelve steps](decimal-halves.md) |
 | [哪些十进制起点会走到自身的十倍？](decimal-tenfold.zh-CN.md) | [All decimal inputs that ever reach ten times their value](decimal-tenfold.md) |

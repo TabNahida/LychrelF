@@ -16,8 +16,17 @@ using Clock = std::chrono::steady_clock;
 
 int main(int argc, char **argv) try {
     const bool cuts = argc == 5 && std::string_view(argv[3]) == "--cuts";
-    if (!cuts && argc != 3 && !(argc == 4 && std::string_view(argv[3]) == "scalar"))
-        throw std::invalid_argument("usage: decimal_orbit SEED STEPS [scalar | --cuts FILE]");
+    const bool periodic = argc == 5 && std::string_view(argv[3]) == "--matches";
+    Index period = 0;
+    if (periodic) {
+        std::string_view s = argv[4];
+        auto [end, error] = std::from_chars(s.data(), s.data() + s.size(), period);
+        if (error != std::errc{} || end != s.data() + s.size() || !period)
+            throw std::invalid_argument("invalid period");
+    }
+    if (!cuts && !periodic && argc != 3 && !(argc == 4 && std::string_view(argv[3]) == "scalar"))
+        throw std::invalid_argument(
+            "usage: decimal_orbit SEED STEPS [scalar | --cuts FILE | --matches PERIOD]");
     std::string seed = argv[1], arg = argv[2];
     Index t = 0;
     auto [p, ec] = std::from_chars(arg.data(), arg.data() + arg.size(), t);
@@ -55,6 +64,17 @@ int main(int argc, char **argv) try {
             if (j >= histogram.size())
                 histogram.resize(j + 1);
             ++histogram[j];
+        }
+        if (periodic && i && i % period == 0) {
+            Index a = 0, b = 0, c = 0;
+            while (a < seed.size() && x[n - 1 - a] == seed[a] - '0')
+                ++a;
+            while (b < seed.size() && x[b] == seed[seed.size() - 1 - b] - '0')
+                ++b;
+            while (c < seed.size() &&
+                   x[n - 1 - c] + x[c] == seed[c] + seed[seed.size() - 1 - c] - 2 * '0')
+                ++c;
+            std::cout << "return " << i / period << " " << a << " " << b << " " << c << "\n";
         }
         if (i == t)
             break;

@@ -85,7 +85,35 @@ __global__ void orbit(const Byte *__restrict__ input, Byte *__restrict__ out, Da
 
 __global__ void advance(Index *base, Index n) { *base += n; }
 
-void solve(std::string seed, Index t, const char *path) {
+// The orbit kernel has finished the whole output before this comparison.
+// Index zero is always the low digit in both inputs.
+struct Match {
+    Index high, low, sums;
+};
+__global__ void compareEnds(const Byte *x, Index n, const Byte *y, const Data *table,
+                            const Index *base, Index j, Index period, Match *out) {
+    const Index t = *base + j;
+    if (t % period)
+        return;
+    const Index m = table[t].width;
+    Index a = n, b = n, c = n;
+    for (Index i = threadIdx.x; i < n; i += blockDim.x) {
+        if (x[n - 1 - i] != y[m - 1 - i])
+            a = min(a, i);
+        if (x[i] != y[i])
+            b = min(b, i);
+        if (digitSum(x, n, i) != digitSum(y, m, i))
+            c = min(c, i);
+        if (a < n && b < n && c < n)
+            break;
+    }
+    Match &r = out[t / period - 1];
+    atomicMin(&r.high, a);
+    atomicMin(&r.low, b);
+    atomicMin(&r.sums, c);
+}
+
+void solve(std::string seed, Index t, const char *path, Index period) {
     auto start = Clock::now();
     Index n = seed.size();
     std::vector<Byte> host(n + t);
@@ -103,6 +131,13 @@ void solve(std::string seed, Index t, const char *path) {
             throw std::runtime_error("wrong cut file length");
         cudaOK(cudaMemcpy(cuts.p, records.data(), records.size(), cudaMemcpyHostToDevice));
     }
+    const Index count = period ? t / period : 0;
+    Buffer<Match> matches(count ? count : 1);
+    Buffer<Byte> initial(count ? n : 1);
+    if (count) {
+        cudaOK(cudaMemset(matches.p, 255, sizeof(Match) * count));
+        cudaOK(cudaMemcpy(initial.p, host.data(), n, cudaMemcpyHostToDevice));
+    }
     Data begin{n, 0};
     cudaOK(cudaMemset(base.p, 0, sizeof(Index)));
     cudaOK(cudaMemcpy(a.p, host.data(), n, cudaMemcpyHostToDevice));
@@ -115,6 +150,11 @@ void solve(std::string seed, Index t, const char *path) {
         orbit<<<grid, block, 0, stream>>>(j % 2 ? b.p : a.p, j % 2 ? a.p : b.p, table.p, base.p, j,
                                           path ? cuts.p : nullptr, failed.p);
         cudaOK(cudaGetLastError());
+        if (count) {
+            compareEnds<<<1, 256, 0, stream>>>(initial.p, n, j % 2 ? a.p : b.p, table.p, base.p,
+                                               j + 1, period, matches.p);
+            cudaOK(cudaGetLastError());
+        }
     };
     // A batch has even length. Each replay starts from the first buffer.
     if (t >= span) {
@@ -181,6 +221,16 @@ void solve(std::string seed, Index t, const char *path) {
             ++histogram[match];
         }
     }
+    if (count) {
+        std::vector<Match> values(count);
+        cudaOK(cudaMemcpy(values.data(), matches.p, sizeof(Match) * count, cudaMemcpyDeviceToHost));
+        for (Index i = 0; i < count; i++) {
+            auto [a, b, c] = values[i];
+            if (a > n || b > n || c > n || c < std::min(a, b))
+                throw std::runtime_error("invalid comparison");
+            std::cout << "return " << i + 1 << " " << a << " " << b << " " << c << "\n";
+        }
+    }
     std::cerr << "CUDA " << std::chrono::duration<double>(Clock::now() - start).count()
               << " seconds\n";
     std::cout << "growth " << growth << "\nhits";
@@ -198,8 +248,11 @@ void solve(std::string seed, Index t, const char *path) {
 }
 } // namespace
 int main(int argc, char **argv) try {
-    if (argc != 3 && !(argc == 5 && std::string(argv[3]) == "--cuts"))
-        throw std::invalid_argument("usage: cuda_orbit SEED STEPS [--cuts FILE]");
+    bool cuts = argc == 5 && std::string(argv[3]) == "--cuts";
+    bool matches = argc == 5 && std::string(argv[3]) == "--matches";
+    if (argc != 3 && !cuts && !matches)
+        throw std::invalid_argument(
+            "usage: cuda_orbit SEED STEPS [--cuts FILE | --matches PERIOD]");
     std::string arg = argv[2], seed = argv[1];
     Index t = 0;
     auto [end, error] = std::from_chars(arg.data(), arg.data() + arg.size(), t);
@@ -207,7 +260,14 @@ int main(int argc, char **argv) try {
         seed.find_first_not_of("0123456789") != std::string::npos || error != std::errc{} ||
         end != arg.data() + arg.size() || !t || t > 10000000)
         throw std::invalid_argument("invalid seed or steps");
-    solve(seed, t, argc == 5 ? argv[4] : nullptr);
+    Index period = 0;
+    if (matches) {
+        std::string word = argv[4];
+        auto [e, ec] = std::from_chars(word.data(), word.data() + word.size(), period);
+        if (ec != std::errc{} || e != word.data() + word.size() || !period)
+            throw std::invalid_argument("invalid period");
+    }
+    solve(seed, t, cuts ? argv[4] : nullptr, period);
 } catch (const std::exception &e) {
     std::cerr << e.what() << "\n";
     return 1;

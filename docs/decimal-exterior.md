@@ -36,6 +36,8 @@ The symbol ∞ means there is no finite upper bound when the starting integer ma
 
 The [8- and 12-step constructions](decimal-ends.md) and the [11-step construction](end-recurrence.md) give arbitrarily deep digit matches at the indicated multiples. Consequently the [sharp threshold through step 47](decimal-depth.md) still works through **52**. A match of 21,145 pairs is possible precisely at multiples of 8, 11 or 12 in this range. Only the spacing of [34 steps](../results/decimal_21144.txt) needs a cutoff above 2,786. This is a finite-time statement. In particular, it does not extend the [exclusion of growing word families](decimal-circuits.md) at the exceptional schedules.
 
+The [53-step example](decimal-53.md) recovers 21,276 digits at each end. Thus the threshold of 21,145 already has an additional spacing one step beyond the table.
+
 ## 2. How often can a pattern return?
 
 Fix an ordered tuple of **nine** sums. Among times $0,\ldots,t$ on any one decimal orbit it occurs at most

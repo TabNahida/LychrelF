@@ -58,7 +58,7 @@ struct Frontier {
     vector<U> tails{0};
     Bag bag;
     static constexpr int maxlen = 12;
-    Frontier(int k, int cap) : m(k + 3), bag(cap) {}
+    Frontier(int depth, int cap) : m(depth), bag(cap) {}
     template <class Read> bool update(Read q, int e, int needed) {
         int j = m - 1;
         while (j >= 0 && q(j) == 9)
@@ -159,15 +159,14 @@ void emit(unsigned v, int bytes) {
     for (int i = 0; i < bytes; i++)
         cout.put(char((v >> (8 * i)) & 255));
 }
-void study(int k, int steps, int limit) {
+void study(int depth, int steps, int limit, const string &seed) {
     auto start = chrono::steady_clock::now();
-    Frontier s(k, limit);
+    Frontier s(depth, limit);
     auto add = routine();
-    int n = 3;
-    vector<Byte> a(steps + 4), b(steps + 4);
-    a[0] = 6;
-    a[1] = 9;
-    a[2] = 1;
+    int n = seed.size();
+    vector<Byte> a(steps + n + 1), b(steps + n + 1);
+    for (int i = 0; i < n; ++i)
+        a[i] = seed[n - 1 - i] - '0';
     for (int i = 0; i < steps; i++) {
         auto q = [&](int j) { return j < n ? int(a[j]) + a[n - 1 - j] : 0; };
         // The nearest non-nine before m, and the low carry entering it.
@@ -256,9 +255,21 @@ int main(int argc, char **argv) try {
         continueFixed(positive(argv[2], 100000));
         return 0;
     }
+    if (argc == 5 && string_view(argv[1]) == "--seed") {
+        string seed;
+        int depth = positive(argv[2], 1000000);
+        if (!(cin >> seed) || seed[0] == '0' || seed.size() > 1000000 ||
+            seed.size() < 2u * unsigned(depth) ||
+            seed.find_first_not_of("0123456789") != string::npos)
+            throw invalid_argument("bad seed or overlapping ends");
+        study(depth, positive(argv[3], 10000000), positive(argv[4], 65536), seed);
+        return 0;
+    }
     if (argc != 4)
-        throw invalid_argument("usage: decimal_guard ZEROS STEPS LIMIT > cuts.bin");
-    study(positive(argv[1], 10000000), positive(argv[2], 10000000), positive(argv[3], 65536));
+        throw invalid_argument(
+            "usage: decimal_guard (ZEROS | --seed DEPTH) STEPS LIMIT > cuts.bin");
+    study(positive(argv[1], 10000000) + 3, positive(argv[2], 10000000), positive(argv[3], 65536),
+          "196");
 } catch (const std::exception &e) {
     cerr << e.what() << endl;
     return 1;
