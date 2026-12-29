@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 717 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 718 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (54)
+3. [Verification appendices](#topic-3--verification-appendices) (55)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -91,6 +91,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [The last active step of a decimal carry record](decimal-forcing.md) | [十进制进位记录能避开九到哪一步](decimal-forcing.zh-CN.md) |
 | [One free carry bit, three different outcomes](decimal-switch.md) | [一个自由进位，三种不同结局](decimal-switch.zh-CN.md) |
 | [Reading the phase from the high carry on flat steps](decimal-alignment.md) | [从未增位时的高位进位读出相位](decimal-alignment.zh-CN.md) |
+| [Sixty-eight low carries determine the growth phase](decimal-timing.md) | [六十八次低位进位确定增位相位](decimal-timing.zh-CN.md) |
 | [Exactly how many neutral histories a congruence can miss](decimal-hidden.md) | [同余检查会把多少条中性记录混在一起](decimal-hidden.zh-CN.md) |
 | [Real decimal inputs that separate old and new carry tests](decimal-packed.md) | [真实十进制整数如何区分新旧进位检查](decimal-packed.zh-CN.md) |
 | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) |

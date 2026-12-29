@@ -28,7 +28,7 @@ BLOCK = len(W)
 COLUMNS = (1, 2, 3, 4)
 
 
-def graph(depth):
+def rules(depth):
     """Use 0 for an empty trie and 1 for a present leaf.
 
     At a reading of one, a non-nine first sum lies in 0..8. Complement
@@ -91,7 +91,19 @@ def graph(depth):
     initial = 1
     for _ in range(depth-1):
         initial = tree([initial]*19)
-    current = {(initial,)*9: 0}
+    def release():
+        flip.cache_clear()
+        union.cache_clear()
+        image.cache_clear()
+        intern.clear()
+        rows.clear()
+
+    return (initial,)*9, advance, release, sizes
+
+
+def graph(depth):
+    start, advance, release, sizes = rules(depth)
+    current = {start: 0}
     try:
         for _ in range(8):
             before = current
@@ -116,11 +128,7 @@ def graph(depth):
                 current = nxt
         raise ValueError("no verified repeated layer")
     finally:
-        flip.cache_clear()
-        union.cache_clear()
-        image.cache_clear()
-        intern.clear()
-        rows.clear()
+        release()
 
 
 def serialize(n, mass, layer):
