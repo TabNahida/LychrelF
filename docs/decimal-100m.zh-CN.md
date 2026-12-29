@@ -22,6 +22,8 @@
 
 证明中的 788 个分支节点逐一检查两种高位进位，为每个后继保留足够的前缀。53 组三元组互不相同。只固定 14 对时，`118205354933214922328454602701` 在第 53 步失效。固定 16 对时，`11820535493321544522328454602701` 在第 3 步与第 56 步的读数仍然不同。
 
+[Python 核验程序](../scripts/decimal_phase53.py)按位权重建 53 组三元组和 788 个证明节点，用整数加法核对两个反例。[Lean 与 Nanoda](../results/decimal_phase53_lean.json)核验了含依赖在内的 4,793 条声明，两者都拒绝了被改坏的证明。
+
 ## 3. 长串重现和正中插入
 
 [100,078 位的例子](../results/decimal_50036.txt)经过 53 步将 `000256` 换为 `614128331657626856023930316`，首尾各保留 50,036 位。这把[步距判据](decimal-53.zh-CN.md)的适用范围扩展到从 21,145 至 50,036 的每个深度。每隔 53 步检查一次，首尾各一万位连续重现了 4,255 轮。第 4,256 轮较短的一端只保留 9,993 位。
@@ -59,6 +61,7 @@ xmake -b decimal_splices
 xmake -b cuda_splices
 python3 -I -B scripts/decimal_splices.py --rebuild --cuda
 python3 -I -B scripts/decimal_53_rounds.py --long --cuda
+python3 -I -B scripts/decimal_phase53.py --lean
 python3 -I -B scripts/decimal_53_long.py --lean
 python3 -I -B scripts/decimal_insertion.py --lean
 ```

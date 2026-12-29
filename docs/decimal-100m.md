@@ -22,6 +22,8 @@ Fix the first $d$ entries, with $d\le16$. At each time read the first three sums
 
 Each of the 788 branching proof steps considers both possible high carries and keeps a sufficient prefix for each successor. All 53 triples are distinct. With only 14 sums, `118205354933214922328454602701` fails at step 53. Even with 16 sums, `11820535493321544522328454602701` disagrees at steps 3 and 56.
 
+[Python](../scripts/decimal_phase53.py) reconstructs all 53 triples and the 788 proof nodes from positional arithmetic, and checks both counterexamples by integer addition. [Lean and Nanoda](../results/decimal_phase53_lean.json) checked 4,793 declarations including dependencies. Both rejected an altered proof.
+
 ## 3. Long returns and central insertions
 
 The [100,078-digit example](../results/decimal_50036.txt) replaces `000256` with `614128331657626856023930316` after 53 steps, preserving 50,036 digits on each side. This extends the [spacing criterion](decimal-53.md) to every depth from 21,145 through 50,036. The first and last 10,000 digits return at 4,255 consecutive multiples of 53. Round 4,256 preserves only 9,993 on the shorter side.
@@ -59,6 +61,7 @@ xmake -b decimal_splices
 xmake -b cuda_splices
 python3 -I -B scripts/decimal_splices.py --rebuild --cuda
 python3 -I -B scripts/decimal_53_rounds.py --long --cuda
+python3 -I -B scripts/decimal_phase53.py --lean
 python3 -I -B scripts/decimal_53_long.py --lean
 python3 -I -B scripts/decimal_insertion.py --lean
 ```
