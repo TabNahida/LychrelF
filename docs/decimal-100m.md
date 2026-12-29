@@ -8,7 +8,7 @@
 
 The [CUDA calculation using opposite sums](../scripts/cuda_pairs.cu) found no palindrome through 100,000,000 additions. The last number has **41,388,546 digits**. The longest matching ends in this interval have 43 digits each, attained at step 21,917,038. The [report](../results/decimal_far.json) includes hashes of the endpoint, growth bits and first mismatches at both 50 and 100 million steps.
 
-**Independent replay is partial.** The full-digit CUDA program agrees from step 0 to 26 million and from the saved 50-million-step endpoint to 100 million. The gap between 26 and 50 million still needs a continuous independent replay. The [earlier ten-million-step calculation](decimal-orbit.md) includes the CPU comparison.
+**The full-digit check covers all 100 million steps.** The [second CUDA program](../scripts/cuda_orbit.cu) stores each decimal digit. Its [39 segments](../results/decimal_replay.json) start from 196 and then from the full preceding output. Thirteen segments cover the first 26 million additions. One segment bridges steps 26 to 50 million, followed by 25 segments of two million steps each. The [replay checker](../scripts/decimal_replay.py) counts common endpoints once and reconstructs the first mismatch and width change at every step. This yields a byte-for-byte match with the opposite-sum calculation, including the entire 41,388,546-digit endpoint. The [earlier CPU check](decimal-orbit.md) covers the first ten million additions.
 
 Given the computed endpoint, its outer 512 opposite sums force 717 further steps without a palindrome. Keeping 65,536 pairs gives **92,776** further steps by the [carry argument](decimal-guard.md). Each step retains only digits fixed under both possible incoming carries. C++ and [Python](../scripts/decimal_far.py) agree. The number of direct parents of the next term that themselves have no parent has **13,361,471 digits**. The [ancestry calculation](decimal-ancestry.md) compared the full counts from C++ and Python.
 
@@ -47,7 +47,13 @@ The first command checks the stored summaries. The full 196 run needs CUDA and s
 ```sh
 python3 -I -B scripts/decimal_far.py
 xmake -b cuda_pairs
+xmake -b cuda_orbit
+xmake -b decimal_ancestry
+xmake -b decimal_guard
+xmake -b audit_decimal_guard
+xmake -b decimal_orbit
 build/native/cuda_pairs 196 100000000 > orbit100.txt
+python3 -I -B scripts/decimal_replay.py --engine cuda_orbit --reference orbit100.txt
 python3 -I -B scripts/decimal_far.py --transcript orbit100.txt --ancestry
 xmake -b decimal_splices
 xmake -b cuda_splices

@@ -8,7 +8,7 @@
 
 [CUDA 对称数位和计算](../scripts/cuda_pairs.cu)在前一亿步未见回文。终点有 **41,388,546 位**。这段轨道中，首尾从外向内连续相同的最大长度为 43 对，出现在第 21,917,038 步。[计算报告](../results/decimal_far.json)保留了五千万步、一亿步的终点、增位记录和首个差异位置的摘要。
 
-**独立复验尚未覆盖全程。** 逐位 CUDA 程序已核对第 0 至 2,600 万步，并从保存的第 5,000 万步终点核对到一亿步。第 2,600 万至 5,000 万步还缺连续的独立复验。[早期一千万步计算](decimal-orbit.zh-CN.md)包含 CPU 对照。
+**逐位复验已覆盖完整的一亿步。** [另一套 CUDA 程序](../scripts/cuda_orbit.cu)保存每个十进制数位。[39 段计算](../results/decimal_replay.json)从 196 开始，每段都从上一段末尾的完整整数继续。前 13 段算到 2,600 万步，第 14 段接到 5,000 万步，最后 25 段各算 200 万步。[核验程序](../scripts/decimal_replay.py)将相邻段共用的端点只计一次，重建每一步的首个差异位置和增位记录。合并结果与对称数位和算法逐字节一致，包括最后的全部 41,388,546 位。[此前的 CPU 复验](decimal-orbit.zh-CN.md)覆盖前一千万步。
 
 以计算终点为前提，最外 512 对数位和保证随后 717 步没有回文。保留 65,536 对可再排除 **92,776 步**。按[进位论证](decimal-guard.zh-CN.md)，每步只保留两种内侧进位下都确定的数位。C++ 和 [Python](../scripts/decimal_far.py) 得到相同结果。终点下一项的直接前驱中，自身没有前驱的个数是 **13,361,471 位**的整数。[前驱计数](decimal-ancestry.zh-CN.md)已比对 C++ 与 Python 的完整整数。
 
@@ -47,7 +47,13 @@
 ```sh
 python3 -I -B scripts/decimal_far.py
 xmake -b cuda_pairs
+xmake -b cuda_orbit
+xmake -b decimal_ancestry
+xmake -b decimal_guard
+xmake -b audit_decimal_guard
+xmake -b decimal_orbit
 build/native/cuda_pairs 196 100000000 > orbit100.txt
+python3 -I -B scripts/decimal_replay.py --engine cuda_orbit --reference orbit100.txt
 python3 -I -B scripts/decimal_far.py --transcript orbit100.txt --ancestry
 xmake -b decimal_splices
 xmake -b cuda_splices

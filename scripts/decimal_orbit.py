@@ -127,23 +127,26 @@ def digest(text):
     return sha256(text.encode("ascii")).hexdigest()
 
 
-def parse(text, t):
+def parse(text, t, *, seed="196"):
+    """Check a palindrome-free transcript, including a segment resumed from seed."""
+    check(seed.isascii() and seed.isdigit() and seed[0] != "0", "starting number")
     growth, hits, counts, trace, last = text.splitlines()
     check(hits == "hits", "unexpected palindrome or malformed hits")
     check(growth.startswith("growth ") and counts.startswith("mismatch ")
           and trace.startswith("first ") and last.startswith("last "), "missing field")
     growth, trace, last = growth[7:], trace[6:], last[5:]
     check(len(growth) == t and set(growth) <= set("01"), "growth")
-    check(len(last) == 3+growth.count("1") and last.isascii()
+    check(len(last) == len(seed)+growth.count("1") and last.isascii()
           and last.isdigit() and last[0] != "0", "last number")
     check(len(trace) == t+1 and set(trace) <= set(ALPHABET), "unexpected match or large index")
     hist = Counter(trace)
     frequencies = list(map(int, counts.split()[1:]))
-    check(len(frequencies) <= len(ALPHABET) and frequencies[-1] > 0
+    check(0 < len(frequencies) <= len(ALPHABET) and frequencies[-1] > 0
           and sum(frequencies) == t+1, "histogram size")
     check(frequencies == [hist[encode(i)] for i in range(len(frequencies))], "histogram")
-    check(trace[0] == "A" and last != last[::-1] and trace[-1] == encode(
-        next(j for j, (a, b) in enumerate(zip(last, reversed(last))) if a != b)), "endpoints")
+    for word, code in ((seed, trace[0]), (last, trace[-1])):
+        mismatch = next((j for j, (a, b) in enumerate(zip(word, reversed(word))) if a != b), None)
+        check(mismatch is not None and code == encode(mismatch), "endpoints")
     return growth, trace, last, frequencies
 
 
