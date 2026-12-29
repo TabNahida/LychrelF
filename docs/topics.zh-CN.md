@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 716 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 717 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (53)
+3. [证明与核查附录](#专题-3--证明与核查附录) (54)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -90,6 +90,7 @@
 | [七列恰能区分十进制进位记录](decimal-collision.zh-CN.md) | [Seven columns separate decimal carry records](decimal-collision.md) |
 | [十进制进位记录能避开九到哪一步](decimal-forcing.zh-CN.md) | [The last active step of a decimal carry record](decimal-forcing.md) |
 | [一个自由进位，三种不同结局](decimal-switch.zh-CN.md) | [One free carry bit, three different outcomes](decimal-switch.md) |
+| [从未增位时的高位进位读出相位](decimal-alignment.zh-CN.md) | [Reading the phase from the high carry on flat steps](decimal-alignment.md) |
 | [同余检查会把多少条中性记录混在一起](decimal-hidden.zh-CN.md) | [Exactly how many neutral histories a congruence can miss](decimal-hidden.md) |
 | [真实十进制整数如何区分新旧进位检查](decimal-packed.zh-CN.md) | [Real decimal inputs that separate old and new carry tests](decimal-packed.md) |
 | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) |

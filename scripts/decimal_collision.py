@@ -122,13 +122,9 @@ def heads(q, d):
     return result
 
 
-def enumerate_pairs(width=DEPTH, blocks=BLOCKS):
-    """Every possible unordered initial pair, without pruning by other widths.
-
-    An internal set is a 19-way trie of two-column bit masks. The trie
-    uses one integer index per distinct set. Index zero is always empty.
-    """
-    check(width == DEPTH and 2 <= blocks <= BLOCKS, "strip dimensions")
+def inner_sets(width):
+    """Intern inner sum vectors by the last two columns and the preceding trie."""
+    check(3 <= width <= DEPTH, "inner set dimensions")
     vals = [None]
     ranks = {}
     pack, unpack = Struct("<19I").pack, Struct("<19I").unpack
@@ -193,6 +189,28 @@ def enumerate_pairs(width=DEPTH, blocks=BLOCKS):
         memo[key] = x
         return x
 
+    def trim():
+        if len(memo) > 4800000:
+            memo.clear()
+        if len(unions) > 2000000:
+            unions.clear()
+
+    def release():
+        # Recursive closures can keep the larger tables alive until collection.
+        leaf.cache_clear()
+        for container in (memo, unions, ranks, vals):
+            container.clear()
+    return root, step, trim, release
+
+
+def enumerate_pairs(width=DEPTH, blocks=BLOCKS):
+    """Every possible unordered initial pair, without pruning by other widths.
+
+    An internal set is a 19-way trie of two-column bit masks. The trie
+    uses one integer index per distinct set. Index zero is always empty.
+    """
+    check(width == DEPTH and 2 <= blocks <= BLOCKS, "strip dimensions")
+    root, step, trim, release = inner_sets(width)
     # Keep multiplicities throughout. After two blocks a code retains just
     # the two initial sums and the first two words, so repeats are expected.
     v = {(x, y, root, root): [x*19+y] for x in range(19)
@@ -221,21 +239,15 @@ def enumerate_pairs(width=DEPTH, blocks=BLOCKS):
         v = w
         if (t+1) % 53 == 0:
             results.append([len(v), sum(map(len, v.values()))])
-        if len(memo) > 4800000:
-            memo.clear()
-        if len(unions) > 2000000:
-            unions.clear()
+        trim()
     words = {c for row in v.values() for c in row}
-    # Free large mutable tables even if recursive closures await collection.
-    leaf.cache_clear()
-    for container in (memo, unions, ranks, vals):
-        container.clear()
+    release()
     return results, sorted(list(divmod(q >> 64, 19))+[(q >> 32) % D, q % D] for q in words)
 
 
 def run(q, inputs):
     """Evaluate one 53-step witness by ordinary carries in both directions."""
-    check(len(q) in (DEPTH, 12) and 0 <= inputs < 2**53, "witness dimensions")
+    check(len(q) in (DEPTH, 7, 8, 12) and 0 <= inputs < 2**53, "witness dimensions")
     start = q
     word, tape = 0, ""
     for i, d in enumerate(signal.D):

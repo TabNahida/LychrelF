@@ -19,7 +19,7 @@ q+10a=dh+a',\qquad q+c=l+10c',\qquad
 q'=h+l,\qquad -1\le a'<d,\quad c'\in\{0,1\}.
 ```
 
-Let $C_k(n)$ count distinct strings of $53n$ carries for which the first column avoids nine at **all** times from $0$ through $53n$. Leave the final gate free. Time need not close up. No outer digits or meeting condition at the middle are imposed. A genuine integer with enough digits gives such a path if its first sum avoids nine. Conversely, a path may not come from any integer.
+Let $C_k(n)$ count distinct strings of $53n$ carries for which the first column avoids nine at **all** times from $0$ through $53n$. Leave the final gate free. Time need not close up. No outer digits or meeting condition at the middle are imposed. A genuine integer [of any width](decimal-padding.md) gives such a path if its first sum avoids nine. Conversely, a path may not come from any integer.
 
 When a record fails this test, a genuine run with that record must have sum nine by the final row. [Nine persists](decimal-reset.md) as long as neutrality continues. This gives a one-way test even when the record is not periodic.
 
