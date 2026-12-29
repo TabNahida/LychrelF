@@ -8,9 +8,9 @@ $t$, and let $H_0(n,t)$ include step 0 as well. Several finite
 certificates give the following results at **every** input width.
 
 * **Thirteenth visit.** Counting from step 1, the thirteenth visit
-  requires at least **101 additions**. Any 100 consecutive terms contain
+  requires at least **104 additions**. Any 103 consecutive terms contain
   at most 12 palindromes. Counting the initial term, the lower bound
-  is step 100. Attainability remains open here.
+  is step 103. Attainability remains open here.
 * **Frequency.** For every $t\ge0$,
 
 ```math
@@ -33,9 +33,9 @@ local bound below from that point gives
 11H(196,t)+9975\le t\quad(t\ge10000).
 ```
 
-The [longer check](decimal-orbit.md) rules out the first 10,000,701
+The [longer check](decimal-guard.md) rules out the first 100,733,730
 steps. Applying the general inequality after this prefix gives
-$11H(196,t)\le\max(0,t-10000598)$.
+$11H(196,t)\le\max(0,t-100733627)$.
 
 In particular $11H(196,t)<t$ for every positive $t$. This does not
 exclude a first palindrome. The question whether 196 is a Lychrel
@@ -102,18 +102,18 @@ palindrome, and the inequalities hold for that first edge as well.
 Thus the earlier calculation covers any 96 consecutive terms.
 
 The stronger observation is that **every** paired sum of a palindrome is
-even. In the [new forest](../results/decimal/hundred.json), minimize
+even. In the [103-term forest](../results/decimal/window_103.json), minimize
 $d_{12}$ only over starting leaves whose entire prefixes are even.
 At the root this permits `2, 4, ..., 18`, and deeper down also `0`.
 As soon as one addition has occurred the restriction disappears.
 In fact the readers check both carry options for all nontrivial leaves,
 including the ones with odd sums. The unrestricted minimum is still 53.
-The even minimum is **100**. The converse of the parity test is unnecessary.
+The even minimum is **103**. The converse of the parity test is unnecessary.
 
 If a window contains thirteen hits, restart at its first hit. The
-twelfth *further* hit must be at least 100 positions away, so the window
-contains at least 101 terms. If the first hit counts at step 1 or later,
-the thirteenth is at step 101 or later. A smaller check illustrates the
+twelfth *further* hit must be at least 103 positions away, so the window
+contains at least 104 terms. If the first hit counts at step 1 or later,
+the thirteenth is at step 104 or later. A smaller check illustrates the
 same distinction. Nine further hits require at least 15 steps from a
 palindrome, attained by 10001 at times `0, 1, 2, 3, 5, 8, 9, 10, 11, 15`
 including the starting hit.
@@ -175,6 +175,9 @@ a full Lean and Nanoda replay.
 | Small forest through step 18 | 2 | 2,826 | 5,268 |
 | Earlier bound of 97 | 23 | 5,727,304,386 | 11,408,789,218 |
 | 100 consecutive terms | 27 | 9,637,736,022 | 19,204,148,146 |
+| [101 consecutive terms](../results/decimal/window_101.json) | 27 | 10,661,462,316 | 21,246,618,258 |
+| [102 consecutive terms](../results/decimal/window_102.json) | 27 | 11,834,161,776 | 23,587,234,448 |
+| [103 consecutive terms](../results/decimal/window_103.json) | 27 | 13,208,228,928 | 26,328,431,250 |
 | Frequency | 25 | 546,893,730 | 1,093,787,460 |
 
 A preorder byte 255 starts a branch with 18 children at the root
@@ -225,4 +228,12 @@ OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --generate build/hundred.bin
 xmake -b cuda_window
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --cuda --forest build/hundred.bin
+```
+
+Starting from the [earlier 100-term report](../results/decimal/hundred.json), reuse the previous labels as initial guesses and refine the trees. The 103-term forest has 733,790,496 branches and occupies 13,942,019,424 bytes. The CPU and CUDA readers checked each complete forest from scratch, independently of the earlier conclusions. To repeat the extensions on the CPU alone, omit `--cuda` below.
+
+```sh
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 101 --previous build/hundred.bin --generate build/window_101.bin --cuda
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 102 --previous build/window_101.bin --generate build/window_102.bin --cuda
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 103 --previous build/window_102.bin --generate build/window_103.bin --cuda
 ```

@@ -52,6 +52,35 @@ class DecimalBoundsTests(unittest.TestCase):
         self.assertEqual([r["bound"] for r in forest["levels"]], [*db.EARLY[:-1], 53, db.WINDOW])
         self.assertEqual(forest["bytes"], sum(r["branches"]*19 for r in forest["levels"]))
 
+    def test_extended_certificate(self):
+        sizes = {101: (592303462, 21246618258), 102: (657453432, 23587234448),
+                 103: (733790496, 26328431250)}
+        self.assertEqual(sorted(sizes), list(range(dh.SPAN+1, dh.LATEST+1)))
+        for span, (branches, tests) in sizes.items():
+            item = json.loads(dh.report(span).read_text())
+            self.assertEqual(item["bytes"], 19*branches)
+            self.assertEqual(len(bytes.fromhex(item["sha256"])), 32)
+            self.assertEqual(item["from_palindrome"], span)
+            levels = item["levels"]
+            self.assertEqual([r["bound"] for r in levels], [*db.EARLY[:-1], 53])
+            self.assertEqual(sum(r["edge_checks"] for r in levels), tests)
+            table = "".join(" ".join(map(str, row.values()))+"\n" for row in levels)
+            table += f"even {span}\n"
+            digest = {k: item[k] for k in ("bytes", "sha256")}
+            self.assertEqual(dh.parse_reports([table]*2, digest, 12, span), item)
+            for pair in ([table, table+" "], [table[:-4]+"1\n"], [table.replace("27 ", "38 ")]):
+                with self.assertRaises(ValueError):
+                    dh.parse_reports(pair, digest, 12, span)
+        with TemporaryDirectory() as folder:
+            a, b = Path(folder)/"old", Path(folder)/"next"
+            a.write_bytes(b"not the preceding forest")
+            with self.assertRaises(ValueError):
+                dh.generate(b, 101, a)
+            self.assertFalse(b.exists())
+            with self.assertRaises(ValueError):
+                dh.generate(a, 100, None)
+            self.assertEqual(a.read_bytes(), b"not the preceding forest")
+
     def test_hundred_terms(self):
         data = json.loads(dh.REPORT.read_text())
         levels = data["levels"]

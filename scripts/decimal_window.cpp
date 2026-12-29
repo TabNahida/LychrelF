@@ -197,6 +197,41 @@ class Forest {
         return true;
     }
 
+    // Rebuild the compact child arrays from a previous preorder export.
+    // Leaf labels are starting guesses. A new export must still be checked
+    // from the first leaf to the last by the independent readers.
+    unsigned char old_byte() {
+        if (cursor == chunk.size()) {
+            cursor = 0;
+            chunk.resize(1 << 20);
+            auto n = std::fread(chunk.data(), 1, chunk.size(), stdin);
+            if (!n)
+                throw std::runtime_error("incomplete starting forest");
+            chunk.resize(n);
+        }
+        return chunk[cursor++];
+    }
+    std::vector<unsigned char> chunk;
+    std::size_t cursor = 0;
+
+    void load(Handle i, int k) {
+        const auto label = old_byte();
+        if (label != 255) {
+            if (!k || label >= branch_tag)
+                throw std::runtime_error("invalid starting forest label");
+            rows[i.row].label[i.slot] = label;
+            return;
+        }
+        split(i, k);
+        auto r = child(i);
+        Index minimum = branch_tag;
+        for (Index x = !k; x < radix; ++x) {
+            load({r, x}, k + 1);
+            minimum = std::min(minimum, score({r, x}));
+        }
+        rows[r].minimum = minimum;
+    }
+
     void flush() {
         if (std::fwrite(buffer.data(), 1, buffer.size(), stdout) != buffer.size())
             throw std::runtime_error("write error");
@@ -221,15 +256,21 @@ class Forest {
         rows.resize(1); // slot zero is always d(q,0) = 0
     }
 
-    void run(Index levels, int target, bool even) {
+    void run(Index levels, int target, bool even, bool extend) {
         // The early times are additional goals to certify, never assumptions.
         constexpr int lower[] = {0, 1, 2, 3, 4, 6, 8, 10, 11, 12, 16, 18, 53};
         for (Index i = 1; i <= levels; ++i) {
+            if (extend) {
+                load({0, i}, 0);
+                continue;
+            }
             // One addition can give at most one visit.
             if (even)
                 rows[0].label[i] = i;
             split({0, i}, 0);
         }
+        if (extend && (cursor != chunk.size() || std::fgetc(stdin) != EOF || std::ferror(stdin)))
+            throw std::runtime_error("trailing data or input error");
         if (even && !prove({0, levels}, 0, 0, levels, target, deep, 0, true))
             throw std::runtime_error("unresolved palindrome-start demand");
         for (Index i = levels; i; --i)
@@ -254,12 +295,13 @@ Index argument(std::string_view s, Index upper) {
 } // namespace
 
 int main(int argc, char **argv) try {
-    bool even = argc == 5 && std::string_view(argv[4]) == "even";
-    if (argc != 4 && !even)
-        throw std::invalid_argument(
-            "usage: decimal_window VISITS MINIMUM MAX_ROWS [even] > certificate.bin");
+    bool even = argc >= 5 && std::string_view(argv[4]) == "even";
+    bool extend = even && argc == 6 && std::string_view(argv[5]) == "--extend";
+    if (argc != 4 && !(argc == 5 && even) && !extend)
+        throw std::invalid_argument("usage: decimal_window VISITS MINIMUM MAX_ROWS [even [--extend "
+                                    "< previous.bin]] > certificate.bin");
     Index r = argument(argv[1], even ? 12 : 13), t = argument(argv[2], branch_tag - 1);
-    Forest(argument(argv[3], 1000000000)).run(r, t, even);
+    Forest(argument(argv[3], 1000000000)).run(r, t, even, extend);
 } catch (const std::exception &error) {
     std::cerr << error.what() << '\n';
     return 1;
