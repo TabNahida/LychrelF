@@ -271,7 +271,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [How much of a decimal integer can return every twelve steps?](decimal-tracking.md) | [十进制数每十二步能重现多长的首尾？](decimal-tracking.zh-CN.md) |
 | [A ceiling on recurring decimal depth](decimal-ceiling.md) | [十进制回返深度的上界](decimal-ceiling.zh-CN.md) |
 | [How deep can the best decimal match be?](decimal-peaks.md) | [十进制最深的一轮能匹配多少对？](decimal-peaks.zh-CN.md) |
-| [How small can the largest gap be in six decimal returns?](decimal-caps.md) | [十进制连续六轮回返，最大空隙最小是多少？](decimal-caps.zh-CN.md) |
+| [How small can the largest gap be in seven decimal returns?](decimal-caps.md) | [十进制连续七轮回返，最大空隙最小是多少？](decimal-caps.zh-CN.md) |
 | [When both original halves reappear within twelve steps](decimal-halves.md) | [前十二步内，原数的左右两半何时重现？](decimal-halves.zh-CN.md) |
 | [All decimal inputs that ever reach ten times their value](decimal-tenfold.md) | [哪些十进制起点会走到自身的十倍？](decimal-tenfold.zh-CN.md) |
 | [Palindrome avoidance for every two-step decimal shift](tenfold-steps.md) | [所有两步补零起点的无回文步数下界](tenfold-steps.zh-CN.md) |

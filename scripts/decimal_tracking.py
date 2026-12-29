@@ -545,7 +545,7 @@ def verify(folder,read=False):
                 groups=stats, one_round=word,short=short_search(ex,out))
 
 
-def track_family(proofs, keys, name, x, depths, limit):
+def track_family(proofs, keys, name, x, depths, limit, *, four="enough4"):
     """Emit a twelve-step tracking certificate for one attaining family."""
     def word(s):
         return "["+",".join(s)+"]"
@@ -555,7 +555,7 @@ def track_family(proofs, keys, name, x, depths, limit):
     # DecimalTracking.ends reverses words of at most 64 digits.
     copies = 3 if len(steps[-1]) <= 186 else 4
     w = 34+9*copies
-    enough = "enough" if copies == 3 else "enough4"
+    enough = "enough" if copies == 3 else four
     check(len(steps[-1])-2*w <= 64 and min(depths) >= w, "tracking width")
     for t,y in enumerate(steps):
         h,u,v,l = halves.frames()[(i+t)%12]
