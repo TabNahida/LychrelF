@@ -33,12 +33,12 @@ theorem skip (f : Avoid x j (n+1)) : Avoid (T x) j n := by
   rw [later]
   exact f _ (by omega)
 
-theorem motion (w : j+2≤W x) (e : factor x=d) (f : cut x j=neutral d b) :
+theorem motion_all (p : 0<x) (e : factor x=d) (f : cut x j=neutral d b) :
     DecimalReset.Step d b (Q x j) (Q x (j+1)) (Q (T x) j) (Q (T x) (j+1)) :=
-  DecimalReset.step_of (x:=x) (j:=j) (i:=0) w ⟨e,f⟩
+  DecimalReset.full_step (x:=x) (j:=j) (i:=0) p ⟨e,f⟩
 
-theorem detected {A B L : Nat} {ds : List Nat}
-    (p : 0<x) (u : 0<y) (w : j+2≤W x) (v : k+2≤W y)
+theorem detected_all {A B L : Nat} {ds : List Nat}
+    (p : 0<x) (u : 0<y)
     (e : Agree x j y k (n+1)) (f : Avoid x j (n+1)) (g : Avoid y k (n+1))
     (a : Q x j<Q y k) (l : Has A (Q x (j+1))) (r : Has B (Q y (k+1)))
     (m : Has L (Q x 0)) (t : clean (ds.reverse ++ trace x (n+1))=true) :
@@ -48,8 +48,8 @@ theorem detected {A B L : Nat} {ds : List Nat}
     have left : Q x j≠9 := f 0 (by omega)
     have right : Q y k≠9 := g 0 (by omega)
     obtain ⟨b,c,i,h,z⟩ : EqualRead x j y k := e 0 (by omega)
-    have s := motion w rfl h
-    have o := motion v i.symm z
+    have s := motion_all p rfl h
+    have o := motion_all u i.symm z
     have d := DecimalStrip.factor_cases x
     have both : Q y k<9 ∨ 9<Q x j := by
       have s' := onSide s c left d
@@ -66,8 +66,8 @@ theorem detected {A B L : Nat} {ds : List Nat}
     · refine Or.inl ⟨(root_gain p D m).nz,?_⟩
       simpa only [List.reverse_cons,List.append_assoc,List.singleton_append,D,trace] using t
   case succ n ih =>
-    have sub {A B L : Nat} {ds : List Nat} := ih (A:=A) (B:=B) (L:=L) (ds:=ds) (step_pos p) (step_pos u) (Nat.le_trans w (room p))
-      (Nat.le_trans v (room u)) (tail e) (skip f) (skip g)
+    have sub {A B L : Nat} {ds : List Nat} := ih (A:=A) (B:=B) (L:=L) (ds:=ds) (step_pos p) (step_pos u)
+      (tail e) (skip f) (skip g)
     have bound := pair_bound y k
     rcases d with D|D <;> rw [D] at s o t
     · obtain ⟨i,I,X,U⟩ := along s c left l
@@ -87,5 +87,17 @@ theorem detected {A B L : Nat} {ds : List Nat}
       · rw [X,Y]
         exact jump_less a both bound
       simpa only [List.reverse_cons,List.append_assoc,List.singleton_append] using t
+
+theorem motion (w : j+2≤W x) (e : factor x=d) (f : cut x j=neutral d b) :
+    DecimalReset.Step d b (Q x j) (Q x (j+1)) (Q (T x) j) (Q (T x) (j+1)) :=
+  DecimalReset.step_of (x:=x) (j:=j) (i:=0) w ⟨e,f⟩
+
+theorem detected {A B L : Nat} {ds : List Nat}
+    (p : 0<x) (u : 0<y) (_w : j+2≤W x) (_v : k+2≤W y)
+    (e : Agree x j y k (n+1)) (f : Avoid x j (n+1)) (g : Avoid y k (n+1))
+    (a : Q x j<Q y k) (l : Has A (Q x (j+1))) (r : Has B (Q y (k+1)))
+    (m : Has L (Q x 0)) (t : clean (ds.reverse ++ trace x (n+1))=true) :
+    probe n ds (Q x j) (Q y k) A B L=true :=
+  detected_all p u e f g a l r m t
 
 end DecimalSeventeen

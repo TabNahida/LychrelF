@@ -43,6 +43,27 @@ class DecimalSeventeen(unittest.TestCase):
         self.assertEqual(data["counts"][-2:], [50, 26])
         self.assertEqual(data["remaining"], 0)
 
+    def test_width_boundary(self):
+        neutral_at_end = 0
+        for n in range(1, 10000):
+            s = str(n)
+            w = len(s)
+            y = str(n+int(s[::-1]))
+            d = 10**(len(y)-w)
+            a, c = read.signal.gate(s, y, d, w)
+            self.assertEqual((a, c), ((int(y[-1]), 1) if d == 10 else (0, 0)))
+            gates = [read.signal.gate(s, y, d, j) for j in range(1, w+1)]
+            gates.extend([(0, 0)]*3)
+            for j in range(w, w+3):
+                h = int(y[j]) if j < len(y) else 0
+                low = int(y[-1-j]) if j < len(y) else 0
+                self.assertIn((h+low, (d, *gates[j])), read.laps.choices((d, *gates[j-1]))[0])
+            if a == d*c-1:
+                neutral_at_end += 1
+                self.assertEqual((d, a, c), (10, 9, 1))
+                self.assertNotEqual(y, y[::-1])
+        self.assertGreater(neutral_at_end, 0)
+
     def test_lean(self):
         data = json.loads(read.LEAN.read_text())
         self.assertEqual(data["kernel_replay"], ["leanchecker", "nanoda_bin"])

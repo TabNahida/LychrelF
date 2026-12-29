@@ -13,7 +13,7 @@ Use the following low words C and D, respectively. Within each line read the bit
 10010101001011011001100101011010101010101010100010011
 ```
 
-For an integer with a neutral cut at depth $j$, let $q_t$ denote the sum of the two digits at depth $j$ at time $t$, the first pair just inside the cut. Require at least $j+k$ digits initially. The two ends may overlap. Measure the first $n$ additions, starting at time zero.
+For an integer with a neutral cut at depth $j$, let $q_t$ denote the sum of the two digits at depth $j$ at time $t$, the first pair just inside the cut. The two ends may overlap. [Missing positions read as zeros](decimal-padding.md) even if the test goes past the final digit. Measure the first $n$ additions, starting at time zero.
 
 | Record | $k$ | Last possible active length | First length forcing nine |
 |---|---:|---:|---:|
@@ -31,7 +31,7 @@ One application needs no observation of the first sum. Suppose the first 120 hig
       \frac{\lfloor 2^{120}u\rfloor+1}{2^{120}}\right).
 ```
 
-There are no dyadic endpoint ambiguities for an infinite active strip. Complementation gives the reflected exclusion. If the low reading from a permanent neutral cut codes to any of the [four exceptional points](decimal-collision.md), the first sum cannot remain active forever. For each deeper column, wait for enough width and then start at a block boundary after its predecessor has settled. All four points reach one of the two fixed points within one block. The same argument forces every fixed inner sum eventually to equal nine.
+There are no dyadic endpoint ambiguities for an infinite active strip. Complementation gives the reflected exclusion. If the low reading from a permanent neutral cut codes to any of the [four exceptional points](decimal-collision.md), the first sum cannot remain active forever. For each deeper column, start at a block boundary after its predecessor has settled. All four points reach one of the two fixed points within one block. The same argument forces every fixed inner sum eventually to equal nine.
 
 ## 2. How the finite bounds are certified
 

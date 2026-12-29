@@ -49,14 +49,19 @@ theorem total (a : q≤18) : beginAt q=true := by
   rw [show q=18 by omega]
   exact impossible18
 
-/-- Seventeen observations suffice at any two cuts with room for two columns.
+/-- Seventeen observations suffice at any two cuts. There is no input width bound.
     The last observed sum is required to be different from nine at both cuts. -/
-theorem seventeen (p : 0<x) (u : 0<y) (w : j+2≤W x) (v : k+2≤W y)
+theorem seventeen_all (p : 0<x) (u : 0<y)
     (e : Agree x j y k 17) (f : Q (O x 16) j≠9) (g : Q (O y 16) k≠9) :
     Q x j=Q y k := by
   rcases Nat.lt_trichotomy (Q x j) (Q y k) with a|a|a
-  · exact (leading_test p u w v e a f g (total (pair_bound _ _))).elim
+  · exact (leading_test_all p u e a f g (total (pair_bound _ _))).elim
   · exact a
-  exact (leading_test u p v w e.symm a g f (total (pair_bound _ _))).elim
+  exact (leading_test_all u p e.symm a g f (total (pair_bound _ _))).elim
+
+theorem seventeen (p : 0<x) (u : 0<y) (_w : j+2≤W x) (_v : k+2≤W y)
+    (e : Agree x j y k 17) (f : Q (O x 16) j≠9) (g : Q (O y 16) k≠9) :
+    Q x j=Q y k :=
+  seventeen_all p u e f g
 
 end DecimalSeventeen

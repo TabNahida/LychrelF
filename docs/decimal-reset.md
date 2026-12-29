@@ -2,7 +2,7 @@
 
 **English** · [简体中文](decimal-reset.zh-CN.md) · [Topic index](topics.md)
 
-**Eight readings suffice.** Suppose the cut after the first $j$ pairs is [neutral](decimal-lock.md) for the next eight additions. The growth bits and low carries below force the sum at index $j$ to be nine **at time 7**. The star permits either growth bit. At least $j+2$ digits must be present at the start.
+**Eight readings suffice.** Suppose the cut after the first $j$ pairs is [neutral](decimal-lock.md) for the next eight additions. The growth bits and low carries below force the sum at index $j$ to be nine **at time 7**. The star permits either growth bit. The [end-of-input rule](decimal-padding.md) covers even the shortest inputs.
 
 ```text
 t       01234567
@@ -41,7 +41,7 @@ The conclusion can first take effect at the last reading. Changing just the four
 
 Call the 106-step readings at cut 79 of the [first and second inputs](../formal/SignalExamples.lean) $\alpha$ and $\beta$. The [records](../results/decimal_reset.json) differ only at 51 and 104. At offset 48, $\beta$ has the forcing pattern above. At the same place $\alpha$ has the second pattern in the table.
 
-**Every three consecutive records drawn from this pair force at least one more pair sum to become nine.** This is conditional on actual neutral readings with the prescribed growth throughout and $j+14$ or more digits. If $\beta$ occurs, apply Section 1. Otherwise suppose the sum in column $j$ is still different from nine at time 318. Then it avoided nine throughout.
+**Every three consecutive records drawn from this pair force at least one more pair sum to become nine.** This is conditional on actual neutral readings with the prescribed growth throughout. If $\beta$ occurs, apply Section 1. Otherwise suppose the sum in column $j$ is still different from nine at time 318. Then it avoided nine throughout.
 
 For $\alpha^3$, use time layers 0 through 318. For the first column admit only sums other than nine. On every subsequent column admit all 19 sums. Each edge records the gate to be used for the next column. Keep only paths extending to both endpoints. After each column, one can discard initial or final layers and forget their constraints. This only enlarges the set of possible continuations. [The verifier](../scripts/decimal_reset.py) uses the [same digit equations](decimal-laps.md) as the return bounds, with no identification of the endpoints.
 
@@ -55,7 +55,7 @@ There are 46,093 surviving vertices across the last set of layers. Column 14 adm
 
 ## 3. Infinite consequences and two limits
 
-During any uninterrupted run of $3n$ such records, at time $318n$ the $n$ pairs starting with column $j$ all have sum nine. Each triple adds 126 digits, so the initial room suffices for every application. For arbitrary growth, assume instead that the eight readings recur arbitrarily late at a permanently neutral cut. Apply the same reasoning one position at a time, waiting for sufficient width. [The induction](../formal/ResetPass.lean) needs no bound on the waiting time.
+During any uninterrupted run of $3n$ such records, at time $318n$ the $n$ pairs starting with column $j$ all have sum nine. For arbitrary growth, assume instead that the eight readings recur arbitrarily late at a permanently neutral cut. Apply the same reasoning one position at a time. [The induction](../formal/ResetPass.lean) needs no bound on the waiting time.
 
 In either case take a period of the eventual [exterior cycle](decimal-lock.md). For each fixed $i\ge j$, the two output digits at depth $i$ eventually equal $9c$ and $9(1-c)$, using the carry at time $t$ for the output at $t+1$. For $i<j$ the digits follow the exterior cycle. So **one period works at every fixed position**. [Lean](../formal/DecimalReset.lean) proves this for recurring eight-row patterns with period at most $19^j$.
 

@@ -15,15 +15,19 @@ from scripts.return_seeds import check, store  # noqa: E402
 REPORT = ROOT/"results/decimal_seventeen.json"
 LEAN = ROOT/"results/decimal_seventeen_lean.json"
 MODULES = reset.MODULES[:-1]+(
-    "ReadMasks", "ReadLeading", "ReadBans", "ReadSearch", "ReadLocal", "ReadSound",
+    "ReadMasks", "StripPadded", "ReadLeading", "ReadBans", "ReadSearch", "ReadLocal", "ReadSound",
     "ReadAfter", "ReadCases", "ReadWitness", "ReadFinal",
 )
 KEYS = tuple("DecimalSeventeen."+name for name in (
-    "seventeen", "sixteen", "leading_test", "avoid_of", "detected", "motion",
+    "seventeen_all", "seventeen", "sixteen", "leading_test", "avoid_of", "detected", "motion",
     "along", "across", "onSide", "jump_less", "stay_less", "root_gain", "root_flat",
     "legal", "first_ban", "second_ban", "two_high", "blockGood", "gainGood",
     "twins_ok", "total",
-))
+)) + (
+    "Middle.full_high", "DecimalStrip.full_cell", "DecimalStrip.full_move",
+    "DecimalStrip.full_track", "DecimalStrip.past_cut", "DecimalSignal.within",
+    "DecimalSignal.full_warning", "DecimalSignal.nine_inside", "DecimalReset.full_force",
+)
 WITNESS = ("131259999991749993799999999529909143099999995999969909953704069072991"
            "599999909199999999960696922713899499999270084000000908000000000393030"
            "772861005000000000000470090856900000004000030090046295930009760009398"

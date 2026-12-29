@@ -1,4 +1,5 @@
 import ReadMasks
+import StripPadded
 
 namespace DecimalSeventeen
 open DecimalStrip (Gate Cell ten cut factor O W)
@@ -75,12 +76,12 @@ def leadY (d x y b : Nat) : Nat :=
 def near (d x y b u v : Nat) : Bool :=
   fits d x y b && u==leadX d x y b && v==leadY d x y b
 
-theorem two_high (p : 0<x) (w : 2≤W x) :
+theorem two_high_all (p : 0<x) :
     ∃ b≤1, near (factor x) (Q x 0) (Q x 1) b (Q (T x) 0) (Q (T x) 1)=true := by
   have v₁ := DecimalStrip.valid x 1
   have v₂ := DecimalStrip.valid x 2
-  have c := DecimalStrip.at_cell (x:=x) (j:=0) (by omega)
-  have e := DecimalStrip.at_cell (x:=x) (j:=1) (by omega)
+  have c := DecimalStrip.full_cell p 0
+  have e := DecimalStrip.full_cell p 1
   have h := Middle.leading ten (step_pos p)
   rw [DecimalReset.root p] at c
   obtain ⟨_,_⟩ := v₁
@@ -120,25 +121,36 @@ def trace (x : Nat) : Nat → List Nat
   | 0 => []
   | n+1 => factor x :: trace (T x) n
 
-theorem lead_real (p : 0<x) (w : 2≤W x) (n : Nat) :
+theorem lead_real_all (p : 0<x) (n : Nat) :
     leadOK (trace x n) (Q x 0) (Q x 1)=true := by
   induction n generalizing x with
   | zero => rfl
   | succ n ih =>
-    obtain ⟨b,t,v⟩ := two_high p w
+    obtain ⟨b,t,v⟩ := two_high_all p
     simp only [near,Bool.and_eq_true,beq_iff_eq] at v
     rw [trace,leadOK]
     refine List.any_eq_true.mpr ⟨b,by simp;omega,?_⟩
     simp only [Bool.and_eq_true]
     refine ⟨v.1.1,?_⟩
     rw [←v.1.2,←v.2]
-    exact ih (step_pos p) (Nat.le_trans w (room p))
+    exact ih (step_pos p)
 
 def precheck (ds : List Nat) : Bool :=
   (List.range 19).any fun q => (List.range 19).any fun r => leadOK ds q r
 
-theorem real_path (p : 0<x) (w : 2≤W x) (n : Nat) : precheck (trace x n)=true :=
+theorem real_path_all (p : 0<x) (n : Nat) : precheck (trace x n)=true :=
   List.any_eq_true.mpr ⟨_,List.mem_range.mpr (Nat.lt_succ_of_le (pair_bound x 0)),
-    List.any_eq_true.mpr ⟨_,List.mem_range.mpr (Nat.lt_succ_of_le (pair_bound x 1)),lead_real p w n⟩⟩
+    List.any_eq_true.mpr ⟨_,List.mem_range.mpr (Nat.lt_succ_of_le (pair_bound x 1)),lead_real_all p n⟩⟩
+
+theorem two_high (p : 0<x) (_w : 2≤W x) :
+    ∃ b≤1, near (factor x) (Q x 0) (Q x 1) b (Q (T x) 0) (Q (T x) 1)=true :=
+  two_high_all p
+
+theorem lead_real (p : 0<x) (_w : 2≤W x) (n : Nat) :
+    leadOK (trace x n) (Q x 0) (Q x 1)=true :=
+  lead_real_all p n
+
+theorem real_path (p : 0<x) (_w : 2≤W x) (n : Nat) : precheck (trace x n)=true :=
+  real_path_all p n
 
 end DecimalSeventeen

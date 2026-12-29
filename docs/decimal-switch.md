@@ -39,7 +39,7 @@ The `mixed` test leaves all choices free. No fourteen-column strip lasts 264 add
 
 ## 2. A consequence for actual integers
 
-Suppose an integer has at least $j+14$ digits and gives these neutral readings at cut $j$ for $5m$ blocks. Its first $m$ sums starting at depth $j$ all equal nine at time $265m$. In fact the first sum must become nine by step 264. By [persistence and transfer](decimal-reset.md) it stays nine and passes the readings to the next column. Five blocks add 105 digits, so there is still room to apply the same proof. Induction proves the claim. The choices in the five-block windows may be arbitrary.
+Suppose a [positive integer of any width](decimal-padding.md) gives these neutral readings at cut $j$ for $5m$ blocks. Its first $m$ sums starting at depth $j$ all equal nine at time $265m$. In fact the first sum must become nine by step 264. By [persistence and transfer](decimal-reset.md) it stays nine and passes the readings to the next column. Induction proves the claim. The choices in the five-block windows may be arbitrary.
 
 An infinite run with this property would avoid palindromes at every positive step. Existence of the outer digits and a moving centre realizing such a run remains open. At a fixed neutral depth the [exterior also forces eventual periodicity](decimal-lock.md), so most of the binary sequences in the first row cannot occur in this way.
 

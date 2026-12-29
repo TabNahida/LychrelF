@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 715 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 716 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (52)
+3. [证明与核查附录](#专题-3--证明与核查附录) (53)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -84,6 +84,7 @@
 | [固定中性切口怎样决定自己的未来](decimal-lock.zh-CN.md) | [A fixed neutral cut determines its own future](decimal-lock.md) |
 | [一段短进位记录如何迫使配对和变成九](decimal-reset.zh-CN.md) | [A short decimal carry pattern forces a sum of nine](decimal-reset.md) |
 | [十七次读数确定一对十进制数字的和](decimal-seventeen.zh-CN.md) | [Seventeen readings recover a decimal digit sum](decimal-seventeen.md) |
+| [逐列检验可以越过十进制整数的末端](decimal-padding.zh-CN.md) | [A column test can cross the end of a decimal integer](decimal-padding.md) |
 | [数一数能让数位和避开九的进位串](decimal-entropy.zh-CN.md) | [Counting carry records that keep a digit sum away from nine](decimal-entropy.md) |
 | [把十进制进位记录读成圆周上的点](decimal-coding.zh-CN.md) | [Reading a decimal carry record on a circle](decimal-coding.md) |
 | [七列恰能区分十进制进位记录](decimal-collision.zh-CN.md) | [Seven columns separate decimal carry records](decimal-collision.md) |

@@ -24,20 +24,23 @@ theorem trace_take (x n k : Nat) : (trace x n).take k=trace x (min n k) := by
   | zero => simp [trace]
   | succ n ih => cases k <;> simp [trace,ih]
 
-theorem legal (p : 0<x) (w : 2≤W x) (n : Nat) : clean (trace x n)=true := by
+theorem legal_all (p : 0<x) (n : Nat) : clean (trace x n)=true := by
   induction n generalizing x with
   | zero => rfl
   | succ n ih =>
     rw [trace,clean]
     simp only [Bool.and_eq_true,bne_iff_ne]
-    refine ⟨⟨?_,?_⟩,ih (step_pos p) (Nat.le_trans w (room p))⟩
+    refine ⟨⟨?_,?_⟩,ih (step_pos p)⟩
     · rw [←trace,trace_take]
       intro h
-      have z := real_path p w (min (n+1) 7)
+      have z := real_path_all p (min (n+1) 7)
       simp only [h,first_ban,Bool.false_eq_true] at z
     rw [←trace,trace_take]
     intro h
-    have z := real_path p w (min (n+1) 9)
+    have z := real_path_all p (min (n+1) 9)
     simp only [h,second_ban,Bool.false_eq_true] at z
+
+theorem legal (p : 0<x) (_w : 2≤W x) (n : Nat) : clean (trace x n)=true :=
+  legal_all p n
 
 end DecimalSeventeen

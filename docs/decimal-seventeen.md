@@ -6,7 +6,7 @@
 
 ## 1. What the observer sees
 
-For a positive integer $x$, let $x_t=T^t(x)$ under decimal reverse-and-add, continued through palindromes. Write $w$ for the initial width and $q_j(t)$ for the sum of the two digits at depth $j$ of $x_t$, counting from zero at each end. The cut just before this pair must have room for two columns, so $j+2\le w$. The ends may overlap.
+For a positive integer $x$, let $x_t=T^t(x)$ under decimal reverse-and-add, continued through palindromes. Write $w$ for the initial width and $q_j(t)$ for the sum of the two digits at depth $j$ of $x_t$, counting from zero at each end. Use the cut just before this pair. The ends may overlap, and [missing digits read as zero](decimal-padding.md), even at $j=w$.
 
 Use the [signed gate](decimal-lock.md). When the width stays fixed put $d=1$, otherwise $d=10$. Neutrality means that the high offset is $dc-1$ for the recorded low carry $c$. Compare two such cuts, allowing different initial integers, widths and depths.
 
