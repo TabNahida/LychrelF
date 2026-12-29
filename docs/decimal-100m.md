@@ -44,7 +44,7 @@ After expanding the splits and removing duplicates, [8,654 distinct inputs](../r
 
 ## 4. Reproduction
 
-The first command checks the stored summaries. The full 196 run needs CUDA and substantial time. The two long Lean modules compiled locally. Independent replay of their exports is still pending.
+The first command checks the stored summaries. The full 196 run needs CUDA and substantial time. Lean and Nanoda independently replayed 2,963 declarations each for the [50,036-pair example](../results/decimal_53_long_lean.json) and the [central insertion](../results/decimal_insertion_lean.json). A [subsequent example](decimal-53-record.md) reaches 55,143 pairs.
 
 ```sh
 python3 -I -B scripts/decimal_far.py

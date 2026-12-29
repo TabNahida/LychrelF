@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** Start with [this 42,615-digit integer](../results/decimal_21276.txt). After 53 reverse-and-add steps it has 42,636 digits. Exactly **21,276 digits at each end** are unchanged. After 1,000 rounds of 53 steps, both ends still agree with the start for at least **11,874 digits** each. The return eventually fails.
 
+A [larger input](decimal-53-record.md) extends the criterion below to every depth from 21,145 through 55,143 and keeps 10,000 digits at both ends for 4,785 rounds.
+
 ## 1. What changes at step 53?
 
 Let $T$ be decimal reverse-and-add, continued through palindromes. Opposite sums are the leading digit plus the units digit, the next digit plus the tens digit, and so on. For $1\le p\le53$ there is a positive integer with the first 21,145 opposite sums unchanged at step $p$ **exactly when** one of the following holds. The same criterion works for unchanged digits at both ends.

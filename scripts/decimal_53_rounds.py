@@ -16,7 +16,7 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts import decimal_53 as example, decimal_bounds as db, decimal_guard as guard  # noqa: E402
-from scripts import decimal_53_long as large  # noqa: E402
+from scripts import decimal_53_long as large, decimal_53_record as latest  # noqa: E402
 from scripts.return_seeds import check, store  # noqa: E402
 
 REPORT = ROOT/"results/decimal_53_rounds.json"
@@ -92,8 +92,21 @@ LONG_SAMPLES = (1, 2, 3, 5, 6, 1000, 2000, 2500, 2933, 2934, 3000, 3069, 3070, 4
                 4068, 4255, 4256, 5000, 5076, 5077, 5312, 5313, 5314, 6000)
 
 
-def verify(folder, cuda, long=False):
-    if long:
+RECORD_REPORT = ROOT/"results/decimal_53_record_rounds.json"
+RECORD_SAMPLES = (1, 2, 3, 514, 515, 537, 538, 1000, 1533, 1534, 1602, 1603, 2000, 3000, 3442,
+                  3443, 3599, 3600, 4000, 4576, 4577, 4785, 4786, 5000, 5484, 5485, 5585, 5586,
+                  5740, 5741, 5842, 5843, 5844, 5845, 6000, 7000)
+
+
+def verify(folder, cuda, long=False, record=False):
+    check(not (long and record), "choose one reference")
+    failed = (1, 0, 0)
+    if record:
+        witness = latest.WITNESS
+        rounds, protected, samples = 7000, 296022, RECORD_SAMPLES
+        first, failure, splits = (55143, 55143, 55143), 5844, (0, 10000, 21145, 40000, 50000)
+        failed = (0, 0, 1)
+    elif long:
         witness = large.WITNESS
         rounds, protected, samples = 6000, 269054, LONG_SAMPLES
         first, failure, splits = (50036, 50037, 50036), 5314, (0, 10000, 21145, 40000)
@@ -117,7 +130,7 @@ def verify(folder, cuda, long=False):
     full = replay(steps, "--matches", PERIOD)
     lines, body = full.split("growth ")
     table = read_matches(lines.splitlines(), rounds, len(seed))
-    check(table[0] == first and table[failure-1] == (1, 0, 0) and
+    check(table[0] == first and table[failure-1] == failed and
           all(a and b and q for a, b, q in table[:failure-1]), "first or failed return")
     plain = "growth "+body
     check(plain == db.run("decimal_orbit", "-", steps, "scalar", source=witness.digits),
@@ -161,11 +174,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     parser.add_argument("--cuda", action="store_true")
-    parser.add_argument("--long", action="store_true", help="use the 100,078-digit example")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--record", action="store_true", help="use the 110,299-digit example")
+    group.add_argument("--long", action="store_true", help="use the 100,078-digit example")
     args = parser.parse_args()
     with TemporaryDirectory() as tmp:
-        report = verify(Path(tmp), args.cuda, args.long)
-    store(LONG_REPORT if args.long else REPORT, report, args.write)
+        report = verify(Path(tmp), args.cuda, args.long, args.record)
+    path = RECORD_REPORT if args.record else LONG_REPORT if args.long else REPORT
+    store(path, report, args.write)
     print("Checked", report["rounds"], "rounds and verified", report["family"]["steps"],
           "steps for every middle.")
 

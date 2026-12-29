@@ -44,7 +44,7 @@
 
 ## 4. 复验
 
-第一条命令检查已存摘要。一亿步全程复算需要 CUDA 和较长时间。两个长整数的 Lean 文件已在本地编译通过，导出后的独立重放尚未完成。
+第一条命令检查已存摘要。一亿步全程复算需要 CUDA 和较长时间。[50,036 对的例子](../results/decimal_53_long_lean.json)和[中间插入的例子](../results/decimal_insertion_lean.json)各导出 2,963 条声明，均通过 Lean 与 Nanoda 独立重放。[后续例子](decimal-53-record.zh-CN.md)达到 55,143 对。
 
 ```sh
 python3 -I -B scripts/decimal_far.py

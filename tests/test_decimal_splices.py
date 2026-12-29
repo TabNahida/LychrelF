@@ -1,5 +1,6 @@
 """Independent checks of the long 53-step returns, including the empty cut."""
 from dataclasses import replace
+from hashlib import sha256
 import json
 import unittest
 
@@ -88,6 +89,47 @@ class SpliceTest(unittest.TestCase):
             replace(w, insertion=w.insertion[::-1]).record(seed)
         row = (d, 6, 0, 0, 1, w.insertion)
         self.assertEqual(s.audit(self.frames[6], row)[1:], (-9, -9))
+
+    def test_independent_exports(self):
+        for w in (s.central.WITNESS, s.large.WITNESS, s.rounds.latest.WITNESS):
+            data = json.loads(w.report.read_text())
+            self.assertEqual(w.names, data["theorems"])
+            self.assertEqual(data["kernel_replay"], ["leanchecker", "nanoda_bin"])
+            self.assertGreater(data["declarations_checked"], 2900)
+            self.assertEqual(len(bytes.fromhex(data["export_sha256"])), 32)
+            for path in (w.digits, w.lean):
+                self.assertIn(str(path.relative_to(s.ROOT)), data["inputs"])
+            for name, digest in data["inputs"].items():
+                self.assertEqual(sha256((s.ROOT/name).read_bytes()).hexdigest(), digest)
+
+    def test_record(self):
+        w = s.rounds.latest.WITNESS
+        x = w.digits.read_text().strip()
+        y, _ = w.record(x)
+        self.assertEqual((x[w.width:-w.width], y[w.width:-w.width]),
+                         ("8159285829608", "9336886646583669890664746466886340"))
+        self.assertEqual(w.lean.read_text(), w.source(x))
+        self.assertEqual(int(x[2])+int(x[-3]), 13)
+        report = json.loads(s.rounds.RECORD_REPORT.read_text())
+        self.assertEqual(report["digits"], s.db.digest(w.digits))
+        self.assertEqual(report["growth"], w.pattern)
+        self.assertEqual((report["rounds"], report["steps"], report["last_width"]),
+                         (7000, 371000, 258457))
+        self.assertTrue(report["no_palindrome"])
+        self.assertEqual(report["family"]["steps"], 296022)
+        self.assertEqual(report["family"]["final_depth"], 7)
+        for entry in report["splits"]:
+            self.assertEqual(entry, s.rounds.split_counts(x, entry["fixed"], w.width))
+        self.assertEqual(report["splits"][1]["power"], 30110)
+        samples = {r["round"]: r for r in report["checks"]}
+        for depth, n, g in ((50000, 537, 514), (40000, 1602, 1533),
+                            (21145, 3599, 3442), (10000, 4785, 4576), (1000, 5740, 5484)):
+            self.assertGreaterEqual(samples[n]["minimum"], depth)
+            self.assertLess(samples[n+1]["minimum"], depth)
+            self.assertGreaterEqual(samples[g]["guaranteed"], depth)
+            self.assertLess(samples[g+1]["guaranteed"], depth)
+        self.assertEqual([samples[n]["sums"] for n in (5843, 5844, 5845)], [1, 1, 0])
+        self.assertEqual([samples[n]["minimum"] for n in (5843, 5844)], [1, 0])
 
     def test_long(self):
         w = s.large.WITNESS
