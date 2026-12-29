@@ -4,7 +4,7 @@
 
 Pick any positive decimal integer $n$ and keep applying reverse-and-add $T$, continuing even after palindromes. Its orbit must repeatedly receive large families of new starting points. Each family consists entirely of **nonpalindromic roots**, meaning positive integers that are not palindromes and have no positive predecessor. All members of a family reach the **same** orbit term in one addition.
 
-[Counting active positions over many steps](decimal-crowds.md) raises the asymptotic power of $D$ in the exponent from $1/2$ to $11/21$. The explicit estimate below gives more roots for most computational sizes.
+[Counting active positions across rows](decimal-crowds.md) raised the power from $1/2$ to $11/21$. [Sampling the last term at each width](decimal-surge.md) raises it to $3/5$. The explicit square-root bound below is still stronger at smaller widths.
 
 ## 1. A family at every large scale
 

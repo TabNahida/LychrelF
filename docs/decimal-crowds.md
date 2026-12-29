@@ -4,6 +4,8 @@
 
 Pick **any** positive integer in base ten. At some later point, many integers of the same width will all reach the same point on its orbit in one step. Each is a nonpalindrome with no positive predecessor, which we call a root. The exponent in the [earlier estimate](decimal-roots.md) can be raised from $1/2$ to $11/21$. The gain comes from counting how long each run of zeros or nines can last and what had to happen before it formed.
 
+**Update.** The [three-fifths bound](decimal-surge.md) gains more by tracking the movement of both ends of a run per digit of width gained. Its numerical comparison includes this estimate.
+
 ## 1. A statement with only integer parameters
 
 Write $T$ for one addition of the reversed digits, $w$ for decimal width and $x_t=T^t(x)$, continuing after any palindrome. Choose positive integers $s,N$ and an integer $k\ge0$. The [formal theorem](../formal/DecimalCrowds.lean) gives two versions.
