@@ -1,0 +1,93 @@
+{
+  "table_sha256": "668fd23515a0c5bdd531bac42d2c7b21cb35bcba4d1c0867966de245576b8ea6",
+  "phases_sha256": "02bbbbd7575aa7c8916517e37853c992990eccff99b2930c7c7b797170467c7f",
+  "words_sha256": "34a7026b4792dac2741678773db10babc6cb08581f4be6c61c3b14fc696bdfa6",
+  "cases": {
+    "21276": {
+      "reference_sha256": "347f233098cad5b05bd9f0e413f62483fecc549c63685ad39019ddd5b4840719",
+      "excluded": 2,
+      "phases_by_maximum": {
+        "0": 52,
+        "1": 1
+      },
+      "padding_radius": 39,
+      "extra_columns": {
+        "1": 25,
+        "2": 24,
+        "3": 4
+      }
+    },
+    "50036": {
+      "reference_sha256": "8ca7d997617d3c009c613a5b83b04ce801529b270d61e743de30b2709504a870",
+      "excluded": 3,
+      "phases_by_maximum": {
+        "0": 5,
+        "1": 40,
+        "2": 8
+      },
+      "padding_radius": 83,
+      "extra_columns": {
+        "1": 5,
+        "6": 48
+      },
+      "one_through_8": {
+        "6": {
+          "profiles": 2,
+          "starts": 246
+        }
+      },
+      "two_through": 24,
+      "two": {
+        "22": {
+          "profiles": 36,
+          "starts": 2307362040
+        },
+        "24": {
+          "profiles": 24,
+          "starts": 1296651744
+        }
+      },
+      "pad_pairs": 22,
+      "uniform": {
+        "checks": 20214,
+        "extra": 5
+      }
+    },
+    "55143": {
+      "reference_sha256": "8e014d2c73f7259d130367acf9853cef77dbb17c07e1d80b957c3094dd7af5d4",
+      "excluded": 3,
+      "phases_by_maximum": {
+        "1": 3,
+        "2": 50
+      },
+      "padding_radius": 86,
+      "extra_columns": {
+        "7": 5,
+        "8": 10,
+        "9": 20,
+        "10": 9,
+        "11": 2,
+        "13": 3,
+        "14": 3,
+        "15": 1
+      },
+      "one_through_8": {},
+      "two_through": 26,
+      "two": {
+        "24": {
+          "profiles": 96,
+          "starts": 7756894500
+        },
+        "25": {
+          "profiles": 18,
+          "starts": 610452000
+        }
+      },
+      "pad_pairs": 21,
+      "uniform": {
+        "checks": 18576,
+        "extra": 4
+      }
+    }
+  }
+}

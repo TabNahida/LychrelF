@@ -20,8 +20,9 @@ class Double(Witness):
         return [self.module+"."+t for t in ("fiftyThree", self.theorem, "witness")]
 
     def source(self, seed):
-        mid, left = replace(self, pattern=BITS).record(seed)
-        final, widths = self.record(seed)
+        mid, left = replace(self, pattern=self.pattern[:53],
+                            first_difference=self.first_difference[:4]).record(seed)
+        final, widths = replace(self, first_difference=self.first_difference[-4:]).record(seed)
         w = self.width
         check(len(left) == 53 and widths[:53] == left and len(widths) == 106, "lengths")
         depth = (max(widths)-1).bit_length()
