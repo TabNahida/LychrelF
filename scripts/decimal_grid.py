@@ -176,7 +176,7 @@ def batch(words, engine, size):
     data = subprocess.run([engine], input="\n".join(words)+"\n", stdout=subprocess.PIPE,
                           check=True, text=True).stdout.splitlines()
     check(len(data) == len(words)*size, "wrong native output length")
-    return [tuple(map(int, data[i:i+size])) for i in range(0, len(data), size)]
+    return [tuple(map(old.integer, data[i:i+size])) for i in range(0, len(data), size)]
 
 
 def native_profiles(words):
