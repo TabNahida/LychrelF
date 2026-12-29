@@ -46,7 +46,7 @@ class Kernels:
     def run(self, prog, *args, out=None, reject=None):
         task = subprocess.run([self.tools/prog, *args], cwd=self.folder, env=self.env,
                               stdout=out or subprocess.PIPE, stderr=subprocess.PIPE,
-                              text=True, timeout=3600)
+                              text=True, timeout=int(os.environ.get("LYCHRELF_LEAN_TIMEOUT", 10800)))
         msg = ((task.stdout or "")+task.stderr).strip()
         ok = task.returncode == 0 if reject is None else task.returncode > 0 and reject in msg
         require(ok, f"{prog} {args[:2]} returned {task.returncode}\n{msg[:1200]}")

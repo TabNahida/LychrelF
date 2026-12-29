@@ -87,18 +87,24 @@ class Witness:
         if not self.segment:
             return (f"def widths : List Nat := {widths}\n\n{title}\n"
                     f"  sound (by decide : 1 < {b}) (d:={depth}) (ns:=widths) (by decide +kernel)")
+        return self.segmented(widths, depth, "first", "last", self.theorem)
+
+    def segmented(self, widths, depth, start, end, theorem, offset=0):
+        """Prove one leg, using absolute step numbers for intermediate names."""
+        b, p = self.base, len(widths)
         check(1 <= self.segment <= p, "block length")
+        title = f"theorem {theorem} : Ordinary.orbit {b} {start} {p} = {end} :="
         lines = []
-        prev, proof = "first", None
+        prev, proof = start, None
         for i in range(0, p, self.segment):
             ns = widths[i:i+self.segment]
             stop = i+len(ns)
             if stop == p:
-                new = "last"
+                new = end
             else:
-                new = f"frame{stop}"
+                new = f"frame{stop+offset}"
                 lines.append(f"def {new} : Nat := frame% {prev} {b} {depth} {ns}")
-            part = f"part{stop}"
+            part = f"part{stop+offset}"
             lines.extend([f"theorem {part} : Ordinary.orbit {b} {prev} {len(ns)} = {new} :=",
                           f"  sound (by decide : 1 < {b}) (d:={depth}) (ns:={ns}) "
                           "(by decide +kernel)", ""])

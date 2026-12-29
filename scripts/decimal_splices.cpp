@@ -1,4 +1,4 @@
-// Test all central replacements of length 0, 1 or 2 in prefixes of a
+// Test all central replacements of up to ten digits in prefixes of a
 // decimal 53-step return. Read the seed on stdin. When a short middle
 // leaves its prescribed exterior, restart with fewer fixed pairs. The
 // final fallback uses the entire integer without any growth assumption.
@@ -6,7 +6,9 @@
 #include <algorithm>
 #include <array>
 #include <charconv>
+#include <fstream>
 #include <iostream>
+#include <tuple>
 #include <stdexcept>
 #include <string>
 #include <string_view>
@@ -37,6 +39,14 @@ struct Frame {
     vector<Cut> edge;
 };
 
+// From outside in, pair sums have radix 19. A central digit has radix 10.
+int choices(int m) {
+    int n = m % 2 ? 10 : 1;
+    for (int i = 0; i < m / 2; ++i)
+        n *= 19;
+    return n;
+}
+
 struct Return {
     int depth;
     array<Frame, period> row;
@@ -49,7 +59,7 @@ struct Return {
     Return(int depth, const string &word, bool scalar)
         : depth(depth), add(orbit_digits::routine(scalar)) {
         int n = int(word.size());
-        u.resize(n + period + 3);
+        u.resize(n + 3 * period + 11);
         v.resize(u.size());
         for (int i = 0; i < n; ++i)
             u[i] = word[n - 1 - i] - '0';
@@ -77,18 +87,26 @@ struct Return {
             require(row[0].high[j] == u[n - 1 - j] && row[0].low[j] == u[j], "no return at depth");
     }
 
-    int test(int d, int phase, int m, int q, int keep, string &middle) {
+    int test(int d, int phase, int m, int q, int keep, string &middle, const string *given) {
         const auto &source = row[phase];
         int outside = d - keep, w = 2 * outside + m;
         for (int i = 0; i < outside; ++i) {
             u[i] = source.low[keep + i];
             u[w - 1 - i] = source.high[keep + i];
         }
-        if (m == 1)
-            u[outside] = q;
-        if (m == 2) {
-            u[outside] = min(9, q);
-            u[outside + 1] = q - u[outside];
+        if (given) {
+            require(int(given->size()) == m, "middle length");
+            for (int i = 0; i < m; ++i)
+                u[outside + i] = (*given)[m - 1 - i] - '0';
+        } else {
+            for (int i = 0; i < m / 2; ++i) {
+                int t = q % 19;
+                q /= 19;
+                u[outside + i] = min(9, t);
+                u[w - 1 - outside - i] = t - u[outside + i];
+            }
+            if (m % 2)
+                u[outside + m / 2] = q;
         }
         int step = phase;
         for (int j = 0; j < period; ++j) {
@@ -130,24 +148,82 @@ struct Return {
         return same;
     }
 
-    void run(int lo, int hi, bool whole) {
+    int check(int d, int phase, int m, int q, bool whole, string &middle,
+              const string *given = nullptr) {
+        int margin = whole ? d : 0, flag;
+        while ((flag = test(d, phase, m, q, d - margin, middle, given)) == retry) {
+            require(margin < d, "full-word fallback");
+            margin = min(d, max(16, margin * 2));
+        }
+        return flag;
+    }
+
+    // For a fixed width, all splits of the same sums have identical images.
+    // Even if individual outer digits differ after the first round, restoring
+    // those digits leaves the second image unchanged whenever their sums agree.
+    void review(istream &stream, int start, int lo, int hi, bool whole) {
+        for (int m = lo; m <= hi; ++m) {
+            const int options = choices(m);
+            long long hits = 0, digits = 0, both = 0, exact = 0, triple = 0;
+            tuple<int, int, int> prev{0, 0, 0};
+            for (;;) {
+                string tag;
+                int width;
+                require(bool(stream >> tag), "missing totals");
+                if (tag == "D") {
+                    long long count, f, k;
+                    require(bool(stream >> width >> count >> f >> k) && width == m &&
+                                count == 1LL * (depth - start + 1) * period * options &&
+                                f == hits && k == digits,
+                            "totals");
+                    cout << "D " << m << " " << count << " " << hits << " " << digits << " " << both
+                         << " " << exact << " " << triple << "\n";
+                    break;
+                }
+                int d, t, q, flag;
+                require(tag == "F" && bool(stream >> d >> t >> width >> q >> flag) && width == m &&
+                            start <= d && d <= depth && 0 <= t && t < period && 0 <= q &&
+                            q < options && (flag == 0 || flag == 1) && tuple{d, t, q} > prev,
+                        "bad return");
+                prev = {d, t, q};
+                ++hits;
+                digits += flag;
+                string first, second, third;
+                require(check(d, t, m, q, whole, first) == flag, "first return");
+                int b = check(d, t, int(first.size()), 0, whole, second, &first);
+                if (b < 0)
+                    continue;
+                ++both;
+                exact += flag && b;
+                int c = check(d, t, int(second.size()), 0, whole, third, &second);
+                triple += c >= 0;
+                cout << "S " << d << " " << t << " " << m << " " << q << " " << flag << b;
+                if (c >= 0)
+                    cout << c;
+                cout << " " << (first.empty() ? "-" : first) << " "
+                     << (second.empty() ? "-" : second) << "\n";
+            }
+        }
+        string trailing;
+        require(!(stream >> trailing) && stream.eof(), "trailing data");
+    }
+
+    void run(int start, int lo, int hi, bool whole, bool census) {
         for (int m = lo; m <= hi; m++) {
             long long samples = 0, matches = 0, digits = 0;
-            int count = m == 0 ? 1 : m == 1 ? 10 : 19;
+            int count = choices(m);
             string middle;
-            for (int d = 1; d <= depth; d++) {
+            for (int d = start; d <= depth; d++) {
                 for (int phase = 0; phase < period; phase++)
                     for (int q = 0; q < count; q++) {
-                        int margin = whole ? d : 0, flag;
-                        while ((flag = test(d, phase, m, q, d - margin, middle)) == retry) {
-                            require(margin < d, "full-word fallback");
-                            margin = min(d, max(16, margin * 2));
-                        }
+                        int flag = check(d, phase, m, q, whole, middle);
                         ++samples;
                         if (flag == no)
                             continue;
-                        cout << "F " << d << " " << phase << " " << m << " " << q << " " << flag
-                             << " " << (middle.empty() ? "-" : middle) << "\n";
+                        cout << "F " << d << " " << phase << " " << m << " " << q << " " << flag;
+                        if (!census)
+                            cout << " " << (middle.empty() ? "-" : middle);
+                        cout << "\n";
                         ++matches;
                         digits += flag;
                     }
@@ -164,16 +240,39 @@ struct Return {
 int main(int argc, char **argv) try {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
-    bool whole = argc == 5 && string(argv[4]) == "--whole";
-    require(argc == 4 || whole,
-            "usage: decimal_splices DEPTH MIN_MIDDLE MAX_MIDDLE [--whole] < seed");
-    int n = arg(argv[1], 1000000), lo = arg(argv[2], 2), hi = arg(argv[3], 2);
+    require(argc >= 4, "usage: decimal_splices DEPTH MIN_MIDDLE MAX_MIDDLE [--start N] [--whole] "
+                       "[--census | --review FILE] < seed");
+    int n = arg(argv[1], 1000000), lo = arg(argv[2], 10), hi = arg(argv[3], 10);
+    int start = 1;
+    bool whole = false, census = false;
+    string replay;
+    for (int i = 4; i < argc; i++) {
+        string_view flag(argv[i]);
+        if (flag == "--whole")
+            whole = true;
+        else if (flag == "--census")
+            census = true;
+        else if (flag == "--start" && i + 1 < argc)
+            start = arg(argv[++i], n);
+        else if (flag == "--review" && i + 1 < argc)
+            replay = argv[++i];
+        else
+            throw invalid_argument("option");
+    }
+    require(start > 0 && start <= n && (replay.empty() || !census), "options");
     string x, extra;
     require(n >= 1 && lo <= hi && (cin >> x) && !(cin >> extra) && x.size() >= 2u * n &&
                 x.size() <= 2000001 && x[0] != '0' &&
                 x.find_first_not_of("0123456789") == string::npos,
             "seed");
-    Return(n, x, whole).run(lo, hi, whole);
+    Return ref(n, x, whole);
+    if (replay.empty())
+        ref.run(start, lo, hi, whole, census);
+    else {
+        ifstream input(replay);
+        require(bool(input), "cannot open census");
+        ref.review(input, start, lo, hi, whole);
+    }
     if (!cout)
         throw runtime_error("write");
 } catch (const exception &e) {

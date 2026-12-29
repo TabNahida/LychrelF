@@ -241,7 +241,7 @@ option("cuda_arch")
     set_description("CUDA architecture for optional decimal searches")
     set_default("compute_75")
 option_end()
-for _, name in ipairs({"cuda_window", "cuda_orbit", "cuda_pairs", "cuda_copy", "cuda_splices", "cuda_signal", "cuda_exterior", "cuda_even", "cuda_middle", "cuda_fixed", "cuda_six"}) do
+for _, name in ipairs({"cuda_window", "cuda_orbit", "cuda_pairs", "cuda_copy", "cuda_splices", "cuda_centers", "cuda_signal", "cuda_exterior", "cuda_even", "cuda_middle", "cuda_fixed", "cuda_six"}) do
     target(name)
         set_default(false)
         set_kind("binary")

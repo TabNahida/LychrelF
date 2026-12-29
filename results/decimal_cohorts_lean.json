@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndAgreement.lean": "d49d338b6d13887b5277190f2d398213be9b3936cc05c0c49283e53cb1ed23c7",
+    "formal/OrbitLiteral.lean": "c11af633dfb23ff7cd0ec56d87684d64cd0eac2db3b371c1ae3749724a12b5b4",
+    "formal/DecimalDoubleReturn.lean": "130378f7b7e7dc1145f7c53eddefba95b6b585111f6d031fa14aa3355f31f17e",
+    "formal/CenterTransfer.lean": "d0d34fb7e65da20bafa26be7c10cb40153ac1555600f9b878bc8154c2f525433",
+    "formal/CenterGroup.lean": "e8b047dd22f0a9142bfef8d11d1eadd5236dd8d5bff5dcce569e9f72ee985840",
+    "formal/DecimalCohorts.lean": "af24c97a94a4d964037eaee534a85de754e59ab00e57acafad1846c9770c2344",
+    "results/decimal_49822.txt": "7f2fbd2647902b5bfdcf22a5716f6176fa4bb7708c11740ea4872258d71e56c9"
+  },
+  "export_sha256": "719b3594074e8b73b775a05b7f2e9e6c11528eca08465f30567a7c30f456c40b",
+  "declarations_checked": 3234,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "DecimalCohorts.cohort"
+  ]
+}

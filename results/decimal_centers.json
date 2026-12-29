@@ -1,0 +1,458 @@
+{
+  "min_depth": 3,
+  "max_middle": 8,
+  "starts_at_one": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      38,
+      6,
+      6
+    ],
+    [
+      92,
+      17,
+      6
+    ]
+  ],
+  "phase_shift": 9,
+  "common_depths": [
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45263,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45262,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45261,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45260,
+    45259,
+    45259,
+    45259,
+    45258,
+    45258,
+    45258,
+    45258,
+    45259,
+    45259
+  ],
+  "shared_keys": 2486,
+  "distinct_by_limit": [
+    {
+      "sums": 0,
+      "digits": 0,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 0,
+      "digits": 0,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 0,
+      "digits": 0,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 0,
+      "digits": 0,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 124,
+      "digits": 124,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 1235,
+      "digits": 1235,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 14717,
+      "digits": 14465,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 143767,
+      "digits": 139586,
+      "sums_thrice": 0,
+      "digits_thrice": 0
+    },
+    {
+      "sums": 1983407,
+      "digits": 1849977,
+      "sums_thrice": 7433,
+      "digits_thrice": 3946
+    }
+  ],
+  "references": [
+    {
+      "reference": 50036,
+      "seed": {
+        "bytes": 100079,
+        "sha256": "0c5c0951b86a8ad5e57d010b56f68049df37601328b040ef982f1a88ca2e9b59"
+      },
+      "shallow": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "counts": [
+        {
+          "length": 0,
+          "tested": 2651802,
+          "sums": 124,
+          "digits": 118,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 1,
+          "tested": 26518020,
+          "sums": 777,
+          "digits": 735,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 2,
+          "tested": 50384238,
+          "sums": 1513,
+          "digits": 1426,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 3,
+          "tested": 503842380,
+          "sums": 14217,
+          "digits": 13419,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 4,
+          "tested": 957300522,
+          "sums": 26885,
+          "digits": 25272,
+          "sums_twice": 4,
+          "digits_twice": 4,
+          "sums_thrice": 0,
+          "starts_twice": 124
+        },
+        {
+          "length": 5,
+          "tested": 9573005220,
+          "sums": 263551,
+          "digits": 248532,
+          "sums_twice": 35,
+          "digits_twice": 35,
+          "sums_thrice": 0,
+          "starts_twice": 976
+        },
+        {
+          "length": 6,
+          "tested": 18188709918,
+          "sums": 496980,
+          "digits": 469181,
+          "sums_twice": 92,
+          "digits_twice": 91,
+          "sums_thrice": 0,
+          "starts_twice": 12580
+        },
+        {
+          "length": 7,
+          "tested": 181887099180,
+          "sums": 4927530,
+          "digits": 4645107,
+          "sums_twice": 705,
+          "digits_twice": 680,
+          "sums_thrice": 0,
+          "starts_twice": 106686
+        },
+        {
+          "length": 8,
+          "tested": 345585488442,
+          "sums": 9361028,
+          "digits": 8822888,
+          "sums_twice": 1935,
+          "digits_twice": 1808,
+          "sums_thrice": 12,
+          "starts_twice": 1471790
+        }
+      ],
+      "four": [
+        {
+          "phase": 20,
+          "key": 109,
+          "outer": 14,
+          "inner": 5,
+          "ways": 30,
+          "first": "5059",
+          "last": "9505",
+          "after_159": [
+            49816,
+            49815,
+            49815
+          ]
+        },
+        {
+          "phase": 21,
+          "key": 217,
+          "outer": 8,
+          "inner": 11,
+          "ways": 72,
+          "first": "0298",
+          "last": "8920",
+          "after_159": [
+            49815,
+            49815,
+            49815
+          ]
+        },
+        {
+          "phase": 22,
+          "key": 74,
+          "outer": 17,
+          "inner": 3,
+          "ways": 8,
+          "first": "8039",
+          "last": "9308",
+          "after_159": [
+            49815,
+            49815,
+            49815
+          ]
+        },
+        {
+          "phase": 22,
+          "key": 335,
+          "outer": 12,
+          "inner": 17,
+          "ways": 14,
+          "first": "3899",
+          "last": "9983",
+          "after_159": [
+            49815,
+            49815,
+            49815
+          ]
+        }
+      ]
+    },
+    {
+      "reference": 55143,
+      "seed": {
+        "bytes": 110300,
+        "sha256": "5191228a3b2e11e384bfc7054ebb7494bfb0e3aa6b0194062528351972c6703a"
+      },
+      "shallow": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "counts": [
+        {
+          "length": 0,
+          "tested": 2922473,
+          "sums": 138,
+          "digits": 132,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 1,
+          "tested": 29224730,
+          "sums": 891,
+          "digits": 846,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 2,
+          "tested": 55526987,
+          "sums": 1748,
+          "digits": 1653,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 3,
+          "tested": 555269870,
+          "sums": 16021,
+          "digits": 15111,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 4,
+          "tested": 1055012753,
+          "sums": 29953,
+          "digits": 28172,
+          "sums_twice": 0,
+          "digits_twice": 0,
+          "sums_thrice": 0,
+          "starts_twice": 0
+        },
+        {
+          "length": 5,
+          "tested": 10550127530,
+          "sums": 292615,
+          "digits": 276005,
+          "sums_twice": 36,
+          "digits_twice": 36,
+          "sums_thrice": 0,
+          "starts_twice": 963
+        },
+        {
+          "length": 6,
+          "tested": 20045242307,
+          "sums": 551558,
+          "digits": 520655,
+          "sums_twice": 71,
+          "digits_twice": 70,
+          "sums_thrice": 0,
+          "starts_twice": 8196
+        },
+        {
+          "length": 7,
+          "tested": 200452423070,
+          "sums": 5466445,
+          "digits": 5152803,
+          "sums_twice": 748,
+          "digits_twice": 712,
+          "sums_thrice": 0,
+          "starts_twice": 114126
+        },
+        {
+          "length": 8,
+          "tested": 380859603833,
+          "sums": 10387253,
+          "digits": 9790184,
+          "sums_twice": 2104,
+          "digits_twice": 1965,
+          "sums_thrice": 12,
+          "starts_twice": 1592839
+        }
+      ],
+      "four": []
+    }
+  ],
+  "rows_sha256": "bf067daa5ecea8890508ac91956b0b24d1572576d89ab951f7450cd4ce86b3f6"
+}

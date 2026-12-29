@@ -25,16 +25,18 @@ DEPTH, PERIOD = large.WIDTH, len(large.BITS)
 CHOICES = (1, 10, 19)
 
 
-def endpoints():
+def endpoints(reference=large):
     """Use Python integers to rebuild the 53 reference words."""
-    seed = x = large.DIGITS.read_text().strip()
+    seed = x = reference.DIGITS.read_text().strip()
     words = []
-    for e in map(int, large.BITS):
+    depth = reference.WIDTH
+    check(len(reference.BITS) == PERIOD, "reference spacing")
+    for e in map(int, reference.BITS):
         words.append(x)
         n = literal.parse(x, 10)+literal.parse(x[::-1], 10)
         x = literal.render(n, len(x)+e, 10)
         check(x[0] != "0", "growth")
-    check(seed[:DEPTH]+seed[-DEPTH:] == x[:DEPTH]+x[-DEPTH:], "reference ends")
+    check(seed[:depth]+seed[-depth:] == x[:depth]+x[-depth:], "reference ends")
     # Three digits at each end determine the phase in this particular sample.
     check(len({w[:3]+w[-3:] for w in words}) == PERIOD, "phase discrimination")
     return words
