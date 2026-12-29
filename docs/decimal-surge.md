@@ -66,7 +66,7 @@ For a fixed source row, adjacent windows can share marked columns. Count one col
 
 ## 4. Count the sampled rows
 
-Sample the row before each width gain. For each cell let $d$ be the length of the constant extreme run ending there, or zero for an active sum. Over the sampled rows count $H_l$ cells where $d\le l$, $B_l$ where $d=l+1$, and $U_l$ where no length-$(l+1)$ run covers the cell, including runs that extend past column $N-1$. As in the [earlier argument](decimal-crowds.md),
+Sample the row before each width gain. For each cell let $d$ be the length of the constant extreme run ending there, or zero for an active sum. Over the sampled rows count $H_l$ cells where $d\le l$, $B_l$ where $d=l+1$, and $U_l$ where no run of length $l+1$ covers the cell, including runs that extend past column $N-1$. As in the [earlier argument](decimal-crowds.md),
 
 ```math
 H_{l+1}=H_l+B_l,\qquad U_l+lB_l\le H_l.
@@ -100,7 +100,7 @@ The second inequality follows by induction using $(a+3)a^2\le(a+1)^3$ at $a=3u-1
 
 Suppose every row through time $10N$ has at most $K$ active columns in the rectangle. There are $G\ge2N$ sampled rows, since every five additions gain at least one digit. The first column of every extreme run on a sampled row becomes active in the next row. Thus $H_{11}\le12GK$ and $Z_1\le84GK$.
 
-A length-$(K+1)$ window cannot be born inside the rectangle. After $g$ gains, such a window must have right endpoint at least $g+K$, since it pulls back to the initial row. Summing the cleared columns gives $2H_K\ge2GN-N(N-1)$. With $u=K-10$ this [bounds the other end](../formal/DecimalSurge.lean) by $2Z_u\ge G(9N-15u)$. Substitution in the cubic bound contradicts the finer test.
+A window of length $K+1$ cannot be born inside the rectangle. After $g$ gains, such a window must have right endpoint at least $g+K$, since it pulls back to the initial row. Summing the cleared columns gives $2H_K\ge2GN-N(N-1)$. With $u=K-10$ this [bounds the other end](../formal/DecimalSurge.lean) by $2Z_u\ge G(9N-15u)$. Substitution in the cubic bound contradicts the finer test.
 
 Some row has at least $K+1$ active positions. Drop the first two positions. The [root construction](decimal-roots.md) takes at most two more steps before it supplies $2^{K-3}$ distinct nonpalindromic roots. Setting $N=25s^5$ and $K=\max(11,s^3)$ gives the simpler statement.
 

@@ -62,7 +62,7 @@
 | [十进制轨道中，回文能出现多频繁？](decimal-window.zh-CN.md) | [How often can a decimal orbit hit a palindrome?](decimal-window.md) |
 | [196 的前一千万次反转相加及随后必然无回文的 701 步](decimal-orbit.zh-CN.md) | [The first ten million additions from 196 and 701 forced steps](decimal-orbit.md) |
 | [一次处理四列的两种十进制进位算法](decimal-bytes.zh-CN.md) | [Two ways to propagate decimal carries four columns at a time](decimal-bytes.md) |
-| [中部任意，前一千万步的首个差异位置与 196 相同](decimal-guard.zh-CN.md) | [An arbitrary middle with the first ten million mismatches of 196](decimal-guard.md) |
+| [中部任意，前 100,733,730 步没有回文](decimal-guard.zh-CN.md) | [An arbitrary middle with 100,733,730 palindrome-free additions](decimal-guard.md) |
 | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) |
 | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) | [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) |
 | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) |

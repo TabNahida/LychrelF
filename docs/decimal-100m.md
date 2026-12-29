@@ -12,6 +12,8 @@ The [CUDA calculation using opposite sums](../scripts/cuda_pairs.cu) found no pa
 
 Given the computed endpoint, its outer 512 opposite sums force 717 further steps without a palindrome. Keeping 65,536 pairs gives **92,776** further steps by the [carry argument](decimal-guard.md). Each step retains only digits fixed under both possible incoming carries. C++ and [Python](../scripts/decimal_far.py) agree. The number of direct parents of the next term that themselves have no parent has **13,361,471 digits**. The [ancestry calculation](decimal-ancestry.md) compared the full counts from C++ and Python.
 
+**Extension through step 100,733,730.** A [two-stage check](decimal-guard.md) replays the first 100 million steps in 50 equal segments with a boundary record at every step. Retain 134,171 digits on either end, allow an arbitrary middle and check the remaining carry possibilities at each step. This guarantees a further **733,730** palindrome-free additions for 196 and a whole family of starts with a free middle.
+
 ## 2. Reading the step number from three sums
 
 Let $q_j$ be the sum of opposite digits, starting from the outside at index zero. Use the following prefix of 16 sums.
