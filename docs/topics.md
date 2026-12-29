@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 710 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 711 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (47)
+3. [Verification appendices](#topic-3--verification-appendices) (48)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -84,6 +84,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A fixed neutral cut determines its own future](decimal-lock.md) | [固定中性切口怎样决定自己的未来](decimal-lock.zh-CN.md) |
 | [A short decimal carry pattern forces a sum of nine](decimal-reset.md) | [一段短进位记录如何迫使配对和变成九](decimal-reset.zh-CN.md) |
 | [Seventeen readings recover a decimal digit sum](decimal-seventeen.md) | [十七次读数确定一对十进制数字的和](decimal-seventeen.zh-CN.md) |
+| [Counting carry records that keep a digit sum away from nine](decimal-entropy.md) | [数一数能让数位和避开九的进位串](decimal-entropy.zh-CN.md) |
 | [Exactly how many neutral histories a congruence can miss](decimal-hidden.md) | [同余检查会把多少条中性记录混在一起](decimal-hidden.zh-CN.md) |
 | [Real decimal inputs that separate old and new carry tests](decimal-packed.md) | [真实十进制整数如何区分新旧进位检查](decimal-packed.zh-CN.md) |
 | [The exact number of non-root parents at a fixed decimal width](decimal-parents.md) | [固定十进制目标位数时非根前驱数的精确上限](decimal-parents.zh-CN.md) |
