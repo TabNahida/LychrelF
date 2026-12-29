@@ -6,6 +6,8 @@ Choose any positive decimal integer and apply reverse-and-add, continuing throug
 
 The previous exponents were [one half](decimal-roots.md) and [11/21](decimal-crowds.md). The two changes here are to sample the last term at each width and to count the full region that must be clear before a new run of zeros or nines can form. The [Lean theorem](../formal/DecimalSurge.lean) is unconditional. Whether any decimal trajectory avoids palindromes forever remains open.
 
+Tracking how long each run can still survive raises the exponent further to [five eighths](decimal-renewal.md).
+
 ## 1. Two explicit estimates
 
 Write $T$ for one addition, $x_t=T^t(x)$ and $w$ for the decimal width. For positive integers $s$ and integers $k\ge0$, assume $w(x)\ge50s^5+2$ and $k+3\le s^3$. At some $t\le250s^5+2$ there are at least $2^k$ distinct nonpalindromic roots $y$ satisfying
