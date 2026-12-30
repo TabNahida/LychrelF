@@ -20,6 +20,8 @@
 | 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |
 | 有限状态机能否识别利克瑞尔数？ | 3、5、6、9、11、13 及所有 2 的正整数次幂进制都不行。两种定义及其差集均[不是正则语言](lychrel-intersection.zh-CN.md)。 | [原证明](../results/intersection_lean.json)与[五进制证明](../results/quinary_sets_lean.json)核验了任意长度的编码，证明中用集合相交控制是否出现回文。 |
 | 十进制的界能再收紧吗？ | 第十三次正时间回文至少要等到第 104 步。长期频率上极限至多为 $23/254$。 | [短区间证书](decimal-window.zh-CN.md)与[频率证明](decimal-frequency.zh-CN.md)有独立的 C++ 核验，后者的计数推导另由 Lean 核验。 |
+| 196 的无回文区间有多长？ | 已排除前 **100,733,743 步**。前 100,733,730 步还确定了每次增位及首个不同的数位对。 | [一亿步复算](decimal-100m.zh-CN.md)、[任意中段](decimal-guard.zh-CN.md)和[最后 13 步](decimal-reach.zh-CN.md)。 |
+| 53 步返回可以无限延伸吗？ | 要求逐步匹配指定的 55,143 对外侧和时，从原相位出发最多走 **130 步**。只要求重复增位序列时，能否无限延伸仍未知。 | [逐相位上限](decimal-seam53.zh-CN.md)和[有界起点判据](decimal-extension.zh-CN.md)经 Lean 复验。[945 步排除](decimal-exclusion.zh-CN.md)另依赖有限计算。 |
 | 十进制哪些步数能实现任意深的重合？ | 前 47 步的精确阈值是 [21145 对](decimal-depth.zh-CN.md)，仅有 8、11 或 12 的倍数能达到。 | [34 步重合 21144 对的 Lean 证明](../formal/DecimalRecord.lean)与[有限搜索](../results/decimal_depth.json)。 |
 | 十进制重现前能经过回文吗？ | 前 47 步中，[28 对可排除回文](decimal-palindrome.zh-CN.md)。27 对时，可行位数为 [63 及所有至少 65 的整数](decimal-spacing.zh-CN.md)。 | [覆盖全部可行位数的存在性定理](../formal/DecimalTable.lean)和[标记搜索](../results/decimal_palindrome.json)。 |
 | 若允许多段增长呢？ | 五进制最短返回周期为 22。十进制可排除不超过 33 的全部周期。 | [增长串返回](word-exterior.zh-CN.md)与 [435 对数位的阈值](decimal-ends.zh-CN.md)用到有限图计算。 |

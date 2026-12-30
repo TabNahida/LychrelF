@@ -110,6 +110,8 @@ The [decimal report](../results/decimal_signal_lean.json) verifies the two concr
 * **Explicit assumptions.** In an [endomorphism ring](../formal/SyntheticAction.lean), assume $zu=1$, $Bz=A$ and invertibility of multiplication by every nonzero integer. Clearing denominators proves that $u-1$ and every nonzero projected record difference act invertibly. The endomorphism ring need not commute. [The comparison](../formal/SyntheticBounds.lean) takes the unit-distance Gaussian formula, rank-one SAC length formula and binomial integral as separate hypotheses. With logarithm laws and the Archimedean property, [`limit`](../formal/DecimalSynthetic.lean) proves convergence for every positive tolerance. The normalized interval has width strictly below $(\log 2)/n$.
 * **Outside Lean.** The identification of these algebraic models with modules and their categorical realizations, the proofs of the two preprints, the analytic integral and the compact group and entropy arguments remain in the mathematical text. No preprint theorem was added to the Lean environment as an axiom.
 
+**How does this apply to actual orbits?** Two measured blocks in the [53-step example](decimal-seam53.md) join at zero, but reusing the initial cut fails the integer projection. The [extension criterion](decimal-extension.md) describes the conditions at all depths for a full orbit. In a separate [count of palindrome records](decimal-language.md), a family of SAC length tests recovers the limiting ATG value per step.
+
 ```bash
 python3 -I -B scripts/decimal_synthetic.py
 python3 -I -B scripts/decimal_synthetic.py --lean

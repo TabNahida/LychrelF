@@ -69,6 +69,8 @@ The submatrix $c(\tau_i,w+j)$ is unit lower triangular. Consequently the $53n$ b
 
 Retain 180 digits at each end of [the 55,143-pair example](decimal-53-record.md) and advance this new 360-digit integer 47 times. The [378-digit start](../results/decimal_extension.json) gives a marked rectangle of 1,007 additions on 1,385 columns. The verifier checks all 26,315 block columns in two ways, by projection and by enumerating all 19 entrance sums. It also checks all 399 first appearances. The growth schedule holds for 26 more steps and fails at addition **1,034** from this start.
 
+A different [110,298-digit start](decimal-seam53.md) shows why the depth of the test must grow too. Fix the true initial row and the prescribed 55,143 outer sums. Six more columns support a misaligned cut on every row forever. A seventh is impossible, and the actual orbit departs from the prescribed sums at step 32. This departure alone says nothing about a palindrome at that step.
+
 [The double replay](../results/decimal_extension_lean.json) covers the general implications. [Python](../scripts/decimal_extension.py) checks the specific rectangle and its first departure. The rank bound rules out uniform periodic reuse of cut streams. A construction with changing streams and a bounded initial width, for arbitrarily many blocks, is still missing. Neither this test nor the 53-step return proves that 196 or another decimal integer is Lychrel.
 
 ```bash

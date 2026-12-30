@@ -84,6 +84,8 @@ target in three additions and next becomes palindromic at `4964444694`.
 The [counting formula across bases](verified/appendix-conventions/README.md)
 measures how often the two tests differ on the way **to** the target.
 
+For one [87,254-digit decimal target](decimal-history.md), prescribe the ends of the integer three steps before arrival. Only four of the 3,946 choices have a parent, and the longest path has four steps. With no restriction on the ends, the exact maximum is eleven. A longer path would require incompatible changes of width at the outside and the center.
+
 ## 3. Can a five-digit start reproduce a record at every large width?
 
 Starting with `10000`, the first 53 decimal additions give palindromes at
@@ -109,6 +111,8 @@ at every width $W\ge54m+31$ for each integer $m\ge0$. The required
 spacing depends on the chosen horizon, so this argument alone cannot
 certify infinite avoidance.
 
+We can also count distinct patterns of visits. The [first 19 steps](decimal-language.md) admit 9,360 patterns. Exactly one has eleven palindromes, and `10000` realizes it.
+
 ## 4. What is known for all future steps of 196?
 
 **What the outer digits can prove.** If the first three sums are $7,18,7$, every middle avoids a palindrome for nine steps. The decimal integer `196196` shows that nine is optimal. [A table for the first four pairs](decimal-delay.md) gives the exact answer for every choice of sums. It also shows why choosing an independent carry at each step can give the wrong answer even with arbitrarily many extra pairs.
@@ -121,7 +125,7 @@ outputs and $g$ for the increase in digit count over the same steps.
 | Scope | Bound | What it tells us |
 |---|---|---|
 | Every positive decimal input | $254H(n,t)\le23t+2380$ | The long-run upper density is at most $23/254$. At $n=10000$ and $t=18$ there are 11 hits, so 2380 cannot be lowered. |
-| The orbit of 196, $t\ge10000$ | $11H(196,t)+9975\le t$ | A stronger restriction holds throughout the future of this particular orbit. |
+| The orbit of 196, $t\ge0$ | $254H(196,t)\le\max(0,23(t-100733743)+1011)$ | The [first 100,733,743 additions](decimal-reach.md) avoid palindromes. Pair sums at that point bound all later counts. |
 | The orbit of 196, $t\ge0$ | $2g>t$ exactly at $t=9$ | A future palindrome requires $2g<t$ at that step. This is a necessary condition. |
 
 The [frequency proof](decimal-frequency.md) and
@@ -139,6 +143,10 @@ $D\ge4$. If a palindrome ever recurs, it takes [at least](maximal-repdigits.md) 
 the [probability of a palindrome](typical-delay.md) by
 $(4/3-\varepsilon)\log_{10} D$ tends to zero for fixed $0<\varepsilon<4/3$.
 Neither statement decides whether 196 ever reaches a palindrome.
+
+**Can local records give an infinite orbit?** For a different [110,298-digit start](decimal-seam53.md), keep the true initial row and prescribe a 53-step cycle for the outer 55,143 pair sums. Checking six more columns allows a misaligned cut on every row forever. A seventh column is impossible. The true orbit leaves the prescribed sums at step 32.
+
+The [extension criterion](decimal-extension.md) increases time and depth together. To test $T$ additions, write the $w$ pair sums of a true start and pad them with $T$ zeros. If arbitrarily long tests succeed with a misaligned cut on every row and a uniform bound on $w$, some decimal start avoids every positive-time palindrome. For the specified growth pattern, the [945-step exclusion](decimal-exclusion.md) even lets us omit the marks and obtain the conclusion on a tail. A bounded-start construction is still missing.
 
 ## 5. Why does reading the digits from both ends help?
 
@@ -163,6 +171,8 @@ for five-digit predecessors. At relative Frobenius error at most $1/2$,
 the natural order in base 32 needs real rank at least 512 and the paired
 order needs just 1. These are ranks of specified matrices. They do not
 give a general running-time bound for Lychrel searches.
+
+**How does ATG connect to synthetic arithmetic cohomology (SAC)?** Group the additions into blocks of 53. For $n$ blocks, [Lean verifies](decimal-synthetic.md) that the two end conditions on the carry equations give primitive quotients of orders $A^n-B^n$ and $A^n+B^n$, where $A=2^{11}11^{21}$ and $B=5^{21}$. Assume the ATG Gaussian cut formula, the SAC II length theorem and the corresponding integral and logarithm laws. In natural units per block the two cut values approach the same length $\log A$ from opposite sides, with gap below $(\log 2)/n$. These values compare quotient labels. To realize a record on one integer we must still check its digits and carries.
 
 **A fixed target.** At 1,595 digits, testing whether a base-five input
 has the [same first image as the short seed](quinary-fibers.md) gives a
@@ -226,7 +236,7 @@ None of those eight cases closes into a growing return. This distinguishes
 a long match from an identity that holds for all sufficiently large widths.
 At step 34 a [42,340-digit input](../results/decimal_21144.txt) repeats 21,144 digits on each side. For [the first 47 steps](decimal-depth.md), only multiples of 8, 11 or 12 allow deeper matches.
 
-A [53-step return](decimal-53.md) reaches 21,276 digits on each side. The first and last 10,000 digits recur for 1,195 rounds. Round 1,196 falls one digit short at the low end.
+An early [53-step return](decimal-53.md) matched 21,276 digits on each side. The [110,299-digit example](decimal-53-record.md) increases this to 55,143. Comparing only the first and last 10,000 digits every 53 steps gives 4,785 consecutive returns. Matching the full prescribed profile of 55,143 pairs at every step from the original phase lasts at most 130 additions.
 
 How little of such an orbit identifies its growth pattern? If at least 2,655 sums return within 53 steps, [one reading of four sums](decimal-identify.md) suffices. Reading only the outermost sum can require 36 consecutive observations. Both bounds are sharp.
 

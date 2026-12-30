@@ -110,6 +110,8 @@ r_n=B^{n-1}f(A/B),\qquad r_0=0 .
 * **前提显式列出的结论。** 在[自同态环](../formal/SyntheticAction.lean)中假设 $zu=1$、 $Bz=A$，且每个非零整数的乘法可逆。清去分母可证 $u-1$ 和所有非零记录投影差都作用为同构。自同态环不必交换。[长度比较](../formal/SyntheticBounds.lean)把单位距离的高斯公式、秩一 SAC 长度公式和二项式积分列为三个独立前提。再用对数运算法则和阿基米德性质，[`limit`](../formal/DecimalSynthetic.lean)证明了任意正误差下的收敛。归一化区间宽度严格小于 $(\log 2)/n$。
 * **未形式化的部分。** 将这些代数模型解释为模及其范畴实现的步骤、两篇预印本本身的证明、解析积分、紧群与熵的论证仍属数学推导。Lean 环境没有把预印本定理设为公理。
 
+**怎样用于真实轨道？** [53 步样例](decimal-seam53.zh-CN.md)的两个实测区块在零处接上，但复用原切口会使整数投影失败。[无限延伸判据](decimal-extension.zh-CN.md)给出了完整轨道对所有深度的要求。另一个[回文记录计数问题](decimal-language.zh-CN.md)利用一族 SAC 长度检验，恢复了 ATG 值按步数归一后的极限。
+
 ```bash
 python3 -I -B scripts/decimal_synthetic.py
 python3 -I -B scripts/decimal_synthetic.py --lean
