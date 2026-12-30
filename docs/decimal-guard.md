@@ -50,10 +50,10 @@ The last row uses the same tail calculation twice. At step 100,000,000, take 134
 
 Start with these 134,171 known pairs and an empty tail. Raise the tail limit to 65,536. For another **733,730** steps the verifier forces the width increment and the first mismatch, leaving five fixed pairs. The shorter reference finishes with 572,284 digits. The full orbit of 196 may have a different interior throughout this second calculation. Its actual width at the new endpoint follows by adding the same increments, giving **41,692,488 digits**.
 
-For 196 and every member $n$ of the last family, applying the [frequency inequality](decimal-window.md) after step 100,733,730 gives
+For each member $n$ of this family and for 196, the [frequency bound](decimal-frequency.md) with the last nine cuts gives
 
 ```math
-11H(n,t)\le\max(0,t-100733627).
+254H(n,t)\le\max(0,23(t-100733730)+1103).
 ```
 
 ## Independent checks

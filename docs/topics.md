@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 719 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 720 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (55)
+3. [Verification appendices](#topic-3--verification-appendices) (56)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -60,6 +60,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | English | 简体中文 |
 |---|---|
 | [How often can a decimal orbit hit a palindrome?](decimal-window.md) | [十进制轨道中，回文能出现多频繁？](decimal-window.zh-CN.md) |
+| [A strict improvement in decimal palindrome frequency](decimal-frequency.md) | [十进制回文频率严格低于十一分之一](decimal-frequency.zh-CN.md) |
 | [The first ten million additions from 196 and 701 forced steps](decimal-orbit.md) | [196 的前一千万次反转相加及随后必然无回文的 701 步](decimal-orbit.zh-CN.md) |
 | [Two ways to propagate decimal carries four columns at a time](decimal-bytes.md) | [一次处理四列的两种十进制进位算法](decimal-bytes.zh-CN.md) |
 | [An arbitrary middle with 100,733,730 palindrome-free additions](decimal-guard.md) | [中部任意，前 100,733,730 步没有回文](decimal-guard.zh-CN.md) |

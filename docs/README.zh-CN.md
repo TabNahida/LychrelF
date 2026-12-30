@@ -25,7 +25,7 @@
 | 利克瑞尔数能否用有限状态机识别？ | [把集合相交编码成永不回文](lychrel-intersection.zh-CN.md) | [内核复验报告](../results/intersection_lean.json)和[返回编码的矩阵秩](return-codes.zh-CN.md) |
 | 哪些整数会进入指定轨道？ | [三进制反向搜索](ordinary-ancestry.zh-CN.md)和 [2 的幂进制](power-entrance.zh-CN.md) | [任意进制中七位目标的全部前驱](results.zh-CN.md#七位目标的全部前驱) |
 | 一步相加何时得到回文？ | [镜像数位和与二进制特例](verified/appendix-hit/README.zh-CN.md) | [Lean 证明](verified/appendix-hit/PairRule.lean)和[二进制判据](verified/appendix-hit/PairBinary.lean) |
-| 十进制回文能出现多频繁？ | [前十二次最早时间](verified/appendix-middle/README.zh-CN.md)和[第十二次的等号条件](verified/appendix-exact/README.zh-CN.md) | [第十三次下界与出现频率](decimal-window.zh-CN.md)、[位数增长与 196](verified/appendix-orbit/README.zh-CN.md)、[向更长数位推广](verified/appendix-lift/README.zh-CN.md) |
+| 十进制回文能出现多频繁？ | [前十二次最早时间](verified/appendix-middle/README.zh-CN.md)和[第十二次的等号条件](verified/appendix-exact/README.zh-CN.md) | [第十三次下界](decimal-window.zh-CN.md)、[回文频率](decimal-frequency.zh-CN.md)、[位数增长与 196](verified/appendix-orbit/README.zh-CN.md)、[向更长数位推广](verified/appendix-lift/README.zh-CN.md) |
 | 没找到解的搜索究竟排除了什么？ | [单段相同数字](verified/appendix-frontier/README.zh-CN.md)和[两段周期串](paired-periods.zh-CN.md) | [十进制增长约束](verified/appendix-strict/README.zh-CN.md)与[进位时序](temporal-center.zh-CN.md) |
 | 读取顺序怎样影响矩阵秩？ | [十进制纪录的算术张量几何](verified/appendix-paired/README.zh-CN.md) | [前驱张量](entrance-tensor.zh-CN.md)、[六位切分](six-cuts.zh-CN.md)和[带标记的游走](verified/appendix-atg/README.zh-CN.md) |
 

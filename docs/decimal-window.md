@@ -2,6 +2,8 @@
 
 **English** · [简体中文](decimal-window.zh-CN.md) · [Topic index](topics.md)
 
+**Update.** [Checking runs of equality](decimal-frequency.md) lowers the density bound from $1/11$ to $23/254$ and extends the complete test in Section 3 to $23b\le254a$. The original price used for that improvement is described below.
+
 Continue reverse-and-add even after a palindrome. For any positive
 decimal input $n$, let $H(n,t)$ count palindromes at steps 1 through
 $t$, and let $H_0(n,t)$ include step 0 as well. Several finite
@@ -21,8 +23,7 @@ The upper limiting density is at most $1/11$. The two additive
 constants are optimal for this coefficient. The orbit of 10000
 visits at times `1, 2, 3, 4, 6, 9, 10, 11, 12, 16, 18` in the first
 18 additions. Starting instead at its first output, 10001, gives
-11 visits through step 17 when time zero counts. These examples say
-nothing about attaining the limiting density.
+11 visits through step 17 when time zero counts. This equality concerns short intervals.
 
 **196.** A direct check of the first 10,000 additions finds no
 palindrome. At step 10,000 the 4,159-digit integer has price 25 in

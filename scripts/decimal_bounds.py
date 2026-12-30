@@ -87,6 +87,12 @@ def small_forest(data: bytes, visits: int, *, even=False):
 
 def read_price(data, word):
     """Query a single leaf in an already checked preorder density tree."""
+    return prefix_price(data, (word[j]+word[-1-j] if j < len(word) else 0 for j in range(37)))
+
+
+def prefix_price(data, sums):
+    """Require that the given prefix alone reaches a leaf. No implied padding."""
+    sums = iter(sums)
     i = 0
     for j in range(37):
         if i >= len(data):
@@ -94,7 +100,9 @@ def read_price(data, word):
         if data[i] != 255:
             return data[i]
         i += 1
-        skip = (word[j]+word[-1-j] if j < len(word) else 0) - int(j == 0)
+        digit = next(sums, -1)
+        check(int(j == 0) <= digit <= 18, "incomplete or invalid price prefix")
+        skip = digit - int(j == 0)
         while skip:
             # Each skipped branch adds exactly 19 more pending nodes.
             end = i+skip

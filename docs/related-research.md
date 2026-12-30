@@ -120,17 +120,17 @@ outputs and $g$ for the increase in digit count over the same steps.
 
 | Scope | Bound | What it tells us |
 |---|---|---|
-| Every positive decimal input | $11H(n,t)\le t+103$ | The long-run upper density is at most $1/11$. At $n=10000$ and $t=18$ there are 11 hits, so 103 cannot be lowered. |
+| Every positive decimal input | $254H(n,t)\le23t+2380$ | The long-run upper density is at most $23/254$. At $n=10000$ and $t=18$ there are 11 hits, so 2380 cannot be lowered. |
 | The orbit of 196, $t\ge10000$ | $11H(196,t)+9975\le t$ | A stronger restriction holds throughout the future of this particular orbit. |
 | The orbit of 196, $t\ge0$ | $2g>t$ exactly at $t=9$ | A future palindrome requires $2g<t$ at that step. This is a necessary condition. |
 
-The [frequency proof](decimal-window.md) and
+The [frequency proof](decimal-frequency.md) and
 [growth proof](verified/appendix-orbit/README.md#the-196-orbit) extend
 finite initial calculations by induction. Whether 196 ever reaches a
-palindrome and whether any orbit attains limiting density $1/11$ remain open.
+palindrome and whether any orbit attains limiting density $23/254$ remain open.
 
 A [separate certificate for the thirteenth visit](decimal-window.md) limits
-every 96 consecutive outputs to 12 palindromes. Substituting $t=96$ in
+every 103 consecutive outputs to 12 palindromes. Substituting $t=103$ in
 the uniform frequency bound alone gives 18. Different arguments give
 the stronger bounds at short and long time scales.
 

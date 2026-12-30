@@ -109,6 +109,19 @@ def record(path, text, seed, n, cap, row):
                 integer_sha256=orbit.digest(word))
 
 
+def suffix(cuts, transcript, depth, length=9):
+    """Keep a short end of the cut certificate for the frequency estimate."""
+    growth, _, _, first, word = (s.partition(" ")[2] for s in transcript.splitlines())
+    check(0 < length <= len(growth) and len(first) == len(growth)+1, "bad suffix")
+    check(0 < depth <= len(word)//2, "bad endpoint")
+    with cuts.open("rb") as stream:
+        stream.seek(-length*guard.CUT.size, 2)
+        rows = guard.CUT.iter_unpack(stream.read())
+        return dict(last_sums=[int(word[j])+int(word[-1-j]) for j in range(depth)],
+                    steps=[[*row, int(g), orbit.ALPHABET.index(x)] for row, g, x in
+                           zip(rows, growth[-length:], first[-length:], strict=True)])
+
+
 def summary(plan, cuts, text, main, tail_cuts, extra_text, tail, segments):
     a = record(cuts, text, "196", plan.steps, plan.cap, main)
     last = text.splitlines()[-1][5:]
@@ -117,6 +130,7 @@ def summary(plan, cuts, text, main, tail_cuts, extra_text, tail, segments):
     check(segments and segments[0]["start"] == 0 and segments[-1]["stop"] == plan.steps and
           segments[-1]["integer_sha256"] == a["integer_sha256"], "wrong joined endpoint")
     if plan == FULL:
+        b["suffix"] = suffix(tail_cuts, extra_text, b["fixed_pairs"])
         expected = json.loads(replay.REPORT.read_text())
         check(a["transcript_sha256"] == expected["combined_sha256"], "196 replay differs")
     return dict(zeros=plan.zeros, minimum_width=2*(plan.zeros+3), splits=56,
