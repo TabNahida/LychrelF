@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 724 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 725 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (89)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (90)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -294,6 +294,7 @@
 | [只看 945 步增位记录就能排除正中的回文](decimal-exclusion.zh-CN.md) | [A 945-step decimal growth record rules out a palindrome at its center](decimal-exclusion.md) |
 | [每隔 53 步重现两轮或三轮，最少要留几位？](decimal-centers.zh-CN.md) | [How much middle is needed for two or three 53-step returns?](decimal-centers.md) |
 | [恰有 3,946 个八位中段在三次相加后会合](decimal-fibre.zh-CN.md) | [Exactly 3,946 eight-digit middles meet after three additions](decimal-fibre.md) |
+| [同一个十进制目标，往前能追三步还是十一步？](decimal-history.zh-CN.md) | [Three steps or eleven to the same decimal target?](decimal-history.md) |
 | [同一组十进制首尾每隔 53 步最多能重现几轮？](decimal-laps.zh-CN.md) | [How many 53-step returns can the same decimal ends support?](decimal-laps.md) |
 | [十进制 53 步返回的边界能重复多久？](decimal-seam53.zh-CN.md) | [How long can the 53-step decimal boundary repeat?](decimal-seam53.md) |
 | [哪些中段长度能让完整首尾连续重现两轮？](decimal-widths.zh-CN.md) | [Which middle lengths allow two full 53-step returns?](decimal-widths.md) |

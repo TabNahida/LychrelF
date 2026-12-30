@@ -6,6 +6,8 @@
 
 The inserted lengths at those three checkpoints are 21, 42 and 63 digits relative to the original. Step 212 agrees for exactly 43,614 digits on the left and 43,615 on the right. A fourth return at the same depth therefore fails for all 3,946 starts.
 
+[Parents and longest paths](decimal-history.md) classifies every parent of these 3,946 inputs. With no restriction on the ends, the longest path to $J$ has eleven steps.
+
 ## 1. All eight profiles
 
 Read the opposite-digit sums of $u$ from its ends inward. The smallest middle is given with its zeros. Within a row each sum $q$ has $10-|9-q|$ ordered splittings, independently of the other three.

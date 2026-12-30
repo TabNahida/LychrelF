@@ -1,0 +1,41 @@
+{
+  "inputs": {
+    "formal/CodedLychrel.lean": "69ba30b30ce4d4b12f89d7bc9c7bc211641694b5dbb58c37cfbdc09b2a5865f3",
+    "formal/EndpointGrowth.lean": "7b2c8ac04fd1a1fd7afffa0f0ef177d588a0d1b3b44662462035d7858b21c6bd",
+    "formal/DyadicGrowth.lean": "24856b55cb6f1fb53ab0082697e6ad5b7d8ee1538cd75c3d6823ad683bdcb38b",
+    "formal/Ordinary.lean": "33b6e8cc06b12bee3264a147533d80dfd189c4c0cd21d21744790b910b13bda5",
+    "formal/RunCertificate.lean": "899eaa54b5b705ea4f6c78a5bd976d62871d41515da5071fbc5d12e22f7e5fa0",
+    "formal/HexLiteral.lean": "42daeb6019b6489c691c4549a5158aca87f210b721fe1cb100d957cd69ea5164",
+    "formal/EndAgreement.lean": "d49d338b6d13887b5277190f2d398213be9b3936cc05c0c49283e53cb1ed23c7",
+    "formal/OrbitLiteral.lean": "c11af633dfb23ff7cd0ec56d87684d64cd0eac2db3b371c1ae3749724a12b5b4",
+    "formal/CenterTransfer.lean": "d0d34fb7e65da20bafa26be7c10cb40153ac1555600f9b878bc8154c2f525433",
+    "formal/CenterParents.lean": "e923df873e9a5c79d4ee2b1f6fee8106759978a896d5f2845cf070662f2f8748",
+    "formal/ParentBands.lean": "5eb76dda850d462060dc6b58692b0b8d8b0ab25f0608776e30026d7dd9a84ef6",
+    "formal/HistoryCarry.lean": "327b93e3ade6e9464f4c92aeda1811338699ac7e3c0efc9ee7a495d2084b9fd6",
+    "formal/HistoryChoices.lean": "f9d93f49319cc1c9c7cf4b021bf7c27bc8b90712b58b6e93bd41e6e5cb9db35d",
+    "formal/HistoryNet.lean": "2b07d4315525a18e2722114b023a1188a69280462e98b728011e31194a1ec6d1",
+    "formal/HistoryPath.lean": "847d9b5e58b75d87b2b6bb53d52565ef7d899ba9683abaa5659fa4697c00c724",
+    "formal/HistoryOrbit.lean": "fd300b4d8a2f13b200efd4d1402de8d46f2e8429eb6da53517a8bceb01466a1a",
+    "formal/HistoryFront.lean": "748a6162fe7055b9fb78d291d57d67223e38c8e801d58f8e34b4e470535f396a",
+    "formal/HistoryCore.lean": "dab76654e6532915bc0db81c8e8251df387bb1946053a3e7b610c6c15fb81cf0",
+    "formal/HistoryDepth.lean": "d9412cb9937633ceac7db818620c71e0b84f0dece506f31c8efad50bd1a058f5",
+    "formal/HistoryEnds.lean": "c81f5ef1cc22bd8c38f08673a6c7c7a8b86a2948889aec794ef23af60347b5ad",
+    "formal/HistoryFrame.lean": "2feaacf5197bdc7c0a017cc180ee00846bb61c74e71895c31c75533df5f4c943",
+    "formal/HistoryFree.lean": "de8d581c29e63a6189869d1f61350d26922e8a54cdcd8c6a772265f7e31d348d",
+    "formal/ParentCounts.lean": "d76b37baf4f92d833386f3414897589d66e70f5feaaca92e8c806a0a8849797c",
+    "formal/HistoryMass.lean": "37d6b3c432a10b294c733c0807edd72b37e6dee4462ccbdd42b20e2e5bfa520a",
+    "formal/HistoryDensity.lean": "9d87c3d6f0bce0ed80881516c7098391d9576bb62971d5716a1b9ac1849884d4",
+    "results/decimal_history.json": "32eba926a0e46b614674acf43bac60ffc061034f528c3fb1ff6210b9f9c39597"
+  },
+  "export_sha256": "f999a6860e9b5f86082f0ac0b016b5409432c893aac2730a016307d5c871dce7",
+  "declarations_checked": 4214,
+  "kernel_replay": [
+    "leanchecker",
+    "nanoda_bin"
+  ],
+  "theorems": [
+    "HistoryMass.census",
+    "HistoryMass.amount",
+    "HistoryDensity.family"
+  ]
+}
