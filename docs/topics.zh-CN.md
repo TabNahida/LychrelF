@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 721 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 722 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (57)
+3. [证明与核查附录](#专题-3--证明与核查附录) (58)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -81,6 +81,7 @@
 | [十进制下两步最多能汇合多少个起点？](decimal-keys.zh-CN.md) | [How many decimal starts can merge in two steps?](decimal-keys.md) |
 | [196 轨道上两个目标的全部两步前驱](decimal-lineage.zh-CN.md) | [All two-step sources at two points on the orbit of 196](decimal-lineage.md) |
 | [用六步窗口刻画完整的十进制轨道](decimal-panel.zh-CN.md) | [Six-step windows characterize a complete decimal orbit](decimal-panel.md) |
+| [有限进位记录何时能给出同一条无限十进制轨道](decimal-extension.zh-CN.md) | [When finite carry records give one infinite decimal orbit](decimal-extension.md) |
 | [任意多段 53 步记录的整数拼接判据](decimal-projection.zh-CN.md) | [Integer gluing for arbitrary histories of 53-step blocks](decimal-projection.md) |
 | [十进制进位系统的合成算术上同调](decimal-synthetic.zh-CN.md) | [Synthetic arithmetic cohomology of a decimal carry system](decimal-synthetic.md) |
 | [固定中性切口怎样决定自己的未来](decimal-lock.zh-CN.md) | [A fixed neutral cut determines its own future](decimal-lock.md) |
