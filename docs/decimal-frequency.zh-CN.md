@@ -87,6 +87,8 @@ D=(1-g)x+gh,\qquad r=D+L.
 254H(n,t)\le\max(0,23(t-T)+1103).
 ```
 
+[保留更多尾段](decimal-reach.zh-CN.md)可以进一步排除 13 步，同时降低后续上界。
+
 ## 7. 核验范围
 
 [按位打包的 C++ 遍历](../scripts/decimal_streak.cpp)先删源点。[独立核验器](../scripts/audit_decimal_streak.cpp)用十进制数字和有符号偏移，先删汇点，并逐边检查所得不等式。[调度程序](../scripts/decimal_frequency.py)比较两种遍历，核对全部 950 种切口转移，并检验 68,894 个来自实际整数且含补零的列。[报告](../results/decimal_frequency.json)列出了所有层。一般核验首行计入为了快速索引而预留的空位，独立程序只从 160,236,008 个真实的时间选择起算。删点后的计数全部一致。

@@ -122,7 +122,27 @@ def suffix(cuts, transcript, depth, length=9):
                            zip(rows, growth[-length:], first[-length:], strict=True)])
 
 
-def summary(plan, cuts, text, main, tail_cuts, extra_text, tail, segments):
+def restart(engine, cuts, piece, steps, end_length):
+    """Split the existing replay at a useful cut, checking both pieces."""
+    at = steps-end_length
+    check(0 < at < steps and cuts.stat().st_size == steps*guard.CUT.size, "restart point")
+    with TemporaryDirectory() as tmp, cuts.open("rb") as stream:
+        path = Path(tmp)/"part.cuts"
+
+        def reader(j, word, n):
+            path.write_bytes(stream.read(n*guard.CUT.size))
+            return literal(engine, word, n, path)
+
+        segments, joined = replay.join(reader, [at, steps], piece, checkpoints=[at, steps])
+        check(not stream.read(1), "extra cuts")
+        stream.seek(at*guard.CUT.size)
+        depth = guard.CUT.unpack(stream.read(guard.CUT.size))[0]
+        word = joined[at].splitlines()[-1][5:]
+        return joined[steps], dict(step=at, fixed_pairs=depth, ends=middle(word, depth),
+                                   segments=segments)
+
+
+def summary(plan, cuts, text, main, tail_cuts, extra_text, tail, segments, checkpoint=None):
     a = record(cuts, text, "196", plan.steps, plan.cap, main)
     last = text.splitlines()[-1][5:]
     piece = middle(last, a["fixed_pairs"])
@@ -130,6 +150,9 @@ def summary(plan, cuts, text, main, tail_cuts, extra_text, tail, segments):
     check(segments and segments[0]["start"] == 0 and segments[-1]["stop"] == plan.steps and
           segments[-1]["integer_sha256"] == a["integer_sha256"], "wrong joined endpoint")
     if plan == FULL:
+        check(checkpoint and checkpoint["step"] == plan.extra-340 and
+              checkpoint["fixed_pairs"] == 75, "restart certificate")
+        b["checkpoint"] = checkpoint
         b["suffix"] = suffix(tail_cuts, extra_text, b["fixed_pairs"])
         expected = json.loads(replay.REPORT.read_text())
         check(a["transcript_sha256"] == expected["combined_sha256"], "196 replay differs")
@@ -165,11 +188,14 @@ def verify(work, plan, *, cuda=False, read=False):
         tail_cuts = work/"tail.cuts"
         if not read:
             computed = second(work, plan, piece, depth)
-        extra = literal(engine, piece, plan.extra, tail_cuts)
+        if plan == FULL:
+            extra, checkpoint = restart(engine, tail_cuts, piece, plan.extra, 340)
+        else:
+            extra, checkpoint = literal(engine, piece, plan.extra, tail_cuts), None
         transcript.write_text(extra)
         tail = audit(tail_cuts, transcript, depth, plan.extra, plan.tail_cap, len(piece))
         check(read or tail == computed, "second-leg counters")
-        return summary(plan, cuts, text, main, tail_cuts, extra, tail, segments)
+        return summary(plan, cuts, text, main, tail_cuts, extra, tail, segments, checkpoint)
 
 
 def controls(work, cuda=False):

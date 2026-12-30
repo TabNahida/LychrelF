@@ -4,6 +4,8 @@
 
 **Result.** In a decimal word, read digit pairs from the two ends. Require the first three sums to be $7,18,7$, followed by $k$ zero sums. The remaining $r$ middle digits are completely free, including the case $r=0$. For $k=16666667$, all these integers avoid palindromes through **100,733,730 additions**.
 
+[An additional check](decimal-reach.md) allows the first mismatches to move independently and extends the exclusion through step **100,733,743**.
+
 Through step 100,733,730 the growth bit and the first unequal pair at **every** step agree with [196](decimal-100m.md). This is a finite statement. It does not require the complete outer copies used in the [uniform copying theorem](copy-budget.md).
 
 For example, write the digit string `196` twice in the same order, with $k$ zeros on each side of an arbitrary middle $V$. Replacing the two copies by `393` and `494` also works. At length $2(k+3)+r$ the count is exactly

@@ -37,6 +37,27 @@
     "mismatch_sha256": "0e993b7efb6d47926965e401f5965c4dacc7c3ceb0491b38c551143235e6627a",
     "transcript_sha256": "44cab9dc6187db3bc12e39b819bc6afa8756e87366da3190126c9e9f1d7583c4",
     "integer_sha256": "9dd1c4c8e56c4128ffaaf44c025cfdb66ff9fe3430b2895c3284ada70dfccd3f",
+    "checkpoint": {
+      "step": 733390,
+      "fixed_pairs": 75,
+      "ends": "176530085581846660597081581091955253695646195570806561673464497986848551230113115494768980436447516669708659055650635265908028517188515674808548003676",
+      "segments": [
+        {
+          "start": 0,
+          "stop": 733390,
+          "width": 572150,
+          "integer_sha256": "15e2bb033faae3c0bed2d2f3da11db5ead3dab26d9af055bf21e819e4089076a",
+          "transcript_sha256": "f7f83d97ef0c9bc49d63a74a67aea3d38b3212a10e1d1c7ebe6b561327a15216"
+        },
+        {
+          "start": 733390,
+          "stop": 733730,
+          "width": 572284,
+          "integer_sha256": "9dd1c4c8e56c4128ffaaf44c025cfdb66ff9fe3430b2895c3284ada70dfccd3f",
+          "transcript_sha256": "3f08f672a7ee979f74dcfb88b8739d1f470254cd418f651500687e53812fa66c"
+        }
+      ]
+    },
     "suffix": {
       "last_sums": [
         6,

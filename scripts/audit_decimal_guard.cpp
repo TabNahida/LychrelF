@@ -186,7 +186,7 @@ struct Audit {
     }
 };
 void verify(std::istream &cuts, std::istream &transcript, int depth, int steps, int cap,
-            int width = 0) {
+            int width = 0, bool tails = false) {
     std::string name, bits, hits, counts, line, first;
     std::getline(transcript, line);
     require(line.starts_with("growth "), "missing growth");
@@ -222,19 +222,28 @@ void verify(std::istream &cuts, std::istream &transcript, int depth, int steps, 
     }
     require(cuts.get() == EOF && cuts.eof() && !cuts.bad(), "extra cuts or I/O error");
     std::cout << steps << " " << n << " " << a.m << " " << a.tested << " " << a.layers << "\n";
+    if (tails) {
+        for (Key x : a.current) {
+            for (int j = 0; j < a.l; j++)
+                std::cout << "0123456789ABCDEFGHI"[(x >> (5 * j)) & 31];
+            std::cout << "\n";
+        }
+        require(bool(std::cout), "tail write error");
+    }
 }
 } // namespace
 int main(int argc, char **argv) try {
-    const bool explicitWidth = argc == 8 && std::string_view(argv[6]) == "--width";
+    const bool tails = argc == 9 && std::string_view(argv[8]) == "--tails";
+    const bool explicitWidth = (argc == 8 || tails) && std::string_view(argv[6]) == "--width";
     require(argc == 6 || explicitWidth,
-            "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT [--width WIDTH]");
+            "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT [--width WIDTH [--tails]]");
     std::ifstream f(argv[1], std::ios::binary), g(argv[2]);
     require(f && g, "could not open input");
     int k = positive(argv[3], 100000000);
     int n = explicitWidth ? positive(argv[7], 1000000) : 0;
     require(!explicitWidth || 2 * k <= n, "overlapping ends");
     verify(f, g, explicitWidth ? k : k + 3, positive(argv[4], 100000000), positive(argv[5], 65536),
-           n);
+           n, tails);
 } catch (const std::exception &e) {
     std::cerr << e.what() << '\n';
     return 1;

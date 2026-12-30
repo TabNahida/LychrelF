@@ -34,9 +34,9 @@ local bound below from that point gives
 11H(196,t)+9975\le t\quad(t\ge10000).
 ```
 
-The [longer check](decimal-guard.md) rules out the first 100,733,730
+The [longer check](decimal-reach.md) rules out the first 100,733,743
 steps. Applying the general inequality after this prefix gives
-$11H(196,t)\le\max(0,t-100733627)$.
+$11H(196,t)\le\max(0,t-100733640)$.
 
 In particular $11H(196,t)<t$ for every positive $t$. This does not
 exclude a first palindrome. The question whether 196 is a Lychrel

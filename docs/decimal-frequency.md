@@ -87,6 +87,8 @@ Work backwards one step at a time. Keep the recorded cut depth, last non-nine an
 254H(n,t)\le\max(0,23(t-T)+1103).
 ```
 
+[Keeping more of the tail information](decimal-reach.md) excludes 13 more steps and gives a smaller bound thereafter.
+
 ## 7. What is verified
 
 The [packed C++ traversal](../scripts/decimal_streak.cpp) works from sources first. The [independent auditor](../scripts/audit_decimal_streak.cpp) uses decimal digits and signed offsets, deletes sinks first and checks the resulting inequalities on the edges. The [driver](../scripts/decimal_frequency.py) compares both traversals, checks all 950 cut transitions and tests 68,894 actual padded columns. The [report](../results/decimal_frequency.json) includes every layer. Its first general row counts unused slots for fast indexing. The auditor starts with only the 160,236,008 actual choices. All retained counts agree.
