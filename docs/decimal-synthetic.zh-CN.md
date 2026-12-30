@@ -76,6 +76,21 @@ x_r=\sum_{j\ge0}\frac{B^j}{A^{j+1}}g(s_{r+j}) .
 
 在表示中分别加入 $z^n=1$ 或 $z^n=-1$，得到阶为 $N_n=A^n-B^n$ 或 $K_n=A^n+B^n$ 的本原循环群。可以代入 $A/B$，因为分子分母在这些阶下都可逆。这两个阶是互素的奇数。因此，闭合 $2n$ 段时，在原有阶为 $N_n$ 的分量上增加了阶为 $K_n$ 的循环分量。取 $n=1$ 时，真实实例的差异在旧分量中为零，在新分量中为生成元。
 
+### 两种闭合各自都能区分整条记录
+
+取 $n>0$，记第 $i$ 段的标签为 $g_i$。用一次可逆的平移把末段移到零次项。对所得多项式 $f$ 定义
+
+```math
+f(z)=\sum_{i=0}^{n-1}g_i z^{n-1-i},\qquad
+r_n=B^{n-1}f(A/B),\qquad r_0=0 .
+```
+
+递推式为 $r_{i+1}=Ar_i+B^i g_i$。由标签界 $0\le 2g_i<A-B$ 得 $0\le 2r_n\le N_n$。由于两种商中 $B$ 都可逆，任一商中发生碰撞就会迫使两个整数 $r_n$ 相等。模 $A$ 读出末段标签，减去该项再除以 $A$，重复即可。每个标签都能还原 53 比特。[Lean 核验了两个方向](../formal/SyntheticClosure.lean)，无须假设这些段能由真实整数产生。
+
+实测例子要分清 $n=1$ 和 $n=2$。若强令 $z=1$，两条各有**两段**的记录就会合并为相同的标签。保留两段时，差值在阶为 $N_2=N_1K_1$ 的周期商中有阶 $K_1$，在反周期商中有阶 $K_2$。
+
+### 比较长度
+
 为了比较相距一个单位的两处商群标签，取相应有限阿贝尔群两份拷贝的对角子群。其张量在任意域上都是相同标签的基向量对之和。每个分离这两处的切分都有等于群阶的秩。在整个欧氏平坦空间上取普通谱系统，ATG 公式给出 $\log_2 N_n$ 和 $\log_2 K_n$。它们是完整商群相等张量的值，不是可实现十进制记录的数量。转为自然对数并除以按段计的半周期，得到
 
 ```math
@@ -89,4 +104,14 @@ x_r=\sum_{j\ge0}\frac{B^j}{A^{j+1}}g(s_{r+j}) .
 
 ## 6. 核验范围
 
-[双内核报告](../results/decimal_signal_lean.json)核验了十进制实例、 $Pv$ 的两条系数恒等式、标签界、无限编码的整数版本以及数位判据。洛朗模计算、紧群解释和两篇预印本的应用属于本文的数学论证。即使预印本后续修订，十进制判据也有独立证明。
+[十进制核验报告](../results/decimal_signal_lean.json)覆盖两个具体起点、两条系数恒等式、标签界、有界整数序列定理和数位判据。[补充报告](../results/decimal_synthetic_lean.json)用 Lean 和 Nanoda 两个内核复核了下列结论。
+
+* **无条件的代数结论。** [逐行消元](../formal/SyntheticRows.lean)给出因子 $CP$ 和显式零化子。[分解](../formal/SyntheticSplit.lean)与[脉冲判据](../formal/SyntheticPulse.lean)用可逆平移下任意交换环上的线性方程来表述。[洛朗核](../formal/SyntheticDomain.lean)的证明给出代入之前就适用的商多项式。[剩余类代表](../formal/SyntheticQuotient.lean)和[精确阶数](../formal/SyntheticFinite.lean)包括实测差异的非平凡指数 $A-B$，以及所有 $n>0$ 的两种闭合。不等式 $K_n<2N_n$ 无须预印本。
+* **前提显式列出的结论。** 在[自同态环](../formal/SyntheticAction.lean)中假设 $zu=1$、 $Bz=A$，且每个非零整数的乘法可逆。清去分母可证 $u-1$ 和所有非零记录投影差都作用为同构。自同态环不必交换。[长度比较](../formal/SyntheticBounds.lean)把单位距离的高斯公式、秩一 SAC 长度公式和二项式积分列为三个独立前提。再用对数运算法则和阿基米德性质，[`limit`](../formal/DecimalSynthetic.lean)证明了任意正误差下的收敛。归一化区间宽度严格小于 $(\log 2)/n$。
+* **未形式化的部分。** 将这些代数模型解释为模及其范畴实现的步骤、两篇预印本本身的证明、解析积分、紧群与熵的论证仍属数学推导。Lean 环境没有把预印本定理设为公理。
+
+```bash
+python3 -I -B scripts/decimal_synthetic.py
+python3 -I -B scripts/decimal_synthetic.py --lean
+python3 -B -m unittest tests.test_decimal_synthetic
+```

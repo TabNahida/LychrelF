@@ -34,7 +34,7 @@ The [two inputs](decimal-packed.md) have the same growth bits and different neut
 M_P/Rv'\simeq R/(P,z-1)\simeq\mathbb Z/(A-B)\mathbb Z .
 ```
 
-At this stage the observed element need not generate the full module. The displayed nonzero quotient is exactly the distinction the realization will remove.
+The observed element therefore generates a proper submodule at this stage. The displayed nonzero quotient is exactly the distinction the realization will remove.
 
 ## 3. Applying SAC II directly
 
@@ -76,6 +76,21 @@ The normalized label divides the neutral forcing by 55 after subtracting the con
 
 Specializing the presentation at $z^n=1$ or $z^n=-1$ gives primitive cyclic groups of orders $N_n=A^n-B^n$ and $K_n=A^n+B^n$, respectively. Substitution of $A/B$ works because both factors are units modulo these orders. They are odd and coprime. Closing at $2n$ blocks therefore adds a cyclic component of order $K_n$ to the old part of order $N_n$. At $n=1$, the observed discrepancy maps to zero in the old part and to a generator in the new part.
 
+### Either sign distinguishes entire records
+
+Take $n>0$ and write $g_i$ for the label of block $i$. Move the last block to exponent zero by an invertible shift. For the resulting polynomial $f$ set
+
+```math
+f(z)=\sum_{i=0}^{n-1}g_i z^{n-1-i},\qquad
+r_n=B^{n-1}f(A/B),\qquad r_0=0 .
+```
+
+Then $r_{i+1}=Ar_i+B^i g_i$. The label bound $0\le 2g_i<A-B$ gives $0\le 2r_n\le N_n$. Since $B$ is a unit for either sign, a collision in either quotient forces equality of the integers $r_n$. Reduce modulo $A$ to read the last label, subtract that term, divide by $A$ and repeat. Each label determines its 53 bits. [Lean checks both implications](../formal/SyntheticClosure.lean) without a realizability hypothesis on the blocks.
+
+The distinction between $n=1$ and $n=2$ matters for the measured pair. Their **two** blocks collapse to the same label if one imposes $z=1$. Keeping both blocks, their difference has order $K_1$ in the periodic quotient of order $N_2=N_1K_1$ and order $K_2$ in the antiperiodic quotient.
+
+### Comparing lengths
+
 To compare the quotient labels at two sites a unit distance apart, take the diagonal subgroup of two copies of the relevant finite abelian group. Its tensor is a sum of matching basis pairs over any field. Every separating cut has rank the group order. In an ordinary spectral system on a whole Euclidean flat, the ATG formula therefore gives $\log_2 N_n$ and $\log_2 K_n$. These are values of the full quotient equality tensors, not counts of attainable decimal words. Converting to natural units and dividing by the half-period in blocks gives
 
 ```math
@@ -89,4 +104,14 @@ For the actual **local** neutral alphabet the exact compatibility tensor is diag
 
 ## 6. Verification boundary
 
-The [two-kernel report](../results/decimal_signal_lean.json) checks the decimal examples, the two coefficient identities for $Pv$, the label bounds, the integer version of infinite coding and the digit criteria. The Laurent module calculation, the compact group interpretation and the applications of the two preprints above are mathematical arguments in this note. The decimal criteria admit independent proofs even if a preprint is revised.
+The [decimal report](../results/decimal_signal_lean.json) verifies the two concrete inputs, the two coefficient identities, the label bounds, the bounded integer sequence theorem and the digit tests. The [additional report](../results/decimal_synthetic_lean.json) replays the following results in both Lean and Nanoda.
+
+* **Unconditional algebra.** [Row elimination](../formal/SyntheticRows.lean) gives the factor $CP$ and an explicit annihilator. [Splitting](../formal/SyntheticSplit.lean) and the [pulse test](../formal/SyntheticPulse.lean) use solutions of linear systems over any commutative ring with an invertible shift. The [Laurent kernel](../formal/SyntheticDomain.lean) comes with an expression for the quotient that works before substitution. [Residue representatives](../formal/SyntheticQuotient.lean) and [their exact orders](../formal/SyntheticFinite.lean) include the nonzero index $A-B$ of the measured difference and both signs for every $n>0$. The inequality $K_n<2N_n$ is unconditional.
+* **Explicit assumptions.** In an [endomorphism ring](../formal/SyntheticAction.lean), assume $zu=1$, $Bz=A$ and invertibility of multiplication by every nonzero integer. Clearing denominators proves that $u-1$ and every nonzero projected record difference act invertibly. The endomorphism ring need not commute. [The comparison](../formal/SyntheticBounds.lean) takes the unit-distance Gaussian formula, rank-one SAC length formula and binomial integral as separate hypotheses. With logarithm laws and the Archimedean property, [`limit`](../formal/DecimalSynthetic.lean) proves convergence for every positive tolerance. The normalized interval has width strictly below $(\log 2)/n$.
+* **Outside Lean.** The identification of these algebraic models with modules and their categorical realizations, the proofs of the two preprints, the analytic integral and the compact group and entropy arguments remain in the mathematical text. No preprint theorem was added to the Lean environment as an axiom.
+
+```bash
+python3 -I -B scripts/decimal_synthetic.py
+python3 -I -B scripts/decimal_synthetic.py --lean
+python3 -B -m unittest tests.test_decimal_synthetic
+```
