@@ -77,7 +77,7 @@ Write $Y_k$ for the image in $X_D$ of the corresponding two-sided records. At bo
 
 There is a sharp difference for ordinary sums of a fixed number of elements, allowing repetition. **Exactly 4,294,967,295 summands are needed for $Y_{12}$ to cover $X_D$.** No finite number works for $Y_{13}$, a countable set.
 
-Indeed, after translation by the constant part, a sum of $m$ twelve-column records is $p$ times a base-$D$ expansion with arbitrary digits from 0 through $m$. These choices are independent across all times. For $m=D-1$ the expansions cover $X_D$. On each finite window one can prescribe the leftmost coordinate by a base expansion and hence all later coordinates. Compactness then gives a two-sided expansion. Multiplication by $p$ is onto by the same finite-window argument on the circle. For $m<D-1$, the projection to any one coordinate is covered by $(m+1)^n$ intervals of length $pmD^{-n}/(D-1)$, taken modulo one. Their total length tends to zero.
+Indeed, after translation by the constant part, a sum of $m$ twelve-column records is $p$ times an expansion in base $D$ with arbitrary digits from 0 through $m$. These choices are independent across all times. For $m=D-1$ the expansions cover $X_D$. On each finite window one can prescribe the leftmost coordinate by a base expansion and hence all later coordinates. Compactness then gives a two-sided expansion. Multiplication by $p$ is onto by the same finite-window argument on the circle. For $m<D-1$, the projection to any one coordinate is covered by $(m+1)^n$ intervals of length $pmD^{-n}/(D-1)$, taken modulo one. Their total length tends to zero.
 
 ## 5. Verification
 

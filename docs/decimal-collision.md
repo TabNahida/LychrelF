@@ -67,7 +67,7 @@ For two distinct one-sided records let $n$ count their common initial blocks and
 D^{-13}D^{-n}\le d(x_0,\widetilde x_0)\le21D^{-n}.
 ```
 
-The upper bound uses the common costs and the lift interval. For the lower bound put $m=\max(11,n+1)$. If all first $m$ high words agreed, the first eleven would determine the first sum, then the remainder would determine all readings through block $m$. This contradicts the first difference. Thus the two points are in different base-$D$ intervals of length $D^{-m}$. In each interval both points stay at least $D^{-m-2}$ from its endpoints because the following two words cannot be all zero or all one. This also treats wraparound. Hence the inverse is continuous with an explicit bound.
+The upper bound uses the common costs and the lift interval. For the lower bound put $m=\max(11,n+1)$. If all first $m$ high words agreed, the first eleven would determine the first sum, then the remainder would determine all readings through block $m$. This contradicts the first difference. Thus the two points lie in different intervals of length $D^{-m}$ in the partition for base $D$. Each point stays at least $D^{-m-2}$ from the endpoints of its interval because the following two words cannot be all zero or all one. This also treats wraparound. Hence the inverse is continuous with an explicit bound.
 
 The [proof report](../results/decimal_collision_lean.json) covers the carry equations, the bounded integer criterion and the examples. The finite graph exclusion and its sliding-window consequences are separate arguments. The next [finite tests](decimal-forcing.md) show how quickly the two periodic readings force the first sum to become nine in a wider strip.
 
