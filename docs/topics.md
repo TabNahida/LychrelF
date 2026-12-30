@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 722 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 723 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (88)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (89)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -294,6 +294,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [How much middle is needed for two or three 53-step returns?](decimal-centers.md) | [每隔 53 步重现两轮或三轮，最少要留几位？](decimal-centers.zh-CN.md) |
 | [Exactly 3,946 eight-digit middles meet after three additions](decimal-fibre.md) | [恰有 3,946 个八位中段在三次相加后会合](decimal-fibre.zh-CN.md) |
 | [How many 53-step returns can the same decimal ends support?](decimal-laps.md) | [同一组十进制首尾每隔 53 步最多能重现几轮？](decimal-laps.zh-CN.md) |
+| [How long can the 53-step decimal boundary repeat?](decimal-seam53.md) | [十进制 53 步返回的边界能重复多久？](decimal-seam53.zh-CN.md) |
 | [Which middle lengths allow two full 53-step returns?](decimal-widths.md) | [哪些中段长度能让完整首尾连续重现两轮？](decimal-widths.zh-CN.md) |
 | [196 at 100 million steps and a sharp 53-step test](decimal-100m.md) | [196 的一亿步计算与 53 步判据的精确边界](decimal-100m.zh-CN.md) |
 | [Four digit sums identify seven decimal growth patterns](decimal-identify.md) | [用四对数位和识别十进制的七种增位节奏](decimal-identify.zh-CN.md) |
