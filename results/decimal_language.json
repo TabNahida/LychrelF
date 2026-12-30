@@ -1,0 +1,515 @@
+{
+  "witnesses_sha256": "afb49f3458537ae8dc358863c340c0e5f6f3c30a30d80b8efe9ab348aee96814",
+  "levels": [
+    {
+      "steps": 1,
+      "count": 2,
+      "minimal_forbidden": 0,
+      "by_visits": [
+        1,
+        1
+      ],
+      "cycle": "1",
+      "mean": [
+        1,
+        1
+      ],
+      "maximum_price": 0
+    },
+    {
+      "steps": 2,
+      "count": 4,
+      "minimal_forbidden": 0,
+      "by_visits": [
+        1,
+        2,
+        1
+      ],
+      "cycle": "1",
+      "mean": [
+        1,
+        1
+      ],
+      "maximum_price": 0
+    },
+    {
+      "steps": 3,
+      "count": 8,
+      "minimal_forbidden": 0,
+      "by_visits": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "cycle": "1",
+      "mean": [
+        1,
+        1
+      ],
+      "maximum_price": 0
+    },
+    {
+      "steps": 4,
+      "count": 16,
+      "minimal_forbidden": 0,
+      "by_visits": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "cycle": "1",
+      "mean": [
+        1,
+        1
+      ],
+      "maximum_price": 0
+    },
+    {
+      "steps": 5,
+      "count": 31,
+      "minimal_forbidden": 1,
+      "by_visits": [
+        1,
+        5,
+        10,
+        10,
+        5
+      ],
+      "cycle": "01111",
+      "mean": [
+        4,
+        5
+      ],
+      "maximum_price": 4
+    },
+    {
+      "steps": 6,
+      "count": 58,
+      "minimal_forbidden": 3,
+      "by_visits": [
+        1,
+        6,
+        15,
+        20,
+        14,
+        2
+      ],
+      "cycle": "1010111",
+      "mean": [
+        5,
+        7
+      ],
+      "maximum_price": 8
+    },
+    {
+      "steps": 7,
+      "count": 98,
+      "minimal_forbidden": 11,
+      "by_visits": [
+        1,
+        7,
+        21,
+        35,
+        28,
+        6
+      ],
+      "cycle": "0111100",
+      "mean": [
+        4,
+        7
+      ],
+      "maximum_price": 12
+    },
+    {
+      "steps": 8,
+      "count": 166,
+      "minimal_forbidden": 7,
+      "by_visits": [
+        1,
+        8,
+        28,
+        56,
+        56,
+        16,
+        1
+      ],
+      "cycle": "11110001010",
+      "mean": [
+        6,
+        11
+      ],
+      "maximum_price": 20
+    },
+    {
+      "steps": 9,
+      "count": 269,
+      "minimal_forbidden": 23,
+      "by_visits": [
+        1,
+        9,
+        36,
+        84,
+        103,
+        30,
+        6
+      ],
+      "cycle": "1000100111",
+      "mean": [
+        1,
+        2
+      ],
+      "maximum_price": 4
+    },
+    {
+      "steps": 10,
+      "count": 427,
+      "minimal_forbidden": 34,
+      "by_visits": [
+        1,
+        10,
+        45,
+        120,
+        173,
+        65,
+        10,
+        3
+      ],
+      "cycle": "01",
+      "mean": [
+        1,
+        2
+      ],
+      "maximum_price": 4
+    },
+    {
+      "steps": 11,
+      "count": 664,
+      "minimal_forbidden": 46,
+      "by_visits": [
+        1,
+        11,
+        55,
+        165,
+        277,
+        130,
+        20,
+        3,
+        2
+      ],
+      "cycle": "101000101010110000011110001010001",
+      "mean": [
+        14,
+        33
+      ],
+      "maximum_price": 84
+    },
+    {
+      "steps": 12,
+      "count": 1000,
+      "minimal_forbidden": 86,
+      "by_visits": [
+        1,
+        12,
+        66,
+        220,
+        421,
+        232,
+        40,
+        5,
+        2,
+        1
+      ],
+      "cycle": "00101000101100100010101110000001001111000101",
+      "mean": [
+        9,
+        22
+      ],
+      "maximum_price": 59
+    },
+    {
+      "steps": 13,
+      "count": 1447,
+      "minimal_forbidden": 135,
+      "by_visits": [
+        1,
+        13,
+        78,
+        285,
+        612,
+        379,
+        66,
+        10,
+        2,
+        1
+      ],
+      "cycle": "001010010001010110000100010011110",
+      "mean": [
+        13,
+        33
+      ],
+      "maximum_price": 97
+    },
+    {
+      "steps": 14,
+      "count": 2056,
+      "minimal_forbidden": 188,
+      "by_visits": [
+        1,
+        14,
+        91,
+        362,
+        861,
+        599,
+        108,
+        15,
+        4,
+        1
+      ],
+      "cycle": "000001010001101000101000100010101011",
+      "mean": [
+        13,
+        36
+      ],
+      "maximum_price": 99
+    },
+    {
+      "steps": 15,
+      "count": 2896,
+      "minimal_forbidden": 236,
+      "by_visits": [
+        1,
+        15,
+        105,
+        452,
+        1181,
+        933,
+        174,
+        27,
+        6,
+        2
+      ],
+      "cycle": "11000101000000011",
+      "mean": [
+        6,
+        17
+      ],
+      "maximum_price": 44
+    },
+    {
+      "steps": 16,
+      "count": 3995,
+      "minimal_forbidden": 349,
+      "by_visits": [
+        1,
+        16,
+        120,
+        556,
+        1586,
+        1401,
+        263,
+        40,
+        7,
+        4,
+        1
+      ],
+      "cycle": "000101000000001111",
+      "mean": [
+        1,
+        3
+      ],
+      "maximum_price": 8
+    },
+    {
+      "steps": 17,
+      "count": 5401,
+      "minimal_forbidden": 488,
+      "by_visits": [
+        1,
+        17,
+        136,
+        675,
+        2089,
+        2034,
+        375,
+        59,
+        9,
+        4,
+        2
+      ],
+      "cycle": "000000100111100010100000000001111000001100000100000101011100000",
+      "mean": [
+        19,
+        63
+      ],
+      "maximum_price": 209
+    },
+    {
+      "steps": 18,
+      "count": 7167,
+      "minimal_forbidden": 675,
+      "by_visits": [
+        1,
+        18,
+        153,
+        810,
+        2704,
+        2858,
+        519,
+        83,
+        15,
+        3,
+        2,
+        1
+      ],
+      "cycle": "00111100010100000000",
+      "mean": [
+        3,
+        10
+      ],
+      "maximum_price": 31
+    },
+    {
+      "steps": 19,
+      "count": 9360,
+      "minimal_forbidden": 889,
+      "by_visits": [
+        1,
+        19,
+        171,
+        962,
+        3445,
+        3947,
+        689,
+        102,
+        18,
+        3,
+        2,
+        1
+      ],
+      "cycle": "111000101000000000001",
+      "mean": [
+        2,
+        7
+      ],
+      "maximum_price": 23
+    }
+  ],
+  "forbidden_sha256": "63257008c509687da291ee8bc4b4d367aa5c2d28fe799202fb244b9874dc2090",
+  "scale": 1000000000000,
+  "graphs": [
+    {
+      "steps": 12,
+      "weight": 2,
+      "states": 459,
+      "core_size": 260,
+      "radius_times_scale": [
+        2003242667776,
+        2003242667777
+      ],
+      "matrix_sha256": "d7f3efb6a66e160addf4fdf7602ac0dd362015e2b2cbd73d3cb1f45adf4caa6e"
+    },
+    {
+      "steps": 13,
+      "weight": 2,
+      "states": 702,
+      "core_size": 342,
+      "radius_times_scale": [
+        1945762385819,
+        1945762385820
+      ],
+      "matrix_sha256": "4174bfbe5763f310382e640ac443515037c322b1ed02b46a9f460347c8aead5a"
+    },
+    {
+      "steps": 15,
+      "weight": 3,
+      "states": 1571,
+      "core_size": 690,
+      "radius_times_scale": [
+        2040027971420,
+        2040027971421
+      ],
+      "matrix_sha256": "7521022e898ef48e78fc07d2912e7599e51a3b86c041c330c86071fa2942cf36"
+    },
+    {
+      "steps": 16,
+      "weight": 3,
+      "states": 2271,
+      "core_size": 1027,
+      "radius_times_scale": [
+        1984236668483,
+        1984236668484
+      ],
+      "matrix_sha256": "5193b8ea52b4b2a9d6119c40d456442be56ae8c79f3a5198afd72a7ea5d9a53f"
+    },
+    {
+      "steps": 18,
+      "weight": 4,
+      "states": 4405,
+      "core_size": 1762,
+      "radius_times_scale": [
+        2002984540453,
+        2002984540454
+      ],
+      "matrix_sha256": "4b4cfe6fb6bacb7a12853a9664da66f596ccaba83e95ae04b894191aab6a7b35"
+    },
+    {
+      "steps": 19,
+      "weight": 4,
+      "states": 5902,
+      "core_size": 2297,
+      "radius_times_scale": [
+        1953666434600,
+        1953666434601
+      ],
+      "matrix_sha256": "a533f7ea60b9445ea19487c6442d6b779a2c494a6b5e2895b3769aa931bcab82"
+    }
+  ],
+  "uniform": {
+    "window": 19,
+    "comparison": 512,
+    "start": 0,
+    "states": 5902,
+    "transitions_sha256": "3e4a1b4fb8c9b38dc33b95560c5338b299bb194e8012271df2ecb1a301ccd8ed",
+    "peaks": [
+      {
+        "weight": 1,
+        "radius_times_scale": [
+          1500548737808,
+          1500548737809
+        ],
+        "time": 12,
+        "count": 1000
+      },
+      {
+        "weight": 2,
+        "radius_times_scale": [
+          1705032812879,
+          1705032812880
+        ],
+        "time": 11,
+        "count": 12331
+      },
+      {
+        "weight": 3,
+        "radius_times_scale": [
+          1844721441872,
+          1844721441873
+        ],
+        "time": 11,
+        "count": 93274
+      },
+      {
+        "weight": 4,
+        "radius_times_scale": [
+          1953666434600,
+          1953666434601
+        ],
+        "time": 12,
+        "count": 999505
+      }
+    ]
+  }
+}

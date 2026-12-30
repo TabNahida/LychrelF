@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 723 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 724 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (58)
+3. [证明与核查附录](#专题-3--证明与核查附录) (59)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -61,6 +61,7 @@
 |---|---|
 | [十进制轨道中，回文能出现多频繁？](decimal-window.zh-CN.md) | [How often can a decimal orbit hit a palindrome?](decimal-window.md) |
 | [十进制回文频率严格低于十一分之一](decimal-frequency.zh-CN.md) | [A strict improvement in decimal palindrome frequency](decimal-frequency.md) |
+| [十进制回文能在哪些时刻出现？](decimal-language.zh-CN.md) | [Which decimal palindrome records can occur?](decimal-language.md) |
 | [196 的前一千万次反转相加及随后必然无回文的 701 步](decimal-orbit.zh-CN.md) | [The first ten million additions from 196 and 701 forced steps](decimal-orbit.md) |
 | [一次处理四列的两种十进制进位算法](decimal-bytes.zh-CN.md) | [Two ways to propagate decimal carries four columns at a time](decimal-bytes.md) |
 | [中部任意，前 100,733,730 步没有回文](decimal-guard.zh-CN.md) | [An arbitrary middle with 100,733,730 palindrome-free additions](decimal-guard.md) |
