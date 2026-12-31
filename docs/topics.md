@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 742 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 745 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (66)
+3. [Verification appendices](#topic-3--verification-appendices) (69)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -66,6 +66,9 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Two ways to propagate decimal carries four columns at a time](decimal-bytes.md) | [一次处理四列的两种十进制进位算法](decimal-bytes.zh-CN.md) |
 | [An arbitrary middle with 100,733,730 palindrome-free additions](decimal-guard.md) | [中部任意，前 100,733,730 步没有回文](decimal-guard.zh-CN.md) |
 | [How 75 sums rule out palindromes for 353 additions](decimal-reach.md) | [用 75 对数位和排除随后 353 步的回文](decimal-reach.zh-CN.md) |
+| [From 100 million additions to a certificate with 104 sums](decimal-chain.md) | [从一亿步到只需 104 对数位和的证书](decimal-chain.zh-CN.md) |
+| [Removing false palindrome times by looking back](decimal-refine.md) | [从可疑回文倒推，排除误报](decimal-refine.zh-CN.md) |
+| [When do outer sums recover every possible palindrome time?](decimal-horizon.md) | [只看两端的和，何时能精确恢复回文时刻？](decimal-horizon.zh-CN.md) |
 | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) |
 | [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) |
 | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) |

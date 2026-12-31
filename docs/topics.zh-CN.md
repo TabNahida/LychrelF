@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 742 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 745 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -12,7 +12,7 @@
 
 1. [研究笔记与阶段成果](#专题-1--研究笔记与阶段成果) (2)
 2. [形式化证明、已有实例与前人工作](#专题-2--形式化证明已有实例与前人工作) (5)
-3. [证明与核查附录](#专题-3--证明与核查附录) (66)
+3. [证明与核查附录](#专题-3--证明与核查附录) (69)
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
@@ -66,6 +66,9 @@
 | [一次处理四列的两种十进制进位算法](decimal-bytes.zh-CN.md) | [Two ways to propagate decimal carries four columns at a time](decimal-bytes.md) |
 | [中部任意，前 100,733,730 步没有回文](decimal-guard.zh-CN.md) | [An arbitrary middle with 100,733,730 palindrome-free additions](decimal-guard.md) |
 | [用 75 对数位和排除随后 353 步的回文](decimal-reach.zh-CN.md) | [How 75 sums rule out palindromes for 353 additions](decimal-reach.md) |
+| [从一亿步到只需 104 对数位和的证书](decimal-chain.zh-CN.md) | [From 100 million additions to a certificate with 104 sums](decimal-chain.md) |
+| [从可疑回文倒推，排除误报](decimal-refine.zh-CN.md) | [Removing false palindrome times by looking back](decimal-refine.md) |
+| [只看两端的和，何时能精确恢复回文时刻？](decimal-horizon.zh-CN.md) | [When do outer sums recover every possible palindrome time?](decimal-horizon.md) |
 | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) |
 | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) | [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) |
 | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) |

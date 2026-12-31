@@ -1,0 +1,67 @@
+{
+  "sums": "CH16245I29CH36GI9I2HAC46EC91485DD3G9DHEE143968916879I9169HGI864F5464AA25EF1B3971E7081FEIED0F465B84068C22",
+  "checkpoint": 120461000,
+  "guaranteed_steps": 599,
+  "through": 120461599,
+  "budget": 262144,
+  "passes": [
+    {
+      "layers": 599,
+      "vertices": 57901514,
+      "live": 16096024,
+      "live_arcs": 32077212,
+      "marks": [
+        [
+          579,
+          22
+        ],
+        [
+          585,
+          166
+        ],
+        [
+          586,
+          249
+        ],
+        [
+          588,
+          202
+        ],
+        [
+          595,
+          213
+        ]
+      ],
+      "sha256": "69b90c899201b2a5aac52221897acdf02f3eb82942f5f4f1cf6c85b5792c4be4"
+    },
+    {
+      "layers": 595,
+      "vertices": 56300380,
+      "live": 4485585,
+      "live_arcs": 8883223,
+      "marks": [
+        [
+          585,
+          1340
+        ],
+        [
+          586,
+          517
+        ],
+        [
+          595,
+          832
+        ]
+      ],
+      "sha256": "7944791eb564f7ff05fae505a4faa387602c4df9d955839d970a12c547cef15a"
+    },
+    {
+      "layers": 574,
+      "vertices": 51689434,
+      "live": 0,
+      "live_arcs": 0,
+      "marks": [],
+      "sha256": "8697a3042b8ddaf98195a4f68b8d16448b21db2a798460932106d6f62afa82e8"
+    }
+  ]
+}

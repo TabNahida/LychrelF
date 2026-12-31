@@ -4,6 +4,8 @@
 
 **Result.** In the orbit of 196, none of the first **100,733,743** additions gives a palindrome. The same conclusion holds for [the family with a free middle](decimal-guard.md). The first 100,733,730 steps of that proof also fix the position of the first mismatch. For the last 13 steps here we allow that position to vary.
 
+Starting from the actual integer at 100 million, [a separate replay](decimal-chain.md) extends the exclusion for 196 through step 120,461,599. Its assumptions on the middle differ from those of the earlier family.
+
 ## 1. A short certificate with its own family
 
 Read a positive integer from both ends. Prescribe the first 75 sums of opposite digits in order, using `A` through `I` for 10 through 18.

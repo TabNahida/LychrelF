@@ -4,6 +4,8 @@
 
 **★ Tab Ye · LychrelF.** The 196 calculation and the 53-step construction use different starting integers. All the claims here concern finite times. Whether 196 ever reaches a palindrome remains open.
 
+Starting from the actual integer at 100 million, [a separate replay](decimal-chain.md) extends the exclusion for 196 through step 120,461,599. Its assumptions on the middle differ from those of the earlier family.
+
 ## 1. What was checked for 196?
 
 The [CUDA calculation using opposite sums](../scripts/cuda_pairs.cu) found no palindrome through 100,000,000 additions. The last number has **41,388,546 digits**. The longest matching ends in this interval have 43 digits each, attained at step 21,917,038. The [report](../results/decimal_far.json) includes hashes of the endpoint, growth bits and first mismatches at both 50 and 100 million steps.
