@@ -85,27 +85,35 @@ def prefix_table():
     return dict(sorted(sums.items())), packed, outer
 
 
+def representatives(width):
+    """Least input and multiplicity of each complete opposite-sum profile."""
+    check(width >= 1, "empty decimal word")
+
+    def descend(i, x, multiplicity):
+        j = width-1-i
+        if i > j:
+            yield x, multiplicity
+        elif i == j:
+            # A centre digit is used twice in the sum but only once in x.
+            for d in range(int(i == 0), 10):
+                yield x+d*10**i, multiplicity
+        else:
+            for a in range(int(i == 0), 19):
+                lo, hi = max(int(i == 0), a-9), min(9, a)
+                yield from descend(i+1, x+lo*10**j+(a-lo)*10**i, multiplicity*(hi-lo+1))
+
+    yield from descend(0, 0, 1)
+
+
 def by_pairs():
     """Group the 9,999,999 inputs by opposite sums, with exact multiplicities."""
     first, counts = {}, defaultdict(lambda: [0]*7)
     for width in range(1, 8):
-        def descend(i, x, multiplicity):
-            j = width-1-i
-            if i > j:
-                g, _, _, _ = orbit(x, 9)
-                word = int("".join(map(str, g)), 2)
-                counts[word][width-1] += multiplicity
-                first[word] = min(x, first.get(word, x))
-                return
-            if i == j:
-                # A centre digit is used twice in the sum but only once in x.
-                for d in range(int(i == 0), 10):
-                    descend(i+1, x+d*10**i, multiplicity)
-                return
-            for a in range(int(i == 0), 19):
-                lo, hi = max(int(i == 0), a-9), min(9, a)
-                descend(i+1, x+lo*10**j+(a-lo)*10**i, multiplicity*(hi-lo+1))
-        descend(0, 0, 1)
+        for x, multiplicity in representatives(width):
+            g, _, _, _ = orbit(x, 9)
+            word = int("".join(map(str, g)), 2)
+            counts[word][width-1] += multiplicity
+            first[word] = min(x, first.get(word, x))
     for i in range(7):
         check(sum(row[i] for row in counts.values()) == 9*10**i, "incomplete width")
     return first, counts
