@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 726 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 728 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (60)
+3. [Verification appendices](#topic-3--verification-appendices) (62)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -83,6 +83,8 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [All two-step sources at two points on the orbit of 196](decimal-lineage.md) | [196 轨道上两个目标的全部两步前驱](decimal-lineage.zh-CN.md) |
 | [Six-step windows characterize a complete decimal orbit](decimal-panel.md) | [用六步窗口刻画完整的十进制轨道](decimal-panel.zh-CN.md) |
 | [Nine width changes determine the outer digit sum](decimal-gauge.md) | [九次增位观测确定首尾数字和](decimal-gauge.zh-CN.md) |
+| [Every finite growth record has a palindrome-free realization](decimal-echo.md) | [每种有限增位记录都能由全程无回文的轨道段实现](decimal-echo.zh-CN.md) |
+| [Long spatial periods recur on every orbit in bases at least three](decimal-spatial.md) | [三进制及以上的每条轨道都会反复出现长空间周期](decimal-spatial.zh-CN.md) |
 | [When finite carry records give one infinite decimal orbit](decimal-extension.md) | [有限进位记录何时能给出同一条无限十进制轨道](decimal-extension.zh-CN.md) |
 | [Integer gluing for arbitrary histories of 53-step blocks](decimal-projection.md) | [任意多段 53 步记录的整数拼接判据](decimal-projection.zh-CN.md) |
 | [Synthetic arithmetic cohomology of a decimal carry system](decimal-synthetic.md) | [十进制进位系统的合成算术上同调](decimal-synthetic.zh-CN.md) |
