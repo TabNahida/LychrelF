@@ -91,8 +91,8 @@ def plans():
     return validate(json.loads(PLAN.read_text()))
 
 
-def encode(selection):
-    lines = [W, str(len(selection))]
+def encode(selection, word=W):
+    lines = [word, str(len(selection))]
     for p, l, r, rounds in selection:
         lines.append(f"{p} {len(rounds)}")
         for project, segments in rounds:

@@ -1,0 +1,566 @@
+// Independent decimal period audit. Generate words backwards, with
+// ordinary high/low carries and no pre-filter on initial pairs. Extend
+// the temporal graphs by indexing edges by the incoming high carry.
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cstdint>
+#include <deque>
+#include <iostream>
+#include <limits>
+#include <stdexcept>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+namespace {
+using namespace std;
+using U = uint32_t;
+using List = vector<U>;
+constexpr U sentinel = numeric_limits<U>::max();
+void require(bool ok, const char *message) {
+    if (!ok)
+        throw logic_error(message);
+}
+
+struct SetHash {
+    size_t operator()(const List &v) const {
+        size_t x = 0;
+        for (U u : v)
+            x = 1000003*x + u + 1;
+        return x;
+    }
+};
+struct Words {
+    static constexpr U floor = 19*19*19, ceil = 19*floor;
+    unordered_map<List,U,SetHash> index;
+    vector<const List *> data;
+    vector<array<U,2>> edges;
+    vector<string> answer;
+    size_t stop = 0;
+    U insert(List &a) {
+        auto [pos, created] = index.try_emplace(move(a), index.size());
+        if (created) {
+            data.push_back(&pos->first);
+            edges.push_back({});
+        }
+        return pos->second;
+    }
+
+    Words() {
+        vector<List> pred(ceil);
+        List starts, empty;
+        for (U x = floor; x < ceil; ++x) {
+            starts.push_back(x);
+            for (int incoming : {0,1}) {
+                int q[4], h[4];
+                U z = x;
+                int rise = incoming;
+                for (int i = 3; i >= 0; --i) {
+                    q[i] = z%19;
+                    z /= 19;
+                    h[i] = (q[i]+rise)%10;
+                    rise = (q[i]+rise)/10;
+                }
+                U y = 0;
+                int c = 0;
+                for (int i = 0; i < 4; ++i) {
+                    int high = i < rise ? 1 : h[i-rise];
+                    y = y*19+(q[i]+c)%10+high;
+                    c = (q[i]+c)/10;
+                }
+                require(y >= floor && y < ceil, "invalid output");
+                pred[y].push_back(2*x+rise);
+            }
+        }
+        require(insert(empty)==0 && insert(starts)==1, "initial sets");
+        for (U i = 1; i < data.size(); ++i) {
+            List v[2];
+            for (U y : *data[i])
+                for (U z : pred[y])
+                    v[z&1].push_back(z/2);
+            for (int b : {1,0}) {
+                auto &a = v[b];
+                sort(a.begin(),a.end());
+                a.erase(unique(a.begin(),a.end()),a.end());
+                U j = insert(a);
+                edges[i][b] = j;
+            }
+        }
+    }
+
+    bool repeats(const string &w, U v) {
+        size_t length = w.size();
+        while (v) {
+            U old = v;
+            for (char b : w) {
+                v = edges[v][b-'0'];
+                ++length;
+                if (!v) {
+                    stop = max(stop, length+w.size()-1);
+                    return false;
+                }
+            }
+            if (v == old)
+                return true;
+            require(data[v]->size() < data[old]->size(),"unexpected preimage size");
+        }
+        return false;
+    }
+
+    // A nonconstant least rotation starts with a longest run of zeroes.
+    // Test strict minimality against every rotation before reporting it.
+    void walk(string &s, int run, int leading, U v, int limit) {
+        if (!v)
+            return;
+        if (s.back() == '1') {
+            bool minimal = true;
+            string z = s+s;
+            for (size_t i = 1; i < s.size() && minimal; ++i)
+                minimal = z.compare(i,s.size(),s) > 0;
+            if (minimal && repeats(s,v)) {
+                string word(s.rbegin(),s.rend()), best = word;
+                z = word+word;
+                for (size_t i = 1; i < word.size(); ++i)
+                    if (z.compare(i,word.size(),best) < 0)
+                        best = z.substr(i,word.size());
+                answer.push_back(best);
+            }
+        }
+        if (int(s.size()) == limit)
+            return;
+        s.push_back('1');
+        walk(s,0,leading ? leading : run,edges[v][1],limit);
+        if (!leading || run < leading) {
+            s.back() = '0';
+            walk(s,run+1,leading,edges[v][0],limit);
+        }
+        s.pop_back();
+    }
+    void list(int limit) {
+        stop = 2*limit-1;
+        require(!repeats("1",edges[1][1]) && !repeats("0",edges[1][0]), "constant word");
+        string s = "0";
+        walk(s,1,0,edges[1][0],limit);
+        sort(answer.begin(),answer.end());
+        cout << "bound " << stop << '\n';
+        for (const string &x : answer)
+            cout << x << '\n';
+    }
+};
+
+constexpr U flag = U(1)<<31, all = (U(1)<<19)-1;
+struct Mask {
+    U first[512]{}, last[1024]{};
+    void add(int i, int j) {
+        int width = i<9 ? 512 : 1024, step = 1 << (i<9 ? i : i-9);
+        for (int x = step; x < width; x += 2*step)
+            for (int r = 0; r < step; ++r)
+                (i<9 ? first : last)[x+r] |= U(1)<<j;
+    }
+    U operator()(U x) const { return first[x&511] | last[x>>9]; }
+};
+struct Laws {
+    // high = 10 means the digit comes from the current pair (flat step).
+    Mask pre[11][2][2], post[11][2][2];
+    explicit Laws(bool mark = false) {
+        for (int high = 0; high <= 10; ++high)
+            for (int low : {0,1})
+                for (int x = 0; x <= 18; ++x)
+                    for (int inner : {0,1}) {
+                        int u = (x+inner)/10;
+                        int h = high == 10 ? (x+inner)%10 : (high+u)%10;
+                        if (mark && h != (x+low)%10)
+                            continue;
+                        int y = h+(x+low)%10;
+                        pre[high][low][u].add(y,x);
+                        post[high][low][u].add(x,y);
+                    }
+    }
+};
+const Laws law, equal_digits(true);
+
+struct Prefix {
+    // next[u] refers to the edge with incoming high carry u.
+    U next[2]{sentinel,sentinel};
+    uint8_t low = 0, last = 0;
+};
+
+struct Verifier {
+    int p;
+    const string &word;
+    List base;
+    vector<Prefix> v;
+    uint64_t before = 0, after = 0;
+
+    explicit Verifier(const string &w) : p(w.size()), word(w), base(p+1), v(p) {
+        for (int i = 0; i < p; ++i) {
+            base[i+1] = i+1;
+            v[i].next[w[i]-'0'] = U((i+1)%p) | flag;
+        }
+    }
+    uint64_t hits() const {
+        uint64_t mask = 0;
+        for (int t = 0; t < p; ++t)
+            for (U i = base[t]; i < base[t+1]; ++i)
+                for (U w : v[i].next)
+                    if (w != sentinel && (w&flag))
+                        mask |= uint64_t(1)<<t;
+        return mask;
+    }
+
+    // Delete sinks first, then sources. Only revisit a layer when its
+    // neighbour changed. All surviving extensions at a vertex are a mask.
+    bool restrict_rows(List &keep, List &temp, bool future) {
+        vector<uint64_t> distance(p);
+        deque<int> tasks;
+        vector<bool> pending(p,true);
+        for (int i = 0; i < p; ++i)
+            tasks.push_back(future ? p-1-i : i);
+        while (!tasks.empty()) {
+            int t = tasks.front();
+            tasks.pop_front();
+            pending[t] = false;
+            bool growth = word[t]=='1';
+            for (U i = base[t]; i < base[t+1]; ++i) {
+                auto &a = v[i];
+                int h = growth ? a.last : 10;
+                for (int u : {0,1})
+                    if (a.next[u] != sentinel) {
+                        U j = a.next[u]&~flag;
+                        if (future)
+                            temp[i] |= law.pre[h][a.low][u](keep[j]);
+                        else
+                            temp[j] |= law.post[h][a.low][u](keep[i]);
+                    }
+            }
+            int row = future ? t : (t+1)%p;
+            U live = 0, diff = 0;
+            for (U i = base[row]; i < base[row+1]; ++i) {
+                diff |= keep[i]&~temp[i];
+                keep[i] &= temp[i];
+                live |= keep[i];
+                temp[i] = 0;
+            }
+            if (diff) {
+                int source = future ? (t+1)%p : t;
+                distance[row] = max(distance[row], distance[source]+1);
+            }
+            if (!live) {
+                (future ? after : before) += distance[row];
+                return false;
+            }
+            int next = (t+(future ? p-1 : 1))%p;
+            if (diff && !pending[next]) {
+                tasks.push_back(next);
+                pending[next] = true;
+            }
+        }
+        (future ? after : before) += *max_element(distance.begin(), distance.end());
+        return true;
+    }
+
+    int grow(bool first, U cap) {
+        List keep(v.size(),first ? all-1 : all), start(v.size());
+        if (!restrict_rows(keep,start,true) || !restrict_rows(keep,start,false))
+            return -1;
+        U n = 0;
+        for (U i = 0; i < v.size(); ++i) {
+            start[i] = n;
+            n += popcount(keep[i]);
+        }
+        if (n > cap)
+            return 0;
+        vector<Prefix> more(n);
+        List split(p+1);
+        for (int t = 0; t < p; ++t) {
+            bool growth = word[t]=='1';
+            split[t+1] = t+1<p ? start[base[t+1]] : n;
+            for (U i = base[t]; i < base[t+1]; ++i) {
+                U z = start[i];
+                auto &a = v[i];
+                for (U bits = keep[i]; bits;) {
+                    U q = bit_width(bits)-1;
+                    bits ^= U(1)<<q;
+                    auto &b = more[z++];
+                    b.low = (q+a.low)/10;
+                    b.last = q%10;
+                    for (U inner : {0u,1u}) {
+                        U u = (q+inner)/10, arc = a.next[u];
+                        if (arc == sentinel)
+                            continue;
+                        U h = growth ? (a.last+u)%10 : (q+inner)%10;
+                        U l = (q+a.low)%10;
+                        require(!first || h>0, "leading zero");
+                        U dst = arc&~flag;
+                        if (keep[dst] >> (h+l) & 1) {
+                            U tag = h == l ? arc&flag : 0;
+                            // Number extensions in decreasing order of q.
+                            b.next[inner] = tag | (start[dst]+popcount(keep[dst]>>(h+l+1)));
+                        }
+                    }
+                    require(b.next[0] != sentinel || b.next[1] != sentinel,"unmatched extension");
+                }
+            }
+        }
+        base.swap(split);
+        v.swap(more);
+        ++before;
+        if (!sift())
+            return -1;
+        return 1;
+    }
+
+    // Propagate one forced carry between consecutive rows. The pair
+    // before the cut has residue 9 exactly when last == 9.
+    bool sift() {
+        vector<uint8_t> allowed(v.size());
+        for (int t = 0; t < p; ++t)
+            for (U i = base[t]; i < base[t+1]; ++i) {
+                const auto &a = v[i];
+                for (int k = 0; k < 2; ++k)
+                    if (a.next[k] != sentinel) {
+                        int mask = 3;
+                        if (word[t] == '1' && a.last == 9 && k != a.low)
+                            mask = 1 << a.low;
+                        allowed[a.next[k]&~flag] |= mask;
+                    }
+            }
+        for (int t = 0; t < p; ++t) {
+            bool live = false;
+            for (U i = base[t]; i < base[t+1]; ++i)
+                for (int k = 0; k < 2; ++k) {
+                    if (!(allowed[i] >> k & 1))
+                        v[i].next[k] = sentinel;
+                    live |= v[i].next[k] != sentinel;
+                }
+            if (!live)
+                return false;
+        }
+        return true;
+    }
+
+
+    // Reverse breadth-first traversal. Start at the sources of marks,
+    // measuring zero steps there. A previous mark costs one more step
+    // than the distance reached at its destination.
+    void spacing() {
+        for (int d = 1; d <= 13; ++d)
+            require(grow(d == 1, 2000000) == 1, "incomplete spacing graph");
+        U n = v.size();
+        List index(n+1), prev, seen(n);
+        deque<pair<U,U>> todo;
+        for (U i = 0; i < n; ++i)
+            for (U arc : v[i].next)
+                if (arc != sentinel) {
+                    ++index[(arc&~flag)+1];
+                    if ((arc&flag) && !seen[i]) {
+                        seen[i] = 1;
+                        todo.emplace_back(i,0);
+                    }
+                }
+        for (U i = 1; i <= n; ++i)
+            index[i] += index[i-1];
+        prev.resize(index[n]);
+        List pos = index;
+        for (U i = 0; i < n; ++i)
+            for (U arc : v[i].next)
+                if (arc != sentinel)
+                    prev[pos[arc&~flag]++] = i|(arc&flag);
+        U minimum = sentinel, possible = 0;
+        while (!todo.empty()) {
+            auto [j,d] = todo.front();
+            todo.pop_front();
+            U mask = 1u << ((d+1)%12);
+            for (U k = index[j]; k < index[j+1]; ++k) {
+                U i = prev[k]&~flag;
+                if (prev[k]&flag) {
+                    minimum = min(minimum,d+1);
+                    possible |= mask;
+                }
+                if (!(seen[i]&mask)) {
+                    seen[i] |= mask;
+                    todo.emplace_back(i,d+1);
+                }
+            }
+        }
+        cout << n << ' ' << hits() << ' ' << minimum << ' ' << possible << ' '
+             << before << ' ' << after << '\n';
+    }
+
+    string check(U cap) {
+        int d = 0;
+        while (d < 64) {
+            uint64_t l = before, r = after;
+            int status = grow(!d, cap);
+            if (status < 0)
+                return to_string(d+1)+" 0 0 "+to_string(before)+" "+to_string(after);
+            if (!status) {
+                before = l;
+                after = r;
+                break;
+            }
+            ++d;
+        }
+        return to_string(d)+" "+to_string(v.size())+" "+to_string(hits())
+               +" "+to_string(before)+" "+to_string(after);
+    }
+};
+
+// Open intervals used for the short-period palindrome test. Here time
+// zero is the anchor, with an optional palindrome test. The last vertex has no outgoing edge.
+struct Open {
+    int first, last, phase;
+    bool marked;
+    string bits;
+    vector<Prefix> state;
+    List begin;
+    U at(int t) const { return begin[t-first]; }
+    Open(const string &w, int p, int a, int b, bool mark) :
+        first(a), last(b), phase(p), marked(mark), bits(w), state(b-a+1), begin(b-a+2) {
+        for (int i = 0; i < int(begin.size()); ++i)
+            begin[i] = i;
+        for (int t = a; t < b; ++t)
+            state[t-a].next[gain(t)] = t-a+1;
+    }
+    bool gain(int t) const {
+        int n = bits.size();
+        return bits[((t+phase)%n+n)%n]=='1';
+    }
+    bool step(int col, int lo, int hi) {
+        require(first <= lo && lo <= 0 && 1 <= hi && hi <= last, "window expanded");
+        List keep(state.size(), col == 1 ? all-1 : all), temp(state.size());
+        for (bool backward : {true,false}) {
+            for (int k = 0; k < last-first; ++k) {
+                int t = backward ? last-1-k : first+k;
+                bool gain_here = gain(t);
+                auto &rules = marked && t == 0 ? equal_digits : law;
+                for (U i = at(t); i < at(t+1); ++i) {
+                    auto &a = state[i];
+                    int h = gain_here ? a.last : 10;
+                    for (int u : {1,0}) {
+                        U j = a.next[u];
+                        if (j == sentinel)
+                            continue;
+                        if (backward)
+                            temp[i] |= rules.pre[h][a.low][u](keep[j]);
+                        else
+                            temp[j] |= rules.post[h][a.low][u](keep[i]);
+                    }
+                }
+                int row = t+!backward;
+                U live = 0;
+                for (U i = at(row); i < at(row+1); ++i) {
+                    keep[i] &= temp[i];
+                    live |= keep[i];
+                    temp[i] = 0;
+                }
+                if (!live)
+                    return false;
+            }
+        }
+        List split;
+        uint64_t n = 0;
+        for (int t = lo; t <= hi; ++t) {
+            split.push_back(n);
+            for (U i = at(t); i < at(t+1); ++i) {
+                temp[i] = U(n);
+                n += popcount(keep[i]);
+            }
+            require(n < 100000000, "window too large");
+        }
+        split.push_back(n);
+        vector<Prefix> fresh(n);
+        for (int t = lo; t < hi; ++t) {
+            bool grow = gain(t);
+            for (U i = at(t); i < at(t+1); ++i) {
+                auto &a = state[i];
+                U id = temp[i];
+                for (U live=keep[i]; live;) {
+                    U q = countr_zero(live);
+                    live &= live-1;
+                    auto &b = fresh[id++];
+                    b.low = (q+a.low)/10;
+                    b.last = q%10;
+                    for (U carry : {1u,0u}) {
+                        U u = (q+carry)/10, j = a.next[u];
+                        if (j == sentinel)
+                            continue;
+                        int h = grow ? (a.last+u)%10 : (q+carry)%10;
+                        int l = (q+a.low)%10;
+                        if ((col == 1 && h == 0) || (marked && !t && h != l))
+                            continue;
+                        if (keep[j] >> (h+l) & 1)
+                            b.next[carry] = temp[j]+popcount(keep[j]&((1u<<(h+l))-1));
+                    }
+                    require(b.next[0] != sentinel || b.next[1] != sentinel,"no continuation");
+                }
+            }
+        }
+        state.swap(fresh);
+        begin.swap(split);
+        first = lo;
+        last = hi;
+        return true;
+    }
+};
+
+void windows(bool marked) {
+    string w;
+    while (cin >> w) {
+        int p, a, b, depth;
+        require(w.size() <= 53 && w.find_first_not_of("01")==string::npos, "word");
+        require(bool(cin >> p >> a >> b >> depth) && 0 <= p && p < int(w.size())
+                && -30000 <= a && a <= 0 && 1 <= b && b <= 30000
+                && 0 <= depth && depth <= 500, "window parameters");
+        Open test(w,p,a,b,marked);
+        cout << w << ' ' << p;
+        for (int j = 1; j <= depth; ++j) {
+            int l, r;
+            require(bool(cin >> l >> r) && test.step(j,l,r), "unexpected empty window");
+            cout << ' ' << test.state.size();
+        }
+        require(!test.step(depth+1,0,1), "mark survived");
+        cout << " empty\n";
+    }
+    require(cin.eof(), "incomplete window");
+}
+} // namespace
+
+int main(int argc, char **argv) {
+    try {
+        if (argc == 2 && string(argv[1]) == "spacing") {
+            string w = "0001";
+            Verifier(w).spacing();
+        } else if (argc == 2 && string(argv[1]) == "windows") {
+            windows(true);
+        } else if (argc == 2 && string(argv[1]) == "runs") {
+            windows(false);
+        } else if (argc == 3 && string(argv[1]) == "list") {
+            int limit = stoi(argv[2]);
+            require(limit > 0 && limit <= 53, "bad length");
+            Words().list(limit);
+        } else {
+            require(argc == 4 && string(argv[1]) == "check", "list PERIOD or check CAP THREADS");
+            int limit = stoi(argv[2]), threads = stoi(argv[3]);
+            require(limit >= 100 && limit <= 60000000 && threads > 0 && threads <= 64, "bad limits");
+            vector<string> job;
+            string s;
+            while (cin >> s) {
+                require(s.size() <= 53 && s.find_first_not_of("01") == string::npos, "bad word");
+                job.push_back(s);
+            }
+            vector<string> results(job.size());
+#pragma omp parallel for schedule(dynamic,1) num_threads(threads)
+            for (size_t i = 0; i < job.size(); ++i)
+                results[i] = Verifier(job[i]).check(limit);
+            for (size_t i = 0; i < job.size(); ++i)
+                cout << job[i] << ' ' << results[i] << '\n';
+        }
+        if (!cout)
+            return 1;
+    } catch (const exception &e) {
+        cerr << e.what() << '\n';
+        return 1;
+    }
+}

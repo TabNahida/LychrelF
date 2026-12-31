@@ -147,19 +147,21 @@ struct History {
 };
 struct Window {
   int start;
+  bool marked;
   vector<Row> data;
   int end() const { return start + int(data.size()) - 1; }
   Row &at(int t) { return data[t - start]; }
-  Window(int a, int b) : start(a), data(b - a + 1) {}
+  Window(int a, int b, bool mark) : start(a), marked(mark), data(b - a + 1) {}
   void seed(const string &w, int p) {
+    int period = int(w.size());
     for (int t = start; t < end(); t++) {
-      int i = ((p + t) % 53 + 53) % 53;
+      int i = ((p + t) % period + period) % period;
       at(t).arcs.emplace_back(0, 0, id(w[i] == '0' ? 1 : 10, 0, 0));
     }
   }
   void forward(int f, const Masks &limit) {
     for (int t = start; t < end(); t++) {
-      const auto &r = tables[f + (t == 0)];
+      const auto &r = tables[f + (marked && t == 0)];
       auto &u = at(t).left;
       if (t == 0 && !limit.empty())
         for (size_t i = 0; i < u.size(); i++)
@@ -174,7 +176,7 @@ struct Window {
   }
   void backward(int f, const Masks &limit) {
     for (int t = end(); t-- > start;) {
-      const auto &r = tables[f + (t == 0)];
+      const auto &r = tables[f + (marked && t == 0)];
       auto &u = at(t).right;
       const auto &v = at(t + 1).right;
       for (auto arc : at(t).arcs) {
@@ -190,7 +192,7 @@ struct Window {
   // Build the new incidence relation by testing supported pairs against
   // bit sets. Each set bit names one output, with one new gate.
   void emit(int t, Window &next, int f) {
-    const auto &r = tables[f + (t == 0)];
+    const auto &r = tables[f + (marked && t == 0)];
     const Row &a = at(t), &b = at(t + 1);
     vector<Arc> &out = next.at(t).arcs;
     for (auto arc : a.arcs) {
@@ -237,7 +239,7 @@ struct Window {
       any |= bool(at(0).left[i] & at(0).right[i]);
     if (!any)
       return false;
-    Window next(lo, hi);
+    Window next(lo, hi, marked);
 // Reuse the right pass for individual row prefix offsets.
 #pragma omp parallel for schedule(dynamic, 1)
     for (int t = lo; t <= hi; t++) {
@@ -281,13 +283,13 @@ struct Window {
   }
 };
 
-void replay(const string &w, int p) {
+void replay(const string &w, int p, bool marked) {
   int count = read_number();
-  require(p >= 0 && p < 53 && count >= 1 && count <= 1000,
+  require(p >= 0 && p < int(w.size()) && count >= 1 && count <= 1000,
           "invalid phase or round count");
   History h;
   h.enabled = count > 1;
-  require(!h.enabled || w[p] == '0', "feedback on a growing step");
+  require(!h.enabled || (marked && w[p] == '0'), "feedback on a growing step");
   for (int r = 0; r < count; r++) {
     int a = read_number(), b = read_number(), depth = read_number(),
         k = read_number();
@@ -296,7 +298,7 @@ void replay(const string &w, int p) {
             "invalid interval");
     require((r + 1 == count) ? (k == 0) : (k >= 1 && k <= depth),
             "invalid round");
-    Window g(a, b);
+    Window g(a, b, marked);
     g.seed(w, p);
     h.live = {""};
     for (int j = 1; j <= depth; j++) {
@@ -318,15 +320,16 @@ int main(int argc, char **argv) try {
     show();
     return 0;
   }
-  require(argc == 1, "expected a plan on standard input");
+  bool marked = argc == 1;
+  require(marked || (argc == 2 && string(argv[1]) == "runs"), "expected a plan on standard input");
   string w;
   cin >> w;
-  require(w.size() == 53 && w.find_first_not_of("01") == string::npos,
+  require(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos,
           "bad growth word");
   int n = read_number();
-  require(n >= 1 && n <= 53, "expected 1..53 phase plans");
+  require(n >= 1 && n <= int(w.size()), "invalid number of phase plans");
   for (int i = 0; i < n; i++)
-    replay(w, read_number());
+    replay(w, read_number(), marked);
   string rest;
   require(!(cin >> rest), "trailing data");
   return 0;
