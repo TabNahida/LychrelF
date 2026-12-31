@@ -4,6 +4,7 @@
 #include "decimal_layers.hpp"
 
 #include <iostream>
+#include <map>
 #include <string>
 #include <unordered_map>
 
@@ -191,7 +192,117 @@ struct Node {
     }
 };
 
+// Bound the possible past and future of a rejected prefix. Keep two
+// ports per extended prefix, and one for a leaf. A true addition goes
+// up the tree, across a unit edge at its first rejection, then down.
+// The single shared vertex 0 represents all fully retained leaves.
+// See docs/decimal-templates.md.
+struct Context {
+    struct Vertex {
+        Id first = missing, degree = 0;
+        uint16_t past = 0, future = 0;
+    };
+    struct Link { Id key, next; };
+    using Ports = array<Id,2>;
+    vector<Vertex> graph{Vertex{}};
+    vector<Link> links;
+    vector<Ports> parents;
+    int remaining;
+
+    explicit Context(int depth) : remaining(depth) {}
+
+    Id make() {
+        graph.emplace_back();
+        return Id(graph.size()-1);
+    }
+    void add(Id a, Id b, Id weight) {
+        links.push_back({2*b+weight,graph[a].first});
+        graph[a].first = Id(links.size()-1);
+        ++graph[b].degree;
+    }
+    void append(const vector<Node> &nodes, const Set &ok, bool first) {
+        Id n = Id(nodes.size());
+        check(remaining > 0 && (first || parents.size() == n), "score layer");
+        check(graph.size()+38ull*n < 150000000 && links.size()+114ull*n < 900000000,
+              "score budget");
+        --remaining;
+        vector<Ports> cellsAt, next;
+        cellsAt.reserve(19*n);
+        graph.reserve(graph.size()+23*n);
+        links.reserve(links.size()+64*n);
+        for (Id i = 0; i < n; ++i) {
+            for (Id q = 0; q < 19; ++q) {
+                Id a = 0, b = 0;
+                if (!(ok[i] >> q & 1))
+                    a = b = make();
+                else if (remaining) {
+                    a = make();
+                    b = make();
+                    next.push_back({a,b});
+                }
+                cellsAt.push_back({a,b});
+                if (!first) {
+                    add(parents[i][0],a,0);
+                    add(b,parents[i][1],0);
+                }
+            }
+        }
+        for (Id i = 0; i < n; ++i)
+            for (int j = 0; j < nodes[i].n; ++j) {
+                Id k = nodes[i].gate[j] & (mark-1), v = nodes[i].to[j];
+                for (auto [q,r,unused] : rule.moves[k]) {
+                    if (first && (!q || r <= q%10))
+                        continue;
+                    if (!((ok[i] >> q) & (ok[v] >> r) & 1))
+                        add(cellsAt[19*i+q][1],cellsAt[19*v+r][0],1);
+                }
+            }
+        parents.swap(next);
+    }
+
+    // Topological order away from the shared vertex, which saturates
+    // both bounds. The independent reader checks every inequality.
+    void write() {
+        check(!remaining, "incomplete score graph");
+        Set order;
+        order.reserve(graph.size());
+        for (Id i = 0; i < graph.size(); ++i)
+            if (!graph[i].degree)
+                order.push_back(i);
+        graph[0].past = graph[0].future = 65535;
+        auto raise = [](uint16_t &v, uint16_t u, Id bit) {
+            v = max(v,uint16_t(min(65535u,u+bit)));
+        };
+        for (size_t h = 0; h < order.size(); ++h) {
+            auto &a = graph[order[h]];
+            for (Id j = a.first; j != missing; j = links[j].next) {
+                Id key = links[j].key;
+                auto &b = graph[key/2];
+                raise(b.past,a.past,key%2);
+                if (--b.degree == 0)
+                    order.push_back(key/2);
+            }
+        }
+        check(order.size() == graph.size(),"cyclic score graph");
+        for (size_t h = order.size(); h-- > 0;) {
+            auto &a = graph[order[h]];
+            for (Id j = a.first; j != missing; j = links[j].next) {
+                Id key = links[j].key;
+                raise(a.future,graph[key/2].future,key%2);
+            }
+        }
+        for (auto &v : graph)
+            for (unsigned x : {v.past,v.future}) {
+                cout.put(char(x&255));
+                cout.put(char(x>>8));
+            }
+        cout.flush();
+        check(bool(cout),"score write");
+    }
+};
+
 struct Cycle {
+    Context *context = nullptr;
     int period;
     uint64_t left = 0, right = 0;
     vector<Node> nodes;
@@ -312,7 +423,7 @@ struct Cycle {
 
     // Return zero for an empty layer, one for a completed extension,
     // and two for an unexamined layer beyond the memory limit.
-    int extend(bool outer, Id budget) {
+    int extend(bool outer, Id budget, Set *codes = nullptr, bool append = false) {
         Id n = nodes.size();
         Set ok(n,all_sums), start(n);
         if (!prune(ok,start,outer,true) || !prune(ok,start,outer,false))
@@ -324,12 +435,17 @@ struct Cycle {
         }
         if (count > budget)
             return 2;
+        if (context)
+            context->append(nodes,ok,outer);
+        Set updated(codes ? count : 0);
         vector<Node> out(count);
         for (Id i = 0; i < n; ++i) {
             auto &a = nodes[i];
             Id id = start[i];
             for (Id s = ok[i]; s; s &= s-1, ++id) {
                 Id q = countr_zero(s);
+                if (codes)
+                    updated[id] = append ? 19*(*codes)[i]+q : (*codes)[i];
                 for (int j = 0; j < a.n; ++j) {
                     Id k = a.gate[j] & (mark-1), v = a.to[j];
                     for (auto [unused,r,b] : cells.options[k][q]) {
@@ -349,7 +465,10 @@ struct Cycle {
             offset[i] = start[offset[i]];
         offset[period] = count;
         nodes.swap(out);
-        if (block)
+        if (codes)
+            codes->swap(updated);
+        // Score and projection modes use the very same unfiltered graph.
+        if (block || context || codes)
             return 1;
         ++left; // sift needs the incoming edge of each tested source
         return sift() ? 1 : 0;
@@ -389,6 +508,62 @@ struct Cycle {
         return true;
     }
 
+
+
+    // Project only the first k sums. If history is set, the last tested
+    // vertex must be the source of a marked edge. Take its reverse closure.
+    void prefixes(int k, int depth, bool history) {
+        Set code(period);
+        for (int j = 0; j < depth; ++j)
+            check(extend(!j, 15000000, &code, j<k) == 1, "incomplete prefix graph");
+        Id n = nodes.size();
+        vector<uint8_t> allowed(n,!history);
+        if (history) {
+            Set heads(n,missing), sources, links, queue;
+            for (Id i = 0; i < n; ++i) {
+                const auto &a = nodes[i];
+                for (int j = 0; j < a.n; ++j) {
+                    Id v = a.to[j];
+                    sources.push_back(i);
+                    links.push_back(heads[v]);
+                    heads[v] = sources.size()-1;
+                    if ((a.gate[j]&mark) && !allowed[i]) {
+                        allowed[i] = 1;
+                        queue.push_back(i);
+                    }
+                }
+            }
+            for (size_t j = 0; j < queue.size(); ++j)
+                for (Id e = heads[queue[j]]; e != missing; e = links[e]) {
+                    Id u = sources[e];
+                    if (!allowed[u]) {
+                        allowed[u] = 1;
+                        queue.push_back(u);
+                    }
+                }
+        }
+        // A mark is counted at its source. The edge on which the visit
+        // itself occurs need not lead to another visit.
+        cout << n << ' ' << left << ' ' << right << '\n';
+        for (int t = 0; t < period; ++t) {
+            map<array<Id,2>,Id> tally;
+            for (Id i = offset[t]; i < offset[t+1]; ++i) {
+                if (!allowed[i])
+                    continue;
+                Id q = code[i];
+                ++tally[{q,0}];
+                const auto &a = nodes[i];
+                for (int j = 0; j < a.n; ++j) {
+                    if (a.gate[j]&mark)
+                        ++tally[{q,1}];
+                    if (allowed[a.to[j]])
+                        ++tally[{q,code[a.to[j]]+2}];
+                }
+            }
+            for (const auto &[pair,value] : tally)
+                cout << t << ' ' << pair[0] << ' ' << pair[1] << ' ' << value << '\n';
+        }
+    }
 
     // Explore all possible distances from a marked edge to a later one.
     // At depth 13 only one residue modulo 12 survives for 0001.
@@ -448,6 +623,25 @@ int main(int argc, char **argv) {
     try {
         if (argc == 2 && string(argv[1]) == "spacing") {
             Cycle("0001").spacing();
+        } else if (argc == 4 && string(argv[1]) == "scores") {
+            string w = argv[2];
+            int depth = stoi(argv[3]);
+            check(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos &&
+                  1 <= depth && depth <= 64, "bad score parameters");
+            ios::sync_with_stdio(false);
+            Context proof(depth);
+            Cycle g(w);
+            g.context = &proof;
+            for (int i = 0; i < depth; ++i)
+                check(g.extend(!i,15000000) == 1,"incomplete score layer");
+            proof.write();
+        } else if (argc == 6 && string(argv[1]) == "prefixes") {
+            string w = argv[2], policy = argv[5];
+            int k = stoi(argv[3]), depth = stoi(argv[4]);
+            check(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos &&
+                  1 <= k && k <= 7 && k <= depth && depth <= 64 &&
+                  (policy == "all" || policy == "before"), "bad prefix arguments");
+            Cycle(w).prefixes(k,depth,policy == "before");
         } else if (argc == 2 && string(argv[1]) == "insert") {
             string s;
             int cut, block;

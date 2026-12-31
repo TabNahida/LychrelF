@@ -299,11 +299,12 @@ struct Window {
   }
 };
 
-void replay(const string &w, int p, vector<int> marks, bool anchors) {
+void replay(const string &w, int p, vector<int> marks, bool anchors, bool shape) {
   int count = read_number();
   require(p >= 0 && p < int(w.size()) && count >= 1 && count <= 1000,
           "invalid phase or round count");
   History history[2];
+  require(!shape || (count == 1 && w[p] == '0'), "shape needs a flat mark");
   require(count == 1 || (!marks.empty() && w[p] == '0'), "feedback on a growing step");
   // The two rows have the same phase. Recentring moves all times,
   // never the absolute identities of the two sets of prefixes.
@@ -314,7 +315,7 @@ void replay(const string &w, int p, vector<int> marks, bool anchors) {
     int side = anchors ? read_number() : 0;
     require(side == 0 || side == 1, "bad anchor");
     History &h = history[side];
-    h.enabled = count > 1;
+    h.enabled = shape || count > 1;
     History *peer = anchors ? &history[1 - side] : nullptr;
     if (anchors) {
       marks[1] = side ? -gap : gap;
@@ -325,7 +326,7 @@ void replay(const string &w, int p, vector<int> marks, bool anchors) {
     require(-30000 <= a && a <= 0 && 1 <= b && b <= 30000 && depth >= 0 &&
                 depth <= 500,
             "invalid interval");
-    require((r + 1 == count) ? (k == 0) : (k >= 1 && k <= depth),
+    require((r + 1 == count && !shape) ? (k == 0) : (k >= 1 && k <= depth),
             "invalid round");
     for (int t : marks)
       require(a <= t && t < b, "mark outside window");
@@ -357,7 +358,8 @@ int main(int argc, char **argv) try {
   bool pair = argc == 3 && string(argv[1]) == "pair";
   bool multiple = argc >= 3 && string(argv[1]) == "marks";
   bool anchors = argc == 3 && string(argv[1]) == "anchors";
-  if (argc == 1 || pair || multiple || anchors) {
+  bool shape = argc == 2 && string(argv[1]) == "shape";
+  if (argc == 1 || pair || multiple || anchors || shape) {
     marks.push_back(0);
     for (int i = 2; i < argc; ++i) {
       size_t used = 0;
@@ -376,7 +378,7 @@ int main(int argc, char **argv) try {
   int n = read_number();
   require(n >= 1 && n <= int(w.size()), "invalid number of phase plans");
   for (int i = 0; i < n; i++)
-    replay(w, read_number(), marks, anchors);
+    replay(w, read_number(), marks, anchors, shape);
   string rest;
   require(!(cin >> rest), "trailing data");
   return 0;

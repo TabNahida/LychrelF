@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <deque>
 #include <iostream>
+#include <map>
 #include <limits>
 #include <stdexcept>
 #include <string>
@@ -186,7 +187,104 @@ struct Prefix {
     uint8_t low = 0, last = 0;
 };
 
+// Each score bounds the available past and future of a partial
+// trajectory, clipped at 65535. No deletion ranks or topological sort
+// from the generator are used here. Validate every transfer instead.
+struct ScoreReader {
+    struct Point { U past, future; };
+    struct Range { Point entry, exit; };
+    int k, depth, left, right, layer = 0;
+    uint64_t read = 0, moves = 0;
+    vector<Range> bounds;
+    map<array<U,2>,U> counts;
+    Point point() {
+        unsigned char bytes[4];
+        require(bool(cin.read(reinterpret_cast<char*>(bytes),4)),"short score file");
+        ++read;
+        return {bytes[0]+256u*bytes[1],bytes[2]+256u*bytes[3]};
+    }
+    ScoreReader(int k, int depth, int l, int r) :
+        k(k), depth(depth), left(l), right(r) {
+        Point terminal = point();
+        require(terminal.past == 65535 && terminal.future == 65535,"terminal scores");
+    }
+    static void transfer(Point a, Point b, U weight) {
+        require(b.past >= min(65535u,a.past+weight) &&
+                a.future >= min(65535u,b.future+weight),"bad score inequality");
+    }
+    void check_layer(const string &word, const vector<Prefix> &v, const List &base,
+                     const List &keep, const List &codes, U place, U size) {
+        ++layer;
+        require((layer == 1 || v.size() == bounds.size()) && v.size() <= 4000000,
+                "score shape");
+        vector<Range> cases(19*v.size()), next(size);
+        U end = 0;
+        for (U t = 0; t < word.size(); ++t) {
+            for (U i = base[t]; i < base[t+1]; ++i)
+                end += popcount(keep[i]);
+            // The ordinary verifier numbers every phase in decreasing
+            // lexicographic order. Read the proof in the opposite order.
+            U id = end;
+            for (U i = base[t+1]; i-- > base[t];) {
+                for (U q = 0; q < 19; ++q) {
+                    bool active = keep[i] >> q & 1;
+                    bool leaf = !active || layer == depth;
+                    Range &u = cases[19*i+q];
+                    if (active && leaf)
+                        u = {{65535,65535},{65535,65535}};
+                    else {
+                        u.entry = point();
+                        u.exit = leaf ? u.entry : point();
+                    }
+                    if (active)
+                        next[--id] = u;
+                    if (layer > 1) {
+                        transfer(bounds[i].entry,u.entry,0);
+                        transfer(u.exit,bounds[i].exit,0);
+                    }
+                    if (leaf && u.entry.past >= U(left) && u.entry.future >= U(right)) {
+                        require(layer >= k,"unresolved short prefix");
+                        U key = codes[i]+place*q, a = 0;
+                        for (int s = 0; s < k; ++s) {
+                            a = 19*a + key%19;
+                            key /= 19;
+                        }
+                        ++counts[{t,a}];
+                    }
+                }
+            }
+        }
+        for (U t = 0; t < word.size(); ++t) {
+            bool grow = word[t] == '1';
+            for (U i = base[t]; i < base[t+1]; ++i) {
+                const auto &a = v[i];
+                for (U q = layer == 1; q < 19; ++q)
+                    for (U bit : {1u,0u}) {
+                        U c = (q+bit)/10, to = a.next[c];
+                        if (to == sentinel)
+                            continue;
+                        U j = to&~flag;
+                        U h = grow ? (a.last+c)%10 : (q+bit)%10;
+                        U r = h+(q+a.low)%10;
+                        if ((layer == 1 && !h) || (keep[i] >> q & keep[j] >> r & 1))
+                            continue;
+                        ++moves;
+                        transfer(cases[19*i+q].exit,cases[19*j+r].entry,1);
+                    }
+            }
+        }
+        bounds.swap(next);
+    }
+    void finish() {
+        require(cin.peek() == char_traits<char>::eof() && cin.eof(), "extra score data");
+        cout << read << ' ' << moves << ' ' << bounds.size() << '\n';
+        for (auto &[key,n] : counts)
+            cout << key[0] << ' ' << key[1] << ' ' << n << '\n';
+    }
+};
+
 struct Verifier {
+    ScoreReader *proof = nullptr;
     int p;
     const string &word;
     List base;
@@ -305,7 +403,7 @@ struct Verifier {
         return true;
     }
 
-    int grow(bool first, U cap) {
+    int grow(bool first, U cap, List *labels = nullptr, U place = 0) {
         List keep(v.size(),first ? all-1 : all), start(v.size());
         if (!restrict_rows(keep,start,true) || !restrict_rows(keep,start,false))
             return -1;
@@ -316,6 +414,9 @@ struct Verifier {
         }
         if (n > cap)
             return 0;
+        if (proof)
+            proof->check_layer(word,v,base,keep,*labels,place,n);
+        List updated(labels ? n : 0);
         vector<Prefix> more(n);
         List split(p+1);
         for (int t = 0; t < p; ++t) {
@@ -327,6 +428,8 @@ struct Verifier {
                 for (U bits = keep[i]; bits;) {
                     U q = bit_width(bits)-1;
                     bits ^= U(1)<<q;
+                    if (labels)
+                        updated[z] = (*labels)[i] + place*q;
                     auto &b = more[z++];
                     b.low = (q+a.low)/10;
                     b.last = q%10;
@@ -350,7 +453,10 @@ struct Verifier {
         }
         base.swap(split);
         v.swap(more);
-        if (block)
+        if (labels)
+            labels->swap(updated);
+        // Scores are attached to the graph before the two-step carry filter.
+        if (block || proof || labels)
             return 1;
         ++before;
         if (!sift())
@@ -387,6 +493,67 @@ struct Verifier {
         return true;
     }
 
+
+
+    // Record the outer sums least significant first. The independent
+    // projection computes reachability by sweeps in descending time order.
+    void prefixes(int k, int depth, bool history) {
+        List label(p);
+        U place = 1;
+        for (int d = 1; d <= depth; ++d) {
+            require(grow(d==1,15000000,&label, d<=k ? place : 0)==1, "incomplete prefix graph");
+            if (d <= k)
+                place *= 19;
+        }
+        auto unpack = [k](U code) {
+            U q = 0;
+            for (int j = 0; j < k; ++j) {
+                q = 19*q + code%19;
+                code /= 19;
+            }
+            return q;
+        };
+        vector<uint8_t> seen(v.size(),!history);
+        bool changed = history;
+        while (changed) {
+            changed = false;
+            for (int t = p-1; t >= 0; --t) {
+                for (U i = base[t]; i < base[t+1]; ++i) {
+                    if (seen[i])
+                        continue;
+                    for (U u : v[i].next)
+                        if (u != sentinel && ((u&flag) || seen[u&~flag])) {
+                            seen[i] = 1;
+                            changed = true;
+                            break;
+                        }
+                }
+            }
+        }
+        cout << v.size() << ' ' << before << ' ' << after << '\n';
+        map<array<U,3>,U> counts;
+        for (int t = 0; t < p; ++t) {
+            for (U i = base[t]; i < base[t+1]; ++i) {
+                if (!seen[i])
+                    continue;
+                U s = unpack(label[i]);
+                ++counts[{U(t),s,0}];
+                // When a new high digit is delayed, both choices at the
+                // inner boundary can give the same output prefix.
+                for (int h = 0; h < 2; ++h) {
+                    U u = v[i].next[h];
+                    if (u == sentinel || (h && u == v[i].next[0]))
+                        continue;
+                    if (u&flag)
+                        ++counts[{U(t),s,1}];
+                    if (seen[u&~flag])
+                        ++counts[{U(t),s,2+unpack(label[u&~flag])}];
+                }
+            }
+        }
+        for (const auto &[idx,total] : counts)
+            cout << idx[0] << ' ' << idx[1] << ' ' << idx[2] << ' ' << total << '\n';
+    }
 
     // Reverse breadth-first traversal. Start at the sources of marks,
     // measuring zero steps there. A previous mark costs one more step
@@ -682,7 +849,7 @@ void windows(bool marked, int gap = 0) {
 
 // Like the single-window audit, with the option of replaying earlier
 // layers from the original interval under a proved prefix restriction.
-void feedback(vector<int> marks, bool anchors) {
+void feedback(vector<int> marks, bool anchors, bool shape = false) {
     string w;
     int count;
     require(bool(cin >> w >> count) && count > 0 && count <= 1024 && w.size() <= 1024 &&
@@ -691,6 +858,7 @@ void feedback(vector<int> marks, bool anchors) {
         int p, rounds;
         require(bool(cin >> p >> rounds) && p >= 0 && p < int(w.size()) && w[p] == '0' &&
                 rounds > 0 && rounds <= 1000, "feedback phase");
+        require(!shape || rounds == 1, "shape takes one round");
         int distance = anchors ? marks.at(1) : 0;
         require(!anchors || (distance > 0 && distance % int(w.size()) == 0),
                 "wrong anchor phase");
@@ -708,7 +876,7 @@ void feedback(vector<int> marks, bool anchors) {
             }
             int a, b, depth, k;
             require(bool(cin >> a >> b >> depth >> k) && -30000 <= a && a <= 0 &&
-                    b >= 1 && b <= 30000 && 0 <= depth && depth <= 500 && (rounds ? k > 0 : k == 0),
+                    b >= 1 && b <= 30000 && 0 <= depth && depth <= 500 && (rounds || shape ? 1 <= k && k <= depth : k == 0),
                     "feedback plan");
             Open test(w,p,a,b,marks);
             prefixes.reset();
@@ -736,6 +904,36 @@ int main(int argc, char **argv) {
         if (argc == 2 && string(argv[1]) == "spacing") {
             string w = "0001";
             Verifier(w).spacing();
+        } else if (argc == 7 && string(argv[1]) == "scores") {
+            string w = argv[2];
+            int k = stoi(argv[3]), depth = stoi(argv[4]);
+            int l = stoi(argv[5]), r = stoi(argv[6]);
+            require(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos &&
+                    1 <= k && k <= 7 && k <= depth && depth <= 64 && 0 <= l && l < 65536 &&
+                    0 <= r && r < 65536, "bad score parameters");
+            ios::sync_with_stdio(false);
+            cin.tie(nullptr);
+            ScoreReader scores(k,depth,l,r);
+            Verifier engine(w);
+            engine.proof = &scores;
+            List labels(w.size());
+            U place = 1;
+            for (int i = 0; i < depth; ++i) {
+                require(engine.grow(!i,15000000,&labels,i<k ? place : 0)==1,
+                        "incomplete score layer");
+                if (i<k)
+                    place *= 19;
+            }
+            scores.finish();
+        } else if (argc == 6 && string(argv[1]) == "prefixes") {
+            string w = argv[2], policy = argv[5];
+            int k = stoi(argv[3]), depth = stoi(argv[4]);
+            require(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos &&
+                  1 <= k && k <= 7 && k <= depth && depth <= 64 &&
+                  (policy == "all" || policy == "before"), "bad prefix arguments");
+            Verifier(w).prefixes(k,depth,policy == "before");
+        } else if (argc == 2 && string(argv[1]) == "shape") {
+            feedback({0},false,true);
         } else if (argc == 2 && string(argv[1]) == "windows") {
             windows(true);
         } else if ((argc >= 2 && string(argv[1]) == "feedback") ||
