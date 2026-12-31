@@ -155,7 +155,7 @@ struct Lift {
         }
         keys = move(result);
     }
-    bool apply(size_t cap, vector<Key> *keys = nullptr) {
+    bool apply(size_t cap, vector<Key> *keys = nullptr, bool anchor = false) {
         if (!pass())
             return false;
         vector<Id> sizes;
@@ -168,7 +168,7 @@ struct Lift {
             check(n > 0, "incomplete temporal path");
             sizes.push_back(n);
         }
-        auto [lo, hi] = keep(sizes, cap, keys != nullptr);
+        auto [lo, hi] = keep(sizes, cap, anchor || keys != nullptr);
         if (col < cone.depth)
             check(lo == 0 && hi == g.length(), "budget too small for reference");
         if (keys)
