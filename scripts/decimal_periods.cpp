@@ -203,12 +203,42 @@ struct Cycle {
         }
         offset[period] = period;
     }
-    uint64_t phases() const {
+
+    // For an insertion test, copy the rows [cut,cut+block) with
+    // successor numbers relative to the next row. The two boundary
+    // masks must agree after EVERY sweep, not just at convergence.
+    int cut = 0, block = 0;
+    void boundary(const Set &ok) const {
+        auto first = offset[cut], end = offset[cut+1];
+        auto other = offset[cut+block];
+        check(end-first == offset[cut+block+1]-other &&
+              equal(ok.begin()+first, ok.begin()+end, ok.begin()+other),
+              "the inserted block does not preserve the sweep");
+    }
+
+    void copies(int start, int length) {
+        check(0 < start && start < period && 0 < length && length < period-start, "bad cut");
+        cut = start;
+        block = length;
+        for (int d = 1; d <= 64; ++d) {
+            auto old = nodes.size();
+            int result = extend(d==1, 10000000);
+            if (result == 0) {
+                cout << d << ' ' << old << '\n';
+                return;
+            }
+            check(result == 1, "insertion check over budget");
+        }
+        throw runtime_error("no contradiction at these depths");
+    }
+    uint64_t phases(bool wide = false) const {
         uint64_t result = 0;
         for (int i = 0; i < period; ++i)
             for (Id j = offset[i]; j < offset[i+1]; ++j) {
                 const Node &v = nodes[j];
                 if ((v.gate[0] | v.gate[1]) & mark) {
+                    if (wide)
+                        return 1;
                     result |= uint64_t(1) << i;
                     break;
                 }
@@ -222,7 +252,9 @@ struct Cycle {
     bool prune(Set &ok, Set &temp, bool outer, bool past) {
         vector<uint64_t> lag(period);
         int t = past ? 0 : period-1;
-        for (int unchanged = 0; unchanged < period;) {
+        int count = 0;
+        bool live = true, stable = true;
+        for (int unchanged = 0; block || unchanged < period;) {
             int u = (t+1)%period;
             for (Id i = offset[t]; i < offset[t+1]; ++i) {
                 auto &a = nodes[i];
@@ -257,7 +289,17 @@ struct Cycle {
             // restriction is new. An unchanged row needs no extra time.
             if (changed)
                 lag[row] = max(lag[row], lag[past ? t : u]+1);
-            if (!remaining) {
+            if (block) {
+                live &= remaining != 0;
+                stable &= !changed;
+                if (++count == period) {
+                    boundary(ok);
+                    if (!live || stable)
+                        return live;
+                    count = 0;
+                    stable = true;
+                }
+            } else if (!remaining) {
                 (past ? left : right) += lag[row];
                 return false;
             }
@@ -307,6 +349,8 @@ struct Cycle {
             offset[i] = start[offset[i]];
         offset[period] = count;
         nodes.swap(out);
+        if (block)
+            return 1;
         ++left; // sift needs the incoming edge of each tested source
         return sift() ? 1 : 0;
     }
@@ -384,17 +428,17 @@ struct Cycle {
              << left << ' ' << right << '\n';
     }
 
-    string test(Id budget) {
+    string test(Id budget, bool wide) {
         for (int j = 0; j < 64; ++j) {
             uint64_t l = left, r = right;
             int state = extend(j == 0, budget);
             if (state == 0)
                 return to_string(j+1)+" 0 0 "+to_string(left)+" "+to_string(right);
             if (state == 2)
-                return to_string(j)+" "+to_string(nodes.size())+" "+to_string(phases())
+                return to_string(j)+" "+to_string(nodes.size())+" "+to_string(phases(wide))
                      +" "+to_string(l)+" "+to_string(r);
         }
-        return "64 "+to_string(nodes.size())+" "+to_string(phases())
+        return "64 "+to_string(nodes.size())+" "+to_string(phases(wide))
                     +" "+to_string(left)+" "+to_string(right);
     }
 };
@@ -404,24 +448,34 @@ int main(int argc, char **argv) {
     try {
         if (argc == 2 && string(argv[1]) == "spacing") {
             Cycle("0001").spacing();
+        } else if (argc == 2 && string(argv[1]) == "insert") {
+            string s;
+            int cut, block;
+            while (cin >> s) {
+                check(s.size() <= 1024 && s.find_first_not_of("01") == string::npos
+                      && bool(cin >> cut >> block), "bad insertion");
+                Cycle(s).copies(cut, block);
+            }
         } else if (argc == 3 && string(argv[1]) == "list") {
             int n = stoi(argv[2]);
             check(n > 0 && n <= 53, "use a maximum period from 1 to 53");
             Four().list(n);
         } else {
-            check(argc == 4 && string(argv[1]) == "check", "list PERIOD or check CAP THREADS");
+            // Long scans need only the existence of a marked phase.
+            bool wide = argc == 4 && string(argv[1]) == "long";
+            check(wide || (argc == 4 && string(argv[1]) == "check"), "bad arguments");
             int cap = stoi(argv[2]), threads = stoi(argv[3]);
             check(cap >= 100 && cap <= 60000000 && threads > 0 && threads <= 64, "bad limits");
             vector<string> words;
             string s;
             while (cin >> s) {
-                check(s.size() <= 53 && s.find_first_not_of("01") == string::npos, "bad word");
+                check(s.size() <= (wide ? 512u : 53u) && s.find_first_not_of("01") == string::npos, "bad word");
                 words.push_back(s);
             }
             vector<string> result(words.size());
 #pragma omp parallel for schedule(dynamic,1) num_threads(threads)
             for (size_t i = 0; i < words.size(); ++i)
-                result[i] = Cycle(words[i]).test(cap);
+                result[i] = Cycle(words[i]).test(cap,wide);
             for (size_t i = 0; i < words.size(); ++i)
                 cout << words[i] << ' ' << result[i] << '\n';
         }

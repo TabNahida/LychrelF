@@ -79,7 +79,7 @@ def small_words(length, limit=SHORT):
 
 
 def one_window(p, a, b, d, cuts):
-    check(0 <= a <= 1_024 and 0 <= b <= 1_024 and 1 <= d <= 100, "run size")
+    check(0 <= a <= 1_024 and 0 <= b <= 1_200 and 1 <= d <= 100, "run size")
     j, l, r = 1, a, b
     segments = []
     for start, u, v in cuts:
@@ -132,8 +132,9 @@ def native(tool, *opts, stdin="", threads=3):
                                             OMP_WAIT_POLICY="PASSIVE", MALLOC_ARENA_MAX="3"))
 
 
-def open_checks(jobs, threads, marked):
-    flags = [] if marked else ["runs"]
+def open_checks(jobs, threads, marked, gap=0):
+    check(gap == 0 or marked and gap > 0, "bad second mark")
+    flags = ["pair", gap] if gap else ([] if marked else ["runs"])
     request, expected = [], []
     for word, tests in jobs.items():
         lines = native("decimal_exclusion", *flags, stdin=exclusion.encode(tests, word), threads=threads)
@@ -150,7 +151,8 @@ def open_checks(jobs, threads, marked):
             check(next(rows).endswith(" empty"), "missing signed exclusion")
             expected.append(" ".join([*counts, "empty"]))
         check(next(rows, None) is None, "trailing window data")
-    out = native(ENGINES[1], "windows" if marked else "runs", stdin="\n".join(request)+"\n")
+    audit = flags if flags else ["windows"]
+    out = native(ENGINES[1], *audit, stdin="\n".join(request)+"\n")
     check(out.splitlines() == expected, "ordinary carries give different layers")
     return len(expected), digest(out)
 

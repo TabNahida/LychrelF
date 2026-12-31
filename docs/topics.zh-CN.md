@@ -2,7 +2,7 @@
 
 [English](topics.md) · **简体中文** · [研究导航](README.zh-CN.md) · [成果与证明](results.zh-CN.md)
 
-这里收录 23 个主题下的 735 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
+这里收录 23 个主题下的 736 篇推导、研究笔记、独立复核和证明附录。每行的两个标题指向同一篇文章的不同语言版本。
 
 第一次阅读可以从[衍生研究的七个问题](related-research.zh-CN.md)入手，或按方法浏览[研究笔记选编](research-notes.zh-CN.md)。[研究历程](research-history.zh-CN.md)按当时的认识保留了阶段性结论。查找已经证明的具体实例，请用[进制索引](bases.zh-CN.md)。
 
@@ -16,7 +16,7 @@
 4. [各进制的具体起点与无穷族](#专题-4--各进制的具体起点与无穷族) (38)
 5. [反向路径与 2 的幂进制](#专题-5--反向路径与-2-的幂进制) (44)
 6. [张量秩与熵](#专题-6--张量秩与熵) (12)
-7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (93)
+7. [周期串、位数增长与周期界](#专题-7--周期串位数增长与周期界) (94)
 8. [单段增长与溢出时序](#专题-8--单段增长与溢出时序) (22)
 9. [符号族与进位方程](#专题-9--符号族与进位方程) (17)
 10. [核心数位串、编码与返回图](#专题-10--核心数位串编码与返回图) (36)
@@ -301,6 +301,7 @@
 | [只看 945 步增位记录就能排除正中的回文](decimal-exclusion.zh-CN.md) | [A 945-step decimal growth record rules out a palindrome at its center](decimal-exclusion.md) |
 | [十进制增位周期普查，最小周期不超过 53](decimal-periods.zh-CN.md) | [Periodic decimal growth through period 53](decimal-periods.md) |
 | [十进制增位达到一半或只差一步时](decimal-deficit.zh-CN.md) | [Decimal growth within one step of the half-rate bound](decimal-deficit.md) |
+| [十进制周期中不增位比增位多两次的情形](decimal-pairs.zh-CN.md) | [Decimal periods with two more flat steps than gains](decimal-pairs.md) |
 | [十进制增位次数与回文次数的最优常数](decimal-trade.zh-CN.md) | [A sharp bound for decimal growth and palindrome visits](decimal-trade.md) |
 | [每隔 53 步重现两轮或三轮，最少要留几位？](decimal-centers.zh-CN.md) | [How much middle is needed for two or three 53-step returns?](decimal-centers.md) |
 | [恰有 3,946 个八位中段在三次相加后会合](decimal-fibre.zh-CN.md) | [Exactly 3,946 eight-digit middles meet after three additions](decimal-fibre.md) |

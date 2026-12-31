@@ -199,13 +199,44 @@ struct Verifier {
             v[i].next[w[i]-'0'] = U((i+1)%p) | flag;
         }
     }
-    uint64_t hits() const {
+
+    // For an insertion test, copy the rows [cut,cut+block) with
+    // successor numbers relative to the next row. The two boundary
+    // masks must agree after EVERY sweep, not just at convergence.
+    int cut = 0, block = 0;
+    void boundary(const List &keep) const {
+        auto first = base[cut], end = base[cut+1];
+        auto other = base[cut+block];
+        require(end-first == base[cut+block+1]-other &&
+              equal(keep.begin()+first, keep.begin()+end, keep.begin()+other),
+              "the inserted block does not preserve the sweep");
+    }
+
+    void copies(int start, int length) {
+        require(0 < start && start < p && 0 < length && length < p-start, "bad cut");
+        cut = start;
+        block = length;
+        for (int d = 1; d <= 64; ++d) {
+            auto old = v.size();
+            int result = grow(d==1, 10000000);
+            if (result == -1) {
+                cout << d << ' ' << old << '\n';
+                return;
+            }
+            require(result == 1, "insertion check over budget");
+        }
+        throw runtime_error("no contradiction at these depths");
+    }
+    uint64_t hits(bool wide = false) const {
         uint64_t mask = 0;
         for (int t = 0; t < p; ++t)
             for (U i = base[t]; i < base[t+1]; ++i)
                 for (U w : v[i].next)
-                    if (w != sentinel && (w&flag))
+                    if (w != sentinel && (w&flag)) {
+                        if (wide)
+                            return 1;
                         mask |= uint64_t(1)<<t;
+                    }
         return mask;
     }
 
@@ -217,6 +248,7 @@ struct Verifier {
         vector<bool> pending(p,true);
         for (int i = 0; i < p; ++i)
             tasks.push_back(future ? p-1-i : i);
+        bool any = true, changed = false;
         while (!tasks.empty()) {
             int t = tasks.front();
             tasks.pop_front();
@@ -245,6 +277,19 @@ struct Verifier {
             if (diff) {
                 int source = future ? (t+1)%p : t;
                 distance[row] = max(distance[row], distance[source]+1);
+            }
+            if (block) {
+                any &= live != 0;
+                changed |= diff != 0;
+                if (tasks.empty()) {
+                    boundary(keep);
+                    if (!any || !changed)
+                        return any;
+                    for (int r = 0; r < p; ++r)
+                        tasks.push_back(future ? p-1-r : r);
+                    changed = false;
+                }
+                continue;
             }
             if (!live) {
                 (future ? after : before) += distance[row];
@@ -305,6 +350,8 @@ struct Verifier {
         }
         base.swap(split);
         v.swap(more);
+        if (block)
+            return 1;
         ++before;
         if (!sift())
             return -1;
@@ -388,7 +435,7 @@ struct Verifier {
              << before << ' ' << after << '\n';
     }
 
-    string check(U cap) {
+    string check(U cap, bool wide) {
         int d = 0;
         while (d < 64) {
             uint64_t l = before, r = after;
@@ -402,7 +449,7 @@ struct Verifier {
             }
             ++d;
         }
-        return to_string(d)+" "+to_string(v.size())+" "+to_string(hits())
+        return to_string(d)+" "+to_string(v.size())+" "+to_string(hits(wide))
                +" "+to_string(before)+" "+to_string(after);
     }
 };
@@ -412,12 +459,13 @@ struct Verifier {
 struct Open {
     int first, last, phase;
     bool marked;
+    int second;
     string bits;
     vector<Prefix> state;
     List begin;
     U at(int t) const { return begin[t-first]; }
-    Open(const string &w, int p, int a, int b, bool mark) :
-        first(a), last(b), phase(p), marked(mark), bits(w), state(b-a+1), begin(b-a+2) {
+    Open(const string &w, int p, int a, int b, bool mark, int extra) :
+        first(a), last(b), phase(p), marked(mark), second(extra), bits(w), state(b-a+1), begin(b-a+2) {
         for (int i = 0; i < int(begin.size()); ++i)
             begin[i] = i;
         for (int t = a; t < b; ++t)
@@ -434,7 +482,7 @@ struct Open {
             for (int k = 0; k < last-first; ++k) {
                 int t = backward ? last-1-k : first+k;
                 bool gain_here = gain(t);
-                auto &rules = marked && t == 0 ? equal_digits : law;
+                auto &rules = marked && (t == 0 || t == second) ? equal_digits : law;
                 for (U i = at(t); i < at(t+1); ++i) {
                     auto &a = state[i];
                     int h = gain_here ? a.last : 10;
@@ -488,7 +536,7 @@ struct Open {
                             continue;
                         int h = grow ? (a.last+u)%10 : (q+carry)%10;
                         int l = (q+a.low)%10;
-                        if ((col == 1 && h == 0) || (marked && !t && h != l))
+                        if ((col == 1 && h == 0) || (marked && (!t || t == second) && h != l))
                             continue;
                         if (keep[j] >> (h+l) & 1)
                             b.next[carry] = temp[j]+popcount(keep[j]&((1u<<(h+l))-1));
@@ -505,15 +553,16 @@ struct Open {
     }
 };
 
-void windows(bool marked) {
+void windows(bool marked, int gap = 0) {
     string w;
     while (cin >> w) {
         int p, a, b, depth;
-        require(w.size() <= (marked ? 53u : 1024u) && w.find_first_not_of("01")==string::npos, "word");
+        require(w.size() <= 1024u && w.find_first_not_of("01")==string::npos, "word");
         require(bool(cin >> p >> a >> b >> depth) && 0 <= p && p < int(w.size())
                 && -30000 <= a && a <= 0 && 1 <= b && b <= 30000
                 && 0 <= depth && depth <= 500, "window parameters");
-        Open test(w,p,a,b,marked);
+        require(gap < b, "second mark outside window");
+        Open test(w,p,a,b,marked,gap);
         cout << w << ' ' << p;
         for (int j = 1; j <= depth; ++j) {
             int l, r;
@@ -534,26 +583,40 @@ int main(int argc, char **argv) {
             Verifier(w).spacing();
         } else if (argc == 2 && string(argv[1]) == "windows") {
             windows(true);
+        } else if (argc == 3 && string(argv[1]) == "pair") {
+            int gap = stoi(argv[2]);
+            require(gap > 0, "bad separation");
+            windows(true,gap);
         } else if (argc == 2 && string(argv[1]) == "runs") {
             windows(false);
+        } else if (argc == 2 && string(argv[1]) == "insert") {
+            string s;
+            int cut, block;
+            while (cin >> s) {
+                require(s.size() <= 1024 && s.find_first_not_of("01") == string::npos
+                      && bool(cin >> cut >> block), "bad insertion");
+                Verifier(s).copies(cut, block);
+            }
         } else if (argc == 3 && string(argv[1]) == "list") {
             int limit = stoi(argv[2]);
             require(limit > 0 && limit <= 53, "bad length");
             Words().list(limit);
         } else {
-            require(argc == 4 && string(argv[1]) == "check", "list PERIOD or check CAP THREADS");
+            // Long scans need only the existence of a marked phase.
+            bool wide = argc == 4 && string(argv[1]) == "long";
+            require(wide || (argc == 4 && string(argv[1]) == "check"), "bad arguments");
             int limit = stoi(argv[2]), threads = stoi(argv[3]);
             require(limit >= 100 && limit <= 60000000 && threads > 0 && threads <= 64, "bad limits");
             vector<string> job;
             string s;
             while (cin >> s) {
-                require(s.size() <= 53 && s.find_first_not_of("01") == string::npos, "bad word");
+                require(s.size() <= (wide ? 512u : 53u) && s.find_first_not_of("01") == string::npos, "bad word");
                 job.push_back(s);
             }
             vector<string> results(job.size());
 #pragma omp parallel for schedule(dynamic,1) num_threads(threads)
             for (size_t i = 0; i < job.size(); ++i)
-                results[i] = Verifier(job[i]).check(limit);
+                results[i] = Verifier(job[i]).check(limit,wide);
             for (size_t i = 0; i < job.size(); ++i)
                 cout << job[i] << ' ' << results[i] << '\n';
         }
