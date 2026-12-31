@@ -509,7 +509,7 @@ void windows(bool marked) {
     string w;
     while (cin >> w) {
         int p, a, b, depth;
-        require(w.size() <= 53 && w.find_first_not_of("01")==string::npos, "word");
+        require(w.size() <= (marked ? 53u : 1024u) && w.find_first_not_of("01")==string::npos, "word");
         require(bool(cin >> p >> a >> b >> depth) && 0 <= p && p < int(w.size())
                 && -30000 <= a && a <= 0 && 1 <= b && b <= 30000
                 && 0 <= depth && depth <= 500, "window parameters");

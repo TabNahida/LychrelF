@@ -324,7 +324,7 @@ int main(int argc, char **argv) try {
   require(marked || (argc == 2 && string(argv[1]) == "runs"), "expected a plan on standard input");
   string w;
   cin >> w;
-  require(!w.empty() && w.size() <= 53 && w.find_first_not_of("01") == string::npos,
+  require(!w.empty() && w.size() <= (marked ? 53u : 1024u) && w.find_first_not_of("01") == string::npos,
           "bad growth word");
   int n = read_number();
   require(n >= 1 && n <= int(w.size()), "invalid number of phase plans");

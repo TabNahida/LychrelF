@@ -79,7 +79,7 @@ def small_words(length, limit=SHORT):
 
 
 def one_window(p, a, b, d, cuts):
-    check(0 <= a <= 500 and 0 <= b <= 500 and 1 <= d <= 100, "run size")
+    check(0 <= a <= 1_024 and 0 <= b <= 1_024 and 1 <= d <= 100, "run size")
     j, l, r = 1, a, b
     segments = []
     for start, u, v in cuts:

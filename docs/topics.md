@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 733 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 734 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (91)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (92)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -300,6 +300,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [A 53-step decimal return with 55,143 matching digits at each end](decimal-53-record.md) | [十进制反转相加 53 步后首尾各重现 55,143 位](decimal-53-record.zh-CN.md) |
 | [A 945-step decimal growth record rules out a palindrome at its center](decimal-exclusion.md) | [只看 945 步增位记录就能排除正中的回文](decimal-exclusion.zh-CN.md) |
 | [Periodic decimal growth through period 53](decimal-periods.md) | [十进制增位周期普查，最小周期不超过 53](decimal-periods.zh-CN.md) |
+| [Decimal growth within one step of the half-rate bound](decimal-deficit.md) | [十进制增位达到一半或只差一步时](decimal-deficit.zh-CN.md) |
 | [How much middle is needed for two or three 53-step returns?](decimal-centers.md) | [每隔 53 步重现两轮或三轮，最少要留几位？](decimal-centers.zh-CN.md) |
 | [Exactly 3,946 eight-digit middles meet after three additions](decimal-fibre.md) | [恰有 3,946 个八位中段在三次相加后会合](decimal-fibre.zh-CN.md) |
 | [Three steps or eleven to the same decimal target?](decimal-history.md) | [同一个十进制目标，往前能追三步还是十一步？](decimal-history.zh-CN.md) |
