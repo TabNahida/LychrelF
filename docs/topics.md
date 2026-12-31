@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 741 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 742 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -16,7 +16,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
-7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (99)
+7. [Periodic words, growth and period bounds](#topic-7--periodic-words-growth-and-period-bounds) (100)
 8. [One growing run and overflow schedules](#topic-8--one-growing-run-and-overflow-schedules) (22)
 9. [Symbolic families and carry equations](#topic-9--symbolic-families-and-carry-equations) (17)
 10. [Core words, coding and return graphs](#topic-10--core-words-coding-and-return-graphs) (36)
@@ -284,6 +284,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [Reading nine decimal growth patterns from three sums](decimal-compass.md) | [三对数位和识别九种十进制增位模式](decimal-compass.zh-CN.md) |
 | [Five possible starts of a decimal palindrome](decimal-templates.md) | [十进制回文的五种可能开头](decimal-templates.zh-CN.md) |
 | [How often must we inspect a decimal orbit?](decimal-sampling.md) | [十进制轨道每隔几步检查一次？](decimal-sampling.zh-CN.md) |
+| [Twelve-step sampling leaves at most one palindrome](decimal-diamonds.md) | [每隔至多十二步抽查，最多漏掉一个回文](decimal-diamonds.zh-CN.md) |
 | [Palindrome visits when decimal width gains alternate](decimal-alternation.md) | [十进制位数交替增长时的回文分布](decimal-alternation.zh-CN.md) |
 | [Why repeating decimal ends do not give a growing return through 47 steps](decimal-circuits.md) | [十进制首尾重现为何在 47 步以内无法形成增长族](decimal-circuits.zh-CN.md) |
 | [A sharp 28-pair test for decimal palindromes](decimal-palindrome.md) | [十进制回文的 28 对精确判据](decimal-palindrome.zh-CN.md) |

@@ -3,6 +3,8 @@
 
 **★ Tab Ye · LychrelF.** Three or four sums of opposite digits can rule out a palindrome between observations. For the 26 starting labels marked ◆ below, a gap of **six additions** is safe. Seven is too many. Lean proves these statements directly about ordinary integers, without assuming that the width changes repeat.
 
+With both endpoints marked ◆, [a second theorem](decimal-diamonds.md) allows gaps of twelve. At most one palindrome can occur in the whole interval, even if it contains many such gaps.
+
 ## 1. Read a label
 
 Write the positive integer in decimal. Add its first and last digits, then its second and penultimate digits, and so on. If necessary continue across the centre, using zeros beyond the full width. Encode 10 to 18 by `A` to `I`. For example, `100119553` gives $(4,5,5,10)$ and the label `455A`. The first row uses only three sums. Every other row uses four. A term is **listed** if its sums give any label in the table.
