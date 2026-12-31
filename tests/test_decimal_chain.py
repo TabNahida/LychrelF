@@ -20,6 +20,13 @@ class ChainInputTests(unittest.TestCase):
         self.assertEqual(sha256(q).hexdigest(),
                          "705749b2ca6f9b500d425a34564d63ed0b787b080c569e6b502e52cd0aa0e76d")
 
+    def test_wide_word(self):
+        q = chain.load_sum_word(wide=True)
+        self.assertEqual(len(q), chain.WIDE_DEPTH)
+        self.assertEqual(chain.split_counts(q), {"2": 7319650, "3": 3617212,
+                                                 "5": 1840122, "7": 895027})
+        self.assertEqual(chain.opposite(chain.representative(q).encode(), len(q)), q)
+
     def test_incomplete(self):
         with self.assertRaises(ValueError):
             chain.representative(b"\1\2\x13")
@@ -36,12 +43,27 @@ class ChainInputTests(unittest.TestCase):
             chain.combine([([34, 32], "1", "BC"), ([32, 28], "0", "BA")])
 
     def test_report(self):
-        data = json.loads(chain.REPORT.read_text())
+        self.check_report(json.loads(chain.REPORT.read_text()), chain.LEGS, chain.DEPTH)
+
+    def test_wide_report(self):
+        data = json.loads(chain.WIDE.read_text())
+        self.check_report(data, chain.WIDE_LEGS, chain.WIDE_DEPTH)
+        self.assertEqual(data["extra_archive"], chain.db.digest(chain.MORE))
+        self.assertEqual(data["sums_sha256"], sha256(chain.load_sum_word(wide=True)).hexdigest())
+        self.assertEqual(data["through"], 150000000)
+        self.assertEqual(data["checked_overlap"], 20461000)
+        self.assertEqual(data["matched_pairs"], 84540)
+        self.assertEqual((data["previously_ambiguous_step"], data["resolved_digits"]),
+                         (120461578, 49858792))
+        self.assertEqual((data["previous_horizon"], data["previous_digits"]),
+                         (120461599, 49858800))
+
+    def check_report(self, data, legs, depth):
         self.assertEqual(data["archive"], chain.db.digest(chain.ARCHIVE))
         self.assertEqual(data["source_sha256"], chain.previous()["first"]["integer_sha256"])
         rows = data["segments"]
-        self.assertEqual(len(rows), chain.LEGS)
-        self.assertEqual(rows[0][0], chain.DEPTH)
+        self.assertEqual(len(rows), legs)
+        self.assertEqual(rows[0][0], depth)
         self.assertEqual(rows[-1][1], data["remaining"])
         for a, b in zip(rows, rows[1:]):
             self.assertEqual(a[1], b[0])

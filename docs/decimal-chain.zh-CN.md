@@ -63,6 +63,26 @@ H(t)+2g(t)\le t-20743998\quad(t\ge V),
 
 这些界仍允许将来出现回文。排除回文的区间是有限的。
 
+## 第二份证书覆盖到 1.5 亿步
+
+回到第 100,000,000 步的整数。在原有 3,750,000 对数位和后面接上[向内的 5,500,000 对](../results/decimal_chain_extra.xz)。最外两对仍为 18 和 17。对任意 $r\ge0$，这恰好指定了
+
+```math
+2^{7319650}3^{3617212}5^{1840122}7^{895027}\,10^r
+```
+
+个长度为 $18500000+r$ 的起点。它们本身都不是回文，**随后 50,000,000 步**也没有回文。[500 段记录](../results/decimal_chain_150m.json)采用与上文相同的重启规则和尾段数量上限，最后仍有 88,240 对已知数位。按每个尾段尝试两种进位前的数量统计，共检查 90,194,579,907 个尾段状态。
+
+两次计算从重启到第 120,461,000 步的增位标志和首次失配位置逐步一致，第 120,000,000 步保留的 84,540 对数位也完全相同。较长证书把 196 轨道在第 120,461,578 步的位数确定为 **49,858,792**。到第 150,000,000 步，比重启时增加 20,697,829 位，达到 **62,086,375 位**。这五千万步内两端最长相同前缀仍为 43 对，仅出现在第 105,958,266 步。
+
+沿用上文记号，取 $U=150000000$。终点的联合势值为 0，频率势值为 33，因此
+
+```math
+H(t)+2g(t)\le t-25827256\quad(t\ge U),
+\qquad
+254H(t)\le\max(0,23(t-U)+781)\quad(t\ge0).
+```
+
 ## 复现
 
 [生成程序](../scripts/decimal_chain.cpp)使用镜像数位和。全数位复算检查每个切口和整份记录，[尾段复核程序](../scripts/audit_decimal_guard.cpp)再按两种可能的进位检查公共前缀。加上 `--tiles 4` 时，两套程序在有重叠的条带内计算，各自检查进入条带的进位。[数位复算程序](../scripts/audit_decimal_chain.cpp)的条带大小和批次长度与生成程序不同。省略这个选项可逐次做全数位相加。
@@ -79,6 +99,9 @@ python3 -I -B scripts/decimal_chain.py
 python3 -I -B scripts/decimal_chain.py --generate build/chain120 --jobs 1 --tiles 4
 python3 -I -B scripts/decimal_chain.py --verify build/chain120 --jobs 2
 python3 -I -B scripts/decimal_continuation.py --chain build/chain120 --verify
+python3 -I -B scripts/decimal_chain.py --wide
+python3 -I -B scripts/decimal_chain.py --wide --generate build/chain150 --jobs 1 --tiles 4
+python3 -I -B scripts/decimal_chain.py --wide --verify build/chain150 --jobs 2
 ```
 
 生成时使用新目录。仅凭归档的数位和就能复核整族起点。若要独立核查与 196 的联系，给[脚本](../scripts/decimal_chain.py)加上 `--endpoint FILE`，文件中单行存放早先计算得到的 41,388,546 位整数。脚本检查长度、SHA-256 和每个归档数位和。完整轨道和大型临时文件只需保留在本地。

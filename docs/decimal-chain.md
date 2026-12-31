@@ -63,6 +63,26 @@ H(t)+2g(t)\le t-20743998\quad(t\ge V),
 
 These bounds allow future palindromes. The exclusion interval itself is finite.
 
+## A second certificate reaches 150 million additions
+
+Return to the integer at step 100,000,000. Append the [next 5,500,000 sums](../results/decimal_chain_extra.xz) to the original 3,750,000. The first two sums are still 18 and 17. For every $r\ge0$ this specifies exactly
+
+```math
+2^{7319650}3^{3617212}5^{1840122}7^{895027}\,10^r
+```
+
+starts of length $18500000+r$. All are nonpalindromes, and they avoid palindromes for **50,000,000 more steps**. The [500 segments](../results/decimal_chain_150m.json) leave 88,240 known pairs. They use the same restart rule and the same cap on tails. The tests include 90,194,579,907 tail states before the two carry choices.
+
+The two computations agree on every growth bit and first mismatch through step 120,461,000 and on the 84,540 retained pairs at step 120,000,000. The longer certificate fixes the width of the 196 orbit at step 120,461,578 as **49,858,792**. By step 150,000,000 the width has grown by 20,697,829 digits since the restart to **62,086,375**. Within these 50 million additions, the longest initial agreement is still 43 pairs, attained only at step 105,958,266.
+
+With the same notation as above, take $U=150000000$. The endpoint prices are 0 for the joint bound and 33 for frequency. Hence
+
+```math
+H(t)+2g(t)\le t-25827256\quad(t\ge U),
+\qquad
+254H(t)\le\max(0,23(t-U)+781)\quad(t\ge0).
+```
+
 ## Reproduction
 
 [The generator](../scripts/decimal_chain.cpp) works with opposite sums. The full-digit replay checks every cut and the entire transcript. The [tail auditor](../scripts/audit_decimal_guard.cpp) then checks the common prefix against both possible carries. With `--tiles 4` the two engines work on overlapping strips with their own checks on carries entering each strip. The [digit replay](../scripts/audit_decimal_chain.cpp) uses a different strip size and batch length. Omit the option to use sequential digit addition.
@@ -79,6 +99,9 @@ python3 -I -B scripts/decimal_chain.py
 python3 -I -B scripts/decimal_chain.py --generate build/chain120 --jobs 1 --tiles 4
 python3 -I -B scripts/decimal_chain.py --verify build/chain120 --jobs 2
 python3 -I -B scripts/decimal_continuation.py --chain build/chain120 --verify
+python3 -I -B scripts/decimal_chain.py --wide
+python3 -I -B scripts/decimal_chain.py --wide --generate build/chain150 --jobs 1 --tiles 4
+python3 -I -B scripts/decimal_chain.py --wide --verify build/chain150 --jobs 2
 ```
 
 Use a fresh directory for generation. The archived sums suffice for a full replay of the family. To check the link to 196 independently, also give [the script](../scripts/decimal_chain.py) `--endpoint FILE`, with the exact 41,388,546-digit integer from the earlier computation on a single line. It checks the length, SHA-256 and every archived sum. Full trajectories and large temporary files are only needed locally.

@@ -29,6 +29,9 @@ ARCHIVE = ROOT/"results/decimal_chain.xz"
 REPORT = ROOT/"results/decimal_chain.json"
 DEPTH = 3_750_000
 STEPS, LEGS, CAP = 100_000, 200, 6144
+MORE = ROOT/"results/decimal_chain_extra.xz"
+WIDE = ROOT/"results/decimal_chain_150m.json"
+WIDE_DEPTH, WIDE_LEGS = 9_250_000, 500
 
 
 def opposite(a, depth):
@@ -50,9 +53,12 @@ def from_endpoint(path, info, depth=DEPTH):
     return opposite(value, depth)
 
 
-def load_sum_word(endpoint=None):
+def load_sum_word(endpoint=None, wide=False):
     data = lzma.decompress(ARCHIVE.read_bytes())
     check(len(data) == DEPTH and data[:2] == bytes((18, 17)) and max(data) <= 18, "sum word")
+    if wide:
+        data += lzma.decompress(MORE.read_bytes())
+        check(len(data) == WIDE_DEPTH and max(data) <= 18, "longer sum word")
     if endpoint:
         check(data == from_endpoint(endpoint, previous()["first"], len(data)), "endpoint sums disagree")
     return data
@@ -215,10 +221,49 @@ def prices(word):
     return dict(sums=list(q), joint=joint, frequency=price)
 
 
-def history(data, results, end):
+
+def overlap(folder, rows, growth, first):
+    """Match the 120M ends and the old continuation before using the new part."""
+    short = json.loads(REPORT.read_text())
+    limit = LEGS*STEPS
+    check(short["additional"] == limit and rows[LEGS-1][1] >= short["remaining"] and
+          orbit.digest(growth[:limit]) == short["growth_sha256"] and
+          orbit.digest(first[:limit+1]) == short["mismatch_sha256"], "120M overlap")
+    leg = Leg(folder, LEGS, STEPS, CAP)
+    check(db.digest(leg.transcript)["sha256"] == rows[LEGS-1][-1] and
+          orbit.digest(boundary(leg, short["remaining"])) == short["final_ends_sha256"],
+          "120M end digits")
+    ext = json.loads((ROOT/"results/decimal_continuation.json").read_text())
+    ref = json.loads((ROOT/"results/decimal_refine.json").read_text())
+    end = limit+ext["first_steps"]
+    check(ext["start"] == short["through"] and ext["start_sha256"] == short["final_ends_sha256"]
+          and ext["start_digits"] == short["digits"] and
+          orbit.digest(growth[limit:end]) == ext["growth_sha256"] and
+          orbit.digest(first[limit:end+1]) == ext["mismatch_sha256"], "continuation mismatch")
+    start = ext["checkpoint"]
+    check(start == short["start"]+end and start == ref["checkpoint"] and
+          ext["sums"] == ref["sums"] and
+          ext["checkpoint_digits"] == short["start_width"]+growth[:end].count("1"),
+          "checkpoint mismatch")
+
+    def digits(t):
+        return ext["checkpoint_digits"]+growth[end:end+t-start].count("1")
+
+    lo, hi = ext["digits_range"]
+    at = digits(ext["through"])
+    check(digits(ext["exact_through"]) == ext["exact_digits"] and lo <= at <= hi and
+          digits(ext["through"]+1) == ext["next_digits"] and
+          ref["through"] == start+ref["guaranteed_steps"] <= short["start"]+len(growth) and
+          first[end:end+ref["guaranteed_steps"]+1].isalpha(), "extension mismatch")
+    return dict(checked_overlap=end, matched_pairs=short["remaining"],
+                previously_ambiguous_step=ext["through"], resolved_digits=at,
+                previous_horizon=ref["through"], previous_digits=digits(ref["through"]))
+
+
+def history(data, results, end, wide=False, folder=None):
     rows, growth, first = combine(results)
-    count = LEGS
-    check(len(data) == rows[0][0] == DEPTH, "starting depth")
+    count = WIDE_LEGS if wide else LEGS
+    check(len(data) == rows[0][0] == (WIDE_DEPTH if wide else DEPTH), "starting depth")
     check(len(rows) == count and len(growth) == count*STEPS and len(first) == len(growth)+1,
           "incomplete chain")
     initial = previous()
@@ -229,6 +274,9 @@ def history(data, results, end):
     through = a["steps"]+len(growth)
     gains = growth.count("1")
     width = a["reference_digits"]+gains
+    if wide:
+        check(folder is not None and json.loads(REPORT.read_text())["source_sha256"] ==
+              a["integer_sha256"], "100M source")
     p = prices(end)
     check(rows[-1][1]*2 == len(end), "final known ends")
     hist = Counter(first)
@@ -249,6 +297,8 @@ def history(data, results, end):
                 fields=["start_pairs", "end_pairs", "reference_digits", "tail_states",
                         "sum_of_lengths", "max_agreement", "cuts_sha256", "transcript_sha256"],
                 segments=list(rows))
+    if wide:
+        summary.update(extra_archive=db.digest(MORE), **overlap(folder, rows, growth, first))
     return summary
 
 
@@ -273,6 +323,7 @@ def main():
     flags = parser.add_mutually_exclusive_group()
     flags.add_argument("--generate", type=Path, metavar="DIR", help="generate all legs and verify")
     flags.add_argument("--verify", type=Path, metavar="DIR", help="replay saved transcripts and cuts")
+    parser.add_argument("--wide", action="store_true", help="use the longer 150-million-step plan")
     parser.add_argument("--tiles", type=int, default=0, help="workers per tiled engine, 0 disables")
     parser.add_argument("--endpoint", type=Path, help="100-millionth integer, one decimal line")
     parser.add_argument("--jobs", type=int, default=3, help="simultaneous full-digit replays")
@@ -282,11 +333,13 @@ def main():
     check(not args.write or (work and args.endpoint), "--write needs full replay with --endpoint")
     check(1 <= args.jobs <= 64 and 0 <= args.tiles <= 32, "jobs or threads")
     controls()
-    data = load_sum_word(args.endpoint)
-    target = REPORT
-    count = LEGS
+    data = load_sum_word(args.endpoint, args.wide)
+    target = WIDE if args.wide else REPORT
+    count = WIDE_LEGS if args.wide else LEGS
     if not work:
         report = json.loads(target.read_text())
+        if args.wide:
+            check(report["extra_archive"] == db.digest(MORE), "extra archive")
         check(report["sums_sha256"] == sha256(data).hexdigest() and
               report["archive"] == db.digest(ARCHIVE) and
               report["split_exponents"] == split_counts(data), "archived input")
@@ -294,7 +347,7 @@ def main():
         return
     results, end = play(work, representative(data), count=count, jobs=args.jobs,
                         generate=bool(args.generate), tiles=args.tiles)
-    report = history(data, results, end)
+    report = history(data, results, end, args.wide, work)
     store(target, report, args.write)
     print("Through", report["through"], "steps,", report["digits"], "digits,",
           report["remaining"], "known pairs.")
