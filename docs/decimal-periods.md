@@ -6,6 +6,8 @@
 
 **For least periods through 13, only three patterns and one phase of each remain possible for arbitrarily late palindromes.** A period of 2, 7 or 12 would already give a decimal Lychrel number on the tail. In particular, this rules out recurring palindromes on the seven-step pattern `0000111`. We have no proof that any positive integer sustains even one of the listed patterns forever.
 
+The deeper tests in Section 5 reduce the list for long runs through period 53 to 651 blocks and rule out least period 32. For shorter periods see also [five possible palindrome prefixes](decimal-templates.md).
+
 ## 1. Short periods on finite intervals
 
 Start at a positive integer, add its digit reversal without leading zeroes and continue through palindromes. Record 1 for a gain of one digit and 0 otherwise. The [least period](decimal-short-period.md) may end in a partial copy. Print the lexicographically first cyclic rotation of a block. Phase 0 is the first bit printed. The phase of a visit is the phase of the addition that **produces** that palindrome.
@@ -69,3 +71,34 @@ python3 -I -B scripts/decimal_periods.py --search --threads 4
 ```
 
 The first command after the builds checks the saved data and the small four-pair enumeration. The second also checks the windows and spacing. The last recomputes the complete census.
+
+## 5. Two deeper passes and the exclusion of period 32
+
+**No 26,114 consecutive decimal additions can have a growth record of least period 32.** Only the following primitive rotation of length 32 survived the first census.
+
+```text
+00001011100010100010101001010001
+```
+
+Extending to 34 pairs empties its graph. The two programs give left and right costs $(8639,7909)$ and $(7924,8758)$. Both sums of costs plus 32 are below 26,114. A shorter block repeated to give a word of length 32 is outside this exclusion.
+
+For a stretch of **at least 36,825 additions** of least period at most 53, the [deeper list](../results/decimal_horizon.txt) leaves **651 blocks** and 1,023 potentially marked phases. Each line has the same five fields as before. The depth cap remains 64. Only candidates surviving the preceding pass are retested. The two carry calculations agree on every surviving vertex count and every mask.
+
+| Vertex budget per layer | Required stretch | Blocks | Zero masks | Possible phases |
+|---:|---:|---:|---:|---:|
+| 7,200,000 | 26,114 | 750 | 316 | 1,408 |
+| 30,000,000 | 36,725 | 678 | 311 | 1,119 |
+| 60,000,000 | 36,825 | 651 | 312 | 1,023 |
+
+Some zero-mask blocks disappear altogether. Among the 651 survivors, 259 already had zero masks in the first list and 53 more have lost every mark. The remaining periods with zero masks on **every** surviving block are 2, 7, 12, 19, 21, 22, 23 and 25. Each would imply a Lychrel number somewhere on the orbit if it were the eventual least period of growth. For length 53 there are 90 survivors, of which 38 have zero masks.
+
+The separate [945-step test](decimal-exclusion.md) removes all seven remaining bits on its own 53-step block. Combining these tests leaves **at most 338 blocks and 1,016 phases** for arbitrarily late palindromes. The same restriction applies to any output with 17,205 earlier and 20,204 later additions under the period assumption. These uniform margins require 37,410 additions. For shorter stretches use the individual margins. The tests do not establish that any surviving block can persist forever.
+
+[Summary by period](../results/decimal_horizon.json) · [Reproduction script](../scripts/decimal_horizon.py)
+
+```sh
+python3 -I -B scripts/decimal_horizon.py
+python3 -I -B scripts/decimal_horizon.py --search --threads 2
+```
+
+The first command checks the saved list and summaries. The second recomputes the two deeper passes with both programs. The calculations in this section are outside Lean.
