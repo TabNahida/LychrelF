@@ -1,11 +1,11 @@
 {
   "toolchain": "leanprover/lean4:v4.35.0",
-  "declarations_checked": 4294,
+  "declarations_checked": 4300,
   "kernel_replay": [
     "leanchecker",
     "nanoda_bin"
   ],
-  "export_sha256": "fcd9297ebd86e5e6b7f0e7ac8527314181a63d25d7c9602e898f72978133ef06",
+  "export_sha256": "bda8583784caeb63c0ed6d776ea662ea9b9468166a294819b8a867f8b55e9941",
   "wrong_proof_rejected_by_both": "DecimalRenewal.five_eighths",
   "statements": [
     "theorem DecimalRenewal.five_eighths :",
@@ -377,9 +377,9 @@
     "formal/CrowdGains.lean": "297ff219f9b1d9ece835471e6de6f1797ecf7a107b7b21c305d7bfac3690dedb",
     "formal/CrowdLedger.lean": "3f2a5db19aa3a04e6f057f9d3a1c4311d99ee5c579e275370bc2b2d664234b2c",
     "formal/CrowdReach.lean": "9fc7a265390b3f62c1fdcee4e170c9df9453f9ec411f9a6cd6b410b68dd52565",
-    "formal/CrowdSurvival.lean": "83c6c0383fc3fa6e2eb85d11bcfecbb0fdf038b393e0276b6d0a31766a0a1dbb",
+    "formal/CrowdSurvival.lean": "1c545bb9764aba78db92848daaf8d8297c7083115eed16d9f67b9fcb7bc3fac8",
     "formal/CrowdBalance.lean": "8aeb0d40e79868ddf4108abbbe8e8ff15b21489ecda6b83edb65a2d2da4b7262",
-    "formal/CrowdAllocation.lean": "5cc34802a77c97db6ae42741d42fea1dd69c8d0b11840c8e4f5cd62c93f5d4e1",
+    "formal/CrowdAllocation.lean": "d3983b54d2580f76003c3d2f43deaea586feac00e7aa19f8c4218a28030265bf",
     "formal/CrowdRatio.lean": "999fa979af33756a2b94f30fa46be2bfe22b01da47aa0ba8b724959b5b43ea42",
     "formal/CrowdFifth.lean": "7a982cc3d1d2d2e8f67cc80628e321bfc887519aaee51fbd44fad1e764f9c847",
     "formal/CrowdMaximum.lean": "de91945da82e176f619a0c6f709721e4cb49f57c4821638ec1f683a92f38b166",

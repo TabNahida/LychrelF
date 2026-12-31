@@ -9,17 +9,44 @@ open DecimalTypical (Frame)
 set_option maxHeartbeats 2000000
 variable {x n t l r i j k a b h s d u : Nat} {v : Nat → Frame → Nat}
 
+/-- At distance h we need to survive only the remaining part of the
+horizon. Multiple lengths on one source row still buy just one cell. -/
+def Claim (x l h j : Nat) : Prop :=
+  ∃ r, 10≤r ∧ r≤l ∧ span l≤h+span r ∧ Shadow x r h j
+
+def Reserve (x l j y : Nat) : Prop :=
+  ∃ t h, 0<h ∧ h≤span l ∧ W (O x t)+span l=y+h ∧ Claim (O x t) l h j
+
+theorem unique_cell (cert : Gauge v) (p : 0<x) (room : j+l+4≤W x)
+    (before : s<t) (hb : h≤span l) (age : W (O x t)+k=W (O x s)+h)
+    (first : Claim (O x s) l k j) (last : Claim (O x t) l h j) : False := by
+  obtain ⟨r,lb,ub,b,_,⟨⟨a,e,solid⟩,_⟩,u,w⟩ := first
+  obtain ⟨m,_,_,_,other⟩ := last
+  let d := h-k
+  have step := laterWidth x (show s ≤ s+1 by omega)
+  have base := (width_between x (s+1)).1
+  have order := laterWidth x (show s≤t by omega)
+  have eq : O (O x (s+1)) (t-(s+1))=O x t := by
+    have z : O x (s+1+(t-(s+1)))=O (O x (s+1)) (t-(s+1)) :=
+      VanLandingham.append_at ten rfl _
+    rw [show s+1+(t-(s+1))=t by omega] at z
+    exact z.symm
+  rw [←succ] at solid
+  rw [←eq] at other
+  exact mixed cert (ow x (s+1) p) (by omega) lb (d:=d) (by unfold d; omega)
+    (by rw [eq]; unfold d; omega) (by unfold d; omega) solid (by omega) (by omega) other
+
 theorem count_marked (p : 0<x) (j l : Nat) :
-    tally (W (O x t)+span l) (Slot x l j) ≤
+    tally (W (O x t)+span l) (Reserve x l j) ≤
       span l + sample x t (fun y => mark (Marked y l j)) := by
   induction t with
   | zero =>
-    have z : tally (W x) (Slot x l j) = 0 := by
+    have z : tally (W x) (Reserve x l j) = 0 := by
       apply blank
       rintro y hy ⟨u,h,_,b,e,_⟩
       have := (width_between x u).1
       omega
-    have := segment (Slot x l j) (show W x ≤ W x+span l by omega)
+    have := segment (Reserve x l j) (show W x ≤ W x+span l by omega)
     change tally (W x+span l) _ ≤ span l + 0
     omega
   | succ t ih =>
@@ -30,7 +57,7 @@ theorem count_marked (p : 0<x) (j l : Nat) :
         ← Nat.add_assoc]
     apply Nat.add_le_add ih
     apply mark_le
-    rintro ⟨u,h,hp,b,w,g⟩
+    rintro ⟨u,h,hp,b,w,r,_,_,_,g⟩
     have time : t ≤ u := by
       by_cases a : u ≤ t
       · have := laterWidth x a
@@ -40,12 +67,12 @@ theorem count_marked (p : 0<x) (j l : Nat) :
       have z : O x (t+(u-t))=O (O x t) (u-t) := VanLandingham.append_at ten rfl _
       rw [show t+(u-t)=u by omega] at z
       exact z.symm
-    refine ⟨u-t,h,hp,b,?_,?_⟩
+    refine ⟨u-t,h,hp,b,?_,r,?_⟩
     · rw [eq]; omega
     · rwa [eq]
 
-theorem marked_cost (cert : Gauge v) (p : 0 < x) (room : j+l+4 ≤ W x) (size : 10 ≤ l) :
-    area t (span l) (fun s k => Shadow (O x s) l (k+1) j) ≤
+theorem marked_cost (cert : Gauge v) (p : 0 < x) (room : j+l+4 ≤ W x) :
+    area t (span l) (fun s k => Claim (O x s) l (k+1) j) ≤
       span l + sample x t (fun y => mark (Marked y l j)) := by
   apply Nat.le_trans _ (count_marked p j l)
   apply place (fun s k => W (O x s)+span l-(k+1))
@@ -54,12 +81,33 @@ theorem marked_cost (cert : Gauge v) (p : 0 < x) (room : j+l+4 ≤ W x) (size : 
     exact ⟨by omega,s,k+1,by omega,hk,by omega,a⟩
   · intro s st a ha first u ut b hb last e
     by_cases h : s < u
-    · exact False.elim (separate cert p room size hb h (by omega) first last)
+    · exact False.elim (unique_cell cert p room h hb (by omega) first last)
     by_cases k : u < s
-    · exact False.elim (separate cert p room size ha k (by omega) last first)
+    · exact False.elim (unique_cell cert p room k ha (by omega) last first)
     have eq : s=u := by omega
     subst u
     exact ⟨rfl,by omega⟩
+
+noncomputable def awards (x l n : Nat) :=
+  acc (span l) fun k => tally n (Claim x l (k+1))
+
+theorem flexible (cert : Gauge v) (p : 0 < x) (w : 2*n+2 ≤ W x)
+    (small : l<n) (t : Nat) :
+    acc t (fun s => awards (O x s) l n) ≤ span l*n + sheet x n t l Marked := by
+  have a := acc_le (n:=n) (fun j hj =>
+    marked_cost (t:=t) cert p (show j+l+4 ≤ W x by omega))
+  rw [acc_add, acc_const,Nat.mul_comm n] at a
+  have b : acc n (fun j => sample x t (fun y => mark (Marked y l j))) = sheet x n t l Marked := by
+    unfold sheet sample tally
+    rw [acc_swap]
+    exact acc_eq fun i _ => acc_mul n _ _
+  rw [b] at a
+  suffices h : acc t (fun s => awards (O x s) l n) =
+      acc n (fun j => area t (span l) (fun s k => Claim (O x s) l (k+1) j)) by
+    rwa [h]
+  unfold area awards tally
+  rw [acc_swap n t]
+  exact acc_eq fun i _ => acc_swap _ _ _
 
 noncomputable def fees (x l n : Nat) :=
   acc (span l) fun k => tally n (Shadow x l (k+1))
@@ -67,20 +115,12 @@ noncomputable def fees (x l n : Nat) :=
 theorem allocation (cert : Gauge v) (p : 0 < x) (w : 2*n+2 ≤ W x) (size : 10 ≤ l)
     (small : l<n) (t : Nat) :
     acc t (fun s => fees (O x s) l n) ≤ span l*n + sheet x n t l Marked := by
-  have a := acc_le (n:=n) (fun j hj =>
-    marked_cost (t:=t) cert p (show j+l+4 ≤ W x by omega) size)
-  rw [acc_add, acc_const,Nat.mul_comm n] at a
-  have b : acc n (fun j => sample x t (fun y => mark (Marked y l j))) = sheet x n t l Marked := by
-    unfold sheet sample tally
-    rw [acc_swap]
-    exact acc_eq fun i _ => acc_mul n _ _
-  rw [b] at a
-  suffices h : acc t (fun s => fees (O x s) l n) =
-      acc n (fun j => area t (span l) (fun s k => Shadow (O x s) l (k+1) j)) by
-    rwa [h]
-  unfold area fees tally
-  rw [acc_swap n t]
-  exact acc_eq fun i _ => acc_swap _ _ _
+  apply Nat.le_trans _ (flexible cert p w small t)
+  apply acc_le
+  intro s _
+  apply acc_le
+  intro k _
+  exact enlarge fun _ _ z => ⟨l,size,Nat.le_refl _,by omega,z⟩
 
 theorem covered (x n l k : Nat) :
     tally n (fun j => Marked x l j ∧ hole x (10+k) j) ≤

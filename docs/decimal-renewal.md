@@ -6,6 +6,8 @@ Starting from any positive integer of sufficiently large decimal width $D$, with
 
 The improvement over [three fifths](decimal-surge.md) comes from counting how long a run can still last. A short run may already rule out the birth of a longer one nearby.
 
+Varying the minimum window length gives [12/19](decimal-radii.md). Matching surviving runs to earlier marks gives [25/39](decimal-lifespan.md).
+
 ## 1. Exact integer test
 
 Write $T$ for decimal reverse-and-add, $x_t=T^t(x)$ and $w$ for the number of digits. Continue through palindromes. Suppose $x>0$, $w(x)\ge 2N+2$, $14\le K\le N$ and
@@ -78,7 +80,7 @@ This contradicts the test. Some row has more than $K$ active cells. The [root co
 
 ## 4. Verification
 
-[Python](../scripts/decimal_renewal.py) counts the marks on small orbits and expands the two polynomials independently. [Lean and Nanoda](../results/decimal_renewal_lean.json) checked 4,294 declarations, including the inherited motion certificate. Both rejected a deliberately altered proof.
+[Python](../scripts/decimal_renewal.py) counts the marks on small orbits and expands the two polynomials independently. [Lean and Nanoda](../results/decimal_renewal_lean.json) checked 4,300 declarations, including the inherited motion certificate. Both rejected a deliberately altered proof.
 
 ```sh
 python3 -I -B scripts/decimal_renewal.py

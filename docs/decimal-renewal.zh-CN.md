@@ -6,6 +6,8 @@
 
 [此前的 3/5 界](decimal-surge.zh-CN.md)已利用连续段的长度。进一步追踪它还能存活多久，可以看出，短段也能阻止附近出现新的长段。
 
+根据回看距离改变窗口长度给出 [12/19](decimal-radii.zh-CN.md)。再把存活记录与早先的标记配对，可得到 [25/39](decimal-lifespan.zh-CN.md)。
+
 ## 1. 整数判据
 
 以 $T$ 表示十进制逆序相加，记 $x_t=T^t(x)$，用 $w$ 表示位数。遇到回文也继续迭代。设 $x>0$， $w(x)\ge 2N+2$， $14\le K\le N$，且
@@ -78,7 +80,7 @@ S\le RN+H+\sum_{i<k}\left(N+C_i-C_{R+\lfloor4i/7\rfloor}\right).
 
 ## 4. 复核
 
-[Python](../scripts/decimal_renewal.py)在短轨道上逐个计数标记，并独立展开两个多项式。[Lean 和 Nanoda](../results/decimal_renewal_lean.json)复核了 4,294 条声明，包含此前的位移证书。两者均拒绝了刻意改错的证明。
+[Python](../scripts/decimal_renewal.py)在短轨道上逐个计数标记，并独立展开两个多项式。[Lean 和 Nanoda](../results/decimal_renewal_lean.json)复核了 4,300 条声明，包含此前的位移证书。两者均拒绝了刻意改错的证明。
 
 ```sh
 python3 -I -B scripts/decimal_renewal.py
