@@ -76,7 +76,18 @@ A positive payment following 120 free steps requires another payment in the next
 
 Combine this with the first-output test. **A palindrome at the 121st output forces at least two payments during 263 additions.** One lies between additions 121 and 132. If every 132 consecutive additions from some point on contain at most one payment, its term after 120 steps is Lychrel in the positive-step convention. [Both deductions](../formal/DeficitNeighbour.lean) use the single finite-window assumption `NoBreak`.
 
-## 6. Scope and replay
+## 6. A dichotomy for every positive start
+
+Write $g(t)$ for the cumulative gain at step $t$, and $D(t)=t-2g(t)$. There is **no periodicity hypothesis** in the following [equivalence](../formal/DeficitLimit.lean).
+
+* There is a fixed constant $K$ with $D(t)\le K$ at arbitrarily late times.
+* From some time on, the growth bits alternate.
+
+The balance gives $\sum_{j<t}z_j=D(t)+P(A_0)-P(A_t)$. The left side is a nondecreasing integer. A bound along an unbounded sequence of times bounds it everywhere. After its final increase, or from the start if there are none, every twelve-step segment is free. The two local rules force alternation and exclude every later palindromic output. Conversely, each further pair of steps in an alternating tail gives one extra digit, so the deficit repeats every two steps.
+
+Thus either $D(t)\to+\infty$ or the growth bits eventually alternate. In the alternating case an iterate satisfies the positive-time definition of a Lychrel number and the next one also satisfies the strict definition. The divergent case leaves eventual palindrome avoidance open. A growth rate tending to one half alone allows unbounded sublinear deficits.
+
+## 7. Scope and replay
 
 Lean checks the balance, the sharp local tests, the zero-deficit implication, the single-payment shape and the reduction to the common window. [The final transfer](../formal/DecimalDeficit.lean) explicitly assumes `ShortCheck`, `MiddleCheck` and `NoBreak`. The native programs verify these finite inputs by independent signed-offset and ordinary-carry computations. They agree on the number of surviving vertices after each layer. The graph computations themselves are outside Lean.
 

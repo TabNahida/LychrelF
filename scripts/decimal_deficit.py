@@ -24,7 +24,7 @@ MODULES = (
     "HexLiteral", "GaugeGrowth", "GaugeWords", "GaugeOrbit", "DeficitCost", "DeficitRank",
     "DeficitPeriod", "DeficitFinite", "DeficitShape", "LookTen", "MarkerHit", "LookPal",
     "RunCertificate", "PowerBases", "PowerAncestors", "PowerCount", "EvenEntrance",
-    "PositiveSteps", "DeficitVisit", "DecimalDeficit", "DeficitNeighbour",
+    "PositiveSteps", "DeficitVisit", "DecimalDeficit", "DeficitNeighbour", "DeficitLimit",
 )
 KEYS = tuple("DecimalRead.Deficit."+name for name in (
     "numbers", "balance", "data", "triple", "all", "twelve", "eleven", "periodicTax", "rotate",
@@ -32,7 +32,8 @@ KEYS = tuple("DecimalRead.Deficit."+name for name in (
     "freeBlock", "zeroDeficit", "evenCheck", "hitCost", "sharpHit", "zeroTail",
     "across",
     "restrictPeriod", "longPeriod", "closeToHalf", "beforeBreak",
-    "notAlone", "twoForHit", "sparseTail",
+    "notAlone", "twoForHit", "sparseTail", "stopsPaying", "permanent", "doubleGain",
+    "recurring", "limit_iff", "limitTail", "escape",
 ))
 
 
