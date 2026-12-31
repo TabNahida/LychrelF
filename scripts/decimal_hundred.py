@@ -19,7 +19,7 @@ from scripts.return_seeds import check, store  # noqa: E402
 SPAN = 100
 VISITS = 12
 REPORT = db.RESULT / "hundred.json"
-LATEST = 103
+LATEST = 105
 
 
 def report(span):
@@ -38,7 +38,8 @@ def generate(path, span, previous):
         saved = json.loads(report(span-1).read_text())
         digest = db.digest(previous)
         check(all(saved[k] == v for k, v in digest.items()), "wrong preceding forest")
-        db.run("decimal_window", VISITS, span, 900_000_000, "even", "--extend",
+        budget = 1_000_000_000 if span >= 105 else 900_000_000
+        db.run("decimal_window", VISITS, span, budget, "even", "--extend",
                source=previous, output=path)
 
 

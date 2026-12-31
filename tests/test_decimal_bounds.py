@@ -54,7 +54,8 @@ class DecimalBoundsTests(unittest.TestCase):
 
     def test_extended_certificate(self):
         sizes = {101: (592303462, 21246618258), 102: (657453432, 23587234448),
-                 103: (733790496, 26328431250)}
+                 103: (733790496, 26328431250), 104: (821964657, 29495069694),
+                 105: (923446608, 33140960406)}
         self.assertEqual(sorted(sizes), list(range(dh.SPAN+1, dh.LATEST+1)))
         for span, (branches, tests) in sizes.items():
             item = json.loads(dh.report(span).read_text())
@@ -63,6 +64,7 @@ class DecimalBoundsTests(unittest.TestCase):
             self.assertEqual(item["from_palindrome"], span)
             levels = item["levels"]
             self.assertEqual([r["bound"] for r in levels], [*db.EARLY[:-1], 53])
+            self.assertEqual(sum(r["branches"] for r in levels), branches)
             self.assertEqual(sum(r["edge_checks"] for r in levels), tests)
             table = "".join(" ".join(map(str, row.values()))+"\n" for row in levels)
             table += f"even {span}\n"

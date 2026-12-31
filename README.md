@@ -136,7 +136,7 @@ different [record holders](docs/verified/appendix-middle/README.md).
 | Include step 0 | 0 | 1 | 2 | 3 | 5 | 7 | 9 | 10 | 11 | 15 | 17 | **52** |
 
 - **Twelfth visit.** The [exact criterion](docs/verified/appendix-exact/README.md) concerns the first term tested. It must be a palindrome made of copies of `10001` separated by 19 or at least 21 zeros. A gap of 20 fails. A single copy works, as in `10000 → 10001`.
-- **Thirteenth visit.** At least **104** additions are needed. Every [103 consecutive terms](docs/decimal-window.md) contain at most 12 palindromes. Whether step 104 is attainable remains open.
+- **Thirteenth visit.** At least **106** additions are needed. Every [105 consecutive terms](docs/decimal-window.md) contain at most 12 palindromes. Whether step 106 is attainable remains open.
 - **Frequency.** If $H(n,t)$ counts palindromes among the first $t$ outputs, the [uniform bound](docs/decimal-frequency.md) is $254H(n,t)\le23t+2380$. Including the initial value changes the constant to 2403. Both are sharp. The long-run upper density is strictly below the earlier $1/11$. Two C++ programs check the finite graphs. Lean checks the counting argument and the equality examples.
 - **When do palindromes occur?** Among the [9,360 possible 19-step records](docs/decimal-language.md), only one has eleven visits. The input 10000 realizes it. The number of records of any length $t$ is at most $1000(1.500548737809)^{t-12}$, with equality only at $t=12$.
 - **Reading digits from widths.** [Nine consecutive growth bits](docs/decimal-gauge.md) determine the sum of the first and last digits. Exactly 142 nine-bit words occur. Growth, the sum and each end digit have the same eventual periods, if any.

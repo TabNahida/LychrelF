@@ -134,7 +134,7 @@ finite initial calculations by induction. Whether 196 ever reaches a
 palindrome and whether any orbit attains limiting density $23/254$ remain open.
 
 A [separate certificate for the thirteenth visit](decimal-window.md) limits
-every 103 consecutive outputs to 12 palindromes. Substituting $t=103$ in
+every 105 consecutive outputs to 12 palindromes. Substituting $t=105$ in
 the uniform frequency bound alone gives 18. Different arguments give
 the stronger bounds at short and long time scales.
 

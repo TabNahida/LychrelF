@@ -7,8 +7,8 @@
 即使遇到回文也继续做反转相加。对任意十进制正整数 $n$，记 $H(n,t)$ 为第 1 步到第 $t$ 步的回文次数，
 $H_0(n,t)$ 则再计入第 0 步。几份有限证书给出下列结论，适用于**任意起点位数**。
 
-* **第十三次回文。** 从第 1 步开始检查，第十三次回文至少需要 **104 次相加**。
-  连续 103 项中至多有 12 个回文。如果起点也计入，最早时刻的下界为第 103 步。这里尚未证明下界可以达到。
+* **第十三次回文。** 从第 1 步开始检查，第十三次回文至少需要 **106 次相加**。
+  连续 105 项中至多有 12 个回文。如果起点也计入，最早时刻的下界为第 105 步。这里尚未证明下界可以达到。
 * **出现频率。** 对所有 $t\ge0$ 都有
 
 ```math
@@ -76,13 +76,13 @@ M=0&:\quad d_r(q)\le1+\max\bigl(d_r(z),d_{r-1}(z)\bigr).
 用它自己的数码作数位和序列，进位置零。两侧数码流相同，新的数位和恰好就是该回文的真实对称数位和。
 第一个虚拟步骤也满足局部不等式。因此旧证书能处理任意连续 96 项。
 
-更强的观察是，回文的**每一个**对位和都是偶数。在[延伸到 103 项的森林](../results/decimal/window_103.json)中，
+更强的观察是，回文的**每一个**对位和都是偶数。在[延伸到 105 项的森林](../results/decimal/window_105.json)中，
 只对前缀全为偶数的起始叶子取 $d_{12}$ 的最小值。根节点允许 `2, 4, ..., 18`，深处还允许 `0`。
 做完第一次相加就解除限制。两个核查程序都会检查所有非平凡叶子的两种进位，包括含有奇数的叶子。
-不加限制的最小值仍是 53，只看全偶前缀时则为 **103**。这里无须假设偶数条件足以判定回文。
+不加限制的最小值仍是 53，只看全偶前缀时则为 **105**。这里无须假设偶数条件足以判定回文。
 
-若一个区间内有十三次回文，就从其中第一次重新计时。此后还需十二次，至少相隔 103 步，整个区间至少有
-104 项。若第一次在第 1 步或之后，第十三次就至少在第 104 步。较小的例子可以看出这个区别。
+若一个区间内有十三次回文，就从其中第一次重新计时。此后还需十二次，至少相隔 105 步，整个区间至少有
+106 项。若第一次在第 1 步或之后，第十三次就至少在第 106 步。较小的例子可以看出这个区别。
 从回文出发再出现九次回文至少需要 15 步，10001 达到了这个下界。计入起点，对应时刻是
 `0, 1, 2, 3, 5, 8, 9, 10, 11, 15`。
 
@@ -133,6 +133,8 @@ $(0,0),(4,4),(12,9),(18,11)$ 的折线之下。前十一个根节点的下界逐
 | [任意连续 101 项](../results/decimal/window_101.json) | 27 | 10,661,462,316 | 21,246,618,258 |
 | [任意连续 102 项](../results/decimal/window_102.json) | 27 | 11,834,161,776 | 23,587,234,448 |
 | [任意连续 103 项](../results/decimal/window_103.json) | 27 | 13,208,228,928 | 26,328,431,250 |
+| [任意连续 104 项](../results/decimal/window_104.json) | 27 | 14,795,363,826 | 29,495,069,694 |
+| [任意连续 105 项](../results/decimal/window_105.json) | 29 | 16,622,038,944 | 33,140,960,406 |
 | 频率 | 25 | 546,893,730 | 1,093,787,460 |
 
 按前序读取时，字节 255 表示分支，根节点有 18 个孩子，其他分支有 19 个。
@@ -174,10 +176,12 @@ xmake -b cuda_window
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --cuda --forest build/hundred.bin
 ```
 
-从[较早的 100 项报告](../results/decimal/hundred.json)开始，每轮将上一个文件的标签作为初值，继续细分。103 项的森林有 733,790,496 个分支，大小为 13,942,019,424 字节。CPU 和 CUDA 都从头核验每一份完整森林，不依赖早先证书中的结论。下面的三条命令可以复算这次延伸。只用 CPU 时去掉 `--cuda`。
+从[较早的 100 项报告](../results/decimal/hundred.json)开始，每轮将上一个文件的标签作为初值，再细分各棵树。105 项的森林有 923,446,608 个分支，共 17,545,485,552 字节。每份森林都从头核验，无须依赖前一份的结论。101 至 103 项同时通过了 CPU 和 CUDA 两个读取器。104 和 105 项由独立的 CPU 读取器检查。只用 CPU 复算时，去掉前三条命令的 `--cuda`。
 
 ```sh
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 101 --previous build/hundred.bin --generate build/window_101.bin --cuda
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 102 --previous build/window_101.bin --generate build/window_102.bin --cuda
 OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 103 --previous build/window_102.bin --generate build/window_103.bin --cuda
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 104 --previous build/window_103.bin --generate build/window_104.bin
+OMP_NUM_THREADS=4 python3 -B -I scripts/decimal_hundred.py --span 105 --previous build/window_104.bin --generate build/window_105.bin
 ```
