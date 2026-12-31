@@ -1,0 +1,722 @@
+{
+  "samples": [
+    {
+      "middle": "0",
+      "columns": 700,
+      "gains": 1400,
+      "first_time": 3363,
+      "peak": 697
+    },
+    {
+      "middle": "9",
+      "columns": 700,
+      "gains": 1400,
+      "first_time": 3379,
+      "peak": 696
+    },
+    {
+      "middle": "0",
+      "columns": 825,
+      "gains": 1650,
+      "first_time": 3958,
+      "peak": 819
+    },
+    {
+      "middle": "9",
+      "columns": 825,
+      "gains": 1650,
+      "first_time": 3985,
+      "peak": 818
+    },
+    {
+      "middle": "0",
+      "columns": 1000,
+      "gains": 2000,
+      "first_time": 4823,
+      "peak": 993
+    },
+    {
+      "middle": "9",
+      "columns": 1000,
+      "gains": 2000,
+      "first_time": 4855,
+      "peak": 993
+    }
+  ],
+  "scales": [
+    {
+      "columns": 10000,
+      "earlier": 32,
+      "guarantees": [
+        {
+          "gains": 10000,
+          "horizon": 40003,
+          "exponent": 39,
+          "depth": 1,
+          "final_scale": 11,
+          "least_budget": 9301
+        },
+        {
+          "gains": 20000,
+          "horizon": 80003,
+          "exponent": 51,
+          "depth": 2,
+          "final_scale": 6,
+          "least_budget": 19162
+        },
+        {
+          "gains": 24999,
+          "horizon": 99999,
+          "exponent": 52,
+          "depth": 1,
+          "final_scale": 15,
+          "least_budget": 20184
+        }
+      ]
+    },
+    {
+      "columns": 100000,
+      "earlier": 133,
+      "guarantees": [
+        {
+          "gains": 100000,
+          "horizon": 400003,
+          "exponent": 162,
+          "depth": 2,
+          "final_scale": 16,
+          "least_budget": 97000
+        },
+        {
+          "gains": 200000,
+          "horizon": 800003,
+          "exponent": 224,
+          "depth": 3,
+          "final_scale": 8,
+          "least_budget": 198126
+        },
+        {
+          "gains": 249999,
+          "horizon": 999999,
+          "exponent": 229,
+          "depth": 3,
+          "final_scale": 8,
+          "least_budget": 211289
+        }
+      ]
+    },
+    {
+      "columns": 1000000,
+      "earlier": 578,
+      "guarantees": [
+        {
+          "gains": 1000000,
+          "horizon": 4000003,
+          "exponent": 742,
+          "depth": 4,
+          "final_scale": 8,
+          "least_budget": 979195
+        },
+        {
+          "gains": 2000000,
+          "horizon": 8000003,
+          "exponent": 962,
+          "depth": 4,
+          "final_scale": 10,
+          "least_budget": 1908660
+        },
+        {
+          "gains": 2499999,
+          "horizon": 9999999,
+          "exponent": 971,
+          "depth": 4,
+          "final_scale": 11,
+          "least_budget": 2499855
+        }
+      ]
+    },
+    {
+      "columns": 100000000,
+      "earlier": 11039,
+      "guarantees": [
+        {
+          "gains": 100000000,
+          "horizon": 400000003,
+          "exponent": 13652,
+          "depth": 6,
+          "final_scale": 13,
+          "least_budget": 99993619
+        },
+        {
+          "gains": 200000000,
+          "horizon": 800000003,
+          "exponent": 17629,
+          "depth": 6,
+          "final_scale": 15,
+          "least_budget": 169067106
+        },
+        {
+          "gains": 249999999,
+          "horizon": 999999999,
+          "exponent": 18624,
+          "depth": 6,
+          "final_scale": 16,
+          "least_budget": 249972404
+        }
+      ]
+    },
+    {
+      "columns": 1000000000,
+      "earlier": 48295,
+      "guarantees": [
+        {
+          "gains": 1000000000,
+          "horizon": 4000000003,
+          "exponent": 58742,
+          "depth": 7,
+          "final_scale": 15,
+          "least_budget": 941121877
+        },
+        {
+          "gains": 2000000000,
+          "horizon": 8000000003,
+          "exponent": 78520,
+          "depth": 8,
+          "final_scale": 8,
+          "least_budget": 1999956106
+        },
+        {
+          "gains": 2499999999,
+          "horizon": 9999999999,
+          "exponent": 84030,
+          "depth": 8,
+          "final_scale": 8,
+          "least_budget": 2499990227
+        }
+      ]
+    },
+    {
+      "columns": 10000000000,
+      "earlier": 211307,
+      "guarantees": [
+        {
+          "gains": 10000000000,
+          "horizon": 40000000003,
+          "exponent": 262684,
+          "depth": 9,
+          "final_scale": 8,
+          "least_budget": 9999972717
+        },
+        {
+          "gains": 20000000000,
+          "horizon": 80000000003,
+          "exponent": 346895,
+          "depth": 9,
+          "final_scale": 9,
+          "least_budget": 17288062076
+        },
+        {
+          "gains": 24999999999,
+          "horizon": 99999999999,
+          "exponent": 362083,
+          "depth": 9,
+          "final_scale": 10,
+          "least_budget": 24999820600
+        }
+      ]
+    },
+    {
+      "columns": 100000000000,
+      "earlier": 924563,
+      "guarantees": [
+        {
+          "gains": 100000000000,
+          "horizon": 400000000003,
+          "exponent": 1156295,
+          "depth": 10,
+          "final_scale": 9,
+          "least_budget": 94554001547
+        },
+        {
+          "gains": 200000000000,
+          "horizon": 800000000003,
+          "exponent": 1522595,
+          "depth": 10,
+          "final_scale": 11,
+          "least_budget": 174779466536
+        },
+        {
+          "gains": 249999999999,
+          "horizon": 999999999999,
+          "exponent": 1598648,
+          "depth": 10,
+          "final_scale": 12,
+          "least_budget": 249999784987
+        }
+      ]
+    },
+    {
+      "columns": 1000000000000,
+      "earlier": 4045399,
+      "guarantees": [
+        {
+          "gains": 1000000000000,
+          "horizon": 4000000000003,
+          "exponent": 5075295,
+          "depth": 11,
+          "final_scale": 11,
+          "least_budget": 947659482427
+        },
+        {
+          "gains": 2000000000000,
+          "horizon": 8000000000003,
+          "exponent": 6724387,
+          "depth": 11,
+          "final_scale": 14,
+          "least_budget": 1999999838543
+        },
+        {
+          "gains": 2499999999999,
+          "horizon": 9999999999999,
+          "exponent": 6963548,
+          "depth": 12,
+          "final_scale": 6,
+          "least_budget": 2499999070613
+        }
+      ]
+    },
+    {
+      "columns": 1000000000000000,
+      "earlier": 338873937,
+      "guarantees": [
+        {
+          "gains": 1000000000000000,
+          "horizon": 4000000000000003,
+          "exponent": 424053824,
+          "depth": 15,
+          "final_scale": 9,
+          "least_budget": 999999997900622
+        },
+        {
+          "gains": 2000000000000000,
+          "horizon": 8000000000000003,
+          "exponent": 552900949,
+          "depth": 15,
+          "final_scale": 11,
+          "least_budget": 1999999996890597
+        },
+        {
+          "gains": 2499999999999999,
+          "horizon": 9999999999999999,
+          "exponent": 591277107,
+          "depth": 15,
+          "final_scale": 11,
+          "least_budget": 2499999985320950
+        }
+      ]
+    },
+    {
+      "columns": 100000000000000000000,
+      "earlier": 543458481989,
+      "guarantees": [
+        {
+          "gains": 100000000000000000000,
+          "horizon": 400000000000000000003,
+          "exponent": 689248259596,
+          "depth": 21,
+          "final_scale": 10,
+          "least_budget": 99999999999918479660
+        },
+        {
+          "gains": 200000000000000000000,
+          "horizon": 800000000000000000003,
+          "exponent": 907730064373,
+          "depth": 21,
+          "final_scale": 12,
+          "least_budget": 199999999999547013489
+        },
+        {
+          "gains": 249999999999999999999,
+          "horizon": 999999999999999999999,
+          "exponent": 944512664929,
+          "depth": 21,
+          "final_scale": 12,
+          "least_budget": 226549008376468337608
+        }
+      ]
+    },
+    {
+      "columns": 1000000000000000000000000000000,
+      "earlier": 1397728374475113397,
+      "guarantees": [
+        {
+          "gains": 1000000000000000000000000000000,
+          "horizon": 4000000000000000000000000000003,
+          "exponent": 1777267212954622595,
+          "depth": 33,
+          "final_scale": 12,
+          "least_budget": 962235665773598967967315339784
+        },
+        {
+          "gains": 2000000000000000000000000000000,
+          "horizon": 8000000000000000000000000000003,
+          "exponent": 2310614413552445675,
+          "depth": 33,
+          "final_scale": 15,
+          "least_budget": 1815195085675075289267550130706
+        },
+        {
+          "gains": 2499999999999999999999999999999,
+          "horizon": 9999999999999999999999999999999,
+          "exponent": 2368907845158683232,
+          "depth": 33,
+          "final_scale": 16,
+          "least_budget": 2499999999999999999582893533960
+        }
+      ]
+    },
+    {
+      "columns": 10000000000000000000000000000000000000000,
+      "earlier": 3594836907626615633084368,
+      "guarantees": [
+        {
+          "gains": 10000000000000000000000000000000000000000,
+          "horizon": 40000000000000000000000000000000000000003,
+          "exponent": 4532858756984513065856592,
+          "depth": 45,
+          "final_scale": 16,
+          "least_budget": 9999999999999999999999998943928013170587
+        },
+        {
+          "gains": 20000000000000000000000000000000000000000,
+          "horizon": 80000000000000000000000000000000000000003,
+          "exponent": 6062698587466786225583193,
+          "depth": 46,
+          "final_scale": 8,
+          "least_budget": 19999999999999999999999996355589579438806
+        },
+        {
+          "gains": 24999999999999999999999999999999999999999,
+          "horizon": 99999999999999999999999999999999999999999,
+          "exponent": 6488081373603800078788047,
+          "depth": 46,
+          "final_scale": 8,
+          "least_budget": 24999999999999999999999998247993660646768
+        }
+      ]
+    },
+    {
+      "columns": 1000000000000000000000000000000000000000000000000000000000000,
+      "earlier": 23778913791471887460789907816814306875,
+      "guarantees": [
+        {
+          "gains": 1000000000000000000000000000000000000000000000000000000000000,
+          "horizon": 4000000000000000000000000000000000000000000000000000000000003,
+          "exponent": 30829205981967574643441267247728134075,
+          "depth": 70,
+          "final_scale": 10,
+          "least_budget": 957285084010442620764790083617095874556686184550656573282045
+        },
+        {
+          "gains": 2000000000000000000000000000000000000000000000000000000000000,
+          "horizon": 8000000000000000000000000000000000000000000000000000000000003,
+          "exponent": 39878312429094234939820147771424140453,
+          "depth": 70,
+          "final_scale": 13,
+          "least_budget": 1999999999999999999999999999999999999915210253837711509044466
+        },
+        {
+          "gains": 2499999999999999999999999999999999999999999999999999999999999,
+          "horizon": 9999999999999999999999999999999999999999999999999999999999999,
+          "exponent": 42632455055283364873491621647473058618,
+          "depth": 70,
+          "final_scale": 13,
+          "least_budget": 2499999999999999999999999999999999999906252434203963899768296
+        }
+      ]
+    },
+    {
+      "columns": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+      "earlier": 1040441468562523340271911038025040095773817883615253733660747734,
+      "guarantees": [
+        {
+          "gains": 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+          "horizon": 40000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003,
+          "exponent": 1407090090074091153373930941632839267285392885118383744089761062,
+          "depth": 119,
+          "final_scale": 11,
+          "least_budget": 9999999999999999999999999999999999999999999999999999999999999995989028591187086906601930834128466202
+        },
+        {
+          "gains": 20000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,
+          "horizon": 80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003,
+          "exponent": 1802379880054629797559106924152709353688441996305794613888934075,
+          "depth": 119,
+          "final_scale": 13,
+          "least_budget": 18115908635384661397915097091671824324838767845027673800108244552816233833966840817812307497025773278
+        },
+        {
+          "gains": 24999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999,
+          "horizon": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999,
+          "exponent": 1880086547414007629878064175712377202799932988149722042842978841,
+          "depth": 119,
+          "final_scale": 14,
+          "least_budget": 24999999999999999999999999999999999999999999999999999999999999987935320426042753334605987384944467354
+        }
+      ]
+    }
+  ],
+  "windows": {
+    "through": 150000000,
+    "examples": [
+      {
+        "limit": 100000,
+        "square": 108,
+        "columns": 6793,
+        "gains": 11411,
+        "depth": 1,
+        "final_scale": 11,
+        "length": 99997,
+        "exponent": 39,
+        "blocks_in_first_half": 750,
+        "guaranteed_steps": 75002251
+      },
+      {
+        "limit": 1000000,
+        "square": 350,
+        "columns": 68632,
+        "gains": 112733,
+        "depth": 2,
+        "final_scale": 16,
+        "length": 999997,
+        "exponent": 160,
+        "blocks_in_first_half": 75,
+        "guaranteed_steps": 75000226
+      },
+      {
+        "limit": 5000000,
+        "square": 787,
+        "columns": 340967,
+        "gains": 568063,
+        "depth": 3,
+        "final_scale": 14,
+        "length": 4999997,
+        "exponent": 452,
+        "blocks_in_first_half": 15,
+        "guaranteed_steps": 75000046
+      },
+      {
+        "limit": 10000000,
+        "square": 1115,
+        "columns": 684056,
+        "gains": 1131885,
+        "depth": 4,
+        "final_scale": 8,
+        "length": 9999997,
+        "exponent": 733,
+        "blocks_in_first_half": 7,
+        "guaranteed_steps": 80000022
+      },
+      {
+        "limit": 25000000,
+        "square": 1764,
+        "columns": 1715537,
+        "gains": 2818923,
+        "depth": 4,
+        "final_scale": 13,
+        "length": 24999997,
+        "exponent": 1261,
+        "blocks_in_first_half": 3,
+        "guaranteed_steps": 75000010
+      },
+      {
+        "limit": 50000000,
+        "square": 2496,
+        "columns": 3372271,
+        "gains": 5755455,
+        "depth": 5,
+        "final_scale": 7,
+        "length": 49999997,
+        "exponent": 1962,
+        "blocks_in_first_half": 1,
+        "guaranteed_steps": 100000004
+      },
+      {
+        "limit": 75000000,
+        "square": 3058,
+        "columns": 5134530,
+        "gains": 8480937,
+        "depth": 5,
+        "final_scale": 9,
+        "length": 74999997,
+        "exponent": 2577,
+        "blocks_in_first_half": 1,
+        "guaranteed_steps": 75000004
+      },
+      {
+        "limit": 100000000,
+        "square": 3532,
+        "columns": 6851046,
+        "gains": 11297905,
+        "depth": 5,
+        "final_scale": 10,
+        "length": 99999997,
+        "exponent": 3172,
+        "blocks_in_first_half": 0,
+        "guaranteed_steps": null
+      },
+      {
+        "limit": 150000000,
+        "square": 4327,
+        "columns": 10255699,
+        "gains": 16988599,
+        "depth": 5,
+        "final_scale": 12,
+        "length": 149999997,
+        "exponent": 4075,
+        "blocks_in_first_half": 0,
+        "guaranteed_steps": null
+      },
+      {
+        "limit": 500000000,
+        "square": 7902,
+        "columns": 34231901,
+        "gains": 56536195,
+        "depth": 6,
+        "final_scale": 9,
+        "length": 499999997,
+        "exponent": 8771,
+        "blocks_in_first_half": 0,
+        "guaranteed_steps": null
+      },
+      {
+        "limit": 1000000000,
+        "square": 11177,
+        "columns": 67973176,
+        "gains": 114053645,
+        "depth": 6,
+        "final_scale": 12,
+        "length": 999999997,
+        "exponent": 13562,
+        "blocks_in_first_half": 0,
+        "guaranteed_steps": null
+      },
+      {
+        "limit": 1000000000000,
+        "square": 353550,
+        "columns": 67983533694,
+        "gains": 114032932609,
+        "depth": 10,
+        "final_scale": 9,
+        "length": 999999999997,
+        "exponent": 1156295,
+        "blocks_in_first_half": 0,
+        "guaranteed_steps": null
+      }
+    ],
+    "thresholds": [
+      {
+        "columns": 676,
+        "gains": 1105,
+        "depth": 0,
+        "final_scale": 5,
+        "length": 9837,
+        "exponent": 12
+      },
+      {
+        "columns": 4698,
+        "gains": 7713,
+        "depth": 1,
+        "final_scale": 9,
+        "length": 68445,
+        "exponent": 32
+      },
+      {
+        "columns": 16167,
+        "gains": 26661,
+        "depth": 2,
+        "final_scale": 8,
+        "length": 235989,
+        "exponent": 64
+      },
+      {
+        "columns": 31744,
+        "gains": 52183,
+        "depth": 2,
+        "final_scale": 11,
+        "length": 462693,
+        "exponent": 100
+      },
+      {
+        "columns": 46212,
+        "gains": 75841,
+        "depth": 2,
+        "final_scale": 13,
+        "length": 673069,
+        "exponent": 128
+      },
+      {
+        "columns": 133986,
+        "gains": 221102,
+        "depth": 3,
+        "final_scale": 9,
+        "length": 1956305,
+        "exponent": 256
+      },
+      {
+        "columns": 423804,
+        "gains": 694495,
+        "depth": 3,
+        "final_scale": 16,
+        "length": 6168421,
+        "exponent": 512
+      },
+      {
+        "columns": 1189347,
+        "gains": 1958157,
+        "depth": 4,
+        "final_scale": 11,
+        "length": 17347413,
+        "exponent": 1000
+      },
+      {
+        "columns": 1217806,
+        "gains": 2005015,
+        "depth": 4,
+        "final_scale": 11,
+        "length": 17762517,
+        "exponent": 1024
+      },
+      {
+        "columns": 3736447,
+        "gains": 6181566,
+        "depth": 5,
+        "final_scale": 8,
+        "length": 54617849,
+        "exponent": 2048
+      },
+      {
+        "columns": 10906661,
+        "gains": 17920114,
+        "depth": 5,
+        "final_scale": 13,
+        "length": 158933753,
+        "exponent": 4096
+      },
+      {
+        "columns": 52803838640,
+        "gains": 87368190123,
+        "depth": 10,
+        "final_scale": 8,
+        "length": 771903469621,
+        "exponent": 1000000
+      }
+    ],
+    "short": {
+      "first": 1000000,
+      "groups": 74,
+      "length": 996021,
+      "exponent": 496,
+      "guaranteed_steps": 75294447
+    }
+  }
+}

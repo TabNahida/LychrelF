@@ -6,6 +6,8 @@
 
 The key observation concerns a run of identical extreme sums. A run that survives long enough to contribute to a later count also rules out certain earlier configurations. Matching the two counts gives a recursion at **one smaller scale**, about three tenths of the original.
 
+[Keeping the integer scales](decimal-envelope.md) raises the exponent again and gives bounds on every sufficiently long time interval.
+
 ## 1. Which family is guaranteed?
 
 Write $T$ for decimal reverse-and-add and $x_t=T^t(x)$. Take $x>0$ of width at least $2N+2$ and $15\le K<N$. The [integer test](../formal/DecimalLifespan.lean) is

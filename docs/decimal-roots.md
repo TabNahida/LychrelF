@@ -6,6 +6,8 @@ Pick any positive decimal integer $n$ and keep applying reverse-and-add $T$, con
 
 [Counting active positions across rows](decimal-crowds.md) raised the power of $D$ from $1/2$ to $11/21$. [Sampling the last term at each width](decimal-surge.md) raises it to $3/5$. The explicit square-root bound below is still stronger at smaller widths.
 
+[Uniform time windows](decimal-envelope.md) compare the square-root bound to the new recurrence. For 196, a finite consequence gives 74 disjoint families of at least $2^{496}$ roots each.
+
 ## 1. A family at every large scale
 
 Let $w(x)$ be the number of digits of $x$, and $k\ge0$ an integer. Choose an integer $D$ satisfying
