@@ -4,6 +4,8 @@
 
 At 400 digits, more than $1.36\times10^{171}$ inputs avoid palindromes through step **914**, including the initial term. Over $4.23\times10^{170}$ of them have a guarantee through step **1,022**. A different test covers every 400-digit input whose original 200 opposite sums repeat after eight steps. It gives **920**.
 
+For selected words a [228-step transfer for 32 pairs](decimal-wave.md) protects another family of 400-digit starts through step **1,378**.
+
 ## Three conditions on the ends
 
 Read $d$ disjoint pairs from the two ends of the input. The middle can be empty. The [eight-step exterior graph](decimal-streams.md) follows one pair at a time, reading inwards. Each edge specifies a sum for each phase of the eight-step pattern. Allow any starting phase. Use the alternating growth schedule, beginning either with a gain or without one.
