@@ -454,18 +454,109 @@ struct Verifier {
     }
 };
 
+// Remember the supported sums at the flat anchor. Number the children
+// of each prefix in increasing order. Keep the parent/sum pairs so a
+// backwards pass can remove dead prefixes before the next round.
+// This replay never stores a list of strings.
+struct Projection {
+    vector<List> live, base, parent;
+    List mapped;
+    void reset() {
+        mapped.assign(1,0);
+        parent.clear();
+    }
+    void restrictAt(int col, List &keep, U first, U end) const {
+        if (col > int(live.size()))
+            return;
+        require(end-first == mapped.size(), "prefix coordinates");
+        const auto &masks = live[col-1];
+        for (U i = first; i < end; ++i)
+            keep[i] &= masks.at(mapped[i-first]);
+    }
+    void remember(int col, const List &keep, U first, U end) {
+        require(int(parent.size())+1 == col, "out of order");
+        parent.emplace_back();
+        auto &next = parent.back();
+        List links;
+        for (U i = first; i < end; ++i) {
+            U choices = keep[i];
+            require(choices < 1024 && i-first < 100000000, "invalid flat mark");
+            for (U m = choices; m; m &= m-1) {
+                U d = countr_zero(m);
+                next.push_back(10*(i-first)+d);
+                if (col <= int(live.size())) {
+                    U k = mapped.at(i-first), mask = live[col-1].at(k);
+                    require(mask >> d & 1, "prefix left the projected set");
+                    links.push_back(base[col-1].at(k)+popcount(mask & ((1u<<d)-1)));
+                }
+            }
+        }
+        mapped.swap(links);
+    }
+    string extreme(bool last) const {
+        string word;
+        U at = 0;
+        for (size_t i = 0; i < live.size(); ++i) {
+            U m = live[i].at(at);
+            require(m != 0, "unreachable trie node");
+            word += char('0'+(last ? 31-countl_zero(m) : countr_zero(m)));
+            at = base[i].at(at)+(last ? popcount(m)-1 : 0);
+        }
+        return word;
+    }
+    void project(int depth) {
+        require(depth >= 1 && depth >= int(live.size()) && depth <= int(parent.size()),
+                "bad projection");
+        live.assign(depth,List());
+        base.assign(depth,List());
+        List valid(parent.back().size(),1);
+        U total = 0;
+        for (int i = int(parent.size())-1; i >= 0; --i) {
+            List masks(i ? parent[i-1].size() : 1);
+            for (size_t j = 0; j < valid.size(); ++j) {
+                if (valid[j]) {
+                    U code = parent[i][j];
+                    masks.at(code/10) |= 1u<<(code%10);
+                }
+            }
+            if (i < depth) {
+                U size = 0;
+                for (U mask : masks) {
+                    if (!mask)
+                        continue;
+                    live[i].push_back(mask);
+                    base[i].push_back(size);
+                    size += popcount(mask);
+                }
+                if (i+1 == depth)
+                    total = size;
+                else
+                    require(size == live[i+1].size(), "projection ranks");
+            }
+            valid.swap(masks);
+        }
+        require(total > 0, "empty projection");
+        cout << "keep " << depth << ' ' << total << ' ' << extreme(false)
+             << ' ' << extreme(true) << '\n';
+    }
+};
+
 // Open intervals used for the short-period palindrome test. Here time
 // zero is the anchor, with an optional palindrome test. The last vertex has no outgoing edge.
 struct Open {
     int first, last, phase;
-    bool marked;
-    int second;
+    vector<uint8_t> equal;
+    int origin;
     string bits;
     vector<Prefix> state;
     List begin;
     U at(int t) const { return begin[t-first]; }
-    Open(const string &w, int p, int a, int b, bool mark, int extra) :
-        first(a), last(b), phase(p), marked(mark), second(extra), bits(w), state(b-a+1), begin(b-a+2) {
+    Open(const string &w, int p, int a, int b, const vector<int> &marks) :
+        first(a), last(b), phase(p), equal(b-a), origin(a), bits(w), state(b-a+1), begin(b-a+2) {
+        for (int t : marks) {
+            require(a <= t && t < b && !equal[t-a], "mark outside window or repeated");
+            equal[t-a] = 1;
+        }
         for (int i = 0; i < int(begin.size()); ++i)
             begin[i] = i;
         for (int t = a; t < b; ++t)
@@ -475,14 +566,20 @@ struct Open {
         int n = bits.size();
         return bits[((t+phase)%n+n)%n]=='1';
     }
-    bool step(int col, int lo, int hi) {
+    bool step(int col, int lo, int hi, Projection *prefixes = nullptr,
+              Projection *peer = nullptr, int offset = 0) {
         require(first <= lo && lo <= 0 && 1 <= hi && hi <= last, "window expanded");
         List keep(state.size(), col == 1 ? all-1 : all), temp(state.size());
+        if (prefixes)
+            prefixes->restrictAt(col,keep,at(0),at(1));
+        bool active = peer && first <= offset && offset < last && col <= int(peer->live.size());
+        if (active)
+            peer->restrictAt(col,keep,at(offset),at(offset+1));
         for (bool backward : {true,false}) {
             for (int k = 0; k < last-first; ++k) {
                 int t = backward ? last-1-k : first+k;
                 bool gain_here = gain(t);
-                auto &rules = marked && (t == 0 || t == second) ? equal_digits : law;
+                auto &rules = equal[t-origin] ? equal_digits : law;
                 for (U i = at(t); i < at(t+1); ++i) {
                     auto &a = state[i];
                     int h = gain_here ? a.last : 10;
@@ -507,6 +604,10 @@ struct Open {
                     return false;
             }
         }
+        if (prefixes)
+            prefixes->remember(col,keep,at(0),at(1));
+        if (active && lo <= offset && offset < hi)
+            peer->remember(col,keep,at(offset),at(offset+1));
         List split;
         uint64_t n = 0;
         for (int t = lo; t <= hi; ++t) {
@@ -536,7 +637,7 @@ struct Open {
                             continue;
                         int h = grow ? (a.last+u)%10 : (q+carry)%10;
                         int l = (q+a.low)%10;
-                        if ((col == 1 && h == 0) || (marked && (!t || t == second) && h != l))
+                        if ((col == 1 && h == 0) || (equal[t-origin] && h != l))
                             continue;
                         if (keep[j] >> (h+l) & 1)
                             b.next[carry] = temp[j]+popcount(keep[j]&((1u<<(h+l))-1));
@@ -561,8 +662,12 @@ void windows(bool marked, int gap = 0) {
         require(bool(cin >> p >> a >> b >> depth) && 0 <= p && p < int(w.size())
                 && -30000 <= a && a <= 0 && 1 <= b && b <= 30000
                 && 0 <= depth && depth <= 500, "window parameters");
-        require(gap < b, "second mark outside window");
-        Open test(w,p,a,b,marked,gap);
+        vector<int> marks;
+        if (marked)
+            marks.push_back(0);
+        if (gap)
+            marks.push_back(gap);
+        Open test(w,p,a,b,marks);
         cout << w << ' ' << p;
         for (int j = 1; j <= depth; ++j) {
             int l, r;
@@ -574,6 +679,56 @@ void windows(bool marked, int gap = 0) {
     }
     require(cin.eof(), "incomplete window");
 }
+
+// Like the single-window audit, with the option of replaying earlier
+// layers from the original interval under a proved prefix restriction.
+void feedback(vector<int> marks, bool anchors) {
+    string w;
+    int count;
+    require(bool(cin >> w >> count) && count > 0 && count <= 1024 && w.size() <= 1024 &&
+            w.find_first_not_of("01") == string::npos, "word and plan count");
+    while (count--) {
+        int p, rounds;
+        require(bool(cin >> p >> rounds) && p >= 0 && p < int(w.size()) && w[p] == '0' &&
+                rounds > 0 && rounds <= 1000, "feedback phase");
+        int distance = anchors ? marks.at(1) : 0;
+        require(!anchors || (distance > 0 && distance % int(w.size()) == 0),
+                "wrong anchor phase");
+        Projection sets[2];
+        while (rounds--) {
+            int side = 0;
+            if (anchors)
+                require(bool(cin >> side) && (side == 0 || side == 1), "bad anchor");
+            int offset = side ? -distance : distance;
+            Projection &prefixes = sets[side];
+            Projection *peer = anchors ? &sets[1-side] : nullptr;
+            if (peer) {
+                marks[1] = offset;
+                peer->reset();
+            }
+            int a, b, depth, k;
+            require(bool(cin >> a >> b >> depth >> k) && -30000 <= a && a <= 0 &&
+                    b >= 1 && b <= 30000 && 0 <= depth && depth <= 500 && (rounds ? k > 0 : k == 0),
+                    "feedback plan");
+            Open test(w,p,a,b,marks);
+            prefixes.reset();
+            for (int i = 1; i <= depth; ++i) {
+                int l, r;
+                require(bool(cin >> l >> r) && test.step(i,l,r,&prefixes,peer,offset), "empty too early");
+                cout << p << ' ' << i << ' ' << test.at(1)-test.at(0)
+                     << ' ' << test.state.size() << '\n';
+            }
+            if (k) {
+                prefixes.project(k);
+            } else {
+                require(!test.step(depth+1,0,1,&prefixes,peer,offset), "joint marks survived");
+                cout << p << ' ' << depth+1 << " empty\n";
+            }
+        }
+    }
+    string trailing;
+    require(!(cin >> trailing), "trailing plan");
+}
 } // namespace
 
 int main(int argc, char **argv) {
@@ -583,9 +738,19 @@ int main(int argc, char **argv) {
             Verifier(w).spacing();
         } else if (argc == 2 && string(argv[1]) == "windows") {
             windows(true);
+        } else if ((argc >= 2 && string(argv[1]) == "feedback") ||
+                   (argc == 3 && string(argv[1]) == "anchors")) {
+            vector<int> marks{0};
+            for (int j = 2; j < argc; ++j) {
+                string token = argv[j];
+                size_t end = 0;
+                marks.push_back(stoi(token,&end));
+                require(end == token.size(), "bad mark offset");
+            }
+            feedback(marks,string(argv[1]) == "anchors");
         } else if (argc == 3 && string(argv[1]) == "pair") {
             int gap = stoi(argv[2]);
-            require(gap > 0, "bad separation");
+            require(gap != 0, "bad separation");
             windows(true,gap);
         } else if (argc == 2 && string(argv[1]) == "runs") {
             windows(false);

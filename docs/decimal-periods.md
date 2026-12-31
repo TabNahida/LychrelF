@@ -25,7 +25,7 @@ If the least period is at most 13, **163 consecutive additions** restrict the re
 
 Allow periods through 15 and use 492 additions. Only `00100101010101` of length 14 is added to the list of growth blocks. The 355-step visit test above concerns periods through 13. None of these window lengths is claimed to be optimal.
 
-For `0001` the visit times obey a second restriction. Allow 479 earlier and 620 later additions in the same run for each tested output. Any two such palindromes are **at least 24 additions apart, at a multiple of 12**. Attainment of 24 is open here.
+For `0001` the visit times obey a second restriction. Allow 479 earlier and 620 later additions in the same run for each tested output. Any two such palindromes are **at least 24 additions apart, at a multiple of 12**. The [joint visit test](decimal-recurrence.md) raises the lower bound to 156 with 195 earlier and 189 later steps.
 
 ## 2. The full list and how to read it
 

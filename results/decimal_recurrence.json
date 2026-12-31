@@ -1,0 +1,3199 @@
+{
+  "plan_sha256": "e258825d8ea5207cbb31a6593b11a9fff33e2840eefa451f50d8a5aeed1bfe74",
+  "phases_sha256": "0417cc081f99d7d7bc16fe6b4eeefbc7c59a39c6ad03a953b12176a7416b2beb",
+  "heights": {
+    "states": 342,
+    "moves": 684,
+    "maximum_cost": 2,
+    "trim_left": 6,
+    "trim_right": 12,
+    "source_sha256": "86eb5e72eb3eb8da96afacf2e4c73c72359057c411424560244b65d030d94606"
+  },
+  "bounds": [
+    {
+      "word": "0001",
+      "phase": 2,
+      "earlier": 78,
+      "later": 90,
+      "tests": 32,
+      "span_lower_bounds_from_two_visits": [
+        48
+      ]
+    },
+    {
+      "word": "0001",
+      "phase": 2,
+      "earlier": 195,
+      "later": 189,
+      "tests": 41,
+      "span_lower_bounds_from_two_visits": [
+        156
+      ]
+    },
+    {
+      "word": "000100011",
+      "phase": 4,
+      "earlier": 205,
+      "later": 242,
+      "tests": 105,
+      "span_lower_bounds_from_two_visits": [
+        9,
+        36,
+        108
+      ]
+    },
+    {
+      "word": "00001110001",
+      "phase": 3,
+      "earlier": 290,
+      "later": 345,
+      "tests": 45,
+      "span_lower_bounds_from_two_visits": [
+        66,
+        264
+      ]
+    }
+  ],
+  "tests": 191,
+  "rounds": 236,
+  "vertices": 51675762950,
+  "arcs": 64741217808,
+  "cases": [
+    {
+      "period": 4,
+      "marks": [
+        0
+      ],
+      "phase": 0,
+      "last_column": 2,
+      "projected_sets": [],
+      "vertices": 61,
+      "arcs": 60,
+      "peak_vertices": 61,
+      "peak_arcs": 60,
+      "sha256": "b6d55bf607fc0990a39469f8f90930135b70147490d90659fd6cd36d888bc895"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0
+      ],
+      "phase": 1,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "4465189a773e9dc39fb879d53150d55f366cead966fcaa16e76e774692049f1e"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0
+      ],
+      "phase": 3,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "fcd0e8daeb1f01b43d4dc53a86efe60a60ee4a9eb6ae357ebf590141ca893c6a"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        4
+      ],
+      "phase": 2,
+      "last_column": 9,
+      "projected_sets": [],
+      "vertices": 4589989,
+      "arcs": 5694937,
+      "peak_vertices": 2111428,
+      "peak_arcs": 2580993,
+      "sha256": "28aae489b685d074ab5d0c44802eef06706d2cc941d354ac99afc731c0c85633"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        8
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10518500,
+      "arcs": 12801904,
+      "peak_vertices": 2276787,
+      "peak_arcs": 2568384,
+      "sha256": "979cb70be663b48aab9201b63ba28e2eda5ffdf8afa7f389c8553a1ae64cdd40"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        12
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 46106818,
+      "arcs": 58013206,
+      "peak_vertices": 8527517,
+      "peak_arcs": 10677755,
+      "sha256": "21416c630a2b17f9cf7e36d1e9eda7af881b7227ab4327f5b4fcb35e0768c94a"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        16
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 9869512,
+      "arcs": 12115894,
+      "peak_vertices": 2107698,
+      "peak_arcs": 2477076,
+      "sha256": "d13cfba21d5a8a677c0dbfe79b094f2ae38e39b9199b6bb1315097bbb94dfcd6"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        20
+      ],
+      "phase": 2,
+      "last_column": 8,
+      "projected_sets": [],
+      "vertices": 2788801,
+      "arcs": 3462881,
+      "peak_vertices": 2091888,
+      "peak_arcs": 2563344,
+      "sha256": "882958dcf37de13150abc9e6a53ec62828bb3b051615e4dcb5a91b6377e6f14f"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        24
+      ],
+      "phase": 2,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 121104344,
+      "arcs": 152006481,
+      "peak_vertices": 9091541,
+      "peak_arcs": 11702823,
+      "sha256": "3642a0fcd88d85e5187a124d8feb5491983fa45ed410e7a1eaf8c0feebf0f209"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        28
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10250094,
+      "arcs": 12715090,
+      "peak_vertices": 2120352,
+      "peak_arcs": 2632321,
+      "sha256": "3a7b2186ea01071dae2c08c5da4b14b03761ed684de57e0a6395745916cee106"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        32
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10722712,
+      "arcs": 12918290,
+      "peak_vertices": 2282744,
+      "peak_arcs": 2677343,
+      "sha256": "eed9485f27b013531c5cdef7b829d78f4cc1d78a6b8e4bd04b3c5fccc1c5a1f8"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        36
+      ],
+      "phase": 2,
+      "last_column": 18,
+      "projected_sets": [],
+      "vertices": 90527765,
+      "arcs": 115459592,
+      "peak_vertices": 9045727,
+      "peak_arcs": 12119832,
+      "sha256": "44785bf09791dfb1f2a00906f17b2c126ab01160c7b5f9d267baccd513b54cb1"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        40
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10581522,
+      "arcs": 13451450,
+      "peak_vertices": 2193588,
+      "peak_arcs": 2727475,
+      "sha256": "16fb674ece5aeb3e44c2ba351c3c45b9b90f22b1c7440228954ed7e9020683de"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        44
+      ],
+      "phase": 2,
+      "last_column": 9,
+      "projected_sets": [],
+      "vertices": 4349330,
+      "arcs": 5504461,
+      "peak_vertices": 1854682,
+      "peak_arcs": 2315320,
+      "sha256": "0ed022b7922143e65c5f394b7c4a20c52e6bcf56d7c26b3a489864d29f282f78"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        48
+      ],
+      "phase": 2,
+      "last_column": 29,
+      "projected_sets": [
+        59238
+      ],
+      "vertices": 1658190169,
+      "arcs": 2108085540,
+      "peak_vertices": 27895066,
+      "peak_arcs": 37901270,
+      "sha256": "a0cdeef247d1cfe5c395238498c604faaefe48b27c1a629391d7cd4b1ea864d1"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        52
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10827467,
+      "arcs": 13944733,
+      "peak_vertices": 2296292,
+      "peak_arcs": 2937762,
+      "sha256": "9859525a0f6d5eb1b790bd7d4bee80224d431ea2b42991da71446c0fb097fb2e"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        56
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 11306277,
+      "arcs": 14086304,
+      "peak_vertices": 2296591,
+      "peak_arcs": 2726282,
+      "sha256": "372891123eb7b7878721eba54be320e3f046f01250de83899ca4fae624ba022d"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        60
+      ],
+      "phase": 2,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 48947667,
+      "arcs": 62461247,
+      "peak_vertices": 3413143,
+      "peak_arcs": 4575425,
+      "sha256": "82eb45ed0e9b532d39b4d29fe781ee24359ee4077c89a9000d7909efb344a53a"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        64
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10969291,
+      "arcs": 14375057,
+      "peak_vertices": 2178526,
+      "peak_arcs": 2877069,
+      "sha256": "874f0fda144c3fc72962dcc123ee796e8eaf16859e783dd5fc646e1d49e568e2"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        68
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 11128449,
+      "arcs": 13723065,
+      "peak_vertices": 2215075,
+      "peak_arcs": 2773480,
+      "sha256": "1ccf4352d31bd1fcd62772b0e9a19c74288c2bf04c2de7c6ce5ad091a892be5c"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        72
+      ],
+      "phase": 2,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 489810931,
+      "arcs": 629512642,
+      "peak_vertices": 27989134,
+      "peak_arcs": 37523966,
+      "sha256": "2a9cc21e50a699b8b3a966134abd1e2f11f3cc1fa3334be87e8c7e033af511d4"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        76
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11034546,
+      "arcs": 14021833,
+      "peak_vertices": 2231784,
+      "peak_arcs": 2789070,
+      "sha256": "f6b8a2c182a4d8217433d9dc2761000f5e9f979c6221064e3f16e67df9b8f2ef"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        80
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 9390492,
+      "arcs": 12280891,
+      "peak_vertices": 2246088,
+      "peak_arcs": 2999268,
+      "sha256": "07c55cf96eabee024525bcd61716c0229ffa8e7294da68917b25a786342689ac"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        84
+      ],
+      "phase": 2,
+      "last_column": 28,
+      "projected_sets": [
+        25564
+      ],
+      "vertices": 1492393773,
+      "arcs": 1901547130,
+      "peak_vertices": 27949843,
+      "peak_arcs": 37557362,
+      "sha256": "01474a76331c276045dca7453538a22103ba6b64c63244d6d581d96762a6b599"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        88
+      ],
+      "phase": 2,
+      "last_column": 13,
+      "projected_sets": [],
+      "vertices": 10848190,
+      "arcs": 13947109,
+      "peak_vertices": 2186806,
+      "peak_arcs": 2928367,
+      "sha256": "f4b3bd42369da18719bf151867983deff58bdf1b4b859cb30b4224692a44d1a9"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        92
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10259258,
+      "arcs": 13021661,
+      "peak_vertices": 2118233,
+      "peak_arcs": 2760442,
+      "sha256": "8f455908058e40326611432a81e98423dd1da87741cd2fab95ccb278a0a9eb8e"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        96
+      ],
+      "phase": 2,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 471516578,
+      "arcs": 598222526,
+      "peak_vertices": 27962350,
+      "peak_arcs": 37309571,
+      "sha256": "0e792a61db8b70071428ea17f717b7230086e0cc4f354d7e84dd6bbd9098c193"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        100
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11250144,
+      "arcs": 14452323,
+      "peak_vertices": 2254408,
+      "peak_arcs": 2916544,
+      "sha256": "84792b3e6a64ba63bd0620855938a301f9cbe31d209aea2aacb0c4e77666740f"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        104
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10814452,
+      "arcs": 13980204,
+      "peak_vertices": 2191909,
+      "peak_arcs": 2934189,
+      "sha256": "8d426825eba4d7b35115f9548f33ad29693c14c9b88986d538d12b4aa7434786"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        108
+      ],
+      "phase": 2,
+      "last_column": 34,
+      "projected_sets": [
+        34952,
+        17165
+      ],
+      "vertices": 1934954479,
+      "arcs": 2466688619,
+      "peak_vertices": 25296632,
+      "peak_arcs": 34048633,
+      "sha256": "5b663fb048ca9269e73d3dd99c73b3c4f05fe589b7eabb77ee99357408c73e59"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        112
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11007317,
+      "arcs": 14401751,
+      "peak_vertices": 2284720,
+      "peak_arcs": 3060078,
+      "sha256": "8522c627a601b0c0261fc898d4d69c03fd22604eaa82c15202cce5ffe40c83ea"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        116
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 11201230,
+      "arcs": 14327257,
+      "peak_vertices": 2286988,
+      "peak_arcs": 2945165,
+      "sha256": "b9e81178aee48729679a64943257d54d0f6672ce356fb3caf35ccc41eddeb77f"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        120
+      ],
+      "phase": 2,
+      "last_column": 30,
+      "projected_sets": [
+        6072
+      ],
+      "vertices": 1107424135,
+      "arcs": 1426838796,
+      "peak_vertices": 27954398,
+      "peak_arcs": 37606397,
+      "sha256": "6beea4e165c3cff0385aca530202c0aed6f33b915f428d31189906ba52348c1d"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        124
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11078328,
+      "arcs": 14573775,
+      "peak_vertices": 2274469,
+      "peak_arcs": 3052692,
+      "sha256": "b745b083aedb1f3318af8b72689a490a88bc55a08980763aadfac2cf5206caf2"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        128
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 10914826,
+      "arcs": 14001434,
+      "peak_vertices": 2175149,
+      "peak_arcs": 2687558,
+      "sha256": "cb93ab2eb910d6b3d0024756053dded4954478a59e0f2ec64372953019361ea4"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        132
+      ],
+      "phase": 2,
+      "last_column": 33,
+      "projected_sets": [
+        7229
+      ],
+      "vertices": 1201048330,
+      "arcs": 1541699090,
+      "peak_vertices": 27995254,
+      "peak_arcs": 37945215,
+      "sha256": "ec416783753cca2e8bb09728a9a6f9d06a8813dab424ab0a8c7abff39e0cfbe3"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        136
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11327902,
+      "arcs": 14613659,
+      "peak_vertices": 2240688,
+      "peak_arcs": 2894119,
+      "sha256": "da1b4257c606ee6022a97fd097003b89dbaa58b10328c3325f6442e971ea016d"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        140
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 11137107,
+      "arcs": 14384236,
+      "peak_vertices": 2233442,
+      "peak_arcs": 2880765,
+      "sha256": "8313f4e144ea0e0110852408368afec3f9d3ef54a22b9b882b5576dbfdaa8f19"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        144
+      ],
+      "phase": 2,
+      "last_column": 31,
+      "projected_sets": [],
+      "vertices": 582627687,
+      "arcs": 750396721,
+      "peak_vertices": 27965461,
+      "peak_arcs": 37631650,
+      "sha256": "e6386a0ae7e99d59fa6a118b235548af996e18539dd2ee92f44a11327888c242"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        148
+      ],
+      "phase": 2,
+      "last_column": 14,
+      "projected_sets": [],
+      "vertices": 11487949,
+      "arcs": 14688232,
+      "peak_vertices": 2288580,
+      "peak_arcs": 2995437,
+      "sha256": "079ef575df3f28599a2387dcaacc49fb21c94daa7bb64dd572ec34ced1e508c5"
+    },
+    {
+      "period": 4,
+      "marks": [
+        0,
+        152
+      ],
+      "phase": 2,
+      "last_column": 12,
+      "projected_sets": [],
+      "vertices": 11027548,
+      "arcs": 14158506,
+      "peak_vertices": 2208974,
+      "peak_arcs": 2760808,
+      "sha256": "b16da2e2a32c3bc98d5e197c5c82e342681baff15a05efcebff06df224844598"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 0,
+      "last_column": 4,
+      "projected_sets": [],
+      "vertices": 5286,
+      "arcs": 6264,
+      "peak_vertices": 4175,
+      "peak_arcs": 5111,
+      "sha256": "4f917df145b221f72b56ddd5e1569a78a494418dd1a4f97cd8ba9f41a5de0fc6"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 1,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "4465189a773e9dc39fb879d53150d55f366cead966fcaa16e76e774692049f1e"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 2,
+      "last_column": 7,
+      "projected_sets": [],
+      "vertices": 607678,
+      "arcs": 761575,
+      "peak_vertices": 492301,
+      "peak_arcs": 616799,
+      "sha256": "29c91daa0ca9b5090f8804876714a3719c8b1c462696037034cb4e44c254bfbe"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 3,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "fcd0e8daeb1f01b43d4dc53a86efe60a60ee4a9eb6ae357ebf590141ca893c6a"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 5,
+      "last_column": 2,
+      "projected_sets": [],
+      "vertices": 383,
+      "arcs": 382,
+      "peak_vertices": 383,
+      "peak_arcs": 382,
+      "sha256": "f54ba6fec709951314eae482afec940ecb0763312e84c486cdfcdda0f049f65e"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 6,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "270c1fdc1d1a3d930e7c955b28e487ff7a2dc74bf36146503a98cc6593de825c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 7,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "adf346282ebda810f99bc048e9dc6c3761ad24aa306e62674b8b5d5fcaa28a74"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0
+      ],
+      "phase": 8,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "01ab18b4e0b08a4ffa5a7fa9bb9e99315213f52137010477d59fc70b8e5190fa"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        18
+      ],
+      "phase": 4,
+      "last_column": 21,
+      "projected_sets": [],
+      "vertices": 40846374,
+      "arcs": 52539524,
+      "peak_vertices": 3398459,
+      "peak_arcs": 4587983,
+      "sha256": "63cce9d780e58b0889a4ec31615d9aeb95a36517700034ece3988adff6973d87"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        27
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 51459617,
+      "arcs": 64712442,
+      "peak_vertices": 3198933,
+      "peak_arcs": 4301843,
+      "sha256": "87427e7f2b170b2cd927967ae86b145088839097b4aa3d77cc73e18cc046d9b9"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        27
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 43531634,
+      "arcs": 55610157,
+      "peak_vertices": 3188166,
+      "peak_arcs": 4312025,
+      "sha256": "bda44e06c0b5bff6de06aff85ab09ed15d269830a30f31f9096af9410b42411d"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        36
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 160376384,
+      "arcs": 204539449,
+      "peak_vertices": 10372832,
+      "peak_arcs": 14081079,
+      "sha256": "da84b4591cde3ba5882d039572a8718e3699813505853f03a43781ead5fdae2b"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        45
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 164810110,
+      "arcs": 209088896,
+      "peak_vertices": 10351317,
+      "peak_arcs": 13932768,
+      "sha256": "939817c7c7651c53bdf301a1e8173bca5b6dcd768540b75a2b46ed1b3b5ecd13"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        45
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 123206305,
+      "arcs": 157784816,
+      "peak_vertices": 10399335,
+      "peak_arcs": 14052135,
+      "sha256": "9440f116fd5efc93094f9ecac2a519879b593ec1308d1110be5cee1f3415192c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        45
+      ],
+      "phase": 4,
+      "last_column": 29,
+      "projected_sets": [],
+      "vertices": 128695231,
+      "arcs": 162505755,
+      "peak_vertices": 7192529,
+      "peak_arcs": 9801454,
+      "sha256": "59d466c8ddc74d276bdc488e180557607fd693b62c83d90632e6c2ef81baf2d1"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        63
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 100460919,
+      "arcs": 128784249,
+      "peak_vertices": 7184621,
+      "peak_arcs": 9749434,
+      "sha256": "25969ed8f28a644f9d9120d7f0bb9fd88033af0bfbb487d7d3d754e8ef8582b3"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        72
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 162034805,
+      "arcs": 209258668,
+      "peak_vertices": 13782149,
+      "peak_arcs": 18526892,
+      "sha256": "8b41ec438af98493c265f05ccb81c8b5dfebce25926bf6a85405dabf6d4df821"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        81
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 123245487,
+      "arcs": 157455936,
+      "peak_vertices": 7195450,
+      "peak_arcs": 9818385,
+      "sha256": "d3aa7f5f540a6f681f390457a62d28e148c631f2065f3f9d0931bda2bce00c81"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        90
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 166659918,
+      "arcs": 211233545,
+      "peak_vertices": 9976117,
+      "peak_arcs": 13343237,
+      "sha256": "eee8cbcae64bc5261e8c5591fe4d2c796b0ef80190e6b4d181da5d155036c64d"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        36,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 166136790,
+      "arcs": 213555031,
+      "peak_vertices": 12717159,
+      "peak_arcs": 17132275,
+      "sha256": "1cb6d92aa038d11e54a4902ca418059f90ef925851db3d183cffa2e72d8206cc"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        54
+      ],
+      "phase": 4,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 79121244,
+      "arcs": 103107953,
+      "peak_vertices": 7169612,
+      "peak_arcs": 9744487,
+      "sha256": "e642a30f73c82b9645535b2b0d96d7a209adcdf3dfff14c3d001b3fffbe12ded"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        63
+      ],
+      "phase": 4,
+      "last_column": 18,
+      "projected_sets": [],
+      "vertices": 73850322,
+      "arcs": 95785246,
+      "peak_vertices": 7191985,
+      "peak_arcs": 9761229,
+      "sha256": "d198ad69a95f41ac66d1e0db229da97c6f0f562828dd5f099c093bd1cde9d4d8"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        72
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 204450598,
+      "arcs": 256920299,
+      "peak_vertices": 13781818,
+      "peak_arcs": 18493082,
+      "sha256": "f8dd03dd899ce1734ce98652c7afbcc91c2830888a93fbb8be923607ba55b437"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        81
+      ],
+      "phase": 4,
+      "last_column": 32,
+      "projected_sets": [],
+      "vertices": 162870192,
+      "arcs": 207023737,
+      "peak_vertices": 7189380,
+      "peak_arcs": 9809672,
+      "sha256": "69d54f9c8df45c3a0b7b46f917b134dab9af24efd77b28285e169103108da6d0"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        90
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 116721277,
+      "arcs": 148261970,
+      "peak_vertices": 9967036,
+      "peak_arcs": 13415451,
+      "sha256": "2578c02efe77cf8ef1fd1eb012815594e565373c1cb016c52c7cc117d6272120"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        45,
+        99
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 194933535,
+      "arcs": 246869332,
+      "peak_vertices": 12781150,
+      "peak_arcs": 17284113,
+      "sha256": "f3533742c6302de7d44e8b3379475175f420f7462b221e29fc494a94aeb1b694"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        54,
+        63
+      ],
+      "phase": 4,
+      "last_column": 17,
+      "projected_sets": [],
+      "vertices": 63921225,
+      "arcs": 83857458,
+      "peak_vertices": 7189467,
+      "peak_arcs": 9812244,
+      "sha256": "64068c05d2d1504eae28dec66998d9d176854bbce81fbcc5a9b36d4b8fca1ab8"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        54,
+        72
+      ],
+      "phase": 4,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 81407515,
+      "arcs": 105064678,
+      "peak_vertices": 7173489,
+      "peak_arcs": 9715547,
+      "sha256": "05b4a332f0206d1b4db6406ea22ef11475439dcd5b25a4e0276eb45328a4f12c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        54,
+        81
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 78301403,
+      "arcs": 100994405,
+      "peak_vertices": 7192001,
+      "peak_arcs": 9793296,
+      "sha256": "fca930600e26f757a7d8548db46f86a0818311b3414ec8eedb4fc70abd49da31"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        54,
+        90
+      ],
+      "phase": 4,
+      "last_column": 21,
+      "projected_sets": [],
+      "vertices": 101959742,
+      "arcs": 132174801,
+      "peak_vertices": 9962612,
+      "peak_arcs": 13417440,
+      "sha256": "dc00d9216279679d770bc0602c865b4e5171ec60dbb594a46db353b0cfcd6f70"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        54,
+        99
+      ],
+      "phase": 4,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 119097304,
+      "arcs": 153633019,
+      "peak_vertices": 12746423,
+      "peak_arcs": 17182971,
+      "sha256": "1a8ddd2570b530c96a3524e9301ddf32491d89ea99c816e6ebf00d8750e4c6b0"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        63,
+        72
+      ],
+      "phase": 4,
+      "last_column": 20,
+      "projected_sets": [],
+      "vertices": 76296414,
+      "arcs": 99119956,
+      "peak_vertices": 7192352,
+      "peak_arcs": 9783792,
+      "sha256": "c73248c7f67ac293a3f952e78d85e8146e4af983a5f81f8556ceaa19cf1eb329"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        63,
+        81
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 97399434,
+      "arcs": 125708666,
+      "peak_vertices": 7191556,
+      "peak_arcs": 9732354,
+      "sha256": "c1a0ce475f160c0f04cc3263de9128676bf3b1f933f65d571142352aa175b12e"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        63,
+        90
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 145209177,
+      "arcs": 184634399,
+      "peak_vertices": 9983560,
+      "peak_arcs": 13529192,
+      "sha256": "6249ec2b72df2febc80ca0689746210323e59d17fa269583428766c4b8e07009"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 198142142,
+      "arcs": 246054024,
+      "peak_vertices": 12788942,
+      "peak_arcs": 17337384,
+      "sha256": "6668e6bace24c098348a2e1e76cb70598b162268b4bdac1b26a990df742caeb5"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        72,
+        81
+      ],
+      "phase": 4,
+      "last_column": 36,
+      "projected_sets": [],
+      "vertices": 168967955,
+      "arcs": 207800715,
+      "peak_vertices": 7197984,
+      "peak_arcs": 9766016,
+      "sha256": "4df80d5ac47c8d6d796d20ec24fe612b4f852212d9c280f95ab769f902ba3704"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        72,
+        90
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 119087145,
+      "arcs": 152326645,
+      "peak_vertices": 9990778,
+      "peak_arcs": 13549336,
+      "sha256": "74b56390571c56caf4c30e0e867882bbdae1ec8de1bcb03291604048d9891b55"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 181983665,
+      "arcs": 228286019,
+      "peak_vertices": 12733505,
+      "peak_arcs": 17269980,
+      "sha256": "ea10908b16b613608bdb676b61e7a0526d3ff5978d48ac0bb7a607a7341efdc1"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 136852028,
+      "arcs": 174991110,
+      "peak_vertices": 9976394,
+      "peak_arcs": 13517867,
+      "sha256": "e3c59300963e312d57c726f998a7d22830b49811aa041375d045de6ea027e6e6"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        81,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 159414517,
+      "arcs": 203480219,
+      "peak_vertices": 12798869,
+      "peak_arcs": 17262772,
+      "sha256": "80082642ffe6c4e062825ec1533e079be960c7e817d01d383745ace528f0de42"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        9,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 222136472,
+      "arcs": 278410856,
+      "peak_vertices": 12791583,
+      "peak_arcs": 17283120,
+      "sha256": "c79eab30c335e1ab8664d659b179836e9134c2b5727e94916359e8dca528bec1"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        54,
+        63
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 97812926,
+      "arcs": 126085647,
+      "peak_vertices": 7175819,
+      "peak_arcs": 9661127,
+      "sha256": "69af621089268131ed04d30c14a892fab52b25ebbe40323bda717601db7b2e52"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        54,
+        72
+      ],
+      "phase": 4,
+      "last_column": 20,
+      "projected_sets": [],
+      "vertices": 77723759,
+      "arcs": 100397269,
+      "peak_vertices": 7174019,
+      "peak_arcs": 9705460,
+      "sha256": "0b24fca0ed32cca2e968633d6487339fa69d50b9a1e8eb74bb0ad103900cd3ab"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        54,
+        81
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 100319722,
+      "arcs": 124250031,
+      "peak_vertices": 7197650,
+      "peak_arcs": 9715585,
+      "sha256": "2b54a7521e989f69dc546df7101a137f5f91eee2b47dcda49632f66ed41c9906"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        54,
+        90
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 153501696,
+      "arcs": 193084574,
+      "peak_vertices": 9986441,
+      "peak_arcs": 13492492,
+      "sha256": "b4f747edad3fdafe2d46e62ed8e1105d3f5a1d345f4a95c71ca72eb658c147bf"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        54,
+        99
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 171924665,
+      "arcs": 216142347,
+      "peak_vertices": 12786233,
+      "peak_arcs": 17132612,
+      "sha256": "e9d8d8129036e37697370e298639c3937ec8747e1846000c121ed3d5d2b663c6"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        63,
+        72
+      ],
+      "phase": 4,
+      "last_column": 30,
+      "projected_sets": [],
+      "vertices": 143564866,
+      "arcs": 180762625,
+      "peak_vertices": 7194839,
+      "peak_arcs": 9799894,
+      "sha256": "b0a73aac9e22d4abc020116abe97bcd80e96d27ed3e0a1c36c90db57ad5ae71c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        63,
+        81
+      ],
+      "phase": 4,
+      "last_column": 20,
+      "projected_sets": [],
+      "vertices": 71069698,
+      "arcs": 91161558,
+      "peak_vertices": 7191223,
+      "peak_arcs": 9696516,
+      "sha256": "d5b517cfeadc7e55509ebfbd347416b3426a87e1ddfb69b79d3d66aa9431d0e5"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        63,
+        90
+      ],
+      "phase": 4,
+      "last_column": 30,
+      "projected_sets": [],
+      "vertices": 178905685,
+      "arcs": 220730223,
+      "peak_vertices": 9969121,
+      "peak_arcs": 13399630,
+      "sha256": "15a1c5acc22fc40f0c7ace9f93d4a2a268197ed796bfb9e80368f61ba2a928bb"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 38,
+      "projected_sets": [],
+      "vertices": 340272044,
+      "arcs": 426334141,
+      "peak_vertices": 12781995,
+      "peak_arcs": 17096193,
+      "sha256": "1ed4e6483f9d515cd6d9cdfc50753f172a59a63212d39d7a16c7d3e4af72c522"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        72,
+        81
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 110116149,
+      "arcs": 139882644,
+      "peak_vertices": 7179525,
+      "peak_arcs": 9778055,
+      "sha256": "19aa3579d38e8457bfddfbdc10d2ab4f4dd7d28091f6f96d87b8ce2a52937cca"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        72,
+        90
+      ],
+      "phase": 4,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 90888733,
+      "arcs": 118182082,
+      "peak_vertices": 9975721,
+      "peak_arcs": 13324693,
+      "sha256": "1b3d048cf9ff690c8079c5cdd6c82680a17b26e5189ed99d6bf952a0bf313b34"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 174265180,
+      "arcs": 221410854,
+      "peak_vertices": 12749839,
+      "peak_arcs": 17264901,
+      "sha256": "2017a08db858425b58025d968c25490b1408c91ee14659b8199e36618923d98c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 159108045,
+      "arcs": 201786253,
+      "peak_vertices": 9997536,
+      "peak_arcs": 13550423,
+      "sha256": "efb93e99fa00472ddb0cbabca2b918550b7d66d03f9f2b29085477f97a1fb458"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        81,
+        99
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 137276991,
+      "arcs": 173150919,
+      "peak_vertices": 12798805,
+      "peak_arcs": 17323520,
+      "sha256": "7561389d2b4ab0304cdf7b940fa995c43120244e0147b5e4b3917522935e4d11"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        18,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 31,
+      "projected_sets": [],
+      "vertices": 236701369,
+      "arcs": 295195739,
+      "peak_vertices": 12736158,
+      "peak_arcs": 17247830,
+      "sha256": "3db8e0cea63556d4e3a4cef7d230bc2bc1c780b8b74022342d7363c5dd4e48e8"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        36,
+        63
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 190831872,
+      "arcs": 246786956,
+      "peak_vertices": 13785750,
+      "peak_arcs": 18783875,
+      "sha256": "a534b68b75f675d55519a359966568efd255845a50e6f059919e8fb1d66e6ee8"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        36,
+        72
+      ],
+      "phase": 4,
+      "last_column": 35,
+      "projected_sets": [],
+      "vertices": 178624512,
+      "arcs": 224800717,
+      "peak_vertices": 7178281,
+      "peak_arcs": 9689167,
+      "sha256": "b02f2a8dc80a1ce1ba421cbe0ceb6e94d2f786199f1c929dc5d51de32fc64d4f"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        36,
+        81
+      ],
+      "phase": 4,
+      "last_column": 21,
+      "projected_sets": [],
+      "vertices": 88127233,
+      "arcs": 112709284,
+      "peak_vertices": 7188852,
+      "peak_arcs": 9786024,
+      "sha256": "cb2fb7cc588620b1e2411089a43f630691d5520eb48ea757a7446ff9ddf345cb"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        36,
+        90
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 132392562,
+      "arcs": 169685466,
+      "peak_vertices": 9993023,
+      "peak_arcs": 13504912,
+      "sha256": "4e6f08995ccf5b13776ab0103d244250504bd9d9349df2ae2dad2bd1790e9377"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        36,
+        99
+      ],
+      "phase": 4,
+      "last_column": 33,
+      "projected_sets": [],
+      "vertices": 280800393,
+      "arcs": 358537895,
+      "peak_vertices": 12790808,
+      "peak_arcs": 17275833,
+      "sha256": "c0b6546d4e11f166e708ad71e506b99976f4b4dfc5a50312d9ee62b9c8c72cb1"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        54,
+        63
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 84213154,
+      "arcs": 107864611,
+      "peak_vertices": 7196889,
+      "peak_arcs": 9752417,
+      "sha256": "4a5fe215d5a1f0966e73d08cbe67f2d70bbbbce589e09d8c4048650e3ef7a676"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        54,
+        81
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 94936853,
+      "arcs": 120043327,
+      "peak_vertices": 7195811,
+      "peak_arcs": 9801036,
+      "sha256": "cb65678031fe48e9f1b3c712325dcb615a1b7db0538a69e2e051f6ed443815c9"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        54,
+        90
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 153488786,
+      "arcs": 192157866,
+      "peak_vertices": 9999035,
+      "peak_arcs": 13427211,
+      "sha256": "fbb9c2162d39105318df92543746820a6658ed837676c061cc1a2b9fa0914d63"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        54,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 183168080,
+      "arcs": 230768309,
+      "peak_vertices": 12768624,
+      "peak_arcs": 17156972,
+      "sha256": "67df0b2a5dacb1ea86b829b0316445f102afd18ce7013554ac611a953543ef69"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        63,
+        72
+      ],
+      "phase": 4,
+      "last_column": 29,
+      "projected_sets": [],
+      "vertices": 217615343,
+      "arcs": 272908673,
+      "peak_vertices": 13749941,
+      "peak_arcs": 18709690,
+      "sha256": "409a76766781bf944dace66ffe70e678b794517d899595ba3ad60d8fbf906fba"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        63,
+        81
+      ],
+      "phase": 4,
+      "last_column": 29,
+      "projected_sets": [],
+      "vertices": 137589509,
+      "arcs": 172221058,
+      "peak_vertices": 7188938,
+      "peak_arcs": 9671419,
+      "sha256": "8e52eac45b3e1fe56f3b438588ba52219a59986f82a7b7bb091b55f3efab79a2"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        63,
+        90
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [
+        25467
+      ],
+      "vertices": 488981993,
+      "arcs": 611567504,
+      "peak_vertices": 9990985,
+      "peak_arcs": 13499470,
+      "sha256": "c6fb05c73752c4ad2023ec80b675917b4847232020c92039698e699676ab4505"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [
+        24643
+      ],
+      "vertices": 471779587,
+      "arcs": 594825682,
+      "peak_vertices": 12717844,
+      "peak_arcs": 17191401,
+      "sha256": "c146828b118831941921053ef9c4e01c7a669d673bddd619152374fd63a7bb9d"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        72,
+        81
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 101718459,
+      "arcs": 130310424,
+      "peak_vertices": 7178286,
+      "peak_arcs": 9749257,
+      "sha256": "4934459183f702dd9e231428674c37d26e53030f8e4ae3734d60379266e8a83a"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        72,
+        90
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 148422358,
+      "arcs": 189249347,
+      "peak_vertices": 9988621,
+      "peak_arcs": 13346902,
+      "sha256": "0d61332f825876ed8131a8b8e1b49309746b06ff840012a36a371eec36a2fe15"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [
+        15918,
+        22846
+      ],
+      "vertices": 969487127,
+      "arcs": 1215332288,
+      "peak_vertices": 12797278,
+      "peak_arcs": 17319568,
+      "sha256": "48dc881436eea19ac8838d0bccd065682f66ec6facec12f270506fe07c507270"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 144659004,
+      "arcs": 182448232,
+      "peak_vertices": 9990801,
+      "peak_arcs": 13540304,
+      "sha256": "1d3fdc6fb18417a43d8b5089cb44eff9ffb1653426b84f4cb30a27d74f0cf9a6"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        81,
+        99
+      ],
+      "phase": 4,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 153239060,
+      "arcs": 196036471,
+      "peak_vertices": 12777109,
+      "peak_arcs": 17328177,
+      "sha256": "34ccbbfca28381cd799f56d91b7a5966cdb195826858b8571dcf4221f55fcc82"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        27,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 197916667,
+      "arcs": 251796167,
+      "peak_vertices": 12793260,
+      "peak_arcs": 17337488,
+      "sha256": "370f55b11d197311bf2d8c0d78ecd68bd7d2e6535908dcd57c9561b09dce7982"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        45,
+        72
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [],
+      "vertices": 112521027,
+      "arcs": 143463882,
+      "peak_vertices": 7191656,
+      "peak_arcs": 9742609,
+      "sha256": "20d8a512ce363c8e037b2f5a0601faf1003abdb26cab952714aa81b8794f7cae"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        45,
+        81
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [
+        28923,
+        31919
+      ],
+      "vertices": 1259556850,
+      "arcs": 1576019473,
+      "peak_vertices": 13792516,
+      "peak_arcs": 18626836,
+      "sha256": "f54e70a16a77282e66b03746676465b62c8611d45b5472eb4d25ea755acb4df7"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        45,
+        90
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 127954237,
+      "arcs": 161040138,
+      "peak_vertices": 9986110,
+      "peak_arcs": 13495223,
+      "sha256": "4d797c71ade8b75fdfe5b837445d07e4bcd388d09e204c3cba7d91431b990d9c"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        45,
+        99
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 199950414,
+      "arcs": 254905490,
+      "peak_vertices": 12784147,
+      "peak_arcs": 17234889,
+      "sha256": "32ecfbc532ad9f59a766bcf0cd2bc9e319d97bac56577baa4eb699bb8ba861af"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        54,
+        90
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 138885370,
+      "arcs": 177131184,
+      "peak_vertices": 9942806,
+      "peak_arcs": 13434468,
+      "sha256": "f4e75189635517124ce5034cb87f2974a8959b5cadf2f8b7d2c0cc4bb9cf6a35"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        54,
+        99
+      ],
+      "phase": 4,
+      "last_column": 37,
+      "projected_sets": [],
+      "vertices": 328528813,
+      "arcs": 411112814,
+      "peak_vertices": 12797770,
+      "peak_arcs": 17171334,
+      "sha256": "11649676a781bf483e5e0a3f2a72ebd924c31451d427b86478f55d1bd8b6fb9a"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        63,
+        72
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [
+        34061
+      ],
+      "vertices": 663214329,
+      "arcs": 827578619,
+      "peak_vertices": 13798314,
+      "peak_arcs": 18645893,
+      "sha256": "bae8b28a5bc9d174593bd378c615f519f1293a314501430ad9386f487eb25952"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        63,
+        90
+      ],
+      "phase": 4,
+      "last_column": 30,
+      "projected_sets": [],
+      "vertices": 175519685,
+      "arcs": 220529928,
+      "peak_vertices": 9971007,
+      "peak_arcs": 13425106,
+      "sha256": "9f42cd27262d5942b15ba19e7e807395d455ded94deeed9eda2df42a36e18ea9"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [
+        29000
+      ],
+      "vertices": 546465920,
+      "arcs": 678044456,
+      "peak_vertices": 12783836,
+      "peak_arcs": 17270062,
+      "sha256": "e1327042874066d4b00b4c00546e7dbcd7b37bd279695b8479b814151a21aaf4"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        72,
+        81
+      ],
+      "phase": 4,
+      "last_column": 51,
+      "projected_sets": [
+        30948
+      ],
+      "vertices": 971026505,
+      "arcs": 1198747293,
+      "peak_vertices": 13799380,
+      "peak_arcs": 18881446,
+      "sha256": "ea9f9bdd4d9c7965eea262b25acbd1556795c56932de5872623a872b1dc9d0b0"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        72,
+        90
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 154020618,
+      "arcs": 193590483,
+      "peak_vertices": 9974719,
+      "peak_arcs": 13439577,
+      "sha256": "5ffc3b47bee04e00f46d979da64fa6b6fcca8f4cb7c1e6149cc3fd2d89e91b65"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [
+        9990
+      ],
+      "vertices": 521320899,
+      "arcs": 656404401,
+      "peak_vertices": 12717423,
+      "peak_arcs": 17112396,
+      "sha256": "547d28c8499f1807cf29068224d8207a08f09f2b883187bd0aefb1f97dcdf269"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 29,
+      "projected_sets": [],
+      "vertices": 187702976,
+      "arcs": 237068668,
+      "peak_vertices": 9992485,
+      "peak_arcs": 13460520,
+      "sha256": "8b44b4b16ad81ea33f666815d9111e3918dacd442664ecba8f60b62859547382"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        81,
+        99
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 175840953,
+      "arcs": 225623583,
+      "peak_vertices": 12795411,
+      "peak_arcs": 17207629,
+      "sha256": "bb14713b678d56b9627c2511b133d2d029c95167a30a74dc0dbce050098ac51e"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        36,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 186158171,
+      "arcs": 234073942,
+      "peak_vertices": 12740273,
+      "peak_arcs": 17296408,
+      "sha256": "0a1e8062d66b4d9a9623028b738df38ec335a17dea63fe78244351f4fe0ba633"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        54,
+        81
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 123409769,
+      "arcs": 156525088,
+      "peak_vertices": 7176956,
+      "peak_arcs": 9722295,
+      "sha256": "292795ddf3b80b20ae6ddab6a207fda58e0a98a1fc6247e6924751d96285982f"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        54,
+        90
+      ],
+      "phase": 4,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 164605015,
+      "arcs": 208130323,
+      "peak_vertices": 9998525,
+      "peak_arcs": 13419459,
+      "sha256": "f0bec497a7e4f0aa03b86a9bdb4ea8163d81106b361e9e995b4f0b1155c1e32b"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        54,
+        99
+      ],
+      "phase": 4,
+      "last_column": 20,
+      "projected_sets": [],
+      "vertices": 118050685,
+      "arcs": 151801794,
+      "peak_vertices": 12797130,
+      "peak_arcs": 17151582,
+      "sha256": "25a6516a3091b92d8a5761c9cac09ed5b4689309743a7973862291c41780b466"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 183346326,
+      "arcs": 233947715,
+      "peak_vertices": 12744581,
+      "peak_arcs": 17145290,
+      "sha256": "a6b2e58ecb9adfbd7335f089f2024d7927d4f322eb4649cfff616d1ae052025d"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        72,
+        81
+      ],
+      "phase": 4,
+      "last_column": 40,
+      "projected_sets": [
+        1176
+      ],
+      "vertices": 1396386746,
+      "arcs": 1747859453,
+      "peak_vertices": 24188862,
+      "peak_arcs": 32723811,
+      "sha256": "34c7819773fd93b1d4a6c88cf424c0bfd7ce29b646348b0631a7647d10e7945a"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 196170339,
+      "arcs": 247424519,
+      "peak_vertices": 12707280,
+      "peak_arcs": 17116189,
+      "sha256": "e083ea32a8ec5881e4c628e26d77e1239ea48bf4e4cf44a9c1c792ddb6f7e987"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 174077206,
+      "arcs": 220256024,
+      "peak_vertices": 9995705,
+      "peak_arcs": 13350533,
+      "sha256": "8c0566958df039e9f66ff6511aa827e470ad33627935b497b7de9e18b570b282"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        81,
+        99
+      ],
+      "phase": 4,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 196254226,
+      "arcs": 249592923,
+      "peak_vertices": 12789705,
+      "peak_arcs": 17184278,
+      "sha256": "4cadbb03f1e3c4a6f418c8d4e4a5060d5098c945c9f57047c04449dac46c7cff"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        45,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 21,
+      "projected_sets": [],
+      "vertices": 151592032,
+      "arcs": 191150823,
+      "peak_vertices": 12799755,
+      "peak_arcs": 17345831,
+      "sha256": "9da81b90b3ab2288057e4c3205d9713b489830ad3bfa3493133c055b43183401"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        54,
+        63,
+        90
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 142526665,
+      "arcs": 181805924,
+      "peak_vertices": 9985425,
+      "peak_arcs": 13453507,
+      "sha256": "0a3c5f67a14d3e71303512db9825826ad7bd6c4ac849b9f7e639670ce99f8efc"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        54,
+        63,
+        99
+      ],
+      "phase": 4,
+      "last_column": 27,
+      "projected_sets": [
+        62058
+      ],
+      "vertices": 586623817,
+      "arcs": 734105269,
+      "peak_vertices": 12771312,
+      "peak_arcs": 17351847,
+      "sha256": "9d0d279d1e892a21d9b8c36aead3790d4aee297d484ebc14ecaf6c9ced20a081"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        54,
+        81,
+        90
+      ],
+      "phase": 4,
+      "last_column": 23,
+      "projected_sets": [
+        33282
+      ],
+      "vertices": 476455906,
+      "arcs": 594112735,
+      "peak_vertices": 9999576,
+      "peak_arcs": 13396379,
+      "sha256": "5d7416e7d93e0b03fdb428013d9471025fc032e40339a8a256b51bcdeef5f3ce"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        54,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 33,
+      "projected_sets": [],
+      "vertices": 260541853,
+      "arcs": 321081456,
+      "peak_vertices": 12775314,
+      "peak_arcs": 17277576,
+      "sha256": "46ab18967b77fafd33ede28e35545d602f283ed4afca86b84d52536ba1d5f26a"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        63,
+        72,
+        99
+      ],
+      "phase": 4,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 179934181,
+      "arcs": 227818959,
+      "peak_vertices": 12715398,
+      "peak_arcs": 17137248,
+      "sha256": "77b0fde92a76bf3c7aba4954cae6732944511812a3431ac3467b9513227cc2fb"
+    },
+    {
+      "period": 9,
+      "marks": [
+        0,
+        63,
+        90,
+        99
+      ],
+      "phase": 4,
+      "last_column": 37,
+      "projected_sets": [],
+      "vertices": 287567526,
+      "arcs": 357254090,
+      "peak_vertices": 12685153,
+      "peak_arcs": 17175742,
+      "sha256": "02183f0b8d355dcd4ef54f7521bff07872ef7468c5028737c0a615bcf108da6d"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 0,
+      "last_column": 11,
+      "projected_sets": [],
+      "vertices": 26078238,
+      "arcs": 32585375,
+      "peak_vertices": 8762583,
+      "peak_arcs": 11165911,
+      "sha256": "5ae21f02ca4cac490a9b3d79eaffbdcc14ac5c64ff9b45e8ad504f55b2717636"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 1,
+      "last_column": 2,
+      "projected_sets": [],
+      "vertices": 356,
+      "arcs": 355,
+      "peak_vertices": 356,
+      "peak_arcs": 355,
+      "sha256": "3b0aa044334ffee0989c9772237adc785c622a1f8d4a174cb0c2f3f4a768d015"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 2,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "54503673a5ff94a1079d1cbfd16634a51e72621011411532044ef57cae3aa524"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 4,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "2e7fd7b3823492cc7227d1e6432f229a4471f4809d6c41a4b74350fe369b659c"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 5,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "c2f21fc5d221d68171fbd38eecb9ca6971573bbb794b57e29f9e9b6c8ba6d897"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 6,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "270c1fdc1d1a3d930e7c955b28e487ff7a2dc74bf36146503a98cc6593de825c"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 7,
+      "last_column": 6,
+      "projected_sets": [],
+      "vertices": 114040,
+      "arcs": 134991,
+      "peak_vertices": 91630,
+      "peak_arcs": 108670,
+      "sha256": "88de97af9dc2de52ddbcfd9f8d570d655b793661c5772385b0793aa7fb6de359"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 8,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "01ab18b4e0b08a4ffa5a7fa9bb9e99315213f52137010477d59fc70b8e5190fa"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 9,
+      "last_column": 5,
+      "projected_sets": [],
+      "vertices": 11127,
+      "arcs": 12953,
+      "peak_vertices": 5902,
+      "peak_arcs": 6824,
+      "sha256": "1269bd7c40196fb06850b1df8c5b4956dd6aa8b945f5235518227b050f445f5a"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0
+      ],
+      "phase": 10,
+      "last_column": 1,
+      "projected_sets": [],
+      "vertices": 0,
+      "arcs": 0,
+      "peak_vertices": 0,
+      "peak_arcs": 0,
+      "sha256": "5f50ea608dda6fd344c6f2d876187bdda8fd70e1a19ceebd8d9a7d700d870ce6"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        11
+      ],
+      "phase": 3,
+      "last_column": 24,
+      "projected_sets": [],
+      "vertices": 53071535,
+      "arcs": 66167255,
+      "peak_vertices": 3413951,
+      "peak_arcs": 4483880,
+      "sha256": "057e4b7205cd92e9d24bed7e835479c19b2ec75db99c073c3b36176d6762aced"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        22
+      ],
+      "phase": 3,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 38068427,
+      "arcs": 47280701,
+      "peak_vertices": 3403195,
+      "peak_arcs": 4457809,
+      "sha256": "1fb07d631c59af2ab113b0b3c7d2d17187d69f20c8a01c65f87f845f22ff0fa0"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        33
+      ],
+      "phase": 3,
+      "last_column": 19,
+      "projected_sets": [],
+      "vertices": 37604639,
+      "arcs": 47122084,
+      "peak_vertices": 3414868,
+      "peak_arcs": 4480216,
+      "sha256": "18521fc38f13ac8380cda54738a26288a9571ef11161df6fa2c8927a26d7b684"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        44
+      ],
+      "phase": 3,
+      "last_column": 25,
+      "projected_sets": [],
+      "vertices": 56704901,
+      "arcs": 70405208,
+      "peak_vertices": 3413420,
+      "peak_arcs": 4448299,
+      "sha256": "4682933f2e26a36ad3f5530c2f18ac94c7b45efb52ffcd4a7409c9f31ce1fc4a"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        55
+      ],
+      "phase": 3,
+      "last_column": 33,
+      "projected_sets": [],
+      "vertices": 354638063,
+      "arcs": 439578207,
+      "peak_vertices": 15778335,
+      "peak_arcs": 20745839,
+      "sha256": "86cacd8a53cdf3585c4c15cf5b48effb18b3f213a9e19d968eb17dcf645bb780"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        77
+      ],
+      "phase": 3,
+      "last_column": 35,
+      "projected_sets": [],
+      "vertices": 340969783,
+      "arcs": 425517843,
+      "peak_vertices": 15774543,
+      "peak_arcs": 20621222,
+      "sha256": "ebaeeb16aacaa073d638260b92dabdc813e47a509b9e29c334e2b57097c3561e"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        88
+      ],
+      "phase": 3,
+      "last_column": 35,
+      "projected_sets": [],
+      "vertices": 369480185,
+      "arcs": 449144836,
+      "peak_vertices": 15797985,
+      "peak_arcs": 20711466,
+      "sha256": "50e23ffba3fbe7e5086c8d0d5d1aba82b6236b79863adfefa966fb996be67354"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        99
+      ],
+      "phase": 3,
+      "last_column": 40,
+      "projected_sets": [
+        5883,
+        763,
+        538,
+        77,
+        1290
+      ],
+      "vertices": 1632295332,
+      "arcs": 2024953641,
+      "peak_vertices": 15979808,
+      "peak_arcs": 20902631,
+      "sha256": "1e2e5089cdaf61ccc58421272818cf99c53ca32ec377d81078ead01345a86d84"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        132
+      ],
+      "phase": 3,
+      "last_column": 22,
+      "projected_sets": [],
+      "vertices": 129657463,
+      "arcs": 163096066,
+      "peak_vertices": 10373996,
+      "peak_arcs": 13419305,
+      "sha256": "69d85d425721c7c289ef5c80f8840127e587ada221e2891434db925d877c74a3"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        176
+      ],
+      "phase": 3,
+      "last_column": 32,
+      "projected_sets": [],
+      "vertices": 191479882,
+      "arcs": 234608048,
+      "peak_vertices": 9093267,
+      "peak_arcs": 11935864,
+      "sha256": "460a44a013729664d44cfc740dcfbdfc38afffe4dcb4d10d716136d779f9cc22"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        187
+      ],
+      "phase": 3,
+      "last_column": 28,
+      "projected_sets": [],
+      "vertices": 170221191,
+      "arcs": 211364081,
+      "peak_vertices": 9091773,
+      "peak_arcs": 11902332,
+      "sha256": "8ba00829cc9caebc06ccc854bb4d6a813e147d5ee0a5ef71d7689b02807da5b4"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        198
+      ],
+      "phase": 3,
+      "last_column": 29,
+      "projected_sets": [],
+      "vertices": 164475499,
+      "arcs": 206009684,
+      "peak_vertices": 9099952,
+      "peak_arcs": 11940662,
+      "sha256": "227365ed5774f24654b01be7517a62c01aac8dcac4bc3eea52a7fdc750084d91"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        209
+      ],
+      "phase": 3,
+      "last_column": 24,
+      "projected_sets": [
+        22893
+      ],
+      "vertices": 597693164,
+      "arcs": 731543889,
+      "peak_vertices": 14186645,
+      "peak_arcs": 18500803,
+      "sha256": "bbfd7150d2efad9ea2bd98c1034c7ac7626ad5b6321ad4af8a54bfbdeef9d6a2"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        220
+      ],
+      "phase": 3,
+      "last_column": 25,
+      "projected_sets": [
+        20932
+      ],
+      "vertices": 583530336,
+      "arcs": 714207884,
+      "peak_vertices": 14186406,
+      "peak_arcs": 18306463,
+      "sha256": "aa53afc11715fef35dbba6328bdeb5df1dc524d699504b4f3a5632923a75e922"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        231
+      ],
+      "phase": 3,
+      "last_column": 26,
+      "projected_sets": [
+        5563
+      ],
+      "vertices": 593745988,
+      "arcs": 726552867,
+      "peak_vertices": 14191124,
+      "peak_arcs": 18377157,
+      "sha256": "9f959ad620f0887eb2530bb66ce9ef2f69dbd28c9e45b8a70cc9a20466bb27ca"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        242
+      ],
+      "phase": 3,
+      "last_column": 27,
+      "projected_sets": [
+        6079
+      ],
+      "vertices": 1121644355,
+      "arcs": 1377436285,
+      "peak_vertices": 25175492,
+      "peak_arcs": 33003323,
+      "sha256": "24227806e21bf0edfa36cc6f43f83666fa096f5a9babd089a6152d081f6a40bd"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        66,
+        253
+      ],
+      "phase": 3,
+      "last_column": 29,
+      "projected_sets": [
+        6864
+      ],
+      "vertices": 1089904846,
+      "arcs": 1339083007,
+      "peak_vertices": 25165603,
+      "peak_arcs": 32801773,
+      "sha256": "5d7aa3dc5e57d9f80eac91ef13d1f299515c2c1b4380023c04c9b98506c481a9"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        110,
+        176
+      ],
+      "phase": 3,
+      "last_column": 23,
+      "projected_sets": [],
+      "vertices": 133222947,
+      "arcs": 167977949,
+      "peak_vertices": 9099231,
+      "peak_arcs": 11965433,
+      "sha256": "18e325bac170a203aad9bf9638c2775aaa0e8f72c255bf823bad8d20885be0fc"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        110,
+        220
+      ],
+      "phase": 3,
+      "last_column": 32,
+      "projected_sets": [],
+      "vertices": 194711529,
+      "arcs": 243283188,
+      "peak_vertices": 9090321,
+      "peak_arcs": 11871516,
+      "sha256": "9f0d71670aff0370bb2dca7effa31886f71ae100c904ac7a66da8f1a1f0965c5"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        110,
+        231
+      ],
+      "phase": 3,
+      "last_column": 36,
+      "projected_sets": [],
+      "vertices": 334812752,
+      "arcs": 413495274,
+      "peak_vertices": 14198193,
+      "peak_arcs": 18362590,
+      "sha256": "b898677ca57503a3e396d13a113b6b6fe2e749fa625265e502f355c338c53438"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        110,
+        242
+      ],
+      "phase": 3,
+      "last_column": 35,
+      "projected_sets": [
+        8821
+      ],
+      "vertices": 716110146,
+      "arcs": 879980588,
+      "peak_vertices": 14199587,
+      "peak_arcs": 18227152,
+      "sha256": "4ee72c1214cb51e81dd0acc38e0458688dffa99cc84fd4d999b2d74d4072ceac"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        110,
+        253
+      ],
+      "phase": 3,
+      "last_column": 30,
+      "projected_sets": [
+        10528,
+        11023
+      ],
+      "vertices": 1041574520,
+      "arcs": 1284989799,
+      "peak_vertices": 14199772,
+      "peak_arcs": 18194195,
+      "sha256": "21f204b210b2ad78b3e358d16112da501aed2e7bc5dc5c53a9019a8c66e263df"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        121,
+        187
+      ],
+      "phase": 3,
+      "last_column": 26,
+      "projected_sets": [],
+      "vertices": 148215014,
+      "arcs": 186386573,
+      "peak_vertices": 9099228,
+      "peak_arcs": 11948007,
+      "sha256": "34b04d9fe542d3e9158e1138f259903ff637e5a8c942adc8d5ce48b081e2b8a7"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        121,
+        231
+      ],
+      "phase": 3,
+      "last_column": 39,
+      "projected_sets": [],
+      "vertices": 243555812,
+      "arcs": 300411831,
+      "peak_vertices": 9091937,
+      "peak_arcs": 11854090,
+      "sha256": "bb0cae834facf51276ca85f2defdea82b7f531ab4cb5f5d548565798fd333750"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        121,
+        242
+      ],
+      "phase": 3,
+      "last_column": 39,
+      "projected_sets": [
+        14178
+      ],
+      "vertices": 730375387,
+      "arcs": 899914007,
+      "peak_vertices": 14194261,
+      "peak_arcs": 18308378,
+      "sha256": "401f907f0cbcf78e9e3a0420e551542b763864472aa658407bda6f98d624e4a5"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        121,
+        253
+      ],
+      "phase": 3,
+      "last_column": 44,
+      "projected_sets": [
+        20472,
+        23516
+      ],
+      "vertices": 1173495728,
+      "arcs": 1442917068,
+      "peak_vertices": 14199433,
+      "peak_arcs": 18678058,
+      "sha256": "20368ba789c9d2dc766083981dfa9480c56bad30296211a3bd126b506f3d6960"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        132,
+        198
+      ],
+      "phase": 3,
+      "last_column": 30,
+      "projected_sets": [],
+      "vertices": 190917551,
+      "arcs": 231671847,
+      "peak_vertices": 9099228,
+      "peak_arcs": 11938199,
+      "sha256": "6840d713419fdc0caf7df45eb4420d1a891dd4fe39b5be4ef5b1fc897e9d635d"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        132,
+        242
+      ],
+      "phase": 3,
+      "last_column": 33,
+      "projected_sets": [
+        22572
+      ],
+      "vertices": 631765969,
+      "arcs": 778715589,
+      "peak_vertices": 14192837,
+      "peak_arcs": 17983475,
+      "sha256": "4da312d246366c5ca2b5d5fae6f4070538688ccc9eba98686ea6c1a279abfa59"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        132,
+        253
+      ],
+      "phase": 3,
+      "last_column": 35,
+      "projected_sets": [
+        2959,
+        67509
+      ],
+      "vertices": 837589993,
+      "arcs": 1039679078,
+      "peak_vertices": 14187867,
+      "peak_arcs": 18229021,
+      "sha256": "12a88b33443a96c4f66642cf44af043d6ffc2fc77c61a311f5d705186dc64220"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        143,
+        209
+      ],
+      "phase": 3,
+      "last_column": 31,
+      "projected_sets": [],
+      "vertices": 296036521,
+      "arcs": 361307290,
+      "peak_vertices": 14190609,
+      "peak_arcs": 18476537,
+      "sha256": "52f90ff3e03c627b601710b96d6da8a788ef7c75bf7c37aef4fe381344641a63"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        143,
+        253
+      ],
+      "phase": 3,
+      "last_column": 41,
+      "projected_sets": [],
+      "vertices": 718847578,
+      "arcs": 892215919,
+      "peak_vertices": 25190969,
+      "peak_arcs": 32419848,
+      "sha256": "f8338c0e9b600c65ccef6c041fe56848ee1b0cb12f533e3f95340d8744722d70"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        154,
+        220
+      ],
+      "phase": 3,
+      "last_column": 28,
+      "projected_sets": [
+        85782
+      ],
+      "vertices": 583448276,
+      "arcs": 724198554,
+      "peak_vertices": 14149405,
+      "peak_arcs": 18371305,
+      "sha256": "d62099a209b7e4382f3b40b12c71060cf55bb0de2c80eed752c1423f5048fae4"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        165,
+        231
+      ],
+      "phase": 3,
+      "last_column": 29,
+      "projected_sets": [
+        25602,
+        48405
+      ],
+      "vertices": 916315643,
+      "arcs": 1129015623,
+      "peak_vertices": 14194938,
+      "peak_arcs": 18379114,
+      "sha256": "81bae51789332ba61e66a40410fe6804989319b00fbfd4288890c5fead132e1b"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        176,
+        242
+      ],
+      "phase": 3,
+      "last_column": 32,
+      "projected_sets": [
+        43661,
+        52540
+      ],
+      "vertices": 1848087154,
+      "arcs": 2290220624,
+      "peak_vertices": 25188049,
+      "peak_arcs": 32793666,
+      "sha256": "15ecceee45f49ba5bc9b021b8044e5dc46fdda2a37ecb886167bf1a13f05d6d7"
+    },
+    {
+      "period": 11,
+      "marks": [
+        0,
+        187,
+        253
+      ],
+      "phase": 3,
+      "last_column": 32,
+      "projected_sets": [
+        39078,
+        42072
+      ],
+      "vertices": 2618103744,
+      "arcs": 3236302332,
+      "peak_vertices": 35995667,
+      "peak_arcs": 47043319,
+      "sha256": "afbe045f04488c1e13800c2341c7203d053cf3e6ecbc8502407028cf5a618493"
+    }
+  ]
+}

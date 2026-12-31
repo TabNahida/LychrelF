@@ -102,12 +102,12 @@ void show() {
 }
 
 using Words = vector<string>;
-// The admissible words come only from the preceding round in this run.
+// The admissible words come only from the preceding projection at this row.
 // They are projected at its last column and ordered lexicographically.
 struct History {
   Words accepted;
   Words live;
-  bool enabled;
+  bool enabled = false;
   Masks allow(int width) const {
     Masks a(live.size(), all);
     if (accepted.empty() || width > int(accepted.front().size()))
@@ -147,12 +147,12 @@ struct History {
 };
 struct Window {
   int start;
-  bool marked;
-  int gap;
+  const vector<int> &marks;
   vector<Row> data;
   int end() const { return start + int(data.size()) - 1; }
   Row &at(int t) { return data[t - start]; }
-  Window(int a, int b, bool mark, int second) : start(a), marked(mark), gap(second), data(b - a + 1) {}
+  Window(int a, int b, const vector<int> &selected) : start(a), marks(selected), data(b - a + 1) {}
+  bool hit(int t) const { return find(marks.begin(), marks.end(), t) != marks.end(); }
   void seed(const string &w, int p) {
     int period = int(w.size());
     for (int t = start; t < end(); t++) {
@@ -160,13 +160,16 @@ struct Window {
       at(t).arcs.emplace_back(0, 0, id(w[i] == '0' ? 1 : 10, 0, 0));
     }
   }
-  void forward(int f, const Masks &limit) {
+  void forward(int f, const Masks &limit, const Masks &other) {
     for (int t = start; t < end(); t++) {
-      const auto &r = tables[f + (marked && (t == 0 || t == gap))];
+      const auto &r = tables[f + hit(t)];
       auto &u = at(t).left;
       if (t == 0 && !limit.empty())
         for (size_t i = 0; i < u.size(); i++)
           u[i] &= limit[i];
+      if (!other.empty() && t == marks[1])
+        for (size_t i = 0; i < u.size(); i++)
+          u[i] &= other[i];
       auto &v = at(t + 1).left;
       for (auto arc : at(t).arcs) {
         U x = u[arc.from()];
@@ -175,9 +178,9 @@ struct Window {
       }
     }
   }
-  void backward(int f, const Masks &limit) {
+  void backward(int f, const Masks &limit, const Masks &other) {
     for (int t = end(); t-- > start;) {
-      const auto &r = tables[f + (marked && (t == 0 || t == gap))];
+      const auto &r = tables[f + hit(t)];
       auto &u = at(t).right;
       const auto &v = at(t + 1).right;
       for (auto arc : at(t).arcs) {
@@ -188,12 +191,15 @@ struct Window {
       if (t == 0 && !limit.empty())
         for (size_t i = 0; i < u.size(); i++)
           u[i] &= limit[i];
+      if (!other.empty() && t == marks[1])
+        for (size_t i = 0; i < u.size(); i++)
+          u[i] &= other[i];
     }
   }
   // Build the new incidence relation by testing supported pairs against
   // bit sets. Each set bit names one output, with one new gate.
   void emit(int t, Window &next, int f) {
-    const auto &r = tables[f + (marked && (t == 0 || t == gap))];
+    const auto &r = tables[f + hit(t)];
     const Row &a = at(t), &b = at(t + 1);
     vector<Arc> &out = next.at(t).arcs;
     for (auto arc : a.arcs) {
@@ -212,11 +218,18 @@ struct Window {
       }
     }
   }
-  bool lift(int p, int width, int lo, int hi, History &h) {
+  bool lift(int p, int width, int lo, int hi, History &h, History *peer) {
     require(start <= lo && lo <= 0 && hi > 0 && hi <= end(),
             "losing the marked row");
     int f = width == 1 ? 2 : 0;
-    Masks limit;
+    Masks limit, other;
+    // An auxiliary constraint only acts while its row still has an
+    // outgoing edge. Once dropped, the interval cannot contain it again.
+    if (peer && start <= marks[1] && marks[1] < end() && !peer->accepted.empty()
+        && size_t(width) <= peer->accepted.front().size()) {
+      other = peer->allow(width);
+      require(other.size() == at(marks[1]).count, "bad second history mask");
+    }
     if (h.enabled) {
       limit = h.allow(width);
       require(limit.size() == at(0).count, "bad history mask");
@@ -229,9 +242,9 @@ struct Window {
 #pragma omp parallel sections num_threads(2)
     {
 #pragma omp section
-      forward(f, limit);
+      forward(f, limit, other);
 #pragma omp section
-      backward(f, limit);
+      backward(f, limit, other);
     }
     // Test for emptiness at the marked row. Every surviving temporal
     // path crosses this row. The unrestricted ends are included.
@@ -240,7 +253,7 @@ struct Window {
       any |= bool(at(0).left[i] & at(0).right[i]);
     if (!any)
       return false;
-    Window next(lo, hi, marked, gap);
+    Window next(lo, hi, marks);
 // Reuse the right pass for individual row prefix offsets.
 #pragma omp parallel for schedule(dynamic, 1)
     for (int t = lo; t <= hi; t++) {
@@ -263,6 +276,8 @@ struct Window {
       h.expand(at(0).left);
       require(h.live.size() == next.at(0).count, "lost a history");
     }
+    if (!other.empty() && lo <= marks[1] && marks[1] < hi)
+      peer->expand(at(marks[1]).left);
     // Reserve an estimate only. No arc is discarded when it is too small.
     for (int t = lo; t < hi; t++)
       next.at(t).arcs.reserve(
@@ -284,14 +299,27 @@ struct Window {
   }
 };
 
-void replay(const string &w, int p, bool marked, int gap) {
+void replay(const string &w, int p, vector<int> marks, bool anchors) {
   int count = read_number();
   require(p >= 0 && p < int(w.size()) && count >= 1 && count <= 1000,
           "invalid phase or round count");
-  History h;
-  h.enabled = count > 1;
-  require(!h.enabled || (marked && w[p] == '0'), "feedback on a growing step");
+  History history[2];
+  require(count == 1 || (!marks.empty() && w[p] == '0'), "feedback on a growing step");
+  // The two rows have the same phase. Recentring moves all times,
+  // never the absolute identities of the two sets of prefixes.
+  int gap = anchors ? marks.at(1) : 0;
+  require(!anchors || (gap > 0 && gap % int(w.size()) == 0 && w[p] == '0'),
+          "anchors require two flat marks of the same phase");
   for (int r = 0; r < count; r++) {
+    int side = anchors ? read_number() : 0;
+    require(side == 0 || side == 1, "bad anchor");
+    History &h = history[side];
+    h.enabled = count > 1;
+    History *peer = anchors ? &history[1 - side] : nullptr;
+    if (anchors) {
+      marks[1] = side ? -gap : gap;
+      peer->live = {""};
+    }
     int a = read_number(), b = read_number(), depth = read_number(),
         k = read_number();
     require(-30000 <= a && a <= 0 && 1 <= b && b <= 30000 && depth >= 0 &&
@@ -299,18 +327,19 @@ void replay(const string &w, int p, bool marked, int gap) {
             "invalid interval");
     require((r + 1 == count) ? (k == 0) : (k >= 1 && k <= depth),
             "invalid round");
-    require(gap < b, "second mark outside window");
-    Window g(a, b, marked, gap);
+    for (int t : marks)
+      require(a <= t && t < b, "mark outside window");
+    Window g(a, b, marks);
     g.seed(w, p);
     h.live = {""};
     for (int j = 1; j <= depth; j++) {
       int l = read_number(), u = read_number();
-      require(g.lift(p, j, l, u, h), "path vanished earlier than claimed");
+      require(g.lift(p, j, l, u, h, peer), "path vanished earlier than claimed");
     }
     if (k)
       h.project(k);
     else {
-      require(!g.lift(p, depth + 1, 0, 1, h), "a path remains");
+      require(!g.lift(p, depth + 1, 0, 1, h, peer), "a path remains");
       cout << p << ' ' << depth + 1 << " empty" << endl;
     }
   }
@@ -322,11 +351,24 @@ int main(int argc, char **argv) try {
     show();
     return 0;
   }
+  // The anchor is at time zero. Other required palindromes can lie
+  // on either side. A later truncation only forgets constraints.
+  vector<int> marks;
   bool pair = argc == 3 && string(argv[1]) == "pair";
-  int gap = pair ? stoi(argv[2]) : 0;
-  require(!pair || gap > 0, "positive separation required");
-  bool marked = argc == 1 || pair;
-  require(marked || (argc == 2 && string(argv[1]) == "runs"), "expected a plan on standard input");
+  bool multiple = argc >= 3 && string(argv[1]) == "marks";
+  bool anchors = argc == 3 && string(argv[1]) == "anchors";
+  if (argc == 1 || pair || multiple || anchors) {
+    marks.push_back(0);
+    for (int i = 2; i < argc; ++i) {
+      size_t used = 0;
+      int t = stoi(argv[i], &used);
+      require(used == string(argv[i]).size() && -30000 <= t && t < 30000 &&
+              find(marks.begin(), marks.end(), t) == marks.end(), "bad mark");
+      marks.push_back(t);
+    }
+  } else {
+    require(argc == 2 && string(argv[1]) == "runs", "expected a plan on standard input");
+  }
   string w;
   cin >> w;
   require(!w.empty() && w.size() <= 1024u && w.find_first_not_of("01") == string::npos,
@@ -334,7 +376,7 @@ int main(int argc, char **argv) try {
   int n = read_number();
   require(n >= 1 && n <= int(w.size()), "invalid number of phase plans");
   for (int i = 0; i < n; i++)
-    replay(w, read_number(), marked, gap);
+    replay(w, read_number(), marks, anchors);
   string rest;
   require(!(cin >> rest), "trailing data");
   return 0;
