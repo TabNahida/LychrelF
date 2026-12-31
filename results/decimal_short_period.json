@@ -1,0 +1,149 @@
+{
+  "bounds": [
+    {
+      "period": 1,
+      "maximum": 4,
+      "block": "0",
+      "start": 10,
+      "primitive": 2,
+      "need_longer_test": 0
+    },
+    {
+      "period": 3,
+      "maximum": 13,
+      "block": "001",
+      "start": 1002,
+      "primitive": 6,
+      "need_longer_test": 3
+    },
+    {
+      "period": 5,
+      "maximum": 40,
+      "block": "10001",
+      "start": 100000019084039,
+      "primitive": 30,
+      "need_longer_test": 10
+    },
+    {
+      "period": 6,
+      "maximum": 19,
+      "block": "000101",
+      "start": 160079690,
+      "primitive": 54,
+      "need_longer_test": 6
+    },
+    {
+      "period": 8,
+      "maximum": 19,
+      "block": "00110001",
+      "start": 1004591,
+      "primitive": 240,
+      "need_longer_test": 24
+    },
+    {
+      "period": 10,
+      "maximum": 38,
+      "block": "0010101001",
+      "start": 105034903,
+      "primitive": 990,
+      "need_longer_test": 30
+    }
+  ],
+  "factors": [
+    {
+      "word": "1000101000100",
+      "first": 10,
+      "nodes": 96,
+      "roots": 19,
+      "pairs": 2,
+      "constrained": 0
+    },
+    {
+      "word": "100010100010100",
+      "first": 10,
+      "nodes": 110,
+      "roots": 19,
+      "pairs": 2,
+      "constrained": 0
+    },
+    {
+      "word": "100010101000",
+      "first": 11,
+      "nodes": 123,
+      "roots": 19,
+      "pairs": 2,
+      "constrained": 1
+    },
+    {
+      "word": "10001110001000111",
+      "first": 11,
+      "nodes": 563,
+      "roots": 163,
+      "pairs": 3,
+      "constrained": 0
+    },
+    {
+      "word": "100100100100",
+      "first": 12,
+      "nodes": 136,
+      "roots": 19,
+      "pairs": 2,
+      "constrained": 1
+    },
+    {
+      "word": "10010100101",
+      "first": 12,
+      "nodes": 178,
+      "roots": 55,
+      "pairs": 3,
+      "constrained": 0
+    },
+    {
+      "word": "100101010010010101001001010100100",
+      "first": 13,
+      "nodes": 1441,
+      "roots": 361,
+      "pairs": 5,
+      "constrained": 1
+    },
+    {
+      "word": "1001100010011",
+      "first": 11,
+      "nodes": 372,
+      "roots": 109,
+      "pairs": 4,
+      "constrained": 1
+    },
+    {
+      "word": "1010010010100",
+      "first": 15,
+      "nodes": 108,
+      "roots": 19,
+      "pairs": 2,
+      "constrained": 1
+    },
+    {
+      "word": "10100100101010010010101001001010100",
+      "first": 15,
+      "nodes": 1174,
+      "roots": 127,
+      "pairs": 4,
+      "constrained": 0
+    },
+    {
+      "word": "1100011000110001100011000110001100011",
+      "first": 9,
+      "nodes": 1491,
+      "roots": 397,
+      "pairs": 5,
+      "constrained": 4
+    }
+  ],
+  "threshold": 41,
+  "remaining_periods_through_ten": [
+    2,
+    4,
+    7,
+    9
+  ]
+}
