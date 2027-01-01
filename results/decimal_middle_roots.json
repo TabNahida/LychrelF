@@ -1,0 +1,151 @@
+{
+  "start": 100000000,
+  "width": 41388546,
+  "integer_sha256": "d178026b7f3bd1aa2304da26f06f1d6579a410304d4ea2402c8a06e215889a23",
+  "cuts": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "examples": [
+    {
+      "depth": 9250000,
+      "sums_sha256": "6e6b6e8bd6c56394987733bb6ae61e187a4f6b3a94fb133a528a3575696fabc9",
+      "reduced": [
+        [
+          659,
+          0,
+          441,
+          372
+        ],
+        [
+          2481222475971892910932481588560039872,
+          0,
+          6692875261470410248878544052658324873,
+          2131611184541286884294199061706137600
+        ]
+      ],
+      "saving": 5877682,
+      "coefficients": {
+        "splits": {
+          "digits": 5971859,
+          "first": "38156411463883838500639099118114",
+          "sha256": "9ca9eca4594fc7808e0685a7679434f2ba798b8efd2ac9092160b9d50cd3af62"
+        },
+        "profile_factor": {
+          "digits": 94173,
+          "first": "36400072795230947711330990627595",
+          "sha256": "070aa87dd6f5aaf1de6a48943b90f11771fe71667a6e603590431b85cd82869b"
+        },
+        "parent_factor": {
+          "digits": 6240154,
+          "first": "78035368558321254651233795108511",
+          "sha256": "13074beb644a8f98b1204c5ef5aac2886806e1814daf347a76b6d3560a7dcde8"
+        },
+        "empty_middle_roots": {
+          "digits": 5971859,
+          "first": "38156411463883838500639099118114",
+          "sha256": "276d1006b5dab2261e556e9acd7ca5f5b7a281f8f47983bd31d195cc8d78ec09"
+        },
+        "uniform_lower": {
+          "digits": 5971859,
+          "first": "38156411463883838500639099118114",
+          "sha256": "e0cdad69943c3f8795d4f45edaaef2c5617eb5a51009cba22f6b0b0f14b26427"
+        }
+      }
+    },
+    {
+      "depth": 18500000,
+      "sums_sha256": "206915020baa8acfa184c6f2993194d7ccc1819a03e0b4db38c182f71c67966f",
+      "reduced": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          295245,
+          25088,
+          0,
+          0
+        ]
+      ],
+      "saving": 11756459,
+      "coefficients": {
+        "splits": {
+          "digits": 11945042,
+          "first": "23199573837438365227628713494069",
+          "sha256": "63a13d9fc9096e0662edfd20a8d4a1764b849bd970913dd13863cf59d143e9b6"
+        },
+        "profile_factor": {
+          "digits": 188582,
+          "first": "54466774346505628843750006101153",
+          "sha256": "c5f01b67cec4e6ff34cb11c7ec57ea46dac79df0b1f4938a6f687e135b8073e4"
+        },
+        "parent_factor": {
+          "digits": 12481909,
+          "first": "45682642897101814265762437023985",
+          "sha256": "8f1983eb0d3e5c34b6186145efcb5c701277fd5c3002f7e95c52b53db054f050"
+        },
+        "empty_middle_roots": {
+          "digits": 11945042,
+          "first": "23199573837438365227628713494069",
+          "sha256": "b2566b9363698636ada12c2198c76a3d65332437a9e0c202570bffaef0678f9b"
+        },
+        "uniform_lower": {
+          "digits": 11945042,
+          "first": "23199573837438365227628713494069",
+          "sha256": "0aaa832f5409bfdbb0a29ced5b05709002bb0a5f56c999a4d42a1d3def72af78"
+        }
+      }
+    },
+    {
+      "depth": 20694273,
+      "sums_sha256": "2fdb0c8aeefaab9cdcbc6e2376ad3c40c6bc4fbd7c92ca7a0338a04914b7c37e",
+      "reduced": [
+        [
+          1,
+          4,
+          2,
+          4
+        ],
+        [
+          127575,
+          9156875,
+          717336,
+          2354625
+        ]
+      ],
+      "saving": 13150487,
+      "coefficients": {
+        "splits": {
+          "digits": 13361471,
+          "first": "38504464867307327526970839792174",
+          "sha256": "4c999c5cab41ad1463ec887b6d247acb054cbb9aaed6d201dc6754a1bfdf6ea7"
+        },
+        "profile_factor": {
+          "digits": 210982,
+          "first": "92728111539033291421905962199152",
+          "sha256": "3c2190140c09bd9673aaea6561753056dfec3d88d5e5a09dd79c06385b0685eb"
+        },
+        "parent_factor": {
+          "digits": 13962528,
+          "first": "22324786792039687111511041022814",
+          "sha256": "6ff89d5ee634a40eaec8b3475f2382bb7ba239404f709e38b938c6aaed6ff5d6"
+        },
+        "empty_middle_roots": {
+          "digits": 13361471,
+          "first": "38504464867307327526970839792174",
+          "sha256": "4cc6a5cc91b4e5fd204a9e3233d8274d0325ae37a1dc75c73a99b819ee5708d6"
+        },
+        "uniform_lower": {
+          "digits": 13361471,
+          "first": "38504464867307327526970839792174",
+          "sha256": "dc370c4ad9576f6346cc9536747cdbb803fcdb329d508456732dc1b14daa4d26"
+        }
+      }
+    }
+  ]
+}
