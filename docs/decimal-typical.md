@@ -2,6 +2,8 @@
 
 **English** · [简体中文](decimal-typical.zh-CN.md) · [Topic index](topics.md)
 
+The [random marker argument](decimal-samples.md) raises the coefficient below from $11/6$ to $4$ and gives a probability bound for every digit count and time.
+
 Choose a uniformly random $D$-digit positive decimal integer. Let $\tau$ be the first time reverse-and-add gives a palindrome, with $\tau=\infty$ if it never does. Either [starting convention](positive-steps.md) works. As $D$ grows,
 
 ```math

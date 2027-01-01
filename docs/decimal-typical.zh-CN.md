@@ -2,6 +2,8 @@
 
 [English](decimal-typical.md) · **简体中文** · [专题索引](topics.zh-CN.md)
 
+后续的[随机标记证明](decimal-samples.zh-CN.md)把下文的系数 $11/6$ 提高到 $4$，并给出适用于每个位数和步数的概率上界。
+
 在所有 $D$ 位十进制正整数中均匀选取一个。记 $\tau$ 为反转相加首次出现回文的时刻，若永远没有回文则取 $\tau=\infty$。两种[起点约定](positive-steps.zh-CN.md)都适用。随着 $D$ 增大，
 
 ```math

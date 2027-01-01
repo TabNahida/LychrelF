@@ -1,0 +1,202 @@
+{
+  "unit": 10000000,
+  "rate_fourth_power": [
+    99999,
+    10000
+  ],
+  "uncompressed_sha256": "4c321801d8d3b5007aa56ee11e50036aeda1ccd8d258131e4a521897762179dd",
+  "blocks": {
+    "0": {
+      "states": 8,
+      "tags": 1,
+      "components": 5,
+      "arcs": 98,
+      "inequalities": 72,
+      "iid_triples": false,
+      "verified_units": 24285715,
+      "cost_thousandths": 2429
+    },
+    "1": {
+      "states": 14,
+      "tags": 1,
+      "components": 7,
+      "arcs": 52,
+      "inequalities": 126,
+      "iid_triples": false,
+      "verified_units": 20588236,
+      "cost_thousandths": 2059
+    },
+    "00": {
+      "states": 48,
+      "tags": 11,
+      "components": 162,
+      "arcs": 8646,
+      "inequalities": 52272,
+      "iid_triples": false,
+      "verified_units": 40000000,
+      "cost_thousandths": 4000
+    },
+    "01": {
+      "states": 80,
+      "tags": 11,
+      "components": 293,
+      "arcs": 11968,
+      "inequalities": 87120,
+      "iid_triples": false,
+      "verified_units": 33773663,
+      "cost_thousandths": 3378
+    },
+    "10": {
+      "states": 136,
+      "tags": 1,
+      "components": 54,
+      "arcs": 1894,
+      "inequalities": 1224,
+      "iid_triples": false,
+      "verified_units": 32777779,
+      "cost_thousandths": 3278
+    },
+    "11": {
+      "states": 184,
+      "tags": 1,
+      "components": 33,
+      "arcs": 1056,
+      "inequalities": 1656,
+      "iid_triples": false,
+      "verified_units": 33161766,
+      "cost_thousandths": 3317
+    },
+    "000": {
+      "states": 298,
+      "tags": 11,
+      "components": 1120,
+      "arcs": 58916,
+      "inequalities": 324522,
+      "iid_triples": false,
+      "verified_units": 68165967,
+      "cost_thousandths": 6817
+    },
+    "001": {
+      "states": 358,
+      "tags": 11,
+      "components": 1033,
+      "arcs": 72446,
+      "inequalities": 389862,
+      "iid_triples": false,
+      "verified_units": 56423042,
+      "cost_thousandths": 5643
+    },
+    "010": {
+      "states": 658,
+      "tags": 11,
+      "components": 2702,
+      "arcs": 124652,
+      "inequalities": 716562,
+      "iid_triples": false,
+      "verified_units": 55899987,
+      "cost_thousandths": 5590
+    },
+    "100": {
+      "states": 710,
+      "tags": 1,
+      "components": 312,
+      "arcs": 11590,
+      "inequalities": 6390,
+      "iid_triples": true,
+      "verified_units": 50631562,
+      "cost_thousandths": 5064
+    },
+    "101": {
+      "states": 932,
+      "tags": 1,
+      "components": 568,
+      "arcs": 14092,
+      "inequalities": 8388,
+      "iid_triples": true,
+      "verified_units": 49760390,
+      "cost_thousandths": 4977
+    },
+    "1000": {
+      "states": 3310,
+      "tags": 1,
+      "components": 1780,
+      "arcs": 58368,
+      "inequalities": 29790,
+      "iid_triples": true,
+      "verified_units": 93715805,
+      "cost_thousandths": 9372
+    },
+    "1100": {
+      "states": 7350,
+      "tags": 1,
+      "components": 3520,
+      "arcs": 120862,
+      "inequalities": 66150,
+      "iid_triples": false,
+      "verified_units": 92226087,
+      "cost_thousandths": 9223
+    }
+  },
+  "inequalities": 1684134,
+  "bootstrap_pairs_rounded_up_units": {
+    "0": 33364284,
+    "00": 55638957,
+    "000": 77936578,
+    "1": 23567735,
+    "01": 45650877,
+    "001": 67962424
+  },
+  "cover": {
+    "credit_1_to_18": [
+      36,
+      33,
+      27,
+      19,
+      26,
+      18,
+      14,
+      16,
+      19,
+      10,
+      10,
+      15,
+      11,
+      23,
+      17,
+      16,
+      10,
+      13
+    ],
+    "internal": 588,
+    "leaves_by_length": [
+      1,
+      12,
+      84,
+      13,
+      30,
+      78,
+      52,
+      76,
+      100,
+      112,
+      48
+    ]
+  },
+  "tail_examples": [
+    {
+      "digits": 1000000,
+      "steps": 12,
+      "negative_exponent": 15
+    },
+    {
+      "digits": 1000000000,
+      "steps": 24,
+      "negative_exponent": 15
+    },
+    {
+      "digits": 1000000000000,
+      "steps": 36,
+      "negative_exponent": 15
+    }
+  ]
+}
