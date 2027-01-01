@@ -8,7 +8,7 @@ Take $u=T^{100000000}(196)$ in decimal, where $T(x)=x+R_{10}(x)$. It has 41,388,
 3.8504464867307327527\times 10^{13361470}.
 ```
 
-The count itself has **13,361,471 digits**. Every one of these roots is nonpalindromic. They all merge at the next addition and [avoid palindromes through their own step 50,000,000](decimal-chain.md). Each is a decimal Lychrel number if and only if 196 is, under either starting convention. This leaves the infinite question open.
+The count itself has **13,361,471 digits**. Every one of these roots is nonpalindromic. They all merge at the next addition and [avoid palindromes through their own step 100,000,000](decimal-checkpoint.md). Each is a decimal Lychrel number if and only if 196 is, under either starting convention. This leaves the infinite question open.
 
 ## 1. Keeping a free middle
 
@@ -22,7 +22,7 @@ The upper bounds on the fraction with a parent in this table hold **for each mid
 | 18,500,000 | $<10^{-11756459}$ | 11,945,042 | $2.3199574\times10^{11945041}$ |
 | 20,694,273 | $<10^{-13150487}$ | 13,361,471 | $3.8504465\times10^{13361470}$ |
 
-Even the shortest prefix in the table protects all these integers for 50,000,000 additions. Only the full row with $r=0$ is used to count all parents of $T(u)$. To see why there is no missing width, note that $T(u)$ gains a digit, begins with 1 and ends in 8. An input as long as this output would have outer sum at least 8 by the last digit, so the first digit could not be 1. At the remaining width, [uniqueness of the paired sums](../formal/MiddleFibre.lean) fixes the entire word of sums.
+The first row guarantees [50,000,000 additions](decimal-chain.md) without a palindrome. Both longer prefixes guarantee [100,000,000 additions](decimal-checkpoint.md). Only the full row with $r=0$ is used to count all parents of $T(u)$. To see why there is no missing width, note that $T(u)$ gains a digit, begins with 1 and ends in 8. An input as long as this output would have outer sum at least 8 by the last digit, so the first digit could not be 1. At the remaining width, [uniqueness of the paired sums](../formal/MiddleFibre.lean) fixes the entire word of sums.
 
 ## 2. Exact counts from four states
 

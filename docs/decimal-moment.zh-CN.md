@@ -31,7 +31,7 @@ S-E\ge\frac{c}{10}10^e,\qquad 10^k E\le S.
 
 由[九步同步](decimal-nine.zh-CN.md)，第一族包含于第二族。第三族要与单份 196 比较，因此多了位数条件。前两族的计数无需假设 196 的未来。
 
-如果已知分隔的双份起点在某个时刻之前及该时刻都无回文，则同一组不等式适用于**截至该时刻均无回文的全部起点**。结合[第 6,200 万步的检查点](decimal-bridge.zh-CN.md)与[1.5 亿步计算](decimal-chain.zh-CN.md)， $L=25662450$ 时至少有 $2.6\times10^{15794460}$ 个根，有前驱的比例至多为 $10^{-3382904}$。这个数值应用依赖另行核验的有限计算。
+如果已知分隔的双份起点在某个时刻之前及该时刻都无回文，则同一组不等式适用于**截至该时刻均无回文的全部起点**。结合[第 6,200 万步的检查点](decimal-bridge.zh-CN.md)与[两亿步计算](decimal-checkpoint.zh-CN.md)， $L=25662450$ 时至少有 $2.6\times10^{15794460}$ 个根，有前驱的比例至多为 $10^{-3382904}$。这个数值应用依赖另行核验的有限计算。
 
 ## 2. 不依赖 196 的三次不等式
 
@@ -90,7 +90,7 @@ M=\sum_{q=0}^{18}\frac{A_q\otimes A_q\otimes A_q}{m(q)^2}.
 
 [C++](../scripts/decimal_moment.cpp)从输入数位和建立算子。[Python](../scripts/decimal_moment.py)从输出数位出发，逐项比较并用整数运算验证界限。另行核对了外和 17、至多三对内侧数位、中心取指定两种情形的所有组。
 
-[Lean 和 Nanoda](../results/decimal_moment_lean.json)各自重放了 21,328 条声明，都拒绝了损坏的 `DecimalMoment.merge`。内核复核覆盖底数为 $11/4$ 的三次不等式、图上的比较与九步应用。长程计算是 `DecimalMoment.at62` 的前提。第四节的最优速率分析单独成立。
+[Lean 和 Nanoda](../results/decimal_moment_lean.json)各自重放了 21,360 条声明，都拒绝了损坏的 `DecimalMoment.merge`。内核复核覆盖底数为 $11/4$ 的三次不等式、图上的比较与九步应用。`DecimalMoment.at62` 从第 6,200 万步的已知位数和任意后续保证推出计数界。`DecimalMoment.at200` 还核验了两段保证的衔接。轨道、位数和进位核验结果是外部提供的前提。第四节的最优速率分析单独成立。
 
 ```sh
 xmake -b decimal_moment

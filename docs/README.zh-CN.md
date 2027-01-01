@@ -26,7 +26,9 @@
 | 哪些整数会进入指定轨道？ | [三进制反向搜索](ordinary-ancestry.zh-CN.md)和 [2 的幂进制](power-entrance.zh-CN.md) | [任意进制中七位目标的全部前驱](results.zh-CN.md#七位目标的全部前驱) |
 | 一步相加何时得到回文？ | [镜像数位和与二进制特例](verified/appendix-hit/README.zh-CN.md) | [Lean 证明](verified/appendix-hit/PairRule.lean)和[二进制判据](verified/appendix-hit/PairBinary.lean) |
 | 十进制回文能出现多频繁？ | [前十二次最早时间](verified/appendix-middle/README.zh-CN.md)和[第十二次的等号条件](verified/appendix-exact/README.zh-CN.md) | [第十三次下界](decimal-window.zh-CN.md)、[回文频率](decimal-frequency.zh-CN.md)、[位数增长与 196](verified/appendix-orbit/README.zh-CN.md)、[向更长数位推广](verified/appendix-lift/README.zh-CN.md) |
-| 长时间不回文能否推出永远不回文？ | [196 的有限步结论](decimal-reach.zh-CN.md)与[无限延伸判据](decimal-extension.zh-CN.md) | [53 步拼接的反例](decimal-seam53.zh-CN.md)与 [ATG、SAC 的证明范围](decimal-synthetic.zh-CN.md) |
+| 首次回文会有多晚？ | [四到七对数位和](decimal-seven-pairs.zh-CN.md)、[固定位数](decimal-separated.zh-CN.md)与 [196 的补零门槛](decimal-padded.zh-CN.md) | [随机起点的概率界](decimal-samples.zh-CN.md) |
+| 十进制中有多少起点能汇合？ | [三步](decimal-pell.zh-CN.md)、[九步](decimal-nine.zh-CN.md)与[任意长度的中段](decimal-nine-open.zh-CN.md)，以及[第 6,200 万步的衔接](decimal-bridge.zh-CN.md) | [汇入 196 轨道的根](decimal-middle-roots.zh-CN.md)、[斐波那契界](decimal-proportion.zh-CN.md)和[一致门槛](decimal-threshold.zh-CN.md) |
+| 长时间不回文能否推出永远不回文？ | [196 的前两亿步](decimal-checkpoint.zh-CN.md)与[无限延伸判据](decimal-extension.zh-CN.md) | [53 步拼接的反例](decimal-seam53.zh-CN.md)与 [ATG、SAC 的证明范围](decimal-synthetic.zh-CN.md) |
 | 没找到解的搜索究竟排除了什么？ | [单段相同数字](verified/appendix-frontier/README.zh-CN.md)和[两段周期串](paired-periods.zh-CN.md) | [十进制增长约束](verified/appendix-strict/README.zh-CN.md)与[进位时序](temporal-center.zh-CN.md) |
 | 读取顺序怎样影响矩阵秩？ | [十进制纪录的算术张量几何](verified/appendix-paired/README.zh-CN.md) | [前驱张量](entrance-tensor.zh-CN.md)、[六位切分](six-cuts.zh-CN.md)和[带标记的游走](verified/appendix-atg/README.zh-CN.md) |
 

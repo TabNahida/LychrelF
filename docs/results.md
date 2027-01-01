@@ -23,14 +23,29 @@ see [Beyond individual Lychrel numbers](related-research.md).
 | Can a starting palindrome avoid every later palindrome? | Yes in [base five](quinary-palindromes.md), at every length from 1,729 onward. | [Four Lean examples](../formal/QuinaryPalindromes.lean) and a [verified growth inequality](../results/quinary_palindrome_graph.json) for the count. |
 | Can we decide whether two trajectories meet? | In [coded families](return-codes.md) in bases 426, 802, 2313 and 134216195 they meet exactly when the messages agree and the middle lengths are congruent modulo the growth. | [Arbitrary messages and counts](../results/return_proofs.json) were replayed with both kernels. |
 | Can finite automata recognize Lychrel numbers? | In bases 3, 5, 6, 9, 11, 13 and all powers of two, both languages and their difference are [nonregular](lychrel-intersection.md). | [Lean and Nanoda](../results/intersection_lean.json) and the [base-five proof](../results/quinary_sets_lean.json) check unbounded encodings in which set intersection controls palindrome avoidance. |
-| Can the decimal bounds be tightened? | The thirteenth positive-time visit requires at least 104 additions. The long-run upper density is at most $23/254$. | Independent C++ readers check the [short window](decimal-window.md) and [frequency bound](decimal-frequency.md). Lean also checks the counting argument for the latter. |
-| How far has 196 been checked? | The first **120,461,599 additions** avoid palindromes. Only 104 sums at step 120,461,000 are needed for the final 599 steps. | [Segmented replay](decimal-chain.md), [backward pruning](decimal-refine.md) and the [exact finite test and infinite criterion](decimal-horizon.md). |
-| How long can the ends protect every middle? | For every $d\ge73$, [a choice of decimal sums](decimal-wave.md) protects $\lfloor57d/8\rfloor-48$ additions. At 400 digits eight words reach 1,371 and one reaches 1,378. |
+| Can the decimal bounds be tightened? | The thirteenth positive-time visit requires at least 106 additions. The long-run upper density is at most $23/254$. | Independent C++ readers check the [short window](decimal-window.md) and [frequency bound](decimal-frequency.md). Lean also checks the counting argument for the latter. |
+| How far has 196 been checked? | The first **200,000,000 additions** avoid palindromes and reach 82,782,773 digits. A separate 104-sum certificate at step 120,461,000 covers the next 599 steps. | [Full replay](decimal-checkpoint.md), [104 sums](decimal-chain.md), [backward pruning](decimal-refine.md) and the [exact finite test and infinite criterion](decimal-horizon.md). |
+| How long can the ends protect every middle? | For every $d\ge73$, [a choice of decimal sums](decimal-wave.md) protects $\lfloor57d/8\rfloor-48$ additions. At 400 digits eight words reach 1,371 and one reaches 1,378. | [Construction and examples](../results/decimal_wave.json) · [Lean verification](../results/decimal_wave_lean.json) |
 | Can a 53-step return continue forever? | Matching all 55,143 prescribed outer sums at every step from the original phase lasts at most **130 additions**. Infinite repetition of the growth bits alone remains open. | Lean checks the [phase bounds](decimal-seam53.md) and the [bounded-start criterion](decimal-extension.md). The [945-step exclusion](decimal-exclusion.md) uses a separate finite computation. |
 | Which decimal matches can be extended to any depth? | Through 47 steps the exact threshold is [21,145 pairs](decimal-depth.md). Only multiples of 8, 11 or 12 reach it. | [Lean proof of 21,144 after 34 steps](../formal/DecimalRecord.lean) and [the finite search](../results/decimal_depth.json). |
 | Can a palindrome intervene before a decimal match? | Through 47 steps, [28 pairs rule this out](decimal-palindrome.md). With 27 pairs the possible widths are [63 and all integers from 65](decimal-spacing.md). | [All-width existence theorem](../formal/DecimalTable.lean) and [marked search](../results/decimal_palindrome.json). |
 | What if several blocks can grow? | In base five the minimum return period is 22. In decimal no period through 33 works. | [Word returns](word-exterior.md) and the [435-pair threshold](decimal-ends.md) use finite graph calculations. |
 | What about a decimal string of nines? | For four or more nines any later palindrome takes at least twice the starting length plus 10,000 additions. | [The proof](maximal-repdigits.md) combines a formal bound with [two finite checks](../results/nines.json). |
+
+### Decimal waiting times and common trajectories
+
+A root is a positive integer without a positive predecessor. The distinction matters for 196. If an input reaches a later term of 196, all subsequent tests agree after adjusting the time index. Any earlier times must still be checked separately.
+
+| Question | Result | Evidence |
+|---|---|---|
+| How long does a random integer wait? | For a uniform $D$-digit input, the probability of a palindrome by $4\log_{10}D$ steps tends to zero. At a million digits the probability through step 12 is at most $2^{-15}$. | [Finite bound and probability proof](decimal-samples.md) · [Integer certificate](../results/decimal_samples.json) · [Lean scope](../formal/Sample.lean) |
+| How long can seven outer sums force a wait? | Among 846,825,858 words, 107 have minimum 46 and ten have minimum 47. None has a larger minimum. Each of the ten permits a first hit on step 47 at every width from 61 onward. | [Classification](decimal-seven-pairs.md) · [Fixed widths](decimal-separated.md) |
+| How much padding protects every middle? | Placing an arbitrary middle between two copies of `196`, **24 zeros on each side of the middle** are necessary and sufficient to protect steps 1 through 139. | [Exact thresholds](decimal-padded.md) · [Witnesses](../results/decimal_padded_lower.json) |
+| Can many integers reproduce two copies of 196? | A Pell recurrence counts all third preimages of $7436(10^{n+4}+1)$. At every $L\ge41$, at least $10^{\lfloor121L/200\rfloor-8}$ starts of width $L$ reproduce the palindrome times of the corresponding double copy forever. | [Three steps](decimal-pell.md) · [Nine steps](decimal-nine.md) |
+| How many starts work with room for an arbitrary middle? | For $r\ge0$, at least $10^{20499994+r}$ starts of width $33333340+r$ avoid palindromes from time zero through 100,733,743. | [Three-step bound](decimal-pell-lift.md) · [Nine-step improvement](decimal-nine-open.md) |
+| How many roots avoid palindromes for 200 million steps? | At 25,662,450 digits, at least $2.6\times10^{15794460}$ roots do so, including time zero. At most a fraction $10^{-3382904}$ of all such survivors at this width have a positive predecessor. | [Transfer at 62 million](decimal-bridge.md) · [Next 100 million steps](decimal-checkpoint.md) · [Root estimate](decimal-moment.md) |
+| Can a middle block force a root? | Three digits are necessary and sufficient. Exactly 512 triples work for arbitrary equal-length flanks. The term at step 100,000,001 from 196 has about $3.850446\times10^{13361470}$ nonpalindromic roots as immediate predecessors. | [Middle obstruction](decimal-obstruction.md) · [Counting roots at a checkpoint](decimal-middle-roots.md) |
+| When are almost all predecessors roots? | Of at most $2^k$ parents of one integer, at most $F_{k+2}$ have a parent. At widths $2n+2$ and $2n+3$, the exact uniform size threshold for families selected by their next term is growth faster than $2^n n^k$ for every fixed $k$. | [Fibonacci bound](decimal-proportion.md) · [Cubic estimate](decimal-moment.md) · [Sharp threshold](decimal-threshold.md) |
 
 The [commands](commands.md) separate saved checks, new searches and proof
 replay. The original research package below retains its published counts and bounds.
@@ -61,7 +76,7 @@ The linked appendices include subsequent extensions.
 To restore and check the complete research package from this checkout
 with Python 3.11 or later, run `python3 -I -B docs/verified/restore.py`.
 This compares the saved material and its hashes. Instructions for
-rerunning the independent proof kernels appear in the release guide.
+rerunning the independent proof kernels appear in the [release guide](verified/README.md).
 
 ## Ordinary Lychrel numbers
 

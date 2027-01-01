@@ -39,6 +39,35 @@ python3 -B -I scripts/middle.py
 分别参阅[返回最小值](return-minima.zh-CN.md)、[返回编码](return-codes.zh-CN.md)、[集合相交](lychrel-intersection.zh-CN.md)和[十进制界](decimal-window.zh-CN.md)。
 下文早期命令的按需编译选项仅适用于早期程序。
 
+### 复核十进制成果
+
+编译所需的两个 C++ 程序后，先查询指定最外七对和的例子，再检查随机等待时间的代价向量和两段 7436 的前像数。以下命令不会改写 `results/`。
+
+```sh
+xmake -b decimal_seven_pairs
+xmake -b decimal_pell
+python3 -I -B scripts/decimal_seven_pairs.py --lookup F5926II
+python3 -I -B scripts/decimal_separated.py --lookup F5926II 61
+python3 -I -B scripts/decimal_samples.py
+python3 -I -B scripts/decimal_pell.py
+```
+
+下面两条命令只用 CPU 即可核对两个检查点的摘要及其共同端点。要重做长程加法并逐项核验进位，请使用下表所链接的完整流程。
+
+```sh
+python3 -I -B scripts/decimal_bridge.py
+python3 -I -B scripts/decimal_checkpoint.py
+```
+
+如需重新搜索或用两个检查器复核 Lean 证明，请使用相应证明笔记中的命令。各项复算的耗时和存储需求差别很大。
+
+| 结论 | 复现说明 |
+|---|---|
+| 196 的前两亿步 | [前一亿步](decimal-100m.zh-CN.md) · [后一亿步](decimal-checkpoint.zh-CN.md) · [第 6,200 万步的衔接](decimal-bridge.zh-CN.md) |
+| 首次回文时间 | [七对数位和](decimal-seven-pairs.zh-CN.md) · [更大位数](decimal-separated.zh-CN.md) · [196 的补零门槛](decimal-padded.zh-CN.md) · [随机起点](decimal-samples.zh-CN.md) |
+| 与指定轨道汇合 | [三次加法](decimal-pell.zh-CN.md) · [九次加法](decimal-nine.zh-CN.md) · [任意长度的中段](decimal-nine-open.zh-CN.md) |
+| 根及其比例 | [中段判据](decimal-obstruction.zh-CN.md) · [检查点计数](decimal-middle-roots.zh-CN.md) · [斐波那契界](decimal-proportion.zh-CN.md) · [三次矩估计](decimal-moment.zh-CN.md) · [门槛](decimal-threshold.zh-CN.md) |
+
 ### 分别复现搜索和证明
 
 [五进制证明](quinary.zh-CN.md)有一段只用整数运算的短程序。下列命令把重新搜索和双内核复验分开。
@@ -326,7 +355,7 @@ python3 -m unittest discover -s tests -v
 
 命令输出 JSON，用 `--output` 可以写入文件。精确算术模块内部按最低位在前的顺序存储数位，显示的数字、重复块和模板签名按最高位在前排列。
 
-仿射模式检测器默认用三个周期拟合，再用至少三个周期核验。默认搜索上限为周期 12、进入步数 64。这些上限约束发现候选的过程，成功的符号证书仍然覆盖其声明的全部参数。重复块检测器使用对齐的分块和固定边界，没有穷尽所有可能的分解。局限性见[实验记录](experiments.md)。
+仿射模式检测器默认用三个周期拟合，再用至少三个周期核验。默认搜索上限为周期 12、进入步数 64。这些上限约束发现候选的过程，成功的符号证书仍然覆盖其声明的全部参数。重复块检测器使用对齐的分块和固定边界，没有穷尽所有可能的分解。
 
 ## 如何理解结果状态
 

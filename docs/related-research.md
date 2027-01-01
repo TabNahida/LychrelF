@@ -119,13 +119,15 @@ We can also count distinct patterns of visits. The [first 19 steps](decimal-lang
 
 [With five pairs](decimal-quints.md) the maximum rises from 22 to **30**. There are 99,451 inputs where the free carry model predicts a hit too early. The greatest discrepancy is 22 additions.
 
+[Six pairs](decimal-six.md) raise the maximum to 39. For [seven pairs](decimal-seven-pairs.md) it is 47. Of the 846,825,858 sum strings, only ten attain 47. Each still does so at [every width from 61 onward](decimal-separated.md). When the specified digits are two copies of 196, [24 zeros on each side of the middle](decimal-padded.md) protect the first 139 additions for every middle. With 23 zeros on each side, step 105 is possible.
+
 Write $H(n,t)$ for the number of palindromes among the first $t$ decimal
 outputs and $g$ for the increase in digit count over the same steps.
 
 | Scope | Bound | What it tells us |
 |---|---|---|
 | Every positive decimal input | $254H(n,t)\le23t+2380$ | The long-run upper density is at most $23/254$. At $n=10000$ and $t=18$ there are 11 hits, so 2380 cannot be lowered. |
-| The orbit of 196, $t\ge0$ | $254H(196,t)\le\max(0,23(t-100733743)+1011)$ | The [first 100,733,743 additions](decimal-reach.md) avoid palindromes. Pair sums at that point bound all later counts. |
+| The orbit of 196, $t\ge0$ | $254H(196,t)\le\max(0,23(t-200000000)+758)$ | The [first 200,000,000 additions](decimal-checkpoint.md) avoid palindromes. The endpoint has frequency price 32. |
 | The orbit of 196, $t\ge0$ | $2g>t$ exactly at $t=9$ | A future palindrome requires $2g<t$ at that step. This is a necessary condition. |
 
 The [frequency proof](decimal-frequency.md) and
@@ -139,10 +141,10 @@ the uniform frequency bound alone gives 18. Different arguments give
 the stronger bounds at short and long time scales.
 
 **Special inputs and typical inputs.** Start from $D$ decimal nines with
-$D\ge4$. If a palindrome ever recurs, it takes [at least](maximal-repdigits.md) $2D+10000$ additions. For a uniform random $D$-digit integer,
-the [probability of a palindrome](typical-delay.md) by
-$(4/3-\varepsilon)\log_{10} D$ tends to zero for fixed $0<\varepsilon<4/3$.
+$D\ge4$. If a palindrome ever recurs, it takes [at least](maximal-repdigits.md) $2D+10000$ additions. For a uniformly random $D$-digit decimal integer, the probability of a palindrome by $4\log_{10}D$ steps [tends to zero](decimal-samples.md). The proof joins short intervals across random gaps. Using a single long run of nines gave an [earlier coefficient of eleven sixths](decimal-typical.md). The [general bound](typical-delay.md) applies to every base.
 Neither statement decides whether 196 ever reaches a palindrome.
+
+**If many starts meet, how many have no predecessor?** The [Pell recurrence](decimal-pell.md) counts every third preimage of a target formed by two copies of 7436. For the [nine-step construction](decimal-nine.md) at width 1,000, at least $2.6\times10^{607}$ starts without predecessors reach the prescribed term and avoid earlier palindromes. The [cubic estimate](decimal-moment.md) applies when the family is selected by its future. There is an [exact threshold](decimal-threshold.md) for guaranteeing that the fraction with a predecessor tends to zero uniformly. For a single target, the [Fibonacci bound](decimal-proportion.md) also allows both possible parent widths.
 
 **Can local records give an infinite orbit?** For a different [110,298-digit start](decimal-seam53.md), keep the true initial row and prescribe a 53-step cycle for the outer 55,143 pair sums. Checking six more columns allows a misaligned cut on every row forever. A seventh column is impossible. The true orbit leaves the prescribed sums at step 32.
 

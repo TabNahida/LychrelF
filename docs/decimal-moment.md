@@ -31,7 +31,7 @@ S-E\ge\frac{c}{10}10^e,\qquad 10^k E\le S.
 
 The first family is contained in the second one by [nine-step synchronization](decimal-nine.md). The third uses the extra width condition because it compares with a single 196. The counts for the first two need no assumption about the future of 196.
 
-The same inequalities hold for **all starts avoiding palindromes through a specified time** if the spaced copies are known to avoid them that long. With the [62 million checkpoint](decimal-bridge.md) and the [150 million calculation](decimal-chain.md), $L=25662450$ gives at least $2.6\times10^{15794460}$ roots and an exception fraction at most $10^{-3382904}$. This numerical application depends on the separate finite computations.
+The same inequalities hold for **all starts avoiding palindromes through a specified time** if the spaced copies are known to avoid them that long. With the [62 million checkpoint](decimal-bridge.md) and the [200 million calculation](decimal-checkpoint.md), $L=25662450$ gives at least $2.6\times10^{15794460}$ roots and an exception fraction at most $10^{-3382904}$. This numerical application depends on the separate finite computations.
 
 ## 2. A cubic bound independent of 196
 
@@ -90,7 +90,7 @@ Finally $s_{m+n}\le s_m s_n$. Dividing $n$ into blocks of a fixed size and a bou
 
 [C++](../scripts/decimal_moment.cpp) builds the operators from sums of input digits. [Python](../scripts/decimal_moment.py) starts from output digits, checks every entry and verifies the bounds by integer arithmetic. A direct check uses all outer-17 groups with up to three inner pairs and each of the two specified centres.
 
-[Lean and Nanoda](../results/decimal_moment_lean.json) each replayed 21,328 declarations and rejected the damaged `DecimalMoment.merge`. This includes the cubic inequality with base $11/4$, the graph comparisons and the nine-step applications. The long calculation is a hypothesis of `DecimalMoment.at62`. The optimal-rate analysis in section 4 is separate.
+[Lean and Nanoda](../results/decimal_moment_lean.json) each replayed 21,360 declarations and rejected the damaged `DecimalMoment.merge`. This includes the cubic inequality with base $11/4$, the graph comparisons and the nine-step applications. `DecimalMoment.at62` derives the counts from the initial tests, the width at 62 million and a guarantee for a specified continuation. `DecimalMoment.at200` also checks how the two later intervals join. The orbit, widths and carry guarantees enter as external hypotheses. The optimal-rate analysis in section 4 is separate.
 
 ```sh
 xmake -b decimal_moment

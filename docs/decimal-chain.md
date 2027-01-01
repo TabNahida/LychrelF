@@ -4,6 +4,8 @@
 
 Start with 196 in base ten and add its ordinary digit reversal repeatedly. At step **120,461,000** we can discard all but 104 sums of opposite digits. These sums alone rule out a palindrome for another **599 additions**, even if the entire middle is replaced. The argument for the last 21 steps uses [backward pruning](decimal-refine.md).
 
+For the full orbit through **200,000,000 additions**, see the [later replay](decimal-checkpoint.md). It checks the complete 50-million-step overlap with the second certificate below. The shorter certificate here also covers changes to the middle at step 120,461,000.
+
 ## Which starting integers does this cover?
 
 The following 104 symbols give the sums, starting with the two outermost digits. The letters `A` to `I` stand for 10 to 18. The line break has no mathematical meaning.

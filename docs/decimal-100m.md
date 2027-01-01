@@ -4,7 +4,7 @@
 
 **★ Tab Ye · LychrelF.** The 196 calculation and the 53-step construction use different starting integers. All the claims here concern finite times. Whether 196 ever reaches a palindrome remains open.
 
-Starting from the actual integer at 100 million, [a separate replay](decimal-chain.md) extends the exclusion for 196 through step 120,461,599. Its assumptions on the middle differ from those of the earlier family.
+Starting from the full integer at 100 million, [two further calculations](decimal-chain.md) reach steps 120,461,599 and 150,000,000. A [full replay of the next 100 million additions](decimal-checkpoint.md) reaches step 200,000,000. The free middles in these extensions begin at the checkpoint.
 
 ## 1. What was checked for 196?
 

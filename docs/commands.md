@@ -45,6 +45,35 @@ graph searches, kernel replay and larger certificates appear in
 [set intersection](lychrel-intersection.md) and [decimal bounds](decimal-window.md).
 The on-demand compilation options below apply to the earlier programs.
 
+### Recheck the decimal results
+
+Build the two C++ programs below, then retrieve examples with seven prescribed outer sums. The last two commands check the price vectors for the random waiting time and the preimage counts for two copies of 7436. These checks leave `results/` unchanged.
+
+```sh
+xmake -b decimal_seven_pairs
+xmake -b decimal_pell
+python3 -I -B scripts/decimal_seven_pairs.py --lookup F5926II
+python3 -I -B scripts/decimal_separated.py --lookup F5926II 61
+python3 -I -B scripts/decimal_samples.py
+python3 -I -B scripts/decimal_pell.py
+```
+
+To check the two checkpoint summaries and their shared endpoint on a CPU, run these commands. Only the full procedures linked below repeat the long additions and audit every carry.
+
+```sh
+python3 -I -B scripts/decimal_bridge.py
+python3 -I -B scripts/decimal_checkpoint.py
+```
+
+For a new search or dual-kernel replay, use the commands in the corresponding proof note. These procedures differ substantially in time and storage.
+
+| Claim | How to reproduce it |
+|---|---|
+| The first 200 million steps from 196 | [First 100 million](decimal-100m.md) · [Next 100 million](decimal-checkpoint.md) · [Transfer at 62 million](decimal-bridge.md) |
+| First palindrome times | [Seven pairs](decimal-seven-pairs.md) · [Larger widths](decimal-separated.md) · [Zero padding for 196](decimal-padded.md) · [Random inputs](decimal-samples.md) |
+| Merging with a prescribed orbit | [Three additions](decimal-pell.md) · [Nine additions](decimal-nine.md) · [Free middles](decimal-nine-open.md) |
+| Roots and their proportions | [Middle blocks](decimal-obstruction.md) · [Checkpoint counts](decimal-middle-roots.md) · [Fibonacci bound](decimal-proportion.md) · [Cubic bound](decimal-moment.md) · [Threshold](decimal-threshold.md) |
+
 ### Reproduce the search and the proof separately
 
 The [base-five proof](quinary.md) includes a short integer-only check.
@@ -356,7 +385,7 @@ validation cycles by default. Its default bounds are period 12 and entry
 step 64. These bounds limit discovery, not the scope of a successful
 symbolic certificate. The repeated-word detector uses aligned chunks with
 fixed boundary words; it is not a complete parser for every possible block
-decomposition. Its limitations are recorded in the experiment log.
+decomposition.
 
 ## Evidence levels
 

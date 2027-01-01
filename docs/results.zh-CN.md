@@ -19,14 +19,29 @@
 | 回文起点能永远不再出现回文吗？ | [五进制](quinary-palindromes.zh-CN.md)从 1,729 位起的每一种长度都可以。 | [四个 Lean 实例](../formal/QuinaryPalindromes.lean)与[计数增长不等式的核验](../results/quinary_palindrome_graph.json)。 |
 | 是否能判定两条轨道将来相遇？ | 在 426、802、2313、134216195 进制的[返回编码族](return-codes.zh-CN.md)中，当且仅当消息相同且中央长度模增长量同余时相遇。 | [任意消息的证明与计数](../results/return_proofs.json)经双内核复验。 |
 | 有限状态机能否识别利克瑞尔数？ | 3、5、6、9、11、13 及所有 2 的正整数次幂进制都不行。两种定义及其差集均[不是正则语言](lychrel-intersection.zh-CN.md)。 | [原证明](../results/intersection_lean.json)与[五进制证明](../results/quinary_sets_lean.json)核验了任意长度的编码，证明中用集合相交控制是否出现回文。 |
-| 十进制的界能再收紧吗？ | 第十三次正时间回文至少要等到第 104 步。长期频率上极限至多为 $23/254$。 | [短区间证书](decimal-window.zh-CN.md)与[频率证明](decimal-frequency.zh-CN.md)有独立的 C++ 核验，后者的计数推导另由 Lean 核验。 |
-| 196 的无回文区间有多长？ | 已排除前 **120,461,599 步**。只保留第 120,461,000 步的 104 对数位和，就能覆盖最后 599 步。 | [分段复算](decimal-chain.zh-CN.md)、[反向剪枝](decimal-refine.zh-CN.md)和[有限判定与无限条件](decimal-horizon.zh-CN.md)。 |
-| 任意改动中段还能保证多少步？ | 每个深度 $d\ge73$ 都有[一组十进制数位和](decimal-wave.zh-CN.md)能保证 $\lfloor57d/8\rfloor-48$ 步。400 位时有八组能保证到第 1,371 步，其中一组达到 1,378 步。 |
+| 十进制的界能再收紧吗？ | 第十三次正时间回文至少要等到第 106 步。长期频率上极限至多为 $23/254$。 | [短区间证书](decimal-window.zh-CN.md)与[频率证明](decimal-frequency.zh-CN.md)有独立的 C++ 核验，后者的计数推导另由 Lean 核验。 |
+| 196 的无回文区间有多长？ | 已排除前 **200,000,000 步**的回文，终点有 82,782,773 位。第 120,461,000 步的 104 对数位和另可保证随后 599 步无回文。 | [全程复算](decimal-checkpoint.zh-CN.md)、[104 对和](decimal-chain.zh-CN.md)、[反向剪枝](decimal-refine.zh-CN.md)和[有限判定与无限条件](decimal-horizon.zh-CN.md)。 |
+| 任意改动中段还能保证多少步？ | 每个深度 $d\ge73$ 都有[一组十进制数位和](decimal-wave.zh-CN.md)能保证 $\lfloor57d/8\rfloor-48$ 步。400 位时有八组能保证到第 1,371 步，其中一组达到 1,378 步。 | [构造与实例](../results/decimal_wave.json) · [Lean 验证范围](../results/decimal_wave_lean.json) |
 | 53 步返回可以无限延伸吗？ | 要求逐步匹配指定的 55,143 对外侧和时，从原相位出发最多走 **130 步**。只要求重复增位序列时，能否无限延伸仍未知。 | [逐相位上限](decimal-seam53.zh-CN.md)和[有界起点判据](decimal-extension.zh-CN.md)经 Lean 复验。[945 步排除](decimal-exclusion.zh-CN.md)另依赖有限计算。 |
 | 十进制哪些步数能实现任意深的重合？ | 前 47 步的精确阈值是 [21145 对](decimal-depth.zh-CN.md)，仅有 8、11 或 12 的倍数能达到。 | [34 步重合 21144 对的 Lean 证明](../formal/DecimalRecord.lean)与[有限搜索](../results/decimal_depth.json)。 |
 | 十进制重现前能经过回文吗？ | 前 47 步中，[28 对可排除回文](decimal-palindrome.zh-CN.md)。27 对时，可行位数为 [63 及所有至少 65 的整数](decimal-spacing.zh-CN.md)。 | [覆盖全部可行位数的存在性定理](../formal/DecimalTable.lean)和[标记搜索](../results/decimal_palindrome.json)。 |
 | 若允许多段增长呢？ | 五进制最短返回周期为 22。十进制可排除不超过 33 的全部周期。 | [增长串返回](word-exterior.zh-CN.md)与 [435 对数位的阈值](decimal-ends.zh-CN.md)用到有限图计算。 |
 | 十进制全九数呢？ | 从至少四位的全九数出发，若再出现回文，步数至少为初始位数的两倍加 10,000。 | [证明](maximal-repdigits.zh-CN.md)结合形式化下界与[两种有限复算](../results/nines.json)。 |
+
+### 十进制等待时间和轨道汇合
+
+根指没有正整数前驱的正整数。若一个起点到达 196 的后续某一项，调整时间下标后，两条轨道此后的回文判定完全一致。汇合前是否出现回文仍需单独检查。
+
+| 问题 | 结论 | 证据 |
+|---|---|---|
+| 随机整数要等多久？ | 均匀选取 $D$ 位起点，在 $4\log_{10}D$ 步内遇到回文的概率趋于零。一百万位时，前 12 步的概率至多为 $2^{-15}$。 | [有限界和概率证明](decimal-samples.zh-CN.md) · [整数证书](../results/decimal_samples.json) · [Lean 验证范围](../formal/Sample.lean) |
+| 最外七对和最多能让首次回文推迟到哪一步？ | 846,825,858 组中，107 组最早在第 46 步，十组最早在第 47 步，没有更晚的。从 61 位起，后十组在每个位数都能达到第 47 步。 | [完整分类](decimal-seven-pairs.zh-CN.md) · [指定位数](decimal-separated.zh-CN.md) |
+| 中段两边各补多少个零？ | 在两段 `196` 之间放任意中段，要保证前 139 步都不出现回文，中段两边**各补 24 个零**就足够，且不能更少。 | [精确门槛](decimal-padded.zh-CN.md) · [见证](../results/decimal_padded_lower.json) |
+| 有多少整数能复现两段 196 的轨道？ | 佩尔递推给出 $7436(10^{n+4}+1)$ 全部三步前像的个数。每个 $L\ge41$ 至少有 $10^{\lfloor121L/200\rfloor-8}$ 个 $L$ 位起点与对应双副本的所有回文时刻一致。 | [三步](decimal-pell.zh-CN.md) · [九步](decimal-nine.zh-CN.md) |
+| 允许留出任意长度的中段，有多少起点可用？ | 对每个 $r\ge0$，至少有 $10^{20499994+r}$ 个 $33333340+r$ 位起点从第零步到第 100,733,743 步都不出现回文。 | [三步下界](decimal-pell-lift.zh-CN.md) · [九步改进](decimal-nine-open.zh-CN.md) |
+| 多少个根能保证两亿步内不出现回文？ | 在 25,662,450 位上，至少 $2.6\times10^{15794460}$ 个根从第零步到第 200,000,000 步都不出现回文。同样位数和时间范围内的全部无回文起点中，有前驱的比例至多为 $10^{-3382904}$。 | [第 6,200 万步的衔接](decimal-bridge.zh-CN.md) · [后一亿步](decimal-checkpoint.zh-CN.md) · [根数估计](decimal-moment.zh-CN.md) |
+| 中间几位能保证没有前驱？ | 最短需要三位，恰有 512 个三位中段对任意等长的两侧都有效。196 的第 100,000,001 步有约 $3.850446\times10^{13361470}$ 个直接前驱是非回文根。 | [中段阻断](decimal-obstruction.zh-CN.md) · [检查点的根计数](decimal-middle-roots.zh-CN.md) |
+| 何时几乎所有前驱都是根？ | 若一个数至多有 $2^k$ 个前驱，其中至多 $F_{k+2}$ 个还有前驱。对按下一项筛选的 $2n+2$ 或 $2n+3$ 位起点族，要一致保证几乎全是根，规模下限的充要条件是增长快于每个固定 $k$ 的 $2^n n^k$。 | [斐波那契界](decimal-proportion.zh-CN.md) · [三次矩估计](decimal-moment.zh-CN.md) · [精确门槛](decimal-threshold.zh-CN.md) |
 
 [复现命令](commands.zh-CN.md)区分了检查已保存结果、重新搜索和重新构建证明。下文的原始研究包保留其发布时的统计与证明。
 

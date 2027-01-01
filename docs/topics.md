@@ -2,7 +2,7 @@
 
 **English** · [简体中文](topics.zh-CN.md) · [Research guide](README.md) · [Results and proofs](results.md)
 
-Browse 746 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
+Browse 764 derivations, research notes, independent reviews and proof appendices in 23 topics. The two titles in each row open the English and Simplified Chinese editions of the same article.
 
 Start with [seven questions that grew out of the search](related-research.md) or browse the [selected notes](research-notes.md) by method. The [research history](research-history.md) preserves the conclusions at each checkpoint. Use the [base index](bases.md) for proved examples.
 
@@ -12,7 +12,7 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 
 1. [Research notes and historical summaries](#topic-1--research-notes-and-historical-summaries) (2)
 2. [Lean, reference examples and earlier work](#topic-2--lean-reference-examples-and-earlier-work) (5)
-3. [Verification appendices](#topic-3--verification-appendices) (69)
+3. [Verification appendices](#topic-3--verification-appendices) (87)
 4. [Concrete seeds and families by base](#topic-4--concrete-seeds-and-families-by-base) (38)
 5. [Inverse paths and powers of two](#topic-5--inverse-paths-and-powers-of-two) (44)
 6. [Tensor ranks and entropy](#topic-6--tensor-ranks-and-entropy) (12)
@@ -69,17 +69,35 @@ Codex and a locally run Qwen3-4B-Instruct-2507-FP8 assisted with the translation
 | [From 100 million additions to a certificate with 104 sums](decimal-chain.md) | [从一亿步到只需 104 对数位和的证书](decimal-chain.zh-CN.md) |
 | [Removing false palindrome times by looking back](decimal-refine.md) | [从可疑回文倒推，排除误报](decimal-refine.zh-CN.md) |
 | [When do outer sums recover every possible palindrome time?](decimal-horizon.md) | [只看两端的和，何时能精确恢复回文时刻？](decimal-horizon.zh-CN.md) |
+| [The exact zero buffer for 196 through 139 additions](decimal-padded.md) | [196 两侧各补多少个零才能保证前 139 步不出现回文](decimal-padded.zh-CN.md) |
+| [All third preimages of two copies of 7436](decimal-pell.md) | [两份 7436 的全部三步前像](decimal-pell.zh-CN.md) |
+| [Replacing zeros while preserving the orbit after three additions](decimal-pell-lift.md) | [替换补零而保持第三步以后的轨道](decimal-pell-lift.zh-CN.md) |
+| [Exponentially many inputs meet two copies of 196 after nine additions](decimal-nine.md) | [九步后与两份 196 汇合的起点有指数多个](decimal-nine.zh-CN.md) |
+| [A nine-step construction for every middle length](decimal-nine-open.md) | [覆盖所有中段长度的九步构造](decimal-nine-open.zh-CN.md) |
 | [How long do the first four opposite sums rule out a palindrome?](decimal-delay.md) | [只看最外四对数位和，能排除多少步的回文？](decimal-delay.zh-CN.md) |
 | [Five decimal pairs can rule out the first 29 additions](decimal-quints.md) | [十进制最外五对可以排除前 29 步的回文](decimal-quints.zh-CN.md) |
 | [Six decimal pairs can exclude the first 38 additions](decimal-six.md) | [十进制最外六对可以排除前 38 步的回文](decimal-six.zh-CN.md) |
+| [Seven decimal pairs can exclude exactly 46 additions](decimal-seven-pairs.md) | [十进制最外七对最多能保证前 46 步没有回文](decimal-seven-pairs.zh-CN.md) |
+| [First palindromes on step 47 at every width from 61 onward](decimal-separated.md) | [从 61 位起每个位数都有第 47 步首次出现回文的起点](decimal-separated.zh-CN.md) |
 | [A false palindrome at step seven can be arbitrarily early](decimal-gap.md) | [第七步的回文误报可以任意早](decimal-gap.zh-CN.md) |
 | [Counting decimal blocks that preserve the step-seven error](decimal-gap-blocks.md) | [保留第七步误报的十进制数字块有多少](decimal-gap-blocks.zh-CN.md) |
 | [A longer wait for random decimal inputs](decimal-typical.md) | [随机十进制整数首次回文时间的下界](decimal-typical.zh-CN.md) |
+| [A logarithmic lower bound with coefficient four for decimal waiting times](decimal-samples.md) | [随机十进制整数的首次回文时间下界提高到四倍对数](decimal-samples.zh-CN.md) |
 | [How many different decimal parents can have parents of their own?](decimal-ancestry.md) | [十进制中，同一整数的多少个前驱还能再向前追溯？](decimal-ancestry.zh-CN.md) |
 | [Many roots merge in one step at every large decimal scale](decimal-roots.md) | [十进制每个足够大的尺度都有大批根一步合流](decimal-roots.zh-CN.md) |
 | [A stronger exponent for one-step mergers into any decimal orbit](decimal-crowds.md) | [十进制任意轨道的一步合流下界，指数提高到 11/21](decimal-crowds.zh-CN.md) |
 | [A three-fifths exponent for one-step mergers into every decimal orbit](decimal-surge.md) | [十进制任意轨道的一步合流下界，指数提高到 3/5](decimal-surge.zh-CN.md) |
 | [A five-eighths exponent for roots joining any decimal orbit](decimal-renewal.md) | [任意十进制轨道的一步合流下界，指数提高到 5/8](decimal-renewal.zh-CN.md) |
+| [A twelve-nineteenths exponent for roots entering any decimal orbit](decimal-radii.md) | [任意十进制轨道的一步合流下界，指数提高到 12/19](decimal-radii.zh-CN.md) |
+| [How the lifetime of a decimal run gives an exponent of 25/39](decimal-lifespan.md) | [利用数位段的存活时间，把十进制一步合流指数提高到 25/39](decimal-lifespan.zh-CN.md) |
+| [How many decimal roots can join by a given time?](decimal-envelope.md) | [给定时间内能有多少个十进制根汇入同一轨道？](decimal-envelope.zh-CN.md) |
+| [Which decimal middles exclude every predecessor?](decimal-obstruction.md) | [哪些十进制中段能排除一切前驱](decimal-obstruction.zh-CN.md) |
+| [How many roots share the next term of 196?](decimal-middle-roots.md) | [有多少个无前驱起点与 196 的轨道一步汇合](decimal-middle-roots.zh-CN.md) |
+| [Most parents of a decimal integer with many parents are roots](decimal-proportion.md) | [十进制整数的前驱越多，其中无前驱的比例越接近一](decimal-proportion.zh-CN.md) |
+| [Root counts for the nine-step merger and for any prescribed future](decimal-moment.md) | [九步汇合族及任意给定后续条件下的根数](decimal-moment.zh-CN.md) |
+| [From a 62 million checkpoint to smaller starting widths](decimal-bridge.md) | [从第 6,200 万步接入长程计算，降低起始位数](decimal-bridge.zh-CN.md) |
+| [The first 200 million additions from 196](decimal-checkpoint.md) | [196 的前两亿步](decimal-checkpoint.zh-CN.md) |
+| [Exactly when almost all starts must have no predecessor](decimal-threshold.md) | [起点族多大才能保证几乎全是无前驱数](decimal-threshold.zh-CN.md) |
 | [Nine observations determine a decimal orbit from step two](decimal-strip.md) | [九次观测确定十进制轨道从第二步起的所有项](decimal-strip.zh-CN.md) |
 | [Exact sizes of decimal classes with the same carry observations](decimal-grid.md) | [十进制进位观测相同的整数有多少](decimal-grid.zh-CN.md) |
 | [How many decimal starts can merge in two steps?](decimal-keys.md) | [十进制下两步最多能汇合多少个起点？](decimal-keys.zh-CN.md) |
