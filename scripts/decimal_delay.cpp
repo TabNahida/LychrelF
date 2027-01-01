@@ -1,6 +1,9 @@
 // For each prescribed outer sum word (one to six pairs), find the first
 // positive time attainable by any finite decimal completion.  A lower
 // bound and an actual completion must agree or the program fails.
+// For seven pairs this binary only searches for witnesses. See
+// decimal_seven_pairs.py for the independent checks and lower proofs.
+#include "decimal_bcd.hpp"
 #include <algorithm>
 #include <array>
 #include <bit>
@@ -336,9 +339,8 @@ struct Probe {
 };
 
 // Enumerate boundary histories that can end with matching outer digits.
-void getRoots(U v, int n, string &path, U reach, vector<string> &roots) {
-
-    if (dist[v] > n)
+void getRoots(U v, int n, string &path, U reach, vector<string> &roots, int *budget = nullptr) {
+    if ((budget && --*budget < 0) || dist[v] > n)
         return;
     auto moves = outer(v);
     for (int i = 0; i < 2; i++) {
@@ -354,7 +356,7 @@ void getRoots(U v, int n, string &path, U reach, vector<string> &roots) {
         if (n == 1)
             roots.push_back(path);
         else
-            getRoots(e.next, n - 1, path, nz, roots);
+            getRoots(e.next, n - 1, path, nz, roots, budget);
         path.pop_back();
     }
 }
@@ -629,8 +631,376 @@ void sixRun(const string &mode, const char *file) {
     if (!cin.eof())
         throw runtime_error("input");
 }
+
+// A witness search only. Pairs up to depth ten have already been tried
+// in decimal_seven_pairs. Filter longer candidates by the same one-step
+// conditions as in the six-pair search. Never treat a miss as a bound.
+struct SevenProbe : Probe {
+    using B = decimal_bcd::B;
+    int target, limit;
+    U rng;
+    using Key = array<U, 4>;
+    map<Key, string> labels;
+    vector<string> recent;
+
+    SevenProbe(int width, int time, int budget, U seed) : target(time), limit(budget), rng(seed) {
+        depth = width;
+    }
+
+    static pair<B, B> ends(Big word, int k) {
+        B high = 0, low = 0;
+        for (int i = 0; i < k; i++) {
+            int q = word % 19;
+            word /= 19;
+            high |= B(min(q, 9)) << (4 * i);
+            low = low * 16 + max(q - 9, 0);
+        }
+        return {high, low};
+    }
+
+    static B join(B a, B b, int k, int z) {
+        if (z < 0)
+            return (a << (4 * k)) | b;
+        return (a << (4 * k + 4)) | (B(z) << (4 * k)) | b;
+    }
+
+    bool valid(U v, const string &s) const {
+        int k = int(s.size()) + 6;
+        Big w = v;
+        for (size_t j = 0; j + 1 < s.size(); j++)
+            w = w * 19 + alphabet.find(s[j]);
+        int z = s.back() == '_' ? -1 : s.back() - '0';
+        auto [a, b] = ends(w, k);
+        return decimal_bcd::hit(join(a, b, k, z), 2 * k + (z >= 0), target);
+    }
+
+    bool search(Big word, int k, int &budget, string &s) {
+        if (!match(word, k, target, 2))
+            return false;
+        --budget;
+        if (k >= 11) {
+            auto [a, b] = ends(word, k);
+            for (int z = -1; z <= 9; z++)
+                if (decimal_bcd::hit(join(a, b, k, z), 2 * k + (z >= 0), target)) {
+                    s += z < 0 ? '_' : char('0' + z);
+                    return true;
+                }
+        }
+        if (k == depth)
+            return false;
+        int base = 0, step = 1;
+        if (rng) {
+            rng = 1664525 * rng + 1013904223;
+            base = (rng >> 16) % 19;
+            step = 7;
+        }
+        for (int i = 0; i < 19 && budget; i++) {
+            int a = (base + step * i) % 19;
+            s += alphabet[a];
+            if (search(19 * word + a, k + 1, budget, s))
+                return true;
+            s.pop_back();
+        }
+        return false;
+    }
+
+    string witness(U v) {
+        // Try recent completions again when nearby sums produce similar
+        // transitions. Recheck the actual integer even for a cached answer.
+        for (int j = int(recent.size()) - 1; j >= 0 && j + 160 >= int(recent.size()); j--)
+            if (valid(v, recent[j]))
+                return recent[j];
+        auto [a, b] = outer(v);
+        Key key{a.next, U(a.u), b.next, U(b.u)};
+        if (auto it = labels.find(key); it != labels.end()) {
+            if (it->second.empty())
+                return {};
+            if (valid(v, it->second))
+                return it->second;
+        }
+        string result;
+        int budget = limit;
+        if (search(v, 7, budget, result))
+            recent.push_back(result);
+        return labels[key] = result;
+    }
+};
+
+// An optional bounded-width search for longer middles. Read from the
+// outside in. A history is a row of letters describing a whole time
+// interval. Each edge removes one pair at every time. Even children
+// that will be dropped from the frontier get a chance to finish here.
+namespace beam {
+using decimal_bcd::B;
+constexpr int maxTime = 46;
+
+struct Back {
+    U chunks[2][1024]{}, pal = 0;
+    void init(int u) {
+        U next[20]{};
+        for (int a = 0; a < 19; ++a)
+            for (auto e : edge[u][a]) {
+                next[e.v] |= 1u << a;
+                if (e.same)
+                    pal |= 1u << a;
+            }
+        for (int s = 0; s < 2; s++)
+            for (U i = 1; i < 1024; i++)
+                chunks[s][i] = chunks[s][i & (i - 1)] | next[10 * s + countr_zero(i)];
+    }
+    U operator()(U mask) const {
+        return chunks[0][mask & 1023] | chunks[1][mask >> 10];
+    }
+};
+Back back[26];
+
+struct History {
+    array<unsigned char, maxTime> letters{};
+    uint64_t score = 0;
+    U path = 0;
+    int sum = 0;
+};
+
+// A center acquires one digit per gain. The input below has at most
+// 29 gains, so the empty and one-digit centers fit in 30 nibbles.
+B reflect(B x, int bits) {
+    return bits ? decimal_bcd::reverseBCD(x) >> (128 - bits) : 0;
+}
+
+bool advance(B &v, int &bits, int u) {
+    B value = decimal_bcd::sumBCD(v, reflect(v, bits), u & 1);
+    int high = int(value >> bits) + offset(u);
+    if (high < 0 || high >= (u < 4 ? 1 : 10))
+        return false;
+    v = (value & ((B(1) << bits) - 1)) | (B(high) << bits);
+    bits += 4 * (u >= 4);
+    return true;
+}
+
+struct Early {
+    // Four gains from one digit occupy at most twenty bits.
+    U options[11]{};
+    int count = 0;
+};
+const int keys = 26 * 26 * 26 * 26;
+vector<Early> early;
+uint64_t letters[maxTime][26];
+
+void init() {
+    setup();
+    for (int u = 0; u < 26; u++) {
+        jump[u].init(u);
+        back[u].init(u);
+    }
+    mt19937_64 gen(0);
+    for (auto &row : letters)
+        for (auto &x : row)
+            x = gen();
+    early.resize(keys);
+    for (int key = 0; key < keys; key++) {
+        Early &s = early[key];
+        for (int j = -1; j <= 9; j++) {
+            B v = max(0, j);
+            int width = j == -1 ? 0 : 4;
+            int k = key;
+            bool ok = true;
+            for (int i = 0; i < 4; i++) {
+                if (!advance(v, width, k % 26)) {
+                    ok = false;
+                    break;
+                }
+                k /= 26;
+            }
+            if (ok)
+                s.options[s.count++] = U(v) | (U(width) << 20) | (U(j + 1) << 26);
+        }
+    }
+}
+
+int finish(const unsigned char *w, int n) {
+    const Early &s = early[w[0] + 26 * (w[1] + 26 * (w[2] + 26 * w[3]))];
+    for (int k = 0; k < s.count; k++) {
+        U t = s.options[k];
+        int width = t >> 20 & 63;
+        B v = t & 1048575;
+        bool ok = true;
+        for (int i = 4; i < n; i++)
+            if (!advance(v, width, w[i])) {
+                ok = false;
+                break;
+            }
+        if (ok && v == reflect(v, width))
+            return int(t >> 26) - 1;
+    }
+    return -2;
+}
+
+uint64_t mix(uint64_t v) {
+    v ^= v >> 30;
+    v *= UINT64_C(0xbf58476d1ce4e5b9);
+    v ^= v >> 27;
+    v *= UINT64_C(0x94d049bb133111eb);
+    return (v ^ (v >> 31)) | 1;
+}
+
+string search(U start, int n, int bits, int levels, U seed) {
+    if (start < six || start >= 19 * six || n < 4 || n > maxTime)
+        throw invalid_argument("expected a seven-pair index and a step in [4,46]");
+    vector<string> roots;
+    string path;
+    int budget = 120000;
+    getRoots(start, n, path, (1u << 30) - 1, roots, &budget);
+    vector<History> prev;
+    sort(roots.begin(), roots.end());
+    roots.erase(unique(roots.begin(), roots.end()), roots.end());
+    for (const auto &s : roots) {
+        if (count_if(s.begin(), s.end(), [](int u) { return u >= 4; }) > 29)
+            continue;
+        History p;
+        copy(s.begin(), s.end(), p.letters.begin());
+        prev.push_back(p);
+        int z = finish(p.letters.data(), n);
+        if (z != -2)
+            return z < 0 ? "_" : to_string(z);
+    }
+    mt19937_64 rng(seed);
+    vector<pair<U, char>> paths(1);
+    constexpr int logSize = 22;
+    vector<uint64_t> seen(1u << logSize);
+    vector<History> next(1u << bits);
+    for (int depth = 1; depth <= levels && !prev.empty(); depth++) {
+        uint64_t salt = rng();
+        for (const auto &w : prev) {
+            // A backwards pass rules out sums that cannot give equal
+            // final digits. A forward pass also tracks the next pair.
+            U mask[maxTime + 1];
+            mask[n] = (1u << 19) - 1;
+            mask[n - 1] = back[w.letters[n - 1]].pal;
+            int i = n - 1;
+            while (i && mask[i]) {
+                mask[i - 1] = back[w.letters[i - 1]](mask[i]);
+                --i;
+            }
+            if (i || !mask[0])
+                continue;
+            array<unsigned char, maxTime> sub{};
+            int head;
+            auto dfs = [&](auto &&self, int j, int q, U reach, uint64_t key) -> int {
+                if (j == n) {
+                    // Hash collisions and frontier truncation affect
+                    // discovery only. A miss never proves an exclusion.
+                    uint64_t h = mix(key);
+                    auto &slot = seen[h >> (64 - logSize)];
+                    if (h == slot)
+                        return -2;
+                    slot = h;
+                    int z = finish(sub.data(), n);
+                    if (z != -2)
+                        return z;
+                    uint64_t r = mix(h ^ salt);
+                    auto &p = next[(r >> 1) & (next.size() - 1)];
+                    if (p.score < r)
+                        p = {sub, r, w.path, head};
+                    return -2;
+                }
+                for (auto e : edge[w.letters[j]][q]) {
+                    if (!(mask[j + 1] >> e.v & 1))
+                        continue;
+                    if (j + 1 == n && (!e.same || !(jump[e.u].pal & reach)))
+                        continue;
+                    U nxt = jump[e.u](reach);
+                    if (!nxt)
+                        continue;
+                    sub[j] = e.u;
+                    int z = self(self, j + 1, e.v, nxt, key ^ letters[j][e.u]);
+                    if (z != -2)
+                        return z;
+                }
+                return -2;
+            };
+            for (U h = mask[0]; h; h &= h - 1) {
+                head = countr_zero(h);
+                int z = dfs(dfs, 0, head, (1u << 30) - 1, 0);
+                if (z != -2) {
+                    string s(1, alphabet[head]);
+                    for (U j = w.path; j; j = paths[j].first)
+                        s += paths[j].second;
+                    reverse(s.begin(), s.end());
+                    s += z == -1 ? "_" : to_string(z);
+                    return s;
+                }
+            }
+        }
+        prev.clear();
+        for (auto &p : next)
+            if (p.score) {
+                paths.emplace_back(p.path, alphabet[p.sum]);
+                p.path = U(paths.size() - 1);
+                prev.push_back(p);
+                p.score = 0;
+            }
+    }
+    return {};
+}
+} // namespace beam
+
+void loadSeven(const char *path) {
+    K = 7;
+    ifstream file(path, ios::binary | ios::ate);
+    auto n = file.tellg();
+    if (n != streamoff(20 * six) && n != streamoff(19 * six))
+        throw runtime_error("distance file size");
+    file.seekg(-streamoff(19 * six), ios::end);
+    dist.resize(19 * six);
+    if (!file.read(reinterpret_cast<char *>(dist.data()), dist.size()))
+        throw runtime_error("distance file read");
+}
+void sevenBeam(char **argv) {
+    int bits = stoi(argv[4]), levels = stoi(argv[5]);
+    U seed = U(stoul(argv[6]));
+    if (bits < 1 || bits > 16 || levels < 1 || levels > 1024)
+        throw invalid_argument("decimal_delay 7 CACHE beam WIDTH_BITS LEVELS SEED");
+    loadSeven(argv[2]);
+    beam::init();
+    U v;
+    while (cin >> v) {
+        int n;
+        if (!(cin >> n))
+            throw invalid_argument("missing time");
+        auto s = beam::search(v, n, bits, levels, seed);
+        cout << v << " " << (s.empty() ? "?" : s) << '\n';
+    }
+    if (!cin.eof() || !cout.flush())
+        throw runtime_error("seven-pair beam stream");
+}
+void sevenRun(char **argv) {
+    if (string(argv[3]) == "beam") {
+        sevenBeam(argv);
+        return;
+    }
+    int k = stoi(argv[3]), target = stoi(argv[4]), budget = stoi(argv[5]);
+    if (k < 11 || k > 14 || target < 1 || target > 46 || budget < 1)
+        throw invalid_argument("decimal_delay 7 CACHE DEPTH STEPS BUDGET SEED");
+    loadSeven(argv[2]);
+    SevenProbe p(k, target, budget, U(stoul(argv[6])));
+    U v;
+    while (cin >> v) {
+        if (v < six || v >= 19 * six)
+            throw invalid_argument("seven outer sums");
+        auto s = p.witness(v);
+        cout << v << " " << (s.empty() ? "?" : s) << '\n';
+    }
+    if (!cin.eof() || !cout.flush())
+        throw runtime_error("seven-pair stream");
+}
 } // namespace
 int main(int argc, char **argv) try {
+    if (argc == 7 && string(argv[1]) == "7") {
+        ios::sync_with_stdio(false);
+        cin.tie(nullptr);
+        sevenRun(argv);
+        return 0;
+    }
     if (argc == 4 && string(argv[1]) == "6") {
         ios::sync_with_stdio(false);
         cin.tie(nullptr);
