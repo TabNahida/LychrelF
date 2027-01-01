@@ -33,7 +33,7 @@ MODULES = tuple(dict.fromkeys(nine.MODULES+prior.MODULES))+tuple("""
 """.split())
 LAST = "MomentNine"
 KEYS = ["DecimalMoment."+name for name in """
-    merge schedule matching checkpoint at62 supply even odd even_rate odd_rate round
+    merge schedule matching checkpoint at62 compose_guards at200 supply even odd even_rate odd_rate round
     budget finite stable_nine stable_avoid stable_match rare density decomposition
     scale_cost fraction scale_all grouped_positive one_missing estimate_bound joint
     recover tangent bound_slide bound_flat slide_eq flat_eq cubic recurse tensor paid
