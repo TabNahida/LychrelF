@@ -43,7 +43,7 @@ At one end record the three neighboring sums just outside the interval, the near
 For a run of 18s add the three neighboring columns and two more 18s in both directions. Let $a$ be the advance of this cut relative to its own end of the full digit word. Charge one position on growth. Without growth, charge one only if the first 18 loses its status. The [potential table](../formal/CrowdLedger.lean) satisfies the following for all **493,848** choices of state and incoming carries.
 
 ```math
-0\le V\le6,\qquad 3a+V_{\rm old}\le5e+V_{\rm new}.
+0\le V\le6,\qquad 3a+V_{\mathrm{old}}\le5e+V_{\mathrm{new}}.
 ```
 
 [Summing along the orbit](../formal/CrowdMove.lean), each cut advances at most $\lfloor5h/3\rfloor+2$ positions after $h$ width gains, provided a two-column interval remains available for each step. Measured from the same left edge, the right cut loses $h$ fewer positions. Discard three positions at the left for the initial frame. Use the following margins.

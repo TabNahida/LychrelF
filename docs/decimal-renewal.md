@@ -45,7 +45,7 @@ A mark on a sampled row cannot have length above $10+k$. More strongly, suppose 
 For a precise count put $r=10+i$, $d=R-R_i$. At each time let $P$ sum over $0\le j<d$ the cells of length $r+1+j$ whose run, measured at offset $r$, can still last through $j$ gains. The [one-step balance](../formal/CrowdBalance.lean) traces survivors one row back. Growth shifts the index by one, the top level cannot be marked, and fresh starts enter at the bottom scales. Denote single-step birth counts by $c_i$ and the number of marked cells of length $11+i$ on the input row by $b_i$. With growth bit $e$ one gets
 
 ```math
-P_{\rm next}+e b_i+c_{i+d}\le P_{\rm now}+c_i.
+P_{\mathrm{next}}+e b_i+c_{i+d}\le P_{\mathrm{now}}+c_i.
 ```
 
 Initially $P\le N$ because the lengths are disjoint. Summing in time bounds the cost at level $i$ by $N+C_i-C_{i+d}$. The subtraction is the gain over the earlier count. [Partitioning the marks](../formal/CrowdAllocation.lean) gives

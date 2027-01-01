@@ -108,6 +108,8 @@ print(n)
 
 [CUDA 搜索](../scripts/cuda_padded.cu)把 $V$ 的对称数位和按十九进制枚举，从外向内对应从低到高的位权。奇数长度时中心数字变化最快。对于 $k=23$，长度 22 的编码 `A4EACI91G93_` 所对应的序号是 21,570,488,554,102。下划线表示没有中心数字。CPU 筛选保留两种进位的排除证明尚未判定的前缀。深度六时，从 $19^6$ 个前缀中留下 421,117 个。仅仅通过筛选还不能证明会命中。
 
+对 $k=24$ 和**恰好 24 位的中段**，第 140 步的六对前缀筛选留下 84,285 个前缀。枚举这些前缀的全部 $84285\cdot19^6=3965262080085$ 种数位和补全，都未在这一步命中。任意长度中段的第 140 步仍未解决。
+
 可选的审计模式用普通逐位加法核对位数、回文判定和**每一行的每个数位和**。Lean 对[具体例子](../results/decimal_padded_k20_lean.json)及[精确门槛](../results/decimal_padded_k24_lean.json)直接使用整数见证，不依赖 GPU 搜索的覆盖范围或顺序。
 
 ## 6. 复核方法
@@ -134,4 +136,11 @@ xmake -b cuda_padded
 build/native/cuda_padded 23 105 22 22 1 21570488554102
 build/native/decimal_padded_lower --frontier 23 105 6 > build/prefixes-23.txt
 build/native/cuda_padded --prefixes build/prefixes-23.txt 23 105 22 22 1042727382583
+```
+
+另可用下面两条命令复核长度 24 的结果。
+
+```sh
+build/native/decimal_padded_lower --frontier 24 140 6 > build/prefixes-24.txt
+build/native/cuda_padded --prefixes build/prefixes-24.txt 24 140 24 24 3965262080085
 ```

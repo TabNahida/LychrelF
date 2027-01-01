@@ -43,7 +43,7 @@ w(y)=w(x_t),\qquad T(y)=x_{t+1}.
 对于连续的 18，把外侧三列与两列 18 从两个方向分别相加。令 $a$ 表示边界相对于整串数位这一端的推进量。若增位，计一格。若不增位，仅在第一列 18 失效时计一格。对状态与两个进位的全部 **493,848** 种组合，[势函数表](../formal/CrowdLedger.lean)均满足
 
 ```math
-0\le V\le6,\qquad 3a+V_{\rm old}\le5e+V_{\rm new}.
+0\le V\le6,\qquad 3a+V_{\mathrm{old}}\le5e+V_{\mathrm{new}}.
 ```
 
 [沿轨道求和](../formal/CrowdMove.lean)，只要每步仍有两列可用，累计增位 $h$ 次后，每个边界相对自身一端至多推进 $\lfloor5h/3\rfloor+2$ 格。统一从左端编号，右边界的损失就少 $h$ 格。左端再预留三格用于初始记录，得到两个余量。

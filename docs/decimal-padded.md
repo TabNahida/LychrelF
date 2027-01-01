@@ -2,7 +2,7 @@
 
 **English** · [简体中文](decimal-padded.zh-CN.md) · [Topic index](topics.md)
 
-Put any finite digit string $V$ between two copies of `196`, with $k$ zeros on each side of the middle. Leading zeros of $V$ count and $V$ may be empty. **Twenty-four zeros on each side are necessary and sufficient** to exclude a palindrome in the first 139 additions for every middle. With 23 zeros per side the middle `1051390070039919999949` gives a first palindrome on addition **105**.
+Put any finite digit string $V$ between two copies of `196`, with $k$ zeros on each side of the middle. The middle can be empty and its leading zeros count. **Twenty-four zeros on each side are necessary and sufficient** to exclude a palindrome in the first 139 additions for every middle. With 23 zeros per side the middle `1051390070039919999949` gives a first palindrome on addition **105**.
 
 ```math
 X(k,V)=196\;0^k\;V\;0^k\;196.
@@ -108,6 +108,8 @@ print(n)
 
 The [CUDA search](../scripts/cuda_padded.cu) enumerates sums of opposite digits of $V$ in base 19, outside first and least significant place first. For an odd length the centre digit varies fastest. For $k=23$ the code `A4EACI91G93_` has index 21,570,488,554,102 at length 22. The underscore indicates no centre digit. A CPU filter keeps prefixes whose two-carry proof has not settled the question. At depth six this leaves 421,117 prefixes out of $19^6$. Passing the filter alone proves nothing about a hit.
 
+For $k=24$ and a **24-digit middle**, the depth-six filter for step 140 leaves 84,285 prefixes. Trying all $84285\cdot19^6=3965262080085$ completions of their sum lists gives no hit there. This finite search does not settle step 140 for arbitrary middle lengths.
+
 An optional audit compares widths, palindrome flags and **every sum on every row** against an ordinary digit-by-digit addition. The Lean statements for [the examples](../results/decimal_padded_k20_lean.json) and [the sharp threshold](../results/decimal_padded_k24_lean.json) use the integer witnesses directly. Neither relies on the coverage or ordering of the GPU search.
 
 ## 6. Reproduction
@@ -134,4 +136,11 @@ xmake -b cuda_padded
 build/native/cuda_padded 23 105 22 22 1 21570488554102
 build/native/decimal_padded_lower --frontier 23 105 6 > build/prefixes-23.txt
 build/native/cuda_padded --prefixes build/prefixes-23.txt 23 105 22 22 1042727382583
+```
+
+To repeat the separate check at length 24, run the following two commands.
+
+```sh
+build/native/decimal_padded_lower --frontier 24 140 6 > build/prefixes-24.txt
+build/native/cuda_padded --prefixes build/prefixes-24.txt 24 140 24 24 3965262080085
 ```

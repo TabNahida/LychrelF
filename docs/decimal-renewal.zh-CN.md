@@ -45,7 +45,7 @@ F(k)=\sum_{i<k}C_i,\qquad R_k=\lceil3k/7\rceil,\qquad R=R_k.
 精确计数时置 $r=10+i$、 $d=R-R_i$。每一刻对 $0\le j<d$，数出长度为 $r+1+j$ 且从偏移 $r$ 处看还能延续 $j$ 次增位的格子，再相加得到 $P$。[一步收支式](../formal/CrowdBalance.lean)将存活的段回溯一行。增位使下标平移一，最高层不能被标记，而新生段从较小尺度补入。用 $c_i$ 表示单步新生数， $b_i$ 表示输入行中长度为 $11+i$ 的标记格数。令增位指示量为 $e$，则
 
 ```math
-P_{\rm next}+e b_i+c_{i+d}\le P_{\rm now}+c_i.
+P_{\mathrm{next}}+e b_i+c_{i+d}\le P_{\mathrm{now}}+c_i.
 ```
 
 不同长度互不重叠，故初始 $P\le N$。沿时间求和后，第 $i$ 层的开销至多是 $N+C_i-C_{i+d}$，减去的这一项就是改进所在。[按长度分配标记](../formal/CrowdAllocation.lean)得到

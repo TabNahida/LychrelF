@@ -50,7 +50,7 @@ Use the **same** central string $V$ of length $r$ in all ten families. It may be
 A=\sum_{i=0}^{6}q_i10^{6-i},\qquad B=\sum_{i=0}^{6}q_i10^i.
 ```
 
-The first sum with the reversal is $A10^{7+r}+(Z+R_r(V))10^7+B$. For each of the ten words write $A=10H+8$ and $B=10^7+L$. The output therefore consists of seven digits $H$, then the following $r+1$ digits, then seven digits $L$.
+The first sum with the reversal is $A10^{7+r}+(Z+R_r(V))10^7+B$. For each of the ten words write $A=10H+8$ and $B=10^7+L$. The output consists of the seven digits of $H$, the $r+1$ digits of $M$ and the seven digits of $L$, in that order. The middle block is
 
 ```math
 M=8\cdot10^r+Z+R_r(V)+1.
