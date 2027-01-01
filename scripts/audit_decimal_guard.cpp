@@ -234,14 +234,17 @@ void verify(std::istream &cuts, std::istream &transcript, int depth, int steps, 
 } // namespace
 int main(int argc, char **argv) try {
     const bool tails = argc == 9 && std::string_view(argv[8]) == "--tails";
-    const bool explicitWidth = (argc == 8 || tails) && std::string_view(argv[6]) == "--width";
+    const bool reference = (argc == 8 || tails) && std::string_view(argv[6]) == "--reference";
+    const bool explicitWidth =
+        reference || ((argc == 8 || tails) && std::string_view(argv[6]) == "--width");
     require(argc == 6 || explicitWidth,
-            "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT [--width WIDTH [--tails]]");
+            "usage: audit_decimal_guard CUTS ORBIT K STEPS LIMIT "
+            "[(--width|--reference) WIDTH [--tails]]");
     std::ifstream f(argv[1], std::ios::binary), g(argv[2]);
     require(f && g, "could not open input");
     int k = positive(argv[3], 100000000);
     int n = explicitWidth ? positive(argv[7], 100000000) : 0;
-    require(!explicitWidth || 2 * k <= n, "overlapping ends");
+    require(!explicitWidth || (reference ? k <= n : 2 * k <= n), "inconsistent reference depth");
     verify(f, g, explicitWidth ? k : k + 3, positive(argv[4], 100000000), positive(argv[5], 65536),
            n, tails);
 } catch (const std::exception &e) {

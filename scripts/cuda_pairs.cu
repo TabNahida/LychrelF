@@ -418,9 +418,12 @@ void solve(const std::string &seed, Index t, bool warp, Protection *guard) {
 int main(int argc, char **argv) try {
     bool warp = argc == 4 && std::string(argv[3]) == "--warp";
     bool protect = argc == 7 && std::string(argv[3]) == "--guard";
-    if (argc != 3 && !warp && !protect)
+    bool depthMode = argc == 7 && std::string(argv[3]) == "--depth";
+    bool reference = argc == 7 && std::string(argv[3]) == "--reference";
+    if (argc != 3 && !warp && !protect && !depthMode && !reference)
         throw std::invalid_argument(
-            "usage: cuda_pairs (SEED|-) STEPS [--warp | --guard ZEROS LIMIT NEW_CUTS]");
+            "usage: cuda_pairs (SEED|-) STEPS [--warp | --guard ZEROS LIMIT NEW_CUTS | "
+            "--depth PAIRS LIMIT NEW_CUTS | --reference PAIRS LIMIT NEW_CUTS]");
     std::string arg = argv[2], seed = orbit_digits::read_seed(argv[1]);
     Index t = 0;
     auto [end, error] = std::from_chars(arg.data(), arg.data() + arg.size(), t);
@@ -430,10 +433,18 @@ int main(int argc, char **argv) try {
         throw std::invalid_argument("invalid seed or steps");
     cudaOK(cudaSetDeviceFlags(cudaDeviceScheduleBlockingSync));
     std::unique_ptr<Protection> guard;
-    if (protect) {
-        if (seed != "196")
+    if (protect || depthMode || reference) {
+        if (protect && seed != "196")
             throw std::invalid_argument("guard requires seed 196");
-        int depth = guard_frontier::positive(argv[4], 100000000) + 3;
+        // The original --guard convention counts zeros after 7,18,7. For
+        // ordinary checkpoints require disjoint readings. In --reference
+        // the short reference can repeat sums across its centre. The
+        // family it protects still consists of words of width >= 2*depth.
+        int depth = guard_frontier::positive(argv[4], 100000000) + (protect ? 3 : 0);
+        if (depthMode && 2u * depth > seed.size())
+            throw std::invalid_argument("overlapping checkpoint ends");
+        if (reference && unsigned(depth) > seed.size())
+            throw std::invalid_argument("depth exceeds reference width");
         int limit = guard_frontier::positive(argv[5], 65536);
         guard = std::make_unique<Protection>(depth, limit, argv[6]);
     }
